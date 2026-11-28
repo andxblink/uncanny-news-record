@@ -656,7 +656,8 @@
     "events/deskmate-audio-coupling-avatar-apparatus/0002-review.json",
     "events/deskmate-audio-coupling-avatar-apparatus/0003-rewrite.json",
     "events/deskmate-audio-coupling-avatar-apparatus/0004-review.json",
-    "events/deskmate-audio-coupling-avatar-apparatus/0005-publication.json"
+    "events/deskmate-audio-coupling-avatar-apparatus/0005-publication.json",
+    "events/deskmate-audio-coupling-avatar-apparatus/0006-live-check.json"
   ],
   "findings": {
     "2a6e4ec5dc93b005f798": {
@@ -680,6 +681,10 @@
       "verdict": "partly"
     }
   },
+  "firstRelease": "main-52",
+  "firstVerifiedUTC": "2026-11-28T10:55:04.469054Z",
+  "latestRelease": "main-52",
+  "latestVerifiedUTC": "2026-11-28T10:55:04.469054Z",
   "originalDate": "2026-11-23",
   "publishedDate": "2026-11-28",
   "sources": [

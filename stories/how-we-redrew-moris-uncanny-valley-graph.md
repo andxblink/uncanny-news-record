@@ -46,7 +46,7 @@ v06 threw out the dense trace and kept nine landmarks from Mori’s concept sket
 
 [Masked screenshots of v07. Fifteen landmark positions and the curve are covered.](https://uncanny.news/process/snapshots/mori/v07-pair.png)
 
-v07 used fifteen landmarks, with extra points on both sides of the crest and trough, and a centripetal Catmull–Rom curve. The desk also tried a basis spline through the same fifteen landmarks. The largest local excursion was about 0.029 units for the Catmull–Rom curve and 6.775 for the basis spline. Lead described this as zero overshoot, which overstated the check. The operator called the crest “still strange”, asked about moving further away from the data, and flagged inconsistent pointer lines.
+v07 used fifteen landmarks, with extra points on both sides of the crest and trough, and a centripetal Catmull–Rom curve. The desk also tried a basis spline using the same fifteen landmarks as control points. The largest local excursion was about 0.029 units for the Catmull–Rom curve and 6.775 for the basis spline. Lead described this as zero overshoot, which overstated the check. The operator called the crest “still strange”, asked about moving further away from the data, and flagged inconsistent pointer lines.
 
 ## v08 to v10: a formula
 

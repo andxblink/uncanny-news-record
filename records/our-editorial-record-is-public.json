@@ -301,7 +301,8 @@
   "checkerEffort": "high",
   "events": [
     "events/our-editorial-record-is-public/0001-draft.json",
-    "events/our-editorial-record-is-public/0002-review.json"
+    "events/our-editorial-record-is-public/0002-review.json",
+    "events/our-editorial-record-is-public/0003-rewrite.json"
   ],
   "findings": {
     "03302f6aebae2192a20a": {
@@ -309,6 +310,8 @@
       "evidence": "The checks pass, but the README documents material omitted from the export. The blanket timestamp statement also misses successful upgrades, including the one described in the article. Scope the description to exported evidence and distinguish the pinned index from Bitcoin evidence.",
       "flaggedAt": "2026-11-28T12:26:28.869000Z",
       "id": "03302f6aebae2192a20a",
+      "rewrite": "events/our-editorial-record-is-public/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T12:50:26.513000Z",
       "source": "https://github.com/andxblink/uncanny-news-record/blob/1b615d47699131e7aecb4c3f08b2e8dae190bba2/README.md",
       "verdict": "partly"
     },
@@ -317,6 +320,8 @@
       "evidence": "The heading contains a duplicated Markdown heading and a truncated phrase. The pinned index marks zero entries anchored. In a separate no-cache upgrade of all 62 copies, the initial manifest and main-03 through main-58 completed. Main-59 through main-63 remained pending. Replace the heading and state which evidence set it describes.",
       "flaggedAt": "2026-11-28T12:26:28.869000Z",
       "id": "0b2e45b74db7897e542c",
+      "rewrite": "events/our-editorial-record-is-public/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T12:50:26.513000Z",
       "source": "https://github.com/andxblink/uncanny-news-record/blob/1b615d47699131e7aecb4c3f08b2e8dae190bba2/timestamps/index.json",
       "verdict": "not supported"
     },
@@ -325,6 +330,8 @@
       "evidence": "The Licence section names Uncanny News. The article drops the first two letters of the licensor at the start of the paragraph. Restore the full name.",
       "flaggedAt": "2026-11-28T12:26:28.869000Z",
       "id": "1082bc3f71f5a0d22b31",
+      "rewrite": "events/our-editorial-record-is-public/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T12:50:26.513000Z",
       "source": "https://github.com/andxblink/uncanny-news-record/blob/1b615d47699131e7aecb4c3f08b2e8dae190bba2/README.md",
       "verdict": "partly"
     },
@@ -333,6 +340,8 @@
       "evidence": "The 13:09 CET run establishes the clone, pin, versions, signer, history and manifest checks. The timestamp command was unavailable in that run. Identify these as the Git and manifest checks, with the separate timestamp run at 13:17.",
       "flaggedAt": "2026-11-28T12:26:28.869000Z",
       "id": "4b0d67bf743b35fe9c0e",
+      "rewrite": "events/our-editorial-record-is-public/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T12:50:26.513000Z",
       "source": "https://github.com/andxblink/uncanny-news-record/blob/1b615d47699131e7aecb4c3f08b2e8dae190bba2/README.md",
       "verdict": "partly"
     },
@@ -341,6 +350,8 @@
       "evidence": "Thirteen directories contain draft, review, publication and live-check events. Eleven contain rewrites. The jaw-tracking and clothing-refresh stories go directly from review to publication. Qualify rewrites as present where they occurred.",
       "flaggedAt": "2026-11-28T12:26:28.869000Z",
       "id": "4e9f2c5a82313877b73a",
+      "rewrite": "events/our-editorial-record-is-public/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T12:50:26.513000Z",
       "source": "https://github.com/andxblink/uncanny-news-record/tree/1b615d47699131e7aecb4c3f08b2e8dae190bba2/events",
       "verdict": "partly"
     },
@@ -349,6 +360,8 @@
       "evidence": "The immutable pinned index retains its 62 pending labels. Readers can upgrade copies immediately. Moreover, public commit 14ac70a already lists main-58 anchored. Distinguish the pin, the current index and a fresh verification.",
       "flaggedAt": "2026-11-28T12:26:28.869000Z",
       "id": "b5cd184a581c65213b74",
+      "rewrite": "events/our-editorial-record-is-public/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T12:50:26.513000Z",
       "source": "https://github.com/andxblink/uncanny-news-record/blob/14ac70afaaf72385285b6cf4864df7d9c0d7a8c0/timestamps/index.json",
       "verdict": "not supported"
     },
@@ -357,6 +370,8 @@
       "evidence": "The credit link resolves, but the live disclosure says the publication’s own AI illustrations show fictional people. This lead shows a drawer. Align the linked disclosure with object illustrations before release.",
       "flaggedAt": "2026-11-28T12:26:28.869000Z",
       "id": "b920ea4b9257cb9d614e",
+      "rewrite": "events/our-editorial-record-is-public/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T12:50:26.513000Z",
       "source": "https://uncanny.news/legal/ai-disclosure/",
       "verdict": "partly"
     },
@@ -365,6 +380,8 @@
       "evidence": "Both explorer pages are listed at the end but neither is linked at the block-root claim. Add inline links there. OpenTimestamps and Creative Commons also lack dates in the source list. Use identified access dates for undated pages.",
       "flaggedAt": "2026-11-28T12:26:28.869000Z",
       "id": "bd1b16ff67cacb1fc2e1",
+      "rewrite": "events/our-editorial-record-is-public/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T12:50:26.513000Z",
       "source": "https://github.com/andxblink/uncanny-news-record/blob/1b615d47699131e7aecb4c3f08b2e8dae190bba2/timestamps/index.json",
       "verdict": "partly"
     }
@@ -377,10 +394,13 @@
     "https://github.com/andxblink/uncanny-news-record/blob/1b615d47699131e7aecb4c3f08b2e8dae190bba2/README.md",
     "https://opentimestamps.org/",
     "https://github.com/andxblink/uncanny-news-record/blob/1b615d47699131e7aecb4c3f08b2e8dae190bba2/timestamps/index.json",
-    "https://creativecommons.org/licenses/by/4.0/",
-    "https://github.com/andxblink/uncanny-news-record/blob/1b615d47699131e7aecb4c3f08b2e8dae190bba2/rights.json",
+    "https://github.com/andxblink/uncanny-news-record/blob/14ac70afaaf72385285b6cf4864df7d9c0d7a8c0/timestamps/index.json",
     "https://blockstream.info/block/000000000000000000006850acb1cc16940949ec3a178b33d4bace7ad91e909a",
-    "https://mempool.space/block/000000000000000000006850acb1cc16940949ec3a178b33d4bace7ad91e909a"
+    "https://mempool.space/block/000000000000000000006850acb1cc16940949ec3a178b33d4bace7ad91e909a",
+    "https://blockstream.info/block/00000000000000000000360a2dd0b6d2a6e2c650e4c5d577c16e41b6deed8457",
+    "https://mempool.space/block/00000000000000000000360a2dd0b6d2a6e2c650e4c5d577c16e41b6deed8457",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://github.com/andxblink/uncanny-news-record/blob/1b615d47699131e7aecb4c3f08b2e8dae190bba2/rights.json"
   ],
   "writer": "Claude Opus 5.5",
   "writerEffort": "medium"

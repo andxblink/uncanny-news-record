@@ -1,16 +1,18 @@
-# Our editorial record is public: what you can verify, and what is still pending
+# Our editorial record is public: what you can verify, and what it cannot show
 
-Every check and correction we recorded is in a signed public Git repository. Signatures and file hashes verify; the Bitcoin timestamps are still pending.
+Our exported checks and corrections sit in a signed public Git repository. Signatures and hashes verify; fresh timestamp upgrades reach Bitcoin.
 
-The record of how uncanny.news stories were checked and corrected is now a public Git repository, [uncanny-news-record](https://github.com/andxblink/uncanny-news-record) on GitHub. It holds the public text of each story, one JSON record per story with its sources, assessments, findings and revisions, and one file per verified public edition. This report describes the repository at commit [`1b615d4`](https://github.com/andxblink/uncanny-news-record/tree/1b615d47699131e7aecb4c3f08b2e8dae190bba2), made at 12:54 Berlin time on 28 November 2026.
+The record of how uncanny.news stories were checked and corrected is now a public Git repository, [uncanny-news-record](https://github.com/andxblink/uncanny-news-record) on GitHub. It holds the public text of each story, one JSON record per story with its sources, assessments, findings and revisions, and one file per verified public edition. This report describes the repository at commit [`1b615d4`](https://github.com/andxblink/uncanny-news-record/tree/1b615d47699131e7aecb4c3f08b2e8dae190bba2), made at 12:54 Berlin time on 28 November 2026, unless it names a later commit.
 
 ## What the repository contains
 
-At that commit there are 284 story records, 284 story texts and 61 release files, for editions main-03 to main-63. Thirteen newer stories also keep numbered event files for drafting, review, rewrite, publication and live checks. The [README](https://github.com/andxblink/uncanny-news-record/blob/1b615d47699131e7aecb4c3f08b2e8dae190bba2/README.md) is open about gaps: some assessment rows lack claim wording or sources, and an empty field means the files do not establish that value. Gaps are not filled in later.
+At that commit there are 284 story records, 284 story texts and 61 release files, for editions main-03 to main-63. Thirteen newer stories also keep numbered event files for drafting, review, publication and live checks. Eleven of them also have rewrite events. The other two, on markerless jaw tracking and on refreshing clothing on avatars, went from review straight to publication.
 
-## What we ran, and what it showed
+The record covers what was exported, not everything that happened. The [README](https://github.com/andxblink/uncanny-news-record/blob/1b615d47699131e7aecb4c3f08b2e8dae190bba2/README.md) says so: passages kept only in production are left out of the export, some assessment rows lack claim wording or sources, and an empty field means the files do not establish that value. Gaps are not filled in later.
 
-The README lists the commands for checking the record. On 28 November 2026 at 13:09 Berlin time, the desk ran them on a fresh clone checked out at the pinned commit, with Git 2.53 and OpenSSH 10.2.
+## The Git and manifest checks
+
+The README lists the commands for checking the record. On 28 November 2026 at 13:09 Berlin time, the desk ran its Git and manifest checks on a fresh clone checked out at the pinned commit, with Git 2.53 and OpenSSH 10.2. The timestamp client was not installed for that run, so the timestamp checks below were separate runs.
 
 - The signers file matched the published key byte for byte, and its fingerprint was `SHA256:oBfJJIS+m/mZbjkipVGsmlFP5IsX77y/BY3CEWkigds`.
 - All 100 commits in the history reported a good SSH signature from that key, and `git verify-commit` passed on the pinned commit.
@@ -18,25 +20,34 @@ The README lists the commands for checking the record. On 28 November 2026 at 13
 
 A good signature shows that the holder of that key made the commit. It does not confirm the key itself. The README asks readers to compare the fingerprint with a copy obtained some other way, since anyone who could change the README could also change the key it prints.
 
-## Timestamps: submitted, not## Timestamps: one anchored, the rest pending in the record
+## Timestamps: three sets of evidence
 
-Each release file and the initial manifest has an [OpenTimestamps](https://opentimestamps.org/) proof. At the pinned commit, the [timestamp index](https://github.com/andxblink/uncanny-news-record/blob/1b615d47699131e7aecb4c3f08b2e8dae190bba2/timestamps/index.json) lists all 62 entries as pending. Pending means calendar servers accepted the commitment. It does not yet show that the file existed by a given Bitcoin block.
+Each release file and the initial manifest has an [OpenTimestamps](https://opentimestamps.org/) proof. The answer to "is it anchored?" depends on which files are checked, so they are kept apart here.
 
-At 13:17 Berlin time, the desk upgraded copies of two proofs with opentimestamps-client 0.8.0, leaving the committed files untouched. The proof for edition main-03 came back complete. It points to Bitcoin block 977,933, and the block's Merkle root, as reported by the public block explorers Blockstream and mempool.space, matches the one the proof requires. That block is dated 12:33 Berlin time on 28 November 2026, so it shows that the main-03 release file existed by then. The proof for the newest edition, main-63, was not yet complete: two calendars reported its commitment in Bitcoin transactions waiting for six confirmations.
+The pinned files do not change. At commit `1b615d4`, the [timestamp index](https://github.com/andxblink/uncanny-news-record/blob/1b615d47699131e7aecb4c3f08b2e8dae190bba2/timestamps/index.json) lists all 62 entries as pending. Pending means calendar servers accepted the commitment. It does not yet show that the file existed by a given Bitcoin block.
 
-The committed proofs have not been updated, so readers who check them today will see pending entries until the record publishes upgraded copies. A complete proof shows only that a release file existed by a block's time, not when the edition was checked or published.
+The record has moved on since the pin. Its [index at commit `14ac70a`](https://github.com/andxblink/uncanny-news-record/blob/14ac70afaaf72385285b6cf4864df7d9c0d7a8c0/timestamps/index.json), made at 13:20 Berlin time and signed with the same key, lists main-58 as anchored in Bitcoin block 977,933 and the other 61 entries as still pending.
 
-canny News licenses its own editorial text and original data in the repository under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): credit Uncanny News, link the licence and say what was changed. The licence does not extend to third-party material. Quotations from sources and referenced media keep their original rights. The [rights file](https://github.com/andxblink/uncanny-news-record/blob/1b615d47699131e7aecb4c3f08b2e8dae190bba2/rights.json) gives terms for each tracked path. Its 18 illustration entries cover the finished illustration, while the design rights in the Switzer typeface remain with Indian Type Foundry. Timestamp attestations come from the named calendar servers. For photos and other media in stories, the credit on each published story applies.
+The desk also upgraded copies of the pinned proofs itself, with opentimestamps-client 0.8.0, leaving the committed files untouched. At 13:17 Berlin time it upgraded two. The proof for main-03 came back complete and the proof for the newest edition, main-63, did not: two calendars reported its commitment in Bitcoin transactions waiting for six confirmations. At 13:41 it upgraded copies of all 62 pinned proofs again, without a local cache, and all 62 came back complete. The initial manifest and editions main-03 to main-58 point to block 977,933, dated 12:33 Berlin time ([Blockstream](https://blockstream.info/block/000000000000000000006850acb1cc16940949ec3a178b33d4bace7ad91e909a), [mempool.space](https://mempool.space/block/000000000000000000006850acb1cc16940949ec3a178b33d4bace7ad91e909a)). Editions main-59 to main-63 point to block 977,936, dated 13:10 ([Blockstream](https://blockstream.info/block/00000000000000000000360a2dd0b6d2a6e2c650e4c5d577c16e41b6deed8457), [mempool.space](https://mempool.space/block/00000000000000000000360a2dd0b6d2a6e2c650e4c5d577c16e41b6deed8457)). For both blocks, the Merkle root the proofs require matches the one both explorers report.
+
+These checks have limits. The desk compared block data through two public explorers, not through its own Bitcoin node. A block's time is set by the miner and is approximate. A complete proof shows only that a release file existed by that block, not when the edition was checked or published. Readers do not have to wait for the record to publish upgraded proofs: the README shows how to upgrade a copy and check it.
+
+## Licence
+
+Uncanny News licenses its own editorial text and original data in the repository under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): credit Uncanny News, link the licence and say what was changed. The licence does not extend to third-party material. Quotations from sources and referenced media keep their original rights. The [rights file](https://github.com/andxblink/uncanny-news-record/blob/1b615d47699131e7aecb4c3f08b2e8dae190bba2/rights.json) gives terms for each tracked path. Its 18 illustration entries cover the finished illustration, while the design rights in the Switzer typeface remain with Indian Type Foundry. Timestamp attestations come from the named calendar servers. For photos and other media in stories, the credit on each published story applies.
 
 ## Sources
 
 - [GitHub: uncanny-news-record at commit 1b615d4](https://github.com/andxblink/uncanny-news-record/tree/1b615d47699131e7aecb4c3f08b2e8dae190bba2), 28 November 2026
 - [uncanny-news-record: README at commit 1b615d4](https://github.com/andxblink/uncanny-news-record/blob/1b615d47699131e7aecb4c3f08b2e8dae190bba2/README.md), 28 November 2026
 - [uncanny-news-record: timestamp index at commit 1b615d4](https://github.com/andxblink/uncanny-news-record/blob/1b615d47699131e7aecb4c3f08b2e8dae190bba2/timestamps/index.json), 28 November 2026
+- [uncanny-news-record: timestamp index at commit 14ac70a](https://github.com/andxblink/uncanny-news-record/blob/14ac70afaaf72385285b6cf4864df7d9c0d7a8c0/timestamps/index.json), 28 November 2026
 - [uncanny-news-record: rights file at commit 1b615d4](https://github.com/andxblink/uncanny-news-record/blob/1b615d47699131e7aecb4c3f08b2e8dae190bba2/rights.json), 28 November 2026
-- [OpenTimestamps](https://opentimestamps.org/)
+- [OpenTimestamps](https://opentimestamps.org/), accessed 28 November 2026
 - [Blockstream: Bitcoin block 977,933](https://blockstream.info/block/000000000000000000006850acb1cc16940949ec3a178b33d4bace7ad91e909a), 28 November 2026
 - [mempool.space: Bitcoin block 977,933](https://mempool.space/block/000000000000000000006850acb1cc16940949ec3a178b33d4bace7ad91e909a), 28 November 2026
-- [Creative Commons: Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/)
+- [Blockstream: Bitcoin block 977,936](https://blockstream.info/block/00000000000000000000360a2dd0b6d2a6e2c650e4c5d577c16e41b6deed8457), 28 November 2026
+- [mempool.space: Bitcoin block 977,936](https://mempool.space/block/00000000000000000000360a2dd0b6d2a6e2c650e4c5d577c16e41b6deed8457), 28 November 2026
+- [Creative Commons: Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/), accessed 28 November 2026
 
 *This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

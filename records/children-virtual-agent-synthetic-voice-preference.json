@@ -245,7 +245,8 @@
   "checkerEffort": "high",
   "events": [
     "events/children-virtual-agent-synthetic-voice-preference/0001-draft.json",
-    "events/children-virtual-agent-synthetic-voice-preference/0002-review.json"
+    "events/children-virtual-agent-synthetic-voice-preference/0002-review.json",
+    "events/children-virtual-agent-synthetic-voice-preference/0003-rewrite.json"
   ],
   "findings": {
     "50bbc77c04c071fefb4d": {
@@ -253,6 +254,8 @@
       "evidence": "Trustworthiness appears in the abstract. Section 2.1 lists clarity and strangeness as the two quality items, and the analyses report no trust rating. Treat trust as an interpretation.",
       "flaggedAt": "2026-11-28T11:12:42.483000Z",
       "id": "50bbc77c04c071fefb4d",
+      "rewrite": "events/children-virtual-agent-synthetic-voice-preference/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T11:46:12.577000Z",
       "source": "https://api-journal.accscience.com/uploads/file/20260331/2fb8e418afe84f03e9562b6e39385bba.pdf",
       "verdict": "partly"
     }
@@ -260,7 +263,6 @@
   "originalDate": "2026-03-27",
   "publishedDate": "2026-11-28",
   "sources": [
-    "https://doi.org/10.36922/dp025370040",
     "https://api-journal.accscience.com/uploads/file/20260331/2fb8e418afe84f03e9562b6e39385bba.pdf"
   ],
   "writer": "Claude Opus 5.5",

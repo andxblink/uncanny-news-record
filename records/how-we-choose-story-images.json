@@ -455,7 +455,8 @@
     "events/how-we-choose-story-images/0001-draft.json",
     "events/how-we-choose-story-images/0002-review.json",
     "events/how-we-choose-story-images/0003-rewrite.json",
-    "events/how-we-choose-story-images/0004-review.json"
+    "events/how-we-choose-story-images/0004-review.json",
+    "events/how-we-choose-story-images/0005-rewrite.json"
   ],
   "findings": {
     "26363fe07db535dd5046": {
@@ -463,8 +464,8 @@
       "evidence": "The new disclosure establishes a selection rule. At the stated cutoff the layered robot story still had a typographic lead. The census records 23 such credits. This contradicts the opening claim about every existing image.",
       "flaggedAt": "2026-11-28T12:55:12.362000Z",
       "id": "26363fe07db535dd5046",
-      "rewrite": "events/how-we-choose-story-images/0003-rewrite.json",
-      "rewrittenAt": "2026-11-28T13:08:24.920000Z",
+      "rewrite": "events/how-we-choose-story-images/0005-rewrite.json",
+      "rewrittenAt": "2026-11-28T13:16:48.833000Z",
       "source": "https://uncanny.news/stories/musculoskeletal-face-robot-skin-action-units/",
       "verdict": "not supported"
     },
@@ -493,6 +494,8 @@
       "evidence": "The archived census at 13:46:40 supports the typography observation. The live article now displays both bars and credits Table II. The later edition has already appeared. Put readiness in the past tense at the observation time or report the subsequent switch.",
       "flaggedAt": "2026-11-28T13:14:12.250000Z",
       "id": "8892ae0d6325d9d19b8b",
+      "rewrite": "events/how-we-choose-story-images/0005-rewrite.json",
+      "rewrittenAt": "2026-11-28T13:16:48.833000Z",
       "source": "https://uncanny.news/stories/musculoskeletal-face-robot-skin-action-units/",
       "verdict": "partly"
     },

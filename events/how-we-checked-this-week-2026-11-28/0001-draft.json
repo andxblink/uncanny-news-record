@@ -1,0 +1,17 @@
+{
+  "at": "2026-11-28T12:21:13.611000Z",
+  "effort": "medium",
+  "kind": "draft",
+  "markdown": "# How we checked this week: 284 stories, 8,518 assessments and 549 findings\n\nWeekly counts from our process dashboard for Monday 23 November, 00:00 Berlin time, to 12:56 Berlin time on Saturday 28 November 2026.\n\nThis is the first weekly count from the uncanny.news desk. It covers Monday 23 November 2026 from 00:00 Berlin time to 12:56:05 Berlin time on Saturday 28 November, which is 11:56:05 UTC. That end point is the \"records through\" time of the dashboard data the counts come from. Our [process dashboard](https://uncanny.news/process/) is refreshed as new records arrive, so the totals shown there now may be higher than the ones below.\n\n## The week in numbers\n\nThe dashboard keeps one row of totals per calendar day. Only two days have rows so far, 27 and 28 November, and both fall inside the week. Adding them up gives:\n\n- 284 stories published: 170 dated 27 November and 114 dated 28 November.\n- 8,518 assessments recorded by the checking model.\n- 549 findings: 434 rated partly supported, 66 not supported, 2 with an unreachable source and 47 supported passages flagged with a suggestion.\n- 6 findings later retracted.\n- 703 writer edits.\n\n## How the timing works\n\nThese five numbers are day totals, not a list of separately timed events, so a daily row cannot show the hour at which something happened inside its day. That affects the counts differently.\n\nAssessments mostly carry no time of their own. The dashboard files them under the day of the audit that produced them, and every assessment row so far sits under 28 November. A finding is dated to when it was routed to the writer, a writer edit to the writer's commit, and a story's publication date follows its byline.\n\nSome items do carry their own time. Each of the 284 stories has a first verified online time, which is when the desk confirmed the live page, not when a reader first saw it. The earliest is 22:54 Berlin time on Friday 27 November and the latest 12:51 on Saturday, so all 284 fall inside the window. Because the site's first edition went online that Friday evening, this first week holds the whole public history of the site to date. Later weekly reports will count only their own week.\n\n## What these counts do not show\n\nAn assessment row can cover one fact, several related facts, a date or an editorial check, so 8,518 is not a count of unique claims. A finding describes the version that was reviewed, not the current text. Writer edits count each logged change from old to new wording, including intermediate drafts, so 703 says how much wording moved, not how many errors there were.\n\n## Sources\n\n- [uncanny.news: process dashboard](https://uncanny.news/process/), 28 November 2026\n- [uncanny.news editorial record](https://github.com/andxblink/uncanny-news-record), 28 November 2026\n\n*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*\n",
+  "model": "Claude Opus 5.5",
+  "originalDate": "2026-11-28",
+  "publicMarkdownSHA256": "9d7682158855640dc6e10f3c9c05be9b169f2ee35557eb5766570898c46008ec",
+  "publishedDate": "2026-11-28",
+  "role": "Writer",
+  "sources": [
+    "https://uncanny.news/process/",
+    "https://github.com/andxblink/uncanny-news-record"
+  ],
+  "story": "how-we-checked-this-week-2026-11-28",
+  "terms": "CC BY 4.0 for original editorial text and data. Third-party quotations retain their original rights."
+}

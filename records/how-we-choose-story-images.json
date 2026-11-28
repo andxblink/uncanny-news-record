@@ -229,7 +229,8 @@
   "checkerEffort": "high",
   "events": [
     "events/how-we-choose-story-images/0001-draft.json",
-    "events/how-we-choose-story-images/0002-review.json"
+    "events/how-we-choose-story-images/0002-review.json",
+    "events/how-we-choose-story-images/0003-rewrite.json"
   ],
   "findings": {
     "26363fe07db535dd5046": {
@@ -237,6 +238,8 @@
       "evidence": "The new disclosure establishes a selection rule. At the stated cutoff the layered robot story still had a typographic lead. The census records 23 such credits. This contradicts the opening claim about every existing image.",
       "flaggedAt": "2026-11-28T12:55:12.362000Z",
       "id": "26363fe07db535dd5046",
+      "rewrite": "events/how-we-choose-story-images/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T13:08:24.920000Z",
       "source": "https://uncanny.news/stories/musculoskeletal-face-robot-skin-action-units/",
       "verdict": "not supported"
     },
@@ -245,6 +248,8 @@
       "evidence": "Four archived delivered PNGs have matching chart reservations. Besides the three listed in the excerpt, VisualTalk-Bench has a delivery record, the same hash in the superseded archive and a chart reservation in the pending decisions. The article and attachment omit it.",
       "flaggedAt": "2026-11-28T12:55:12.362000Z",
       "id": "2c16c031d9cb0110533a",
+      "rewrite": "events/how-we-choose-story-images/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T13:08:24.920000Z",
       "source": "https://uncanny.news/process/snapshots/how-we-make-our-images-evidence.json",
       "verdict": "not supported"
     },
@@ -253,6 +258,8 @@
       "evidence": "The budget record sets EUR 10. The ten pilot rows sum to USD 0.060 in dimension-based estimates. EUR 2.1959 is the rounded sum for the original batch plus that estimate. Including the ten additional metered requests gives approximately EUR 2.2506 on the same basis. The story needs the scope and estimate qualification.",
       "flaggedAt": "2026-11-28T12:55:12.362000Z",
       "id": "85660132412e9df1d7eb",
+      "rewrite": "events/how-we-choose-story-images/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T13:08:24.920000Z",
       "source": "https://uncanny.news/process/snapshots/how-we-make-our-images-evidence.json",
       "verdict": "partly"
     },
@@ -261,6 +268,8 @@
       "evidence": "The original batch reproduces every stated count. The pre-cutoff generation ledger also includes ten metered bespoke requests. Counting all metered rows gives 401 across 217 slugs, with 62 receiving one, 126 two and 29 three. The published scope includes pending work but does not identify the batch boundary.",
       "flaggedAt": "2026-11-28T12:55:12.362000Z",
       "id": "9481591e2626aef922ce",
+      "rewrite": "events/how-we-choose-story-images/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T13:08:24.920000Z",
       "source": "https://uncanny.news/process/snapshots/how-we-make-our-images-evidence.json",
       "verdict": "partly"
     },
@@ -269,6 +278,8 @@
       "evidence": "The original batch gives exactly 782 units and USD 2.346. Including the additional ten metered requests recorded for this work gives 802 units and USD 2.406. The price and the original batch subtotal are supported.",
       "flaggedAt": "2026-11-28T12:55:12.362000Z",
       "id": "f3d4c1cefd12abaa6f92",
+      "rewrite": "events/how-we-choose-story-images/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T13:08:24.920000Z",
       "source": "https://uncanny.news/process/snapshots/how-we-make-our-images-evidence.json",
       "verdict": "partly"
     }
@@ -283,11 +294,11 @@
     "https://uncanny.news/stories/android-motion-mismatch-fmri-prediction/",
     "https://commons.wikimedia.org/wiki/File:Repliee_Q2.jpg",
     "https://uncanny.news/stories/agatha-christie-bbc-maestro-actor-speech-conversion/",
+    "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=%22Agatha+Christie%22+%22BBC+Maestro%22&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Cextmetadata&iiextmetadatafilter=LicenseShortName%7CLicenseUrl%7CArtist%7CAttribution%7CImageDescription&format=json",
     "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
     "https://data-api.ecb.europa.eu/service/data/EXR/D.USD.EUR.SP00.A?lastNObservations=3&format=csvdata",
-    "https://uncanny.news/process/",
-    "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=%22Agatha+Christie%22+%22BBC+Maestro%22&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Cextmetadata&iiextmetadatafilter=LicenseShortName%7CLicenseUrl%7CArtist%7CAttribution%7CImageDescription&format=json",
-    "https://uncanny.news/sitemap-0.xml"
+    "https://uncanny.news/sitemap-0.xml",
+    "https://uncanny.news/process/"
   ],
   "writer": "Claude Opus 5.5",
   "writerEffort": "medium"

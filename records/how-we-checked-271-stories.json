@@ -261,7 +261,8 @@
   "checkerEffort": "high",
   "events": [
     "events/how-we-checked-271-stories/0001-draft.json",
-    "events/how-we-checked-271-stories/0002-review.json"
+    "events/how-we-checked-271-stories/0002-review.json",
+    "events/how-we-checked-271-stories/0003-rewrite.json"
   ],
   "findings": {
     "24ffbf8137c379a9b015": {
@@ -269,6 +270,8 @@
       "evidence": "Among timed applied findings, the first verified wording change is assigned to main-24 for 8, main-27 for 83 and main-34 for 259. Describe main-34 as the edition that completed the audit. Earlier editions already carried corrections.",
       "flaggedAt": "2026-11-28T12:26:04.438000Z",
       "id": "24ffbf8137c379a9b015",
+      "rewrite": "events/how-we-checked-271-stories/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T12:50:26.513000Z",
       "source": "https://github.com/andxblink/uncanny-news-record/tree/1b615d47699131e7aecb4c3f08b2e8dae190bba2/records",
       "verdict": "partly"
     },
@@ -277,6 +280,8 @@
       "evidence": "Finding 8504badad6bce7 contains both passages. Both begin with capitalized Each. Both quoted excerpts in the report begin with lowercase each. Restore the initial capital in both quotations for an exact match.",
       "flaggedAt": "2026-11-28T12:26:04.438000Z",
       "id": "aef5b9049f28f6b97dde",
+      "rewrite": "events/how-we-checked-271-stories/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T12:50:26.513000Z",
       "source": "https://github.com/andxblink/uncanny-news-record/blob/1b615d47699131e7aecb4c3f08b2e8dae190bba2/records/avatar-expression-coverage-identification-uncanniness.json",
       "verdict": "partly"
     },
@@ -285,6 +290,8 @@
       "evidence": "Finding 3c57c8a246556b runs from 02:31:46 to 02:40:43 UTC. The minimum across all pairs is 537 seconds, exactly 8.95 minutes. Report 8 minutes 57 seconds to avoid a binary floating-point rounding artifact.",
       "flaggedAt": "2026-11-28T12:26:04.438000Z",
       "id": "c7eba15744d7b44037b3",
+      "rewrite": "events/how-we-checked-271-stories/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T12:50:26.513000Z",
       "source": "https://github.com/andxblink/uncanny-news-record/blob/1b615d47699131e7aecb4c3f08b2e8dae190bba2/records/denmark-l49-digital-imitation-bill.json",
       "verdict": "not supported"
     }
@@ -301,6 +308,9 @@
     "https://formative.jmir.org/2026/1/e90037",
     "https://uncanny.news/stories/avatar-expression-coverage-identification-uncanniness/",
     "https://cg.cs.tu-dortmund.de/publications/2025-facial-expressions.pdf",
+    "https://github.com/andxblink/uncanny-news-record/blob/1b615d47699131e7aecb4c3f08b2e8dae190bba2/records/denmark-l49-digital-imitation-bill.json",
+    "https://github.com/andxblink/uncanny-news-record/blob/1b615d47699131e7aecb4c3f08b2e8dae190bba2/releases/main-24.json",
+    "https://github.com/andxblink/uncanny-news-record/blob/1b615d47699131e7aecb4c3f08b2e8dae190bba2/releases/main-27.json",
     "https://uncanny.news/process/",
     "https://github.com/andxblink/uncanny-news-record/blob/1b615d47699131e7aecb4c3f08b2e8dae190bba2/records/ai-avatar-vs-human-explainer-video-pilot.json",
     "https://github.com/andxblink/uncanny-news-record/blob/1b615d47699131e7aecb4c3f08b2e8dae190bba2/records/avatar-expression-coverage-identification-uncanniness.json"

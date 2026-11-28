@@ -92,6 +92,8 @@ c2f5ad6021b5b445bd8d29e7176b6d7d1fc1fc2f83b464316f34998f0b6223fc  events/how-we-
 895e326508810cbda0f56b0dab471e9d227ccf00f450806a83359c028ccf2c7e  events/how-we-checked-271-stories/0001-draft.sha256
 7d82802b9519e6e42598c33bed386c227cee7683699b06d399a1e4e6d8b19787  events/how-we-checked-271-stories/0002-review.json
 76f9cc8ead2cc4133557d50b89184cede6fbe3fd550c19ed6241320ece91f6f4  events/how-we-checked-271-stories/0002-review.sha256
+f12d477088ee9538bfe85af14d1e9cceda97402e9327313e43eb84256c93519e  events/how-we-checked-271-stories/0003-rewrite.json
+b74ae7a648c05adefcb12a5c1117ba1845bb162c67734d3d4c04e350022bbec2  events/how-we-checked-271-stories/0003-rewrite.sha256
 6e4d3174de513931c34380d98086218533dceb3234d435e8b907d5b9f6e818bf  events/how-we-checked-this-week-2026-11-28/0001-draft.json
 636e11331c6125e0aff24b42676c942c9d5e9a6e690697cff4516eee6b1f2935  events/how-we-checked-this-week-2026-11-28/0001-draft.sha256
 562dcd08ba5a1cdf5a2d3d088a1963abeeac7eb39356bb04f09b452a29225364  events/how-we-checked-this-week-2026-11-28/0002-review.json
@@ -292,7 +294,7 @@ cf2f76eeff7e82d843ae942d9e3577806e6b3ce743494525c34c45c21a9b2ebe  records/here-h
 f355c4ca690051d2572015d323e881a6de4b24f7976535f8c4b6e4a661c9bac7  records/hiroshima-ai-tanada-presenter-aerial-display.json
 18210ca119666bb655793f890f826d3a540a2e6233ca60258e27cf03c3d21d1e  records/hm-ai-digital-twins-30-models.json
 078f582754091019fb77af921c63947962b84c1a1b4ff7fd3b88c34f03d4a373  records/horizon-forbidden-west-aloy-skeletal-joints.json
-5de52cbbcdc3160be958e2d579ccc68ee1ea5eb73a904bab8b50eb892869b3c2  records/how-we-checked-271-stories.json
+20fe0aca19645878878f0d1cb250d51292659785c72a66f7b8f9c7eedacb52fc  records/how-we-checked-271-stories.json
 8c1709d1fb08dc9b5fc20e877013a92b0afcc733fd546596c53d221377e69db2  records/how-we-checked-this-week-2026-11-28.json
 6fc7ef806b46bc3a5a2584601443b5bdce8b3f9a7e3100bda0bcc3e441046049  records/human-virtual-influencer-health-supplement-eye-tracking.json
 b92b458b4f643de8cf9927e327928c7863356b627f0c7b79c1c3ba95e27cfba2  records/human-virtual-influencer-images-appearance-dissatisfaction.json
@@ -569,7 +571,7 @@ a448c3760bb873efbb53edb691dd667763c4ae7d8886047633d131314118f5b7  releases/main-
 024b7430f6f077c3f2cfc7d6799cfd84ba21c2a9ddb4cb93087a43f3a809ad95  releases/main-67.json
 3f5ca0d625013e0d1575d3b11d59e5b43afb8d852884142f0ab6b05cbddcff9c  releases/main-68.json
 6f3530332d5a2f436245fbceaf25c09b9ca8c0527254fa5823872b46f4f744df  releases/main-69.json
-3bea241ebfacc6794c5f61944565d26cacddaecd2d55d3c44fe707c380e1e2cc  rights.json
+e0f574a79e53930a4994cc264a141ed8c88386b0790642201c9197a733fbcb66  rights.json
 b11bd0987ec5924d73866600c8b57d8a409f51e390e7e651b8175c2307c8ce2a  stories/abba-voyage-ilm-lasers-reflect-digital-costumes.md
 a78a71e9164ee1187c55c9f89937c1f231539e30d1f906df73a6ac137094c002  stories/adobe-project-morpheus-ai-frame-level-face-editing.md
 e983d5c95a999364279148568a406eccc4519bc32eab45b9ca63e76e79d49f34  stories/aerie-real-no-ai-pledge-pamela-anderson.md
@@ -680,7 +682,7 @@ a86e41b87c6b94046c66cf1caef76db63b95a18834a41635dd60d38e43b458b5  stories/hellbl
 eeef684ef16b9a718f8c690a06df72fddd92b52bad2cb9d266feeb16de7ca5aa  stories/hiroshima-ai-tanada-presenter-aerial-display.md
 83f01e7198c34b36232801d2c062d42d72ac56bedce5f2d90bc29c7ef43e0e2f  stories/hm-ai-digital-twins-30-models.md
 f88221d50fc9ac73bb53e9848dcec572f4083e0e57e2745993c8233b0b188950  stories/horizon-forbidden-west-aloy-skeletal-joints.md
-2423d7ecd90a57f11587fbffb06a75900411bd657b9169e8087031e95b4f85bd  stories/how-we-checked-271-stories.md
+7595effc230c14c456d1524abb6672ceb8f650de838f6cf9d2017afc481d0c40  stories/how-we-checked-271-stories.md
 9d7682158855640dc6e10f3c9c05be9b169f2ee35557eb5766570898c46008ec  stories/how-we-checked-this-week-2026-11-28.md
 7c8cd098f621b091cf3893109975dd106c3ab26dc9948592739d9138344c8437  stories/human-virtual-influencer-health-supplement-eye-tracking.md
 121f45072cb0a4fec68f9de45ce225754961c3f1836f05f07a7f65c6862eebd9  stories/human-virtual-influencer-images-appearance-dissatisfaction.md

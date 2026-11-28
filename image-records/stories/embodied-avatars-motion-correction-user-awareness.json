@@ -1,0 +1,66 @@
+{
+  "events": [
+    {
+      "action": "added",
+      "alt": "Source: PubMed",
+      "assetId": "980b1a23c9d082b1a7e4e510f1be9a7e5f08a817ec3753af8a563517e3530b6c",
+      "at": "2026-11-28T10:08:31.536318+00:00",
+      "attempts": [],
+      "author": "uncanny.news",
+      "credit": "Typography by uncanny.news",
+      "creditUrl": "https://pubmed.ncbi.nlm.nih.gov/36662690/",
+      "date": "2026-11-28",
+      "finalSize": [
+        1800,
+        1350
+      ],
+      "focalPoint": {
+        "x": 50,
+        "y": 50
+      },
+      "grid": null,
+      "kind": "typography",
+      "license": null,
+      "licenseUrl": null,
+      "manifestSha256": "ea86461bd4528d17c7aaddf2f7ddb0b1996fc1a675fb79364908136432d2f3c3",
+      "pageSha256": "3fbad71f96579da04d1c405a019ccb258f14a9bfec97e4a414d5338be48796b6",
+      "palette": null,
+      "release": "main-41",
+      "servedSha256": "60867349e3713a0cd80fd194b565b2ecb9480fc554f0be346e6a0a342ceb5086",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/36662690/"
+    },
+    {
+      "action": "replaced",
+      "assetId": "4db5cdaafbaa7fa9f458598028224f7ec1000867364fa6f9474072b4aabb3ffd",
+      "at": "2026-11-28T12:52:54.658804+00:00",
+      "attempts": [],
+      "author": "uncanny.news",
+      "chart": {
+        "sourceDate": "2023-01-20",
+        "type": "bars"
+      },
+      "credit": "Chart by uncanny.news using data from PLOS ONE",
+      "creditUrl": "https://doi.org/10.1371/journal.pone.0266212",
+      "date": "2026-11-28",
+      "finalSize": [
+        1440,
+        1080
+      ],
+      "focalPoint": {
+        "x": 50,
+        "y": 50
+      },
+      "grid": null,
+      "kind": "chart",
+      "license": null,
+      "licenseUrl": null,
+      "manifestSha256": "fa521c65cb85a4e0e9bc12201bc0aa5c0432ea0e1655c4e728a4ec6fb66a66af",
+      "pageSha256": "95230d2f1f463760c221c62cf79b74c53abe2aa47a5d6adaeb381a30e6bbabad",
+      "palette": null,
+      "release": "main-69",
+      "servedSha256": "6a01a78fc996f77fb618b560f6cc28a5a505d162ce7896ba5c6aa41a98a9cee9",
+      "sourceUrl": "https://doi.org/10.1371/journal.pone.0266212"
+    }
+  ],
+  "slug": "embodied-avatars-motion-correction-user-awareness"
+}

@@ -1,0 +1,66 @@
+{
+  "events": [
+    {
+      "action": "added",
+      "alt": "Source: YouGov",
+      "assetId": "b56ae2768ea46d33fa4186650b689d3b8c5d91a5c5775bb1fce72f4879475b61",
+      "at": "2026-11-28T10:08:31.536318+00:00",
+      "attempts": [],
+      "author": "uncanny.news",
+      "credit": "Typography by uncanny.news",
+      "creditUrl": "https://yougov.com/en-us/daily-results/20230420-39657-3",
+      "date": "2026-11-28",
+      "finalSize": [
+        1800,
+        1350
+      ],
+      "focalPoint": {
+        "x": 50,
+        "y": 50
+      },
+      "grid": null,
+      "kind": "typography",
+      "license": null,
+      "licenseUrl": null,
+      "manifestSha256": "ea86461bd4528d17c7aaddf2f7ddb0b1996fc1a675fb79364908136432d2f3c3",
+      "pageSha256": "089e964f39bd53f7266466f3c7880f2f05afcaba5178ef17a3c07bf977520456",
+      "palette": null,
+      "release": "main-41",
+      "servedSha256": "a2370094443fc5bb88f8dd660fe6746895e0c60dc0aa222c8a565d39abd1ac1b",
+      "sourceUrl": "https://yougov.com/en-us/daily-results/20230420-39657-3"
+    },
+    {
+      "action": "replaced",
+      "assetId": "ac2716b275ba374b3e44f784f077e0d3d92a04d4b5a3e9e7f93eee26600a1886",
+      "at": "2026-11-28T12:52:54.658804+00:00",
+      "attempts": [],
+      "author": "uncanny.news",
+      "chart": {
+        "sourceDate": "2023-04-20",
+        "type": "bars"
+      },
+      "credit": "Chart by uncanny.news using data from YouGov",
+      "creditUrl": "https://yougov.com/en-us/daily-results/20230420-39657-3",
+      "date": "2026-11-28",
+      "finalSize": [
+        1440,
+        1080
+      ],
+      "focalPoint": {
+        "x": 50,
+        "y": 50
+      },
+      "grid": null,
+      "kind": "chart",
+      "license": null,
+      "licenseUrl": null,
+      "manifestSha256": "fa521c65cb85a4e0e9bc12201bc0aa5c0432ea0e1655c4e728a4ec6fb66a66af",
+      "pageSha256": "4524c30cb16c0e1219998c5b975e50f98484a0fd08126f25dbf2a3a391edefcb",
+      "palette": null,
+      "release": "main-69",
+      "servedSha256": "4f18346dad72d4812f895484be709ac7992e8f8ee4c67537fc819423d28d1762",
+      "sourceUrl": "https://yougov.com/en-us/daily-results/20230420-39657-3"
+    }
+  ],
+  "slug": "yougov-voice-detection-confidence-2023"
+}

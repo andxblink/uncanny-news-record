@@ -1,0 +1,130 @@
+{
+  "events": [
+    {
+      "action": "added",
+      "assetId": "f148fed24c455025f7760288b0d8c53a8cef5b9c534693788bb15b67b450687d",
+      "at": "2026-11-27T23:22:53+00:00",
+      "attempts": [],
+      "author": "Rapuano and colleagues",
+      "credit": "Rapuano and colleagues, CC BY 4.0, figure 1",
+      "creditUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13161012/#Fig1",
+      "date": "2026-11-27",
+      "finalSize": [
+        762,
+        349
+      ],
+      "focalPoint": {
+        "x": 50,
+        "y": 44
+      },
+      "grid": null,
+      "kind": "study-figure",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "manifestSha256": "a0a58f70cb555568d642da65827f773fe08ab1f4149bf644505eadedf05dd6ca",
+      "pageSha256": "6beef0d0cc57d489b2b16f45d508b56e5b60cb89050f1f888ee6699c9ea7dd89",
+      "palette": null,
+      "release": "main-19",
+      "servedSha256": "e281005670f5d92bd6ed278c5a55db3feb3a92670c9acded5fd10401161ff5bf",
+      "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13161012/#Fig1"
+    },
+    {
+      "action": "replaced",
+      "assetId": "918402c4ef620995f35fc93b6e992c6123563f449ffc5b1dac3425d0feefa17b",
+      "at": "2026-11-28T10:08:31.536318+00:00",
+      "attempts": [],
+      "author": "Rapuano and colleagues",
+      "credit": "Rapuano and colleagues, CC BY 4.0, figure 1; framed by uncanny.news",
+      "creditUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13161012/#Fig1",
+      "date": "2026-11-28",
+      "finalSize": [
+        1600,
+        1200
+      ],
+      "focalPoint": {
+        "x": 50,
+        "y": 44
+      },
+      "grid": null,
+      "kind": "study-figure",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "manifestSha256": "ea86461bd4528d17c7aaddf2f7ddb0b1996fc1a675fb79364908136432d2f3c3",
+      "pageSha256": "0483c22617ec22a56b3103089ead991f5a7e9f9def13dd94d6ecfa8cf45e7069",
+      "palette": null,
+      "release": "main-41",
+      "servedSha256": "90ab092418dfb85c8221759664ba117f48246b6b2986d5ff5ab594844e9fd68e",
+      "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13161012/#Fig1"
+    },
+    {
+      "action": "replaced",
+      "alt": "Topic: Avatar expressions",
+      "assetId": "a1d21632bca8d1e0d1148b931d6274d9738a84b9fe9886a93a4c3724c353de1a",
+      "at": "2026-11-28T10:34:10.757106+00:00",
+      "attempts": [],
+      "author": "uncanny.news",
+      "credit": "Topic illustration by uncanny.news",
+      "creditUrl": "https://doi.org/10.1007/s00426-026-02291-9",
+      "date": "2026-11-28",
+      "finalSize": [
+        1800,
+        1350
+      ],
+      "focalPoint": {
+        "x": 50,
+        "y": 50
+      },
+      "grid": null,
+      "kind": "typography",
+      "license": null,
+      "licenseUrl": null,
+      "manifestSha256": "0bbeb8ef2f50ac03866c4494b34d3a4ba34216be52e89b152c51897c4e2550ae",
+      "pageSha256": "fe01fd54c2712055e0fb39a8990f6ac97ab43ef58dd2e334fe56185bb0f648b9",
+      "palette": null,
+      "release": "main-46",
+      "servedSha256": "7fe09abf7f10836c5de50183e338204f3c844466e77bac898c9f11b95466b9c1",
+      "sourceUrl": "https://doi.org/10.1007/s00426-026-02291-9"
+    },
+    {
+      "action": "replaced",
+      "alt": "Two avatar heads at different distances in blue pixels",
+      "assetId": "aaf5a51a19188de4b78b2e92e47f3b9c2f430b302de2b2dbf375fe5718105a9a",
+      "at": "2026-11-28T12:38:08.469707+00:00",
+      "attempts": [],
+      "author": "uncanny.news",
+      "credit": "AI-generated illustration by uncanny.news",
+      "creditUrl": "https://uncanny.news/legal/ai-disclosure/",
+      "date": "2026-11-28",
+      "finalSize": [
+        1344,
+        1008
+      ],
+      "focalPoint": {
+        "x": 47,
+        "y": 49
+      },
+      "grid": [
+        64,
+        48
+      ],
+      "kind": "pixel-portrait",
+      "license": null,
+      "licenseUrl": null,
+      "manifestSha256": "ba50ae69f84a13033acc9fa8e954474472ba0aba09f214ce2799a8fb1509b92e",
+      "pageSha256": "47e0f372c9e3f567b24ef9e5eddc943b319532d7b6225d944a865a2a256840d8",
+      "palette": [
+        "#4E74DE",
+        "#F5F8FF"
+      ],
+      "release": "main-68",
+      "rightsBasis": "Desk-generated illustration. This record contains metadata only.",
+      "servedSha256": "aaf5a51a19188de4b78b2e92e47f3b9c2f430b302de2b2dbf375fe5718105a9a",
+      "sourceDimensions": [
+        1408,
+        1056
+      ],
+      "sourceUrl": null
+    }
+  ],
+  "slug": "vr-eye-tracking-distance-emotion-virtual-humans"
+}

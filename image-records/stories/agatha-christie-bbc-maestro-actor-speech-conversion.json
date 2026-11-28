@@ -1,0 +1,119 @@
+{
+  "events": [
+    {
+      "action": "added",
+      "alt": "Topic: Speech conversion",
+      "assetId": "c0633b16fa3867ba430fbcdad6b05e49c7464b1fabb7f3b4889460e7b9c2167c",
+      "at": "2026-11-28T10:17:21.278511+00:00",
+      "attempts": [],
+      "author": "uncanny.news",
+      "credit": "Typography by uncanny.news",
+      "creditUrl": "https://www.bbcmaestro.com/blog/the-making-of-agatha-christies-new-writing-course",
+      "date": "2026-11-28",
+      "finalSize": [
+        1800,
+        1350
+      ],
+      "focalPoint": {
+        "x": 50,
+        "y": 50
+      },
+      "grid": null,
+      "kind": "typography",
+      "license": null,
+      "licenseUrl": "https://www.fontshare.com/fonts/switzer",
+      "manifestSha256": "218ca05cf2aeacb0643a9a52e0f46bca57795165b1b38a9a73b6f3c86ff8a3d4",
+      "pageSha256": "9fc36f2d6391dd9294fb6e454b3415a39d23bdd8cbf60febdd9c26f7c307a427",
+      "palette": [
+        "#EBF0F3",
+        "#ABBBC5",
+        "#182934"
+      ],
+      "release": "main-43",
+      "rightsBasis": "Desk typesetting in Switzer under the ITF Free Font License.",
+      "servedSha256": "ad74baa2161cd7753a66b8d8f305d563c7f6b081468bfa128082f10449af1597",
+      "sourceUrl": "https://www.bbcmaestro.com/blog/the-making-of-agatha-christies-new-writing-course"
+    },
+    {
+      "action": "replaced",
+      "alt": "A studio microphone, book and headphones in blue pixels",
+      "assetId": "4d476caa5eeb9e815c149b5b7d2442ee27b0369a21d3d1e130c1899d244bc606",
+      "at": "2026-11-28T12:38:08.469707+00:00",
+      "attempts": [
+        {
+          "completedAt": null,
+          "costBasis": "provider-metered units × rate",
+          "costUSD": "0.006",
+          "decisionRole": "selected-source",
+          "disposition": "selected",
+          "finalSize": [
+            1344,
+            1008
+          ],
+          "finishTimeBasis": null,
+          "generationSize": [
+            1408,
+            1056
+          ],
+          "grid": [
+            64,
+            48
+          ],
+          "id": "gen-e70f4a5dfcd563acb29ff6a6",
+          "model": "fal-ai/flux/schnell",
+          "palette": [
+            "#4E74DE",
+            "#F5F8FF"
+          ],
+          "prompt": "A tabletop microphone on its stand, placed close beside a thick open book. Both objects fill the frame like handsome studio product photography.. Close-up studio photograph, VERY LARGE coherent subject, fills 80% of the 4:3 frame. Eye-level, side light reveals texture and edges, dark shades and midtone surfaces against an even light grey backdrop. All faces invented. All subjects unbranded, with no writing, no sports insignia or existing characters.",
+          "promptRights": {
+            "attribution": "uncanny.news",
+            "license": "CC BY 4.0",
+            "promptSHA256": "19d0ddbb57a84e590599b7ab8cf61275b229eca00b7f6e828c833afee638542e"
+          },
+          "provider": "fal",
+          "rateUSDPerUnit": "0.003",
+          "requestTimeBasis": null,
+          "requestedAt": null,
+          "seed": 176615794,
+          "units": 2,
+          "version": null
+        }
+      ],
+      "author": "uncanny.news",
+      "credit": "AI-generated illustration by uncanny.news",
+      "creditUrl": "https://uncanny.news/legal/ai-disclosure/",
+      "date": "2026-11-28",
+      "finalSize": [
+        1344,
+        1008
+      ],
+      "focalPoint": {
+        "x": 45,
+        "y": 64
+      },
+      "grid": [
+        64,
+        48
+      ],
+      "kind": "pixel-portrait",
+      "license": null,
+      "licenseUrl": null,
+      "manifestSha256": "ba50ae69f84a13033acc9fa8e954474472ba0aba09f214ce2799a8fb1509b92e",
+      "pageSha256": "6d8ed152816a4890d060594008113cd73a7f39533429dd2544e7357c5ce7a945",
+      "palette": [
+        "#4E74DE",
+        "#F5F8FF"
+      ],
+      "release": "main-68",
+      "rightsBasis": "Desk-generated illustration. This record contains metadata only.",
+      "servedSha256": "4d476caa5eeb9e815c149b5b7d2442ee27b0369a21d3d1e130c1899d244bc606",
+      "sourceDimensions": [
+        1408,
+        1056
+      ],
+      "sourceUrl": null
+    }
+  ],
+  "slug": "agatha-christie-bbc-maestro-actor-speech-conversion"
+}

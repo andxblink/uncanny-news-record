@@ -1,0 +1,114 @@
+{
+  "events": [
+    {
+      "action": "added",
+      "alt": "Source: PubMed",
+      "assetId": "91a295c49265c16ed2cc45293327edf4cd7057dca90a19cdf413699f41a87f93",
+      "at": "2026-11-28T10:08:31.536318+00:00",
+      "attempts": [],
+      "author": "uncanny.news",
+      "credit": "Typography by uncanny.news",
+      "creditUrl": "https://pubmed.ncbi.nlm.nih.gov/36120116/",
+      "date": "2026-11-28",
+      "finalSize": [
+        1800,
+        1350
+      ],
+      "focalPoint": {
+        "x": 50,
+        "y": 50
+      },
+      "grid": null,
+      "kind": "typography",
+      "license": null,
+      "licenseUrl": null,
+      "manifestSha256": "ea86461bd4528d17c7aaddf2f7ddb0b1996fc1a675fb79364908136432d2f3c3",
+      "pageSha256": "038782e6ec5b50048c8e3dc5f4ffd88241aeafbceea0da1470cde8d1859b2aa2",
+      "palette": null,
+      "release": "main-41",
+      "servedSha256": "cb279526e8277a77c540f0483b90292c2784e4c6f43dcfd8677cecc1d782bd6c",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/36120116/"
+    },
+    {
+      "action": "replaced",
+      "alt": "A robot seated between chairs in blue pixels",
+      "assetId": "ed752ed4a06f5c1fc8656a72e0f154f30dfa9eaec09bc8dcaad1ce47b0280299",
+      "at": "2026-11-28T12:38:08.469707+00:00",
+      "attempts": [
+        {
+          "completedAt": null,
+          "costBasis": "provider-metered units × rate",
+          "costUSD": "0.006",
+          "decisionRole": "selected-source",
+          "disposition": "selected",
+          "finalSize": [
+            1344,
+            1008
+          ],
+          "finishTimeBasis": null,
+          "generationSize": [
+            1408,
+            1056
+          ],
+          "grid": [
+            64,
+            48
+          ],
+          "id": "gen-5683e92161181a4185fbc801",
+          "model": "fal-ai/flux/schnell",
+          "palette": [
+            "#4E74DE",
+            "#F5F8FF"
+          ],
+          "prompt": "A clean photographic editorial still life on a plain, uniformly WHITE seamless studio background. Landscape 4:3. One clear motif filling the central two thirds, generous white margins on all four sides. Dark navy, graphite, grey and white subject with highly legible broad silhouettes and simple tonal separation at tiny pixel size. Whole subject inside the frame. Use few broad shapes and minimal fine texture. Treat as a symbolic illustration, not a reconstruction. Completely invented people only if requested, no real person, no celebrity resemblance, no existing characters. No words, labels, letters, numbers, text, logos, trademarks, or branded product design anywhere. A seated generic humanoid robot between two plain empty chairs.",
+          "promptRights": {
+            "attribution": "uncanny.news",
+            "license": "CC BY 4.0",
+            "promptSHA256": "24ec3fed2a2bcad169b006997a06f5a87ed78fda67cbd608f31a281107421b3c"
+          },
+          "provider": "fal",
+          "rateUSDPerUnit": "0.003",
+          "requestTimeBasis": null,
+          "requestedAt": null,
+          "seed": 186434796,
+          "units": 2,
+          "version": null
+        }
+      ],
+      "author": "uncanny.news",
+      "credit": "AI-generated illustration by uncanny.news",
+      "creditUrl": "https://uncanny.news/legal/ai-disclosure/",
+      "date": "2026-11-28",
+      "finalSize": [
+        1344,
+        1008
+      ],
+      "focalPoint": {
+        "x": 50,
+        "y": 50
+      },
+      "grid": [
+        64,
+        48
+      ],
+      "kind": "pixel-portrait",
+      "license": null,
+      "licenseUrl": null,
+      "manifestSha256": "ba50ae69f84a13033acc9fa8e954474472ba0aba09f214ce2799a8fb1509b92e",
+      "pageSha256": "81919d002b830d89b463e52b2c3c24e208f1bc07193177d415eb9aedc9478167",
+      "palette": [
+        "#4E74DE",
+        "#F5F8FF"
+      ],
+      "release": "main-68",
+      "rightsBasis": "Desk-generated illustration. This record contains metadata only.",
+      "servedSha256": "ed752ed4a06f5c1fc8656a72e0f154f30dfa9eaec09bc8dcaad1ce47b0280299",
+      "sourceDimensions": [
+        1408,
+        1056
+      ],
+      "sourceUrl": null
+    }
+  ],
+  "slug": "us-japan-comfort-humanlike-robots"
+}

@@ -1,0 +1,119 @@
+{
+  "events": [
+    {
+      "action": "added",
+      "alt": "Topic: Virtual idols",
+      "assetId": "61db733388a5954806cb95dd060d4a290f863febdfb6e9aa1640f8e95c70bd2c",
+      "at": "2026-11-28T10:17:21.278511+00:00",
+      "attempts": [],
+      "author": "uncanny.news",
+      "credit": "Typography by uncanny.news",
+      "creditUrl": "https://prtimes.jp/main/html/rd/p/000002410.000051316.html",
+      "date": "2026-11-28",
+      "finalSize": [
+        1800,
+        1350
+      ],
+      "focalPoint": {
+        "x": 50,
+        "y": 50
+      },
+      "grid": null,
+      "kind": "typography",
+      "license": null,
+      "licenseUrl": "https://www.fontshare.com/fonts/switzer",
+      "manifestSha256": "218ca05cf2aeacb0643a9a52e0f46bca57795165b1b38a9a73b6f3c86ff8a3d4",
+      "pageSha256": "d72ca2d84a51cafb51fc65ebaa2a5c56be7a37a6c259d03a57fa401f61fe3c09",
+      "palette": [
+        "#EBF0F3",
+        "#ABBBC5",
+        "#182934"
+      ],
+      "release": "main-43",
+      "rightsBasis": "Desk typesetting in Switzer under the ITF Free Font License.",
+      "servedSha256": "6718c5e546f75b360fe5c426b129bedd3feadc656f9d308b8792d4c1dc4f6e70",
+      "sourceUrl": "https://prtimes.jp/main/html/rd/p/000002410.000051316.html"
+    },
+    {
+      "action": "replaced",
+      "alt": "A stage microphone in blue pixels",
+      "assetId": "580dc1e409a2932e4b95c566e2420bb4df00dd582277a44b94e5959006ad9f17",
+      "at": "2026-11-28T12:38:08.469707+00:00",
+      "attempts": [
+        {
+          "completedAt": null,
+          "costBasis": "provider-metered units × rate",
+          "costUSD": "0.006",
+          "decisionRole": "selected-source",
+          "disposition": "selected",
+          "finalSize": [
+            1344,
+            1008
+          ],
+          "finishTimeBasis": null,
+          "generationSize": [
+            1408,
+            1056
+          ],
+          "grid": [
+            64,
+            48
+          ],
+          "id": "gen-47772c8cb82ec615548104be",
+          "model": "fal-ai/flux/schnell",
+          "palette": [
+            "#4E74DE",
+            "#F5F8FF"
+          ],
+          "prompt": "A stage audition microphone on a stand beside a digital performer's generic costume. Close-up studio photograph, VERY LARGE coherent subject, fills 80% of the 4:3 frame. Eye-level, side light reveals texture and edges, dark shades and midtone surfaces against an even light grey backdrop. All faces invented. All subjects unbranded, with no writing, no sports insignia or existing characters.",
+          "promptRights": {
+            "attribution": "uncanny.news",
+            "license": "CC BY 4.0",
+            "promptSHA256": "5fb4c2169521fb496b8589de1c5a5b96c72443dfbb598938859bace02e249513"
+          },
+          "provider": "fal",
+          "rateUSDPerUnit": "0.003",
+          "requestTimeBasis": null,
+          "requestedAt": null,
+          "seed": 95241375,
+          "units": 2,
+          "version": null
+        }
+      ],
+      "author": "uncanny.news",
+      "credit": "AI-generated illustration by uncanny.news",
+      "creditUrl": "https://uncanny.news/legal/ai-disclosure/",
+      "date": "2026-11-28",
+      "finalSize": [
+        1344,
+        1008
+      ],
+      "focalPoint": {
+        "x": 48,
+        "y": 49
+      },
+      "grid": [
+        64,
+        48
+      ],
+      "kind": "pixel-portrait",
+      "license": null,
+      "licenseUrl": null,
+      "manifestSha256": "ba50ae69f84a13033acc9fa8e954474472ba0aba09f214ce2799a8fb1509b92e",
+      "pageSha256": "655131a0d8df4ee2575692b62065ee4b4199906f0cc0ed59de30de703a90a2c6",
+      "palette": [
+        "#4E74DE",
+        "#F5F8FF"
+      ],
+      "release": "main-68",
+      "rightsBasis": "Desk-generated illustration. This record contains metadata only.",
+      "servedSha256": "580dc1e409a2932e4b95c566e2420bb4df00dd582277a44b94e5959006ad9f17",
+      "sourceDimensions": [
+        1408,
+        1056
+      ],
+      "sourceUrl": null
+    }
+  ],
+  "slug": "mnet-bandai-namco-virtual-idol-auditions"
+}

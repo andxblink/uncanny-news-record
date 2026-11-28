@@ -1,0 +1,119 @@
+{
+  "events": [
+    {
+      "action": "added",
+      "assetId": "7acc601fa8aebabf124c6ad8ebfff32c162554d61d792588de1fd9f7bb82fc34",
+      "at": "2026-11-27T22:34:50+00:00",
+      "attempts": [],
+      "author": "Davide Mauro",
+      "credit": "Davide Mauro, CC BY-SA 4.0, via Wikimedia Commons",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:ASIMO_in_Miraikan_01.jpg",
+      "date": "2026-11-27",
+      "finalSize": [
+        1200,
+        1800
+      ],
+      "focalPoint": null,
+      "grid": null,
+      "kind": "photo",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "manifestSha256": "66b058ae8657892a05b5132971ca133b758aeefd142c4a4b834fe5ae4e406947",
+      "pageSha256": "d25da026cfd6db30d9017c8b243dc9713d76b5c319948cead4517303d53fb43a",
+      "palette": null,
+      "release": "main-11",
+      "servedSha256": "c520b59ba456d772e7d047bf55cc9cacc964b8a067e718658dc62ee86f4061d6",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:ASIMO_in_Miraikan_01.jpg"
+    },
+    {
+      "action": "removed",
+      "assetId": null,
+      "at": "2026-11-27T22:49:55+00:00",
+      "attempts": [],
+      "author": null,
+      "credit": null,
+      "creditUrl": null,
+      "date": "2026-11-27",
+      "finalSize": null,
+      "focalPoint": null,
+      "grid": null,
+      "kind": "none",
+      "license": null,
+      "manifestSha256": "765c02ea92261b81baf83c52cd03b29b4e7b0dc67bbbad162be0911459e7712e",
+      "pageSha256": "ca65b1235c60e19ffb17321f71df74c6d142c212ac1b8ddf8f8741b3ee391858",
+      "palette": null,
+      "release": "main-14",
+      "sourceUrl": null
+    },
+    {
+      "action": "added",
+      "alt": "Source: PubMed",
+      "assetId": "db10512ec5b111a8176a9b2451a68668539cb691226523aa019e477588bce957",
+      "at": "2026-11-28T10:08:31.536318+00:00",
+      "attempts": [],
+      "author": "uncanny.news",
+      "credit": "Typography by uncanny.news",
+      "creditUrl": "https://pubmed.ncbi.nlm.nih.gov/28043026/",
+      "date": "2026-11-28",
+      "finalSize": [
+        1800,
+        1350
+      ],
+      "focalPoint": {
+        "x": 50,
+        "y": 50
+      },
+      "grid": null,
+      "kind": "typography",
+      "license": null,
+      "licenseUrl": null,
+      "manifestSha256": "ea86461bd4528d17c7aaddf2f7ddb0b1996fc1a675fb79364908136432d2f3c3",
+      "pageSha256": "d960d33b2d581502b8bdbeddba0a8fa7b213ad295f7fe2e91465691b5325b538",
+      "palette": null,
+      "release": "main-41",
+      "servedSha256": "57330a80bce9a78445c6f9add7f9c2f704b99e7d8604bcc2de3185331b059851",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/28043026/"
+    },
+    {
+      "action": "replaced",
+      "alt": "A visor beside a mechanical bust in blue pixels",
+      "assetId": "98e5864cf17c2575e831160afbe99f34c2adc33f817ab8c32bf0c04488d3e5d6",
+      "at": "2026-11-28T12:38:08.469707+00:00",
+      "attempts": [],
+      "author": "uncanny.news",
+      "credit": "AI-generated illustration by uncanny.news",
+      "creditUrl": "https://uncanny.news/legal/ai-disclosure/",
+      "date": "2026-11-28",
+      "finalSize": [
+        1344,
+        1008
+      ],
+      "focalPoint": {
+        "x": 58,
+        "y": 51
+      },
+      "grid": [
+        64,
+        48
+      ],
+      "kind": "pixel-portrait",
+      "license": null,
+      "licenseUrl": null,
+      "manifestSha256": "ba50ae69f84a13033acc9fa8e954474472ba0aba09f214ce2799a8fb1509b92e",
+      "pageSha256": "fdb0ca0f15121d886ae6f4ec6b62c899fe1b138e1a5e122aa349336c48fee733",
+      "palette": [
+        "#4E74DE",
+        "#F5F8FF"
+      ],
+      "release": "main-68",
+      "rightsBasis": "Desk-generated illustration. This record contains metadata only.",
+      "servedSha256": "98e5864cf17c2575e831160afbe99f34c2adc33f817ab8c32bf0c04488d3e5d6",
+      "sourceDimensions": [
+        1408,
+        1056
+      ],
+      "sourceUrl": null
+    }
+  ],
+  "slug": "vr-characters-uncanny-valley-of-mind"
+}

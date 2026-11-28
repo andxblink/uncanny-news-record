@@ -1,0 +1,66 @@
+{
+  "events": [
+    {
+      "action": "added",
+      "alt": "Source: arXiv",
+      "assetId": "231a88c34109cb68facf3f4950174edc819b6535382692e937669509d72df369",
+      "at": "2026-11-28T10:08:31.536318+00:00",
+      "attempts": [],
+      "author": "uncanny.news",
+      "credit": "Typography by uncanny.news",
+      "creditUrl": "https://arxiv.org/abs/2611.32232v1",
+      "date": "2026-11-28",
+      "finalSize": [
+        1800,
+        1350
+      ],
+      "focalPoint": {
+        "x": 50,
+        "y": 50
+      },
+      "grid": null,
+      "kind": "typography",
+      "license": null,
+      "licenseUrl": null,
+      "manifestSha256": "ea86461bd4528d17c7aaddf2f7ddb0b1996fc1a675fb79364908136432d2f3c3",
+      "pageSha256": "b8460775884c169879138535ad16f14d01a65f1c8fc09badef3b5df936113f38",
+      "palette": null,
+      "release": "main-41",
+      "servedSha256": "69f79b5423fac88d66ffbb323f1aa0c7d75f175e1acb93875ac568c19f6626b0",
+      "sourceUrl": "https://arxiv.org/abs/2611.32232v1"
+    },
+    {
+      "action": "replaced",
+      "assetId": "d149baeafa2da3a107eac55ee9c5f6ae6c31ae0c0fb741d99ee5a110305fdd61",
+      "at": "2026-11-28T12:52:54.658804+00:00",
+      "attempts": [],
+      "author": "uncanny.news",
+      "chart": {
+        "sourceDate": "2026-11-24",
+        "type": "bars"
+      },
+      "credit": "Chart by uncanny.news using data from Cheng et al., MYSTIQUE preprint",
+      "creditUrl": "https://arxiv.org/html/2611.32232v1",
+      "date": "2026-11-28",
+      "finalSize": [
+        1440,
+        1080
+      ],
+      "focalPoint": {
+        "x": 50,
+        "y": 50
+      },
+      "grid": null,
+      "kind": "chart",
+      "license": null,
+      "licenseUrl": null,
+      "manifestSha256": "fa521c65cb85a4e0e9bc12201bc0aa5c0432ea0e1655c4e728a4ec6fb66a66af",
+      "pageSha256": "5050140e3c1ee68c0786094c9660076a2e5c6c42c581c0e57dbfb96685f5acd1",
+      "palette": null,
+      "release": "main-69",
+      "servedSha256": "e0dc2b7328cab7b024fb60eee4d5a58d83c3680e8cfaef2d5fa65c05c2d1686d",
+      "sourceUrl": "https://arxiv.org/html/2611.32232v1"
+    }
+  ],
+  "slug": "mystique-face-identity-transfer-viewer-judgments"
+}

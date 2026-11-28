@@ -1,0 +1,66 @@
+{
+  "events": [
+    {
+      "action": "added",
+      "alt": "Source: arXiv",
+      "assetId": "6221bcfc969a8e370e25f41d5d1390e1707c48e6af2e11b0790b6a76ece1349d",
+      "at": "2026-11-28T10:08:31.536318+00:00",
+      "attempts": [],
+      "author": "uncanny.news",
+      "credit": "Typography by uncanny.news",
+      "creditUrl": "https://arxiv.org/abs/2611.33727v1",
+      "date": "2026-11-28",
+      "finalSize": [
+        1800,
+        1350
+      ],
+      "focalPoint": {
+        "x": 50,
+        "y": 50
+      },
+      "grid": null,
+      "kind": "typography",
+      "license": null,
+      "licenseUrl": null,
+      "manifestSha256": "ea86461bd4528d17c7aaddf2f7ddb0b1996fc1a675fb79364908136432d2f3c3",
+      "pageSha256": "83df3340faf6c5af7934e9b874059f30f5185f155b4e5c74e625a5081142af40",
+      "palette": null,
+      "release": "main-41",
+      "servedSha256": "b38572efc16a388e8db8f40202184469436b7db60334ad91dc1a07c8b7a81378",
+      "sourceUrl": "https://arxiv.org/abs/2611.33727v1"
+    },
+    {
+      "action": "replaced",
+      "assetId": "1414e55ba96c6ed9d0c6c73704fa1e9d112a93112f3001f7168f4fe3be506f5c",
+      "at": "2026-11-28T12:52:54.658804+00:00",
+      "attempts": [],
+      "author": "uncanny.news",
+      "chart": {
+        "sourceDate": "2026-11-25",
+        "type": "part-to-whole"
+      },
+      "credit": "Chart by uncanny.news using data from Cho et al., arXiv",
+      "creditUrl": "https://arxiv.org/html/2611.33727v1",
+      "date": "2026-11-28",
+      "finalSize": [
+        1440,
+        1080
+      ],
+      "focalPoint": {
+        "x": 50,
+        "y": 50
+      },
+      "grid": null,
+      "kind": "chart",
+      "license": null,
+      "licenseUrl": null,
+      "manifestSha256": "fa521c65cb85a4e0e9bc12201bc0aa5c0432ea0e1655c4e728a4ec6fb66a66af",
+      "pageSha256": "79f7652dfbf03f9c1437e96a8e42cbe15463bca93aa6ac756e46b83e89250666",
+      "palette": null,
+      "release": "main-69",
+      "servedSha256": "628185d7f6c69917fdc781d2c68a112d99820b59799c20d1e945d91a38e93afb",
+      "sourceUrl": "https://arxiv.org/html/2611.33727v1"
+    }
+  ],
+  "slug": "korean-older-adults-voice-companion-two-weeks"
+}

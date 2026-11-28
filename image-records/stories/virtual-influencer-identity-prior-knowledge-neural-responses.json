@@ -1,0 +1,114 @@
+{
+  "events": [
+    {
+      "action": "added",
+      "alt": "Source: PubMed",
+      "assetId": "b9f657598b0f6bd0c2e6e40d0a59fe946e44dcea48b47384e2188359fba210ae",
+      "at": "2026-11-28T10:08:31.536318+00:00",
+      "attempts": [],
+      "author": "uncanny.news",
+      "credit": "Typography by uncanny.news",
+      "creditUrl": "https://pubmed.ncbi.nlm.nih.gov/43031544/",
+      "date": "2026-11-28",
+      "finalSize": [
+        1800,
+        1350
+      ],
+      "focalPoint": {
+        "x": 50,
+        "y": 50
+      },
+      "grid": null,
+      "kind": "typography",
+      "license": null,
+      "licenseUrl": null,
+      "manifestSha256": "ea86461bd4528d17c7aaddf2f7ddb0b1996fc1a675fb79364908136432d2f3c3",
+      "pageSha256": "3a390762545d3075a630873aa23f90bcdfb4aea5a444c5665c2ec50146d08bfa",
+      "palette": null,
+      "release": "main-41",
+      "servedSha256": "cf552194a02b7af27f578ae8cf9997cc5c67389b3df0040979a03ebdbc9b0551",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43031544/"
+    },
+    {
+      "action": "replaced",
+      "alt": "An identity card beside a portrait display in blue pixels",
+      "assetId": "9ee22b959a76b486ab8f9106d31cd8a00c38845abec320b81732195ddeaf0f8e",
+      "at": "2026-11-28T12:38:08.469707+00:00",
+      "attempts": [
+        {
+          "completedAt": null,
+          "costBasis": "provider-metered units × rate",
+          "costUSD": "0.006",
+          "decisionRole": "selected-source",
+          "disposition": "selected",
+          "finalSize": [
+            1344,
+            1008
+          ],
+          "finishTimeBasis": null,
+          "generationSize": [
+            1408,
+            1056
+          ],
+          "grid": [
+            64,
+            48
+          ],
+          "id": "gen-f9aa5ba6dc5695e87f09d49e",
+          "model": "fal-ai/flux/schnell",
+          "palette": [
+            "#4E74DE",
+            "#F5F8FF"
+          ],
+          "prompt": "A tablet with an invented fashion avatar and a blank identity card lying alongside. Close-up studio photograph, VERY LARGE coherent subject, fills 80% of the 4:3 frame. Eye-level, side light reveals texture and edges, dark shades and midtone surfaces against an even light grey backdrop. All faces invented. All subjects unbranded, with no writing, no sports insignia or existing characters.",
+          "promptRights": {
+            "attribution": "uncanny.news",
+            "license": "CC BY 4.0",
+            "promptSHA256": "59de376b3fe3b5b7285397ff53612765ef240905bc484ab074172e44e94134ec"
+          },
+          "provider": "fal",
+          "rateUSDPerUnit": "0.003",
+          "requestTimeBasis": null,
+          "requestedAt": null,
+          "seed": 194617405,
+          "units": 2,
+          "version": null
+        }
+      ],
+      "author": "uncanny.news",
+      "credit": "AI-generated illustration by uncanny.news",
+      "creditUrl": "https://uncanny.news/legal/ai-disclosure/",
+      "date": "2026-11-28",
+      "finalSize": [
+        1344,
+        1008
+      ],
+      "focalPoint": {
+        "x": 61,
+        "y": 45
+      },
+      "grid": [
+        64,
+        48
+      ],
+      "kind": "pixel-portrait",
+      "license": null,
+      "licenseUrl": null,
+      "manifestSha256": "ba50ae69f84a13033acc9fa8e954474472ba0aba09f214ce2799a8fb1509b92e",
+      "pageSha256": "a3abfe3223e5b8a6137e0718c4cecb33a73d52baf3904f79187c0d593b3f9dc8",
+      "palette": [
+        "#4E74DE",
+        "#F5F8FF"
+      ],
+      "release": "main-68",
+      "rightsBasis": "Desk-generated illustration. This record contains metadata only.",
+      "servedSha256": "9ee22b959a76b486ab8f9106d31cd8a00c38845abec320b81732195ddeaf0f8e",
+      "sourceDimensions": [
+        1408,
+        1056
+      ],
+      "sourceUrl": null
+    }
+  ],
+  "slug": "virtual-influencer-identity-prior-knowledge-neural-responses"
+}

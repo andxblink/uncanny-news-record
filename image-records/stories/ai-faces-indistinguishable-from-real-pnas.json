@@ -1,0 +1,88 @@
+{
+  "events": [
+    {
+      "action": "first observed",
+      "assetId": "368b00676c71bd7b5aecd010b65918ff16d9d6f96fe9b014b5f3662380a10795",
+      "at": "2026-11-27T21:54:44.783642+00:00",
+      "attempts": [],
+      "author": "John Manard",
+      "credit": "John Manard, CC BY-SA 4.0, via Wikimedia Commons",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Dr._Hany_Farid_at_37th_Annual_Global_Fraud_Conference,_July,_14,_2026_041.JPG",
+      "date": "2026-11-27",
+      "finalSize": [
+        1800,
+        1200
+      ],
+      "focalPoint": null,
+      "grid": null,
+      "kind": "photo",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "pageSha256": "8dbdc4270f3cf5033f8d5e2b9ef27224b49e1acabd8d3466e8c194dd698e3d17",
+      "palette": null,
+      "release": "main-03",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dr._Hany_Farid_at_37th_Annual_Global_Fraud_Conference,_July,_14,_2026_041.JPG"
+    },
+    {
+      "action": "updated",
+      "assetId": "368b00676c71bd7b5aecd010b65918ff16d9d6f96fe9b014b5f3662380a10795",
+      "at": "2026-11-27T22:49:55+00:00",
+      "attempts": [],
+      "author": "John Manard",
+      "credit": "John Manard, CC BY-SA 4.0, via Wikimedia Commons",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Dr._Hany_Farid_at_37th_Annual_Global_Fraud_Conference,_July,_14,_2026_041.JPG",
+      "date": "2026-11-27",
+      "finalSize": [
+        1800,
+        1200
+      ],
+      "focalPoint": {
+        "x": 49,
+        "y": 17
+      },
+      "grid": null,
+      "kind": "photo",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "manifestSha256": "765c02ea92261b81baf83c52cd03b29b4e7b0dc67bbbad162be0911459e7712e",
+      "pageSha256": "69ff6a69f8508c1afeeaeafb58a318422782c46c5e72e9081cda8d1243d54b76",
+      "palette": null,
+      "release": "main-14",
+      "servedSha256": "c0d801e7668172384bc452b09aeb020f3880aa7092fb943b5fbd38331c53abd7",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dr._Hany_Farid_at_37th_Annual_Global_Fraud_Conference,_July,_14,_2026_041.JPG"
+    },
+    {
+      "action": "replaced",
+      "assetId": "12f513bfd086cb32df16a0047a1767b74e7409b23ac5cb7de04b52987bea0368",
+      "at": "2026-11-28T12:52:54.658804+00:00",
+      "attempts": [],
+      "author": "uncanny.news",
+      "chart": {
+        "sourceDate": "2022-02-14",
+        "type": "bars"
+      },
+      "credit": "Chart by uncanny.news using data from PNAS",
+      "creditUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8872790/",
+      "date": "2026-11-28",
+      "finalSize": [
+        1440,
+        1080
+      ],
+      "focalPoint": {
+        "x": 50,
+        "y": 50
+      },
+      "grid": null,
+      "kind": "chart",
+      "license": null,
+      "licenseUrl": null,
+      "manifestSha256": "fa521c65cb85a4e0e9bc12201bc0aa5c0432ea0e1655c4e728a4ec6fb66a66af",
+      "pageSha256": "f81440ca9af8a18cfaa8c5c828ca6a310b0881367f45dcc6755641c753efbe20",
+      "palette": null,
+      "release": "main-69",
+      "servedSha256": "cb0c9749b2c01953938f299f2371a84ea96020d604de8087f2aa5b9529fda7d7",
+      "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8872790/"
+    }
+  ],
+  "slug": "ai-faces-indistinguishable-from-real-pnas"
+}

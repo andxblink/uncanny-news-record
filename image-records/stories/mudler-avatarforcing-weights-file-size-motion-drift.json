@@ -1,0 +1,66 @@
+{
+  "events": [
+    {
+      "action": "added",
+      "alt": "Source: Hugging Face",
+      "assetId": "891682bf151558db29023ecd9a5aa38c03365f5c986906e5cd5dca961d4bd391",
+      "at": "2026-11-28T10:08:31.536318+00:00",
+      "attempts": [],
+      "author": "uncanny.news",
+      "credit": "Typography by uncanny.news",
+      "creditUrl": "https://huggingface.co/mudler/avatarforcing-cpp-gguf",
+      "date": "2026-11-28",
+      "finalSize": [
+        1800,
+        1350
+      ],
+      "focalPoint": {
+        "x": 50,
+        "y": 50
+      },
+      "grid": null,
+      "kind": "typography",
+      "license": null,
+      "licenseUrl": null,
+      "manifestSha256": "ea86461bd4528d17c7aaddf2f7ddb0b1996fc1a675fb79364908136432d2f3c3",
+      "pageSha256": "83d96f406ce887b4ce4e40c771064664d90bc819aaa7f7a2c2e87998888f12bb",
+      "palette": null,
+      "release": "main-41",
+      "servedSha256": "9ca258e5be03b95160f44be7f9964a0da60e608693e730aca6f06fec8a830a9a",
+      "sourceUrl": "https://huggingface.co/mudler/avatarforcing-cpp-gguf"
+    },
+    {
+      "action": "replaced",
+      "assetId": "688bedfa3126cf1abb6b18ff07b122b1e7e52ab389447d5aad40c7e2be1a50f0",
+      "at": "2026-11-28T12:52:54.658804+00:00",
+      "attempts": [],
+      "author": "uncanny.news",
+      "chart": {
+        "sourceDate": "2026-11-26",
+        "type": "bars"
+      },
+      "credit": "Chart by uncanny.news using data from mudler, Hugging Face",
+      "creditUrl": "https://huggingface.co/mudler/avatarforcing-cpp-gguf",
+      "date": "2026-11-28",
+      "finalSize": [
+        1440,
+        1080
+      ],
+      "focalPoint": {
+        "x": 50,
+        "y": 50
+      },
+      "grid": null,
+      "kind": "chart",
+      "license": null,
+      "licenseUrl": null,
+      "manifestSha256": "fa521c65cb85a4e0e9bc12201bc0aa5c0432ea0e1655c4e728a4ec6fb66a66af",
+      "pageSha256": "cd7237c25634aedec9d73c7d457cff78eeed3dd2d2f9c156e2983fc6e506534b",
+      "palette": null,
+      "release": "main-69",
+      "servedSha256": "2f2d2089ab4509946d75686713fde45230e5f43f09a1c3e951752b80860f5737",
+      "sourceUrl": "https://huggingface.co/mudler/avatarforcing-cpp-gguf"
+    }
+  ],
+  "slug": "mudler-avatarforcing-weights-file-size-motion-drift"
+}

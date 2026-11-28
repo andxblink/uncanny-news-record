@@ -1,0 +1,119 @@
+{
+  "events": [
+    {
+      "action": "added",
+      "assetId": "7acc601fa8aebabf124c6ad8ebfff32c162554d61d792588de1fd9f7bb82fc34",
+      "at": "2026-11-27T22:34:50+00:00",
+      "attempts": [],
+      "author": "Davide Mauro",
+      "credit": "Davide Mauro, CC BY-SA 4.0, via Wikimedia Commons",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:ASIMO_in_Miraikan_01.jpg",
+      "date": "2026-11-27",
+      "finalSize": [
+        1200,
+        1800
+      ],
+      "focalPoint": null,
+      "grid": null,
+      "kind": "photo",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "manifestSha256": "66b058ae8657892a05b5132971ca133b758aeefd142c4a4b834fe5ae4e406947",
+      "pageSha256": "6d7ffbe55f1721c84aa98ce62715f2aeadaeec201029ba438426f5ed7dd3e05d",
+      "palette": null,
+      "release": "main-11",
+      "servedSha256": "c520b59ba456d772e7d047bf55cc9cacc964b8a067e718658dc62ee86f4061d6",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:ASIMO_in_Miraikan_01.jpg"
+    },
+    {
+      "action": "removed",
+      "assetId": null,
+      "at": "2026-11-27T22:49:55+00:00",
+      "attempts": [],
+      "author": null,
+      "credit": null,
+      "creditUrl": null,
+      "date": "2026-11-27",
+      "finalSize": null,
+      "focalPoint": null,
+      "grid": null,
+      "kind": "none",
+      "license": null,
+      "manifestSha256": "765c02ea92261b81baf83c52cd03b29b4e7b0dc67bbbad162be0911459e7712e",
+      "pageSha256": "2bf1cf8b4422daf6dfe1be697914940ac493a2a27c244d4ac6278a79594b3b07",
+      "palette": null,
+      "release": "main-14",
+      "sourceUrl": null
+    },
+    {
+      "action": "added",
+      "alt": "Source: PubMed",
+      "assetId": "49d0d788740b27e5de2fbe3d0c2be164c5bf4b64508a79ec1fbd175b7523959c",
+      "at": "2026-11-28T10:08:31.536318+00:00",
+      "attempts": [],
+      "author": "uncanny.news",
+      "credit": "Typography by uncanny.news",
+      "creditUrl": "https://pubmed.ncbi.nlm.nih.gov/26435049/",
+      "date": "2026-11-28",
+      "finalSize": [
+        1800,
+        1350
+      ],
+      "focalPoint": {
+        "x": 50,
+        "y": 50
+      },
+      "grid": null,
+      "kind": "typography",
+      "license": null,
+      "licenseUrl": null,
+      "manifestSha256": "ea86461bd4528d17c7aaddf2f7ddb0b1996fc1a675fb79364908136432d2f3c3",
+      "pageSha256": "0ba93a522135e5cc9bf493ac84b133a18496dba0d12d7a079a8525a4eabfe39c",
+      "palette": null,
+      "release": "main-41",
+      "servedSha256": "209fd6868990e5203eb9a9e02d76f84a95de8db996da969bd048436826ec6b56",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/26435049/"
+    },
+    {
+      "action": "replaced",
+      "alt": "A sculpted mask with contrasting eyes in blue pixels",
+      "assetId": "b0da2fec927baa834d29c43b6a5999e22ddd87b12f093668667358fb436f7813",
+      "at": "2026-11-28T12:38:08.469707+00:00",
+      "attempts": [],
+      "author": "uncanny.news",
+      "credit": "AI-generated illustration by uncanny.news",
+      "creditUrl": "https://uncanny.news/legal/ai-disclosure/",
+      "date": "2026-11-28",
+      "finalSize": [
+        1344,
+        1008
+      ],
+      "focalPoint": {
+        "x": 52,
+        "y": 52
+      },
+      "grid": [
+        64,
+        48
+      ],
+      "kind": "pixel-portrait",
+      "license": null,
+      "licenseUrl": null,
+      "manifestSha256": "ba50ae69f84a13033acc9fa8e954474472ba0aba09f214ce2799a8fb1509b92e",
+      "pageSha256": "55e0980a6af721ca40bac44ee51cac941cecea29521365790b494159964bf1c2",
+      "palette": [
+        "#4E74DE",
+        "#F5F8FF"
+      ],
+      "release": "main-68",
+      "rightsBasis": "Desk-generated illustration. This record contains metadata only.",
+      "servedSha256": "b0da2fec927baa834d29c43b6a5999e22ddd87b12f093668667358fb436f7813",
+      "sourceDimensions": [
+        1408,
+        1056
+      ],
+      "sourceUrl": null
+    }
+  ],
+  "slug": "realism-inconsistency-uncanny-valley-eerie-faces"
+}

@@ -1,0 +1,114 @@
+{
+  "events": [
+    {
+      "action": "added",
+      "alt": "Source: Europe PMC",
+      "assetId": "96879ebd2f7a94694eb1670b24c5556b90d037c39f95a476adc5157cbd6fd9ea",
+      "at": "2026-11-28T10:08:31.536318+00:00",
+      "attempts": [],
+      "author": "uncanny.news",
+      "credit": "Typography by uncanny.news",
+      "creditUrl": "https://europepmc.org/article/MED/37955384",
+      "date": "2026-11-28",
+      "finalSize": [
+        1800,
+        1350
+      ],
+      "focalPoint": {
+        "x": 50,
+        "y": 50
+      },
+      "grid": null,
+      "kind": "typography",
+      "license": null,
+      "licenseUrl": null,
+      "manifestSha256": "ea86461bd4528d17c7aaddf2f7ddb0b1996fc1a675fb79364908136432d2f3c3",
+      "pageSha256": "6f2ca814b602c5fd4c6d491296a357ab49e4361c07a6d45444f4ffa0bae894e1",
+      "palette": null,
+      "release": "main-41",
+      "servedSha256": "14df47412c3f584ea8fdf4ae30d008b806b0f468d64154c800c3ac68d75738c6",
+      "sourceUrl": "https://europepmc.org/article/MED/37955384"
+    },
+    {
+      "action": "replaced",
+      "alt": "Two invented faces on portrait cards in blue pixels",
+      "assetId": "fc45c6a317acb738768b89ef895fe70cd6f430da6f4ce643c0868422cbf69ea9",
+      "at": "2026-11-28T12:38:08.469707+00:00",
+      "attempts": [
+        {
+          "completedAt": null,
+          "costBasis": "provider-metered units × rate",
+          "costUSD": "0.006",
+          "decisionRole": "selected-source",
+          "disposition": "selected",
+          "finalSize": [
+            1344,
+            1008
+          ],
+          "finishTimeBasis": null,
+          "generationSize": [
+            1408,
+            1056
+          ],
+          "grid": [
+            64,
+            48
+          ],
+          "id": "gen-c6c71808cd60692d1f235546",
+          "model": "fal-ai/flux/schnell",
+          "palette": [
+            "#4E74DE",
+            "#F5F8FF"
+          ],
+          "prompt": "Two freestanding photographic portrait cards of different invented adults facing the viewer. Close-up studio photograph, VERY LARGE coherent subject, fills 80% of the 4:3 frame. Eye-level, side light reveals texture and edges, dark shades and midtone surfaces against an even light grey backdrop. All faces invented. All subjects unbranded, with no writing, no sports insignia or existing characters.",
+          "promptRights": {
+            "attribution": "uncanny.news",
+            "license": "CC BY 4.0",
+            "promptSHA256": "bc72703625ac31f215246b54a1fb9c5350dd9774bb7c2f8142c9027c3337af3e"
+          },
+          "provider": "fal",
+          "rateUSDPerUnit": "0.003",
+          "requestTimeBasis": null,
+          "requestedAt": null,
+          "seed": 191219001,
+          "units": 2,
+          "version": null
+        }
+      ],
+      "author": "uncanny.news",
+      "credit": "AI-generated illustration by uncanny.news",
+      "creditUrl": "https://uncanny.news/legal/ai-disclosure/",
+      "date": "2026-11-28",
+      "finalSize": [
+        1344,
+        1008
+      ],
+      "focalPoint": {
+        "x": 54,
+        "y": 46
+      },
+      "grid": [
+        64,
+        48
+      ],
+      "kind": "pixel-portrait",
+      "license": null,
+      "licenseUrl": null,
+      "manifestSha256": "ba50ae69f84a13033acc9fa8e954474472ba0aba09f214ce2799a8fb1509b92e",
+      "pageSha256": "b6575153db8a14594686b4868e6ec5c39ce23486058f418007eb38e28827f49b",
+      "palette": [
+        "#4E74DE",
+        "#F5F8FF"
+      ],
+      "release": "main-68",
+      "rightsBasis": "Desk-generated illustration. This record contains metadata only.",
+      "servedSha256": "fc45c6a317acb738768b89ef895fe70cd6f430da6f4ce643c0868422cbf69ea9",
+      "sourceDimensions": [
+        1408,
+        1056
+      ],
+      "sourceUrl": null
+    }
+  ],
+  "slug": "ai-hyperrealism-white-faces-judged-human"
+}

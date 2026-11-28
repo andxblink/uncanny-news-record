@@ -1,0 +1,114 @@
+{
+  "events": [
+    {
+      "action": "added",
+      "alt": "Source: PubMed",
+      "assetId": "0cb336db875bf5e055839bdd56eadf11225798eee7107d8aa7c78980cc530b95",
+      "at": "2026-11-28T10:08:31.536318+00:00",
+      "attempts": [],
+      "author": "uncanny.news",
+      "credit": "Typography by uncanny.news",
+      "creditUrl": "https://pubmed.ncbi.nlm.nih.gov/19884143/",
+      "date": "2026-11-28",
+      "finalSize": [
+        1800,
+        1350
+      ],
+      "focalPoint": {
+        "x": 50,
+        "y": 50
+      },
+      "grid": null,
+      "kind": "typography",
+      "license": null,
+      "licenseUrl": null,
+      "manifestSha256": "ea86461bd4528d17c7aaddf2f7ddb0b1996fc1a675fb79364908136432d2f3c3",
+      "pageSha256": "8f9ecd1cbbe12063029f20cb1f784e9362ae38707d42d57b2d778cd451ed2f2f",
+      "palette": null,
+      "release": "main-41",
+      "servedSha256": "73f0685f3248c829796ab555bf68a84a24e532994cc30b880b47c5e31a7ba236",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/19884143/"
+    },
+    {
+      "action": "replaced",
+      "alt": "A model head mounted on a rig in blue pixels",
+      "assetId": "f5311271fa6648577c3896916d2afbf2c5cf935c410256070ac15a258c3b7aa0",
+      "at": "2026-11-28T12:38:08.469707+00:00",
+      "attempts": [
+        {
+          "completedAt": null,
+          "costBasis": "provider-metered units × rate",
+          "costUSD": "0.006",
+          "decisionRole": "selected-source",
+          "disposition": "selected",
+          "finalSize": [
+            1344,
+            1008
+          ],
+          "finishTimeBasis": null,
+          "generationSize": [
+            1408,
+            1056
+          ],
+          "grid": [
+            64,
+            48
+          ],
+          "id": "gen-055a2b55e5dbe2955251fe78",
+          "model": "fal-ai/flux/schnell",
+          "palette": [
+            "#4E74DE",
+            "#F5F8FF"
+          ],
+          "prompt": "A head-shaped motion-tracking rig with a hinged support near its neck. Close-up studio photograph, VERY LARGE coherent subject, fills 80% of the 4:3 frame. Eye-level, side light reveals texture and edges, dark shades and midtone surfaces against an even light grey backdrop. All faces invented. All subjects unbranded, with no writing, no sports insignia or existing characters.",
+          "promptRights": {
+            "attribution": "uncanny.news",
+            "license": "CC BY 4.0",
+            "promptSHA256": "1a2d35e707cb4edaf2c048a72da3a98476e072c507aae015bcfe941985039664"
+          },
+          "provider": "fal",
+          "rateUSDPerUnit": "0.003",
+          "requestTimeBasis": null,
+          "requestedAt": null,
+          "seed": 7917348,
+          "units": 2,
+          "version": null
+        }
+      ],
+      "author": "uncanny.news",
+      "credit": "AI-generated illustration by uncanny.news",
+      "creditUrl": "https://uncanny.news/legal/ai-disclosure/",
+      "date": "2026-11-28",
+      "finalSize": [
+        1344,
+        1008
+      ],
+      "focalPoint": {
+        "x": 50,
+        "y": 51
+      },
+      "grid": [
+        64,
+        48
+      ],
+      "kind": "pixel-portrait",
+      "license": null,
+      "licenseUrl": null,
+      "manifestSha256": "ba50ae69f84a13033acc9fa8e954474472ba0aba09f214ce2799a8fb1509b92e",
+      "pageSha256": "dd244ac0daac9f206df63584eabbf59b5c556d887add9e82944a25c2fb0f8117",
+      "palette": [
+        "#4E74DE",
+        "#F5F8FF"
+      ],
+      "release": "main-68",
+      "rightsBasis": "Desk-generated illustration. This record contains metadata only.",
+      "servedSha256": "f5311271fa6648577c3896916d2afbf2c5cf935c410256070ac15a258c3b7aa0",
+      "sourceDimensions": [
+        1408,
+        1056
+      ],
+      "sourceUrl": null
+    }
+  ],
+  "slug": "damped-avatar-head-motion-facial-expression-conversation"
+}

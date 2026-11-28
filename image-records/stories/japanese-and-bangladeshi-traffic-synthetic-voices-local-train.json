@@ -1,0 +1,119 @@
+{
+  "events": [
+    {
+      "action": "added",
+      "alt": "Topic: Synthetic vocals",
+      "assetId": "408e5bb75ed44602bdecce1cf6d21e1439009a6187a03ec4720d9307be57affa",
+      "at": "2026-11-28T10:17:21.278511+00:00",
+      "attempts": [],
+      "author": "uncanny.news",
+      "credit": "Typography by uncanny.news",
+      "creditUrl": "https://rockinon.com/interview/detail/216322",
+      "date": "2026-11-28",
+      "finalSize": [
+        1800,
+        1350
+      ],
+      "focalPoint": {
+        "x": 50,
+        "y": 50
+      },
+      "grid": null,
+      "kind": "typography",
+      "license": null,
+      "licenseUrl": "https://www.fontshare.com/fonts/switzer",
+      "manifestSha256": "218ca05cf2aeacb0643a9a52e0f46bca57795165b1b38a9a73b6f3c86ff8a3d4",
+      "pageSha256": "86133c1e21b82866323bdd0376fe5d9a796dae15d3923bc940e0b362c9a1ddf7",
+      "palette": [
+        "#EBF0F3",
+        "#ABBBC5",
+        "#182934"
+      ],
+      "release": "main-43",
+      "rightsBasis": "Desk typesetting in Switzer under the ITF Free Font License.",
+      "servedSha256": "30b0f47bfe62b842a357af4c38be2c12be1402462abbc145df0c228fdbc71772",
+      "sourceUrl": "https://rockinon.com/interview/detail/216322"
+    },
+    {
+      "action": "replaced",
+      "alt": "An electronic musical instrument in blue pixels",
+      "assetId": "66035f0253cd477bf9096ad50169b4c2cfe7f954fe7c55600d1f7d2328c92273",
+      "at": "2026-11-28T12:38:08.469707+00:00",
+      "attempts": [
+        {
+          "completedAt": null,
+          "costBasis": "provider-metered units × rate",
+          "costUSD": "0.006",
+          "decisionRole": "selected-source",
+          "disposition": "selected",
+          "finalSize": [
+            1344,
+            1008
+          ],
+          "finishTimeBasis": null,
+          "generationSize": [
+            1408,
+            1056
+          ],
+          "grid": [
+            64,
+            48
+          ],
+          "id": "gen-a90a9ad3a4cf8d861056131f",
+          "model": "fal-ai/flux/schnell",
+          "palette": [
+            "#4E74DE",
+            "#F5F8FF"
+          ],
+          "prompt": "A clean photographic editorial still life on a plain, uniformly WHITE seamless studio background. Landscape 4:3. One clear motif filling the central two thirds, generous white margins on all four sides. Dark navy, graphite, grey and white subject with highly legible broad silhouettes and simple tonal separation at tiny pixel size. Whole subject inside the frame. Use few broad shapes and minimal fine texture. Treat as a symbolic illustration, not a reconstruction. Completely invented people only if requested, no real person, no celebrity resemblance, no existing characters. No words, labels, letters, numbers, text, logos, trademarks, or branded product design anywhere. A portable music synthesizer and a microphone beside a model train wheel.",
+          "promptRights": {
+            "attribution": "uncanny.news",
+            "license": "CC BY 4.0",
+            "promptSHA256": "a118004524e2d1848f0c4569ef2e6304bfd411acf8f2aefd017099060cbebc05"
+          },
+          "provider": "fal",
+          "rateUSDPerUnit": "0.003",
+          "requestTimeBasis": null,
+          "requestedAt": null,
+          "seed": 117901917,
+          "units": 2,
+          "version": null
+        }
+      ],
+      "author": "uncanny.news",
+      "credit": "AI-generated illustration by uncanny.news",
+      "creditUrl": "https://uncanny.news/legal/ai-disclosure/",
+      "date": "2026-11-28",
+      "finalSize": [
+        1344,
+        1008
+      ],
+      "focalPoint": {
+        "x": 50,
+        "y": 56
+      },
+      "grid": [
+        64,
+        48
+      ],
+      "kind": "pixel-portrait",
+      "license": null,
+      "licenseUrl": null,
+      "manifestSha256": "ba50ae69f84a13033acc9fa8e954474472ba0aba09f214ce2799a8fb1509b92e",
+      "pageSha256": "3e527249985ad30a9840003684cbecfb6eb68bc8aa1d8f5971731acea7ae7038",
+      "palette": [
+        "#4E74DE",
+        "#F5F8FF"
+      ],
+      "release": "main-68",
+      "rightsBasis": "Desk-generated illustration. This record contains metadata only.",
+      "servedSha256": "66035f0253cd477bf9096ad50169b4c2cfe7f954fe7c55600d1f7d2328c92273",
+      "sourceDimensions": [
+        1408,
+        1056
+      ],
+      "sourceUrl": null
+    }
+  ],
+  "slug": "japanese-and-bangladeshi-traffic-synthetic-voices-local-train"
+}

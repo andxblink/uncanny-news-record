@@ -1,0 +1,114 @@
+{
+  "events": [
+    {
+      "action": "added",
+      "alt": "Source: PubMed",
+      "assetId": "05851b3d95b2beed0c45f8110f0133fa63555045e67819c2068dc3bf68254b11",
+      "at": "2026-11-28T10:08:31.536318+00:00",
+      "attempts": [],
+      "author": "uncanny.news",
+      "credit": "Typography by uncanny.news",
+      "creditUrl": "https://pubmed.ncbi.nlm.nih.gov/33283649/",
+      "date": "2026-11-28",
+      "finalSize": [
+        1800,
+        1350
+      ],
+      "focalPoint": {
+        "x": 50,
+        "y": 50
+      },
+      "grid": null,
+      "kind": "typography",
+      "license": null,
+      "licenseUrl": null,
+      "manifestSha256": "ea86461bd4528d17c7aaddf2f7ddb0b1996fc1a675fb79364908136432d2f3c3",
+      "pageSha256": "caf9731438bf2968cd04b161e0c79e13da028dcb448d715b4782e42170a7916c",
+      "palette": null,
+      "release": "main-41",
+      "servedSha256": "434357783e809a7d94ac2d29d1dc9ff2f09cdbc1cade0bc5a645cb691f077c96",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33283649/"
+    },
+    {
+      "action": "replaced",
+      "alt": "Eyes and an eye-tracking sensor in blue pixels",
+      "assetId": "e5ac6b704e814756618f1119ed52056c3add38a8323a1da71833272cca93fecf",
+      "at": "2026-11-28T12:38:08.469707+00:00",
+      "attempts": [
+        {
+          "completedAt": null,
+          "costBasis": "provider-metered units × rate",
+          "costUSD": "0.006",
+          "decisionRole": "selected-source",
+          "disposition": "selected",
+          "finalSize": [
+            1344,
+            1008
+          ],
+          "finishTimeBasis": null,
+          "generationSize": [
+            1408,
+            1056
+          ],
+          "grid": [
+            64,
+            48
+          ],
+          "id": "gen-bd68bf1351d1efadcd2041ac",
+          "model": "fal-ai/flux/schnell",
+          "palette": [
+            "#4E74DE",
+            "#F5F8FF"
+          ],
+          "prompt": "A fictional adult's two open eyes glancing to their left, on a simple unbranded eye-tracking headset that sits below the brow. Front view with hair and chin entirely inside the picture.. Close-up studio photograph, VERY LARGE coherent subject, fills 80% of the 4:3 frame. Eye-level, side light reveals texture and edges, dark shades and midtone surfaces against an even light grey backdrop. All faces invented. All subjects unbranded, with no writing, no sports insignia or existing characters.",
+          "promptRights": {
+            "attribution": "uncanny.news",
+            "license": "CC BY 4.0",
+            "promptSHA256": "dc08aed4b7f05e1f6290d92e8208b7702756aff5279d4d0f98834d2e730e70a2"
+          },
+          "provider": "fal",
+          "rateUSDPerUnit": "0.003",
+          "requestTimeBasis": null,
+          "requestedAt": null,
+          "seed": 147440530,
+          "units": 2,
+          "version": null
+        }
+      ],
+      "author": "uncanny.news",
+      "credit": "AI-generated illustration by uncanny.news",
+      "creditUrl": "https://uncanny.news/legal/ai-disclosure/",
+      "date": "2026-11-28",
+      "finalSize": [
+        1344,
+        1008
+      ],
+      "focalPoint": {
+        "x": 46,
+        "y": 49
+      },
+      "grid": [
+        64,
+        48
+      ],
+      "kind": "pixel-portrait",
+      "license": null,
+      "licenseUrl": null,
+      "manifestSha256": "ba50ae69f84a13033acc9fa8e954474472ba0aba09f214ce2799a8fb1509b92e",
+      "pageSha256": "6e96590c9eeb465f0d2b0e86e5893a875a5fc6065a8e0c3260d83eeb0fb4d58f",
+      "palette": [
+        "#4E74DE",
+        "#F5F8FF"
+      ],
+      "release": "main-68",
+      "rightsBasis": "Desk-generated illustration. This record contains metadata only.",
+      "servedSha256": "e5ac6b704e814756618f1119ed52056c3add38a8323a1da71833272cca93fecf",
+      "sourceDimensions": [
+        1408,
+        1056
+      ],
+      "sourceUrl": null
+    }
+  ],
+  "slug": "age-gaze-embodied-conversational-agent-eye-tracking"
+}

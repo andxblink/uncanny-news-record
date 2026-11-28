@@ -1,0 +1,102 @@
+{
+  "events": [
+    {
+      "action": "added",
+      "alt": "Source: PubMed",
+      "assetId": "d89e260287d6e9c8b7ead2e846f8f154b671667093c4a38f7079eac17da1cab6",
+      "at": "2026-11-28T10:08:31.536318+00:00",
+      "attempts": [],
+      "author": "uncanny.news",
+      "credit": "Typography by uncanny.news",
+      "creditUrl": "https://pubmed.ncbi.nlm.nih.gov/42470470/",
+      "date": "2026-11-28",
+      "finalSize": [
+        1800,
+        1350
+      ],
+      "focalPoint": {
+        "x": 50,
+        "y": 50
+      },
+      "grid": null,
+      "kind": "typography",
+      "license": null,
+      "licenseUrl": null,
+      "manifestSha256": "ea86461bd4528d17c7aaddf2f7ddb0b1996fc1a675fb79364908136432d2f3c3",
+      "pageSha256": "e1d105fe53b199544602c7ab29eb6f495399817452e515620bdc17f6db50d41e",
+      "palette": null,
+      "release": "main-41",
+      "servedSha256": "37b1befb5765e42437ed9ab683cfe2d4446bf0c253ba923748d60a8c36775d76",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42470470/"
+    },
+    {
+      "action": "replaced",
+      "alt": "Fictional listener wearing headphones in profile in blue pixels",
+      "assetId": "4a3069374ffd36a4491e939255d920bfc9fb450a4bade1294c1d3be25f6b503a",
+      "at": "2026-11-28T11:55:48.809335+00:00",
+      "attempts": [],
+      "author": "uncanny.news",
+      "credit": "AI-generated illustration by uncanny.news",
+      "creditUrl": "https://uncanny.news/legal/ai-disclosure/",
+      "date": "2026-11-28",
+      "finalSize": [
+        1344,
+        1008
+      ],
+      "focalPoint": {
+        "x": 50,
+        "y": 39
+      },
+      "grid": [
+        64,
+        48
+      ],
+      "kind": "pixel-portrait",
+      "license": null,
+      "licenseUrl": null,
+      "manifestSha256": "5efc0ed6a6f7c44156343ca946bfcb12e43b8b8b6a0ab9961026c4288767a684",
+      "pageSha256": "b40ebb7f36fbd3d28a036268bf0fcd7af03f5ec9b585541447ed8ad5a24393e6",
+      "palette": [
+        "#4E74DE",
+        "#F5F8FF"
+      ],
+      "release": "main-64",
+      "rightsBasis": "Desk-generated illustration. This record contains metadata only.",
+      "servedSha256": "4a3069374ffd36a4491e939255d920bfc9fb450a4bade1294c1d3be25f6b503a",
+      "sourceUrl": null
+    },
+    {
+      "action": "replaced",
+      "assetId": "ea10487d8884df1c4f4ced410a69272b0845c36087f354261783da25b1673923",
+      "at": "2026-11-28T12:52:54.658804+00:00",
+      "attempts": [],
+      "author": "uncanny.news",
+      "chart": {
+        "sourceDate": "2026-07-18",
+        "type": "bars"
+      },
+      "credit": "Chart by uncanny.news using data from Wang et al., Trends in Hearing",
+      "creditUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13380695/",
+      "date": "2026-11-28",
+      "finalSize": [
+        1440,
+        1080
+      ],
+      "focalPoint": {
+        "x": 50,
+        "y": 50
+      },
+      "grid": null,
+      "kind": "chart",
+      "license": null,
+      "licenseUrl": null,
+      "manifestSha256": "fa521c65cb85a4e0e9bc12201bc0aa5c0432ea0e1655c4e728a4ec6fb66a66af",
+      "pageSha256": "b57f8e8582ad9f2ecad861383169e2f1753ff903679d5032d635d4073abfe353",
+      "palette": null,
+      "release": "main-69",
+      "servedSha256": "ace1f92e21366230a095c67851829b8e915f05520596e8ebdcc2a6fba7611603",
+      "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13380695/"
+    }
+  ],
+  "slug": "voice-clones-noise-vocoding-perceptual-adaptation"
+}

@@ -1,0 +1,66 @@
+{
+  "events": [
+    {
+      "action": "added",
+      "alt": "Source: PubMed",
+      "assetId": "084375608a15d07078bc74b6203d561184d735b7f5419ec9b6b48120ef201779",
+      "at": "2026-11-28T10:08:31.536318+00:00",
+      "attempts": [],
+      "author": "uncanny.news",
+      "credit": "Typography by uncanny.news",
+      "creditUrl": "https://pubmed.ncbi.nlm.nih.gov/42372163/",
+      "date": "2026-11-28",
+      "finalSize": [
+        1800,
+        1350
+      ],
+      "focalPoint": {
+        "x": 50,
+        "y": 50
+      },
+      "grid": null,
+      "kind": "typography",
+      "license": null,
+      "licenseUrl": null,
+      "manifestSha256": "ea86461bd4528d17c7aaddf2f7ddb0b1996fc1a675fb79364908136432d2f3c3",
+      "pageSha256": "eafec45b92529838b5a19d225a117c240c05b8124e629644f29ce1cc9c29af03",
+      "palette": null,
+      "release": "main-41",
+      "servedSha256": "0123bf17f71b55976957815a2e72d2d586d1cfaeb39b3df49c86255af095f7d0",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42372163/"
+    },
+    {
+      "action": "replaced",
+      "assetId": "e3d770535a54e31a123b95fc1fead64ecbefabf591ab3a49692b5f36034b5d97",
+      "at": "2026-11-28T12:52:54.658804+00:00",
+      "attempts": [],
+      "author": "uncanny.news",
+      "chart": {
+        "sourceDate": "2026-06-29",
+        "type": "part-to-whole"
+      },
+      "credit": "Chart by uncanny.news using data from Dawel et al",
+      "creditUrl": "https://api.crossref.org/works/10.1073/pnas.2602122123",
+      "date": "2026-11-28",
+      "finalSize": [
+        1440,
+        1080
+      ],
+      "focalPoint": {
+        "x": 50,
+        "y": 50
+      },
+      "grid": null,
+      "kind": "chart",
+      "license": null,
+      "licenseUrl": null,
+      "manifestSha256": "fa521c65cb85a4e0e9bc12201bc0aa5c0432ea0e1655c4e728a4ec6fb66a66af",
+      "pageSha256": "f3413107acf0019194e3586ba220bd56a5dc63f3e2549fbcaf1d1a5e7418bce8",
+      "palette": null,
+      "release": "main-69",
+      "servedSha256": "ca43698349061bea81149024a1c6b9d9c29a7a2d9eb31132369473161a8e8faa",
+      "sourceUrl": "https://api.crossref.org/works/10.1073/pnas.2602122123"
+    }
+  ],
+  "slug": "training-people-to-recognize-ai-generated-faces"
+}

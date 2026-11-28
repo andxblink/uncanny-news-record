@@ -1,0 +1,66 @@
+{
+  "events": [
+    {
+      "action": "added",
+      "alt": "Topic: Listening motion",
+      "assetId": "cf3d83c7447096a7306e207acf837123e7dce67e10f4ebe743fd3c7a20736347",
+      "at": "2026-11-28T11:42:37.905052+00:00",
+      "attempts": [],
+      "author": "uncanny.news desk",
+      "credit": "Typography by uncanny.news",
+      "creditUrl": "https://arxiv.org/abs/2611.30388v1",
+      "date": "2026-11-28",
+      "finalSize": [
+        1800,
+        1350
+      ],
+      "focalPoint": {
+        "x": 50,
+        "y": 50
+      },
+      "grid": null,
+      "kind": "typography",
+      "license": "Original typography using Switzer under the ITF Free Font License",
+      "licenseUrl": "https://www.fontshare.com/fonts/switzer",
+      "manifestSha256": "9ca28d720e2ff0171b29b456e28fc240a10189a272dea2a868c45f8d5ca73b51",
+      "pageSha256": "2f3b7d5aaa6ec8a1f3175ceadbab58d950d2f58105a585e4149ff61b541a3978",
+      "palette": null,
+      "release": "main-59",
+      "servedSha256": "04e36cd158d8652dfbaa210ad62ce9b17343a9679db2fa79dd0e16a49b4708d1",
+      "sourceUrl": "https://arxiv.org/abs/2611.30388v1"
+    },
+    {
+      "action": "replaced",
+      "assetId": "f0576798a10a49d3498954390d91ed78ba82439e1f43a75f5c152d737a02e9a2",
+      "at": "2026-11-28T12:52:54.658804+00:00",
+      "attempts": [],
+      "author": "uncanny.news",
+      "chart": {
+        "sourceDate": "2026-11-23",
+        "type": "bars"
+      },
+      "credit": "Chart by uncanny.news using data from BASE preprint",
+      "creditUrl": "https://arxiv.org/html/2611.30388v1#S4.SS6",
+      "date": "2026-11-28",
+      "finalSize": [
+        1440,
+        1080
+      ],
+      "focalPoint": {
+        "x": 50,
+        "y": 50
+      },
+      "grid": null,
+      "kind": "chart",
+      "license": null,
+      "licenseUrl": null,
+      "manifestSha256": "fa521c65cb85a4e0e9bc12201bc0aa5c0432ea0e1655c4e728a4ec6fb66a66af",
+      "pageSha256": "680fed0d29c0a310257e7b09238a8182b9727084b2cb20e2640cdefc6e08f77d",
+      "palette": null,
+      "release": "main-69",
+      "servedSha256": "634c2e2e200cb83accd1a43595b9029cb1ca3f26f00757939458b48b60a67db1",
+      "sourceUrl": "https://arxiv.org/html/2611.30388v1#S4.SS6"
+    }
+  ],
+  "slug": "base-full-duplex-avatar-listening-motion"
+}

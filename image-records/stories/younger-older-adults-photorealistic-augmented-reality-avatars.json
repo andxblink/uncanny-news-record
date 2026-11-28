@@ -1,0 +1,66 @@
+{
+  "events": [
+    {
+      "action": "added",
+      "alt": "Source: PubMed",
+      "assetId": "b369b289e6b394056e9c85e040f040901d13496a4a4ed0295bb75e76c42f94bb",
+      "at": "2026-11-28T10:08:31.536318+00:00",
+      "attempts": [],
+      "author": "uncanny.news",
+      "credit": "Typography by uncanny.news",
+      "creditUrl": "https://pubmed.ncbi.nlm.nih.gov/41069994/",
+      "date": "2026-11-28",
+      "finalSize": [
+        1800,
+        1350
+      ],
+      "focalPoint": {
+        "x": 50,
+        "y": 50
+      },
+      "grid": null,
+      "kind": "typography",
+      "license": null,
+      "licenseUrl": null,
+      "manifestSha256": "ea86461bd4528d17c7aaddf2f7ddb0b1996fc1a675fb79364908136432d2f3c3",
+      "pageSha256": "a9ad9a42a63a1982bc371204d174b5840e1b23098c0c9c3af034451e96b8b54a",
+      "palette": null,
+      "release": "main-41",
+      "servedSha256": "dc063a02dba771b608514bd3636bc82635731d5da62c51ab65563e7176927a37",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/41069994/"
+    },
+    {
+      "action": "replaced",
+      "assetId": "4983e109e1168f7996ae8b06ba6231c27616a0f1145f872cc2efbe42034dbe20",
+      "at": "2026-11-28T12:52:54.658804+00:00",
+      "attempts": [],
+      "author": "uncanny.news",
+      "chart": {
+        "sourceDate": "2025-08-09",
+        "type": "bars"
+      },
+      "credit": "Chart by uncanny.news using data from Tauseef et al., Innovation in Aging",
+      "creditUrl": "https://academic.oup.com/innovateage/article/9/9/igaf083/8229571",
+      "date": "2026-11-28",
+      "finalSize": [
+        1440,
+        1080
+      ],
+      "focalPoint": {
+        "x": 50,
+        "y": 50
+      },
+      "grid": null,
+      "kind": "chart",
+      "license": null,
+      "licenseUrl": null,
+      "manifestSha256": "fa521c65cb85a4e0e9bc12201bc0aa5c0432ea0e1655c4e728a4ec6fb66a66af",
+      "pageSha256": "a38e936f7155aa868e3dec5221a6d949eca52c3460738a2eae565a0a8607f9a4",
+      "palette": null,
+      "release": "main-69",
+      "servedSha256": "92f265fca30300846d8ece548035fff394d77566c916f5aedbd31ec756ce205e",
+      "sourceUrl": "https://academic.oup.com/innovateage/article/9/9/igaf083/8229571"
+    }
+  ],
+  "slug": "younger-older-adults-photorealistic-augmented-reality-avatars"
+}

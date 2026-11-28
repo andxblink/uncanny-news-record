@@ -1,0 +1,118 @@
+{
+  "events": [
+    {
+      "action": "added",
+      "assetId": "4f2c80984cf2c4400d741f1ceff268e2fbc624a2fca4ee4a454ca22a6a2ee86a",
+      "at": "2026-11-27T22:27:16+00:00",
+      "attempts": [],
+      "author": "Photo by Gnsin",
+      "credit": "Photo by Gnsin, CC BY-SA 3.0, via Wikimedia Commons",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Actroid-DER_01.jpg",
+      "date": "2026-11-27",
+      "finalSize": [
+        1200,
+        1600
+      ],
+      "focalPoint": null,
+      "grid": null,
+      "kind": "photo",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "manifestSha256": "85eef5b14094cc094db9f2f2a1c28ab37094e7def44aca4a0a9a1b77c2b7a7f6",
+      "pageSha256": "8d15c71c827986aa69370b59a5bf3930f657c933f5ddd0603509f243e2182fe5",
+      "palette": null,
+      "release": "main-07",
+      "servedSha256": "d9f6c415452fc0eeffb26eaf754384298d3ea2a6efcc4f44b208f1c27b22943f",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Actroid-DER_01.jpg"
+    },
+    {
+      "action": "updated",
+      "assetId": "4f2c80984cf2c4400d741f1ceff268e2fbc624a2fca4ee4a454ca22a6a2ee86a",
+      "at": "2026-11-27T22:49:55+00:00",
+      "attempts": [],
+      "author": "Photo by Gnsin",
+      "credit": "Photo by Gnsin, CC BY-SA 3.0, via Wikimedia Commons",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Actroid-DER_01.jpg",
+      "date": "2026-11-27",
+      "finalSize": [
+        1200,
+        1600
+      ],
+      "focalPoint": {
+        "x": 50,
+        "y": 12
+      },
+      "grid": null,
+      "kind": "photo",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "manifestSha256": "765c02ea92261b81baf83c52cd03b29b4e7b0dc67bbbad162be0911459e7712e",
+      "pageSha256": "b33569b730bb23f1e43beb7e9595c368725f182ebe3bf63194d56ac06c034be7",
+      "palette": null,
+      "release": "main-14",
+      "servedSha256": "98b115940d04e830fc855f1181fa9bfc740ba4749131e025df093ca4881dfe53",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Actroid-DER_01.jpg"
+    },
+    {
+      "action": "updated",
+      "assetId": "4f2c80984cf2c4400d741f1ceff268e2fbc624a2fca4ee4a454ca22a6a2ee86a",
+      "at": "2026-11-28T10:08:31.536318+00:00",
+      "attempts": [],
+      "author": "Photo by Gnsin",
+      "credit": "Photo by Gnsin, CC BY-SA 3.0, via Wikimedia Commons",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Actroid-DER_01.jpg",
+      "date": "2026-11-28",
+      "finalSize": [
+        1200,
+        1600
+      ],
+      "focalPoint": {
+        "x": 50,
+        "y": 0
+      },
+      "grid": null,
+      "kind": "photo",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "manifestSha256": "ea86461bd4528d17c7aaddf2f7ddb0b1996fc1a675fb79364908136432d2f3c3",
+      "pageSha256": "51ea47ab58a897df71243a6ed6550c6bf1d56335bdb9150bd73f3f996ad4d2fb",
+      "palette": null,
+      "release": "main-41",
+      "servedSha256": "98b115940d04e830fc855f1181fa9bfc740ba4749131e025df093ca4881dfe53",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Actroid-DER_01.jpg"
+    },
+    {
+      "action": "replaced",
+      "assetId": "930678bc804ebab46b966151a51312b566644319797da72fc789515fb3be7fb4",
+      "at": "2026-11-28T12:52:54.658804+00:00",
+      "attempts": [],
+      "author": "uncanny.news",
+      "chart": {
+        "sourceDate": "2021-10-18",
+        "type": "point-interval"
+      },
+      "credit": "Chart by uncanny.news using data from ACM Transactions on Human-Robot Interaction",
+      "creditUrl": "https://api.crossref.org/works/10.1145/3470742",
+      "date": "2026-11-28",
+      "finalSize": [
+        1440,
+        1080
+      ],
+      "focalPoint": {
+        "x": 50,
+        "y": 50
+      },
+      "grid": null,
+      "kind": "chart",
+      "license": null,
+      "licenseUrl": null,
+      "manifestSha256": "fa521c65cb85a4e0e9bc12201bc0aa5c0432ea0e1655c4e728a4ec6fb66a66af",
+      "pageSha256": "46a5e8d0d447e78136f899b9944c868da3e0ad3239d309b31f55a8803b37086f",
+      "palette": null,
+      "release": "main-69",
+      "servedSha256": "b7d97f46321f50c8b222bd644d7f16f3ebc2f750541f6195f537e4026e7c030a",
+      "sourceUrl": "https://api.crossref.org/works/10.1145/3470742"
+    }
+  ],
+  "slug": "uncanny-valley-meta-analysis-72-studies"
+}

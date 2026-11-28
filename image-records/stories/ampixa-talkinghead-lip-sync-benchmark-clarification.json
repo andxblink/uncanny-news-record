@@ -1,0 +1,101 @@
+{
+  "events": [
+    {
+      "action": "added",
+      "alt": "Ampixa",
+      "assetId": "2d9c2df3377abd084689769dae1da503b63d2c308923c8b01a026627d2809707",
+      "at": "2026-11-28T09:20:31.766431+00:00",
+      "attempts": [],
+      "author": "uncanny.news",
+      "credit": "uncanny.news, set in Switzer by Indian Type Foundry",
+      "creditUrl": "https://www.fontshare.com/fonts/switzer",
+      "date": "2026-11-28",
+      "finalSize": [
+        1800,
+        1200
+      ],
+      "focalPoint": {
+        "x": 50,
+        "y": 50
+      },
+      "grid": null,
+      "kind": "typography",
+      "license": null,
+      "licenseUrl": "https://www.fontshare.com/fonts/switzer",
+      "manifestSha256": "64f60c017284d25fdaab5d74df13447a78c2a766badb7784a6eecac4851ab549",
+      "pageSha256": "c7b9114cebc540a56c5a50cc9878a70fc3e65595860d6d6302e9f0d4e444802b",
+      "palette": null,
+      "release": "main-39",
+      "rightsBasis": "Original typesetting of the subject name for independent editorial identification. The ITF Free Font License v2 section 01 permits digital images.",
+      "servedSha256": "834fbd3c359a8ba7f6db6b3695918902a040711de54c004dd07e8e8d0559bfd5",
+      "sourceUrl": "https://www.fontshare.com/fonts/switzer"
+    },
+    {
+      "action": "replaced",
+      "alt": "Ampixa",
+      "assetId": "4600ad4529362d9bc9a227906313eadefc6987edb82f2387bd6fba3dc3fbd6d5",
+      "at": "2026-11-28T10:08:31.536318+00:00",
+      "attempts": [],
+      "author": "uncanny.news",
+      "credit": "uncanny.news, set in Switzer by Indian Type Foundry",
+      "creditUrl": "https://www.fontshare.com/fonts/switzer",
+      "date": "2026-11-28",
+      "finalSize": [
+        1800,
+        1350
+      ],
+      "focalPoint": {
+        "x": 50,
+        "y": 50
+      },
+      "grid": null,
+      "kind": "typography",
+      "license": null,
+      "licenseUrl": "https://www.fontshare.com/fonts/switzer",
+      "manifestSha256": "ea86461bd4528d17c7aaddf2f7ddb0b1996fc1a675fb79364908136432d2f3c3",
+      "pageSha256": "cc3144f713d91297fb9d5aba72673993bfbe97f8c4a4b28c3ef0d74efcb7fa3f",
+      "palette": [
+        "#54575B",
+        "#202124",
+        "#FFFFFF"
+      ],
+      "release": "main-41",
+      "rightsBasis": "Desk typesetting in Switzer under the ITF Free Font License.",
+      "servedSha256": "7328b7f7b6ff0cf1d434de29ba743c9697f33f6a346ffaa3e0a1f840bd052bba",
+      "sourceUrl": "https://www.fontshare.com/fonts/switzer"
+    },
+    {
+      "action": "replaced",
+      "assetId": "973dc15b47f41b37737dc02a5035ca203a69c06ae1ba72485a33e9b0c2b54e95",
+      "at": "2026-11-28T12:52:54.658804+00:00",
+      "attempts": [],
+      "author": "uncanny.news",
+      "chart": {
+        "sourceDate": "2026-11-27",
+        "type": "bars"
+      },
+      "credit": "Chart by uncanny.news using data from Ampixa model card",
+      "creditUrl": "https://huggingface.co/ampixa/talkinghead",
+      "date": "2026-11-28",
+      "finalSize": [
+        1440,
+        1080
+      ],
+      "focalPoint": {
+        "x": 50,
+        "y": 50
+      },
+      "grid": null,
+      "kind": "chart",
+      "license": null,
+      "licenseUrl": null,
+      "manifestSha256": "fa521c65cb85a4e0e9bc12201bc0aa5c0432ea0e1655c4e728a4ec6fb66a66af",
+      "pageSha256": "06d7e5997ee2d59567687a1c77fac667fdc39f913c717d56f92763f5e2f599ce",
+      "palette": null,
+      "release": "main-69",
+      "servedSha256": "51f3079bcb08a8938f6e653b1973b810293fb9df6e01e7a4ef1fac78b94178cb",
+      "sourceUrl": "https://huggingface.co/ampixa/talkinghead"
+    }
+  ],
+  "slug": "ampixa-talkinghead-lip-sync-benchmark-clarification"
+}

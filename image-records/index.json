@@ -1,0 +1,33 @@
+{
+  "asOf": "2026-11-28T13:14:39.156553+00:00",
+  "metrics": {
+    "attempts": 426,
+    "byDisposition": {
+      "pending": 14,
+      "previously-selected": 2,
+      "selected": 164,
+      "superseded": 15,
+      "unknown": 1,
+      "unselected": 230
+    },
+    "byKind": {
+      "chart": 51,
+      "editorial-still": 1,
+      "graphic": 2,
+      "photo": 62,
+      "pixel-portrait": 164,
+      "study-figure": 6
+    },
+    "costByBasisUSD": {
+      "dimension-based estimate": "0.060",
+      "provider-metered units × rate": "2.496"
+    },
+    "illustratedStories": 286,
+    "knownCostAttempts": 426,
+    "knownSpendUSD": "2.556",
+    "stories": 286,
+    "uniqueCurrentAssets": 285,
+    "unknownCostAttempts": 0
+  },
+  "schemaVersion": 1
+}

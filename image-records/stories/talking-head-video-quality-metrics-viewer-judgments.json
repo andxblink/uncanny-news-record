@@ -1,0 +1,66 @@
+{
+  "events": [
+    {
+      "action": "added",
+      "alt": "Topic: Viewer ratings",
+      "assetId": "d6dd29a0e9adc72e1f0fb0e670d69b2b1b35ca943de6136dbf5c920372d43433",
+      "at": "2026-11-28T11:00:58.068542+00:00",
+      "attempts": [],
+      "author": "uncanny.news desk",
+      "credit": "Typography by uncanny.news",
+      "creditUrl": "https://arxiv.org/abs/2403.06421",
+      "date": "2026-11-28",
+      "finalSize": [
+        1800,
+        1350
+      ],
+      "focalPoint": {
+        "x": 50,
+        "y": 50
+      },
+      "grid": null,
+      "kind": "typography",
+      "license": "Original typography using Switzer under the ITF Free Font License",
+      "licenseUrl": "https://www.fontshare.com/fonts/switzer",
+      "manifestSha256": "088d07c7c779abf7c8afddbbb29900ddb050d802092e31a77366cedee5a36b98",
+      "pageSha256": "11ca3b448285f1d10922cf0d40b3ae118f665d84de24bcd7aa6354f8c31cf3bd",
+      "palette": null,
+      "release": "main-55",
+      "servedSha256": "10a147d818440b4b903d4e0c4c4ccf7d49fd4e6b0d3063df71e03f4db47b68d2",
+      "sourceUrl": "https://arxiv.org/abs/2403.06421"
+    },
+    {
+      "action": "replaced",
+      "assetId": "91f55e4b8056f5851759ca5d7a9efa145767b38fa580e9c9b96137a457989b36",
+      "at": "2026-11-28T12:52:54.658804+00:00",
+      "attempts": [],
+      "author": "uncanny.news",
+      "chart": {
+        "sourceDate": "2024-03-11",
+        "type": "bars"
+      },
+      "credit": "Chart by uncanny.news using data from Zhang et al., arXiv",
+      "creditUrl": "https://arxiv.org/html/2403.06421",
+      "date": "2026-11-28",
+      "finalSize": [
+        1440,
+        1080
+      ],
+      "focalPoint": {
+        "x": 50,
+        "y": 50
+      },
+      "grid": null,
+      "kind": "chart",
+      "license": null,
+      "licenseUrl": null,
+      "manifestSha256": "fa521c65cb85a4e0e9bc12201bc0aa5c0432ea0e1655c4e728a4ec6fb66a66af",
+      "pageSha256": "0361a3cc900e89ce8a0cbf234b655381f6e6fc055859fc6dc5d6597a06472ef1",
+      "palette": null,
+      "release": "main-69",
+      "servedSha256": "4e5150f9e2b2d66d4866c2b6a6813303d4b4436f01dc5f81655c3747daeb6c74",
+      "sourceUrl": "https://arxiv.org/html/2403.06421"
+    }
+  ],
+  "slug": "talking-head-video-quality-metrics-viewer-judgments"
+}

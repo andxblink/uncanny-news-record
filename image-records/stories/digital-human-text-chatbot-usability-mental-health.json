@@ -1,0 +1,66 @@
+{
+  "events": [
+    {
+      "action": "added",
+      "alt": "Source: PubMed",
+      "assetId": "e756d59e1c53d20db2a2d0cf609ba7660095b18f62dcda2f18de928d08409149",
+      "at": "2026-11-28T10:08:31.536318+00:00",
+      "attempts": [],
+      "author": "uncanny.news",
+      "credit": "Typography by uncanny.news",
+      "creditUrl": "https://pubmed.ncbi.nlm.nih.gov/38683664/",
+      "date": "2026-11-28",
+      "finalSize": [
+        1800,
+        1350
+      ],
+      "focalPoint": {
+        "x": 50,
+        "y": 50
+      },
+      "grid": null,
+      "kind": "typography",
+      "license": null,
+      "licenseUrl": null,
+      "manifestSha256": "ea86461bd4528d17c7aaddf2f7ddb0b1996fc1a675fb79364908136432d2f3c3",
+      "pageSha256": "7bc108ac3047d973634af81f16f5d9c47637be2532e4c63a4ecb6efa0ad15ae6",
+      "palette": null,
+      "release": "main-41",
+      "servedSha256": "62576c8bc7a7161e0496bc704bb2172c5a7cc57007e34bac9af1aa0996a4979e",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/38683664/"
+    },
+    {
+      "action": "replaced",
+      "assetId": "2d7ad5ed5d683db322ba9a32a2aad45a1854afeb6f7145288a602a887d72d112",
+      "at": "2026-11-28T12:52:54.658804+00:00",
+      "attempts": [],
+      "author": "uncanny.news",
+      "chart": {
+        "sourceDate": "2024-04-29",
+        "type": "bars"
+      },
+      "credit": "Chart by uncanny.news using data from Thunström et al., JMIR Human Factors",
+      "creditUrl": "https://humanfactors.jmir.org/2024/1/e54581/",
+      "date": "2026-11-28",
+      "finalSize": [
+        1440,
+        1080
+      ],
+      "focalPoint": {
+        "x": 50,
+        "y": 50
+      },
+      "grid": null,
+      "kind": "chart",
+      "license": null,
+      "licenseUrl": null,
+      "manifestSha256": "fa521c65cb85a4e0e9bc12201bc0aa5c0432ea0e1655c4e728a4ec6fb66a66af",
+      "pageSha256": "f3eee8250240bac90ad7ca6fd6a1ed9dbeabe8c434f34020c7484e0767bb3a2c",
+      "palette": null,
+      "release": "main-69",
+      "servedSha256": "92468a00f844f0f1e9a89bcda1574494f94e0c402db13a05deeb26a640a62ac7",
+      "sourceUrl": "https://humanfactors.jmir.org/2024/1/e54581/"
+    }
+  ],
+  "slug": "digital-human-text-chatbot-usability-mental-health"
+}

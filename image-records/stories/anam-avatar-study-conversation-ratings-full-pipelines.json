@@ -1,0 +1,65 @@
+{
+  "events": [
+    {
+      "action": "added",
+      "alt": "Source: Anam",
+      "assetId": "9afba321e3626126a8a3ba30478d0f1c0e7052b5b6bcff192cbfe7ea352cb25f",
+      "at": "2026-11-28T10:08:31.536318+00:00",
+      "attempts": [],
+      "author": "uncanny.news",
+      "credit": "Typography by uncanny.news",
+      "creditUrl": "https://anam.ai/tools/avatar-quality-benchmark",
+      "date": "2026-11-28",
+      "finalSize": [
+        1800,
+        1350
+      ],
+      "focalPoint": {
+        "x": 50,
+        "y": 50
+      },
+      "grid": null,
+      "kind": "typography",
+      "license": null,
+      "licenseUrl": null,
+      "manifestSha256": "ea86461bd4528d17c7aaddf2f7ddb0b1996fc1a675fb79364908136432d2f3c3",
+      "pageSha256": "255bb5875fbd424f4484a7655fccc15ee2334d18003ddcdd3db2c346f8379190",
+      "palette": null,
+      "release": "main-41",
+      "servedSha256": "169691c0df7e51fe6c46d3744510747a3ce2974aaa82ccd1638b5e1a6e32988d",
+      "sourceUrl": "https://anam.ai/tools/avatar-quality-benchmark"
+    },
+    {
+      "action": "replaced",
+      "assetId": "b7010b5ae3c9e00f3aecd599d7ad9e35854a28390b60389181047bc406f5d3f0",
+      "at": "2026-11-28T12:52:54.658804+00:00",
+      "attempts": [],
+      "author": "uncanny.news",
+      "chart": {
+        "type": "bars"
+      },
+      "credit": "Chart by uncanny.news using data from Anam",
+      "creditUrl": "https://anam.ai/tools/avatar-quality-benchmark",
+      "date": "2026-11-28",
+      "finalSize": [
+        1440,
+        1080
+      ],
+      "focalPoint": {
+        "x": 50,
+        "y": 50
+      },
+      "grid": null,
+      "kind": "chart",
+      "license": null,
+      "licenseUrl": null,
+      "manifestSha256": "fa521c65cb85a4e0e9bc12201bc0aa5c0432ea0e1655c4e728a4ec6fb66a66af",
+      "pageSha256": "15d0b6e983bcedc4bdedde6a0a507e40bc5796572f85f753a90bef9dcf0d3a48",
+      "palette": null,
+      "release": "main-69",
+      "servedSha256": "0def8119bb682ff76019053517ef3d86ca27b76f4b5d37c8b69f7fc4fcff5344",
+      "sourceUrl": "https://anam.ai/tools/avatar-quality-benchmark"
+    }
+  ],
+  "slug": "anam-avatar-study-conversation-ratings-full-pipelines"
+}

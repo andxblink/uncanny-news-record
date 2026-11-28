@@ -1,0 +1,102 @@
+{
+  "events": [
+    {
+      "action": "added",
+      "alt": "Source: ACM",
+      "assetId": "b99a700b02a74053902af4eb4fd504c83d09a21489d03d7b3a376f4fd4e4abba",
+      "at": "2026-11-28T10:08:31.536318+00:00",
+      "attempts": [],
+      "author": "uncanny.news",
+      "credit": "Typography by uncanny.news",
+      "creditUrl": "https://doi.org/10.1145/3871837",
+      "date": "2026-11-28",
+      "finalSize": [
+        1800,
+        1350
+      ],
+      "focalPoint": {
+        "x": 50,
+        "y": 50
+      },
+      "grid": null,
+      "kind": "typography",
+      "license": null,
+      "licenseUrl": null,
+      "manifestSha256": "ea86461bd4528d17c7aaddf2f7ddb0b1996fc1a675fb79364908136432d2f3c3",
+      "pageSha256": "8a4d2e8c76370b17d227d06835c9a7a4f8bcc28e1df78ff1b887938dff1de77c",
+      "palette": null,
+      "release": "main-41",
+      "servedSha256": "1559bb5d3c9317520d23ed5dd0a57080df2050176f650e1ac8c210bc756bcb53",
+      "sourceUrl": "https://doi.org/10.1145/3871837"
+    },
+    {
+      "action": "replaced",
+      "alt": "Fictional shopper looking down at a shoe in blue pixels",
+      "assetId": "6b970fadfc1a6cd2b27cabb7432005d899debc29a4619274c38233a98b84446c",
+      "at": "2026-11-28T11:55:48.809335+00:00",
+      "attempts": [],
+      "author": "uncanny.news",
+      "credit": "AI-generated illustration by uncanny.news",
+      "creditUrl": "https://uncanny.news/legal/ai-disclosure/",
+      "date": "2026-11-28",
+      "finalSize": [
+        1344,
+        1008
+      ],
+      "focalPoint": {
+        "x": 54,
+        "y": 40
+      },
+      "grid": [
+        64,
+        48
+      ],
+      "kind": "pixel-portrait",
+      "license": null,
+      "licenseUrl": null,
+      "manifestSha256": "5efc0ed6a6f7c44156343ca946bfcb12e43b8b8b6a0ab9961026c4288767a684",
+      "pageSha256": "117deea4845787218f096679cbf08db3b0d6418db356514c536a36f2764e52ae",
+      "palette": [
+        "#4E74DE",
+        "#F5F8FF"
+      ],
+      "release": "main-64",
+      "rightsBasis": "Desk-generated illustration. This record contains metadata only.",
+      "servedSha256": "6b970fadfc1a6cd2b27cabb7432005d899debc29a4619274c38233a98b84446c",
+      "sourceUrl": null
+    },
+    {
+      "action": "replaced",
+      "assetId": "2290903404f32b2ed7c9d4df3c347cebfb13dad148835d46786ab2066a10382b",
+      "at": "2026-11-28T12:52:54.658804+00:00",
+      "attempts": [],
+      "author": "uncanny.news",
+      "chart": {
+        "sourceDate": "2026-11-25",
+        "type": "part-to-whole"
+      },
+      "credit": "Chart by uncanny.news using data from Chatterjee et al., ACM",
+      "creditUrl": "https://api.crossref.org/works/10.1145%2F3871837",
+      "date": "2026-11-28",
+      "finalSize": [
+        1440,
+        1080
+      ],
+      "focalPoint": {
+        "x": 50,
+        "y": 50
+      },
+      "grid": null,
+      "kind": "chart",
+      "license": null,
+      "licenseUrl": null,
+      "manifestSha256": "fa521c65cb85a4e0e9bc12201bc0aa5c0432ea0e1655c4e728a4ec6fb66a66af",
+      "pageSha256": "39a125faa394c26c625e4634d620b9e88f417486cb7f61a1aa7caef352683e3d",
+      "palette": null,
+      "release": "main-69",
+      "servedSha256": "f16011254cc353776d385060a3931274d6bb649df127543486a29400f98e71d1",
+      "sourceUrl": "https://api.crossref.org/works/10.1145%2F3871837"
+    }
+  ],
+  "slug": "avatar-resemblance-virtual-shoe-shopping-comfort"
+}

@@ -1,0 +1,66 @@
+{
+  "events": [
+    {
+      "action": "added",
+      "alt": "Source: arXiv",
+      "assetId": "e204a3868e43886537ae6f9502c32af2251b6f9556200426210070d099797ab1",
+      "at": "2026-11-28T10:08:31.536318+00:00",
+      "attempts": [],
+      "author": "uncanny.news",
+      "credit": "Typography by uncanny.news",
+      "creditUrl": "https://arxiv.org/abs/2611.32413v1",
+      "date": "2026-11-28",
+      "finalSize": [
+        1800,
+        1350
+      ],
+      "focalPoint": {
+        "x": 50,
+        "y": 50
+      },
+      "grid": null,
+      "kind": "typography",
+      "license": null,
+      "licenseUrl": null,
+      "manifestSha256": "ea86461bd4528d17c7aaddf2f7ddb0b1996fc1a675fb79364908136432d2f3c3",
+      "pageSha256": "0265b9322e67c3fff44509659d5874cd2f410f73dabed8eb5e7082a6deb74816",
+      "palette": null,
+      "release": "main-41",
+      "servedSha256": "6876337ea82ef2a35cb3a9bc93d30bddbd99f12a006c4a22ced5430f0c9bbd8f",
+      "sourceUrl": "https://arxiv.org/abs/2611.32413v1"
+    },
+    {
+      "action": "replaced",
+      "assetId": "2de44ba8a6578d8f205fa1b7047c7e964b238dc8b96bf7dcbef1316ef8dd4ebf",
+      "at": "2026-11-28T12:52:54.658804+00:00",
+      "attempts": [],
+      "author": "uncanny.news",
+      "chart": {
+        "sourceDate": "2026-11-24",
+        "type": "bars"
+      },
+      "credit": "Chart by uncanny.news using data from Kaneko et al., table II",
+      "creditUrl": "https://arxiv.org/html/2611.32413v1",
+      "date": "2026-11-28",
+      "finalSize": [
+        1440,
+        1080
+      ],
+      "focalPoint": {
+        "x": 50,
+        "y": 50
+      },
+      "grid": null,
+      "kind": "chart",
+      "license": null,
+      "licenseUrl": null,
+      "manifestSha256": "fa521c65cb85a4e0e9bc12201bc0aa5c0432ea0e1655c4e728a4ec6fb66a66af",
+      "pageSha256": "85ccd1cdb560d1c5539cb42dabd888620818369377b4d60e5b30d5618f000dbc",
+      "palette": null,
+      "release": "main-69",
+      "servedSha256": "8f734992b10e2db7bb2c36048cc160ef52e464403a6209cf5e52b3940e315973",
+      "sourceUrl": "https://arxiv.org/html/2611.32413v1"
+    }
+  ],
+  "slug": "musculoskeletal-face-robot-skin-action-units"
+}

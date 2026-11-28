@@ -1,0 +1,66 @@
+{
+  "events": [
+    {
+      "action": "added",
+      "alt": "Source: YouGov",
+      "assetId": "7be2d2eb8e34cdf3b1c12c1125b41a71e24576393eeb2ece107a6903679dbea4",
+      "at": "2026-11-28T10:08:31.536318+00:00",
+      "attempts": [],
+      "author": "uncanny.news",
+      "credit": "Typography by uncanny.news",
+      "creditUrl": "https://yougov.com/en-us/daily-results/20221201-6cff8-2",
+      "date": "2026-11-28",
+      "finalSize": [
+        1800,
+        1350
+      ],
+      "focalPoint": {
+        "x": 50,
+        "y": 50
+      },
+      "grid": null,
+      "kind": "typography",
+      "license": null,
+      "licenseUrl": null,
+      "manifestSha256": "ea86461bd4528d17c7aaddf2f7ddb0b1996fc1a675fb79364908136432d2f3c3",
+      "pageSha256": "c4eefdd58abf6c46feb34fe83f6c6e09dd8c0e08c85e0e3c7e585700a5e589c7",
+      "palette": null,
+      "release": "main-41",
+      "servedSha256": "f0bb6916680646760f08993438c189aa260410380a0a6035b4015776ce52fb05",
+      "sourceUrl": "https://yougov.com/en-us/daily-results/20221201-6cff8-2"
+    },
+    {
+      "action": "replaced",
+      "assetId": "4dc504efe59b96c2f47cb2589b42c106e178107237c621b607d2ccfc48720cc0",
+      "at": "2026-11-28T12:52:54.658804+00:00",
+      "attempts": [],
+      "author": "uncanny.news",
+      "chart": {
+        "sourceDate": "2022-12-01",
+        "type": "bars"
+      },
+      "credit": "Chart by uncanny.news using data from YouGov",
+      "creditUrl": "https://yougov.com/en-us/daily-results/20221201-6cff8-2",
+      "date": "2026-11-28",
+      "finalSize": [
+        1440,
+        1080
+      ],
+      "focalPoint": {
+        "x": 50,
+        "y": 50
+      },
+      "grid": null,
+      "kind": "chart",
+      "license": null,
+      "licenseUrl": null,
+      "manifestSha256": "fa521c65cb85a4e0e9bc12201bc0aa5c0432ea0e1655c4e728a4ec6fb66a66af",
+      "pageSha256": "87f7af6e8c59c7950f7bee4f0676fa1b55e50473deaf27b90095b94082e6ac1b",
+      "palette": null,
+      "release": "main-69",
+      "servedSha256": "c9068a453530afeba3293a7aaf21c1e2124ea0debb73c35b0509e042cd7ad8c8",
+      "sourceUrl": "https://yougov.com/en-us/daily-results/20221201-6cff8-2"
+    }
+  ],
+  "slug": "yougov-synthetic-narration-exposure-future-voices"
+}

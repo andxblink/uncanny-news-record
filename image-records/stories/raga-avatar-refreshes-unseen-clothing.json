@@ -1,0 +1,66 @@
+{
+  "events": [
+    {
+      "action": "added",
+      "alt": "Topic: Avatar clothing",
+      "assetId": "5ff065d7932e363847d3a5738700638a69d10768dce745fb7664c755f5dac401",
+      "at": "2026-11-28T10:41:10.045424+00:00",
+      "attempts": [],
+      "author": "uncanny.news desk",
+      "credit": "Typography by uncanny.news",
+      "creditUrl": "https://arxiv.org/abs/2611.29026v1",
+      "date": "2026-11-28",
+      "finalSize": [
+        1800,
+        1350
+      ],
+      "focalPoint": {
+        "x": 50,
+        "y": 50
+      },
+      "grid": null,
+      "kind": "typography",
+      "license": "Original desk artwork using Switzer under the ITF Free Font License",
+      "licenseUrl": "https://www.fontshare.com/fonts/switzer",
+      "manifestSha256": "1d746799b5394860d795f1c3e3951e6218934e6fd98999aeeafeaf6ce5bd0f22",
+      "pageSha256": "4dff81d7c2051583b75b25b3c2bd2341fbca2db013a8f234d7e586e5cd6ff2af",
+      "palette": null,
+      "release": "main-48",
+      "servedSha256": "baf5aa6c8142914ba974d4475e50d12720cc1ce32e21fdaa9fa3310de6d91996",
+      "sourceUrl": "https://arxiv.org/abs/2611.29026v1"
+    },
+    {
+      "action": "replaced",
+      "assetId": "bb8e8083d10648e84a29310a2369c78bb64aa4ef38547f90727018889f75fa75",
+      "at": "2026-11-28T12:52:54.658804+00:00",
+      "attempts": [],
+      "author": "uncanny.news",
+      "chart": {
+        "sourceDate": "2026-11-21",
+        "type": "bars"
+      },
+      "credit": "Chart by uncanny.news using data from RAGA preprint",
+      "creditUrl": "https://arxiv.org/html/2611.29026v1",
+      "date": "2026-11-28",
+      "finalSize": [
+        1440,
+        1080
+      ],
+      "focalPoint": {
+        "x": 50,
+        "y": 50
+      },
+      "grid": null,
+      "kind": "chart",
+      "license": null,
+      "licenseUrl": null,
+      "manifestSha256": "fa521c65cb85a4e0e9bc12201bc0aa5c0432ea0e1655c4e728a4ec6fb66a66af",
+      "pageSha256": "4adda69e16fe6812218f8c4ecfccf9a9d509245f51f62a1e36555cd168434207",
+      "palette": null,
+      "release": "main-69",
+      "servedSha256": "34739dc9f637d799a581ed30f603e91fd36de77eb834d7096ef9049b2b2bcde3",
+      "sourceUrl": "https://arxiv.org/html/2611.29026v1"
+    }
+  ],
+  "slug": "raga-avatar-refreshes-unseen-clothing"
+}

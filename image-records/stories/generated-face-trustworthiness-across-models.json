@@ -1,0 +1,74 @@
+{
+  "events": [
+    {
+      "action": "added",
+      "alt": "Source: PubMed",
+      "assetId": "ceb34da9cabf812969fc1ff62b28cd2aebf49b95fcbc848fe743c6bdd9528ad3",
+      "at": "2026-11-28T10:08:31.536318+00:00",
+      "attempts": [],
+      "author": "uncanny.news",
+      "credit": "Typography by uncanny.news",
+      "creditUrl": "https://pubmed.ncbi.nlm.nih.gov/42411878/",
+      "date": "2026-11-28",
+      "finalSize": [
+        1800,
+        1350
+      ],
+      "focalPoint": {
+        "x": 50,
+        "y": 50
+      },
+      "grid": null,
+      "kind": "typography",
+      "license": null,
+      "licenseUrl": null,
+      "manifestSha256": "ea86461bd4528d17c7aaddf2f7ddb0b1996fc1a675fb79364908136432d2f3c3",
+      "pageSha256": "b864b7dd263dbba15e73566f55d4b157fa52913ee4c59d4f3919ea8bd72b18ae",
+      "palette": null,
+      "release": "main-41",
+      "servedSha256": "e2997933119d4e17a6f06046b11f7d2a9f650ace02b7843456f70dce2e3ced8c",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42411878/"
+    },
+    {
+      "action": "replaced",
+      "alt": "A set of face portraits in blue pixels",
+      "assetId": "3d44416d52e393d5cc95482d5f535d225ae3c1bbb984d7e3160801cbd1d22af5",
+      "at": "2026-11-28T12:38:08.469707+00:00",
+      "attempts": [],
+      "author": "uncanny.news",
+      "credit": "AI-generated illustration by uncanny.news",
+      "creditUrl": "https://uncanny.news/legal/ai-disclosure/",
+      "date": "2026-11-28",
+      "finalSize": [
+        1344,
+        1008
+      ],
+      "focalPoint": {
+        "x": 54,
+        "y": 52
+      },
+      "grid": [
+        64,
+        48
+      ],
+      "kind": "pixel-portrait",
+      "license": null,
+      "licenseUrl": null,
+      "manifestSha256": "ba50ae69f84a13033acc9fa8e954474472ba0aba09f214ce2799a8fb1509b92e",
+      "pageSha256": "371c50062c879d25a1b57219159588f2df1b1bd34a066a6785ecc2ade6e7e688",
+      "palette": [
+        "#4E74DE",
+        "#F5F8FF"
+      ],
+      "release": "main-68",
+      "rightsBasis": "Desk-generated illustration. This record contains metadata only.",
+      "servedSha256": "3d44416d52e393d5cc95482d5f535d225ae3c1bbb984d7e3160801cbd1d22af5",
+      "sourceDimensions": [
+        1408,
+        1056
+      ],
+      "sourceUrl": null
+    }
+  ],
+  "slug": "generated-face-trustworthiness-across-models"
+}

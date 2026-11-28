@@ -1332,7 +1332,8 @@
     "events/base-full-duplex-avatar-listening-motion/0006-review.json",
     "events/base-full-duplex-avatar-listening-motion/0007-rewrite.json",
     "events/base-full-duplex-avatar-listening-motion/0008-review.json",
-    "events/base-full-duplex-avatar-listening-motion/0009-publication.json"
+    "events/base-full-duplex-avatar-listening-motion/0009-publication.json",
+    "events/base-full-duplex-avatar-listening-motion/0010-live-check.json"
   ],
   "findings": {
     "1cd1af3bda288b0db0a1": {
@@ -1406,6 +1407,10 @@
       "verdict": "partly"
     }
   },
+  "firstRelease": "main-59",
+  "firstVerifiedUTC": "2026-11-28T11:42:53.328053Z",
+  "latestRelease": "main-59",
+  "latestVerifiedUTC": "2026-11-28T11:42:53.328053Z",
   "originalDate": "2026-11-23",
   "publishedDate": "2026-11-28",
   "sources": [

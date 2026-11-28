@@ -1,0 +1,301 @@
+{
+  "at": "2026-11-28T11:40:55.676000Z",
+  "claims": [
+    {
+      "claim": "BASE gives voice AIs a full-body avatar without reading their internal states",
+      "evidence": "The abstract and Figure 2 place the full-body motion generator downstream of reply audio. It needs no access to token streams or hidden representations.",
+      "id": "1cd1af3bda288b0db0a1",
+      "source": "https://arxiv.org/html/2611.30388v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A layer animates an avatar from reply audio and mic activity, driving three open voice models, a cloud API and a speech cascade without retraining.",
+      "evidence": "Section 3.1 identifies emitted reply audio and microphone activity. The abstract and Table 4 identify the three open models, cloud API and cascade and report reuse without retraining.",
+      "id": "28e1026024cd811f5de8",
+      "source": "https://arxiv.org/html/2611.30388v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The planned publication date is 28 November 2026 in Berlin.",
+      "evidence": "The date agrees with the Berlin calendar on the day of checking. Actual publication requires a release on that date.",
+      "id": "27a2d6edf6f8f3b569e3",
+      "source": "https://uncanny.news/legal/ai-disclosure/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The original paper is dated 2026-11-23.",
+      "evidence": "The arXiv record and submission history both date the first version to 23 November 2026.",
+      "id": "a0a7459d6ec0e6480371",
+      "source": "https://arxiv.org/abs/2611.30388v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Researchers at United Arab Emirates University have described a system that gives a talking AI a moving 3D body without reading the AI's tokens or internal states.",
+      "evidence": "The author affiliations identify United Arab Emirates University. Figure 2 shows an external motion generator and renderer that need no dialogue-model internals.",
+      "id": "aa0978238ee3b454f4e4",
+      "source": "https://arxiv.org/html/2611.30388v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The paper, BASE: A Backend-Agnostic Streaming Embodiment Layer for Full-Duplex Conversational Avatars, by Chenye Yang, Jin Jiang and Shengcai Liao, was posted to arXiv on 23 November 2026.",
+      "evidence": "The title block and first-version history identify the full paper title, the three authors and the submission date.",
+      "id": "276ef603aebbad35f854",
+      "source": "https://arxiv.org/abs/2611.30388v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Spoken dialogue models can now listen and speak at the same time, a mode known as full duplex.",
+      "evidence": "The introduction describes real-time dialogue systems capable of concurrent listening and speech.",
+      "id": "14cf663f92148cd382e6",
+      "source": "https://arxiv.org/html/2611.30388v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A convincing avatar for one needs full-body gestures, signs of listening and sensible handling of interruptions.",
+      "evidence": "The introduction frames gestures, listener feedback and interruption handling as requirements for full-body dialogue avatars.",
+      "id": "b915bc48b5dcf5c49b1b",
+      "source": "https://arxiv.org/html/2611.30388v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "According to the authors, existing approaches tie the motion generator to one dialogue model by reading its internal states or training speech and motion together.",
+      "evidence": "The abstract and related work identify tightly coupled designs using hidden states, internal tokens or joint training.",
+      "id": "b43a1d566b1db8a0f3a3",
+      "source": "https://arxiv.org/html/2611.30388v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The motion part then has to be retrained whenever the dialogue model changes, and it cannot be attached to cloud services that expose only audio.",
+      "evidence": "The introduction describes these portability limits for coupled generators that depend on a particular model or access to its internals.",
+      "id": "bf8c2c66e68026f3bfc2",
+      "source": "https://arxiv.org/html/2611.30388v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "BASE takes the opposite route.",
+      "evidence": "Figure 2 shows an audio interface decoupling motion generation from the dialogue model.",
+      "id": "61f699564aae586d76e1",
+      "source": "https://arxiv.org/html/2611.30388v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Its only input from the dialogue model is the audio it produces.",
+      "evidence": "Section 3.1 identifies emitted speech as the interface to the dialogue backend.",
+      "id": "f3934f2a88742491a143",
+      "source": "https://arxiv.org/html/2611.30388v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A conversation state manager, driven by that reply audio and by voice activity on the user's microphone, switches between speaking, listening, idling, barge-in and turns the AI starts itself.",
+      "evidence": "The state-manager paragraph in Section 3.1 identifies the microphone detector and reply-audio events. It describes idle, listening, speaking, barge-in and proactive turns.",
+      "id": "af342d775c907930bc9d",
+      "source": "https://arxiv.org/html/2611.30388v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "To run a gesture model built for offline 2-second clips on live speech, the authors generate motion in overlapping sliding windows.",
+      "evidence": "Figure 2 and Section 3 describe overlapping continuation windows for a generator trained on two-second segments.",
+      "id": "a323400e629de25bb4d6",
+      "source": "https://arxiv.org/html/2611.30388v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "They trace the remaining gap between live and offline motion to errors building up in the model's own motion history, and reduce it with a training step they call Drift-Aware History Perturbation.",
+      "evidence": "Sections 4.2 and 3.3 attribute residual drift in this generator to accumulated history errors and describe Drift-Aware History Perturbation. The introduction gives approximately 50 minutes on one GPU for this stage.",
+      "id": "833de80140856d64d1f8",
+      "source": "https://arxiv.org/html/2611.30388v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "On the BEAT2 motion dataset, the authors report a motion-quality score (FGD, where lower is better) of 0.342 for streaming BASE, against 0.333 for MIBURI, a method coupled to a dialogue model's internal tokens.",
+      "evidence": "Table 2 compares 249 BEAT2 test clips for speakers in MIBURI’s training set. Lower FGD is better. MIBURI scores 0.333 and streaming BASE averages 0.342. MIBURI uses internal dialogue tokens.",
+      "id": "907b50df54b1589fca4f",
+      "source": "https://arxiv.org/html/2611.30388v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "They describe the two as on par.",
+      "evidence": "Section 4 describes the two streaming scores as comparable. This is the authors’ characterization.",
+      "id": "88c1a74382f1f131d6d8",
+      "source": "https://arxiv.org/html/2611.30388v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "In a forced-choice study, viewers preferred BASE's body motion over MIBURI's in 82% of judgments, according to the abstract.",
+      "evidence": "The abstract gives 82%. Figure 5 labels the MIBURI bars 82 for overall preference, 77 for naturalness and 76 for fit to speech. Section 4.6 gives 17 × 6 = 102 overall choices. The compatible tally is 84/102, or 82.35% before rounding. The separate 16/17 result counts people.",
+      "id": "4a189a8ba6b5b234ab3f",
+      "source": "https://arxiv.org/html/2611.30388v1#S4.F5",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The full paper gives the study's scale.",
+      "evidence": "Section 4.6 and Figure 5 specify the recruitment, exclusions and number of segments per comparison.",
+      "id": "0950fcab732d94850673",
+      "source": "https://arxiv.org/html/2611.30388v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Twenty university volunteers aged 20 to 30 took part, three were excluded after failing an attention check, and results come from the remaining 17, with six clips per comparison.",
+      "evidence": "Section 4.6 reports 20 university participants aged 20 through 30 and three attention-check exclusions. Figure 5 uses the remaining 17 raters and six clips per comparison.",
+      "id": "d6d7c67816b17379e931",
+      "source": "https://arxiv.org/html/2611.30388v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The authors write that the clips were short, body-only and driven by human speech, so the study does not measure conversational experience, facial animation or latency.",
+      "evidence": "Section 4.6 limits the human study to short human-speech body-motion comparisons and excludes the three other outcomes named here.",
+      "id": "a17eca5b805daf6e818a",
+      "source": "https://arxiv.org/html/2611.30388v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Without retraining, the same layer drove five backends in live tests, according to Section 4.4 and Table 4: three open full-duplex dialogue models (PersonaPlex, FLM-Audio and MiniCPM-o 4.5), the Gemini Live cloud API, and a cascade of separate speech recognition, language and text-to-speech models.",
+      "evidence": "Table 4 lists five backends. The implementation identifies Whisper, Qwen2.5-7B and CosyVoice 2 as the three components of the single cascade. Section 4.4 reports unchanged embodiment weights.",
+      "id": "438dee4105ab56ca5282",
+      "source": "https://arxiv.org/html/2611.30388v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The test system used two RTX 5090 GPUs.",
+      "evidence": "Section 4.4 assigns one RTX 5090 to backend and motion generation and a second to rendering.",
+      "id": "4e8789b6b0c9f7e61783",
+      "source": "https://arxiv.org/html/2611.30388v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "On the two backends that emit audio in 80 ms frames, the layer added about 0.75 seconds of latency.",
+      "evidence": "Table 4 reports 80 ms output units for PersonaPlex and FLM-Audio. Their first-window and synchronization delays sum to 0.54 + 0.21 = 0.75 seconds. This is additional delay after backend onset.",
+      "id": "18f5e4ccf57ae85176c7",
+      "source": "https://arxiv.org/html/2611.30388v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Motion driven by the cascade's synthetic speech scored worse, which the authors trace to text-to-speech prosody in Appendix B.",
+      "evidence": "Table 4 reports FGD 2.21 for the cascade versus 0.90 to 1.33 for the other backends. Section 4.4 and Appendix B attribute the difference to the synthesized speech’s prosody.",
+      "id": "72ca12109fe9529a79e7",
+      "source": "https://arxiv.org/html/2611.30388v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "In Section 5, the authors write that because the layer reads audio alone, motion quality depends on the prosody of the input speech, and gestures chosen purely for what the words mean are out of reach.",
+      "evidence": "Section 5 limits the restriction to purely semantic gestures. It also attributes differences in motion quality to input prosody. Section 3.1 describes separate listener feedback.",
+      "id": "edf2ddf1725753c7d17a",
+      "source": "https://arxiv.org/html/2611.30388v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Turn-taking relies on voice activity detection, so open settings would need echo cancellation or speaker-aware detection.",
+      "evidence": "The limitations and Appendix A discuss voice-activity errors and the need for echo cancellation or speaker-aware turn detection in open settings.",
+      "id": "f920e80a232c343ce639",
+      "source": "https://arxiv.org/html/2611.30388v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Listening behaviour does not yet respond to what the user actually says.",
+      "evidence": "The limitations section says listening behavior is independent of the meaning of the user’s utterance.",
+      "id": "82814c58927aceff665a",
+      "source": "https://arxiv.org/html/2611.30388v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The design choice matters for how synthetic people come across.",
+      "evidence": "Figure 2 illustrates how the system generates outward signs of speaking and listening. The sentence introduces the desk’s interpretation.",
+      "id": "f5d0703986dfdc7639a8",
+      "source": "https://arxiv.org/html/2611.30388v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Because the body follows the sound of the reply rather than the model's internals, the same gestures and listening cues can be attached to different voice AIs, whatever system produced the words.",
+      "evidence": "In the architecture of Section 3.1, reply-driven gestures and microphone-triggered listener feedback are reusable across backends. Table 4 demonstrates that portability. The passage makes no perceptual claim about attentiveness.",
+      "id": "a20ed91e46caa3cf180d",
+      "source": "https://arxiv.org/html/2611.30388v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "arXiv: BASE: A Backend-Agnostic Streaming Embodiment Layer for Full-Duplex Conversational Avatars (23 November 2026).",
+      "evidence": "The arXiv record supplies the title and version-one submission date.",
+      "id": "9d76af9cf9862ad8f263",
+      "source": "https://arxiv.org/abs/2611.30388v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "arXiv: BASE full text (HTML) (23 November 2026).",
+      "evidence": "The version banner on the full text gives the same arXiv identifier and the date 23 November 2026 as the abstract record.",
+      "id": "4023fd5670533d48b35c",
+      "source": "https://arxiv.org/html/2611.30388v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Topic: Listening motion",
+      "evidence": "The lettering on the topic card reads “Listening motion”. The linked paper describes this subject.",
+      "id": "3821be79bd9c0aa05913",
+      "source": "https://arxiv.org/abs/2611.30388v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": null,
+      "evidence": null,
+      "id": "6a496098696d393b64ca",
+      "source": "https://uncanny.news/legal/ai-disclosure/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "This post was written with AI.",
+      "evidence": "The editorial disclosure states that the desk uses AI to write every post.",
+      "id": "2bb41672aafbc2f35487",
+      "source": "https://uncanny.news/legal/ai-disclosure/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Every claim was checked against the linked sources.",
+      "evidence": "The submission records, full papers and cited supporting material were checked for this article. Study outcomes are reported results from the authors.",
+      "id": "beaec25350b2ee030b41",
+      "source": "https://uncanny.news/legal/ai-disclosure/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "It works from the speech the AI emits, plus voice activity on the user's microphone.",
+      "evidence": "Section 3.1 uses reply-audio events alongside a detector on the user microphone. The latter triggers listening feedback and helps detect interruptions.",
+      "id": "6acdd1561e699e48bb78",
+      "source": "https://arxiv.org/html/2611.30388v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": null,
+      "evidence": null,
+      "id": "7225d0805fc29f7eb0f5",
+      "source": "https://uncanny.news/legal/ai-disclosure/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The article was not publicly available at its story URL when checked.",
+      "evidence": "The story URL returned HTTP 404 and the publisher’s sitemap did not list it.",
+      "id": "a0065d682317fb0198b3",
+      "source": "https://uncanny.news/sitemap-0.xml",
+      "verdict": "supported"
+    },
+    {
+      "claim": "They propose, as future work, that transcripts of the emitted audio could supply such cues without coupling the layer to the backend.",
+      "evidence": "Section 5 presents transcription as a future option. The evaluated system uses audio.",
+      "id": "79a4e0c2beecc6ea98ca",
+      "source": "https://arxiv.org/html/2611.30388v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The table of live backends and the proposed transcript extension are linked at the respective claims.",
+      "evidence": "Section 4.4 and Table 4 are linked beside the live tests. The cascade result links to Appendix B, and the proposed use of transcripts links to Section 5.",
+      "id": "4d8a7285de3a3c4e33a6",
+      "source": "https://arxiv.org/html/2611.30388v1#S4.SS4",
+      "verdict": "supported"
+    }
+  ],
+  "decision": "PASS",
+  "effort": "high",
+  "kind": "review",
+  "model": "GPT-6.2 Astra",
+  "publicMarkdownSHA256": "93144266e28fc1552a6c622f50f4e1babe81e6761362fddc2376796aa0e607d3",
+  "retractions": {},
+  "role": "Checker",
+  "story": "base-full-duplex-avatar-listening-motion",
+  "terms": "CC BY 4.0 for original editorial text and data. Third-party quotations retain their original rights."
+}

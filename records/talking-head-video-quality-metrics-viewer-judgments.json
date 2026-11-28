@@ -1,9 +1,334 @@
 {
-  "assessments": [],
-  "events": [
-    "events/talking-head-video-quality-metrics-viewer-judgments/0001-draft.json"
+  "assessments": [
+    {
+      "checkedAt": "2026-11-28T10:48:47.154000Z",
+      "claim": "Viewers compared talking heads and common lip-sync measures frequently disagreed with them.",
+      "evidence": "Section 2.3 describes the paired judgments. Two SyncNet measures have low agreement scores in Table 3.",
+      "id": "2c9de7c71e2ec834ba24",
+      "source": "https://arxiv.org/pdf/2403.06421",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:48:47.154000Z",
+      "claim": "Fifteen lab viewers compared three aspects of generated videos. Several common metrics matched their preferences poorly.",
+      "evidence": "Sections 2.3 and 3 document the participants, tasks and comparison with model predictions.",
+      "id": "5ce2e4fb1582620909ca",
+      "source": "https://arxiv.org/pdf/2403.06421",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:48:47.154000Z",
+      "claim": "The intended Berlin publication day is 28 November 2026.",
+      "evidence": "The planned date matches the Berlin calendar day at review and the dated public edition. Actual publication requires a release on that day.",
+      "id": "2f5f8b9971f0dd21b618",
+      "source": "https://uncanny.news/legal/ai-disclosure/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:48:47.154000Z",
+      "claim": null,
+      "evidence": null,
+      "id": "6d7452ffc95fd4606ad7",
+      "source": "https://uncanny.news/legal/ai-disclosure/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:48:47.154000Z",
+      "claim": "The desk artwork reads “Viewer ratings”.",
+      "evidence": "The centered words match the alternative text and the centered focal point. The desk typography credit identifies the artwork maker. The linked source identifies the subject.",
+      "id": "c12cd77ae8b7fd3d7143",
+      "source": "https://arxiv.org/abs/2403.06421",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:48:47.154000Z",
+      "claim": "The story uses AI writing and its claims undergo source checking.",
+      "evidence": "The disclosure describes AI authorship and the claim review before publication. A check can identify a claim that needs correction.",
+      "id": "392157243dec43896dfe",
+      "source": "https://uncanny.news/legal/ai-disclosure/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:48:47.154000Z",
+      "claim": "The original arXiv posting was 11 March 2024.",
+      "evidence": "The submission history gives this date for version one.",
+      "id": "5d16c3fda0e94db2781b",
+      "source": "https://arxiv.org/abs/2403.06421",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:48:47.154000Z",
+      "claim": "Weixia Zhang and colleagues wrote the cited comparative study.",
+      "evidence": "The title and first author match the arXiv record and linked full text.",
+      "id": "1cfc3f78496cb59f8101",
+      "source": "https://arxiv.org/abs/2403.06421",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:48:47.154000Z",
+      "claim": "Researchers commonly use automated measures to evaluate talking-head generators.",
+      "evidence": "The introduction identifies fidelity and synchronization scores used in earlier work and questions their validation against human preferences.",
+      "id": "8c59a47497d2f0973b56",
+      "source": "https://arxiv.org/pdf/2403.06421",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:48:47.154000Z",
+      "claim": "Two standard visual metrics and two of three SyncNet metrics had agreement below one half.",
+      "evidence": "Tables 2 and 3 put PSNR, SSIM, LSE-D and LSE-C below 0.5. This is agreement with individual votes averaged across selected pairs.",
+      "id": "4d58528b8c7dff0cc429",
+      "source": "https://arxiv.org/pdf/2403.06421",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:48:47.154000Z",
+      "claim": "The four methods animated matched identities and audio.",
+      "evidence": "Sections 2.1 to 2.3 identify Wav2Lip, MakeItTalk, AD-NeRF and DFA-NeRF and pair different outputs for the same identity and audio.",
+      "id": "cd655bedd58e8cd40731",
+      "source": "https://arxiv.org/pdf/2403.06421",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:48:47.154000Z",
+      "claim": "The frame format was 256 by 256 pixels at 25 frames per second.",
+      "evidence": "Section 2.1 specifies the dimensions and frame rate of the processed source sequences.",
+      "id": "a6a6282b2ccf0ba9697d",
+      "source": "https://arxiv.org/pdf/2403.06421",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:48:47.154000Z",
+      "claim": "Fifteen viewers compared pairs on a 24-inch monitor under office lighting.",
+      "evidence": "Section 2.3 specifies the LCD display and an office with illumination around 200 lux.",
+      "id": "f4a01afcb40a77d1831f",
+      "source": "https://arxiv.org/pdf/2403.06421",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:48:47.154000Z",
+      "claim": "The three separate tasks concerned visual quality, lip synchronisation and natural head movement.",
+      "evidence": "Section 2.3 assigns one preference criterion per session. Each trial required choosing one of the two clips.",
+      "id": "1a9d0b8d085bdb3a7c74",
+      "source": "https://arxiv.org/pdf/2403.06421",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:48:47.154000Z",
+      "claim": "The study collected 2,700 judgments.",
+      "evidence": "Section 2.3 reports this total. Ten identities, six method pairs, three criteria and fifteen viewers account for the count.",
+      "id": "88b52f74888a8c755a4c",
+      "source": "https://arxiv.org/pdf/2403.06421",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:48:47.154000Z",
+      "claim": "Wav2Lip used a lip-sync discriminator, performed well on synchronisation and had difficulty animating the rest of the face.",
+      "evidence": "Sections 2.2 and 2.4 describe SyncNet training, strong lip performance and the limitation elsewhere on the face.",
+      "id": "e9d1be385e5c4942400d",
+      "source": "https://arxiv.org/pdf/2403.06421",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:48:47.154000Z",
+      "claim": "The two NeRF models produced more natural head movement on these comparisons.",
+      "evidence": "Table 1 gives both NeRF methods higher movement preference shares than either alternative.",
+      "id": "086a2708e905983d46c7",
+      "source": "https://arxiv.org/pdf/2403.06421",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:48:47.154000Z",
+      "claim": "AD-NeRF showed gaps between the head and torso.",
+      "evidence": "Figure 4c illustrates the gap. Section 2.4 relates it to separate rendering of the two regions.",
+      "id": "f5dac4d7b9d3be3c763b",
+      "source": "https://arxiv.org/pdf/2403.06421",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:48:47.154000Z",
+      "claim": "Viewer agreement was lower on synchronisation than on the other tasks.",
+      "evidence": "Section 2.4 reports this pattern in the authors’ interpretation of the voting results.",
+      "id": "7dfbe361f9bd5d778e28",
+      "source": "https://arxiv.org/pdf/2403.06421",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:48:47.154000Z",
+      "claim": "Each score counts how often the metric chose the majority-preferred video.",
+      "evidence": "Section 3 gives a metric the fraction of viewers who chose its prediction on each pair. A prediction backed by 80% earns 0.8. Counting majority wins would give it 1.0.",
+      "id": "32014387c808d8f162ae",
+      "source": "https://arxiv.org/pdf/2403.06421",
+      "verdict": "not supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:48:47.154000Z",
+      "claim": "At least 75% of votes had to favour one side for a pair to enter the metric comparison.",
+      "evidence": "Section 3 restricts evaluation to pairs meeting this minimum vote share.",
+      "id": "94cd848b413ddf0c1468",
+      "source": "https://arxiv.org/pdf/2403.06421",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:48:47.154000Z",
+      "claim": "The standard PSNR and SSIM visual scores range from 0.38 to 0.44 after rounding.",
+      "evidence": "Table 2 ranges from 0.3771 to 0.4438 across pooling methods. Section 3.1 identifies the measures as standard.",
+      "id": "0874ec0e76ecaacafdd5",
+      "source": "https://arxiv.org/pdf/2403.06421",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:48:47.154000Z",
+      "claim": "Comparisons with reference frames can penalise visually acceptable misalignment.",
+      "evidence": "Section 3.1 and Figure 5 explain the dependence of both metrics on spatial registration.",
+      "id": "bb30611038e9831fcadf",
+      "source": "https://arxiv.org/pdf/2403.06421",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:48:47.154000Z",
+      "claim": "Several other image and video measures agreed better with the viewers.",
+      "evidence": "Table 2 lists higher agreement for multiple learned methods, including LIQE and Li22.",
+      "id": "d82214978e75202ce6d7",
+      "source": "https://arxiv.org/pdf/2403.06421",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:48:47.154000Z",
+      "claim": "UNIQUE scored highest at 0.78 with extra emphasis on poor frames.",
+      "evidence": "Table 2 gives 0.7848 under percentile pooling, the highest visual result. Section 3.1 interprets the pooling advantage as evidence that brief visible flaws matter.",
+      "id": "218fecd77187065e3562",
+      "source": "https://arxiv.org/pdf/2403.06421",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:48:47.154000Z",
+      "claim": "LSE-D, LSE-C and LSE-O scored 0.28, 0.23 and 0.58 respectively.",
+      "evidence": "Table 3 reports 0.2815, 0.2333 and 0.5815. Section 3.2 identifies all three as SyncNet measures.",
+      "id": "00d080b000d595b24ac9",
+      "source": "https://arxiv.org/pdf/2403.06421",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:48:47.154000Z",
+      "claim": "Mouth landmark distance scored 0.76 and required a reference video.",
+      "evidence": "Section 3.2 compares generated and reference mouth positions. Table 3 reports 0.7556.",
+      "id": "86291e513b314b1bfd3d",
+      "source": "https://arxiv.org/pdf/2403.06421",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:48:47.154000Z",
+      "claim": "SparseSync scored 0.68 without an original video.",
+      "evidence": "Table 3 gives 0.6778. Section 3.2 describes its use without reference footage.",
+      "id": "e5ca1770e70256620118",
+      "source": "https://arxiv.org/pdf/2403.06421",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:48:47.154000Z",
+      "claim": "ViSiL scored 0.85 for head movement against 0.64 for face-contour landmark distance.",
+      "evidence": "Table 4 gives 0.8492 and 0.6365. Section 3.3 explains both comparisons.",
+      "id": "63c82cf4602c84db9825",
+      "source": "https://arxiv.org/pdf/2403.06421",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:48:47.154000Z",
+      "claim": "The small, low-resolution study tested four methods from 2020 to 2022 and collected preferences.",
+      "evidence": "Sections 2.1 to 2.3 and references 8 and 10 to 12 establish the scale and dates. The tasks did not elicit standalone realism or comfort ratings.",
+      "id": "388ae618482921d3a4a7",
+      "source": "https://arxiv.org/pdf/2403.06421",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:48:47.154000Z",
+      "claim": "The talking-head study is described only as a preprint in the discussion of limitations.",
+      "evidence": "The linked copy is on arXiv. IEEE also published the paper in the proceedings of its 2024 International Conference on Image Processing.",
+      "id": "453231eaead0bb94227b",
+      "source": "https://doi.org/10.1109/ICIP51287.2024.10647543",
+      "verdict": "partly"
+    },
+    {
+      "checkedAt": "2026-11-28T10:48:47.154000Z",
+      "claim": "The linked companion preprint is dated 2024.",
+      "evidence": "The work first appeared on 13 November 2024. The specific version cited is dated 5 April 2025. Distinguish the original posting from the version reviewed.",
+      "id": "dd581413b40c9a171a3b",
+      "source": "https://arxiv.org/abs/2411.09066v3",
+      "verdict": "partly"
+    },
+    {
+      "checkedAt": "2026-11-28T10:48:47.154000Z",
+      "claim": "The companion is identified by its preprint version.",
+      "evidence": "ACM also published the study in October 2025 in Proceedings of the ACM on Human-Computer Interaction.",
+      "id": "9d8c00b4047de3b9c205",
+      "source": "https://doi.org/10.1145/3757542",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:48:47.154000Z",
+      "claim": "Crowd raters assessed ten aspects of avatar experience, including realism, trust and creepiness.",
+      "evidence": "The telecommunications tasks also covered comfort using the avatar, comfort interacting with it, suitability for work, formality, affinity, resemblance and emotion accuracy.",
+      "id": "e6520b9187f2af0e27f5",
+      "source": "https://arxiv.org/abs/2411.09066v3",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:48:47.154000Z",
+      "claim": "Nine dimensions correlated only weakly with all five objective measures.",
+      "evidence": "Section 5.4 compares eight models using 31 clips. Table 12 concerns head and torso. Emotion accuracy agreed more closely with PSNR, SSIM and LPIPS. In Table 13, face-only FID has moderate to good correlations across dimensions. The blanket claim omits the crop and scenario.",
+      "id": "6c68ba0e3ccded1c37dc",
+      "source": "https://arxiv.org/pdf/2411.09066v3",
+      "verdict": "partly"
+    },
+    {
+      "checkedAt": "2026-11-28T10:48:47.154000Z",
+      "claim": "A high automated score alone cannot guarantee that viewers will prefer the appearance.",
+      "evidence": "Figure 5 gives an example where the fidelity scores and the lab preference point in opposite directions. The companion concerns telecommunications. Neither study tests advertising.",
+      "id": "405efd9ece082c8aeadc",
+      "source": "https://arxiv.org/pdf/2403.06421",
+      "verdict": "supported"
+    }
   ],
-  "findings": {},
+  "checker": "GPT-6.2 Astra",
+  "checkerEffort": "high",
+  "events": [
+    "events/talking-head-video-quality-metrics-viewer-judgments/0001-draft.json",
+    "events/talking-head-video-quality-metrics-viewer-judgments/0002-review.json"
+  ],
+  "findings": {
+    "32014387c808d8f162ae": {
+      "claim": "Each score counts how often the metric chose the majority-preferred video.",
+      "evidence": "Section 3 gives a metric the fraction of viewers who chose its prediction on each pair. A prediction backed by 80% earns 0.8. Counting majority wins would give it 1.0.",
+      "flaggedAt": "2026-11-28T10:48:47.154000Z",
+      "id": "32014387c808d8f162ae",
+      "source": "https://arxiv.org/pdf/2403.06421",
+      "verdict": "not supported"
+    },
+    "453231eaead0bb94227b": {
+      "claim": "The talking-head study is described only as a preprint in the discussion of limitations.",
+      "evidence": "The linked copy is on arXiv. IEEE also published the paper in the proceedings of its 2024 International Conference on Image Processing.",
+      "flaggedAt": "2026-11-28T10:48:47.154000Z",
+      "id": "453231eaead0bb94227b",
+      "source": "https://doi.org/10.1109/ICIP51287.2024.10647543",
+      "verdict": "partly"
+    },
+    "6c68ba0e3ccded1c37dc": {
+      "claim": "Nine dimensions correlated only weakly with all five objective measures.",
+      "evidence": "Section 5.4 compares eight models using 31 clips. Table 12 concerns head and torso. Emotion accuracy agreed more closely with PSNR, SSIM and LPIPS. In Table 13, face-only FID has moderate to good correlations across dimensions. The blanket claim omits the crop and scenario.",
+      "flaggedAt": "2026-11-28T10:48:47.154000Z",
+      "id": "6c68ba0e3ccded1c37dc",
+      "source": "https://arxiv.org/pdf/2411.09066v3",
+      "verdict": "partly"
+    },
+    "dd581413b40c9a171a3b": {
+      "claim": "The linked companion preprint is dated 2024.",
+      "evidence": "The work first appeared on 13 November 2024. The specific version cited is dated 5 April 2025. Distinguish the original posting from the version reviewed.",
+      "flaggedAt": "2026-11-28T10:48:47.154000Z",
+      "id": "dd581413b40c9a171a3b",
+      "source": "https://arxiv.org/abs/2411.09066v3",
+      "verdict": "partly"
+    }
+  },
   "originalDate": "2024-03-11",
   "publishedDate": "2026-11-28",
   "sources": [

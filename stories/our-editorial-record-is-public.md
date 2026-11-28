@@ -50,4 +50,4 @@ Uncanny News licenses its own editorial text and original data in the repository
 - [mempool.space: Bitcoin block 977,936](https://mempool.space/block/00000000000000000000360a2dd0b6d2a6e2c650e4c5d577c16e41b6deed8457), 28 November 2026
 - [Creative Commons: Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/), accessed 28 November 2026
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Its claims were checked against the linked sources. The results of the desk's own verification runs were checked against the desk's run logs, which this post does not link. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

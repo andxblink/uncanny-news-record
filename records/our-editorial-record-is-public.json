@@ -945,7 +945,8 @@
     "events/our-editorial-record-is-public/0003-rewrite.json",
     "events/our-editorial-record-is-public/0004-review.json",
     "events/our-editorial-record-is-public/0005-rewrite.json",
-    "events/our-editorial-record-is-public/0006-review.json"
+    "events/our-editorial-record-is-public/0006-review.json",
+    "events/our-editorial-record-is-public/0007-rewrite.json"
   ],
   "findings": {
     "03302f6aebae2192a20a": {
@@ -983,6 +984,8 @@
       "evidence": "The writing handoff supports AI authorship. The linked README gives verification commands, and the signed indexes identify the proof targets and statuses. The desk run logs supply the 13:09 and 13:17 observations, the two six-confirmation responses and the batch completion time. The article links no run log. Credit both the linked sources and the desk’s own verification runs in the footer.",
       "flaggedAt": "2026-11-28T13:11:58.909000Z",
       "id": "126bf8de14ba36a2f8e9",
+      "rewrite": "events/our-editorial-record-is-public/0007-rewrite.json",
+      "rewrittenAt": "2026-11-28T13:16:48.833000Z",
       "source": "https://uncanny.news/legal/ai-disclosure/",
       "verdict": "partly"
     },

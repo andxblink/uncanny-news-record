@@ -221,7 +221,8 @@
   "checkerEffort": "high",
   "events": [
     "events/ipsos-uk-media-cloned-presenter-voices/0001-draft.json",
-    "events/ipsos-uk-media-cloned-presenter-voices/0002-review.json"
+    "events/ipsos-uk-media-cloned-presenter-voices/0002-review.json",
+    "events/ipsos-uk-media-cloned-presenter-voices/0003-rewrite.json"
   ],
   "findings": {
     "0eb2243d8a57d7b29f26": {
@@ -229,6 +230,8 @@
       "evidence": "About the research gives the broader interval for the quantitative survey. The technical note specifies April for that survey and May for the workshops. Both survey descriptions can hold if all survey responses fell in April. The report gives no day-by-day fieldwork dates.",
       "flaggedAt": "2026-11-28T10:37:40.441000Z",
       "id": "0eb2243d8a57d7b29f26",
+      "rewrite": "events/ipsos-uk-media-cloned-presenter-voices/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T10:48:43.378000Z",
       "source": "https://www.bbc.co.uk/aboutthebbc/documents/generative-ai-and-audiences.pdf",
       "verdict": "partly"
     },
@@ -237,6 +240,8 @@
       "evidence": "The appendix twice reports 36 participants. Its table under Sample Specification shows N=60 and six groups of ten. It does not label those cells as actual attendance. The figures differ, but the report does not establish that they count the same population or explain the gap.",
       "flaggedAt": "2026-11-28T10:37:40.441000Z",
       "id": "3b006cebce3dd6787dfe",
+      "rewrite": "events/ipsos-uk-media-cloned-presenter-voices/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T10:48:43.378000Z",
       "source": "https://www.bbc.co.uk/aboutthebbc/documents/generative-ai-and-audiences.pdf",
       "verdict": "partly"
     },
@@ -245,6 +250,8 @@
       "evidence": "Pages 22–23 support this pattern among participants discussing examples. The account does not measure how widely UK listeners hold those preferences.",
       "flaggedAt": "2026-11-28T10:37:40.441000Z",
       "id": "519ed8b4c22b2717c77c",
+      "rewrite": "events/ipsos-uk-media-cloned-presenter-voices/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T10:48:43.378000Z",
       "source": "https://www.bbc.co.uk/aboutthebbc/documents/generative-ai-and-audiences.pdf",
       "verdict": "partly"
     },
@@ -253,6 +260,8 @@
       "evidence": "The running header uses “of the use”, but the title on the cover reads “to the use”. The dated BBC release announcement confirms the month.",
       "flaggedAt": "2026-11-28T10:37:40.441000Z",
       "id": "6de5ca838ed925dd7c11",
+      "rewrite": "events/ipsos-uk-media-cloned-presenter-voices/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T10:48:43.378000Z",
       "source": "https://www.bbc.co.uk/aboutthebbc/documents/generative-ai-and-audiences.pdf",
       "verdict": "partly"
     },
@@ -261,6 +270,8 @@
       "evidence": "The published heading begins “AI at the BBC” and ends “an update”. The link reaches the right article and the source list reverses the wording of its title.",
       "flaggedAt": "2026-11-28T10:37:40.441000Z",
       "id": "a5115868e04ab98060a1",
+      "rewrite": "events/ipsos-uk-media-cloned-presenter-voices/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T10:48:43.378000Z",
       "source": "https://www.bbc.co.uk/mediacentre/articles/an-update-on-ai-at-the-bbc",
       "verdict": "not supported"
     },
@@ -269,6 +280,8 @@
       "evidence": "Pages 22–23 report a theme in UK workshop discussions. The headline reads as a finding about UK audiences generally. The study gives no population estimate for opposition to cloning a presenter.",
       "flaggedAt": "2026-11-28T10:37:40.441000Z",
       "id": "b9825fed7440fb8d9418",
+      "rewrite": "events/ipsos-uk-media-cloned-presenter-voices/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T10:48:43.378000Z",
       "source": "https://www.bbc.co.uk/aboutthebbc/documents/generative-ai-and-audiences.pdf",
       "verdict": "partly"
     }

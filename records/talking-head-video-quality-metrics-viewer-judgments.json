@@ -608,7 +608,8 @@
     "events/talking-head-video-quality-metrics-viewer-judgments/0002-review.json",
     "events/talking-head-video-quality-metrics-viewer-judgments/0003-rewrite.json",
     "events/talking-head-video-quality-metrics-viewer-judgments/0004-review.json",
-    "events/talking-head-video-quality-metrics-viewer-judgments/0005-publication.json"
+    "events/talking-head-video-quality-metrics-viewer-judgments/0005-publication.json",
+    "events/talking-head-video-quality-metrics-viewer-judgments/0006-live-check.json"
   ],
   "findings": {
     "32014387c808d8f162ae": {
@@ -652,6 +653,10 @@
       "verdict": "partly"
     }
   },
+  "firstRelease": "main-55",
+  "firstVerifiedUTC": "2026-11-28T11:01:13.534605Z",
+  "latestRelease": "main-55",
+  "latestVerifiedUTC": "2026-11-28T11:01:13.534605Z",
   "originalDate": "2024-03-11",
   "publishedDate": "2026-11-28",
   "sources": [

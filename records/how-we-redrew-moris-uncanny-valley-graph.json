@@ -341,7 +341,8 @@
   "checkerEffort": "high",
   "events": [
     "events/how-we-redrew-moris-uncanny-valley-graph/0001-draft.json",
-    "events/how-we-redrew-moris-uncanny-valley-graph/0002-review.json"
+    "events/how-we-redrew-moris-uncanny-valley-graph/0002-review.json",
+    "events/how-we-redrew-moris-uncanny-valley-graph/0003-rewrite.json"
   ],
   "findings": {
     "44b089735e0ca0b33ecd": {
@@ -349,6 +350,8 @@
       "evidence": "The writer’s run and commit establish AI authorship, and the disclosure link resolves. Some statements exceed or conflict with the evidence, including the comparison spline, acceptance attribution and chronicle inventory. Recheck the corrected wording before publishing this assurance.",
       "flaggedAt": "2026-11-28T13:03:33.281000Z",
       "id": "44b089735e0ca0b33ecd",
+      "rewrite": "events/how-we-redrew-moris-uncanny-valley-graph/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T13:14:02.868000Z",
       "source": "https://uncanny.news/legal/ai-disclosure/",
       "verdict": "partly"
     },
@@ -357,6 +360,8 @@
       "evidence": "Both numbers come from the v07 test on the same fifteen landmarks. The basis spline was a comparison candidate. The preceding v06 render used monotone-X on nine landmarks. Describe the basis fit as the alternative tested in v07.",
       "flaggedAt": "2026-11-28T13:03:33.281000Z",
       "id": "66bce40f71605a45d757",
+      "rewrite": "events/how-we-redrew-moris-uncanny-valley-graph/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T13:14:02.868000Z",
       "source": "https://uncanny.news/process/snapshots/mori/source-chronicle.json",
       "verdict": "partly"
     },
@@ -365,6 +370,8 @@
       "evidence": "The v09 entry has no graphic or hash. Most supplied hashes belong to sanitised comparison graphics. The v10 hash belongs to the source WebP. Narrow the inventory description or add the missing clearly labelled hash.",
       "flaggedAt": "2026-11-28T13:03:33.281000Z",
       "id": "938ff23ad9290bace35c",
+      "rewrite": "events/how-we-redrew-moris-uncanny-valley-graph/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T13:14:02.868000Z",
       "source": "https://uncanny.news/process/snapshots/mori/source-chronicle.json",
       "verdict": "partly"
     },
@@ -373,6 +380,8 @@
       "evidence": "The operator gave the conditional yes and asked for the separating line at 12:44:24. Lead’s 12:44:47 relay explicitly attributes acceptance to the operator and specifies the baseline, Valley and ticks. At 12:44:54 Lead confirms the decision. The desk rendered v10 at 12:45. Credit the operator, Lead and desk in the text and chronicle.",
       "flaggedAt": "2026-11-28T13:03:33.281000Z",
       "id": "ad38c9424cc22c4b3aff",
+      "rewrite": "events/how-we-redrew-moris-uncanny-valley-graph/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T13:14:02.868000Z",
       "source": "https://uncanny.news/process/snapshots/mori/source-chronicle.json",
       "verdict": "partly"
     },
@@ -381,6 +390,8 @@
       "evidence": "The 400% crops and feedback document perceived defects across versions. Residual tracing noise was Lead’s explanation for v05. No comparison isolates wobble in Mori’s hand from scan, digitisation or interpolation effects. Keep the causal explanation attributed in the retrospective as well.",
       "flaggedAt": "2026-11-28T13:03:33.281000Z",
       "id": "b596477376f10a6d2e74",
+      "rewrite": "events/how-we-redrew-moris-uncanny-valley-graph/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T13:14:02.868000Z",
       "source": "https://uncanny.news/process/snapshots/mori/source-chronicle.json",
       "verdict": "partly"
     },
@@ -389,6 +400,8 @@
       "evidence": "For the final archived v03 pair the desk adjusted a label and recaptured at 12:13. For final v05 the averaged stroke and matching QA were captured at 12:22. The 12:12 and 12:21 times identify earlier builds. The v04 peak-flattening diagnosis was relayed and explained at 12:20, after the operator’s 12:19 questions.",
       "flaggedAt": "2026-11-28T13:03:33.281000Z",
       "id": "c4a9a9d946391ec059df",
+      "rewrite": "events/how-we-redrew-moris-uncanny-valley-graph/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T13:14:02.868000Z",
       "source": "https://uncanny.news/process/snapshots/mori/source-chronicle.json",
       "verdict": "partly"
     },
@@ -397,6 +410,8 @@
       "evidence": "The history distinguishes a cubic through traced positions in v04, stroke averaging followed by a basis fit in v05, and landmark fits in v06 and v07. The latter two use selected landmarks after discarding the dense trace. Name the specific operations or omit the count.",
       "flaggedAt": "2026-11-28T13:03:33.281000Z",
       "id": "d7fa101879dfc0071726",
+      "rewrite": "events/how-we-redrew-moris-uncanny-valley-graph/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T13:14:02.868000Z",
       "source": "https://uncanny.news/process/snapshots/mori/source-chronicle.json",
       "verdict": "partly"
     },
@@ -405,6 +420,8 @@
       "evidence": "The rights inventory establishes no public grant for traced geometry. Versions v01, v02 and v04 through v07 are masked, and v03 uses fresh boxes and type. Pre-v01 shows the newsroom gradient and v08 retains its original formula curve with inherited bands cropped out. Identify both exceptions in the article and scope the chronicle rights statement to the restricted versions.",
       "flaggedAt": "2026-11-28T13:03:33.281000Z",
       "id": "e42a67bd2fd3c88b550d",
+      "rewrite": "events/how-we-redrew-moris-uncanny-valley-graph/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T13:14:02.868000Z",
       "source": "https://uncanny.news/process/snapshots/mori/source-chronicle.json",
       "verdict": "partly"
     },
@@ -413,6 +430,8 @@
       "evidence": "The zoom checks and Lead’s visual reviews support the inspection claim. For side labels, the anchor offset minus the marker half-width is 6 minus 2.1. The absolute list of checks is too narrow. The analytic generator also asserts endpoint and extremum value ordering and signs. Use “included” for the list in the article and chronicle.",
       "flaggedAt": "2026-11-28T13:03:33.281000Z",
       "id": "e890dc153a1aa044dba6",
+      "rewrite": "events/how-we-redrew-moris-uncanny-valley-graph/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T13:14:02.868000Z",
       "source": "https://uncanny.news/process/snapshots/mori/source-chronicle.json",
       "verdict": "partly"
     }
@@ -421,7 +440,8 @@
   "publishedDate": "2026-11-28",
   "sources": [
     "https://spectrum.ieee.org/the-uncanny-valley",
-    "https://uncanny.news/stories/mori-1970-uncanny-valley-essay/"
+    "https://uncanny.news/stories/mori-1970-uncanny-valley-essay/",
+    "https://uncanny.news/legal/ai-disclosure/"
   ],
   "writer": "Claude Opus 5.5",
   "writerEffort": "medium"

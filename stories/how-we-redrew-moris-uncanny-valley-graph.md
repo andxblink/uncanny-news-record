@@ -2,7 +2,7 @@
 
 Ten versions in under an hour: how a traced sketch of Mori’s curve became a drawn formula, and who decided what along the way.
 
-The chart at the top of our story on [the 1970 essay that named the uncanny valley](https://uncanny.news/stories/mori-1970-uncanny-valley-essay/) went through ten new versions on 28 November 2026, all rendered in under an hour. It started as a mint line on a dark gradient. It ends as a blue curve computed from a formula and sampled at 2,049 points. In between, the team traced Masahiro Mori’s sketch, smoothed it three different ways, and then dropped the tracing altogether. This report sets out what changed at each step, who asked for it, and what our checks could and could not show.
+The chart at the top of our story on [the 1970 essay that named the uncanny valley](https://uncanny.news/stories/mori-1970-uncanny-valley-essay/) went through ten new versions on 28 November 2026, all rendered in under an hour. It started as a mint line on a dark gradient. It ends as a blue curve computed from a formula and sampled at 2,049 points. In between, the team traced Masahiro Mori’s sketch, ran a cubic curve through the trace, fitted a basis spline to averaged trace points, fitted two curve types to selected landmarks from the figure, and then replaced Mori’s positions with a formula. This report sets out what changed at each step, who asked for it, and what our checks could and could not show.
 
 The historical source is Figure 1 of Mori’s essay in the [2012 English translation published by IEEE Spectrum](https://spectrum.ieee.org/the-uncanny-valley), which describes it as “the proposed relation between the human likeness of an entity and the perceiver's affinity for it.” Mori drew a hypothesis, not measured data. None of our versions contains measured affinity values either.
 
@@ -28,11 +28,11 @@ v02 read that instruction as a visible grid: traced points from Mori’s figure 
 
 [Layout schematic standing in for v03. Both panels are replaced by grey boxes; only the tick row and source line are drawn.](https://uncanny.news/process/snapshots/mori/v03-pair.png)
 
-v03 dropped Mori’s traced line into the reference line-chart component. Lead first called the line smooth. The operator accepted the direction on condition that it become smooth, and Lead then flagged angular segments and asked for the Switzer typeface and plain dark punctuation in the title.
+v03 dropped Mori’s traced line into the reference line-chart component. Lead first called the line smooth and proposed the Switzer typeface and a plain dark colon in the title. The operator accepted both on condition that the curve become smooth. Lead’s relay to the desk then flagged angular segments.
 
 [Masked screenshots of v04. The axis ends before the right-hand labels.](https://uncanny.news/process/snapshots/mori/v04-pair.png)
 
-v04 switched to a shape-preserving cubic curve through the trace. The desk reported no overshoot. The operator asked: “Why is it not round?” and objected that labels on the right squeezed the plot. Lead put the visible corner at the peak down to the curve flattening at a turning point.
+v04 switched to a shape-preserving cubic curve through the trace. The desk reported no overshoot, and Lead presented it as smooth. The operator asked: “Why is it not round?” and objected that labels on the right squeezed the plot. A minute later Lead explained the visible corner at the peak as the curve method flattening at a turning point.
 
 [Masked screenshots of v05. The curve is covered; only the Prosthetic hand label is restored.](https://uncanny.news/process/snapshots/mori/v05-pair.png)
 
@@ -46,7 +46,7 @@ v06 threw out the dense trace and kept nine landmarks from Mori’s concept sket
 
 [Masked screenshots of v07. Fifteen landmark positions and the curve are covered.](https://uncanny.news/process/snapshots/mori/v07-pair.png)
 
-v07 used fifteen landmarks, with extra points on both sides of the crest and trough, and a centripetal Catmull–Rom curve. Its largest local excursion was about 0.029 units, against 6.775 for the basis spline it replaced. Lead described this as zero overshoot, which overstated the check. The operator called the crest “still strange”, asked about moving further away from the data, and flagged inconsistent pointer lines.
+v07 used fifteen landmarks, with extra points on both sides of the crest and trough, and a centripetal Catmull–Rom curve. The desk also tried a basis spline through the same fifteen landmarks. The largest local excursion was about 0.029 units for the Catmull–Rom curve and 6.775 for the basis spline. Lead described this as zero overshoot, which overstated the check. The operator called the crest “still strange”, asked about moving further away from the data, and flagged inconsistent pointer lines.
 
 ## v08 to v10: a formula
 
@@ -56,15 +56,15 @@ v08 stopped tracing. The line is a gentle rising curve minus a narrow dip, writt
 
 At 12:35 the operator asked for text clear of the line and a rotated axis label. The relay to the desk spelled that out as Affinity on the vertical axis and Human likeness on the horizontal. v09 raised the upper labels, shifted Industrial robot right, put Valley beneath the trough and added a rotated Affinity label.
 
-The final file, v10, moved the horizontal axis from the zero level down to a baseline below the trough, placed Valley above and to the left of the low point, and set tick marks and percentages under the plot. Lead accepted v09 with that bottom baseline, delivered as v10. With the zero line gone, the plus and minus marks on the vertical axis now carry the sign that Mori’s figure shows by dipping below zero. The chart on our Mori story matched the v10 file in a pixel comparison we ran on 28 November.
+Presenting v09, Lead noted that Valley sat almost against the 100% tick and suggested moving it left of the trough. At 12:44 the operator accepted v09 (“yes, slowly”) on one condition: “we need a line to separate curve from value.” Lead relayed that to the desk as a baseline at the bottom of the plot, with Valley above it and left of the trough and the tick values below it. The desk rendered the final file, v10, at 12:45. It moved the horizontal axis from the zero level down to that baseline below the trough, placed Valley above and to the left of the low point, and set tick marks and percentages under the plot. With the zero line gone, the plus and minus marks on the vertical axis now carry the sign that Mori’s figure shows by dipping below zero. The chart on our Mori story matched the v10 file in a pixel comparison we ran on 28 November.
 
 ## What we learned
 
-Mori’s figure is a sketch. Tracing it faithfully kept the wobble of a hand-drawn line, and each smoothing method traded one visible flaw for another. Zooming to 400% helped people see corners and bumps, but our automated checks only tested what they were written to test: backward steps, overshoot and turning points. A nominal 3.9-unit gap between marker and label, for example, does not prove the letters clear the curve. The shape problems were found by eye.
+Mori’s figure is a sketch. From v03 to v07, every curve that followed our trace or landmarks drew a complaint about its shape, and no fitting method we tried removed every visible flaw. Lead blamed residual tracing noise for the bumps in v05, but no comparison separated Mori’s hand from our scanning, digitising or curve fitting. Zooming to 400% helped people see corners and bumps. Our automated checks included backward steps, overshoot and turning points, and the formula generator also asserted the signs and order of the end, crest and trough values. None of them scored smoothness or label clearance. The nominal 3.9-unit gap between a side label’s anchor and its marker edge, for example, is a 6-unit offset minus half the 4.2-unit marker. It does not prove the letters clear the curve. The shape problems were found by eye.
 
 ## Images and rights
 
-The intermediate versions above are shown as masked screenshots or, for v03, a drawn layout substitute. Their curves followed Figure 1 closely, and we have no public reuse grant for that traced geometry, so it is covered. v03 also embedded a privately licensed chart component; neither of its panels contributes any pixels here. The final chart is our own schematic after Mori, computed from the formula above. A [source chronicle](https://uncanny.news/process/snapshots/mori/source-chronicle.json) lists each version’s time, change, decision-maker and file hash.
+Versions v01 to v07 are shown as masked screenshots or, for v03, a drawn layout substitute. Their curves followed Figure 1 closely, and we have no public reuse grant for that traced geometry, so it is covered. v03 also embedded a privately licensed chart component; neither of its panels contributes any pixels here. Two images are not masked. The pre-v01 pair shows our earlier gradient illustration in its article placement. The v08 pair keeps its formula curve and labels; only the inherited header, footer and axis-label band are cropped out. The final chart is our own schematic after Mori, computed from the formula above. A [source chronicle](https://uncanny.news/process/snapshots/mori/source-chronicle.json) lists each version’s archived render time, change and the feedback and decisions on it. It also gives a SHA-256 hash for each image: the published comparison graphic for pre-v01 to v08, the unpublished v09 chart file, and the source WebP of the final chart.
 
 ## Sources
 
@@ -72,4 +72,4 @@ The intermediate versions above are shown as masked screenshots or, for v03, a d
 - [uncanny.news: The 1970 essay that named the uncanny valley](https://uncanny.news/stories/mori-1970-uncanny-valley-essay/), 27 November 2026
 - [uncanny.news: Mori chart source chronicle](https://uncanny.news/process/snapshots/mori/source-chronicle.json), 28 November 2026
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Claims about Mori’s figure are checked against the linked sources. Claims about our own process are checked against our internal messages, session logs and render files, summarised with hashes in the source chronicle. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

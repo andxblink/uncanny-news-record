@@ -1,9 +1,350 @@
 {
-  "assessments": [],
-  "events": [
-    "events/imma-amazon-fashion-the-drop-licensing-production/0001-draft.json"
+  "assessments": [
+    {
+      "checkedAt": "2026-11-28T10:48:47.154000Z",
+      "claim": "Two accounts from imma’s agency describe who made the Amazon Fashion collection.",
+      "evidence": "Aww’s project account identifies its role and credits imma as a creator. Aww also issued the launch announcement.",
+      "id": "189f2ee33a7e0ee89b4f",
+      "source": "https://aww.tokyo/en/client/amazon-fashion-the-drop-2021-en/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:48:47.154000Z",
+      "claim": "In 2021 Aww credited imma with designing her first Amazon collection. The current case study credits Aww with licensing and creative production.",
+      "evidence": "The project summary names Aww’s contributions and identifies imma’s first collection. The launch announcement expressly attributes the designs to imma.",
+      "id": "e86312990e3f7fcb92f5",
+      "source": "https://aww.tokyo/en/client/amazon-fashion-the-drop-2021-en/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:48:47.154000Z",
+      "claim": "The intended Berlin publication day is 28 November 2026.",
+      "evidence": "The planned date matches the Berlin calendar day at review and the dated public edition. Actual publication requires a release on that day.",
+      "id": "5197c6195ab13f4177ce",
+      "source": "https://uncanny.news/legal/ai-disclosure/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:48:47.154000Z",
+      "claim": null,
+      "evidence": null,
+      "id": "10a24a2bed4ebac16ed0",
+      "source": "https://uncanny.news/legal/ai-disclosure/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:48:47.154000Z",
+      "claim": "The desk artwork reads “Virtual fashion”.",
+      "evidence": "The centered words match the alternative text and the centered focal point. The desk typography credit identifies the artwork maker. The linked source identifies the subject.",
+      "id": "faf98542c421174d160d",
+      "source": "https://prtimes.jp/main/html/rd/p/000000012.000049507.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:48:47.154000Z",
+      "claim": "The story uses AI writing and its claims undergo source checking.",
+      "evidence": "The disclosure describes AI authorship and the claim review before publication. A check can identify a claim that needs correction.",
+      "id": "5ced89b67c8dc5de3a22",
+      "source": "https://uncanny.news/legal/ai-disclosure/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:48:47.154000Z",
+      "claim": "The original launch announcement is dated 29 January 2021.",
+      "evidence": "The dateline and the opening sale notice both identify 29 January 2021.",
+      "id": "683cecc017c31a1f4f7f",
+      "source": "https://prtimes.jp/main/html/rd/p/000000012.000049507.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:48:47.154000Z",
+      "claim": "Virtual human imma launched a collection with Amazon Fashion in January 2021.",
+      "evidence": "The project summary records the worldwide start of the sale and identifies Amazon Fashion and its limited-edition programme.",
+      "id": "20c064bf309e4c78e3f9",
+      "source": "https://aww.tokyo/en/client/amazon-fashion-the-drop-2021-en/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:48:47.154000Z",
+      "claim": "Aww is the Tokyo company that produces imma.",
+      "evidence": "The introductory company identification places Aww in Shibuya, Tokyo and lists imma among the characters it produces.",
+      "id": "fac2c31e39ac21d09370",
+      "source": "https://prtimes.jp/main/html/rd/p/000000012.000049507.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:48:47.154000Z",
+      "claim": "The English case study credits Aww with the character licence and creative production.",
+      "evidence": "The Solution paragraph contains the quoted wording and explicitly gives Aww both roles.",
+      "id": "2c204ad32e803e62e312",
+      "source": "https://aww.tokyo/en/client/amazon-fashion-the-drop-2021-en/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:48:47.154000Z",
+      "claim": "The retailer made the clothes.",
+      "evidence": "Aww assigns the conversion of the designs into physical items to The Drop’s team. It identifies neither the garment manufacturer nor the team’s employment arrangements. Credit the team as the source does.",
+      "id": "8f6ef98de8b1a1cdde81",
+      "source": "https://aww.tokyo/news/2021/01/281/",
+      "verdict": "partly"
+    },
+    {
+      "checkedAt": "2026-11-28T10:48:47.154000Z",
+      "claim": "Aww issued its PR Times release at 8 a.m. Japan time on 29 January 2021.",
+      "evidence": "The issuer line and timestamp give Aww and 08:00 on the stated date. The sale notice specifies Japan time.",
+      "id": "7d3c067e240c8b40ad75",
+      "source": "https://prtimes.jp/main/html/rd/p/000000012.000049507.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:48:47.154000Z",
+      "claim": "Aww also announced the project in English and Japanese.",
+      "evidence": "The dated news entry presents the launch and design account in both languages.",
+      "id": "6382e56952d85daef48c",
+      "source": "https://aww.tokyo/news/2021/01/281/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:48:47.154000Z",
+      "claim": "The Drop is Amazon Fashion’s programme of limited influencer-designed collections.",
+      "evidence": "The opening paragraph describes limited street-style collections designed by influencers around the world.",
+      "id": "e6eb7c6da28f80b5c874",
+      "source": "https://prtimes.jp/main/html/rd/p/000000012.000049507.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:48:47.154000Z",
+      "claim": "Both announcements identify The Drop and credit imma with designing her first collection.",
+      "evidence": "The English and Japanese descriptions match the contemporaneous PR Times release on this attribution.",
+      "id": "f7a555dc7344ccd2634e",
+      "source": "https://aww.tokyo/news/2021/01/281/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:48:47.154000Z",
+      "claim": "Aww says imma used 3DCG and The Drop’s team turned the designs into real items.",
+      "evidence": "The collection section distinguishes the attributed design stage from the team’s production of physical items.",
+      "id": "9a9044d12389cfdf346a",
+      "source": "https://prtimes.jp/main/html/rd/p/000000012.000049507.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:48:47.154000Z",
+      "claim": "Aww announced a limited-quantity, made-on-demand collection.",
+      "evidence": "The launch release’s subheading specifies both limitations.",
+      "id": "7cb73cc6f1f787cbdd9e",
+      "source": "https://prtimes.jp/main/html/rd/p/000000012.000049507.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:48:47.154000Z",
+      "claim": "The collection sold for 30 hours beginning at 8 a.m. Japan time on 29 January.",
+      "evidence": "Aww gives a 30-hour sale window and reports an early sellout. The window establishes the scheduled duration. It cannot establish that purchases remained possible for all 30 hours.",
+      "id": "62ad22739a21d5e1a41a",
+      "source": "https://aww.tokyo/en/client/amazon-fashion-the-drop-2021-en/",
+      "verdict": "partly"
+    },
+    {
+      "checkedAt": "2026-11-28T10:48:47.154000Z",
+      "claim": "The announced channels were the Amazon shopping app and browsers.",
+      "evidence": "The opening sale notice specifies the app, mobile browsers and desktop browsers.",
+      "id": "aca4eae70672656036b2",
+      "source": "https://prtimes.jp/main/html/rd/p/000000012.000049507.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:48:47.154000Z",
+      "claim": "The items included graphic T-shirts and hoodies, a printed slip dress, a shirt jacket and cargo pants.",
+      "evidence": "All five garment descriptions appear in the collection section.",
+      "id": "836e6e8bd0ac1957cf69",
+      "source": "https://prtimes.jp/main/html/rd/p/000000012.000049507.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:48:47.154000Z",
+      "claim": "Aww placed the items below ¥10,000 and gave corresponding thresholds of $100, €90 and £90.",
+      "evidence": "The price line varies by item and style and lists these four market amounts. Its parenthesis explicitly puts the yen price below 10,000.",
+      "id": "6cf0f54b32d41d3caa86",
+      "source": "https://prtimes.jp/main/html/rd/p/000000012.000049507.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:48:47.154000Z",
+      "claim": "Aww also produces plusticboy and Ria.",
+      "evidence": "The company introduction lists both names with imma and uses the spellings shown.",
+      "id": "ceb479411fc12c309592",
+      "source": "https://prtimes.jp/main/html/rd/p/000000012.000049507.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:48:47.154000Z",
+      "claim": "The announcement does not name the people at Aww who created the designs.",
+      "evidence": "The release names the character as designer and identifies the production team collectively. It supplies no individual design credit or evidence that particular Aww employees created the designs. The wording assumes that latter attribution.",
+      "id": "e19622f569f1aec3acf5",
+      "source": "https://prtimes.jp/main/html/rd/p/000000012.000049507.html",
+      "verdict": "partly"
+    },
+    {
+      "checkedAt": "2026-11-28T10:48:47.154000Z",
+      "claim": "The English case study is described as published on 28 November 2026.",
+      "evidence": "The page displays 29 January 2021. Its structured metadata gives that publication date and a modification on 25 November 2026. The reviewer accessed it on 28 November 2026.",
+      "id": "0478994976fd24f18f9b",
+      "source": "https://aww.tokyo/en/client/amazon-fashion-the-drop-2021-en/",
+      "verdict": "not supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:48:47.154000Z",
+      "claim": "The case study lists Amazon Fashion as client and classifies the project under IP Licensing.",
+      "evidence": "Both entries appear in the project information panel.",
+      "id": "4e4afb673e812e6a2196",
+      "source": "https://aww.tokyo/en/client/amazon-fashion-the-drop-2021-en/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:48:47.154000Z",
+      "claim": "Aww says the designs visualized in 3DCG became purchasable items.",
+      "evidence": "The section on translating 3DCG into clothing contains the quoted passage and describes physical fashion products.",
+      "id": "0266e5b52a7bf9745e43",
+      "source": "https://aww.tokyo/en/client/amazon-fashion-the-drop-2021-en/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:48:47.154000Z",
+      "claim": "Aww reports a sellout shortly after launch.",
+      "evidence": "The Impact section and release recap both report the sellout. The quoted words match the recap.",
+      "id": "bd8530c18f1ca54c4c85",
+      "source": "https://aww.tokyo/en/client/amazon-fashion-the-drop-2021-en/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:48:47.154000Z",
+      "claim": "The launch-day release could not report the subsequent sellout.",
+      "evidence": "The release is timestamped at the advertised start and announces future availability. It gives no subsequent sales outcome.",
+      "id": "7cb52e55268ca92066f9",
+      "source": "https://prtimes.jp/main/html/rd/p/000000012.000049507.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:48:47.154000Z",
+      "claim": "Aww gives no counts of units, orders or revenue in the case study.",
+      "evidence": "The impact and release sections describe timing and the reported sellout without giving quantities or proceeds.",
+      "id": "ee416003a4bf2bef0617",
+      "source": "https://aww.tokyo/en/client/amazon-fashion-the-drop-2021-en/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:48:47.154000Z",
+      "claim": "The meaning of a sellout depends on how much stock was offered.",
+      "evidence": "Aww described a quantity limit and on-demand production. The available order allocation can limit a sellout, but the source gives no inventory of finished garments.",
+      "id": "cccbc0567ad8230d569c",
+      "source": "https://prtimes.jp/main/html/rd/p/000000012.000049507.html",
+      "verdict": "partly"
+    },
+    {
+      "checkedAt": "2026-11-28T10:48:47.154000Z",
+      "claim": "The sellout is attributed to Aww. The desk says it has not seen Amazon sales figures.",
+      "evidence": "Aww supplies the sellout account without an Amazon sales total. The public evidence establishes what this source discloses. It cannot establish the full extent of the desk’s access.",
+      "id": "5136a4a85fc48f283686",
+      "source": "https://aww.tokyo/en/client/amazon-fashion-the-drop-2021-en/",
+      "verdict": "partly"
+    },
+    {
+      "checkedAt": "2026-11-28T10:48:47.154000Z",
+      "claim": "The accounts give compatible credits with different emphases.",
+      "evidence": "The case study recognizes imma’s creator role while emphasizing Aww’s licence and production work. These activities can coexist with the team role in the launch account.",
+      "id": "61059b6e25b2e671d7a2",
+      "source": "https://aww.tokyo/en/client/amazon-fashion-the-drop-2021-en/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:48:47.154000Z",
+      "claim": "In 2021 the character was credited as author and in 2026 the agency’s role came first.",
+      "evidence": "The accounts differ in emphasis, but the current case page also credits imma and carries a 2021 publication date. Its 2026 modification date does not date a particular change in attribution.",
+      "id": "f2b1fb62782b63dd8ff7",
+      "source": "https://aww.tokyo/en/client/amazon-fashion-the-drop-2021-en/",
+      "verdict": "partly"
+    },
+    {
+      "checkedAt": "2026-11-28T10:48:47.154000Z",
+      "claim": "Neither Aww account names the individuals behind its creative production.",
+      "evidence": "The case study assigns the work to Aww as a company. The launch account likewise assigns roles to the character and team without naming individual creative staff.",
+      "id": "70d410d021e6632fc358",
+      "source": "https://aww.tokyo/en/client/amazon-fashion-the-drop-2021-en/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:48:47.154000Z",
+      "claim": "The linked three-day IKEA Harajuku window installation in 2020 was a separate project.",
+      "evidence": "Wieden+Kennedy dates its IKEA campaign to September 2020 and describes a three-day installation. The linked uncanny.news story covers that project.",
+      "id": "01049c8e48c10c2349a0",
+      "source": "https://www.wk.com/work/ikea-imma-harajuku/",
+      "verdict": "supported"
+    }
   ],
-  "findings": {},
+  "checker": "GPT-6.2 Astra",
+  "checkerEffort": "high",
+  "events": [
+    "events/imma-amazon-fashion-the-drop-licensing-production/0001-draft.json",
+    "events/imma-amazon-fashion-the-drop-licensing-production/0002-review.json"
+  ],
+  "findings": {
+    "0478994976fd24f18f9b": {
+      "claim": "The English case study is described as published on 28 November 2026.",
+      "evidence": "The page displays 29 January 2021. Its structured metadata gives that publication date and a modification on 25 November 2026. The reviewer accessed it on 28 November 2026.",
+      "flaggedAt": "2026-11-28T10:48:47.154000Z",
+      "id": "0478994976fd24f18f9b",
+      "source": "https://aww.tokyo/en/client/amazon-fashion-the-drop-2021-en/",
+      "verdict": "not supported"
+    },
+    "5136a4a85fc48f283686": {
+      "claim": "The sellout is attributed to Aww. The desk says it has not seen Amazon sales figures.",
+      "evidence": "Aww supplies the sellout account without an Amazon sales total. The public evidence establishes what this source discloses. It cannot establish the full extent of the desk’s access.",
+      "flaggedAt": "2026-11-28T10:48:47.154000Z",
+      "id": "5136a4a85fc48f283686",
+      "source": "https://aww.tokyo/en/client/amazon-fashion-the-drop-2021-en/",
+      "verdict": "partly"
+    },
+    "62ad22739a21d5e1a41a": {
+      "claim": "The collection sold for 30 hours beginning at 8 a.m. Japan time on 29 January.",
+      "evidence": "Aww gives a 30-hour sale window and reports an early sellout. The window establishes the scheduled duration. It cannot establish that purchases remained possible for all 30 hours.",
+      "flaggedAt": "2026-11-28T10:48:47.154000Z",
+      "id": "62ad22739a21d5e1a41a",
+      "source": "https://aww.tokyo/en/client/amazon-fashion-the-drop-2021-en/",
+      "verdict": "partly"
+    },
+    "8f6ef98de8b1a1cdde81": {
+      "claim": "The retailer made the clothes.",
+      "evidence": "Aww assigns the conversion of the designs into physical items to The Drop’s team. It identifies neither the garment manufacturer nor the team’s employment arrangements. Credit the team as the source does.",
+      "flaggedAt": "2026-11-28T10:48:47.154000Z",
+      "id": "8f6ef98de8b1a1cdde81",
+      "source": "https://aww.tokyo/news/2021/01/281/",
+      "verdict": "partly"
+    },
+    "cccbc0567ad8230d569c": {
+      "claim": "The meaning of a sellout depends on how much stock was offered.",
+      "evidence": "Aww described a quantity limit and on-demand production. The available order allocation can limit a sellout, but the source gives no inventory of finished garments.",
+      "flaggedAt": "2026-11-28T10:48:47.154000Z",
+      "id": "cccbc0567ad8230d569c",
+      "source": "https://prtimes.jp/main/html/rd/p/000000012.000049507.html",
+      "verdict": "partly"
+    },
+    "e19622f569f1aec3acf5": {
+      "claim": "The announcement does not name the people at Aww who created the designs.",
+      "evidence": "The release names the character as designer and identifies the production team collectively. It supplies no individual design credit or evidence that particular Aww employees created the designs. The wording assumes that latter attribution.",
+      "flaggedAt": "2026-11-28T10:48:47.154000Z",
+      "id": "e19622f569f1aec3acf5",
+      "source": "https://prtimes.jp/main/html/rd/p/000000012.000049507.html",
+      "verdict": "partly"
+    },
+    "f2b1fb62782b63dd8ff7": {
+      "claim": "In 2021 the character was credited as author and in 2026 the agency’s role came first.",
+      "evidence": "The accounts differ in emphasis, but the current case page also credits imma and carries a 2021 publication date. Its 2026 modification date does not date a particular change in attribution.",
+      "flaggedAt": "2026-11-28T10:48:47.154000Z",
+      "id": "f2b1fb62782b63dd8ff7",
+      "source": "https://aww.tokyo/en/client/amazon-fashion-the-drop-2021-en/",
+      "verdict": "partly"
+    }
+  },
   "originalDate": "2021-01-29",
   "publishedDate": "2026-11-28",
   "sources": [

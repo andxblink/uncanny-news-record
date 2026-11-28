@@ -189,7 +189,8 @@
   "checkerEffort": "high",
   "events": [
     "events/renault-reno-avatar-french-app-rollout/0001-draft.json",
-    "events/renault-reno-avatar-french-app-rollout/0002-review.json"
+    "events/renault-reno-avatar-french-app-rollout/0002-review.json",
+    "events/renault-reno-avatar-french-app-rollout/0003-rewrite.json"
   ],
   "findings": {
     "d9ede56bf036dbfd6c2e": {
@@ -197,6 +198,8 @@
       "evidence": "The prose offers little visual description, but the release includes a press image showing reno with eyes, a smiling face and a geometric outline. Limit the statement to the prose.",
       "flaggedAt": "2026-11-28T10:37:40.441000Z",
       "id": "d9ede56bf036dbfd6c2e",
+      "rewrite": "events/renault-reno-avatar-french-app-rollout/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T10:48:43.378000Z",
       "source": "https://media.renault.com/wp-content/uploads/2024/01/d007238b612846657999633be0d53eec-t.jpg.webp",
       "verdict": "partly"
     }
@@ -204,7 +207,8 @@
   "originalDate": "2023-03-17",
   "publishedDate": "2026-11-28",
   "sources": [
-    "https://media.renault.com/the-official-renault-avatar-reno-is-coming-to-an-app/?lang=eng"
+    "https://media.renault.com/the-official-renault-avatar-reno-is-coming-to-an-app/?lang=eng",
+    "https://media.renault.com/wp-content/uploads/2024/01/d007238b612846657999633be0d53eec-l.jpg.webp"
   ],
   "writer": "Claude Opus 5.5",
   "writerEffort": "medium"

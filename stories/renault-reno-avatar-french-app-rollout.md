@@ -20,7 +20,7 @@ Renault framed the avatar as a way to change how people relate to machines. "By 
 
 Renault released the character before the car it was built for, as a branded companion on a phone, and invited the public to shape how it would behave once installed in a vehicle. The app also served as a channel for news and exclusive content about two future models.
 
-The release calls reno humanised but gives no detail about its voice, appearance or underlying technology, so it says little about how human the avatar was meant to seem.
+The release text calls reno humanised but describes neither its voice, its looks nor its underlying technology. Its press image shows a cartoon figure: a diamond-shaped face with two simple eyes and a smile, and floating gloved hands. The prose itself says little about how human the avatar was meant to seem.
 
 The release describes Renault's plans as of April 2023. This article reports what Renault announced at that time.
 

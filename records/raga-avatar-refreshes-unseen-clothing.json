@@ -1,7 +1,307 @@
 {
-  "assessments": [],
+  "assessments": [
+    {
+      "checkedAt": "2026-11-28T10:37:21.344000Z",
+      "claim": "RAGA avatar from one photo can be refreshed as more of a person is seen",
+      "evidence": "Figure 1 and Section 3 show one-photo avatar creation and subsequent refresh as more of the same person becomes visible.",
+      "id": "d8e4bf5def88278b5a1b",
+      "source": "https://arxiv.org/html/2611.29026v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:37:21.344000Z",
+      "claim": "A research method replaces guessed surfaces of a single-photo avatar, such as the back of a garment, with later images of the same person.",
+      "evidence": "Figure 1 illustrates a garment back initially inferred and then reconstructed with new evidence. Section 3.3 identifies the inputs used to update it.",
+      "id": "600289997cf2eed4ccc7",
+      "source": "https://arxiv.org/html/2611.29026v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:37:21.344000Z",
+      "claim": "The intended Berlin publication date is 28 November 2026.",
+      "evidence": "The disclosure page displayed Saturday, 28 November 2026. The Europe/Berlin calendar date at review was also 28 November. This identifies the intended release day only.",
+      "id": "c01ecf4c20596f3d087b",
+      "source": "https://uncanny.news/legal/ai-disclosure/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:37:21.344000Z",
+      "claim": "The original paper is dated 2026-11-21.",
+      "evidence": "The arXiv submission history dates version one to 2026-11-21. No earlier publication of this paper was identified in a title and author search.",
+      "id": "f364a9848258f2d66d1b",
+      "source": "https://arxiv.org/abs/2611.29026v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:37:21.344000Z",
+      "claim": "A full-body avatar built from a single photograph has to guess everything the photo does not show.",
+      "evidence": "The introduction explains that unobserved surfaces in a single photograph are inferred from learned appearance priors.",
+      "id": "7e24df064c0a8cf12aa7",
+      "source": "https://arxiv.org/html/2611.29026v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:37:21.344000Z",
+      "claim": "A new research paper proposes a way to replace those guesses as real views arrive.",
+      "evidence": "Figure 1 compares the initial avatar with an updated avatar using later views of the same subject.",
+      "id": "aec2743e27ee827a19b2",
+      "source": "https://arxiv.org/html/2611.29026v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:37:21.344000Z",
+      "claim": "RAGA: Refreshable Animatable Gaussian Avatars from a Single Photo, by Sadia Mubashshira, John Quarles and Kevin Desai, was posted to arXiv on 21 November 2026.",
+      "evidence": "The title block names Mubashshira, Quarles and Desai and the submission history dates version one to 21 November 2026.",
+      "id": "fbb60990219bbbfd1dd1",
+      "source": "https://arxiv.org/abs/2611.29026v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:37:21.344000Z",
+      "claim": "The authors describe a limit shared by single-photo avatars.",
+      "evidence": "The introduction identifies a shared input limitation for methods reconstructing a person from one photograph.",
+      "id": "265704ccc3ea4c3d6f95",
+      "source": "https://arxiv.org/html/2611.29026v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:37:21.344000Z",
+      "claim": "Regions the photo never showed, such as the back of a garment, are hallucinated, and once the avatar is made those guesses are final.",
+      "evidence": "The introduction explains that fixed single-image reconstructions retain their original inference for the hidden clothing surface.",
+      "id": "3d09e9ec981b76286e16",
+      "source": "https://arxiv.org/html/2611.29026v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:37:21.344000Z",
+      "claim": "In their words in the full paper, the back of a dress or the pattern on a sleeve stays hallucinated no matter how much of the person is seen afterwards.",
+      "evidence": "The final sentence of the first introductory paragraph uses both the dress-back and sleeve-pattern examples. The attributed wording matches.",
+      "id": "e47b7dc49dbcda30284e",
+      "source": "https://arxiv.org/html/2611.29026v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:37:21.344000Z",
+      "claim": "That distinction matters for anyone looking at an avatar.",
+      "evidence": "Figure 1 illustrates the distinction between a photographed surface and an initially unobserved clothing surface.",
+      "id": "e4d1e2ac5862d0a6aa6a",
+      "source": "https://arxiv.org/html/2611.29026v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:37:21.344000Z",
+      "claim": "Part of what appears on screen was observed, and part was inferred from priors the model learned in training.",
+      "evidence": "The introduction describes visible image evidence alongside predictions from training priors for hidden regions.",
+      "id": "aa9dbef82e332c4228b2",
+      "source": "https://arxiv.org/html/2611.29026v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:37:21.344000Z",
+      "claim": "The two can look equally solid.",
+      "evidence": "Figure 1 renders observed and inferred regions as parts of a continuous clothed body. This is a visual interpretation of the illustration.",
+      "id": "6298eb98bf5151614aa3",
+      "source": "https://arxiv.org/html/2611.29026v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:37:21.344000Z",
+      "claim": "RAGA creates a full-body Gaussian avatar from one image in about one second.",
+      "evidence": "The abstract and Table 3 describe a single-photo full-body Gaussian reconstruction taking roughly one second on the tested laptop GPU.",
+      "id": "104e69d775254bec730e",
+      "source": "https://arxiv.org/html/2611.29026v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:37:21.344000Z",
+      "claim": "When new images of the same person become available, for example as someone turns during a video call, each one is projected onto the same body-surface map the system used for the original photo.",
+      "evidence": "The introduction gives a person turning on a video call as an example. Section 3 projects each accepted observation into the common UV coordinates.",
+      "id": "5e55b779fd65dcfa6ceb",
+      "source": "https://arxiv.org/html/2611.29026v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:37:21.344000Z",
+      "claim": "The observations are accumulated as running sums weighted by visibility and viewing angle, and the combined map is decoded again with the same decoder.",
+      "evidence": "Section 3.3 describes visibility and angle weighting and passing the fused features through the existing UV decoder.",
+      "id": "d80f406e93435495feb4",
+      "source": "https://arxiv.org/html/2611.29026v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:37:21.344000Z",
+      "claim": "According to the paper, this needs no retraining or gradient-based optimisation, and because only the sums are stored, earlier images can be discarded.",
+      "evidence": "Section 3.3 stores sufficient weighted sums and reuses fixed weights for fusion and decoding. It distinguishes this operation from iterative fitting when body parameters must be estimated.",
+      "id": "08ef7837e84e6e2b1895",
+      "source": "https://arxiv.org/html/2611.29026v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:37:21.344000Z",
+      "claim": "The authors built RAGA on the existing GUAVA architecture and extended it from the upper body to the full body.",
+      "evidence": "Section 3 identifies the GUAVA backbone and explains the full-body extension of its upper-body architecture.",
+      "id": "aa47a38168e32eaab67b",
+      "source": "https://arxiv.org/html/2611.29026v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:37:21.344000Z",
+      "claim": "The authors tested on 163 clips from five datasets, three of which were never used in training.",
+      "evidence": "Table 1 lists 30, 24, 6, 3 and 100 clips, totaling 163. The held-out datasets are People-Snapshot, NeuMan and X-Humans.",
+      "id": "90bbeca8a2ed50355b47",
+      "source": "https://arxiv.org/html/2611.29026v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:37:21.344000Z",
+      "claim": "They report that RAGA created from one photo outperforms the full-body feed-forward methods LHM, LHM++ and IDOL.",
+      "evidence": "Table 1 compares single-photo rows with supplied driving parameters. RAGA leads LHM, LHM++ and IDOL on the aggregate metrics.",
+      "id": "6fe676fef385dfd9276e",
+      "source": "https://arxiv.org/html/2611.29026v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:37:21.344000Z",
+      "claim": "Refreshing from later frames added 0.49 dB of PSNR overall and 0.68 dB on views turned at least 135 degrees away from the original photo, where SSIM and LPIPS also improved.",
+      "evidence": "Tables 1 and 2 show PSNR changing from 23.79 to 24.28 overall and 22.97 to 23.65 for views at least 135 degrees away. In the latter group SSIM rises and LPIPS falls.",
+      "id": "38e202c0e0a15fa7fca5",
+      "source": "https://arxiv.org/html/2611.29026v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:37:21.344000Z",
+      "claim": "Given the same 16 images on all clips, the authors report a gain of 0.15 dB for LHM++ against 0.48 dB for RAGA.",
+      "evidence": "Section 4 compares the same source plus 15 later images per clip. PSNR changes from 20.97 to 21.12 for LHM++ and from 23.79 to 24.27 for RAGA.",
+      "id": "8d90ddd0bc6f1c188ba0",
+      "source": "https://arxiv.org/html/2611.29026v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:37:21.344000Z",
+      "claim": "On a laptop with an RTX 3080 GPU, the paper reports 1.08 seconds to create an avatar and 48.1 ms per frame to animate it, with body fitting, matting and pose estimation included in those times.",
+      "evidence": "Table 3 reports the RTX 3080 Laptop GPU times. Source fitting and matting are included in creation, and pose estimation is included in the sequential animation time.",
+      "id": "1485d0b6747597676835",
+      "source": "https://arxiv.org/html/2611.29026v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:37:21.344000Z",
+      "claim": "The improvements concentrate on surfaces the photo missed.",
+      "evidence": "The far-view analysis reports a larger PSNR gain at large viewing angles and improvement across all three far-view metrics.",
+      "id": "e49889dac908f3f564c3",
+      "source": "https://arxiv.org/html/2611.29026v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:37:21.344000Z",
+      "claim": "On views the photo already covered, the authors report that refreshing slightly worsens LPIPS.",
+      "evidence": "The limitations section reports a small increase in LPIPS, which is worse, for surfaces already visible in the original view.",
+      "id": "427cfbaadc2e9989c642",
+      "source": "https://arxiv.org/html/2611.29026v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:37:21.344000Z",
+      "claim": "In one case they diagnosed, surfaces seen edge-on at the silhouette picked up background colour.",
+      "evidence": "The limitations section traces one silhouette artifact to background color entering through the foreground matte at an oblique angle.",
+      "id": "91a3027c130c14e3f81f",
+      "source": "https://arxiv.org/html/2611.29026v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:37:21.344000Z",
+      "claim": "When body and camera parameters are estimated from the images rather than supplied, quality stays well below the supplied-parameter setting, and the baselines were not evaluated under those conditions.",
+      "evidence": "The estimated-parameters analysis and limitations report lower quality with fitted parameters and no baseline comparison in that setting.",
+      "id": "bb2669c5ec76022d361d",
+      "source": "https://arxiv.org/html/2611.29026v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:37:21.344000Z",
+      "claim": "Combining the refresh with per-subject fine-tuning lowered quality, and the gating rules of the live version are not validated.",
+      "evidence": "Table 4 shows deterioration when fusion follows subject-specific fine-tuning. The limitations identify the live update filters as unvalidated.",
+      "id": "8d44a503c903d5db0b23",
+      "source": "https://arxiv.org/html/2611.29026v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:37:21.344000Z",
+      "claim": "The paper says code will be released on GitHub.",
+      "evidence": "The last sentence of the abstract announces a future GitHub release.",
+      "id": "b424f7053731fcd7cd24",
+      "source": "https://arxiv.org/abs/2611.29026v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:37:21.344000Z",
+      "claim": "The method does not remove invention from a single-photo avatar.",
+      "evidence": "The introduction explains the need to infer hidden appearance at initialization.",
+      "id": "723646f31f1b74313ba9",
+      "source": "https://arxiv.org/html/2611.29026v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:37:21.344000Z",
+      "claim": "It gives the avatar a way to swap invented detail for observed detail when more footage of the same person exists, and until then the unseen parts remain a model's guess.",
+      "evidence": "Figure 1 and Section 3.3 illustrate replacing an inferred clothing pattern with later evidence on surfaces subsequently seen.",
+      "id": "45bb6f33e39812f5b391",
+      "source": "https://arxiv.org/html/2611.29026v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:37:21.344000Z",
+      "claim": "arXiv: RAGA: Refreshable Animatable Gaussian Avatars from a Single Photo (21 November 2026).",
+      "evidence": "The arXiv record supplies the title and version-one submission date.",
+      "id": "ad35ede5e96ae5a425cf",
+      "source": "https://arxiv.org/abs/2611.29026v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:37:21.344000Z",
+      "claim": "arXiv: RAGA full text (HTML) (21 November 2026).",
+      "evidence": "The HTML header identifies the paper, version and date.",
+      "id": "96e6a285dfebb3843e16",
+      "source": "https://arxiv.org/html/2611.29026v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:37:21.344000Z",
+      "claim": "Topic: Avatar clothing",
+      "evidence": "The typographic card reads “Avatar clothing”. The paper describes the topic named on the card.",
+      "id": "ed0104be18b7b24fd117",
+      "source": "https://arxiv.org/abs/2611.29026v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:37:21.344000Z",
+      "claim": null,
+      "evidence": null,
+      "id": "ea97f4495353caf1f5e4",
+      "source": "https://uncanny.news/legal/ai-disclosure/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:37:21.344000Z",
+      "claim": "This post was written with AI.",
+      "evidence": "The editorial disclosure states that the desk uses AI to write every post.",
+      "id": "55fa770498e13083315e",
+      "source": "https://uncanny.news/legal/ai-disclosure/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:37:21.344000Z",
+      "claim": "Every claim was checked against the linked sources.",
+      "evidence": "The desk’s disclosure specifies source checking for each factual assertion. This review records the results for the candidate wording.",
+      "id": "078e1b8210f180450ecd",
+      "source": "https://uncanny.news/legal/ai-disclosure/",
+      "verdict": "supported"
+    }
+  ],
+  "checker": "GPT-6.2 Astra",
+  "checkerEffort": "high",
   "events": [
-    "events/raga-avatar-refreshes-unseen-clothing/0001-draft.json"
+    "events/raga-avatar-refreshes-unseen-clothing/0001-draft.json",
+    "events/raga-avatar-refreshes-unseen-clothing/0002-review.json"
   ],
   "findings": {},
   "originalDate": "2026-11-21",

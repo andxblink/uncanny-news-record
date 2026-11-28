@@ -536,7 +536,8 @@
     "events/how-we-checked-271-stories/0002-review.json",
     "events/how-we-checked-271-stories/0003-rewrite.json",
     "events/how-we-checked-271-stories/0004-review.json",
-    "events/how-we-checked-271-stories/0005-publication.json"
+    "events/how-we-checked-271-stories/0005-publication.json",
+    "events/how-we-checked-271-stories/0006-live-check.json"
   ],
   "findings": {
     "24ffbf8137c379a9b015": {
@@ -570,6 +571,10 @@
       "verdict": "not supported"
     }
   },
+  "firstRelease": "main-70",
+  "firstVerifiedUTC": "2026-11-28T13:07:28.644553Z",
+  "latestRelease": "main-70",
+  "latestVerifiedUTC": "2026-11-28T13:07:28.644553Z",
   "originalDate": "2026-11-28",
   "publishedDate": "2026-11-28",
   "sources": [

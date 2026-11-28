@@ -440,7 +440,8 @@
     "events/knowing-partner-intention-joint-avatar-limb/0002-review.json",
     "events/knowing-partner-intention-joint-avatar-limb/0003-rewrite.json",
     "events/knowing-partner-intention-joint-avatar-limb/0004-review.json",
-    "events/knowing-partner-intention-joint-avatar-limb/0005-publication.json"
+    "events/knowing-partner-intention-joint-avatar-limb/0005-publication.json",
+    "events/knowing-partner-intention-joint-avatar-limb/0006-live-check.json"
   ],
   "findings": {
     "7e25d33706057b524220": {
@@ -454,6 +455,10 @@
       "verdict": "not supported"
     }
   },
+  "firstRelease": "main-62",
+  "firstVerifiedUTC": "2026-11-28T11:51:52.479659Z",
+  "latestRelease": "main-62",
+  "latestVerifiedUTC": "2026-11-28T11:51:52.479659Z",
   "originalDate": "2022-02-25",
   "publishedDate": "2026-11-28",
   "sources": [

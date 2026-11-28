@@ -590,25 +590,19 @@
     "target": "releases/main-74.json"
   },
   "main-75.json": {
-    "calendars": [
-      "https://alice.btc.calendar.opentimestamps.org",
-      "https://bob.btc.calendar.opentimestamps.org",
-      "https://btc.calendar.catallaxy.com",
-      "https://finney.calendar.eternitywall.com"
-    ],
+    "block": "000000000000000000009d1cc3a7baf61935a46e9318c47e66ee1d738923a495",
+    "blockTime": 1795886395,
+    "height": 977959,
     "sha256": "a3ff114347b585be299b81bd7eb317c0e6790ba7c0c4efdd253fb86e2c399c2e",
-    "status": "pending",
+    "status": "anchored",
     "target": "releases/main-75.json"
   },
   "main-76.json": {
-    "calendars": [
-      "https://alice.btc.calendar.opentimestamps.org",
-      "https://bob.btc.calendar.opentimestamps.org",
-      "https://btc.calendar.catallaxy.com",
-      "https://finney.calendar.eternitywall.com"
-    ],
+    "block": "000000000000000000009d1cc3a7baf61935a46e9318c47e66ee1d738923a495",
+    "blockTime": 1795886395,
+    "height": 977959,
     "sha256": "05a89f6ca4a585029f482faf0bacd694ab65b272e1244e01c4d2e5cf2948931b",
-    "status": "pending",
+    "status": "anchored",
     "target": "releases/main-76.json"
   },
   "main-77.json": {

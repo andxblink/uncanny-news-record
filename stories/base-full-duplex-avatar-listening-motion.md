@@ -1,14 +1,14 @@
-# BASE drives a full-body avatar from any voice AI's speech alone
+# BASE gives voice AIs a full-body avatar without reading their internal states
 
-A research layer animates gestures, listening and turn-taking from emitted audio, so the avatar can follow different dialogue models without retraining.
+A research layer animates gestures from reply audio and listening from the user's microphone, and drove five dialogue models without retraining.
 
-Researchers at United Arab Emirates University have described a system that gives a talking AI a moving 3D body using nothing but the speech the AI emits. The paper, [BASE: A Backend-Agnostic Streaming Embodiment Layer for Full-Duplex Conversational Avatars](https://arxiv.org/abs/2611.30388v1), by Chenye Yang, Jin Jiang and Shengcai Liao, was posted to arXiv on 23 November 2026.
+Researchers at United Arab Emirates University have described a system that gives a talking AI a moving 3D body without reading the AI's tokens or internal states. It works from the speech the AI emits, plus voice activity on the user's microphone. The paper, [BASE: A Backend-Agnostic Streaming Embodiment Layer for Full-Duplex Conversational Avatars](https://arxiv.org/abs/2611.30388v1), by Chenye Yang, Jin Jiang and Shengcai Liao, was posted to arXiv on 23 November 2026.
 
 ## The problem it targets
 
 Spoken dialogue models can now listen and speak at the same time, a mode known as full duplex. Turning one into a convincing avatar needs more than lip movement: full-body gestures, signs of listening while the user talks, and sensible handling of interruptions. According to the authors, existing approaches tie the motion generator to one dialogue model by reading its internal states or training speech and motion together. The motion part then has to be retrained whenever the dialogue model changes, and it cannot be attached to cloud services that expose only audio.
 
-BASE takes the opposite route. Its only input from the dialogue model is the audio it produces. A conversation state manager, driven solely by that audio, handles speaking, listening, idling, barge-in and turns the AI starts itself. Role, voice, motion style and 3D appearance are set independently. To run a gesture model built for offline 2-second clips on live speech, the authors generate motion in overlapping sliding windows. They also report that the remaining gap between live and offline motion came from errors building up in the model's own motion history, and they reduce it with a training step they call Drift-Aware History Perturbation, which takes about 50 minutes on one GPU.
+BASE takes the opposite route. Its only input from the dialogue model is the audio it produces. A conversation state manager, driven by that reply audio and by voice activity on the user's microphone, switches between speaking, listening, idling, barge-in and turns the AI starts itself. Role, voice, motion style and 3D appearance are set independently. To run a gesture model built for offline 2-second clips on live speech, the authors generate motion in overlapping sliding windows. They also report that the remaining gap between live and offline motion came from errors building up in the model's own motion history, and they reduce it with a training step they call Drift-Aware History Perturbation, which takes about 50 minutes on one GPU.
 
 ## Reported results
 
@@ -22,7 +22,7 @@ Without retraining, the same layer drove five backends in live tests: PersonaPle
 
 Because the layer reads audio alone, motion quality depends on the prosody of the input speech, and gestures that carry specific meaning are out of reach. Turn-taking relies on voice activity detection, so noisy, open settings would need echo cancellation or speaker-aware detection. Listening behaviour does not yet respond to what the user actually says.
 
-The design choice matters for how synthetic people come across. If the body only follows the sound of a voice, any voice AI can be given gestures and listening cues that make it look attentive, whatever system produced the words.
+The design choice matters for how synthetic people come across. Because the body follows the sound of the reply rather than the model's internals, the same gestures and listening cues can be attached to different voice AIs, whatever system produced the words. The paper tested five such backends, and its viewer study compared body motion only, not the conversational experience.
 
 ## Sources
 

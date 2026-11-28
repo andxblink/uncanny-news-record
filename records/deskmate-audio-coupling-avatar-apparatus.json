@@ -317,7 +317,8 @@
   "checkerEffort": "high",
   "events": [
     "events/deskmate-audio-coupling-avatar-apparatus/0001-draft.json",
-    "events/deskmate-audio-coupling-avatar-apparatus/0002-review.json"
+    "events/deskmate-audio-coupling-avatar-apparatus/0002-review.json",
+    "events/deskmate-audio-coupling-avatar-apparatus/0003-rewrite.json"
   ],
   "findings": {
     "2a6e4ec5dc93b005f798": {
@@ -325,6 +326,8 @@
       "evidence": "Section 2 supports the microphone, recognition, transcription and conversation-storage limits. Section 4.3 describes automatic event and duration records. The final clause needs to specify conversation audio or transcripts.",
       "flaggedAt": "2026-11-28T10:37:21.344000Z",
       "id": "2a6e4ec5dc93b005f798",
+      "rewrite": "events/deskmate-audio-coupling-avatar-apparatus/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T10:48:43.378000Z",
       "source": "https://arxiv.org/html/2611.30552v1",
       "verdict": "partly"
     },
@@ -333,6 +336,8 @@
       "evidence": "Section 2 describes an optional whole-screen capture path for Gemini. That mode also responds to notification sounds and audio from other applications.",
       "flaggedAt": "2026-11-28T10:37:21.344000Z",
       "id": "e8e3b23149e75a8b850c",
+      "rewrite": "events/deskmate-audio-coupling-avatar-apparatus/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T10:48:43.378000Z",
       "source": "https://arxiv.org/html/2611.30552v1",
       "verdict": "partly"
     }
@@ -340,9 +345,7 @@
   "originalDate": "2026-11-23",
   "publishedDate": "2026-11-28",
   "sources": [
-    "https://arxiv.org/abs/2611.30552v1",
-    "https://arxiv.org/html/2611.30552v1",
-    "https://hiroshihamada.github.io/deskmate-web-beta/"
+    "https://arxiv.org/html/2611.30552v1"
   ],
   "writer": "Claude Opus 5.5",
   "writerEffort": "medium"

@@ -1,0 +1,189 @@
+{
+  "at": "2026-11-28T10:37:40.441000Z",
+  "claims": [
+    {
+      "claim": "How Disney Research tracked an actor's hidden jaw from the skin alone",
+      "evidence": "The abstract describes inferring the hidden jaw from visible facial geometry after learning the relationship on performers with measured jaw poses.",
+      "id": "5d40dc57e8c98a9e05ae",
+      "source": "https://studios.disneyresearch.com/wp-content/uploads/2019/06/Accurate-Markerless-Jaw-Tracking-for-Facial-Performance-Capture.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A 2019 Disney Research method predicts jaw motion from facial skin during performance capture, without markers on the actor's teeth.",
+      "evidence": "The 2019 paper’s abstract and Figure 2 distinguish marker-assisted training from tracking a new performance without dental markers.",
+      "id": "088472ead24bb003a4e0",
+      "source": "https://studios.disneyresearch.com/wp-content/uploads/2019/06/Accurate-Markerless-Jaw-Tracking-for-Facial-Performance-Capture.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The original online publication date is 12 July 2019.",
+      "evidence": "The publisher’s Crossref record gives 12 July for online publication. The paper’s June upload directory does not establish an earlier public release.",
+      "id": "9fc2f44c048005a1952f",
+      "source": "https://api.crossref.org/works/10.1145/3306346.3323044",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Gaspard Zoss, Thabo Beeler, Markus Gross and Derek Bradley wrote Accurate Markerless Jaw Tracking for Facial Performance Capture at Disney Research and ETH Zurich.",
+      "evidence": "The title page lists those four authors in that order. All four list DisneyResearch Studios, and Zoss and Gross also list ETH Zurich.",
+      "id": "a03cdb4da5385ef14c4b",
+      "source": "https://studios.disneyresearch.com/wp-content/uploads/2019/06/Accurate-Markerless-Jaw-Tracking-for-Facial-Performance-Capture.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Disney Research Studios lists the paper under 12 July 2019 and ACM SIGGRAPH 2019.",
+      "evidence": "The studio’s publication page places the date and conference immediately below the paper title.",
+      "id": "1006d8a79152a304b844",
+      "source": "https://studios.disneyresearch.com/2019/07/12/accurate-markerless-jaw-tracking-for-facial-performance-capture/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The reference is ACM Transactions on Graphics, volume 38, number 4, July 2019.",
+      "evidence": "The first-page ACM reference identifies volume 38, issue 4, article 50 and the July issue.",
+      "id": "17ecbd17519f71c9ef62",
+      "source": "https://studios.disneyresearch.com/wp-content/uploads/2019/06/Accurate-Markerless-Jaw-Tracking-for-Facial-Performance-Capture.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Performance capture records the actor and reconstructs the moving face to match the performance. A convincing digital face needs corresponding jaw movement.",
+      "evidence": "The introduction explains how the reconstructed facial surface reproduces the performance and why the hidden bone motion matters.",
+      "id": "0b61d89d52716bfc8fba",
+      "source": "https://studios.disneyresearch.com/wp-content/uploads/2019/06/Accurate-Markerless-Jaw-Tracking-for-Facial-Performance-Capture.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Performances are often transferred to fantasy creatures. The authors say accurate jaw motion matters for this transfer and for physical simulation.",
+      "evidence": "The introduction describes the animator’s transfer step. The abstract identifies character retargeting and simulation as applications requiring jaw motion.",
+      "id": "b9ca36b29d0c40b074ec",
+      "source": "https://studios.disneyresearch.com/wp-content/uploads/2019/06/Accurate-Markerless-Jaw-Tracking-for-Facial-Performance-Capture.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Dentistry and speech research already tracked jaw motion with invasive equipment, including electromagnetic sensors and markers on teeth.",
+      "evidence": "Sections 1 and 2 describe earlier instruments and their drawbacks for recording a performance.",
+      "id": "4fe0330297246cd673c9",
+      "source": "https://studios.disneyresearch.com/wp-content/uploads/2019/06/Accurate-Markerless-Jaw-Tracking-for-Facial-Performance-Capture.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "In film and games, artists manually used visible teeth or estimated the pose from skin. The authors describe the work as laborious and prone to error.",
+      "evidence": "The introduction explains both ways artists inferred the pose. The conclusion links the manual process to visual effects and games and presents automation as a potential substitute.",
+      "id": "aea1dadcd211335a6995",
+      "source": "https://studios.disneyresearch.com/wp-content/uploads/2019/06/Accurate-Markerless-Jaw-Tracking-for-Facial-Performance-Capture.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Skin can slide over a moving jaw or deform while the bone stays still. Multiple skin points help predict the bone motion.",
+      "evidence": "Section 5 explains why a single point is ambiguous and how joint observations of skin points help distinguish poses.",
+      "id": "da8bd67b47690057059c",
+      "source": "https://studios.disneyresearch.com/wp-content/uploads/2019/06/Accurate-Markerless-Jaw-Tracking-for-Facial-Performance-Capture.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Researchers captured facial surfaces and reference jaw poses together over a wide motion range with markers glued to five subjects’ teeth.",
+      "evidence": "Section 4 describes five participants, the dental markers, facial reconstruction and the per-frame reference poses. Section 7 reserves one participant for testing.",
+      "id": "8736117f364098e84fbd",
+      "source": "https://studios.disneyresearch.com/wp-content/uploads/2019/06/Accurate-Markerless-Jaw-Tracking-for-Facial-Performance-Capture.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The predictor uses 242 chin-area skin points as inputs and five bone points as outputs.",
+      "evidence": "Section 5.1 gives the skin vertex count and the five selected bone samples. Figure 4 shows their placement.",
+      "id": "d5905fce5c0fc20181a0",
+      "source": "https://studios.disneyresearch.com/wp-content/uploads/2019/06/Accurate-Markerless-Jaw-Tracking-for-Facial-Performance-Capture.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Support vector regression maps skin movement to jaw points, then a pose is fitted to their predicted positions.",
+      "evidence": "Sections 5.2 and 5.3 describe regression of displacement followed by fitting the jaw’s rigid transformation.",
+      "id": "b27a8d6dca6dec6132d2",
+      "source": "https://studios.disneyresearch.com/wp-content/uploads/2019/06/Accurate-Markerless-Jaw-Tracking-for-Facial-Performance-Capture.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A new actor needs no markers and typically performs five calibration poses, opening wide and moving the jaw left, right, forward and backward.",
+      "evidence": "Figure 2 describes marker-free calibration. Section 6.1 enumerates those five poses with the lower teeth visible.",
+      "id": "48e3ae7479bd86cf77f5",
+      "source": "https://studios.disneyresearch.com/wp-content/uploads/2019/06/Accurate-Markerless-Jaw-Tracking-for-Facial-Performance-Capture.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Manually labelling a few points on the visible teeth establishes calibration poses for adapting the learned mapping.",
+      "evidence": "Figure 2 and section 6.1 describe tooth-image annotations, recovering the jaw pose and transferring the predictor.",
+      "id": "b23419f5f5d29240927a",
+      "source": "https://studios.disneyresearch.com/wp-content/uploads/2019/06/Accurate-Markerless-Jaw-Tracking-for-Facial-Performance-Capture.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "One subject provided 2,000 training frames and 1,539 test frames.",
+      "evidence": "Section 7.1 and Figure 7 identify subject S2 and divide its 3,539 frames into those two sets.",
+      "id": "8866d8db9891aa5e6d58",
+      "source": "https://studios.disneyresearch.com/wp-content/uploads/2019/06/Accurate-Markerless-Jaw-Tracking-for-Facial-Performance-Capture.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "On that test the prediction error stayed below 1 mm while the artist baseline could exceed 10 mm.",
+      "evidence": "Figure 7 specifies both thresholds. The baseline description in section 7 fits rigid motion to the selected skin points and applies it to the jaw.",
+      "id": "9c2d0a8a35821862b6e2",
+      "source": "https://studios.disneyresearch.com/wp-content/uploads/2019/06/Accurate-Markerless-Jaw-Tracking-for-Facial-Performance-Capture.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The method beat the baseline in four leave-one-out tests and on a fifth subject never used in training.",
+      "evidence": "Section 7.2 and Table 1 describe holding out each of S1 to S4 and then predicting S5 from the other four. Each column gives lower mean error for the method.",
+      "id": "cb78b725bcc88942ea48",
+      "source": "https://studios.disneyresearch.com/wp-content/uploads/2019/06/Accurate-Markerless-Jaw-Tracking-for-Facial-Performance-Capture.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The authors say results depend on training coverage and expect poor extrapolation to expressions well outside it.",
+      "evidence": "Section 8 identifies incomplete coverage of expressions as a limitation of the learned predictor.",
+      "id": "10e8ce3d523728edf4e4",
+      "source": "https://studios.disneyresearch.com/wp-content/uploads/2019/06/Accurate-Markerless-Jaw-Tracking-for-Facial-Performance-Capture.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The method operates in character production and could automate a time-consuming part of transferring a performance.",
+      "evidence": "The abstract and conclusion place the proposed automation in the production workflow. They describe its potential rather than a documented deployment.",
+      "id": "56f2dadfb37263fba55c",
+      "source": "https://studios.disneyresearch.com/wp-content/uploads/2019/06/Accurate-Markerless-Jaw-Tracking-for-Facial-Performance-Capture.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The intended Berlin publication date is 28 November 2026.",
+      "evidence": "The public disclosure page displays Saturday, 28 November 2026 in its masthead. This matches the Berlin calendar date at review and verifies the intended issue date only.",
+      "id": "fc70c730472418e28675",
+      "source": "https://uncanny.news/legal/ai-disclosure/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The topic graphic reads “Jaw tracking”.",
+      "evidence": "The lettering in the supplied illustration reads “Jaw tracking”. The linked primary source covers the subject identified by that label.",
+      "id": "30cac268c95f453cd71d",
+      "source": "https://studios.disneyresearch.com/2019/07/12/accurate-markerless-jaw-tracking-for-facial-performance-capture/",
+      "verdict": "supported"
+    },
+    {
+      "claim": null,
+      "evidence": null,
+      "id": "22dacc0e783a43829193",
+      "source": "https://uncanny.news/legal/ai-disclosure/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The story discloses AI authorship and says each claim was checked against the linked sources.",
+      "evidence": "The disclosure identifies AI writing and source checks as editorial practice. The claims below record the outcome of the source comparison for this story.",
+      "id": "5fa9ad67025312228824",
+      "source": "https://uncanny.news/legal/ai-disclosure/",
+      "verdict": "supported"
+    }
+  ],
+  "decision": "PASS",
+  "effort": "high",
+  "kind": "review",
+  "model": "GPT-6.2 Astra",
+  "publicMarkdownSHA256": "2bd1a6f5728856fea54396caa52d58ae6af3c28303a5f1f90350ed72677b35a1",
+  "retractions": {},
+  "role": "Checker",
+  "story": "disney-markerless-jaw-tracking-performers",
+  "terms": "CC BY 4.0 for original editorial text and data. Third-party quotations retain their original rights."
+}

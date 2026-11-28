@@ -1,6 +1,6 @@
 # BASE gives voice AIs a full-body avatar without reading their internal states
 
-A research layer animates gestures from reply audio and listening from the user's microphone, and drove five dialogue models without retraining.
+A research layer animates gestures from reply audio and listening from the user's microphone. Without retraining it drove three open dialogue models, a cloud API and a speech cascade.
 
 Researchers at United Arab Emirates University have described a system that gives a talking AI a moving 3D body without reading the AI's tokens or internal states. It works from the speech the AI emits, plus voice activity on the user's microphone. The paper, [BASE: A Backend-Agnostic Streaming Embodiment Layer for Full-Duplex Conversational Avatars](https://arxiv.org/abs/2611.30388v1), by Chenye Yang, Jin Jiang and Shengcai Liao, was posted to arXiv on 23 November 2026.
 
@@ -16,11 +16,11 @@ On the BEAT2 motion dataset, the authors report a motion-quality score (FGD, whe
 
 The [full paper](https://arxiv.org/html/2611.30388v1) gives the study's scale. Twenty university volunteers aged 20 to 30 took part, three were excluded after failing an attention check, and results come from the remaining 17, with six clips per comparison. Faces were kept neutral so only body motion differed. The authors write that the clips were short, body-only and driven by human speech, so the study does not measure conversational experience, facial animation or latency.
 
-Without retraining, the same layer drove five backends in live tests: PersonaPlex, FLM-Audio, MiniCPM-o 4.5, the Gemini Live API and a cascade of separate speech recognition, language and text-to-speech models. The test system used two RTX 5090 GPUs. On the two backends that emit audio in 80 ms frames, the layer added about 0.75 seconds of latency. Motion driven by the cascade's synthetic speech scored worse, which the authors trace to text-to-speech prosody.
+Without retraining, the same layer drove five backends in live tests: three open full-duplex dialogue models (PersonaPlex, FLM-Audio and MiniCPM-o 4.5), the Gemini Live cloud API, and a cascade of separate speech recognition, language and text-to-speech models. The test system used two RTX 5090 GPUs. On the two backends that emit audio in 80 ms frames, the layer added about 0.75 seconds of latency. Motion driven by the cascade's synthetic speech scored worse, which the authors trace to text-to-speech prosody.
 
 ## Limits the authors state
 
-Because the layer reads audio alone, motion quality depends on the prosody of the input speech, and gestures that carry specific meaning are out of reach. Turn-taking relies on voice activity detection, so noisy, open settings would need echo cancellation or speaker-aware detection. Listening behaviour does not yet respond to what the user actually says.
+Because the layer reads audio alone, motion quality depends on the prosody of the input speech, and gestures chosen purely for what the words mean are out of reach. The authors suggest transcripts of the emitted audio could supply such cues without coupling the layer to the backend. Listening cues are still produced, driven by voice activity on the user's microphone. Turn-taking relies on voice activity detection, so noisy, open settings would need echo cancellation or speaker-aware detection. Listening behaviour does not yet respond to what the user actually says.
 
 The design choice matters for how synthetic people come across. Because the body follows the sound of the reply rather than the model's internals, the same gestures and listening cues can be attached to different voice AIs, whatever system produced the words. The paper tested five such backends, and its viewer study compared body motion only, not the conversational experience.
 

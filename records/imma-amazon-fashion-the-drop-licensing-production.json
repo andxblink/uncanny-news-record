@@ -584,7 +584,8 @@
     "events/imma-amazon-fashion-the-drop-licensing-production/0002-review.json",
     "events/imma-amazon-fashion-the-drop-licensing-production/0003-rewrite.json",
     "events/imma-amazon-fashion-the-drop-licensing-production/0004-review.json",
-    "events/imma-amazon-fashion-the-drop-licensing-production/0005-publication.json"
+    "events/imma-amazon-fashion-the-drop-licensing-production/0005-publication.json",
+    "events/imma-amazon-fashion-the-drop-licensing-production/0006-live-check.json"
   ],
   "findings": {
     "0478994976fd24f18f9b": {
@@ -658,6 +659,10 @@
       "verdict": "partly"
     }
   },
+  "firstRelease": "main-55",
+  "firstVerifiedUTC": "2026-11-28T11:01:13.534605Z",
+  "latestRelease": "main-55",
+  "latestVerifiedUTC": "2026-11-28T11:01:13.534605Z",
   "originalDate": "2021-01-29",
   "publishedDate": "2026-11-28",
   "sources": [

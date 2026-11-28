@@ -1268,7 +1268,8 @@
     "events/our-editorial-record-is-public/0006-review.json",
     "events/our-editorial-record-is-public/0007-rewrite.json",
     "events/our-editorial-record-is-public/0008-review.json",
-    "events/our-editorial-record-is-public/0009-publication.json"
+    "events/our-editorial-record-is-public/0009-publication.json",
+    "events/our-editorial-record-is-public/0010-live-check.json"
   ],
   "findings": {
     "03302f6aebae2192a20a": {
@@ -1372,6 +1373,10 @@
       "verdict": "partly"
     }
   },
+  "firstRelease": "main-75",
+  "firstVerifiedUTC": "2026-11-28T13:35:45.108142Z",
+  "latestRelease": "main-75",
+  "latestVerifiedUTC": "2026-11-28T13:35:45.108142Z",
   "originalDate": "2026-11-28",
   "publishedDate": "2026-11-28",
   "sources": [

@@ -636,5 +636,16 @@
     "sha256": "3b2c2de214d7c471234841845e99d47231dd6cd38a7fb0e05f9f57bd101fa8d0",
     "status": "pending",
     "target": "releases/main-59.json"
+  },
+  "main-60.json": {
+    "calendars": [
+      "https://alice.btc.calendar.opentimestamps.org",
+      "https://bob.btc.calendar.opentimestamps.org",
+      "https://btc.calendar.catallaxy.com",
+      "https://finney.calendar.eternitywall.com"
+    ],
+    "sha256": "a448c3760bb873efbb53edb691dd667763c4ae7d8886047633d131314118f5b7",
+    "status": "pending",
+    "target": "releases/main-60.json"
   }
 }

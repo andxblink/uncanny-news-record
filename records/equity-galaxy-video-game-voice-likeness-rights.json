@@ -1,9 +1,230 @@
 {
-  "assessments": [],
-  "events": [
-    "events/equity-galaxy-video-game-voice-likeness-rights/0001-draft.json"
+  "assessments": [
+    {
+      "checkedAt": "2026-11-28T10:37:40.441000Z",
+      "claim": "Equity warns performers about a game casting that takes voice and likeness rights",
+      "evidence": "The notice warns about a casting seeking broad rights. Equity had seen initial information and had not seen the full terms. It does not report that a performer signed an assignment or that rights were transferred.",
+      "id": "b132d221aa93078fe114",
+      "source": "https://www.equity.org.uk/news/2026/urgent-information-on-a-recent-video-game-casting",
+      "verdict": "partly"
+    },
+    {
+      "checkedAt": "2026-11-28T10:37:40.441000Z",
+      "claim": "The UK performers' union says a video game casting sought a full assignment of rights and AI voice model use, and urged extreme caution.",
+      "evidence": "The opening, AI training section and advice to members describe the requested assignment, a voice model and the call for extreme caution.",
+      "id": "0e851470037e38a75b9f",
+      "source": "https://www.equity.org.uk/news/2026/urgent-information-on-a-recent-video-game-casting",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:37:40.441000Z",
+      "claim": "Equity published its warning on 23 October 2026.",
+      "evidence": "The industrial news notice dates the warning immediately below its heading. The initial casting had already come to the union’s attention, but the notice gives no date for it.",
+      "id": "4f248b15326175236cde",
+      "source": "https://www.equity.org.uk/news/2026/urgent-information-on-a-recent-video-game-casting",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:37:40.441000Z",
+      "claim": "Equity is a UK performers’ union.",
+      "evidence": "The About us page identifies the performing arts and entertainment trade union and describes its performer membership and work in the UK.",
+      "id": "5e445a8e5bc7e0017608",
+      "source": "https://www.equity.org.uk/about-us",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:37:40.441000Z",
+      "claim": "The visible notice is headed Urgent Information on a recent Video Game Casting.",
+      "evidence": "The article heading uses those words immediately above its warning about AI terms.",
+      "id": "b373f64cb5e13ad6d83c",
+      "source": "https://www.equity.org.uk/news/2026/urgent-information-on-a-recent-video-game-casting",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:37:40.441000Z",
+      "claim": "Equity warned members and agents that the casting explicitly specified AI use and full assignment to the end client, urging extreme caution about such broad terms.",
+      "evidence": "The opening describes the casting in those terms. The advice section contains the quoted appeal to both members and agents.",
+      "id": "467438bf21e0c425fe34",
+      "source": "https://www.equity.org.uk/news/2026/urgent-information-on-a-recent-video-game-casting",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:37:40.441000Z",
+      "claim": "The union did not name the game or studio.",
+      "evidence": "The notice body says an NDA prevents naming either. The public browser title nevertheless identifies the casting as Galaxy. Its status as the game’s final title is unspecified, and the studio is unnamed.",
+      "id": "e0c667370e52122043f3",
+      "source": "https://www.equity.org.uk/news/2026/urgent-information-on-a-recent-video-game-casting",
+      "verdict": "partly"
+    },
+    {
+      "checkedAt": "2026-11-28T10:37:40.441000Z",
+      "claim": "The full terms would be given to agents and performers under an NDA. Equity had not seen them and warned the details could differ.",
+      "evidence": "The final advice paragraphs distinguish the initial information from the detailed breakdown and explicitly qualify the union’s advice.",
+      "id": "02dee88f8bee8ebd7f2f",
+      "source": "https://www.equity.org.uk/news/2026/urgent-information-on-a-recent-video-game-casting",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:37:40.441000Z",
+      "claim": "In Equity’s reading, assignment signs away the performer’s rights over image, voice, likeness and performance to the end client, the game publisher.",
+      "evidence": "The assignment section enumerates these rights and identifies the publisher as the intended recipient.",
+      "id": "38c05292f73b5c3bd993",
+      "source": "https://www.equity.org.uk/news/2026/urgent-information-on-a-recent-video-game-casting",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:37:40.441000Z",
+      "claim": "Equity warns that performers would lose the right to approve other uses in the future.",
+      "evidence": "The risk statement directly beneath the assignment definition addresses consent for later uses.",
+      "id": "4afb15ea586bf4aee918",
+      "source": "https://www.equity.org.uk/news/2026/urgent-information-on-a-recent-video-game-casting",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:37:40.441000Z",
+      "claim": "The notice uses the term AI/LLM Training and Speech Model Usage and explains that the voice would train software and yield a recognisable model.",
+      "evidence": "The training section heading contains the cited term, and its explanation includes the quoted qualification about likely recognition.",
+      "id": "ea097c408afa42529af4",
+      "source": "https://www.equity.org.uk/news/2026/urgent-information-on-a-recent-video-game-casting",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:37:40.441000Z",
+      "claim": "Equity warns the performer would have no legal ownership of the AI voice and could lose paid studio sessions to it.",
+      "evidence": "The risk paragraph immediately after the voice model explanation describes both potential effects.",
+      "id": "c5c3e9a721c06f7bb13d",
+      "source": "https://www.equity.org.uk/news/2026/urgent-information-on-a-recent-video-game-casting",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:37:40.441000Z",
+      "claim": "Equity describes a buyout as a one-off payment covering the work and its use, with no scope to negotiate further payments under these terms.",
+      "evidence": "The buyout definition and its risk paragraph describe the single fee and its effect on future compensation.",
+      "id": "8a1de5c0fb93bddb95da",
+      "source": "https://www.equity.org.uk/news/2026/urgent-information-on-a-recent-video-game-casting",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:37:40.441000Z",
+      "claim": "Equity says reuse could include sequels, further games and film or television adaptations without additional pay.",
+      "evidence": "The buyout example addresses a sequel. The following broad-usage section gives screen adaptations and later games as examples.",
+      "id": "412bb5708fdf5f250dc5",
+      "source": "https://www.equity.org.uk/news/2026/urgent-information-on-a-recent-video-game-casting",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:37:40.441000Z",
+      "claim": "Equity says a recognisable voice could say things a performer never said, express views they do not hold or deliver material they could have refused in the studio.",
+      "evidence": "The paragraph on altering the voice contains the quoted passage, followed by the studio-refusal example.",
+      "id": "2a8c14ae6be26ec6d5e9",
+      "source": "https://www.equity.org.uk/news/2026/urgent-information-on-a-recent-video-game-casting",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:37:40.441000Z",
+      "claim": "The union warns performers could lose the ability to stop or influence the attachment of their likeness to the project.",
+      "evidence": "The final sentence before the wider-risks section addresses the ongoing association and the performer’s loss of control.",
+      "id": "bfeee3a87d52f200cbff",
+      "source": "https://www.equity.org.uk/news/2026/urgent-information-on-a-recent-video-game-casting",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:37:40.441000Z",
+      "claim": "Equity says its AI position is not one of refusal and seeks fair compensation, control and consent. It says the broad terms it saw do not offer these protections.",
+      "evidence": "The wider-risks section contains the quoted phrase and sets out the union’s position and its assessment of these terms.",
+      "id": "b9eb74f3c5c3b10bddf1",
+      "source": "https://www.equity.org.uk/news/2026/urgent-information-on-a-recent-video-game-casting",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:37:40.441000Z",
+      "claim": "Equity says acceptance without negotiation weakens industry resistance and warns that replacing paid human voice work would harm the industry’s future and performer income.",
+      "evidence": "The wider-risks paragraphs make the industry argument and contain the quoted prediction about the consequences for performers.",
+      "id": "87e1c2df23023ae64836",
+      "source": "https://www.equity.org.uk/news/2026/urgent-information-on-a-recent-video-game-casting",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:37:40.441000Z",
+      "claim": "The notice leaves the decision to each performer and asks performers and agents to understand the risks first.",
+      "evidence": "The advice section places the choice with the individual and calls for awareness of the implications before proceeding.",
+      "id": "5f3688ef96711632cceb",
+      "source": "https://www.equity.org.uk/news/2026/urgent-information-on-a-recent-video-game-casting",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:37:40.441000Z",
+      "claim": "Equity says members can seek professional contract advice, including from their union, even under an NDA.",
+      "evidence": "The closing advice paragraph expressly preserves access to advice from a professional body.",
+      "id": "47a82941a8c0931a8060",
+      "source": "https://www.equity.org.uk/news/2026/urgent-information-on-a-recent-video-game-casting",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:37:40.441000Z",
+      "claim": "On the union’s reading of the proposed assignment, performers could lose say over future uses of their modelled voice and the words attributed to it.",
+      "evidence": "The sections on assignment, voice alteration and future projects support this conditional synthesis of the union’s concerns.",
+      "id": "37ef390cf42747f006a6",
+      "source": "https://www.equity.org.uk/news/2026/urgent-information-on-a-recent-video-game-casting",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:37:40.441000Z",
+      "claim": "The intended Berlin publication date is 28 November 2026.",
+      "evidence": "The public disclosure page displays Saturday, 28 November 2026 in its masthead. This matches the Berlin calendar date at review and verifies the intended issue date only.",
+      "id": "41e0c14243e46b8cfc8a",
+      "source": "https://uncanny.news/legal/ai-disclosure/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:37:40.441000Z",
+      "claim": "The topic graphic reads “Likeness rights”.",
+      "evidence": "The lettering in the supplied illustration reads “Likeness rights”. The linked primary source covers the subject identified by that label.",
+      "id": "d45b564ca05fade1db4a",
+      "source": "https://www.equity.org.uk/news/2026/urgent-information-on-a-recent-video-game-casting",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:37:40.441000Z",
+      "claim": null,
+      "evidence": null,
+      "id": "44926016e8b2aaa46ddb",
+      "source": "https://uncanny.news/legal/ai-disclosure/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:37:40.441000Z",
+      "claim": "The story discloses AI authorship and says each claim was checked against the linked sources.",
+      "evidence": "The disclosure identifies AI writing and source checks as editorial practice. The claims below record the outcome of the source comparison for this story.",
+      "id": "7c4947412c57b4b1a043",
+      "source": "https://uncanny.news/legal/ai-disclosure/",
+      "verdict": "supported"
+    }
   ],
-  "findings": {},
+  "checker": "GPT-6.2 Astra",
+  "checkerEffort": "high",
+  "events": [
+    "events/equity-galaxy-video-game-voice-likeness-rights/0001-draft.json",
+    "events/equity-galaxy-video-game-voice-likeness-rights/0002-review.json"
+  ],
+  "findings": {
+    "b132d221aa93078fe114": {
+      "claim": "Equity warns performers about a game casting that takes voice and likeness rights",
+      "evidence": "The notice warns about a casting seeking broad rights. Equity had seen initial information and had not seen the full terms. It does not report that a performer signed an assignment or that rights were transferred.",
+      "flaggedAt": "2026-11-28T10:37:40.441000Z",
+      "id": "b132d221aa93078fe114",
+      "source": "https://www.equity.org.uk/news/2026/urgent-information-on-a-recent-video-game-casting",
+      "verdict": "partly"
+    },
+    "e0c667370e52122043f3": {
+      "claim": "The union did not name the game or studio.",
+      "evidence": "The notice body says an NDA prevents naming either. The public browser title nevertheless identifies the casting as Galaxy. Its status as the game’s final title is unspecified, and the studio is unnamed.",
+      "flaggedAt": "2026-11-28T10:37:40.441000Z",
+      "id": "e0c667370e52122043f3",
+      "source": "https://www.equity.org.uk/news/2026/urgent-information-on-a-recent-video-game-casting",
+      "verdict": "partly"
+    }
+  },
   "originalDate": "2026-10-23",
   "publishedDate": "2026-11-28",
   "sources": [

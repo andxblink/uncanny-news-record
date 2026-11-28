@@ -623,7 +623,8 @@
     "events/our-editorial-record-is-public/0001-draft.json",
     "events/our-editorial-record-is-public/0002-review.json",
     "events/our-editorial-record-is-public/0003-rewrite.json",
-    "events/our-editorial-record-is-public/0004-review.json"
+    "events/our-editorial-record-is-public/0004-review.json",
+    "events/our-editorial-record-is-public/0005-rewrite.json"
   ],
   "findings": {
     "03302f6aebae2192a20a": {
@@ -711,6 +712,8 @@
       "evidence": "The desk log records the no-cache batch from 13:39:41 to 13:41:28 CET. The saved copies show 10 writes during 13:39, 35 during 13:40 and 17 during 13:41. All 62 successes had been observed by 13:41:28. Give the interval or identify 13:41 as the completion minute. The linked index identifies the inputs.",
       "flaggedAt": "2026-11-28T12:54:12.840000Z",
       "id": "fdb2f5e2cfaa43bf2d61",
+      "rewrite": "events/our-editorial-record-is-public/0005-rewrite.json",
+      "rewrittenAt": "2026-11-28T13:08:24.920000Z",
       "source": "https://github.com/andxblink/uncanny-news-record/blob/1b615d47699131e7aecb4c3f08b2e8dae190bba2/timestamps/index.json",
       "verdict": "partly"
     }

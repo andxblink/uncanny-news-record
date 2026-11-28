@@ -448,7 +448,8 @@
     "events/ipsos-uk-media-cloned-presenter-voices/0002-review.json",
     "events/ipsos-uk-media-cloned-presenter-voices/0003-rewrite.json",
     "events/ipsos-uk-media-cloned-presenter-voices/0004-review.json",
-    "events/ipsos-uk-media-cloned-presenter-voices/0005-publication.json"
+    "events/ipsos-uk-media-cloned-presenter-voices/0005-publication.json",
+    "events/ipsos-uk-media-cloned-presenter-voices/0006-live-check.json"
   ],
   "findings": {
     "0eb2243d8a57d7b29f26": {
@@ -512,6 +513,10 @@
       "verdict": "partly"
     }
   },
+  "firstRelease": "main-52",
+  "firstVerifiedUTC": "2026-11-28T10:55:04.469054Z",
+  "latestRelease": "main-52",
+  "latestVerifiedUTC": "2026-11-28T10:55:04.469054Z",
   "originalDate": "2026-02-10",
   "publishedDate": "2026-11-28",
   "sources": [

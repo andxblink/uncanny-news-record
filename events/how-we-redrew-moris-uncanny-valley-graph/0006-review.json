@@ -1,0 +1,308 @@
+{
+  "at": "2026-11-28T13:24:00.499000Z",
+  "claims": [
+    {
+      "claim": "How we redrew Mori’s uncanny valley graph",
+      "evidence": "The newsroom commissioned this specific retrospective. Ten successive graphic builds redraw the concept in Masahiro Mori’s Figure 1.",
+      "id": "a9279159f88a2484dd59",
+      "source": "https://uncanny.news/process/snapshots/mori/source-chronicle.json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Ten versions in under an hour, from a traced sketch to a formula, with decisions along the way.",
+      "evidence": "The first and last numbered render commands completed at 12:03:10 and 12:45:42 UTC. The intermediate generators use figure coordinates and the final generator samples a mathematical function.",
+      "id": "be584eb2fc327c5b706f",
+      "source": "https://uncanny.news/process/snapshots/mori/source-chronicle.json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The report is dated 28 November 2026.",
+      "evidence": "The publication field, dated commission and final editorial commit agree on the assigned issue date. Activation of this candidate is a separate event.",
+      "id": "2eee3e876f953904f328",
+      "source": "https://uncanny.news/stories/how-we-redrew-moris-uncanny-valley-graph/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The redrawing work took place on 28 November 2026 UTC.",
+      "evidence": "The gradient render at 10:25 and all ten numbered builds through 12:45 have execution records on this date. The earlier essay has a separate publication history.",
+      "id": "d917d7ba656ed7b7f78e",
+      "source": "https://uncanny.news/process/snapshots/mori/source-chronicle.json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The credited newsroom schematic has a blue rise through Industrial robot and Toy robot, a labelled trough and a climb past Prosthetic hand and Bunraku puppet to Healthy person, with Affinity at left and Human likeness below.",
+      "evidence": "The committed lead image, the v10 render and the served Mori chart show these labels in this order. The rotated Affinity label, positive and negative signs, and bottom ticks are visible. The credit agrees with the public essay story.",
+      "id": "c7088df2d1a022da36fd",
+      "source": "https://uncanny.news/stories/mori-1970-uncanny-valley-essay/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The desk used a cubic on the trace, a basis spline on averaged positions and two successive landmark fits before switching to a formula.",
+      "evidence": "The v04 generator uses a shape-preserving cubic. The v05 trace routine recentres and averages positions before fitting curveBasis. The selected v06 and v07 fits are monotone-X and centripetal Catmull–Rom. The v08 generator samples a new analytic function.",
+      "id": "d7fa101879dfc0071726",
+      "source": "https://uncanny.news/process/snapshots/mori/source-chronicle.json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "IEEE Spectrum published the English translation on 12 June 2012. The Figure 1 caption describes the proposed relationship quoted in the report. Mori’s original essay appeared in 1970.",
+      "evidence": "The translation names Mori and gives 1970 in the editorial introduction. Its publication metadata gives 12 June 2012. The quoted clause matches the Figure 1 caption. The original figure crosses the horizontal zero axis, and Mori explains that the prosthetic hand has negative affinity.",
+      "id": "5d4dc26981a309049f0d",
+      "source": "https://spectrum.ieee.org/the-uncanny-valley",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The illustrations contain no measured affinity observations.",
+      "evidence": "Figure 1 presents a hypothesis. The gradient and early redraws use drawing coordinates, traces or selected landmarks. From v08 onward the generator computes a designed function. Render sample counts and axis percentages describe the drawings.",
+      "id": "39c67f3ce9cea8dc2779",
+      "source": "https://spectrum.ieee.org/the-uncanny-valley",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Human operator, Claude Lead and graphics desk played distinct roles. All eleven stages were rendered by commands under OpenAI GPT-6.2-Astra at medium effort.",
+      "evidence": "Human-origin messages identify the operator’s statements. Claude assistant messages and desk-bound relays identify Lead’s judgements. For every stage the executed generator or capture command is linked to its own Astra medium turn. For the archived v05 output the successful rebuilt capture and matching QA completed at 12:22:36.",
+      "id": "7f447fddc2500822a38d",
+      "source": "https://uncanny.news/process/snapshots/mori/source-chronicle.json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The feedback quotations, including the two v09 excerpts, come from the human operator.",
+      "evidence": "The feedback matches human messages at 11:56:44, 12:04:43, 12:19:40, 12:23:45, 12:27:50 and 12:44:24 UTC. Both final fragments appear in the same conditional acceptance. The earlier historical quotation comes from the Figure 1 caption.",
+      "id": "a5ea6bc6ce1b82fd3c84",
+      "source": "https://uncanny.news/process/snapshots/mori/source-chronicle.json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Before v01 the chart used a mint curve on a dark teal gradient, a dashed zero and three hand-placed Bézier segments. At 11:56 the operator criticised the existing graphs as a group and requested EU AI Talk in blue.",
+      "evidence": "The canvas renderer sets a gradient, draws the dashed horizontal rule and calls the cubic Bézier operation three times. The 11:56:44 human message uses the plural and the quoted phrase “AI slop”.",
+      "id": "714c97d27a180cb103a8",
+      "source": "https://uncanny.news/process/snapshots/mori/source-chronicle.json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "v01 used a blue continuous path, light card and right-hand callouts. The operator rejected the result and referred to the pixel treatment.",
+      "evidence": "The SVG connects three examples on the right and labels two others inside the plot. The 12:04:43 human message begins with the quoted sentence and refers to the design system as pixelated.",
+      "id": "f50b1c7688b388f1775d",
+      "source": "https://uncanny.news/process/snapshots/mori/source-chronicle.json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "v02 snapped traced positions to square cells and marked the valley in blue. The operator disliked the look, wanted chart leads and selected the component port.",
+      "evidence": "The generator rounds mapped coordinates to cells. Lead spelled out the stepped grey curve and blue emphasis at 12:05 before the desk rendered it. Human messages at 12:08:58 and 12:09:41 criticise the look. At 12:10:21 the operator selected the offered code-port option.",
+      "id": "a60e26a902a2e719c274",
+      "source": "https://uncanny.news/process/snapshots/mori/source-chronicle.json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "v03 placed a trace in the reference line-chart component. Lead initially called it smooth. The operator conditionally approved it and Lead specified Switzer, dark punctuation and smoother segments.",
+      "evidence": "The private comparison substitutes a polyline in the reference artboard. Lead presented it at 12:14, the operator requested smooth curves at 12:15:29, and the 12:15:48 relay specifies the font, colon and angular segments.",
+      "id": "d942edbfedf9353b6705",
+      "source": "https://uncanny.news/process/snapshots/mori/source-chronicle.json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "v04 used a shape-preserving cubic. The desk reported no overshoot. The operator objected to the shape and the right-side text. Lead attributed the peak corner to flattening.",
+      "evidence": "The v04 generator and archived proof show the traced cubic and side labels. The desk gave the no-overshoot assessment at 12:18. The 12:19:40 question and 12:19:55 layout criticism are human. Lead supplied the flattening explanation at 12:20.",
+      "id": "7bfc9aad5784bfc8aeac",
+      "source": "https://uncanny.news/process/snapshots/mori/source-chronicle.json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "v05 widened the plot, moved annotations inline, averaged 308 stroke-centred points and fitted a basis spline. A 4,001-sample check found no backward steps.",
+      "evidence": "The successful trace run reports 308 points. It samples along the stroke, adjusts along its normal, applies symmetric Gaussian averaging and passes the result to curveBasis. The final QA records 4,001 samples and zero backtracks.",
+      "id": "135eb8c55d3a882c359c",
+      "source": "https://uncanny.news/process/snapshots/mori/source-chronicle.json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The operator called v05 unclean. Lead attributed a bumpy trough, kink and uneven climb to residual noise.",
+      "evidence": "The operator’s 12:23:45 words match the quotation. The 12:23:59 relay identifies each visual defect and attributes the cause to Lead. The geometric checks did not test this causal explanation.",
+      "id": "b58d3945dcff4ecc7665",
+      "source": "https://uncanny.news/process/snapshots/mori/source-chronicle.json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "v06 used nine landmarks. The 8,001-sample natural cubic overshot by about 1.24 chart units and monotone-X showed no local overshoot. Lead criticised the flat crest. No human v06 assessment was found.",
+      "evidence": "The generator selects monotone-X. Both sampled paths have zero backtracks and their recorded local overshoots are 1.23924 and zero. The 12:25:49 relay is from Lead. The human-origin messages around this review concern other subjects.",
+      "id": "cd2e162589e0abe3d5d3",
+      "source": "https://uncanny.news/process/snapshots/mori/source-chronicle.json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The desk used the same fifteen landmarks as control points for a basis spline and as landmarks for a centripetal Catmull–Rom curve. The largest local excursions were about 6.775 and 0.029 chart units respectively.",
+      "evidence": "Replaying D3 with the fifteen archived coordinates reproduced both v07 SVG paths exactly. The selected Catmull–Rom curve used alpha 0.5. D3 defines curveBasis in terms of control points. The archived check sampled each path 8,001 times and recorded local excursions of 6.775401 for basis and 0.029126 for Catmull–Rom.",
+      "id": "66bce40f71605a45d757",
+      "source": "https://d3js.org/d3-shape/curve#curveBasis",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Lead reported zero overshoot. The operator called the crest still strange, suggested moving further from the data and objected to inconsistent pointer lines.",
+      "evidence": "Lead’s 12:27:10 claim of zero overshoot exceeds the sampled result. The 12:27:50 human message includes a crop of the crest and the quoted words. At 12:29:19 the same speaker identified inconsistent pullout lines.",
+      "id": "697bfaf35005f9483bbe",
+      "source": "https://uncanny.news/process/snapshots/mori/source-chronicle.json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "v08 uses 0.3x + 0.7x² minus a Gaussian of amplitude 1.1, centre 0.863 and width parameter 0.072 on [0,1], with 2,049 plot points. A 10,001-point derivative check finds a crest near 67.3% and trough near 85.6%.",
+      "evidence": "The generator samples both domain endpoints, uses the stated negative half squared normalised distance in the exponential and checks the derivative signs. Recomputing on that grid gives sign changes in the intervals beginning at 0.6730 and 0.8559. These are newsroom choices.",
+      "id": "c9d803fe417efec5d98b",
+      "source": "https://uncanny.news/process/snapshots/mori/source-chronicle.json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "v08 removed leaders, placed labels at markers and received a clearance request for the two robot labels. Explicit acceptance of v08 was not established.",
+      "evidence": "The v08 annotations use squares and adjacent text. At 12:33:15 Lead identified both robot labels as touching and asked for acceptance with a change. The subsequent affirmative decision refers to v09.",
+      "id": "108b2106c324abebb1c5",
+      "source": "https://uncanny.news/process/snapshots/mori/source-chronicle.json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "At 12:35 the operator requested clear text and a rotated term. Lead specified rotated Affinity and horizontal Human likeness. v09 raised labels, shifted Industrial robot right and put Valley below the trough.",
+      "evidence": "The 12:35:00 human message calls the term likeness. The 12:35:20 relay supplies the specific axes. The v09 generator increases the vertical clearance, shifts the industrial label horizontally, and sets Valley below.",
+      "id": "4c090c5767a3754c7ca6",
+      "source": "https://uncanny.news/process/snapshots/mori/source-chronicle.json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Lead suggested moving Valley left. The operator accepted v09 subject to a separating line, Lead specified its placement, and the desk rendered v10.",
+      "evidence": "Lead identified crowding against 100% at 12:42:12. The human gave the conditional assent at 12:44:24. The 12:44:47 relay specifies the bottom rule, label and ticks. Lead confirmed the fix at 12:44:54. The final render completed at 12:45:42.",
+      "id": "ad38c9424cc22c4b3aff",
+      "source": "https://uncanny.news/process/snapshots/mori/source-chronicle.json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "v10 moved the horizontal rule below the trough, put Valley above and left, and placed ticks and percentages below the plot. The plus and minus marks indicate signed affinity.",
+      "evidence": "The v10 renderer moves the rule from zero to the lower baseline. The delivered pixels show both signs at left and the label above-left of the minimum. Figure 1 places its horizontal axis at zero. The v10 baseline itself does not locate zero.",
+      "id": "772b0616c3bcbab8fe80",
+      "source": "https://uncanny.news/stories/mori-1970-uncanny-valley-essay/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The chart served on the Mori story on 28 November matches the v10 design in a pixel comparison.",
+      "evidence": "The stored public WebP has the same full digest as the main-69 delivery record and the chart fetched from the essay page. Independently decoding the public file and v08, v09 and v10 at 1440 by 1080 and averaging absolute 8-bit grayscale differences gives 4.338, 2.641 and 0.364 respectively. The visible baseline, ticks and Valley label also identify v10.",
+      "id": "e44b1fb3310b95841b12",
+      "source": "https://uncanny.news/stories/mori-1970-uncanny-valley-essay/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The trace and landmark versions drew visual objections. Lead attributed the v05 bumps to tracing noise. The evidence does not isolate the cause.",
+      "evidence": "The angular v03 relay, v04 peak question, v05 critique, v06 flat-crest diagnosis and v07 feedback document successive objections. The 400% crops and archived QA provide no controlled comparison separating original stroke, scan, digitisation and fit.",
+      "id": "b596477376f10a6d2e74",
+      "source": "https://uncanny.news/process/snapshots/mori/source-chronicle.json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Checks included backtracking, overshoot, turning points and value ordering. The stated 3.9-unit gap measures horizontal anchor clearance from the marker edge.",
+      "evidence": "The v05 to v07 path checks sample geometry. The analytic generator tests derivative signs, curvature and the ordering of endpoint, peak and trough values. Its annotation code gives a horizontal offset of 6 and marker width of 4.2. Subtracting half that width gives 3.9. These checks provide no glyph-to-curve distance or smoothness score.",
+      "id": "e890dc153a1aa044dba6",
+      "source": "https://uncanny.news/process/snapshots/mori/source-chronicle.json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The Figure 1-derived geometry in v01 to v07 is withheld. The v03 graphic is a drawn substitute. The pre-v01 and v08 panels show newsroom illustrations, and v10 uses the newsroom formula.",
+      "evidence": "The rights inventory records no public grant for the traced geometry. The v03 licence reserves the component code. The preparation routine covers the restricted plot regions and draws v03 from a blank canvas. Pre-v01 uses the newsroom gradient. The v08 pair crops inherited bands around the analytic plot. The v10 generator and source credit identify the newsroom schematic after Mori.",
+      "id": "e42a67bd2fd3c88b550d",
+      "source": "https://uncanny.news/process/snapshots/mori/source-chronicle.json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Each chronicle image hash identifies its stated artifact.",
+      "evidence": "Full SHA-256 checks matched all nine committed PNGs to their sanitised archive files. The final v09 render log and archived WebP both give a10351ac2ad290b6124d6108ca2e8e3e92798ce2e625af849c702c6119384db1. The v10 render log, archived WebP and committed lead all give 88d03f9b4c36df2eee0b0d79d21f4dc44a2177830135b65b3e44de48fe5987f7. The chronicle and nine graphic URLs returned HTTP 404 during review. The comparisons verify their committed bytes ahead of integration.",
+      "id": "938ff23ad9290bace35c",
+      "source": "https://uncanny.news/process/snapshots/mori/source-chronicle.json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The chronicle records the original stage renders and decision times to the minute on 28 November UTC.",
+      "evidence": "Successful command records confirm the gradient at 10:25 and v01 to v10 at 12:03, 12:07, 12:13, 12:18, 12:22, 12:24, 12:26, 12:31, 12:41 and 12:45. The v03 recapture completed at 12:13:21 and the v05 rebuild with its checks at 12:22:36. The v04 human questions precede the 12:20 diagnosis. The times refer to development stages, as identified in the report.",
+      "id": "c4a9a9d946391ec059df",
+      "source": "https://uncanny.news/process/snapshots/mori/source-chronicle.json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The source list identifies the historical translation, the 27 November 2026 newsroom story and the 28 November 2026 chronicle.",
+      "evidence": "The live story title and publication metadata match the citation. The IEEE page and its Figure 1 match the historical citation. The committed chronicle identifies the report, source story and date of the graphic work.",
+      "id": "69aaa7544737144882c8",
+      "source": "https://uncanny.news/stories/mori-1970-uncanny-valley-essay/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The post credits AI writing and identifies the historical and internal evidence used to check its claims.",
+      "evidence": "The editorial commit credits Claude. The disclosure page is accessible. Figure 1 supports the historical account, and the development messages, execution records and render files permit independent checking of the process account.",
+      "id": "44b089735e0ca0b33ecd",
+      "source": "https://uncanny.news/legal/ai-disclosure/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "pre-v01 comparison graphic, viewport labels, explanatory text and article alt.",
+      "evidence": "Both article crops show the mint curve, teal field and dotted zero rule. The committed PNG matches the cleared archive and the chronicle digest.",
+      "id": "7c4fb5945244a5d430c9",
+      "source": "https://uncanny.news/process/snapshots/mori/pre-v01-pair.png",
+      "verdict": "supported"
+    },
+    {
+      "claim": "v01 comparison graphic, viewport labels, explanatory text and article alt.",
+      "evidence": "The plotted region is covered. Three example names remain on the right. The committed PNG matches the cleared archive and the chronicle digest.",
+      "id": "15e544f4cda49a14a324",
+      "source": "https://uncanny.news/process/snapshots/mori/v01-pair.png",
+      "verdict": "supported"
+    },
+    {
+      "claim": "v02 comparison graphic, viewport labels, explanatory text and article alt.",
+      "evidence": "The original figure-derived cells are covered. An independent two-cell key illustrates the treatment. The committed PNG matches the cleared archive and the chronicle digest.",
+      "id": "72579e5c2f0e01b88bcc",
+      "source": "https://uncanny.news/process/snapshots/mori/v02-pair.png",
+      "verdict": "supported"
+    },
+    {
+      "claim": "v03 comparison graphic, viewport labels, explanatory text and article alt.",
+      "evidence": "Both views are newly drawn grey substitutes with a tick row and source rule. The preparation routine draws each panel independently. The committed PNG matches the cleared archive and the chronicle digest.",
+      "id": "59dbb41b1a394294da1e",
+      "source": "https://uncanny.news/process/snapshots/mori/v03-pair.png",
+      "verdict": "supported"
+    },
+    {
+      "claim": "v04 comparison graphic, viewport labels, explanatory text and article alt.",
+      "evidence": "The axis ends before the right-hand label column. The traced region is covered. The committed PNG matches the cleared archive and the chronicle digest.",
+      "id": "f125c90b48af15676cc2",
+      "source": "https://uncanny.news/process/snapshots/mori/v04-pair.png",
+      "verdict": "supported"
+    },
+    {
+      "claim": "v05 comparison graphic, viewport labels, explanatory text and article alt.",
+      "evidence": "The wide plot is covered, with the isolated Prosthetic hand text restored inside the mask. The committed PNG matches the cleared archive and the chronicle digest.",
+      "id": "3cf45728ad7eb8a9cf92",
+      "source": "https://uncanny.news/process/snapshots/mori/v05-pair.png",
+      "verdict": "supported"
+    },
+    {
+      "claim": "v06 comparison graphic, viewport labels, explanatory text and article alt.",
+      "evidence": "The graphic conceals the spatial landmarks and curve. The nine dots are explicitly a count. The committed PNG matches the cleared archive and the chronicle digest.",
+      "id": "d96ec4886fdd5a4a4936",
+      "source": "https://uncanny.news/process/snapshots/mori/v06-pair.png",
+      "verdict": "supported"
+    },
+    {
+      "claim": "v07 comparison graphic, viewport labels, explanatory text and article alt.",
+      "evidence": "The graphic conceals the spatial landmarks and curve. The fifteen dots are explicitly a count. The committed PNG matches the cleared archive and the chronicle digest.",
+      "id": "39946a1240b5a23269e3",
+      "source": "https://uncanny.news/process/snapshots/mori/v07-pair.png",
+      "verdict": "supported"
+    },
+    {
+      "claim": "v08 comparison graphic, viewport labels, explanatory text and article alt.",
+      "evidence": "The two crops show the analytic blue line, square markers and direct labels. The committed PNG matches the cleared archive and the chronicle digest.",
+      "id": "930253e91de57d590c61",
+      "source": "https://uncanny.news/process/snapshots/mori/v08-pair.png",
+      "verdict": "supported"
+    }
+  ],
+  "decision": "PASS",
+  "effort": "high",
+  "kind": "review",
+  "model": "GPT-6.2 Astra",
+  "publicMarkdownSHA256": "e988174112a00cdd7992c16df4dae76666fb38eeb35a4e2cc01b10b51e171a02",
+  "retractions": {},
+  "role": "Checker",
+  "story": "how-we-redrew-moris-uncanny-valley-graph",
+  "terms": "CC BY 4.0 for original editorial text and data. Third-party quotations retain their original rights."
+}

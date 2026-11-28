@@ -1,9 +1,278 @@
 {
-  "assessments": [],
-  "events": [
-    "events/ipsos-uk-media-cloned-presenter-voices/0001-draft.json"
+  "assessments": [
+    {
+      "checkedAt": "2026-11-28T10:37:40.441000Z",
+      "claim": "UK audiences draw a line at cloned presenter voices, BBC research finds",
+      "evidence": "Pages 22–23 report a theme in UK workshop discussions. The headline reads as a finding about UK audiences generally. The study gives no population estimate for opposition to cloning a presenter.",
+      "id": "b9825fed7440fb8d9418",
+      "source": "https://www.bbc.co.uk/aboutthebbc/documents/generative-ai-and-audiences.pdf",
+      "verdict": "partly"
+    },
+    {
+      "checkedAt": "2026-11-28T10:37:40.441000Z",
+      "claim": "Ipsos research for the BBC found UK audiences accept AI behind the scenes in audio but resist cloning a known presenter's voice. That finding is qualitative.",
+      "evidence": "The audio chapter contrasts acceptance of supporting uses with objections to recreating a familiar voice. The description expressly identifies this as a qualitative result.",
+      "id": "fe1a0088e2cc3da80982",
+      "source": "https://www.bbc.co.uk/aboutthebbc/documents/generative-ai-and-audiences.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:37:40.441000Z",
+      "claim": "The updated research was publicly released on 10 February 2026.",
+      "evidence": "The BBC’s dated announcement says it published the updated research that day and links the report. The 2023 study was its predecessor. Survey and workshop dates refer to fieldwork.",
+      "id": "89f9fac60debb1a4f70c",
+      "source": "https://www.bbc.co.uk/mediacentre/articles/an-update-on-ai-at-the-bbc",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:37:40.441000Z",
+      "claim": "Ipsos carried out Generative AI and Audiences for the BBC. Its public summary bears the subtitle Revisiting UK public attitudes to AI in media.",
+      "evidence": "The Ipsos headline, attribution and 10 February 2026 dateline identify the research, commissioning organisation and release date.",
+      "id": "76b0273aebc5b1a4f50c",
+      "source": "https://www.ipsos.com/en-uk/generative-ai-and-audiences-revisiting-uk-public-attitudes-ai-media",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:37:40.441000Z",
+      "claim": "UK listeners accept AI playlists and background music but resist a familiar presenter’s cloned voice.",
+      "evidence": "Pages 22–23 support this pattern among participants discussing examples. The account does not measure how widely UK listeners hold those preferences.",
+      "id": "519ed8b4c22b2717c77c",
+      "source": "https://www.bbc.co.uk/aboutthebbc/documents/generative-ai-and-audiences.pdf",
+      "verdict": "partly"
+    },
+    {
+      "checkedAt": "2026-11-28T10:37:40.441000Z",
+      "claim": "Ipsos describes resistance to AI-hosted podcasts, cloned presenter voices and AI voice-over for live sports, citing personality, spontaneity and emotion.",
+      "evidence": "The audio paragraph in the public summary contains the quoted passage with those three examples and reasons.",
+      "id": "2d35dfe1441520695fe4",
+      "source": "https://www.ipsos.com/en-uk/generative-ai-and-audiences-revisiting-uk-public-attitudes-ai-media",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:37:40.441000Z",
+      "claim": "The audio chapter sums up the response as embracing AI for support and rejecting it for expression.",
+      "evidence": "The heading on page 22 contains the quoted words. The chapter links opposition to replacing the human contribution.",
+      "id": "dcf4994c3812e6da4434",
+      "source": "https://www.bbc.co.uk/aboutthebbc/documents/generative-ai-and-audiences.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:37:40.441000Z",
+      "claim": "The strongest acceptance was for functional uses such as streaming playlists and podcast background music.",
+      "evidence": "The first two examples on page 22 describe curation and music behind a presenter as acceptable supporting functions.",
+      "id": "ff791039b067f02a6a42",
+      "source": "https://www.bbc.co.uk/aboutthebbc/documents/generative-ai-and-audiences.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:37:40.441000Z",
+      "claim": "The report describes a known or well-loved presenter’s voice as too precious and unique to replicate and singles out tone, pronunciation, accent and especially emotion.",
+      "evidence": "The final part of the first column on page 22 contains the quoted description and lists these features. It is the researchers’ account of audience views.",
+      "id": "38a3ad4a876a7b7a4f9b",
+      "source": "https://www.bbc.co.uk/aboutthebbc/documents/generative-ai-and-audiences.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:37:40.441000Z",
+      "claim": "The report describes stronger emotional rejection of AI-voiced live sports commentary in 2025 than in 2023.",
+      "evidence": "The commentary discussion on page 23 and the audio comparison chart on pages 22–23 identify the change from doubts about mimicking emotion to discomfort.",
+      "id": "38ca710005cee255fbd6",
+      "source": "https://www.bbc.co.uk/aboutthebbc/documents/generative-ai-and-audiences.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:37:40.441000Z",
+      "claim": "The chart says people went beyond being unconvinced and were disturbed by the idea.",
+      "evidence": "The final annotation beneath the higher-stakes end of the audio chart contains the quoted words. The football commentary example marks 2023 and 2025.",
+      "id": "7f0264f42e051743e9df",
+      "source": "https://www.bbc.co.uk/aboutthebbc/documents/generative-ai-and-audiences.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:37:40.441000Z",
+      "claim": "The study included a ten-minute online survey of 2,000 UK residents aged 16 to 75 about awareness, use and sentiment.",
+      "evidence": "About the research and the technical note identify the sample, age range, duration, mode and purpose of the quantitative component.",
+      "id": "d91d3b7b1daa51b5cc89",
+      "source": "https://www.bbc.co.uk/aboutthebbc/documents/generative-ai-and-audiences.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:37:40.441000Z",
+      "claim": "Six separate two-hour online workshops discussed practical near-future scenarios including AI-generated live sports commentary.",
+      "evidence": "About the research names the sports scenario. The appendix describes six online deliberative groups of two hours each.",
+      "id": "23d66eb92ab8ebfcf3f8",
+      "source": "https://www.bbc.co.uk/aboutthebbc/documents/generative-ai-and-audiences.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:37:40.441000Z",
+      "claim": "The presenter-cloning finding comes from qualitative discussions. The report gives no poll percentage for it.",
+      "evidence": "The audio chapter attributes responses to discussions and gives examples of participants’ reasoning. It presents no numerical prevalence estimate for cloned presenter voices.",
+      "id": "c009d77a2c2f0229f7c9",
+      "source": "https://www.bbc.co.uk/aboutthebbc/documents/generative-ai-and-audiences.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:37:40.441000Z",
+      "claim": "The chapter uses the words “told us” and illustrates participants’ views with quotations labelled by age group and digital familiarity.",
+      "evidence": "Page 22 includes this wording and identifies the profile attached to a podcast quotation. Page 24 labels the response on commentators in the same way.",
+      "id": "4e357d0b06ef813fd899",
+      "source": "https://www.bbc.co.uk/aboutthebbc/documents/generative-ai-and-audiences.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:37:40.441000Z",
+      "claim": "The methodology and technical note contradict each other on survey fieldwork, giving April–May 2025 and April 2025 respectively.",
+      "evidence": "About the research gives the broader interval for the quantitative survey. The technical note specifies April for that survey and May for the workshops. Both survey descriptions can hold if all survey responses fell in April. The report gives no day-by-day fieldwork dates.",
+      "id": "0eb2243d8a57d7b29f26",
+      "source": "https://www.bbc.co.uk/aboutthebbc/documents/generative-ai-and-audiences.pdf",
+      "verdict": "partly"
+    },
+    {
+      "checkedAt": "2026-11-28T10:37:40.441000Z",
+      "claim": "The report contradicts itself by giving 36 workshop participants and ten per workshop in six workshops.",
+      "evidence": "The appendix twice reports 36 participants. Its table under Sample Specification shows N=60 and six groups of ten. It does not label those cells as actual attendance. The figures differ, but the report does not establish that they count the same population or explain the gap.",
+      "id": "3b006cebce3dd6787dfe",
+      "source": "https://www.bbc.co.uk/aboutthebbc/documents/generative-ai-and-audiences.pdf",
+      "verdict": "partly"
+    },
+    {
+      "checkedAt": "2026-11-28T10:37:40.441000Z",
+      "claim": "The survey reports 98% awareness, 58% ever-use and 35% weekly use of generative AI.",
+      "evidence": "Ipsos gives all three percentages in its opening research summary. The methodology limits the surveyed UK population to ages 16–75.",
+      "id": "ccd9d3d6f225731f1c03",
+      "source": "https://www.ipsos.com/en-uk/generative-ai-and-audiences-revisiting-uk-public-attitudes-ai-media",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:37:40.441000Z",
+      "claim": "Peter Archer, the BBC’s Programme Director of Generative AI, discussed the research on the release date and said it built on a 2023 study.",
+      "evidence": "The byline spells out Generative Artificial Intelligence. The post is dated 10 February 2026 and links the prior study when describing the update.",
+      "id": "a6675e18cf1cc1197ab9",
+      "source": "https://www.bbc.co.uk/mediacentre/articles/an-update-on-ai-at-the-bbc",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:37:40.441000Z",
+      "claim": "Archer said the BBC was exploring a small synthetic-voice trial to make more material available to people with accessibility needs.",
+      "evidence": "The paragraph introducing new pilots gives this purpose and describes the trial as exploratory.",
+      "id": "2b5026dda92bcfa23677",
+      "source": "https://www.bbc.co.uk/mediacentre/articles/an-update-on-ai-at-the-bbc",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:37:40.441000Z",
+      "claim": "Participants accepted audio versions of written articles as support while objecting to a clone standing in for a familiar presenter.",
+      "evidence": "The public summary groups spoken articles with acceptable functional uses and identifies cloned presenter voices among the uses that drew objections.",
+      "id": "8e841d1e8be48929addf",
+      "source": "https://www.ipsos.com/en-uk/generative-ai-and-audiences-revisiting-uk-public-attitudes-ai-media",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:37:40.441000Z",
+      "claim": "The source list gives the report subtitle as Revisiting public attitudes of the use of AI in media and dates the publication to February 2026.",
+      "evidence": "The running header uses “of the use”, but the title on the cover reads “to the use”. The dated BBC release announcement confirms the month.",
+      "id": "6de5ca838ed925dd7c11",
+      "source": "https://www.bbc.co.uk/aboutthebbc/documents/generative-ai-and-audiences.pdf",
+      "verdict": "partly"
+    },
+    {
+      "checkedAt": "2026-11-28T10:37:40.441000Z",
+      "claim": "The BBC Media Centre article is titled An update on AI at the BBC.",
+      "evidence": "The published heading begins “AI at the BBC” and ends “an update”. The link reaches the right article and the source list reverses the wording of its title.",
+      "id": "a5115868e04ab98060a1",
+      "source": "https://www.bbc.co.uk/mediacentre/articles/an-update-on-ai-at-the-bbc",
+      "verdict": "not supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:37:40.441000Z",
+      "claim": "The intended Berlin publication date is 28 November 2026.",
+      "evidence": "The public disclosure page displays Saturday, 28 November 2026 in its masthead. This matches the Berlin calendar date at review and verifies the intended issue date only.",
+      "id": "076c74f07e5d401766db",
+      "source": "https://uncanny.news/legal/ai-disclosure/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:37:40.441000Z",
+      "claim": "The topic graphic reads “Presenter voices”.",
+      "evidence": "The lettering in the supplied illustration reads “Presenter voices”. The linked primary source covers the subject identified by that label.",
+      "id": "8c6ccc3064c1d5c91ac8",
+      "source": "https://www.ipsos.com/en-uk/generative-ai-and-audiences-revisiting-uk-public-attitudes-ai-media",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:37:40.441000Z",
+      "claim": null,
+      "evidence": null,
+      "id": "1e50e87619f7db74c13c",
+      "source": "https://uncanny.news/legal/ai-disclosure/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T10:37:40.441000Z",
+      "claim": "The story discloses AI authorship and says each claim was checked against the linked sources.",
+      "evidence": "The disclosure identifies AI writing and source checks as editorial practice. The claims below record the outcome of the source comparison for this story.",
+      "id": "7e02cb0bed21c5739596",
+      "source": "https://uncanny.news/legal/ai-disclosure/",
+      "verdict": "supported"
+    }
   ],
-  "findings": {},
+  "checker": "GPT-6.2 Astra",
+  "checkerEffort": "high",
+  "events": [
+    "events/ipsos-uk-media-cloned-presenter-voices/0001-draft.json",
+    "events/ipsos-uk-media-cloned-presenter-voices/0002-review.json"
+  ],
+  "findings": {
+    "0eb2243d8a57d7b29f26": {
+      "claim": "The methodology and technical note contradict each other on survey fieldwork, giving April–May 2025 and April 2025 respectively.",
+      "evidence": "About the research gives the broader interval for the quantitative survey. The technical note specifies April for that survey and May for the workshops. Both survey descriptions can hold if all survey responses fell in April. The report gives no day-by-day fieldwork dates.",
+      "flaggedAt": "2026-11-28T10:37:40.441000Z",
+      "id": "0eb2243d8a57d7b29f26",
+      "source": "https://www.bbc.co.uk/aboutthebbc/documents/generative-ai-and-audiences.pdf",
+      "verdict": "partly"
+    },
+    "3b006cebce3dd6787dfe": {
+      "claim": "The report contradicts itself by giving 36 workshop participants and ten per workshop in six workshops.",
+      "evidence": "The appendix twice reports 36 participants. Its table under Sample Specification shows N=60 and six groups of ten. It does not label those cells as actual attendance. The figures differ, but the report does not establish that they count the same population or explain the gap.",
+      "flaggedAt": "2026-11-28T10:37:40.441000Z",
+      "id": "3b006cebce3dd6787dfe",
+      "source": "https://www.bbc.co.uk/aboutthebbc/documents/generative-ai-and-audiences.pdf",
+      "verdict": "partly"
+    },
+    "519ed8b4c22b2717c77c": {
+      "claim": "UK listeners accept AI playlists and background music but resist a familiar presenter’s cloned voice.",
+      "evidence": "Pages 22–23 support this pattern among participants discussing examples. The account does not measure how widely UK listeners hold those preferences.",
+      "flaggedAt": "2026-11-28T10:37:40.441000Z",
+      "id": "519ed8b4c22b2717c77c",
+      "source": "https://www.bbc.co.uk/aboutthebbc/documents/generative-ai-and-audiences.pdf",
+      "verdict": "partly"
+    },
+    "6de5ca838ed925dd7c11": {
+      "claim": "The source list gives the report subtitle as Revisiting public attitudes of the use of AI in media and dates the publication to February 2026.",
+      "evidence": "The running header uses “of the use”, but the title on the cover reads “to the use”. The dated BBC release announcement confirms the month.",
+      "flaggedAt": "2026-11-28T10:37:40.441000Z",
+      "id": "6de5ca838ed925dd7c11",
+      "source": "https://www.bbc.co.uk/aboutthebbc/documents/generative-ai-and-audiences.pdf",
+      "verdict": "partly"
+    },
+    "a5115868e04ab98060a1": {
+      "claim": "The BBC Media Centre article is titled An update on AI at the BBC.",
+      "evidence": "The published heading begins “AI at the BBC” and ends “an update”. The link reaches the right article and the source list reverses the wording of its title.",
+      "flaggedAt": "2026-11-28T10:37:40.441000Z",
+      "id": "a5115868e04ab98060a1",
+      "source": "https://www.bbc.co.uk/mediacentre/articles/an-update-on-ai-at-the-bbc",
+      "verdict": "not supported"
+    },
+    "b9825fed7440fb8d9418": {
+      "claim": "UK audiences draw a line at cloned presenter voices, BBC research finds",
+      "evidence": "Pages 22–23 report a theme in UK workshop discussions. The headline reads as a finding about UK audiences generally. The study gives no population estimate for opposition to cloning a presenter.",
+      "flaggedAt": "2026-11-28T10:37:40.441000Z",
+      "id": "b9825fed7440fb8d9418",
+      "source": "https://www.bbc.co.uk/aboutthebbc/documents/generative-ai-and-audiences.pdf",
+      "verdict": "partly"
+    }
+  },
   "originalDate": "2026-02-10",
   "publishedDate": "2026-11-28",
   "sources": [

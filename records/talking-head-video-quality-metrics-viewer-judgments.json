@@ -293,7 +293,8 @@
   "checkerEffort": "high",
   "events": [
     "events/talking-head-video-quality-metrics-viewer-judgments/0001-draft.json",
-    "events/talking-head-video-quality-metrics-viewer-judgments/0002-review.json"
+    "events/talking-head-video-quality-metrics-viewer-judgments/0002-review.json",
+    "events/talking-head-video-quality-metrics-viewer-judgments/0003-rewrite.json"
   ],
   "findings": {
     "32014387c808d8f162ae": {
@@ -301,6 +302,8 @@
       "evidence": "Section 3 gives a metric the fraction of viewers who chose its prediction on each pair. A prediction backed by 80% earns 0.8. Counting majority wins would give it 1.0.",
       "flaggedAt": "2026-11-28T10:48:47.154000Z",
       "id": "32014387c808d8f162ae",
+      "rewrite": "events/talking-head-video-quality-metrics-viewer-judgments/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T10:51:56.206000Z",
       "source": "https://arxiv.org/pdf/2403.06421",
       "verdict": "not supported"
     },
@@ -309,6 +312,8 @@
       "evidence": "The linked copy is on arXiv. IEEE also published the paper in the proceedings of its 2024 International Conference on Image Processing.",
       "flaggedAt": "2026-11-28T10:48:47.154000Z",
       "id": "453231eaead0bb94227b",
+      "rewrite": "events/talking-head-video-quality-metrics-viewer-judgments/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T10:51:56.206000Z",
       "source": "https://doi.org/10.1109/ICIP51287.2024.10647543",
       "verdict": "partly"
     },
@@ -317,6 +322,8 @@
       "evidence": "Section 5.4 compares eight models using 31 clips. Table 12 concerns head and torso. Emotion accuracy agreed more closely with PSNR, SSIM and LPIPS. In Table 13, face-only FID has moderate to good correlations across dimensions. The blanket claim omits the crop and scenario.",
       "flaggedAt": "2026-11-28T10:48:47.154000Z",
       "id": "6c68ba0e3ccded1c37dc",
+      "rewrite": "events/talking-head-video-quality-metrics-viewer-judgments/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T10:51:56.206000Z",
       "source": "https://arxiv.org/pdf/2411.09066v3",
       "verdict": "partly"
     },
@@ -325,6 +332,8 @@
       "evidence": "The work first appeared on 13 November 2024. The specific version cited is dated 5 April 2025. Distinguish the original posting from the version reviewed.",
       "flaggedAt": "2026-11-28T10:48:47.154000Z",
       "id": "dd581413b40c9a171a3b",
+      "rewrite": "events/talking-head-video-quality-metrics-viewer-judgments/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T10:51:56.206000Z",
       "source": "https://arxiv.org/abs/2411.09066v3",
       "verdict": "partly"
     }
@@ -334,7 +343,10 @@
   "sources": [
     "https://arxiv.org/abs/2403.06421",
     "https://arxiv.org/pdf/2403.06421",
-    "https://arxiv.org/abs/2411.09066v3"
+    "https://doi.org/10.1109/ICIP51287.2024.10647543",
+    "https://api.crossref.org/works/10.1109/ICIP51287.2024.10647543",
+    "https://arxiv.org/abs/2411.09066v3",
+    "https://arxiv.org/pdf/2411.09066v3"
   ],
   "writer": "Claude Opus 5.5",
   "writerEffort": "medium"

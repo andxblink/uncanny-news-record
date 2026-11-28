@@ -229,7 +229,8 @@
   "checkerEffort": "high",
   "events": [
     "events/how-we-checked-this-week-2026-11-28/0001-draft.json",
-    "events/how-we-checked-this-week-2026-11-28/0002-review.json"
+    "events/how-we-checked-this-week-2026-11-28/0002-review.json",
+    "events/how-we-checked-this-week-2026-11-28/0003-rewrite.json"
   ],
   "findings": {
     "41bdabcb01537d8798ec": {
@@ -237,6 +238,8 @@
       "evidence": "The AI credit and disclosure link match the desk policy. The review found unresolved source coverage for the exact historical snapshot and some interpretations of the counts. Resolve these before releasing the standard closing assurance.",
       "flaggedAt": "2026-11-28T12:26:23.621000Z",
       "id": "41bdabcb01537d8798ec",
+      "rewrite": "events/how-we-checked-this-week-2026-11-28/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T12:50:26.513000Z",
       "source": "https://uncanny.news/legal/ai-disclosure/",
       "verdict": "partly"
     },
@@ -245,6 +248,8 @@
       "evidence": "The public table identifies the 47 by verdict only. Of these, 17 have the disposition “Source suggestion recorded”. For example, finding 8e5c246780f425 is supported and deferred, with no identifiable passage or suggestion text. Describe the 47 as routed findings with a supported verdict.",
       "flaggedAt": "2026-11-28T12:26:23.621000Z",
       "id": "7ad4c47f92bb4ddbff68",
+      "rewrite": "events/how-we-checked-this-week-2026-11-28/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T12:50:26.513000Z",
       "source": "https://github.com/andxblink/uncanny-news-record/blob/1b615d47699131e7aecb4c3f08b2e8dae190bba2/records/ftc-ai-stock-avatars-testimonial-rule.json",
       "verdict": "partly"
     },
@@ -253,6 +258,8 @@
       "evidence": "The unit is a change entry. An entry can replace a date, change a source or rewrite a paragraph. Repeated edits appear in successive drafts. State the number of entries without equating it with a quantity of text changed.",
       "flaggedAt": "2026-11-28T12:26:23.621000Z",
       "id": "7e5e53487f0b76338fe7",
+      "rewrite": "events/how-we-checked-this-week-2026-11-28/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T12:50:26.513000Z",
       "source": "https://github.com/andxblink/uncanny-news-record/tree/1b615d47699131e7aecb4c3f08b2e8dae190bba2/events",
       "verdict": "partly"
     },
@@ -261,6 +268,8 @@
       "evidence": "Historical edits use commit dates. Later edits are grouped by the recorded rewrite event. In this example the rewrite is timed at 11:46:12.577 UTC and the associated Git commit at 11:45:33 UTC. Both fall on the same day.",
       "flaggedAt": "2026-11-28T12:26:23.621000Z",
       "id": "8055bc8834c8d157c0f3",
+      "rewrite": "events/how-we-checked-this-week-2026-11-28/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T12:50:26.513000Z",
       "source": "https://github.com/andxblink/uncanny-news-record/blob/1b615d47699131e7aecb4c3f08b2e8dae190bba2/events/avatar-valence-workplace-ageism-embodiment/0003-rewrite.json",
       "verdict": "partly"
     },
@@ -269,6 +278,8 @@
       "evidence": "The table contains four rows on two UTC dates. Each date has two rows with different model or effort assignments. Sum across rows for each date.",
       "flaggedAt": "2026-11-28T12:26:23.621000Z",
       "id": "8bf1fcbaea0c91d0a583",
+      "rewrite": "events/how-we-checked-this-week-2026-11-28/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T12:50:26.513000Z",
       "source": "https://uncanny.news/process/#trends",
       "verdict": "partly"
     },
@@ -277,6 +288,8 @@
       "evidence": "The verified main-65 dashboard carries that exact UTC time. The current link had advanced to 12:12:44 UTC when checked. Neither link printed in the article identifies the archived dashboard edition. Cite a publicly retrievable fixed exhibit for the exact cutoff and link the signed editorial record at a fixed revision.",
       "flaggedAt": "2026-11-28T12:26:23.621000Z",
       "id": "e8e99d1a2023817ee9d8",
+      "rewrite": "events/how-we-checked-this-week-2026-11-28/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T12:50:26.513000Z",
       "source": "https://uncanny.news/process/",
       "verdict": "partly"
     }
@@ -284,8 +297,12 @@
   "originalDate": "2026-11-28",
   "publishedDate": "2026-11-28",
   "sources": [
+    "https://uncanny.news/process/snapshots/main-65-weekly-trends.json",
     "https://uncanny.news/process/",
-    "https://github.com/andxblink/uncanny-news-record"
+    "https://github.com/andxblink/uncanny-news-record/tree/1b615d47699131e7aecb4c3f08b2e8dae190bba2",
+    "https://github.com/andxblink/uncanny-news-record/blob/1b615d47699131e7aecb4c3f08b2e8dae190bba2/events/avatar-valence-workplace-ageism-embodiment/0003-rewrite.json",
+    "https://github.com/andxblink/uncanny-news-record/tree/1b615d47699131e7aecb4c3f08b2e8dae190bba2/records",
+    "https://github.com/andxblink/uncanny-news-record/tree/1b615d47699131e7aecb4c3f08b2e8dae190bba2/releases"
   ],
   "writer": "Claude Opus 5.5",
   "writerEffort": "medium"

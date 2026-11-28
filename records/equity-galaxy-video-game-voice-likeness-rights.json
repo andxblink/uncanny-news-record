@@ -205,7 +205,8 @@
   "checkerEffort": "high",
   "events": [
     "events/equity-galaxy-video-game-voice-likeness-rights/0001-draft.json",
-    "events/equity-galaxy-video-game-voice-likeness-rights/0002-review.json"
+    "events/equity-galaxy-video-game-voice-likeness-rights/0002-review.json",
+    "events/equity-galaxy-video-game-voice-likeness-rights/0003-rewrite.json"
   ],
   "findings": {
     "b132d221aa93078fe114": {
@@ -213,6 +214,8 @@
       "evidence": "The notice warns about a casting seeking broad rights. Equity had seen initial information and had not seen the full terms. It does not report that a performer signed an assignment or that rights were transferred.",
       "flaggedAt": "2026-11-28T10:37:40.441000Z",
       "id": "b132d221aa93078fe114",
+      "rewrite": "events/equity-galaxy-video-game-voice-likeness-rights/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T10:48:43.378000Z",
       "source": "https://www.equity.org.uk/news/2026/urgent-information-on-a-recent-video-game-casting",
       "verdict": "partly"
     },
@@ -221,6 +224,8 @@
       "evidence": "The notice body says an NDA prevents naming either. The public browser title nevertheless identifies the casting as Galaxy. Its status as the game’s final title is unspecified, and the studio is unnamed.",
       "flaggedAt": "2026-11-28T10:37:40.441000Z",
       "id": "e0c667370e52122043f3",
+      "rewrite": "events/equity-galaxy-video-game-voice-likeness-rights/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T10:48:43.378000Z",
       "source": "https://www.equity.org.uk/news/2026/urgent-information-on-a-recent-video-game-casting",
       "verdict": "partly"
     }

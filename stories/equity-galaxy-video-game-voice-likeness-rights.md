@@ -1,10 +1,10 @@
-# Equity warns performers about a game casting that takes voice and likeness rights
+# Equity warns performers about a game casting that seeks voice and likeness rights
 
 The UK performers' union says a video game casting sought a full assignment of rights and AI voice model use, and urged extreme caution.
 
 Equity, the UK performers' union, has warned its members and their agents about a video game casting that, according to the union, explicitly sets out the use of AI and a full assignment of rights to the end client. In a [notice published on 23 October 2026](https://www.equity.org.uk/news/2026/urgent-information-on-a-recent-video-game-casting), Equity said it was "imploring members and agents to proceed with extreme caution with work that involves such broad terms."
 
-The union did not name the game or the studio. It said full terms would be given to agents and performers under a non-disclosure agreement, that it had not seen those detailed terms, and that its advice was based on the information available to it. The detailed breakdown, Equity added, may differ from what it described.
+The notice says Equity cannot name the game or the studio because of a non-disclosure agreement. The page's browser title refers to it as the "Galaxy" video game casting, without saying whether that is the game's final title. Equity said full terms would be given to agents and performers under that agreement, that it had not seen those detailed terms, and that its advice was based on the information available to it. The detailed breakdown, Equity added, may differ from what it described.
 
 ## What the terms mean, according to Equity
 

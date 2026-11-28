@@ -1,4 +1,4 @@
-# A VR avatar with your own face raised embodiment but not presence in a small 2023 study
+# Own-face VR avatars raised embodiment, while presence did not differ significantly
 
 In a 23-person Ajou University study, users given avatars built from their own photos felt more embodied than users wearing a stranger's face.
 
@@ -18,11 +18,11 @@ Presence was slightly higher for the own-face group, with the largest gaps in th
 
 ## Limits
 
-The sample was small and made up of university students of a similar age. The study varied only facial similarity, so the authors say the results cannot be generalised to other avatar types without further work. It did not measure social presence or co-presence, which matter in shared VR spaces. The authors also note that making each realistic head took between one hour and one day, depending on photo quality and the level of realism wanted.
+The sample was small: students and staff of Ajou University aged 22 to 32. The study varied only facial similarity, so the authors say the results cannot be generalised to other avatar types without further work. It did not measure social presence or co-presence, which matter in shared VR spaces. The authors also note that making each realistic head took between one hour and one day, depending on photo quality and the level of realism wanted.
 
 ## Why it matters
 
-The authors note that some social VR platforms already generate avatars from a webcam photo. The study tests a question such tools raise: whether a lifelike version of your own face changes how you experience a virtual body. In this experiment, it changed the feeling that the body was yours more than the feeling of being there. With 23 participants, the result is suggestive rather than settled.
+The authors note that some social VR platforms already generate avatars from a webcam photo. The study tests a question such tools raise: whether a lifelike version of your own face changes how you experience a virtual body. In this experiment, it clearly raised the feeling that the body was yours, while the difference in the feeling of being there was not significant. With 23 participants, the result is suggestive rather than settled.
 
 ## Sources
 

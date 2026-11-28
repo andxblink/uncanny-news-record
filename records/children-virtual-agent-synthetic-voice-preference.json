@@ -488,7 +488,8 @@
     "events/children-virtual-agent-synthetic-voice-preference/0002-review.json",
     "events/children-virtual-agent-synthetic-voice-preference/0003-rewrite.json",
     "events/children-virtual-agent-synthetic-voice-preference/0004-review.json",
-    "events/children-virtual-agent-synthetic-voice-preference/0005-publication.json"
+    "events/children-virtual-agent-synthetic-voice-preference/0005-publication.json",
+    "events/children-virtual-agent-synthetic-voice-preference/0006-live-check.json"
   ],
   "findings": {
     "50bbc77c04c071fefb4d": {
@@ -502,6 +503,10 @@
       "verdict": "partly"
     }
   },
+  "firstRelease": "main-62",
+  "firstVerifiedUTC": "2026-11-28T11:51:52.479659Z",
+  "latestRelease": "main-62",
+  "latestVerifiedUTC": "2026-11-28T11:51:52.479659Z",
   "originalDate": "2026-03-27",
   "publishedDate": "2026-11-28",
   "sources": [

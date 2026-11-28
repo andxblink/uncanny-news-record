@@ -1,0 +1,635 @@
+{
+  "assessments": [
+    {
+      "basis": "recorded claim wording",
+      "claim": "2026-11-27",
+      "edition": "main-21",
+      "id": "aec47ed1e04e40",
+      "sources": [
+        "https://uncanny.news/rss.xml"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "Six studies, 1,343 people: the uncanny valley replicates with photos, not morphs",
+      "edition": "main-21",
+      "id": "715da2a4bd9f41",
+      "sources": [
+        "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_json/PMC6260244/unicode"
+      ],
+      "verdict": "partly"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "2018-11-26",
+      "edition": "main-21",
+      "id": "2d16be85340124",
+      "sources": [
+        "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=30519654&retmode=xml"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "A Helsinki team failed to reproduce the uncanny valley with morphed CGI images but found a clear effect with photorealistic robot pictures.",
+      "edition": "main-21",
+      "id": "a607f48fca40d2",
+      "sources": [
+        "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_json/PMC6260244/unicode"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "Honda's white humanoid robot ASIMO walking in an exhibition hall at the Miraikan museum in Tokyo",
+      "edition": "main-21",
+      "id": "1385c220567b1e",
+      "sources": [],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "Davide Mauro, CC BY-SA 4.0, via Wikimedia Commons",
+      "edition": "main-21",
+      "id": "df0e7f042cb038",
+      "sources": [],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "Whether people feel the uncanny valley depends heavily on the pictures researchers show them.",
+      "edition": "main-21",
+      "id": "772255bd07116c",
+      "sources": [
+        "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_json/PMC6260244/unicode"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "That is the finding of six studies with 1,343 participants by a team at the University of Helsinki, published in the journal Heliyon on 26 November 2018.",
+      "edition": "main-21",
+      "id": "f5602d39b39fe2",
+      "sources": [
+        "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_json/PMC6260244/unicode"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "Morphed computer-generated images of a kind used in earlier research did not produce the effect.",
+      "edition": "main-21",
+      "id": "a8e2bf0938aaa4",
+      "sources": [
+        "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_json/PMC6260244/unicode"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "Photorealistic robot pictures did.",
+      "edition": "main-21",
+      "id": "29be0c25d07c9e",
+      "sources": [
+        "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_json/PMC6260244/unicode"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "The paper has Jussi Palomäki as first author and Michael Laakasuo as project lead.",
+      "edition": "main-21",
+      "id": "c4a156e681c8df",
+      "sources": [
+        "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=6260244&retmode=xml"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "Its abstract describes the uncanny valley as the eerie feeling people get from robots that look almost, but not quite, human, and notes that it was unclear how well earlier findings would hold up when repeated.",
+      "edition": "main-21",
+      "id": "5e620939d1b105",
+      "sources": [
+        "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_json/PMC6260244/unicode"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "Studies 1, 2 and 3a ran in a laboratory the team set up in a public library in Espoo, Finland.",
+      "edition": "main-21",
+      "id": "ffc21a57056ed7",
+      "sources": [
+        "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_json/PMC6260244/unicode"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "Study 1 alone recruited 221 library users, with a mean age of 38.7, a group the authors consider much closer to the general population than the typical psychology experiment.",
+      "edition": "main-21",
+      "id": "c7193187c6dea7",
+      "sources": [
+        "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_json/PMC6260244/unicode"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "Study 4a ran online with University of Helsinki students.",
+      "edition": "main-21",
+      "id": "4455dbd449401f",
+      "sources": [
+        "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_json/PMC6260244/unicode"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "Studies 3b and 4b ran online with Amazon Mechanical Turk workers in the USA, to see whether the results held in a different population and culture.",
+      "edition": "main-21",
+      "id": "292e8c1885583c",
+      "sources": [
+        "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_json/PMC6260244/unicode"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "Each participant rated a single image on a scale from 1 (not at all) to 7 (very), for traits such as creepy, scary, pleasant, trustworthy and friendly.",
+      "edition": "main-21",
+      "id": "af59a9d2fd69c6",
+      "sources": [
+        "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_json/PMC6260244/unicode"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "Studies 1 and 2 used images made by morphing: a robot picture blended step by step into a human picture, meant to produce an unsettling hybrid.",
+      "edition": "main-21",
+      "id": "63e83e98157e13",
+      "sources": [
+        "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_json/PMC6260244/unicode"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "These studies did not reproduce the effect.",
+      "edition": "main-21",
+      "id": "22a196facc38bd",
+      "sources": [
+        "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_json/PMC6260244/unicode"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "Studies 3a and 3b used robot photos that an earlier study had already sorted by how uncanny they look.",
+      "edition": "main-21",
+      "id": "836e2f9403d7d4",
+      "sources": [
+        "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_json/PMC6260244/unicode"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "With these, the team found a clear uncanny valley effect.",
+      "edition": "main-21",
+      "id": "0bd960149ef5e4",
+      "sources": [
+        "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_json/PMC6260244/unicode"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "The exploratory Studies 4a and 4b compared four images: a human face, Honda's Asimo robot, the android Sonny from the film I, Robot, and \"iClooney,\" an existing picture of Sonny with George Clooney's face.",
+      "edition": "main-21",
+      "id": "cd0bd32d4f550a",
+      "sources": [
+        "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_json/PMC6260244/unicode"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "Here the effect appeared again.",
+      "edition": "main-21",
+      "id": "2bd7b75cbefac7",
+      "sources": [
+        "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_json/PMC6260244/unicode"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "The authors conclude that the effect appears more reliably with pre-validated or obviously uncanny robot pictures than with non-photorealistic morphs, and recommend photorealistic images for future research.",
+      "edition": "main-21",
+      "id": "dfa69abe1ae2d2",
+      "sources": [
+        "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_json/PMC6260244/unicode"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "They add that their results do not invalidate earlier morphing studies, but show where those methods apply and how sensitive they are to context.",
+      "edition": "main-21",
+      "id": "0c6eff4cb1fd01",
+      "sources": [
+        "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_json/PMC6260244/unicode"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "The paper lists its own weak points.",
+      "edition": "main-21",
+      "id": "406c056212dd66",
+      "sources": [
+        "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_json/PMC6260244/unicode"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "The uncanny robot image in Study 3 seemed to have an angry expression, which may have shaped ratings.",
+      "edition": "main-21",
+      "id": "d38835c63ceb50",
+      "sources": [
+        "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_json/PMC6260244/unicode"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "In Study 4, it is unclear why the iClooney image produced strong effects when the morphs in Studies 1 and 2 did not.",
+      "edition": "main-21",
+      "id": "7ff74fd091cf54",
+      "sources": [
+        "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_json/PMC6260244/unicode"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "In Study 1, participants rated the computer-generated human face fairly high on disgust and repulsion, which suggested to the authors that it may not have looked realistic enough.",
+      "edition": "main-21",
+      "id": "580d2a015f112a",
+      "sources": [
+        "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_json/PMC6260244/unicode"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "Much of the public debate treats the uncanny valley as a settled law.",
+      "edition": "main-21",
+      "id": "3ea7d55fbec532",
+      "sources": [
+        "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_json/PMC6260244/unicode"
+      ],
+      "verdict": "not supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "This study suggests the effect is real but fragile: it shows up reliably with some images and fails with others.",
+      "edition": "main-21",
+      "id": "525d6a3d1b20e5",
+      "sources": [
+        "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_json/PMC6260244/unicode"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "For anyone judging claims that a synthetic face is or is not uncanny, the images and the method behind the test matter as much as the headline.",
+      "edition": "main-21",
+      "id": "9ab9d7ca16c7c6",
+      "sources": [
+        "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_json/PMC6260244/unicode"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "Heliyon via PubMed Central: Evaluating the replicability of the uncanny valley effect, 26 November 2018",
+      "edition": "main-21",
+      "id": "84840ad5c2de99",
+      "sources": [
+        "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=30519654&retmode=xml"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "This post was written with AI.",
+      "edition": "main-21",
+      "id": "bbc655b6f69b01",
+      "sources": [
+        "https://uncanny.news/legal/ai-disclosure/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "Every claim was checked against the linked sources.",
+      "edition": "main-21",
+      "id": "2faf9ae054763c",
+      "sources": [
+        "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_json/PMC6260244/unicode"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "About our AI use.",
+      "edition": "main-21",
+      "id": "e0f4615532bc93",
+      "sources": [
+        "https://uncanny.news/legal/ai-disclosure/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "first public RSS date",
+      "claim": "Fri, 27 Nov 2026 00:00:00 GMT",
+      "edition": "main-21",
+      "id": "7a2aa82b386cbd",
+      "sources": [
+        "https://uncanny.news/rss.xml"
+      ],
+      "verdict": "supported"
+    }
+  ],
+  "checkTiming": "Independent public-copy audit; first-publication check timing unconfirmed",
+  "checker": "GPT-6.2 Astra",
+  "checkerEffort": "high",
+  "events": [
+    {
+      "at": "2026-11-27T21:54:44Z",
+      "changes": [],
+      "date": "2026-11-27",
+      "description": "First verified public edition.",
+      "effort": null,
+      "kind": "publication",
+      "model": "Claude Opus 5.5",
+      "release": "main-03",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6260244/"
+      ],
+      "verdict": null
+    },
+    {
+      "at": "2026-11-27T22:49:55Z",
+      "changes": [
+        {
+          "after": "26 November 2018",
+          "before": "",
+          "field": "Original date"
+        }
+      ],
+      "date": "2026-11-27",
+      "description": "The byline’s original date was added or clarified.",
+      "effort": null,
+      "kind": "revision",
+      "model": null,
+      "release": "main-14",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6260244/"
+      ],
+      "verdict": null
+    },
+    {
+      "at": "2026-11-28T03:57:23Z",
+      "changes": [
+        {
+          "after": "Six studies, 1,343 people: the uncanny valley replicated with photos but not with the tested CGI morphs",
+          "before": "Six studies, 1,343 people: the uncanny valley replicates with photos, not morphs",
+          "field": "Headline"
+        },
+        {
+          "after": "This study suggests the effect is real but fragile: it shows up reliably with some images and fails with others. For anyone judging claims that a synthetic face is or is not uncanny, the images and the method behind the test matter as much as the headline.",
+          "before": "Much of the public debate treats the uncanny valley as a settled law. This study suggests the effect is real but fragile: it shows up reliably with some images and fails with others. For anyone judging claims that a synthetic face is or is not uncanny, the images and the method behind the test matter as much as the headline.",
+          "field": "Article text"
+        },
+        {
+          "after": "Correction, 28 November 2026. An earlier headline implied morphs never produce the effect.",
+          "before": "",
+          "field": "Published notice"
+        }
+      ],
+      "date": "2026-11-28",
+      "description": "Correction, 28 November 2026. An earlier headline implied morphs never produce the effect.",
+      "effort": "medium",
+      "kind": "revision",
+      "model": "Claude Opus 5.5",
+      "release": "main-34",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6260244/"
+      ],
+      "verdict": null
+    },
+    {
+      "at": null,
+      "changes": [],
+      "date": "2026-11-28",
+      "description": "The independent claim audit reconciled the assessed copy and its public amendments. Public headline, article text, source links and both dates matched the checked edition.",
+      "effort": "high",
+      "kind": "check",
+      "model": "GPT-6.2 Astra",
+      "release": null,
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6260244/"
+      ],
+      "verdict": "Public copy verified"
+    }
+  ],
+  "findings": [
+    {
+      "changes": [],
+      "claim": "Six studies, 1,343 people: the uncanny valley replicates with photos, not morphs",
+      "disposition": "Writer amendment recorded",
+      "flaggedAt": "2026-11-28T02:45:28Z",
+      "flagger": "GPT-6.2 Astra",
+      "flaggerEffort": "high",
+      "id": "715da2a4bd9f41",
+      "reason": "The source check examined the scope of this claim.",
+      "recordScope": "Published wording",
+      "release": null,
+      "rewriteCommitsAt": [
+        "2026-11-28T03:29:27Z"
+      ],
+      "rewriter": "Claude Opus 5.5",
+      "rewriterEffort": "medium",
+      "rewrittenAt": "2026-11-28T03:29:27Z",
+      "sourceLocators": [],
+      "sources": [
+        "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_json/PMC6260244/unicode"
+      ],
+      "verdict": "partly",
+      "verifiedLiveAt": null
+    },
+    {
+      "changes": [],
+      "claim": "The paper has Jussi Palomäki as first author and Michael Laakasuo as project lead.",
+      "disposition": "Finding retracted",
+      "flaggedAt": "2026-11-28T02:45:28Z",
+      "flagger": "GPT-6.2 Astra",
+      "flaggerEffort": "high",
+      "id": "c4a156e681c8df",
+      "reason": "The paper identifies Michael Laakasuo as principal investigator in its first author footnote.",
+      "recordScope": "Published wording",
+      "release": null,
+      "rewriteCommitsAt": [
+        "2026-11-28T03:29:27Z"
+      ],
+      "rewriter": "Claude Opus 5.5",
+      "rewriterEffort": "medium",
+      "rewrittenAt": "2026-11-28T03:29:27Z",
+      "sourceLocators": [],
+      "sources": [
+        "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=30519654&retmode=xml",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6260244/"
+      ],
+      "verdict": "partly",
+      "verifiedLiveAt": null
+    },
+    {
+      "changes": [],
+      "claim": "Much of the public debate treats the uncanny valley as a settled law.",
+      "disposition": "Writer amendment recorded",
+      "flaggedAt": "2026-11-28T02:45:28Z",
+      "flagger": "GPT-6.2 Astra",
+      "flaggerEffort": "high",
+      "id": "3ea7d55fbec532",
+      "reason": "The source check examined the scope of this claim.",
+      "recordScope": "Published wording",
+      "release": null,
+      "rewriteCommitsAt": [
+        "2026-11-28T03:29:27Z"
+      ],
+      "rewriter": "Claude Opus 5.5",
+      "rewriterEffort": "medium",
+      "rewrittenAt": "2026-11-28T03:29:27Z",
+      "sourceLocators": [],
+      "sources": [
+        "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_json/PMC6260244/unicode"
+      ],
+      "verdict": "not supported",
+      "verifiedLiveAt": null
+    },
+    {
+      "changes": [],
+      "claim": null,
+      "disposition": "Writer amendment recorded",
+      "flaggedAt": "2026-11-28T03:30:58Z",
+      "flagger": "GPT-6.2 Astra",
+      "flaggerEffort": "high",
+      "id": "e84025d40f4211",
+      "reason": "A review record exists. A corresponding passage in the previously published text could not be established.",
+      "recordScope": "Review record",
+      "release": null,
+      "rewriteCommitsAt": [
+        "2026-11-28T03:35:55Z"
+      ],
+      "rewriter": "Claude Opus 5.5",
+      "rewriterEffort": "medium",
+      "rewrittenAt": "2026-11-28T03:35:55Z",
+      "sourceLocators": [
+        "footnote 1"
+      ],
+      "sources": [
+        "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=6260244&retmode=xml"
+      ],
+      "verdict": "partly",
+      "verifiedLiveAt": null
+    },
+    {
+      "changes": [],
+      "claim": null,
+      "disposition": "Writer amendment recorded",
+      "flaggedAt": "2026-11-28T03:33:47Z",
+      "flagger": "GPT-6.2 Astra",
+      "flaggerEffort": "high",
+      "id": "d1054b62767b2b",
+      "reason": "A review record exists. A corresponding passage in the previously published text could not be established.",
+      "recordScope": "Review record",
+      "release": null,
+      "rewriteCommitsAt": [
+        "2026-11-28T03:42:31Z"
+      ],
+      "rewriter": "Claude Opus 5.5",
+      "rewriterEffort": "medium",
+      "rewrittenAt": "2026-11-28T03:42:31Z",
+      "sourceLocators": [
+        "Figure 1"
+      ],
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6260244/",
+        "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=6260244&retmode=xml"
+      ],
+      "verdict": "partly",
+      "verifiedLiveAt": null
+    }
+  ],
+  "firstDraftAt": null,
+  "firstRelease": "main-03",
+  "firstVerifiedUTC": "2026-11-27T21:54:44Z",
+  "originalDate": "26 November 2018",
+  "publishedDate": "2026-11-27",
+  "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6260244/"
+  ],
+  "writer": "Claude Opus 5.5",
+  "writerChanges": [
+    {
+      "after": "title: \"Six studies, 1,343 people: the uncanny valley replicated with photos but not with two morph sets\"",
+      "amendmentGroup": "715da2a4bd9f41",
+      "before": "title: \"Six studies, 1,343 people: the uncanny valley replicates with photos, not morphs\"",
+      "finding": "715da2a4bd9f41"
+    },
+    {
+      "after": "The paper has Jussi Palomäki as first author, with Michael Laakasuo among the coauthors.",
+      "amendmentGroup": "c4a156e681c8df",
+      "before": "The paper has Jussi Palomäki as first author and Michael Laakasuo as project lead.",
+      "finding": "c4a156e681c8df"
+    },
+    {
+      "after": "This study suggests",
+      "amendmentGroup": "3ea7d55fbec532",
+      "before": "Much of the public debate treats the uncanny valley as a settled law. This study suggests",
+      "finding": "3ea7d55fbec532"
+    },
+    {
+      "after": "*Correction, 28 November 2026. An earlier headline implied morphs never produce the effect and called a coauthor project lead without a documented role.*",
+      "amendmentGroup": "c03b4a619558bc",
+      "before": "",
+      "finding": null
+    },
+    {
+      "after": "The paper has Jussi Palomäki as first author and Michael Laakasuo as project lead.",
+      "amendmentGroup": "e84025d40f4211",
+      "before": "The paper has Jussi Palomäki as first author, with Michael Laakasuo among the coauthors.",
+      "finding": "e84025d40f4211"
+    },
+    {
+      "after": "An earlier headline implied morphs never produce the effect.",
+      "amendmentGroup": "e84025d40f4211",
+      "before": "An earlier headline implied morphs never produce the effect and called a coauthor project lead without a documented role.",
+      "finding": "e84025d40f4211"
+    },
+    {
+      "after": "title: \"Six studies, 1,343 people: the uncanny valley replicated with photos but not with the tested CGI morphs\"",
+      "amendmentGroup": "d1054b62767b2b",
+      "before": "title: \"Six studies, 1,343 people: the uncanny valley replicated with photos but not with two morph sets\"",
+      "finding": "d1054b62767b2b"
+    }
+  ],
+  "writerEffort": null
+}

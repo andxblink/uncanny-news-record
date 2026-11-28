@@ -1,0 +1,241 @@
+{
+  "assessments": [
+    {
+      "basis": "reviewer description",
+      "claim": "Card distinguishes two builds, compared with Ditto on different sets",
+      "edition": "main-28",
+      "id": "6ca2eec31c08a8",
+      "sources": [
+        "https://huggingface.co/ampixa/talkinghead/blob/e98ff036f42cd60cbdd03e9b386606154357cd93/README.md"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "reviewer description",
+      "claim": "Card revised Nov 27 at 07:04 UTC; weights uploaded Nov 26 at 19:08 UTC",
+      "edition": "main-28",
+      "id": "4f469644a1b7ec",
+      "sources": [
+        "https://huggingface.co/ampixa/talkinghead/commits/main"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "reviewer description",
+      "claim": "Change refines lip-sync attribution and adds NVIDIA laptop timing",
+      "edition": "main-28",
+      "id": "37974605b42c52",
+      "sources": [
+        "https://huggingface.co/ampixa/talkinghead/commits/main"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "reviewer description",
+      "claim": "Ampixa talkinghead animates one photo from speech; public code",
+      "edition": "main-28",
+      "id": "fd166a972489b0",
+      "sources": [
+        "https://github.com/Ampixa/talkinghead/blob/0d461615a98fa1499e2e6f57da81f870b750ca7e/README.md"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "reviewer description",
+      "claim": "Earlier full-quality build, SyncNet LSE-C 5.23 vs Ditto 5.31, 15 Nepali and English cases",
+      "edition": "main-28",
+      "id": "41c2e080832762",
+      "sources": [
+        "https://github.com/Ampixa/talkinghead/blob/0d461615a98fa1499e2e6f57da81f870b750ca7e/README.md"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "reviewer description",
+      "claim": "Seven-case mean difference belongs to the shipped renderer in an earlier pipeline; exact release only spot-checked",
+      "edition": "main-28",
+      "id": "f673108a1d46f4",
+      "sources": [
+        "https://github.com/Ampixa/talkinghead/blob/0d461615a98fa1499e2e6f57da81f870b750ca7e/README.md"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "reviewer description",
+      "claim": "Different sets cannot establish cross-build quality loss",
+      "edition": "main-28",
+      "id": "b02d0c0f9d8e1b",
+      "sources": [
+        "https://github.com/Ampixa/talkinghead/blob/0d461615a98fa1499e2e6f57da81f870b750ca7e/README.md"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "reviewer description",
+      "claim": "Local native renderer and browser demo; browser about 245 ms/frame on M4 Pro",
+      "edition": "main-28",
+      "id": "bc69b0790edb3d",
+      "sources": [
+        "https://huggingface.co/ampixa/talkinghead/blob/e98ff036f42cd60cbdd03e9b386606154357cd93/README.md"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "reviewer description",
+      "claim": "RTX laptop and M4 Pro are examples of timed machines. Devices for the two historical lip-sync comparisons are unspecified.",
+      "edition": "main-28",
+      "id": "3eec0c3e750dda",
+      "sources": [
+        "https://huggingface.co/ampixa/talkinghead/blob/e98ff036f42cd60cbdd03e9b386606154357cd93/README.md"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "reviewer description",
+      "claim": "No independent timing or viewer study reported",
+      "edition": "main-28",
+      "id": "56469dc5c3f83b",
+      "sources": [
+        "https://github.com/Ampixa/talkinghead/blob/0d461615a98fa1499e2e6f57da81f870b750ca7e/README.md"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "reviewer description",
+      "claim": "LSE-C measures sync, not perceived facial naturalness",
+      "edition": "main-28",
+      "id": "ac92931abef283",
+      "sources": [
+        "https://github.com/Ampixa/talkinghead/blob/0d461615a98fa1499e2e6f57da81f870b750ca7e/README.md"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "reviewer description",
+      "claim": null,
+      "edition": "main-28",
+      "id": "4ef48a658a2191",
+      "sources": [],
+      "verdict": "administrative"
+    },
+    {
+      "basis": "reviewer description",
+      "claim": "AI use and fact-check disclosure; quotations",
+      "edition": "main-28",
+      "id": "add0b8ab219d0b",
+      "sources": [
+        "https://uncanny.news/legal/ai-disclosure/"
+      ],
+      "verdict": "administrative"
+    },
+    {
+      "basis": "first public RSS date",
+      "claim": "Sat, 28 Nov 2026 00:00:00 GMT",
+      "edition": "main-28",
+      "id": "ae18b7f60d6e97",
+      "sources": [
+        "https://uncanny.news/rss.xml"
+      ],
+      "verdict": "supported"
+    }
+  ],
+  "checkTiming": "Exact revision checked before first publication",
+  "checker": "GPT-6.2 Astra",
+  "checkerEffort": "high",
+  "events": [
+    {
+      "at": "2026-11-28T02:59:07Z",
+      "changes": [],
+      "date": "2026-11-28",
+      "description": "Independent review required changes to the draft before publication.",
+      "effort": "high",
+      "kind": "check",
+      "model": "GPT-6.2 Astra",
+      "release": null,
+      "sources": [
+        "https://huggingface.co/ampixa/talkinghead/commits/main",
+        "https://huggingface.co/ampixa/talkinghead",
+        "https://github.com/Ampixa/talkinghead"
+      ],
+      "verdict": "Changes requested before publication"
+    },
+    {
+      "at": "2026-11-28T03:02:34Z",
+      "changes": [],
+      "date": "2026-11-28",
+      "description": "Independent review required changes to the draft before publication.",
+      "effort": "high",
+      "kind": "check",
+      "model": "GPT-6.2 Astra",
+      "release": null,
+      "sources": [
+        "https://huggingface.co/ampixa/talkinghead/commits/main",
+        "https://huggingface.co/ampixa/talkinghead",
+        "https://github.com/Ampixa/talkinghead"
+      ],
+      "verdict": "Changes requested before publication"
+    },
+    {
+      "at": "2026-11-28T03:06:40Z",
+      "changes": [],
+      "date": "2026-11-28",
+      "description": "An independently checked revision matched the file released to readers.",
+      "effort": "high",
+      "kind": "check",
+      "model": "GPT-6.2 Astra",
+      "release": null,
+      "sources": [
+        "https://huggingface.co/ampixa/talkinghead/commits/main",
+        "https://huggingface.co/ampixa/talkinghead",
+        "https://github.com/Ampixa/talkinghead"
+      ],
+      "verdict": "Passed before publication"
+    },
+    {
+      "at": "2026-11-28T03:15:38Z",
+      "changes": [],
+      "date": "2026-11-28",
+      "description": "First verified public edition.",
+      "effort": "medium",
+      "kind": "publication",
+      "model": "Claude Opus 5.5",
+      "release": "main-28",
+      "sources": [
+        "https://huggingface.co/ampixa/talkinghead/commits/main",
+        "https://huggingface.co/ampixa/talkinghead",
+        "https://github.com/Ampixa/talkinghead"
+      ],
+      "verdict": null
+    },
+    {
+      "at": null,
+      "changes": [],
+      "date": "2026-11-28",
+      "description": "The independent claim audit reconciled the assessed copy and its public amendments. Public headline, article text, source links and both dates matched the checked edition.",
+      "effort": "high",
+      "kind": "check",
+      "model": "GPT-6.2 Astra",
+      "release": null,
+      "sources": [
+        "https://huggingface.co/ampixa/talkinghead/commits/main",
+        "https://huggingface.co/ampixa/talkinghead",
+        "https://github.com/Ampixa/talkinghead"
+      ],
+      "verdict": "Public copy verified"
+    }
+  ],
+  "findings": [],
+  "firstDraftAt": null,
+  "firstRelease": "main-28",
+  "firstVerifiedUTC": "2026-11-28T03:15:38Z",
+  "originalDate": "27 November 2026",
+  "publishedDate": "2026-11-28",
+  "sources": [
+    "https://huggingface.co/ampixa/talkinghead/commits/main",
+    "https://huggingface.co/ampixa/talkinghead",
+    "https://github.com/Ampixa/talkinghead"
+  ],
+  "writer": "Claude Opus 5.5",
+  "writerChanges": [],
+  "writerEffort": "medium"
+}

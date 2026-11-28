@@ -1,0 +1,473 @@
+{
+  "assessments": [
+    {
+      "basis": "recorded claim wording",
+      "claim": "What C2PA certification checks when a camera signs a photograph",
+      "edition": "main-21",
+      "id": "b1c4d9e0c89957",
+      "sources": [
+        "https://contentauthenticity.org/blog/raising-the-bar-for-trust-introducing-the-c2pa-conformance-program"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "The C2PA Conformance Program tests whether devices and software create, sign and read Content Credentials correctly. It does not vouch for who is pictured.",
+      "edition": "main-21",
+      "id": "852e02f1df8c28",
+      "sources": [
+        "https://contentauthenticity.org/blog/raising-the-bar-for-trust-introducing-the-c2pa-conformance-program"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "The Coalition for Content Provenance and Authenticity (C2PA) has a formal program that tests whether devices and software implement its Content Credentials standard correctly.",
+      "edition": "main-21",
+      "id": "3d02e439b0ffce",
+      "sources": [
+        "https://contentauthenticity.org/blog/raising-the-bar-for-trust-introducing-the-c2pa-conformance-program"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "Content Credentials are records, called manifests, that are attached to a file and signed.",
+      "edition": "main-21",
+      "id": "469dd65a9e3f8a",
+      "sources": [
+        "https://contentauthenticity.org/blog/raising-the-bar-for-trust-introducing-the-c2pa-conformance-program"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "The program, [according to the CAI](https://contentauthenticity.org/blog/raising-the-bar-for-trust-introducing-the-c2pa-conformance-program), checks that an implementation \"correctly creates, signs, and reads C2PA manifests,\" and that it protects them with cryptographic and certificate validation.",
+      "edition": "main-21",
+      "id": "c6dde8c94dc0fd",
+      "sources": [
+        "https://contentauthenticity.org/blog/raising-the-bar-for-trust-introducing-the-c2pa-conformance-program"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "Put simply, it checks the machinery.",
+      "edition": "main-21",
+      "id": "fad9acaafc80b3",
+      "sources": [
+        "https://contentauthenticity.org/blog/raising-the-bar-for-trust-introducing-the-c2pa-conformance-program"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "Does a camera, phone or piece of software write the record in the right format?",
+      "edition": "main-21",
+      "id": "5614e8021387a0",
+      "sources": [
+        "https://contentauthenticity.org/blog/raising-the-bar-for-trust-introducing-the-c2pa-conformance-program"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "Does it sign it and protect it with the required cryptography and certificates?",
+      "edition": "main-21",
+      "id": "bca064dff36207",
+      "sources": [
+        "https://contentauthenticity.org/blog/raising-the-bar-for-trust-introducing-the-c2pa-conformance-program"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "Can it read records made by others?",
+      "edition": "main-21",
+      "id": "9ab7b1a8697464",
+      "sources": [
+        "https://contentauthenticity.org/blog/raising-the-bar-for-trust-introducing-the-c2pa-conformance-program"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "Conformance is about whether an implementation handles Content Credentials correctly.",
+      "edition": "main-21",
+      "id": "589e7ef76393cb",
+      "sources": [
+        "https://contentauthenticity.org/blog/raising-the-bar-for-trust-introducing-the-c2pa-conformance-program"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "It is a test of the device or software, not of any particular photograph.",
+      "edition": "main-21",
+      "id": "b8b7222b997ca8",
+      "sources": [
+        "https://contentauthenticity.org/blog/raising-the-bar-for-trust-introducing-the-c2pa-conformance-program"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "A conformant camera signing a picture speaks to the record and the implementation that produced it.",
+      "edition": "main-21",
+      "id": "67eddd1dc9c783",
+      "sources": [
+        "https://contentauthenticity.org/blog/raising-the-bar-for-trust-introducing-the-c2pa-conformance-program"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "It does not say who the person in the picture is.",
+      "edition": "main-21",
+      "id": "adaa1185e755e0",
+      "sources": [
+        "https://contentauthenticity.org/blog/raising-the-bar-for-trust-introducing-the-c2pa-conformance-program"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "It does not check whether a caption tells the truth.",
+      "edition": "main-21",
+      "id": "ed9882cd2c70e7",
+      "sources": [
+        "https://contentauthenticity.org/blog/raising-the-bar-for-trust-introducing-the-c2pa-conformance-program"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "And it does not tell a viewer whether the person photographed agreed to be photographed or to have the image shared.",
+      "edition": "main-21",
+      "id": "f3bc1e84595285",
+      "sources": [
+        "https://contentauthenticity.org/blog/raising-the-bar-for-trust-introducing-the-c2pa-conformance-program"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "Certification strengthens one link in the chain: confidence that the record attached to an image was made and signed by a tested implementation.",
+      "edition": "main-21",
+      "id": "1c107cbeb9e1a7",
+      "sources": [
+        "https://contentauthenticity.org/blog/raising-the-bar-for-trust-introducing-the-c2pa-conformance-program"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "The rest still depends on context, reporting and judgement.",
+      "edition": "main-21",
+      "id": "ebe0db23b761e7",
+      "sources": [
+        "https://contentauthenticity.org/blog/raising-the-bar-for-trust-introducing-the-c2pa-conformance-program"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "A tested baseline gives anyone reading Content Credentials more reason to trust how they were made.",
+      "edition": "main-21",
+      "id": "17f0c002d1656c",
+      "sources": [
+        "https://contentauthenticity.org/blog/raising-the-bar-for-trust-introducing-the-c2pa-conformance-program"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "It also makes clearer what such a record can carry, and what it cannot.",
+      "edition": "main-21",
+      "id": "2a846a9339ff5d",
+      "sources": [
+        "https://contentauthenticity.org/blog/raising-the-bar-for-trust-introducing-the-c2pa-conformance-program"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "originalDate: \"2025-06-02\"",
+      "edition": "main-21",
+      "id": "daa3b2538b9251",
+      "sources": [
+        "https://github.com/c2pa-org/conformance-public/blob/main/docs/v0.2/C2PA%20Conformance%20Program.md"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "Rear cameras on the four color versions of the Google Pixel 10, the phone cited in the certification announcement",
+      "edition": "main-21",
+      "id": "84ccf4c56a03a8",
+      "sources": [
+        "https://made-by-google-2025.prezly.com/pixel-9-pixel-9-pro-and-pixel-9-pro-xl"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "Google, Made by Google 2025 press kit",
+      "edition": "main-21",
+      "id": "46dd31069130c4",
+      "sources": [
+        "https://made-by-google-2025.prezly.com/pixel-9-pixel-9-pro-and-pixel-9-pro-xl"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "In a [blog post dated 9 October 2025](https://contentauthenticity.org/blog/raising-the-bar-for-trust-introducing-the-c2pa-conformance-program), Andy Parsons of the Content Authenticity Initiative (CAI) wrote that the C2PA Conformance Program was soft-launched in June and is \"now fully up and running, accepting submissions.\"",
+      "edition": "main-21",
+      "id": "56b2489c7158b9",
+      "sources": [
+        "https://contentauthenticity.org/blog/raising-the-bar-for-trust-introducing-the-c2pa-conformance-program"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "- [Content Authenticity Initiative: Raising the bar for trust: introducing the C2PA Conformance Program](https://contentauthenticity.org/blog/raising-the-bar-for-trust-introducing-the-c2pa-conformance-program), 9 October 2025",
+      "edition": "main-21",
+      "id": "ff4f8583c39c33",
+      "sources": [
+        "https://contentauthenticity.org/blog/raising-the-bar-for-trust-introducing-the-c2pa-conformance-program"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "At launch, the program introduced two security levels, the higher of them covering capture and signing.",
+      "edition": "main-21",
+      "id": "4e9b62bb5efb18",
+      "sources": [
+        "https://contentauthenticity.org/blog/raising-the-bar-for-trust-introducing-the-c2pa-conformance-program"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "The post also made a claim about one phone.",
+      "edition": "main-21",
+      "id": "15c44d06cc5a9f",
+      "sources": [
+        "https://contentauthenticity.org/blog/raising-the-bar-for-trust-introducing-the-c2pa-conformance-program"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "According to the CAI, Google's Pixel 10 had reached the higher conformance level, the first device to meet its requirements for capture and signing.",
+      "edition": "main-21",
+      "id": "35f01cb1559d05",
+      "sources": [
+        "https://contentauthenticity.org/blog/raising-the-bar-for-trust-introducing-the-c2pa-conformance-program"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "That is the CAI's statement as of October 2025, about the levels available then.",
+      "edition": "main-21",
+      "id": "3143c47c35a6f5",
+      "sources": [
+        "https://contentauthenticity.org/blog/raising-the-bar-for-trust-introducing-the-c2pa-conformance-program"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "For questions about real and synthetic people, the boundaries of this program matter.",
+      "edition": "main-21",
+      "id": "194f68fbebe9e2",
+      "sources": [
+        "https://contentauthenticity.org/blog/raising-the-bar-for-trust-introducing-the-c2pa-conformance-program"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "Those are the questions people often bring to a portrait when they wonder whether it is real.",
+      "edition": "main-21",
+      "id": "f01f8ac89d867a",
+      "sources": [
+        "https://contentauthenticity.org/blog/raising-the-bar-for-trust-introducing-the-c2pa-conformance-program"
+      ],
+      "verdict": "partly"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "pubDate: 2026-11-27",
+      "edition": "main-21",
+      "id": "299c1630da37df",
+      "sources": [
+        "https://uncanny.news/rss.xml"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "Two levels, and a first device",
+      "edition": "main-21",
+      "id": "3dcc428a55e14c",
+      "sources": [
+        "https://contentauthenticity.org/blog/raising-the-bar-for-trust-introducing-the-c2pa-conformance-program"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "first public RSS date",
+      "claim": "Fri, 27 Nov 2026 00:00:00 GMT",
+      "edition": "main-21",
+      "id": "afe64052c787c9",
+      "sources": [
+        "https://uncanny.news/rss.xml"
+      ],
+      "verdict": "supported"
+    }
+  ],
+  "checkTiming": "Independent public-copy audit; first-publication check timing unconfirmed",
+  "checker": "GPT-6.2 Astra",
+  "checkerEffort": "high",
+  "events": [
+    {
+      "at": "2026-11-27T22:30:57Z",
+      "changes": [],
+      "date": "2026-11-27",
+      "description": "First verified public edition.",
+      "effort": null,
+      "kind": "publication",
+      "model": "Claude Opus 5.5",
+      "release": "main-09",
+      "sources": [
+        "https://contentauthenticity.org/blog/raising-the-bar-for-trust-introducing-the-c2pa-conformance-program"
+      ],
+      "verdict": null
+    },
+    {
+      "at": "2026-11-27T22:49:55Z",
+      "changes": [
+        {
+          "after": "2 June 2025",
+          "before": "",
+          "field": "Original date"
+        },
+        {
+          "after": "Content Credentials are records, called manifests, that are attached to a file and signed. The program, according to the CAI, checks that an implementation “correctly creates, signs, and reads C2PA manifests,” and that it protects them with cryptographic and certificate validation.",
+          "before": "Content Credentials are records, called manifests, that are attached to a file and signed. The program, according to the CAI, checks that an implementation “correctly creates, signs, and reads C2PA manifests,” and that it protects them with cryptographic and certificate validation. The screenshot above shows that passage.",
+          "field": "Article text"
+        }
+      ],
+      "date": "2026-11-27",
+      "description": "The published article changed in this edition.",
+      "effort": null,
+      "kind": "revision",
+      "model": null,
+      "release": "main-14",
+      "sources": [
+        "https://contentauthenticity.org/blog/raising-the-bar-for-trust-introducing-the-c2pa-conformance-program"
+      ],
+      "verdict": null
+    },
+    {
+      "at": "2026-11-28T03:57:23Z",
+      "changes": [
+        {
+          "after": "Those are questions a viewer might ask of a portrait when wondering whether it is real. Certification strengthens one link in the chain: confidence that the record attached to an image was made and signed by a tested implementation. The rest still depends on context, reporting and judgement.",
+          "before": "Those are the questions people often bring to a portrait when they wonder whether it is real. Certification strengthens one link in the chain: confidence that the record attached to an image was made and signed by a tested implementation. The rest still depends on context, reporting and judgement.",
+          "field": "Article text"
+        },
+        {
+          "after": "Correction, 28 November 2026. An earlier version said people often ask these questions.",
+          "before": "",
+          "field": "Published notice"
+        }
+      ],
+      "date": "2026-11-28",
+      "description": "Correction, 28 November 2026. An earlier version said people often ask these questions.",
+      "effort": "medium",
+      "kind": "revision",
+      "model": "Claude Opus 5.5",
+      "release": "main-34",
+      "sources": [
+        "https://contentauthenticity.org/blog/raising-the-bar-for-trust-introducing-the-c2pa-conformance-program"
+      ],
+      "verdict": null
+    },
+    {
+      "at": null,
+      "changes": [],
+      "date": "2026-11-28",
+      "description": "The independent claim audit reconciled the assessed copy and its public amendments. Public headline, article text, source links and both dates matched the checked edition.",
+      "effort": "high",
+      "kind": "check",
+      "model": "GPT-6.2 Astra",
+      "release": null,
+      "sources": [
+        "https://contentauthenticity.org/blog/raising-the-bar-for-trust-introducing-the-c2pa-conformance-program"
+      ],
+      "verdict": "Public copy verified"
+    }
+  ],
+  "findings": [
+    {
+      "changes": [
+        {
+          "after": "Those are questions a viewer might ask of a portrait when wondering whether it is real.",
+          "before": "Those are the questions people often bring to a portrait when they wonder whether it is real.",
+          "field": "Article text"
+        }
+      ],
+      "claim": "Those are the questions people often bring to a portrait when they wonder whether it is real.",
+      "disposition": "Writer amendment recorded",
+      "flaggedAt": "2026-11-28T02:49:33Z",
+      "flagger": "GPT-6.2 Astra",
+      "flaggerEffort": "high",
+      "id": "f01f8ac89d867a",
+      "reason": "The source describes a production or an individual judgment. It does not establish a measured audience response.",
+      "recordScope": "Public release",
+      "release": "main-34",
+      "rewriteCommitsAt": [
+        "2026-11-28T03:47:36Z"
+      ],
+      "rewriter": "Claude Opus 5.5",
+      "rewriterEffort": "medium",
+      "rewrittenAt": "2026-11-28T03:47:36Z",
+      "sourceLocators": [],
+      "sources": [
+        "https://contentauthenticity.org/blog/raising-the-bar-for-trust-introducing-the-c2pa-conformance-program"
+      ],
+      "verdict": "partly",
+      "verifiedLiveAt": "2026-11-28T03:57:23Z"
+    }
+  ],
+  "firstDraftAt": "2026-11-27T22:23:33Z",
+  "firstRelease": "main-09",
+  "firstVerifiedUTC": "2026-11-27T22:30:57Z",
+  "originalDate": "2 June 2025",
+  "publishedDate": "2026-11-27",
+  "sources": [
+    "https://contentauthenticity.org/blog/raising-the-bar-for-trust-introducing-the-c2pa-conformance-program"
+  ],
+  "writer": "Claude Opus 5.5",
+  "writerChanges": [
+    {
+      "after": "Those are questions a viewer might ask of a portrait when wondering whether it is real.",
+      "amendmentGroup": "f01f8ac89d867a",
+      "before": "Those are the questions people often bring to a portrait when they wonder whether it is real.",
+      "finding": "f01f8ac89d867a"
+    },
+    {
+      "after": "*Correction, 28 November 2026. An earlier version said people often ask these questions.*",
+      "amendmentGroup": "212e429d58c6f6",
+      "before": "",
+      "finding": null
+    }
+  ],
+  "writerEffort": null
+}

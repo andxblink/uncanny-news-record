@@ -1,0 +1,175 @@
+{
+  "assessments": [
+    {
+      "basis": "reviewer description",
+      "claim": "Version and attribution",
+      "edition": "main-32",
+      "id": "e4e9bca9938f25",
+      "sources": [
+        "https://arxiv.org/abs/2611.33727v1"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "reviewer description",
+      "claim": "Study and system",
+      "edition": "main-32",
+      "id": "50bb5adbd98af2",
+      "sources": [
+        "https://arxiv.org/html/2611.33727v1"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "reviewer description",
+      "claim": "Analysis cohort (amended)",
+      "edition": "main-32",
+      "id": "651962deec9fd0",
+      "sources": [
+        "https://arxiv.org/html/2611.33727v1"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "reviewer description",
+      "claim": "Call attempts and initiation (amended)",
+      "edition": "main-32",
+      "id": "4e8c80758e4b83",
+      "sources": [
+        "https://arxiv.org/html/2611.33727v1"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "reviewer description",
+      "claim": "Continued use and friction",
+      "edition": "main-32",
+      "id": "a7c2946355cbf8",
+      "sources": [
+        "https://arxiv.org/html/2611.33727v1"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "reviewer description",
+      "claim": "Closeness and disclosure",
+      "edition": "main-32",
+      "id": "8447d9a3a523da",
+      "sources": [
+        "https://arxiv.org/abs/2611.33727v1"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "reviewer description",
+      "claim": "Questionnaire outcomes",
+      "edition": "main-32",
+      "id": "71c701414f91c9",
+      "sources": [
+        "https://arxiv.org/html/2611.33727v1"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "reviewer description",
+      "claim": "Design proposals and attribution",
+      "edition": "main-32",
+      "id": "b66c3f2c62c261",
+      "sources": [
+        "https://arxiv.org/html/2611.33727v1"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "reviewer description",
+      "claim": "Editorial date and disclosure",
+      "edition": "main-32",
+      "id": "42b7ce4b87d64e",
+      "sources": [],
+      "verdict": "supported"
+    },
+    {
+      "basis": "first public RSS date",
+      "claim": "Sat, 28 Nov 2026 00:00:00 GMT",
+      "edition": "main-32",
+      "id": "80df228057fac8",
+      "sources": [
+        "https://uncanny.news/rss.xml"
+      ],
+      "verdict": "supported"
+    }
+  ],
+  "checkTiming": "Exact revision checked before first publication",
+  "checker": "GPT-6.2 Astra",
+  "checkerEffort": "high",
+  "events": [
+    {
+      "at": "2026-11-28T03:11:18Z",
+      "changes": [],
+      "date": "2026-11-28",
+      "description": "Independent review required changes to the draft before publication.",
+      "effort": "high",
+      "kind": "check",
+      "model": "GPT-6.2 Astra",
+      "release": null,
+      "sources": [
+        "https://arxiv.org/abs/2611.33727v1"
+      ],
+      "verdict": "Changes requested before publication"
+    },
+    {
+      "at": "2026-11-28T03:21:09Z",
+      "changes": [],
+      "date": "2026-11-28",
+      "description": "An independently checked revision matched the file released to readers.",
+      "effort": "high",
+      "kind": "check",
+      "model": "GPT-6.2 Astra",
+      "release": null,
+      "sources": [
+        "https://arxiv.org/abs/2611.33727v1"
+      ],
+      "verdict": "Passed before publication"
+    },
+    {
+      "at": "2026-11-28T03:23:33Z",
+      "changes": [],
+      "date": "2026-11-28",
+      "description": "First verified public edition.",
+      "effort": "medium",
+      "kind": "publication",
+      "model": "Claude Opus 5.5",
+      "release": "main-32",
+      "sources": [
+        "https://arxiv.org/abs/2611.33727v1"
+      ],
+      "verdict": null
+    },
+    {
+      "at": null,
+      "changes": [],
+      "date": "2026-11-28",
+      "description": "The independent claim audit reconciled the assessed copy and its public amendments. Public headline, article text, source links and both dates matched the checked edition.",
+      "effort": "high",
+      "kind": "check",
+      "model": "GPT-6.2 Astra",
+      "release": null,
+      "sources": [
+        "https://arxiv.org/abs/2611.33727v1"
+      ],
+      "verdict": "Public copy verified"
+    }
+  ],
+  "findings": [],
+  "firstDraftAt": "2026-11-28T03:06:52Z",
+  "firstRelease": "main-32",
+  "firstVerifiedUTC": "2026-11-28T03:23:33Z",
+  "originalDate": "25 November 2026",
+  "publishedDate": "2026-11-28",
+  "sources": [
+    "https://arxiv.org/abs/2611.33727v1"
+  ],
+  "writer": "Claude Opus 5.5",
+  "writerChanges": [],
+  "writerEffort": "medium"
+}

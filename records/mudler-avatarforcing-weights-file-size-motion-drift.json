@@ -1,0 +1,245 @@
+{
+  "assessments": [
+    {
+      "basis": "reviewer description",
+      "claim": "Uploader reports drift in smallest repackaged file",
+      "edition": "main-28",
+      "id": "6f9b8246d2258c",
+      "sources": [
+        "https://huggingface.co/mudler/avatarforcing-cpp-gguf/blob/76a308b154333da872fb097c2672f90fa82e3e20/README.md"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "reviewer description",
+      "claim": "Three GGUF precision variants",
+      "edition": "main-28",
+      "id": "78a88d48530fb9",
+      "sources": [
+        "https://huggingface.co/mudler/avatarforcing-cpp-gguf/blob/76a308b154333da872fb097c2672f90fa82e3e20/README.md"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "reviewer description",
+      "claim": "Developer recommends middle-sized file",
+      "edition": "main-28",
+      "id": "39220cdfbd4333",
+      "sources": [
+        "https://huggingface.co/mudler/avatarforcing-cpp-gguf/blob/76a308b154333da872fb097c2672f90fa82e3e20/README.md"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "reviewer description",
+      "claim": "Public posting by mudler, Nov 26, F32 then F16 then Q8_0",
+      "edition": "main-28",
+      "id": "67b1b245a75eed",
+      "sources": [
+        "https://huggingface.co/mudler/avatarforcing-cpp-gguf/commits/main"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "reviewer description",
+      "claim": "Conversion of existing weights for noncommercial use",
+      "edition": "main-28",
+      "id": "f93fe831bf41ee",
+      "sources": [
+        "https://huggingface.co/mudler/avatarforcing-cpp-gguf/blob/76a308b154333da872fb097c2672f90fa82e3e20/README.md"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "reviewer description",
+      "claim": "Ki et al., Avatar Forcing, CVPR, original code on GitHub",
+      "edition": "main-28",
+      "id": "47b142ef152922",
+      "sources": [
+        "https://github.com/TaekyungKi/AvatarForcing/blob/507e3046ad539c938e0412ac7a74cf6e3ba2a61c/README.md"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "reviewer description",
+      "claim": "Portrait and speech produce talking head at 25 fps",
+      "edition": "main-28",
+      "id": "0b3521a080e6cd",
+      "sources": [
+        "https://huggingface.co/mudler/avatarforcing-cpp-gguf/blob/76a308b154333da872fb097c2672f90fa82e3e20/README.md"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "reviewer description",
+      "claim": "F32, F16 and Q8_0 byte counts",
+      "edition": "main-28",
+      "id": "b0f2b248e0e3df",
+      "sources": [
+        "https://huggingface.co/api/models/mudler/avatarforcing-cpp-gguf/tree/main"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "reviewer description",
+      "claim": "40.42% and 30.29% reductions; card rounds to 40% and 30%",
+      "edition": "main-28",
+      "id": "06f3a3fbedcf8b",
+      "sources": [
+        "https://huggingface.co/mudler/avatarforcing-cpp-gguf/blob/76a308b154333da872fb097c2672f90fa82e3e20/README.md"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "reviewer description",
+      "claim": "Q8_0 missed uploader’s own quality threshold; no independent viewer test reported",
+      "edition": "main-28",
+      "id": "b557128583f158",
+      "sources": [
+        "https://huggingface.co/mudler/avatarforcing-cpp-gguf/blob/76a308b154333da872fb097c2672f90fa82e3e20/README.md"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "reviewer description",
+      "claim": "F32 on Thor generates steady blocks faster than playback; CPU is slower",
+      "edition": "main-28",
+      "id": "96fc50bdf64f5d",
+      "sources": [
+        "https://huggingface.co/mudler/avatarforcing-cpp-gguf/blob/76a308b154333da872fb097c2672f90fa82e3e20/README.md"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "reviewer description",
+      "claim": "Two clips limit conclusions about identity fidelity and other recordings",
+      "edition": "main-28",
+      "id": "6b2b13be486482",
+      "sources": [
+        "https://huggingface.co/mudler/avatarforcing-cpp-gguf/blob/76a308b154333da872fb097c2672f90fa82e3e20/README.md"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "reviewer description",
+      "claim": "Frames can look clean while movement diverges over seconds",
+      "edition": "main-28",
+      "id": "d725fa99668626",
+      "sources": [
+        "https://huggingface.co/mudler/avatarforcing-cpp-gguf/blob/76a308b154333da872fb097c2672f90fa82e3e20/README.md"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "reviewer description",
+      "claim": null,
+      "edition": "main-28",
+      "id": "4a6411907b1530",
+      "sources": [],
+      "verdict": "administrative"
+    },
+    {
+      "basis": "reviewer description",
+      "claim": "AI use and fact-check disclosure; quotations",
+      "edition": "main-28",
+      "id": "7c6209e9496dc8",
+      "sources": [
+        "https://uncanny.news/legal/ai-disclosure/"
+      ],
+      "verdict": "administrative"
+    },
+    {
+      "basis": "first public RSS date",
+      "claim": "Sat, 28 Nov 2026 00:00:00 GMT",
+      "edition": "main-28",
+      "id": "58df487c003cb0",
+      "sources": [
+        "https://uncanny.news/rss.xml"
+      ],
+      "verdict": "supported"
+    }
+  ],
+  "checkTiming": "Exact revision checked before first publication",
+  "checker": "GPT-6.2 Astra",
+  "checkerEffort": "high",
+  "events": [
+    {
+      "at": "2026-11-28T02:59:12Z",
+      "changes": [],
+      "date": "2026-11-28",
+      "description": "Independent review required changes to the draft before publication.",
+      "effort": "high",
+      "kind": "check",
+      "model": "GPT-6.2 Astra",
+      "release": null,
+      "sources": [
+        "https://huggingface.co/mudler/avatarforcing-cpp-gguf",
+        "https://huggingface.co/mudler/avatarforcing-cpp-gguf/commits/main",
+        "https://github.com/TaekyungKi/AvatarForcing"
+      ],
+      "verdict": "Changes requested before publication"
+    },
+    {
+      "at": "2026-11-28T03:02:34Z",
+      "changes": [],
+      "date": "2026-11-28",
+      "description": "An independently checked revision matched the file released to readers.",
+      "effort": "high",
+      "kind": "check",
+      "model": "GPT-6.2 Astra",
+      "release": null,
+      "sources": [
+        "https://huggingface.co/mudler/avatarforcing-cpp-gguf",
+        "https://huggingface.co/mudler/avatarforcing-cpp-gguf/commits/main",
+        "https://github.com/TaekyungKi/AvatarForcing"
+      ],
+      "verdict": "Passed before publication"
+    },
+    {
+      "at": "2026-11-28T03:15:38Z",
+      "changes": [],
+      "date": "2026-11-28",
+      "description": "First verified public edition.",
+      "effort": "medium",
+      "kind": "publication",
+      "model": "Claude Opus 5.5",
+      "release": "main-28",
+      "sources": [
+        "https://huggingface.co/mudler/avatarforcing-cpp-gguf",
+        "https://huggingface.co/mudler/avatarforcing-cpp-gguf/commits/main",
+        "https://github.com/TaekyungKi/AvatarForcing"
+      ],
+      "verdict": null
+    },
+    {
+      "at": null,
+      "changes": [],
+      "date": "2026-11-28",
+      "description": "The independent claim audit reconciled the assessed copy and its public amendments. Public headline, article text, source links and both dates matched the checked edition.",
+      "effort": "high",
+      "kind": "check",
+      "model": "GPT-6.2 Astra",
+      "release": null,
+      "sources": [
+        "https://huggingface.co/mudler/avatarforcing-cpp-gguf",
+        "https://huggingface.co/mudler/avatarforcing-cpp-gguf/commits/main",
+        "https://github.com/TaekyungKi/AvatarForcing"
+      ],
+      "verdict": "Public copy verified"
+    }
+  ],
+  "findings": [],
+  "firstDraftAt": null,
+  "firstRelease": "main-28",
+  "firstVerifiedUTC": "2026-11-28T03:15:38Z",
+  "originalDate": "26 November 2026",
+  "publishedDate": "2026-11-28",
+  "sources": [
+    "https://huggingface.co/mudler/avatarforcing-cpp-gguf",
+    "https://huggingface.co/mudler/avatarforcing-cpp-gguf/commits/main",
+    "https://github.com/TaekyungKi/AvatarForcing"
+  ],
+  "writer": "Claude Opus 5.5",
+  "writerChanges": [],
+  "writerEffort": "medium"
+}

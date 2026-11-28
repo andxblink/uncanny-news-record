@@ -1,0 +1,908 @@
+{
+  "activatedAt": null,
+  "release": "main-29",
+  "siteManifestSHA256": "39bb0dae602cf59b5ccdc2e183406f1453834c96ddde8ddf7aec9f313acb6b5f",
+  "verifiedAt": "2026-11-28T03:18:36+00:00",
+  "verifiedStoryHTML": [
+    {
+      "sha256": "4cf536285a5c7be84da6e28458fc212d4598b9c0d2d6df24e10fb225dcf60850",
+      "slug": "abba-voyage-ilm-lasers-reflect-digital-costumes"
+    },
+    {
+      "sha256": "79319571d1d3822ad6ca9ca10556d778f915aa2f5c571568ec48d2434a7980f2",
+      "slug": "aerie-real-no-ai-pledge-pamela-anderson"
+    },
+    {
+      "sha256": "00cfecb903bfcb49fe4aabbae0b0875be18d712f699463664f65ae7829d770ff",
+      "slug": "agatha-christie-bbc-maestro-actor-speech-conversion"
+    },
+    {
+      "sha256": "e33464f500dfa90bd2f63ff2415843861fbe6e458f63e4192fa84501979e5e0d",
+      "slug": "age-gaze-embodied-conversational-agent-eye-tracking"
+    },
+    {
+      "sha256": "99aada56caf9c1913aa5ba4578272bb86235fcaf0e0b18bc1416fa025897e1aa",
+      "slug": "ai-avatar-vs-human-explainer-video-pilot"
+    },
+    {
+      "sha256": "7109b8bd86386dae7599943a8257bd26bf7a1a62ac7eb8bb5334001e72656cc1",
+      "slug": "ai-faces-indistinguishable-from-real-pnas"
+    },
+    {
+      "sha256": "bfe63ec9ee94c1675e3f06f642c4c5d0bf50f1e3bec0a79f80e36f00759a6c8f",
+      "slug": "ai-hyperrealism-white-faces-judged-human"
+    },
+    {
+      "sha256": "0aecda722da4ea30c3ef0179fb76eff82f66bb7bb668b8b9f33066b1f213d91c",
+      "slug": "alita-battle-angel-performance-capture-weta"
+    },
+    {
+      "sha256": "d65d8c4be31c139a906599ac6fdf45cc4351bebfa9f5ab58aff2f3f8d1c2d82c",
+      "slug": "ameca-gen-2-robotic-face-expressions"
+    },
+    {
+      "sha256": "6b7d11717704935e2dc279a4d5c3fd225ce4c3ad8871a2e1e76537b27f61cd9d",
+      "slug": "ampixa-talkinghead-lip-sync-benchmark-clarification"
+    },
+    {
+      "sha256": "54bcb78436c6f46cd1ac008f1a3299674d94aceac19e85b5ff0c1e26d1e61b11",
+      "slug": "anam-avatar-study-conversation-ratings-full-pipelines"
+    },
+    {
+      "sha256": "a09787e3863af44e853332bafa5783a2bf85d4e0c41bdd53cf8b3a2f3583f022",
+      "slug": "android-faces-exposure-time-animacy"
+    },
+    {
+      "sha256": "dfc3690cbea03401c974daaecb8239d48ba6e25a43dc49b0f2dc72adb74ab051",
+      "slug": "android-motion-mismatch-fmri-prediction"
+    },
+    {
+      "sha256": "c0894a741ccbca6baf3512bb157aa59a8e5bd6cf792b0958a947b78f0f91dd3a",
+      "slug": "apple-vision-pro-persona-on-device-privacy-2024"
+    },
+    {
+      "sha256": "89bb63ecbc526b3bc9c7f5c93748e4bec337fcb602ce974d9dbd9f42c36da1cd",
+      "slug": "autism-children-uncanny-valley-face-preference"
+    },
+    {
+      "sha256": "55835ff1da84bab9a6d3abc6812589ae1ec27c16cde326f1b242cd4dcce485ee",
+      "slug": "avatar-appearance-difference-insight-problem-solving"
+    },
+    {
+      "sha256": "2721eb1a1ce1d77241856070969149b5f4547038a19d0449e3c06206822fb09c",
+      "slug": "avatar-diversity-perception-scale"
+    },
+    {
+      "sha256": "7546ec0393e4d6a2a3f169fcf18fde0b59ca85ee168f48ad67ba1b062034d6c1",
+      "slug": "avatar-embodiment-preference-control-viewpoint-appearance"
+    },
+    {
+      "sha256": "b63d58d8aa460f7b8f52a671b8cb7125069aeb19607204dc87be8826ea909357",
+      "slug": "avatar-habitual-facial-expression-perceived-identity"
+    },
+    {
+      "sha256": "2e36140932420073f2e54a12bb741dee00f7fe1503609ed5943b0355dccb557c",
+      "slug": "avatar-hands-geometry-internal-representation"
+    },
+    {
+      "sha256": "b637c786b649479ea55e9533454c31c58c29798095336404ef307894dd3f3519",
+      "slug": "avatar-head-movement-triadic-telepresence-study"
+    },
+    {
+      "sha256": "000b9a783c9070b06dfece2501ce044cdd53ccbc9ae328e9759b369df91a4ef4",
+      "slug": "avatar-human-face-morphs-category-boundary"
+    },
+    {
+      "sha256": "d07d66857817eb27406a7002d6b39e3803131b9a82bff6b7169d7d0a60008b35",
+      "slug": "avengers-hulk-ruffalo-capture-skin-shaders-ilm"
+    },
+    {
+      "sha256": "cc46bf772db83a95ec71c3fb7118397c8240103417fcfdddc0abcea119ae3b13",
+      "slug": "benjamin-button-digital-domain-cg-head"
+    },
+    {
+      "sha256": "61ea9d048362fbe84add17165fd81dbc74a53a0f49ed219584409989152bc0d9",
+      "slug": "beowulf-2007-salon-review-digital-humans-grendel"
+    },
+    {
+      "sha256": "f9e2440c0657b8c9f5ad7ead024e3ba25d9dbe8f5d067785571f3e1515f7bfd1",
+      "slug": "billion-dollar-boy-creator-digital-twins-trust"
+    },
+    {
+      "sha256": "57e4a4fd2911551f9c10d37123b7a79cf0adbce41afe2d9ded3807a77c510e5c",
+      "slug": "blade-runner-2049-joi-hologram-shell-voxel-framestore"
+    },
+    {
+      "sha256": "8c69d59c54db6f8c2106b67a9b26d79a30f3642464856ef02856c0ab0ff5e8a5",
+      "slug": "blue-beetle-ml-cloth-suit-deformation"
+    },
+    {
+      "sha256": "44ef7865f71fd769dc2d9db38010e674046ef73491c506a7ef41ff6ac9726112",
+      "slug": "burleigh-2013-uncanny-valley-category-conflict"
+    },
+    {
+      "sha256": "6de07d3b8fd8887e2614ce50b53a2f682e4dd01400fab2c66517a72a215bb650",
+      "slug": "c2pa-conformance-program-camera-signing"
+    },
+    {
+      "sha256": "2dff6e49ed31594356977a470b52d1db020b0e30b8150e8ccf6a76b578e61c19",
+      "slug": "cadbury-shah-rukh-khan-shop-name-ads"
+    },
+    {
+      "sha256": "85d3ddc035f05b96032102e69178646fdde406ee82c10c995f3ea874a631613f",
+      "slug": "cg-face-proportions-texture-eeriness"
+    },
+    {
+      "sha256": "a980491dc7a0ff44c5416f9ae28f9323e24f0a0c691c2e40e5415291c4f51664",
+      "slug": "children-uncanny-valley-robot-creepiness-age"
+    },
+    {
+      "sha256": "2c881b97f8bd8d9e566ed6ec77013c0b6b56e38f90958783e27b61acbf30a806",
+      "slug": "china-ai-label-rules-declared-marked-suspected"
+    },
+    {
+      "sha256": "0d341f8ed765bf6847a1c9271246b004964ec8da3ccb4b1787d50e7f6d9fb281",
+      "slug": "clutch-survey-ai-influencers-trust"
+    },
+    {
+      "sha256": "ee204121e28e8e464772b60ae0626255b39ea7e564c52fc20b9b50f3a3e34e94",
+      "slug": "damped-avatar-head-motion-facial-expression-conversation"
+    },
+    {
+      "sha256": "086fa751f94dbd553b027072a5e450d2ea652a7b00e60f31035e9d01e1881403",
+      "slug": "david-fincher-cliff-booth-interview-facial-aging-performance"
+    },
+    {
+      "sha256": "06ab9c7b600771ccbb954a88969b8ffd2d06face682d1612fa2b61c9bf66d06f",
+      "slug": "dead-mans-chest-imocap-davy-jones-on-set"
+    },
+    {
+      "sha256": "9ff9c50a31346fd08115f46d9f9218d1c6a6066505c4750ae4f034e241c56c9b",
+      "slug": "deepfake-hyperrealism-fmri-younger-older-adults"
+    },
+    {
+      "sha256": "6a922b1c57881656ead5cbd67ceab65cc5a8ebe7449bdb55a87a81181416376c",
+      "slug": "denmark-l49-digital-imitation-bill"
+    },
+    {
+      "sha256": "8059869b9cd8e8f330ef2e12a8f0320f43400e53106de06cec86bb13e8fa7cb7",
+      "slug": "detroit-become-human-real-actors-crowds"
+    },
+    {
+      "sha256": "b8862ee59aaeb7d8a8aafea9b9036f5b382769cff33fae53437b4145c93fc77c",
+      "slug": "deutsche-bahn-semmi-robot-to-station-avatar"
+    },
+    {
+      "sha256": "75cc6e9efbbb2138a43e4176164b64a469be8b0668464941f80f80e3f44c8e7d",
+      "slug": "digital-domain-masquerade-thanos-facial-capture"
+    },
+    {
+      "sha256": "205ae9fea76debbe1ba962e702dc3ed84bf5acf4b80fb178ba8cc46caee80b37",
+      "slug": "digital-emily-light-stage-scan-2008"
+    },
+    {
+      "sha256": "aa244ca650cbffd899738f1f8d07725a0ea44443e6cbfed03bc678346a5b24f5",
+      "slug": "digital-human-gaze-engagement-induction"
+    },
+    {
+      "sha256": "dd175ecfb0127e1261b03af65a8ee7bc85a3ad5b9afc9dfd38412e7952868743",
+      "slug": "digital-human-medication-information-patient-interviews"
+    },
+    {
+      "sha256": "2d158ff77999aca7a8289f967d9411ce25a2c81de8ed19d02ed32c9fd565e1da",
+      "slug": "digital-human-narrators-cultural-heritage-short-videos"
+    },
+    {
+      "sha256": "842f563678621a7eb482eb02ac212bb6b358dd4f35abeb822cb1af082dddc1f2",
+      "slug": "digital-human-text-chatbot-usability-mental-health"
+    },
+    {
+      "sha256": "3632d8a334ac36693b0073da2fdd9bd5d54389cc66299d79b2e536e87c6f64de",
+      "slug": "digital-ira-real-time-digital-actor-2013"
+    },
+    {
+      "sha256": "78328688527a6aa7ca2a22469dcd0da3ba6787e8ea3e1ce9aef7959db8feb8b5",
+      "slug": "disney-eth-eye-capture-sclera-cornea-iris"
+    },
+    {
+      "sha256": "7ebe6d69352ece15e56968f15d309f34fb24b242c7a3877cf0b6e9b0ffdda0fd",
+      "slug": "disney-eth-teeth-reconstruction-from-photos"
+    },
+    {
+      "sha256": "20790ac028c9ba865151da8e4267dcdd5ed36fddfa304c742729f0907824f98a",
+      "slug": "disney-research-animatronic-robot-gaze"
+    },
+    {
+      "sha256": "89cc1905ea92012d762d4164715a4e66d5abdc0d7f3295ecc167a1fef25e47f4",
+      "slug": "dove-real-beauty-pledge-ai-ads-2024"
+    },
+    {
+      "sha256": "e53792c9b870b906c16008c9216d11ccd127a1b59a7b2c8ea0cc28993376554c",
+      "slug": "dusseldorf-airport-sam-avatar-information-pilot"
+    },
+    {
+      "sha256": "a58872628e784de3e9c7fe208d822a1c6408af0e30bbb3a88da27084a5c1b1ac",
+      "slug": "ea-fc-27-john-motson-archive-synthetic-commentary"
+    },
+    {
+      "sha256": "d8ded485f85354cafbe5a0a03906fbaa19b30848e9ed1092b32b3a816e7da325",
+      "slug": "elevenreader-estates-iconic-voices-individual-streaming"
+    },
+    {
+      "sha256": "a0270c58ec0c37d7cdbe709f09349235fd3e900c6b31958b02f19935fc0c2dc5",
+      "slug": "emotional-attachment-to-virtual-influencers-study"
+    },
+    {
+      "sha256": "bcddc5abeab2ccbd9f6bcb29e315daead36da8bae5182dbfaaf529df6cba5e46",
+      "slug": "equity-pact-deal-digital-replica-consent"
+    },
+    {
+      "sha256": "4d3f00633a79a8f80ec15363538f9670da1a146daad19335a652eaccd6d9a513",
+      "slug": "eu-ai-act-article-50-deepfake-disclosure"
+    },
+    {
+      "sha256": "3a060211baacd9b3adc6050f5cba5f65f74f6d2934a5ec4a88e82fb02a285891",
+      "slug": "eu-ai-label-icons-three-designs"
+    },
+    {
+      "sha256": "6c26d886d4865b67893b343b91ce1453b3a353976f3fa8c7c666aa241f574aa6",
+      "slug": "eu-code-first-signatories-july-2026"
+    },
+    {
+      "sha256": "e8626b5d2a31b0bc633b81b6e1cd43c22a67c621b25a78b91aa4b26518fece9d",
+      "slug": "eu-code-of-practice-ai-content-labelling"
+    },
+    {
+      "sha256": "0bee23b90b7f12711b17788ccf717a6629e7789b9d2d5c673447be746e461b1a",
+      "slug": "eye-reflections-skin-texture-face-memory"
+    },
+    {
+      "sha256": "872642be4c6e273b36c19524c5a2df8758fdb5bacaf8d4df551e119e6707d9b7",
+      "slug": "face-voice-realism-mismatch-eeriness"
+    },
+    {
+      "sha256": "c7df4bb1b3832995ceb496dfdfcba7dfcc64863cc489f1a94697e279cd69cd45",
+      "slug": "fashion-contracts-ai-face-swaps-models"
+    },
+    {
+      "sha256": "f9a63a3eb7832edcc7651d69d051ce6cdec63e8ca39d468f72717a6ca2a8d5e9",
+      "slug": "free-guy-charlatan-channing-tatum-speech-swap"
+    },
+    {
+      "sha256": "44b8d60b1cf301938a50e5af3abef15af8c6457c50a4c826ec9eae26491b4621",
+      "slug": "ftc-ai-stock-avatars-testimonial-rule"
+    },
+    {
+      "sha256": "6e9c1a8fb68c933d3fcf5f293d833804888cf9ba5fd9c895188db69aa764c401",
+      "slug": "gallaudet-sail-signing-avatars-vr-asl"
+    },
+    {
+      "sha256": "afbf0ff0821056218cca9c733ddd0661eb7bfdd2265407fc3e3647361f2247ce",
+      "slug": "gary-vaynerchuk-heygen-avatar-business-questions"
+    },
+    {
+      "sha256": "e1c021f50a26c4e7c6a4513036226aa9e524559e9a0d187bbfe6aff2d40da4c0",
+      "slug": "gemini-man-digital-junior-weta"
+    },
+    {
+      "sha256": "d00dfbe619ca028bafef0805f466b476bedb98f1a1d34a4ea61bcf62f62e453a",
+      "slug": "gemini-synthid-image-verification-2025"
+    },
+    {
+      "sha256": "17d553fb83860e3d2e610bfca5b17cd8940ec798e10ed8630e7aa2f0fb1832ad",
+      "slug": "geminoid-hi1-ishiguro-remote-presence-android"
+    },
+    {
+      "sha256": "76fe3b0f647397e3ebb37479f5ae1fa950f72f081ca0d7ec20ea32591355571e",
+      "slug": "gen-z-companion-virtual-humans-warmth-competence"
+    },
+    {
+      "sha256": "b91b3c3562bd5c794f09939ee25a6225a80ef0e113822af819f60ae1c0fe58c6",
+      "slug": "genie-4-world-model-interactive-dialogue"
+    },
+    {
+      "sha256": "892f7899400673d02ae192fe40535b76201625c6ada826e8487759d43ad4adcd",
+      "slug": "getty-visualgps-ai-images-transparency-people"
+    },
+    {
+      "sha256": "2504480e1bc1d690ec1a26d27638cea6394dd459ab1f0d51688c554c3282a7a4",
+      "slug": "ghost-of-tsushima-ps5-japanese-lip-sync"
+    },
+    {
+      "sha256": "142440ad94cad30693997972887c06ccb68859a32ad1f9a79132cd0a3d761ef7",
+      "slug": "giantstep-project-vincent-real-time-face"
+    },
+    {
+      "sha256": "7c91b705cec1346345fd5923ed630ea8b52ad5b0f46af1f53eb812bad11fac89",
+      "slug": "gravity-only-faces-filmed-framestore-lightbox"
+    },
+    {
+      "sha256": "b31afd307721f7d1fa575945e422f01074162ee946a00a70d4e392b429c4c2bd",
+      "slug": "guess-ai-models-vogue-ad-backlash"
+    },
+    {
+      "sha256": "5cc9d76f56a54f2cbef9c5e6b04cd1e9031250ca6ece7bc3f5d502d89f3a0780",
+      "slug": "hand-talk-hugo-maya-website-sign-translator"
+    },
+    {
+      "sha256": "d39678fae53c1b60102ba6cc4742de9333b3a8b3c24a2afac5421b1321db76d6",
+      "slug": "hellblade-senua-real-time-cinematography-siggraph-2016"
+    },
+    {
+      "sha256": "6efbd5ab89c7788b785e5b1a1a98f68aaeb815213db319c19535aadfa5316d38",
+      "slug": "here-hanks-wright-live-de-ageing-monitors"
+    },
+    {
+      "sha256": "1d9c5d104c9b3d9d23830d18506c1c384462a0ba623164c62067bf9e844ef2a2",
+      "slug": "heygen-avatar-6-turing-test-real-footage"
+    },
+    {
+      "sha256": "0f9bc5916071c7c0dadf07fad6b9188b9a03b5a41b90df7c51c8fb14919a9f3b",
+      "slug": "hm-ai-digital-twins-30-models"
+    },
+    {
+      "sha256": "b15a1df71d7355813984c8c7378e5d3f28a56b0b9ec0cfb42f7b2033434e1946",
+      "slug": "horizon-forbidden-west-aloy-skeletal-joints"
+    },
+    {
+      "sha256": "1838ffba4d3eeb653ca424a02950ccbde765fe46e4634b480b72a53a75976b68",
+      "slug": "human-virtual-influencer-health-supplement-eye-tracking"
+    },
+    {
+      "sha256": "0f06377e7d3901ae212f9a1b2f982d04e19b10346c8f431b5832ba1e67a0be8f",
+      "slug": "human-virtual-influencer-images-appearance-dissatisfaction"
+    },
+    {
+      "sha256": "fa3026dc1abec690bd67723737c36d6fc47f64dd4759b03ce5f4b591917a1c4a",
+      "slug": "iab-ai-ad-gap-avatar-voice-disclosure"
+    },
+    {
+      "sha256": "e3859d5bd5da348aff7da2acaeefa17f5b88496bbc60cd270d737a517cd73bcc",
+      "slug": "ikea-harajuku-imma-shop-window-home"
+    },
+    {
+      "sha256": "89421a1f999d130364f5d86b0c59ef8f4dabcfc6546d287a8f2a1fb376eb2f9d",
+      "slug": "indiana-jones-dial-of-destiny-ilm-faceswap-de-aging"
+    },
+    {
+      "sha256": "6d81a1371e6424ae3de3aa2583bbada7a6eed3bd4d8792b74b2d4cbfb3b31334",
+      "slug": "infants-uncanny-valley-twelve-months"
+    },
+    {
+      "sha256": "c067eaf30b49a4fb99de34a35b460d73a86293256a1e97dcf3bf4f7048ae1554",
+      "slug": "influencer-marketing-factory-virtual-influencer-purchases"
+    },
+    {
+      "sha256": "80e41bc2fac2718318afc16a77661b2529824d07c5c285f1cc329f86e407cbdb",
+      "slug": "insomniac-spider-man-ps4-facial-vertices"
+    },
+    {
+      "sha256": "2eeca019f22574b4a5cc1ecc5b2f5fd76e36112d9c9039d988ae6e2973718848",
+      "slug": "iproov-deepfake-test-0-1-percent-all-correct"
+    },
+    {
+      "sha256": "1877910411ac31da09bcd6f2990eb9aff340ca667fd12b72beba44712fb66875",
+      "slug": "irishman-ilm-flux-facial-capture"
+    },
+    {
+      "sha256": "a1e8079adb67938cc5f38de4da1f5478f487bd42344bb88c883c46d99fc99f9a",
+      "slug": "kfc-virtual-colonel-instagram-takeover"
+    },
+    {
+      "sha256": "5e9c47970326d9e1e6c7d9904a91fb6c01ab901d0b60cb6e65ff9634005202f0",
+      "slug": "la-noire-motionscan-faces-as-evidence"
+    },
+    {
+      "sha256": "315557223e1da3f5593aba76bf4e2683bc81740b1126196244a4694a6e4acf56",
+      "slug": "last-of-us-part-ii-emotional-facial-system"
+    },
+    {
+      "sha256": "bb72b48c6c9509f95c626ca34d8f13d0032164f62b1687a0d09e7060c72b972b",
+      "slug": "levis-lalaland-ai-models-pilot-editors-note"
+    },
+    {
+      "sha256": "616331d212f5a8c6a5ef4d64a1a742f8e296add4b42fb7dfe1f558800da45b00",
+      "slug": "lil-miquela-time-most-influential-internet-2018"
+    },
+    {
+      "sha256": "0dca895b2e4febdc88185a4a6790ce964d19fd03d2e5707cae403875b2c1522d",
+      "slug": "lionsgate-play-eklavya-ai-actor-yug-rai"
+    },
+    {
+      "sha256": "4a8b775364dda7537a3a83bab3a3ab5d6e5c7bad29a169294e5294853ccb441b",
+      "slug": "lip-sync-offset-uncanny-virtual-characters"
+    },
+    {
+      "sha256": "afb08b0e3140a3625dd4e0d67ce104bf612a68702cd26b8fc30a5a4a5f430605",
+      "slug": "little-mermaid-ariel-digital-double-framestore"
+    },
+    {
+      "sha256": "8d801c0c84c46adfd8bef0514c960dd8404226c1deac350dd2cf4dec56c45db7",
+      "slug": "lvmh-livi-virtual-ambassador-operated"
+    },
+    {
+      "sha256": "e3d71e8e86e56d6ad443249008cd08725726c329edc487c02765477e9ea8e6b6",
+      "slug": "macaction-monkey-body-avatar-uncanny-valley"
+    },
+    {
+      "sha256": "9f9caa63746965c21b2124ae443f5ebbac2133bbe7c9789e1885ba09329e971e",
+      "slug": "magalu-lu-virtual-influencer-2024-annual-report"
+    },
+    {
+      "sha256": "b908160c380fe2baa09812c3d1a2be577253243c92fa7cdb3a87171944b354a1",
+      "slug": "malaria-must-die-beckham-nine-languages"
+    },
+    {
+      "sha256": "e1003703318814e10ae62cdf60d0a26c8d915014cc6a4d89bbb73642f1f03bc2",
+      "slug": "mango-teen-ai-campaign-real-garment-photos"
+    },
+    {
+      "sha256": "e3f312cdfe814763f596454800ed1650ebc82528341ba1cfd299d20748181462",
+      "slug": "meetmike-siggraph-live-interview-scanned-host-photo-guests"
+    },
+    {
+      "sha256": "bfa6030435c1dc141232dc78abb06034ec928c5943ec1409623692ab9474c5b8",
+      "slug": "meituan-longcat-video-avatar-1-6-open-source"
+    },
+    {
+      "sha256": "de793066c67c63fb9c7ef135f15cbc6973d7e2db50aa119adb58e9199849e517",
+      "slug": "meltwater-yougov-ai-content-acceptance-by-context"
+    },
+    {
+      "sha256": "43774b72f8d3a602b0da30d8e3cd25a8daac5f6c3830beb1cb60ccf0a548dfe5",
+      "slug": "meta-2023-ai-characters-played-by-celebrities"
+    },
+    {
+      "sha256": "6664ab0b20c78699aed3d12d2c61e9d9efbcae324c159e5ab6f00add6543fc30",
+      "slug": "meta-ai-info-label-moved-to-menu"
+    },
+    {
+      "sha256": "deddcfa908c68642269d5eaae4372cd4cfc2d3569e2f3e7ff813fc8f2044099c",
+      "slug": "meta-ai-studio-stops-new-characters"
+    },
+    {
+      "sha256": "c2c4bc22b27a868c020769571b95b79bf1868871066ce59ae693e15aa0f7f694",
+      "slug": "meta-ava-256-dome-and-headset-capture"
+    },
+    {
+      "sha256": "aa2a7e882716c1249cca2819d2d45d845f2db0029222ab05d20ee8057a5dfab3",
+      "slug": "meta-muse-voice-expressive-avatars"
+    },
+    {
+      "sha256": "1b1977cdfa6e125a9b2854d10eef7192af31f966d8047b4e1f89f276ae081747",
+      "slug": "metahuman-creator-web-app-retired"
+    },
+    {
+      "sha256": "0a47f2becb787cd53c09c5c02f3f4fff38c44d5bd7b1ea65f520a63f768b4a3b",
+      "slug": "mixed-reality-tabletop-virtual-human-physical-influence"
+    },
+    {
+      "sha256": "6bcfafa474c6e80fa445854b0553a2800658ecf91a6c64c3b4e3352d358dc26a",
+      "slug": "mixed-reality-virtual-human-copresence-responsiveness"
+    },
+    {
+      "sha256": "640806e28492dfc92f7f2f70d0f188b46789aa33656ee06da36cd46bf9b60fbd",
+      "slug": "mnet-bandai-namco-virtual-idol-auditions"
+    },
+    {
+      "sha256": "617aa32e9efbcaa024d8b83b70a8199ada425d74df85c1580e09f33d64c95c05",
+      "slug": "monkey-face-avatar-overcomes-uncanny-valley"
+    },
+    {
+      "sha256": "c65779026cbf5841b3499e4ceb3d86295eedbb57282e5f82a88cf79d1d461bd3",
+      "slug": "monkeys-uncanny-valley-synthetic-faces-2009"
+    },
+    {
+      "sha256": "304a924172eb5aad2550736f0bdf0081874038f1a8dd9b1df2abd47413e1275e",
+      "slug": "mori-1970-uncanny-valley-essay"
+    },
+    {
+      "sha256": "21e08e241a7d576f4396ff3431e183d5792ab2a306f05f7d69ca6689aa27f3e8",
+      "slug": "motion-quality-uncanny-valley-animated-characters"
+    },
+    {
+      "sha256": "6d45b138ec83058def41c8538170d4d874ffbc27c7c56f2872e8dfe1160454e3",
+      "slug": "mudler-avatarforcing-weights-file-size-motion-drift"
+    },
+    {
+      "sha256": "f7f458b88cf644e662dcd3552f99adbda915b0ce3ff7d5782a0f3a278f4a0268",
+      "slug": "multi-person-face-manipulation-classification-ffiw-preprint"
+    },
+    {
+      "sha256": "2504688ce0a972fd3854b49a41863f1a893f596f2ccaa2f27f6ce35d4ef40178",
+      "slug": "musculoskeletal-face-robot-skin-action-units"
+    },
+    {
+      "sha256": "a6359b0bb80da0689887471cefbf6efaefed8d4c33583d0c61501da0f829563d",
+      "slug": "nadine-social-robot-modelled-on-creator"
+    },
+    {
+      "sha256": "5f72586bdc282409b1e49b7cb12daa0f2230b90e1339c878a25fdc36a676d5bb",
+      "slug": "nagasaki-hospital-avatar-visitor-desk-human-handoff"
+    },
+    {
+      "sha256": "6322a07b16b09d92c6138435c36ebba3e0975bb4c140aaeb9b80a43ede82d69f",
+      "slug": "new-measure-eight-avatar-providers-blind-creator-votes"
+    },
+    {
+      "sha256": "a8b9c854f1d1853b428a1cd07ab5cc9dc85759007f3894a5f7bfe520e62553c4",
+      "slug": "new-york-posthumous-digital-replica-rule"
+    },
+    {
+      "sha256": "be76ab24a37199c346b5e1b0716aa700829773d97be24864bab5ec14b828b85e",
+      "slug": "new-york-synthetic-performer-ad-disclosure"
+    },
+    {
+      "sha256": "0dc33ea5bce379a3ebc0dac37a062029c21f62ea485ee7b2cdfb057d64348fb2",
+      "slug": "nine-uncanny-valley-theories-configural-processing"
+    },
+    {
+      "sha256": "da3920d5e502f6aed5eb6ff3571e6931eff68455a4544420ede7127c803cb3f8",
+      "slug": "no-fakes-act-s4591-digital-replica-definition"
+    },
+    {
+      "sha256": "b979ac3be43d7d83d654774457ac9f8c0d77660cb939b0b5b5da559991661792",
+      "slug": "nonverbal-communication-dyads-virtual-humans-coding"
+    },
+    {
+      "sha256": "950bdf64729f4f91035706da8221e201668d91e3f459155081e6c33be68960a6",
+      "slug": "nrg-thewrap-ai-actors-never-as-good"
+    },
+    {
+      "sha256": "d7794ae6fdcc2603b0bd8285b8e403a35b514f6f418e1e1b8dbaf880bf64cdde",
+      "slug": "nvidia-audio-driven-facial-animation-latent-code"
+    },
+    {
+      "sha256": "2ef40c03b495e9c77049f1ef7d7249cb8e3b443d2de46ed5f210f848e9e6251b",
+      "slug": "older-adults-digital-human-health-video-presenters"
+    },
+    {
+      "sha256": "3eedc79a674d3d460593b1be185e68bd9d676fdaee64c25503852f15dbe25387",
+      "slug": "older-adults-preferred-conversational-agent-appearance"
+    },
+    {
+      "sha256": "36f322d7e581a41b201218fc981fd5b941509c63f35cb6d223da195b3bc58fc6",
+      "slug": "older-adults-uncanny-valley-robots"
+    },
+    {
+      "sha256": "a115c7824a15bb0703e92ddead43190fb779627e0553b29a083c54f3016bfa68",
+      "slug": "orange-france-football-vfx-womens-highlights"
+    },
+    {
+      "sha256": "3f3960d845c4c79f63a8c8ee897c61b89198a431e5b8931f9c85de1c8a2ecf56",
+      "slug": "ordihand-crossed-hands-signing-avatar"
+    },
+    {
+      "sha256": "0d9b98a4e36e7cc2af5369b216bee13af92ff74e428c9c42550e1bb612eb7eb3",
+      "slug": "personalized-avatars-motion-synchrony-embodiment"
+    },
+    {
+      "sha256": "24648ed63dd642097d3e955449a9f895ec6b85900d35fe77512665328d3ea440",
+      "slug": "pew-ai-content-tell-apart-confidence"
+    },
+    {
+      "sha256": "b0e1fa79ccf9a43b075044169093c6d772ef09f2050611cc3e071b6c28d2503e",
+      "slug": "plave-virtual-kpop-unreal-pipeline"
+    },
+    {
+      "sha256": "50abd7e0d13d256eda29949d590ac4f245bd48e8942b862187941a1a60789d21",
+      "slug": "polar-express-motion-capture-dead-eyes"
+    },
+    {
+      "sha256": "e09239b22b13203b24390e4355cadab36d9567a3a1cffc75d8c7fb3d483ac7a8",
+      "slug": "prada-candy-virtual-muse-fragrance"
+    },
+    {
+      "sha256": "48329b9fa32ef6f0a5c10d80fa5423d9c1dfd9ec438243ed73cb2d587352750a",
+      "slug": "prosthetic-hands-uncanny-valley-eeriness"
+    },
+    {
+      "sha256": "c733d71a30aac15d55116f7ca078844fbd86f5b012f0f6fc3ad6918977c24461",
+      "slug": "purdue-signing-avatar-posing-interface"
+    },
+    {
+      "sha256": "f45e0c7d7a69bb7f44260baec4ae5872ac559d4fcf0e2fcf60a90d9fb8a91dad",
+      "slug": "qatar-airways-sama-virtual-cabin-crew-booking"
+    },
+    {
+      "sha256": "b30159c1552a3eaf24515fcce99ea1cbc8a32e5edfb069640db83125abd47bb2",
+      "slug": "realism-inconsistency-uncanny-valley-eerie-faces"
+    },
+    {
+      "sha256": "4ac421507a3be85a5c15d4381221ba3be70cc5da68d04d6ab583e23bda029669",
+      "slug": "repeated-robot-interactions-reduce-eeriness"
+    },
+    {
+      "sha256": "8bf03af973961578e112e94932a1c535e0f69fd40edfcaebce346441788f5936",
+      "slug": "responsive-avatar-hands-implicit-agency-vr"
+    },
+    {
+      "sha256": "f032c4cadb74369b8b078e0a2e014d45f46eeebe994970c4c9c90ce845b5d21b",
+      "slug": "reuters-dnr-2024-synthetic-newsreaders-qualitative"
+    },
+    {
+      "sha256": "3f3a1c14de7e8f151785584bb9d9e78c9c45edf54ed190cd450610918df52df8",
+      "slug": "reuters-institute-2025-artificial-presenter-comfort"
+    },
+    {
+      "sha256": "383608fd55d9a1421c706a9c0444c0e08f272de3d85c0011140f7ff5aff2f517",
+      "slug": "rhesus-monkeys-uncanny-valley-eye-tracking"
+    },
+    {
+      "sha256": "97491aea0baab1c4da33c8a02d593e38a7572a38876c9d9f6aad3508d6c50f22",
+      "slug": "robertson-bukimi-no-tani-reassessment"
+    },
+    {
+      "sha256": "0db0bbfb675eaad382418702e2564c6266d51485fa929e476a6f81e29653275e",
+      "slug": "robot-faces-uncanny-valley-trust-game"
+    },
+    {
+      "sha256": "3c5d76edc2faa088e6775806ac50a4fac671976dcc201f247b8daa61f508419d",
+      "slug": "robot-human-faces-category-confusion-multisite"
+    },
+    {
+      "sha256": "9db258cf97ba9e2db02c36bedff07b62e4fb86bc1234db4e855f0628d3911c4e",
+      "slug": "robots-feeling-mind-perception-uncanny-valley"
+    },
+    {
+      "sha256": "a97249af6aa32c41e576c5a8c244780fadacca818d88ceb3027134ffe430d923",
+      "slug": "rogue-one-digital-tarkin-knoll"
+    },
+    {
+      "sha256": "9a3f48409a7a3d229ed003b3a06a169349798ae10846464db3d32df842d546a1",
+      "slug": "sag-aftra-tilly-norwood-not-an-actor"
+    },
+    {
+      "sha256": "dd33bc0eaf2eb46ef9cf997cbb18795916df632c36cfccab1ae0bbd9d43d6b2a",
+      "slug": "saratoga-voice-actors-taylor-schoeffler-ai-performances"
+    },
+    {
+      "sha256": "4283b98953d2732c5eab568072b33db4b5bb76ed29c4b5b51b139a4a5eec6751",
+      "slug": "science-museum-robots-2017-kodomoroid-newsreader"
+    },
+    {
+      "sha256": "7cd1d72a04cf5f43463331a6753edc8e6f7ed14733591ceddbbf29aab4db49f9",
+      "slug": "she-hulk-digital-domain-maslany-cg-character"
+    },
+    {
+      "sha256": "c3be2fc5115c65835d8fb08a898398482ff48934ede53e525f51f2f6f1407979",
+      "slug": "shudu-cameron-james-wilson-3d-character-origin"
+    },
+    {
+      "sha256": "b6f6030d33b277d0590c316dd0b21e547ee57598b1f12b4c39f8cb06f20d6c7e",
+      "slug": "signing-avatar-hearing-status-language-acquisition"
+    },
+    {
+      "sha256": "0daebbdbfc42e8f3a6d2c4b8e0d05f9ed0f25ee405a1d39df55003923ecc599b",
+      "slug": "siren-real-time-digital-human-vicon"
+    },
+    {
+      "sha256": "71836d0a1e011f3b7003733b5c0f60e04671e65ba0a81a1a709b9dffaab75766",
+      "slug": "sk-ii-yumi-digital-brand-face"
+    },
+    {
+      "sha256": "2b514c5404ed50af186f762d99b2c9866f2a8e6e6c0fbf0552dd5fd9b45196e9",
+      "slug": "small-talk-crowd-virtual-humans"
+    },
+    {
+      "sha256": "6baa646b70d0c042518b4ef41b11bb05725fe6939734482442085bfece748d76",
+      "slug": "social-vr-avatar-features-social-presence-review"
+    },
+    {
+      "sha256": "dde54f8c15be81f9ca83980540336bc051a2c91a3df24c7e6ea3d15bc40acdd2",
+      "slug": "south-korea-ai-act-article-31-realistic-media-label"
+    },
+    {
+      "sha256": "a91126aa82a495b604452ac5969ce03aedc44b40fc94048228efb887bf1d060c",
+      "slug": "spotify-dj-xavier-jernigan-sonantic-voice"
+    },
+    {
+      "sha256": "186b359a3efe2bca5b5cc8e287e2e1a6774426601aa3b67687167d21d7c301df",
+      "slug": "synthesia-interactive-clone-interview"
+    },
+    {
+      "sha256": "8100e30e5ebe2f061af211c6990716599198045ffd9f68d20de6d0e211a43682",
+      "slug": "synthetic-voices-human-likeness-eeriness"
+    },
+    {
+      "sha256": "e5bdf9dd24de69a733d233ab1ea8bdf96901655dec8b33a26ab934a2bfe749ab",
+      "slug": "synthid-partners-openai-kakao-elevenlabs"
+    },
+    {
+      "sha256": "46be49550c0317807a2b042a336d1f85de6a0259769c96eb0bda7cf262d2c925",
+      "slug": "tavus-griffin-video-call-48-percent"
+    },
+    {
+      "sha256": "dee525b24383295680a554ef89a722d1e545d91ce4017a8b38ee1a4ff9801112",
+      "slug": "teresa-teng-foundation-hangzhou-virtual-concert"
+    },
+    {
+      "sha256": "133c883c76f8f4264fa208c0c3a79f6e5855c28b31fddfe87a8fc3349d21e656",
+      "slug": "the-crown-princess-anne-deepfake-face-replacement"
+    },
+    {
+      "sha256": "4fc0b4dcbcef9030c1dc95b09c76ed4e9155afa1937df615c21f74fe977f1ee9",
+      "slug": "the-quarry-masquerade-2-facial-capture-4500-shots"
+    },
+    {
+      "sha256": "9dc5cbe140bf6415fc55c15109dc3101dbb586d904a7972e597789d7ecb1479a",
+      "slug": "tidal-wholly-ai-recordings-artist-name-impersonation"
+    },
+    {
+      "sha256": "c69e69b7728fdba4f82e3d2c477bdcbcc3dbac1b3c5d1c154f17492ca77f2d9c",
+      "slug": "tiktok-ai-content-feed-control-watermarks"
+    },
+    {
+      "sha256": "0b20858289278ad56440f314d4c6397f1a6d1622674534ce2554552657f92a76",
+      "slug": "tiktok-likeness-detection-ai-content-checker"
+    },
+    {
+      "sha256": "ac2c4ae35e1294b489d11e45175283675c010f803b01b1f199c9f604c112164f",
+      "slug": "tiktok-reads-content-credentials-ai-labels"
+    },
+    {
+      "sha256": "3bca9c6c059af6ea55639f57b81597621d189100e332a9e8e9dd4a6dc2e5721f",
+      "slug": "time-the-march-virtual-king-archival-sound"
+    },
+    {
+      "sha256": "dc7607b1ecd6d14c3070256705dbba2def34e9619dca209fa1c1294b06428f70",
+      "slug": "toys-r-us-sora-brand-film-cannes-lions"
+    },
+    {
+      "sha256": "8c77f7336d090466da4e9d43a7b2269c105393596f983bbe191744942170a24c",
+      "slug": "tron-legacy-clu-digital-domain-cg-head"
+    },
+    {
+      "sha256": "a7c568a80e4e4ec5a4b6049a620963ed530fcac42869ea9df1b5898eb6f877fa",
+      "slug": "tupac-coachella-projected-cg-performance"
+    },
+    {
+      "sha256": "8c29cf3cc29bc2419e90a25d1dadc9a344b7b2ae1a09612504bf0412232fa5a3",
+      "slug": "two-one-boyd-holbrook-cg-double-ski-crash"
+    },
+    {
+      "sha256": "81134d56849f55597c0cf33048a84c8f94abde6037e10097796ea1debdc6ad29",
+      "slug": "ucf-teachlive-classroom-avatars-human-interactor"
+    },
+    {
+      "sha256": "5c0844295409b3f4ebda11c5655790318fc30c10a313808f98d6f38106338b9c",
+      "slug": "uncanny-avatars-vr-salivary-iga"
+    },
+    {
+      "sha256": "fc8cc8372ba249d692948d5f8669b4658f9e3b38c3a11cf53c8d3d4412a65171",
+      "slug": "uncanny-valley-50-ms-exposure"
+    },
+    {
+      "sha256": "d46f7540deca3389e8839d6102634c1032ce4360dcad4cd577639df99aad0f7e",
+      "slug": "uncanny-valley-meta-analysis-72-studies"
+    },
+    {
+      "sha256": "632e892800b2a69cc0b7fd0dd4aec157530dea3065c2ba315d29b8d5542ba37c",
+      "slug": "uncanny-valley-replication-six-studies"
+    },
+    {
+      "sha256": "c29a829890f16ff0ea22fd19e93daab9d230f00bb1baaa90d485cb249d775520",
+      "slug": "uncanny-valley-review-perceptual-mismatch"
+    },
+    {
+      "sha256": "4f01236e50297d00eb9f1e7c2c7c4e224677f18ca1081fbe253d8975d307bcbd",
+      "slug": "unity-enemies-blood-flow-digital-human"
+    },
+    {
+      "sha256": "edccdb2e14aac528cd1bd5b5b17ef355e1fb61428860858e3d77e992eaa9c5d8",
+      "slug": "unity-heretic-scan-pipeline-gawain"
+    },
+    {
+      "sha256": "0ccb84d850db4c175da86fc4d072bbc117f233063710d1f6ec7d755b81bd1457",
+      "slug": "until-dawn-ps4-third-person-camera-performances"
+    },
+    {
+      "sha256": "3a953eed008181aabf94372aaabbc75943f81e9ae48f6ce91b6557b2e5222089",
+      "slug": "upper-face-expression-uncanny-virtual-characters"
+    },
+    {
+      "sha256": "85665122f62c2e8c6fd820a056c4ec320bbf5da042ada463449759dea8d95996",
+      "slug": "us-japan-comfort-humanlike-robots"
+    },
+    {
+      "sha256": "6ecf857e02d1dadb9b659e01ac6ef2f39bd1a272f91239530699797f9c4845b3",
+      "slug": "usc-ict-virtual-human-toolkit-github"
+    },
+    {
+      "sha256": "bf41ea591c7a914d5dfbfd182db0ece4efc1ad59210f21de5f70f9c49499a98e",
+      "slug": "vidu-q4-preview-reference-voice-character"
+    },
+    {
+      "sha256": "4b635548305522ab8b13ed2608305bfa31a8f54b7f2ca1b8a17b0949de197d71",
+      "slug": "virtual-breathing-coach-realism-adherence"
+    },
+    {
+      "sha256": "910db0349602abda0c06af36483347a9494e280c0480e5ce8ebfdcc4453695c1",
+      "slug": "virtual-influencer-adoption-authenticity-anthropomorphism"
+    },
+    {
+      "sha256": "3f9940722910d0725d2480ed8ddc4aacf364d92268619c57a184a9989f82934f",
+      "slug": "virtual-influencer-agency-human-likeness-credibility"
+    },
+    {
+      "sha256": "96d45de41ea28d4cff94d86890e6bba9cd7bbcdaafb8efe9e70d01dc449fd8d1",
+      "slug": "virtual-influencer-identity-prior-knowledge-neural-responses"
+    },
+    {
+      "sha256": "98300688dd0ed87f4e497d2a1a239a96aa01c3fc84d08635e7cc427e78083acc",
+      "slug": "virtual-influencers-upcycled-food-willingness"
+    },
+    {
+      "sha256": "2782025ea4d6fc3efcd5afac00784934472b5f89d79a46492f083274ef4ab13d",
+      "slug": "virtual-maze-trust-virtual-humans"
+    },
+    {
+      "sha256": "3e8b54df8514fc1c7d735905b70b3540f71d0eb2d00d2f69ec636dba5ceffdc4",
+      "slug": "virtual-speakers-audiovisual-speech-in-noise"
+    },
+    {
+      "sha256": "a674df35564062f53cd12eb021eb95d49a965cc7a245833f382f5979b1ddf140",
+      "slug": "visual-congruence-avatar-appearance-self-perception"
+    },
+    {
+      "sha256": "9c7c483cb08c1f591784c492357d677bff710c0a044f17798a8b549a389ae70a",
+      "slug": "vmpfc-amygdala-liking-rejecting-artificial-agents"
+    },
+    {
+      "sha256": "e21444eed6f4a7e9cd76fda2fccdc1872555a1ed2d3de2108a3449644518c953",
+      "slug": "voice-clone-identity-detection-study"
+    },
+    {
+      "sha256": "8400e85044924387b6b7d7fe0957bd96da2cec77c2bbaef4dd7a7c01ba2ced12",
+      "slug": "vr-characters-uncanny-valley-of-mind"
+    },
+    {
+      "sha256": "84033e178d204ee8ab99dae0a0577a3aec3eb6c21671d9facc800aa76491c286",
+      "slug": "vr-eye-tracking-distance-emotion-virtual-humans"
+    },
+    {
+      "sha256": "8d3e8c9e652b78e9b0c8054dec692cd6a7b268c63128ae64c8715db5991ded88",
+      "slug": "vr-public-speaking-stylized-audience-avatars-arousal"
+    },
+    {
+      "sha256": "dbb72f9c68ce1273d1490ea1dd913d748f35e440184e4d05ff55053a648616af",
+      "slug": "vr-virtual-human-gaze-collision-avoidance"
+    },
+    {
+      "sha256": "58e66042edead9a8f44309c79f58f7b9416afa75c6acaefab91085f6d0498149",
+      "slug": "wayne-mcgregor-omni-ilm-dancers-as-motion"
+    },
+    {
+      "sha256": "bf3760dbae6923d504655eed3873ce1d1ef1bf7768674e26c968db72517fc256",
+      "slug": "weta-facets-group-facial-capture"
+    },
+    {
+      "sha256": "d9be1f30d35986e07d84d7c8ebe9fcb348ce19f5387a6561443c3770fcbd1e88",
+      "slug": "weta-way-of-water-facial-muscle-skin"
+    },
+    {
+      "sha256": "25ba890ca8d4f1d40b7dd4b071255e8982f0f6d859816550a7406d526e81b631",
+      "slug": "who-sarah-digital-health-promoter-prototype"
+    },
+    {
+      "sha256": "b7757e05b46a6118732d1075cd99cb13a6410675b775bf654787639e583b168d",
+      "slug": "yougov-ai-filmmaking-ai-character-roles-poll"
+    },
+    {
+      "sha256": "aea293bc920f11eab02ae88a12873b819ec2809915742d8618536ccca3e73a35",
+      "slug": "yougov-uk-ai-actors-ads-disclosure"
+    },
+    {
+      "sha256": "34b3eaae5a06b8787dab4a37d1793e80692b96032368c879fd38b76b402b0eb2",
+      "slug": "younger-older-adults-photorealistic-augmented-reality-avatars"
+    },
+    {
+      "sha256": "438f1c4247f23b1cc0157f7ed4719d24a4dc96ecf03b0b168030b3e5c1082dd6",
+      "slug": "youtube-altered-synthetic-content-disclosure-2024"
+    },
+    {
+      "sha256": "f2e2a5ea86559f2f210bd0d2c385421b0af4c2e1813fdc3fc6302b4f213601d9",
+      "slug": "youtube-likeness-detection-all-adult-creators"
+    }
+  ]
+}

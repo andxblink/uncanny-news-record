@@ -1,0 +1,658 @@
+{
+  "assessments": [
+    {
+      "basis": "recorded claim wording",
+      "claim": "Meta's Ava-256 dataset recorded 256 people twice: in a dome and in a headset",
+      "edition": "main-21",
+      "id": "66dfb22b87e292",
+      "sources": [
+        "https://www.meta.com/emerging-tech/codec-avatars/ava256/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "Meta Reality Labs Research released avatar data captured both in a high-resolution dome and with a commercial headset, plus code to build and drive avatars.",
+      "edition": "main-21",
+      "id": "87b58853e6bb41",
+      "sources": [
+        "https://www.meta.com/emerging-tech/codec-avatars/ava256/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "pubDate: 2026-11-27",
+      "edition": "main-21",
+      "id": "4eb178e5f63621",
+      "sources": [],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "originalDate: 2024-06-12",
+      "edition": "main-21",
+      "id": "e411a3f37cb592",
+      "sources": [
+        "https://github.com/facebookresearch/ava-256/blob/main/DATASHEET.md"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "All 256 participants had a dome session and a headset session. The paired dataset contains more than 200 million images.",
+      "edition": "main-21",
+      "id": "5f9eb19e6b97b7",
+      "sources": [
+        "https://www.meta.com/emerging-tech/codec-avatars/ava256/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "Chart by uncanny.news, data from Meta Reality Labs Research, Ava-256 dataset",
+      "edition": "main-21",
+      "id": "f43e1c4ec8ee82",
+      "sources": [
+        "https://www.meta.com/emerging-tech/codec-avatars/ava256/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "Making a photorealistic avatar of a person and animating it during a call are two different jobs.",
+      "edition": "main-21",
+      "id": "228ae9317a4d2f",
+      "sources": [
+        "https://www.meta.com/emerging-tech/codec-avatars/ava256/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "Meta Reality Labs Research's Ava-256 dataset is built around that split.",
+      "edition": "main-21",
+      "id": "7aa465a72dee34",
+      "sources": [
+        "https://www.meta.com/emerging-tech/codec-avatars/ava256/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "According to Meta's project page, Ava-256 contains data from 256 subjects, each \"collected in both a high-resolution dome\" and with a commercially available head-mounted display (HMD).",
+      "edition": "main-21",
+      "id": "1ae0c6fd72c409",
+      "sources": [
+        "https://www.meta.com/emerging-tech/codec-avatars/ava256/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "The page does not give a publication date.",
+      "edition": "main-21",
+      "id": "87ab093b6a3c81",
+      "sources": [
+        "https://www.meta.com/emerging-tech/codec-avatars/ava256/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "It lists 256 dome sessions, 256 head-mounted display sessions and more than 200 million images.",
+      "edition": "main-21",
+      "id": "5216a2b53ec445",
+      "sources": [
+        "https://www.meta.com/emerging-tech/codec-avatars/ava256/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "The two settings are not equal.",
+      "edition": "main-21",
+      "id": "f98b13b6580eef",
+      "sources": [
+        "https://www.meta.com/emerging-tech/codec-avatars/ava256/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "Meta describes the dome as high-resolution, while the headset is an ordinary commercially available device, the kind someone would actually wear during a call.",
+      "edition": "main-21",
+      "id": "6a238ad7b8c52f",
+      "sources": [
+        "https://www.meta.com/emerging-tech/codec-avatars/ava256/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "Ava-256 pairs the two for the same people.",
+      "edition": "main-21",
+      "id": "8b4c429d129c84",
+      "sources": [
+        "https://www.meta.com/emerging-tech/codec-avatars/ava256/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "In addition to images, Meta says it provides keypoints, segmentations, tracked meshes and other assets needed for \"creating and driving high-quality photorealistic avatars.\" Creating means building the avatar.",
+      "edition": "main-21",
+      "id": "8a3d42d15ec496",
+      "sources": [
+        "https://www.meta.com/emerging-tech/codec-avatars/ava256/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "Driving means animating it from what a headset can observe in real time.",
+      "edition": "main-21",
+      "id": "2299615d9b3b97",
+      "sources": [
+        "https://www.meta.com/emerging-tech/codec-avatars/ava256/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "The page lists code and pre-trained models for avatar creation, along with what Meta calls out-of-the-box avatar driving from an HMD.",
+      "edition": "main-21",
+      "id": "2207206f066d41",
+      "sources": [
+        "https://www.meta.com/emerging-tech/codec-avatars/ava256/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "It also offers a pipeline, assets and benchmarks to evaluate both tasks.",
+      "edition": "main-21",
+      "id": "423b119ee1216e",
+      "sources": [
+        "https://www.meta.com/emerging-tech/codec-avatars/ava256/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "Two models are named.",
+      "edition": "main-21",
+      "id": "e560af6c9200a4",
+      "sources": [
+        "https://www.meta.com/emerging-tech/codec-avatars/ava256/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "A universal decoder is described as a multi-identity model of personalised, relightable head avatars with a consistent expression latent space.",
+      "edition": "main-21",
+      "id": "7eb3917c326bd8",
+      "sources": [
+        "https://www.meta.com/emerging-tech/codec-avatars/ava256/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "A universal encoder is described as a model that can drive that decoder using images from head-mounted cameras.",
+      "edition": "main-21",
+      "id": "7b2ae389db3c44",
+      "sources": [
+        "https://www.meta.com/emerging-tech/codec-avatars/ava256/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "Meta frames the release as a toolkit to bootstrap research into end-to-end photorealistic telepresence at scale.",
+      "edition": "main-21",
+      "id": "06bd617410fab4",
+      "sources": [
+        "https://www.meta.com/emerging-tech/codec-avatars/ava256/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "The page links to GitHub and lists the official publication as coming soon.",
+      "edition": "main-21",
+      "id": "e2ade99289108e",
+      "sources": [
+        "https://www.meta.com/emerging-tech/codec-avatars/ava256/"
+      ],
+      "verdict": "partly"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "The project page describes research assets.",
+      "edition": "main-21",
+      "id": "d48a6293a7a6b4",
+      "sources": [
+        "https://www.meta.com/emerging-tech/codec-avatars/ava256/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "It does not announce a consumer product built on them, and it does not give details of how the 256 participants consented or how their images may be used beyond research.",
+      "edition": "main-21",
+      "id": "1901ac6bd7242f",
+      "sources": [
+        "https://www.meta.com/emerging-tech/codec-avatars/ava256/"
+      ],
+      "verdict": "partly"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "The participants' images are not reproduced here.",
+      "edition": "main-21",
+      "id": "f7e0ad8ccd62b2",
+      "sources": [
+        "https://www.meta.com/emerging-tech/codec-avatars/ava256/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "Telepresence avatars face a basic gap.",
+      "edition": "main-21",
+      "id": "1da62e54abfd69",
+      "sources": [
+        "https://www.meta.com/emerging-tech/codec-avatars/ava256/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "The most detailed record of a person comes from a dedicated capture setup like the dome.",
+      "edition": "main-21",
+      "id": "b0fcf6456c00a0",
+      "sources": [
+        "https://www.meta.com/emerging-tech/codec-avatars/ava256/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "The live signal during a call comes from whatever the headset can see.",
+      "edition": "main-21",
+      "id": "8e3d488e415500",
+      "sources": [
+        "https://www.meta.com/emerging-tech/codec-avatars/ava256/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "A dataset that records the same people in both settings lets researchers study how to bridge that gap.",
+      "edition": "main-21",
+      "id": "354dc8ea6c4fc2",
+      "sources": [
+        "https://www.meta.com/emerging-tech/codec-avatars/ava256/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "For anyone judging whether an avatar on a call truly reflects the person behind it, the quality of that bridge decides how faithful each expression is.",
+      "edition": "main-21",
+      "id": "a4cef0450739df",
+      "sources": [
+        "https://www.meta.com/emerging-tech/codec-avatars/ava256/"
+      ],
+      "verdict": "partly"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "Meta: Ava-256 Dataset, Meta Reality Labs Research project page, date not stated",
+      "edition": "main-21",
+      "id": "e8822256edf68e",
+      "sources": [
+        "https://www.meta.com/emerging-tech/codec-avatars/ava256/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "This post was written with AI.",
+      "edition": "main-21",
+      "id": "6834e789787fc4",
+      "sources": [],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "Every claim was checked against the linked sources.",
+      "edition": "main-21",
+      "id": "fc3e4fac0aed72",
+      "sources": [],
+      "verdict": "not supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "Every post on uncanny.news is written with AI. Each claim is checked against its primary source, which is linked in the post.",
+      "edition": "main-21",
+      "id": "3f8f2912650a2c",
+      "sources": [],
+      "verdict": "partly"
+    },
+    {
+      "basis": "first public RSS date",
+      "claim": "Fri, 27 Nov 2026 00:00:00 GMT",
+      "edition": "main-21",
+      "id": "0957b628e388a8",
+      "sources": [
+        "https://uncanny.news/rss.xml"
+      ],
+      "verdict": "supported"
+    }
+  ],
+  "checkTiming": "Independent public-copy audit; first-publication check timing unconfirmed",
+  "checker": "GPT-6.2 Astra",
+  "checkerEffort": "high",
+  "events": [
+    {
+      "at": "2026-11-27T22:36:49Z",
+      "changes": [],
+      "date": "2026-11-27",
+      "description": "First verified public edition.",
+      "effort": null,
+      "kind": "publication",
+      "model": "Claude Opus 5.5",
+      "release": "main-12",
+      "sources": [
+        "https://www.meta.com/emerging-tech/codec-avatars/ava256/"
+      ],
+      "verdict": null
+    },
+    {
+      "at": "2026-11-27T22:49:55Z",
+      "changes": [
+        {
+          "after": "12 June 2024",
+          "before": "",
+          "field": "Original date"
+        }
+      ],
+      "date": "2026-11-27",
+      "description": "The byline’s original date was added or clarified.",
+      "effort": null,
+      "kind": "revision",
+      "model": null,
+      "release": "main-14",
+      "sources": [
+        "https://www.meta.com/emerging-tech/codec-avatars/ava256/"
+      ],
+      "verdict": null
+    },
+    {
+      "at": "2026-11-28T03:11:55Z",
+      "changes": [
+        {
+          "after": "12 June 2024 (public dataset release, per the authors' datasheet)",
+          "before": "12 June 2024",
+          "field": "Original date"
+        },
+        {
+          "after": "Meta frames the release as a toolkit to bootstrap research into end-to-end photorealistic telepresence at scale. The page links to GitHub and still lists the official publication as coming soon. The dataset has since been described in a paper in the NeurIPS 2024 Datasets and Benchmarks Track.",
+          "before": "Meta frames the release as a toolkit to bootstrap research into end-to-end photorealistic telepresence at scale. The page links to GitHub and lists the official publication as coming soon.",
+          "field": "Article text"
+        },
+        {
+          "after": "The project page describes research assets. It does not announce a consumer product built on them, and it does not give details of how the 256 participants consented. The authors’ datasheet says participants gave informed written consent to both capture and distribution of the data, and that the dataset is released under a CC BY-NC 4.0 licence. The participants’ images are not reproduced here.",
+          "before": "The project page describes research assets. It does not announce a consumer product built on them, and it does not give details of how the 256 participants consented or how their images may be used beyond research. The participants’ images are not reproduced here.",
+          "field": "Article text"
+        },
+        {
+          "after": "facebookresearch/ava-256: Datasheet, dataset publicly available from 12 June 2024\n\nNeurIPS 2024 Datasets and Benchmarks Track: Codec Avatar Studio: Paired Human Captures for Complete, Driveable, and Generalizable Avatars (PDF), 2024\n\nCorrection, 28 November 2026. An earlier version said only that the project page gives no consent details and repeated its stale publication status. The authors’ datasheet documents consent and licence terms, and the dataset has been described in a NeurIPS 2024 paper.",
+          "before": "",
+          "field": "Article text"
+        },
+        {
+          "after": "https://github.com/facebookresearch/ava-256/blob/main/DATASHEET.md\nhttps://proceedings.neurips.cc/paper_files/paper/2024/file/9712b78386cebdc3db7f1a48c2d20edb-Paper-Datasets_and_Benchmarks_Track.pdf",
+          "before": "",
+          "field": "Source links"
+        }
+      ],
+      "date": "2026-11-28",
+      "description": "Correction, 28 November 2026. An earlier version said only that the project page gives no consent details and repeated its stale publication status. The authors’ datasheet documents consent and licence terms, and the dataset has been described in a NeurIPS 2024 paper.",
+      "effort": "medium",
+      "kind": "revision",
+      "model": "Claude Opus 5.5",
+      "release": "main-27",
+      "sources": [
+        "https://www.meta.com/emerging-tech/codec-avatars/ava256/",
+        "https://github.com/facebookresearch/ava-256/blob/main/DATASHEET.md",
+        "https://proceedings.neurips.cc/paper_files/paper/2024/file/9712b78386cebdc3db7f1a48c2d20edb-Paper-Datasets_and_Benchmarks_Track.pdf"
+      ],
+      "verdict": null
+    },
+    {
+      "at": "2026-11-28T03:57:23Z",
+      "changes": [
+        {
+          "after": "Telepresence avatars face a basic gap. The most detailed record of a person comes from a dedicated capture setup like the dome. The live signal during a call comes from whatever the headset can see. A dataset that records the same people in both settings lets researchers study how to bridge that gap. For anyone judging whether an avatar on a call truly reflects the person behind it, the quality of that bridge is one contributor to how faithful each expression is.",
+          "before": "Telepresence avatars face a basic gap. The most detailed record of a person comes from a dedicated capture setup like the dome. The live signal during a call comes from whatever the headset can see. A dataset that records the same people in both settings lets researchers study how to bridge that gap. For anyone judging whether an avatar on a call truly reflects the person behind it, the quality of that bridge decides how faithful each expression is.",
+          "field": "Article text"
+        },
+        {
+          "after": "Correction, 28 November 2026. An earlier version said only that the project page gives no consent details and repeated its stale publication status. The authors’ datasheet documents consent and licence terms, and the dataset has been described in a NeurIPS 2024 paper. It also said the bridge between capture and headset data decides how faithful each expression is; it is one contributor.",
+          "before": "Correction, 28 November 2026. An earlier version said only that the project page gives no consent details and repeated its stale publication status. The authors’ datasheet documents consent and licence terms, and the dataset has been described in a NeurIPS 2024 paper.",
+          "field": "Published notice"
+        }
+      ],
+      "date": "2026-11-28",
+      "description": "Correction, 28 November 2026. An earlier version said only that the project page gives no consent details and repeated its stale publication status. The authors’ datasheet documents consent and licence terms, and the dataset has been described in a NeurIPS 2024 paper. It also said the bridge between capture and headset data decides how faithful each expression is; it is one contributor.",
+      "effort": "medium",
+      "kind": "revision",
+      "model": "Claude Opus 5.5",
+      "release": "main-34",
+      "sources": [
+        "https://www.meta.com/emerging-tech/codec-avatars/ava256/",
+        "https://github.com/facebookresearch/ava-256/blob/main/DATASHEET.md",
+        "https://proceedings.neurips.cc/paper_files/paper/2024/file/9712b78386cebdc3db7f1a48c2d20edb-Paper-Datasets_and_Benchmarks_Track.pdf"
+      ],
+      "verdict": null
+    },
+    {
+      "at": null,
+      "changes": [],
+      "date": "2026-11-28",
+      "description": "The independent claim audit reconciled the assessed copy and its public amendments. Public headline, article text, source links and both dates matched the checked edition.",
+      "effort": "high",
+      "kind": "check",
+      "model": "GPT-6.2 Astra",
+      "release": null,
+      "sources": [
+        "https://www.meta.com/emerging-tech/codec-avatars/ava256/",
+        "https://github.com/facebookresearch/ava-256/blob/main/DATASHEET.md",
+        "https://proceedings.neurips.cc/paper_files/paper/2024/file/9712b78386cebdc3db7f1a48c2d20edb-Paper-Datasets_and_Benchmarks_Track.pdf"
+      ],
+      "verdict": "Public copy verified"
+    }
+  ],
+  "findings": [
+    {
+      "changes": [],
+      "claim": null,
+      "disposition": "Writer amendment recorded",
+      "flaggedAt": "2026-11-28T02:41:10Z",
+      "flagger": "GPT-6.2 Astra",
+      "flaggerEffort": "high",
+      "id": "e5bd71fbc06618",
+      "reason": "A review record exists. A corresponding passage in the previously published text could not be established.",
+      "recordScope": "Review record",
+      "release": null,
+      "rewriteCommitsAt": [
+        "2026-11-28T02:56:43Z"
+      ],
+      "rewriter": "Claude Opus 5.5",
+      "rewriterEffort": "medium",
+      "rewrittenAt": "2026-11-28T02:56:43Z",
+      "sourceLocators": [],
+      "sources": [
+        "https://github.com/facebookresearch/ava-256/blob/main/DATASHEET.md"
+      ],
+      "verdict": "supported",
+      "verifiedLiveAt": null
+    },
+    {
+      "changes": [
+        {
+          "after": "The page links to GitHub and still lists the official publication as coming soon. The dataset has since been described in a paper in the NeurIPS 2024 Datasets and Benchmarks Track.",
+          "before": "The page links to GitHub and lists the official publication as coming soon.",
+          "field": "Article text"
+        }
+      ],
+      "claim": "The page links to GitHub and lists the official publication as coming soon.",
+      "disposition": "Writer amendment recorded",
+      "flaggedAt": "2026-11-28T02:41:10Z",
+      "flagger": "GPT-6.2 Astra",
+      "flaggerEffort": "high",
+      "id": "a9bb04d57c725f",
+      "reason": "The review checked the attribution against the source.",
+      "recordScope": "Public release",
+      "release": "main-27",
+      "rewriteCommitsAt": [
+        "2026-11-28T02:56:43Z"
+      ],
+      "rewriter": "Claude Opus 5.5",
+      "rewriterEffort": "medium",
+      "rewrittenAt": "2026-11-28T02:56:43Z",
+      "sourceLocators": [],
+      "sources": [
+        "https://proceedings.neurips.cc/paper_files/paper/2024/file/9712b78386cebdc3db7f1a48c2d20edb-Paper-Datasets_and_Benchmarks_Track.pdf"
+      ],
+      "verdict": "supported",
+      "verifiedLiveAt": "2026-11-28T03:11:55Z"
+    },
+    {
+      "changes": [
+        {
+          "after": "It does not announce a consumer product built on them, and it does not give details of how the 256 participants consented. The authors’ datasheet says participants gave informed written consent to both capture and distribution of the data, and that the dataset is released under a CC BY-NC 4.0 licence.",
+          "before": "It does not announce a consumer product built on them, and it does not give details of how the 256 participants consented or how their images may be used beyond research.",
+          "field": "Article text"
+        }
+      ],
+      "claim": "It does not announce a consumer product built on them, and it does not give details of how the 256 participants consented or how their images may be used beyond research.",
+      "disposition": "Writer amendment recorded",
+      "flaggedAt": "2026-11-28T02:41:10Z",
+      "flagger": "GPT-6.2 Astra",
+      "flaggerEffort": "high",
+      "id": "39a950d60d56cf",
+      "reason": "Correction, 28 November 2026. An earlier version said only that the project page gives no consent details and repeated its stale publication status. The authors’ datasheet documents consent and licence terms, and the dataset has been described in a NeurIPS 2024 paper.",
+      "recordScope": "Public release",
+      "release": "main-27",
+      "rewriteCommitsAt": [
+        "2026-11-28T02:56:43Z"
+      ],
+      "rewriter": "Claude Opus 5.5",
+      "rewriterEffort": "medium",
+      "rewrittenAt": "2026-11-28T02:56:43Z",
+      "sourceLocators": [],
+      "sources": [
+        "https://github.com/facebookresearch/ava-256/blob/main/DATASHEET.md"
+      ],
+      "verdict": "supported",
+      "verifiedLiveAt": "2026-11-28T03:11:55Z"
+    },
+    {
+      "changes": [
+        {
+          "after": "the quality of that bridge is one contributor to how faithful each expression is.",
+          "before": "the quality of that bridge decides how faithful each expression is.",
+          "field": "Article text"
+        }
+      ],
+      "claim": "For anyone judging whether an avatar on a call truly reflects the person behind it, the quality of that bridge decides how faithful each expression is.",
+      "disposition": "Writer amendment recorded",
+      "flaggedAt": "2026-11-28T02:45:11Z",
+      "flagger": "GPT-6.2 Astra",
+      "flaggerEffort": "high",
+      "id": "a4cef0450739df",
+      "reason": "Correction, 28 November 2026. An earlier version said only that the project page gives no consent details and repeated its stale publication status. The authors’ datasheet documents consent and licence terms, and the dataset has been described in a NeurIPS 2024 paper. It also said the bridge between capture and headset data decides how faithful each expression is; it is one contributor.",
+      "recordScope": "Public release",
+      "release": "main-34",
+      "rewriteCommitsAt": [
+        "2026-11-28T03:22:55Z"
+      ],
+      "rewriter": "Claude Opus 5.5",
+      "rewriterEffort": "medium",
+      "rewrittenAt": "2026-11-28T03:22:55Z",
+      "sourceLocators": [],
+      "sources": [
+        "https://www.meta.com/emerging-tech/codec-avatars/ava256/"
+      ],
+      "verdict": "partly",
+      "verifiedLiveAt": "2026-11-28T03:57:23Z"
+    }
+  ],
+  "firstDraftAt": null,
+  "firstRelease": "main-12",
+  "firstVerifiedUTC": "2026-11-27T22:36:49Z",
+  "originalDate": "12 June 2024 (public dataset release, per the authors' datasheet)",
+  "publishedDate": "2026-11-27",
+  "sources": [
+    "https://www.meta.com/emerging-tech/codec-avatars/ava256/",
+    "https://github.com/facebookresearch/ava-256/blob/main/DATASHEET.md",
+    "https://proceedings.neurips.cc/paper_files/paper/2024/file/9712b78386cebdc3db7f1a48c2d20edb-Paper-Datasets_and_Benchmarks_Track.pdf"
+  ],
+  "writer": "Claude Opus 5.5",
+  "writerChanges": [
+    {
+      "after": "originalDate: \"2024-06-12\"\\noriginalDateNote: \"public dataset release, per the authors' datasheet\"\\n",
+      "amendmentGroup": "e5bd71fbc06618",
+      "before": "originalDate: \"2024-06-12\"\\n",
+      "finding": "e5bd71fbc06618"
+    },
+    {
+      "after": "The page links to GitHub and still lists the official publication as coming soon. The dataset has since been described in a paper in the NeurIPS 2024 Datasets and Benchmarks Track.",
+      "amendmentGroup": "a9bb04d57c725f",
+      "before": "The page links to GitHub and lists the official publication as coming soon.",
+      "finding": "a9bb04d57c725f"
+    },
+    {
+      "after": "It does not announce a consumer product built on them, and it does not give details of how the 256 participants consented. The authors' [datasheet](https://github.com/facebookresearch/ava-256/blob/main/DATASHEET.md) says participants gave informed written consent to both capture and distribution of the data, and that the dataset is released under a CC BY-NC 4.0 licence.",
+      "amendmentGroup": "39a950d60d56cf",
+      "before": "It does not announce a consumer product built on them, and it does not give details of how the 256 participants consented or how their images may be used beyond research.",
+      "finding": "39a950d60d56cf"
+    },
+    {
+      "after": "project page, date not stated\\n- [facebookresearch/ava-256: Datasheet](https://github.com/facebookresearch/ava-256/blob/main/DATASHEET.md), dataset publicly available from 12 June 2024\\n- [NeurIPS 2024 Datasets and Benchmarks Track: Codec Avatar Studio: Paired Human Captures for Complete, Driveable, and Generalizable Avatars (PDF)](https://proceedings.neurips.cc/paper_files/paper/2024/file/9712b78386cebdc3db7f1a48c2d20edb-Paper-Datasets_and_Benchmarks_Track.pdf), 2024\\n",
+      "amendmentGroup": "e5bd71fbc06618",
+      "before": "project page, date not stated\\n",
+      "finding": "e5bd71fbc06618"
+    },
+    {
+      "after": "project page, date not stated\\n- [facebookresearch/ava-256: Datasheet](https://github.com/facebookresearch/ava-256/blob/main/DATASHEET.md), dataset publicly available from 12 June 2024\\n- [NeurIPS 2024 Datasets and Benchmarks Track: Codec Avatar Studio: Paired Human Captures for Complete, Driveable, and Generalizable Avatars (PDF)](https://proceedings.neurips.cc/paper_files/paper/2024/file/9712b78386cebdc3db7f1a48c2d20edb-Paper-Datasets_and_Benchmarks_Track.pdf), 2024\\n",
+      "amendmentGroup": "a9bb04d57c725f",
+      "before": "project page, date not stated\\n",
+      "finding": "a9bb04d57c725f"
+    },
+    {
+      "after": "*Correction, 28 November 2026. An earlier version said only that the project page gives no consent details and repeated its stale publication status. The authors' datasheet documents consent and licence terms, and the dataset has been described in a NeurIPS 2024 paper.*",
+      "amendmentGroup": "994c39df91e0ee",
+      "before": "",
+      "finding": null
+    },
+    {
+      "after": "the quality of that bridge is one contributor to how faithful each expression is.",
+      "amendmentGroup": "a4cef0450739df",
+      "before": "the quality of that bridge decides how faithful each expression is.",
+      "finding": "a4cef0450739df"
+    },
+    {
+      "after": "*Correction, 28 November 2026. An earlier version said only that the project page gives no consent details and repeated its stale publication status. The authors' datasheet documents consent and licence terms, and the dataset has been described in a NeurIPS 2024 paper. It also said the bridge between capture and headset data decides how faithful each expression is; it is one contributor.*",
+      "amendmentGroup": "994c39df91e0ee",
+      "before": "*Correction, 28 November 2026. An earlier version said only that the project page gives no consent details and repeated its stale publication status. The authors' datasheet documents consent and licence terms, and the dataset has been described in a NeurIPS 2024 paper.*",
+      "finding": null
+    }
+  ],
+  "writerEffort": null
+}

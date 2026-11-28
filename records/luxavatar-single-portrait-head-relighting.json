@@ -1,0 +1,160 @@
+{
+  "assessments": [
+    {
+      "basis": "reviewer description",
+      "claim": "Version and attribution",
+      "edition": "main-32",
+      "id": "a3346ce6a0d708",
+      "sources": [
+        "https://arxiv.org/abs/2611.34940v1"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "reviewer description",
+      "claim": "Single portrait, pose, view, illumination",
+      "edition": "main-32",
+      "id": "54367f0e184194",
+      "sources": [
+        "https://sypj-98.github.io/luxavatar/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "reviewer description",
+      "claim": "Proxy and buffers",
+      "edition": "main-32",
+      "id": "343d80ff1d0bf3",
+      "sources": [
+        "https://arxiv.org/html/2611.34940v1"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "reviewer description",
+      "claim": "Shader and training data",
+      "edition": "main-32",
+      "id": "a2d97ca800df2d",
+      "sources": [
+        "https://arxiv.org/abs/2611.34940v1"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "reviewer description",
+      "claim": "Two steps and time context (amended)",
+      "edition": "main-32",
+      "id": "6fae20c9577077",
+      "sources": [
+        "https://arxiv.org/html/2611.34940v1"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "reviewer description",
+      "claim": "Comparisons and scope",
+      "edition": "main-32",
+      "id": "240c1440b03271",
+      "sources": [
+        "https://arxiv.org/html/2611.34940v1"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "reviewer description",
+      "claim": "Editorial date and disclosure",
+      "edition": "main-32",
+      "id": "d4137f55710c11",
+      "sources": [],
+      "verdict": "supported"
+    },
+    {
+      "basis": "first public RSS date",
+      "claim": "Sat, 28 Nov 2026 00:00:00 GMT",
+      "edition": "main-32",
+      "id": "7b31473ba22efb",
+      "sources": [
+        "https://uncanny.news/rss.xml"
+      ],
+      "verdict": "supported"
+    }
+  ],
+  "checkTiming": "Exact revision checked before first publication",
+  "checker": "GPT-6.2 Astra",
+  "checkerEffort": "high",
+  "events": [
+    {
+      "at": "2026-11-28T03:11:23Z",
+      "changes": [],
+      "date": "2026-11-28",
+      "description": "Independent review required changes to the draft before publication.",
+      "effort": "high",
+      "kind": "check",
+      "model": "GPT-6.2 Astra",
+      "release": null,
+      "sources": [
+        "https://arxiv.org/abs/2611.34940v1",
+        "https://sypj-98.github.io/luxavatar/"
+      ],
+      "verdict": "Changes requested before publication"
+    },
+    {
+      "at": "2026-11-28T03:20:59Z",
+      "changes": [],
+      "date": "2026-11-28",
+      "description": "An independently checked revision matched the file released to readers.",
+      "effort": "high",
+      "kind": "check",
+      "model": "GPT-6.2 Astra",
+      "release": null,
+      "sources": [
+        "https://arxiv.org/abs/2611.34940v1",
+        "https://sypj-98.github.io/luxavatar/"
+      ],
+      "verdict": "Passed before publication"
+    },
+    {
+      "at": "2026-11-28T03:23:33Z",
+      "changes": [],
+      "date": "2026-11-28",
+      "description": "First verified public edition.",
+      "effort": "medium",
+      "kind": "publication",
+      "model": "Claude Opus 5.5",
+      "release": "main-32",
+      "sources": [
+        "https://arxiv.org/abs/2611.34940v1",
+        "https://sypj-98.github.io/luxavatar/"
+      ],
+      "verdict": null
+    },
+    {
+      "at": null,
+      "changes": [],
+      "date": "2026-11-28",
+      "description": "The independent claim audit reconciled the assessed copy and its public amendments. Public headline, article text, source links and both dates matched the checked edition.",
+      "effort": "high",
+      "kind": "check",
+      "model": "GPT-6.2 Astra",
+      "release": null,
+      "sources": [
+        "https://arxiv.org/abs/2611.34940v1",
+        "https://sypj-98.github.io/luxavatar/"
+      ],
+      "verdict": "Public copy verified"
+    }
+  ],
+  "findings": [],
+  "firstDraftAt": "2026-11-28T03:05:10Z",
+  "firstRelease": "main-32",
+  "firstVerifiedUTC": "2026-11-28T03:23:33Z",
+  "originalDate": "25 November 2026",
+  "publishedDate": "2026-11-28",
+  "sources": [
+    "https://arxiv.org/abs/2611.34940v1",
+    "https://sypj-98.github.io/luxavatar/"
+  ],
+  "writer": "Claude Opus 5.5",
+  "writerChanges": [],
+  "writerEffort": "medium"
+}

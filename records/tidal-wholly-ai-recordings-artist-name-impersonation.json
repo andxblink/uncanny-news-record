@@ -1,0 +1,211 @@
+{
+  "assessments": [
+    {
+      "basis": "reviewer description",
+      "claim": "Snapshot, diff and amended file identity",
+      "edition": "main-28",
+      "id": "b9ae7473a094ae",
+      "sources": [],
+      "verdict": "supported"
+    },
+    {
+      "basis": "reviewer description",
+      "claim": "2026-11-28",
+      "edition": "main-28",
+      "id": "931dca28c2b528",
+      "sources": [
+        "https://uncanny.news/stories/tidal-wholly-ai-recordings-artist-name-impersonation/"
+      ],
+      "verdict": "administrative"
+    },
+    {
+      "basis": "reviewer description",
+      "claim": null,
+      "edition": "main-28",
+      "id": "10cac0a22024e9",
+      "sources": [],
+      "verdict": "supported"
+    },
+    {
+      "basis": "reviewer description",
+      "claim": "AI writing and claim checking",
+      "edition": "main-28",
+      "id": "d9651d6f067265",
+      "sources": [
+        "https://uncanny.news/legal/ai-disclosure/"
+      ],
+      "verdict": "administrative"
+    },
+    {
+      "basis": "reviewer description",
+      "claim": "Tidal, a streaming service, plans rejection and catalogue removals for wholly AI-generated recordings from 9 December 2026. AI-assisted work remains eligible.",
+      "edition": "main-28",
+      "id": "6651ba83be458a",
+      "sources": [
+        "https://support.tidal.com/hc/en-us/articles/48031883413521-AI-Policy",
+        "https://tidal.com/magazine/article/ai-music-is-banned/1-99745"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "reviewer description",
+      "claim": "24 November 2026 support notice",
+      "edition": "main-28",
+      "id": "817eb1f7554883",
+      "sources": [
+        "https://support.tidal.com/hc/en-us/articles/48031883413521-AI-Policy"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "reviewer description",
+      "claim": "Magazine announcement dated 25 November 2026",
+      "edition": "main-28",
+      "id": "1c18e1f70e2bb3",
+      "sources": [
+        "https://tidal.com/magazine/article/ai-music-is-banned/1-99745"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "reviewer description",
+      "claim": "Labelling and royalty exclusion for full generation alone. Separate grounds for removal.",
+      "edition": "main-28",
+      "id": "627d6e92163acf",
+      "sources": [
+        "https://support.tidal.com/hc/en-us/articles/48031883413521-AI-Policy",
+        "https://tidal.com/magazine/article/ai-music-is-banned/1-99745"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "reviewer description",
+      "claim": "Over 65,000 removals already made for suspected artist-name impersonation",
+      "edition": "main-28",
+      "id": "71a8e021e86dea",
+      "sources": [
+        "https://tidal.com/magazine/article/ai-music-is-banned/1-99745"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "reviewer description",
+      "claim": "Approximately 27 million tracks tagged at announcement. Distinct from prior takedowns and future removals. No count of cloned voices.",
+      "edition": "main-28",
+      "id": "99f28b2198e550",
+      "sources": [
+        "https://support.tidal.com/hc/en-us/articles/48031883413521-AI-Policy",
+        "https://tidal.com/magazine/article/ai-music-is-banned/1-99745"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "reviewer description",
+      "claim": "Secondary attribution and citation removed",
+      "edition": "main-28",
+      "id": "cdf6e0741c12ce",
+      "sources": [
+        "https://www.techradar.com/audio/audio-streaming/tidal-says-its-banning-ai-music-from-december-streaming-giant-will-delete-27-million-songs-from-its-library-and-reject-80-000-ai-generated-tracks-a-day"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "reviewer description",
+      "claim": "Route for contesting an incorrect flag",
+      "edition": "main-28",
+      "id": "6948f986eaba9c",
+      "sources": [
+        "https://support.tidal.com/hc/en-us/articles/48031883413521-AI-Policy"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "first public RSS date",
+      "claim": "Sat, 28 Nov 2026 00:00:00 GMT",
+      "edition": "main-28",
+      "id": "b5f3f30f861fed",
+      "sources": [
+        "https://uncanny.news/rss.xml"
+      ],
+      "verdict": "supported"
+    }
+  ],
+  "checkTiming": "Exact revision checked before first publication",
+  "checker": "GPT-6.2 Astra",
+  "checkerEffort": "high",
+  "events": [
+    {
+      "at": "2026-11-28T03:03:08Z",
+      "changes": [],
+      "date": "2026-11-28",
+      "description": "Independent review required changes to the draft before publication.",
+      "effort": "high",
+      "kind": "check",
+      "model": "GPT-6.2 Astra",
+      "release": null,
+      "sources": [
+        "https://support.tidal.com/hc/en-us/articles/48031883413521-AI-Policy",
+        "https://tidal.com/magazine/article/ai-music-is-banned/1-99745"
+      ],
+      "verdict": "Changes requested before publication"
+    },
+    {
+      "at": "2026-11-28T03:07:20Z",
+      "changes": [],
+      "date": "2026-11-28",
+      "description": "An independently checked revision matched the file released to readers.",
+      "effort": "high",
+      "kind": "check",
+      "model": "GPT-6.2 Astra",
+      "release": null,
+      "sources": [
+        "https://support.tidal.com/hc/en-us/articles/48031883413521-AI-Policy",
+        "https://tidal.com/magazine/article/ai-music-is-banned/1-99745"
+      ],
+      "verdict": "Passed before publication"
+    },
+    {
+      "at": "2026-11-28T03:15:38Z",
+      "changes": [],
+      "date": "2026-11-28",
+      "description": "First verified public edition.",
+      "effort": "medium",
+      "kind": "publication",
+      "model": "Claude Opus 5.5",
+      "release": "main-28",
+      "sources": [
+        "https://support.tidal.com/hc/en-us/articles/48031883413521-AI-Policy",
+        "https://tidal.com/magazine/article/ai-music-is-banned/1-99745"
+      ],
+      "verdict": null
+    },
+    {
+      "at": null,
+      "changes": [],
+      "date": "2026-11-28",
+      "description": "The independent claim audit reconciled the assessed copy and its public amendments. Public headline, article text, source links and both dates matched the checked edition.",
+      "effort": "high",
+      "kind": "check",
+      "model": "GPT-6.2 Astra",
+      "release": null,
+      "sources": [
+        "https://support.tidal.com/hc/en-us/articles/48031883413521-AI-Policy",
+        "https://tidal.com/magazine/article/ai-music-is-banned/1-99745"
+      ],
+      "verdict": "Public copy verified"
+    }
+  ],
+  "findings": [],
+  "firstDraftAt": null,
+  "firstRelease": "main-28",
+  "firstVerifiedUTC": "2026-11-28T03:15:38Z",
+  "originalDate": "24 November 2026",
+  "publishedDate": "2026-11-28",
+  "sources": [
+    "https://support.tidal.com/hc/en-us/articles/48031883413521-AI-Policy",
+    "https://tidal.com/magazine/article/ai-music-is-banned/1-99745"
+  ],
+  "writer": "Claude Opus 5.5",
+  "writerChanges": [],
+  "writerEffort": "medium"
+}

@@ -1,0 +1,394 @@
+{
+  "assessments": [
+    {
+      "basis": "recorded claim wording",
+      "claim": "What Gemini's first SynthID image check could and could not establish",
+      "edition": "main-21",
+      "id": "267071ba0ad757",
+      "sources": [
+        "https://blog.google/innovation-and-ai/products/ai-image-verification-gemini-app/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "2025-11-20",
+      "edition": "main-21",
+      "id": "d477b8685df806",
+      "sources": [
+        "https://blog.google/innovation-and-ai/products/ai-image-verification-gemini-app/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "In November 2025 Google let Gemini users ask whether Google AI made or edited an image, by checking for its SynthID watermark.",
+      "edition": "main-21",
+      "id": "60f37a183779f1",
+      "sources": [
+        "https://blog.google/innovation-and-ai/products/ai-image-verification-gemini-app/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "On 20 November 2025, Google announced that people could upload an image to the Gemini app and ask whether it was generated or edited by Google AI.",
+      "edition": "main-21",
+      "id": "2f50f860dc8834",
+      "sources": [
+        "https://blog.google/innovation-and-ai/products/ai-image-verification-gemini-app/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "In its [announcement](https://blog.google/innovation-and-ai/products/ai-image-verification-gemini-app/), the company said Gemini would check for SynthID, Google's digital watermarking technology that \"embeds imperceptible signals into AI-generated content,\" and answer with added context.",
+      "edition": "main-21",
+      "id": "ade1c0d10fc139",
+      "sources": [
+        "https://blog.google/innovation-and-ai/products/ai-image-verification-gemini-app/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "Google described the process in two steps.",
+      "edition": "main-21",
+      "id": "5257038d4cb7c4",
+      "sources": [
+        "https://blog.google/innovation-and-ai/products/ai-image-verification-gemini-app/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "A user uploads an image and asks a question such as \"Was this created with Google AI?\" or \"Is this AI-generated?\" Then, according to the [post](https://blog.google/innovation-and-ai/products/ai-image-verification-gemini-app/), Gemini checks the image for the SynthID watermark and adds its own reasoning to give the user more context about what they found online.",
+      "edition": "main-21",
+      "id": "5e869d74abc670",
+      "sources": [
+        "https://blog.google/innovation-and-ai/products/ai-image-verification-gemini-app/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "That makes the answer a mix of two things.",
+      "edition": "main-21",
+      "id": "c422394a91aa37",
+      "sources": [
+        "https://blog.google/innovation-and-ai/products/ai-image-verification-gemini-app/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "One is a technical signal: whether the hidden watermark is present.",
+      "edition": "main-21",
+      "id": "43e871efcfc916",
+      "sources": [
+        "https://blog.google/innovation-and-ai/products/ai-image-verification-gemini-app/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "The other is the model's own reasoning around it.",
+      "edition": "main-21",
+      "id": "972f7b592c7637",
+      "sources": [
+        "https://blog.google/innovation-and-ai/products/ai-image-verification-gemini-app/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "The question Google framed was narrow: was this image made or edited by Google's own AI?",
+      "edition": "main-21",
+      "id": "7e9aa2d32dbe3e",
+      "sources": [
+        "https://blog.google/innovation-and-ai/products/ai-image-verification-gemini-app/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "Images first, other formats later",
+      "edition": "main-21",
+      "id": "c2f456ea367f97",
+      "sources": [
+        "https://blog.google/innovation-and-ai/products/ai-image-verification-gemini-app/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "At launch the check covered images.",
+      "edition": "main-21",
+      "id": "7a5270d468cc79",
+      "sources": [
+        "https://blog.google/innovation-and-ai/products/ai-image-verification-gemini-app/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "Video and audio were plans.",
+      "edition": "main-21",
+      "id": "f381a55b82232c",
+      "sources": [
+        "https://blog.google/innovation-and-ai/products/ai-image-verification-gemini-app/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "Google wrote that it planned to extend SynthID verification beyond images to formats such as video and audio.",
+      "edition": "main-21",
+      "id": "4ffba273bc8a30",
+      "sources": [
+        "https://blog.google/innovation-and-ai/products/ai-image-verification-gemini-app/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "The same post announced something different: C2PA metadata.",
+      "edition": "main-21",
+      "id": "dcbe63586bd844",
+      "sources": [
+        "https://blog.google/innovation-and-ai/products/ai-image-verification-gemini-app/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "Images generated by Nano Banana Pro (Gemini 3 Pro Image) in the Gemini app, Vertex AI and Google Ads would start carrying embedded C2PA metadata.",
+      "edition": "main-21",
+      "id": "a460130dfea649",
+      "sources": [
+        "https://blog.google/innovation-and-ai/products/ai-image-verification-gemini-app/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "The two are easy to confuse.",
+      "edition": "main-21",
+      "id": "649fceecafe150",
+      "sources": [
+        "https://blog.google/innovation-and-ai/products/ai-image-verification-gemini-app/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "SynthID is a watermark inside the content itself.",
+      "edition": "main-21",
+      "id": "1ac5dd75356775",
+      "sources": [
+        "https://blog.google/innovation-and-ai/products/ai-image-verification-gemini-app/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "C2PA metadata is information embedded alongside the image that records how it was created.",
+      "edition": "main-21",
+      "id": "aaab12df35ad64",
+      "sources": [
+        "https://blog.google/innovation-and-ai/products/ai-image-verification-gemini-app/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "Google treated them as distinct tools in the announcement, and they answer the question in different ways.",
+      "edition": "main-21",
+      "id": "701eac6f34cb2e",
+      "sources": [
+        "https://blog.google/innovation-and-ai/products/ai-image-verification-gemini-app/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "For anyone trying to judge whether a face is real, the limits of this check matter more than its reach.",
+      "edition": "main-21",
+      "id": "46403fcc7ad62a",
+      "sources": [
+        "https://blog.google/innovation-and-ai/products/ai-image-verification-gemini-app/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "A positive result points to Google's own tools.",
+      "edition": "main-21",
+      "id": "bf8df3ec6af2a4",
+      "sources": [
+        "https://blog.google/innovation-and-ai/products/ai-image-verification-gemini-app/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "A missing Google mark says only that the check did not find one.",
+      "edition": "main-21",
+      "id": "04b0d1ecd6c206",
+      "sources": [
+        "https://blog.google/innovation-and-ai/products/ai-image-verification-gemini-app/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "It cannot establish that an image depicts a real person, because the check, as announced, looked only for Google's watermark.",
+      "edition": "main-21",
+      "id": "34ce0f808cc3bb",
+      "sources": [
+        "https://blog.google/innovation-and-ai/products/ai-image-verification-gemini-app/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "The check also did not identify who is in a picture.",
+      "edition": "main-21",
+      "id": "e24340e23ddd4f",
+      "sources": [
+        "https://blog.google/innovation-and-ai/products/ai-image-verification-gemini-app/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "It answers a question about the image's origin, not about the person shown.",
+      "edition": "main-21",
+      "id": "e76e771cb504cd",
+      "sources": [
+        "https://blog.google/innovation-and-ai/products/ai-image-verification-gemini-app/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "A portrait could be a genuine photo, an image from a generator that leaves no SynthID mark, or something in between, and a negative result would not tell those apart.",
+      "edition": "main-21",
+      "id": "e2ac2930e51063",
+      "sources": [
+        "https://blog.google/innovation-and-ai/products/ai-image-verification-gemini-app/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "A check built this way can give a useful answer about content from Google's tools, and very little about anything else.",
+      "edition": "main-21",
+      "id": "83b8f22edc67a4",
+      "sources": [
+        "https://blog.google/innovation-and-ai/products/ai-image-verification-gemini-app/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "Google's announcement was explicit about the scope: images, made or edited by Google AI.",
+      "edition": "main-21",
+      "id": "9951263e6e6788",
+      "sources": [
+        "https://blog.google/innovation-and-ai/products/ai-image-verification-gemini-app/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "- [Google: How we're bringing AI image verification to the Gemini app](https://blog.google/innovation-and-ai/products/ai-image-verification-gemini-app/), 20 November 2025",
+      "edition": "main-21",
+      "id": "be9a8b943eb09f",
+      "sources": [
+        "https://blog.google/innovation-and-ai/products/ai-image-verification-gemini-app/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "first public RSS date",
+      "claim": "Fri, 27 Nov 2026 00:00:00 GMT",
+      "edition": "main-21",
+      "id": "593dd36743383f",
+      "sources": [
+        "https://uncanny.news/rss.xml"
+      ],
+      "verdict": "supported"
+    }
+  ],
+  "checkTiming": "Independent public-copy audit; first-publication check timing unconfirmed",
+  "checker": "GPT-6.2 Astra",
+  "checkerEffort": "high",
+  "events": [
+    {
+      "at": "2026-11-27T22:30:57Z",
+      "changes": [],
+      "date": "2026-11-27",
+      "description": "First verified public edition.",
+      "effort": null,
+      "kind": "publication",
+      "model": "Claude Opus 5.5",
+      "release": "main-09",
+      "sources": [
+        "https://blog.google/innovation-and-ai/products/ai-image-verification-gemini-app/"
+      ],
+      "verdict": null
+    },
+    {
+      "at": "2026-11-27T22:49:55Z",
+      "changes": [
+        {
+          "after": "20 November 2025",
+          "before": "",
+          "field": "Original date"
+        },
+        {
+          "after": "Google described the process in two steps. A user uploads an image and asks a question such as “Was this created with Google AI?” or “Is this AI-generated?” Then, according to the post, Gemini checks the image for the SynthID watermark and adds its own reasoning to give the user more context about what they found online.",
+          "before": "Google described the process in two steps. A user uploads an image and asks a question such as “Was this created with Google AI?” or “Is this AI-generated?” Then, according to the post, Gemini checks the image for the SynthID watermark and adds its own reasoning to give the user more context about what they found online. The screenshot above shows the passage where Google set out these steps.",
+          "field": "Article text"
+        }
+      ],
+      "date": "2026-11-27",
+      "description": "The published article changed in this edition.",
+      "effort": null,
+      "kind": "revision",
+      "model": null,
+      "release": "main-14",
+      "sources": [
+        "https://blog.google/innovation-and-ai/products/ai-image-verification-gemini-app/"
+      ],
+      "verdict": null
+    },
+    {
+      "at": null,
+      "changes": [],
+      "date": "2026-11-28",
+      "description": "The independent claim audit reconciled the assessed copy and its public amendments. Public headline, article text, source links and both dates matched the checked edition.",
+      "effort": "high",
+      "kind": "check",
+      "model": "GPT-6.2 Astra",
+      "release": null,
+      "sources": [
+        "https://blog.google/innovation-and-ai/products/ai-image-verification-gemini-app/"
+      ],
+      "verdict": "Public copy verified"
+    }
+  ],
+  "findings": [],
+  "firstDraftAt": "2026-11-27T22:23:10Z",
+  "firstRelease": "main-09",
+  "firstVerifiedUTC": "2026-11-27T22:30:57Z",
+  "originalDate": "20 November 2025",
+  "publishedDate": "2026-11-27",
+  "sources": [
+    "https://blog.google/innovation-and-ai/products/ai-image-verification-gemini-app/"
+  ],
+  "writer": "Claude Opus 5.5",
+  "writerChanges": [],
+  "writerEffort": null
+}

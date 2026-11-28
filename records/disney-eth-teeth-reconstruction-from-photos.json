@@ -1,0 +1,448 @@
+{
+  "assessments": [
+    {
+      "basis": "recorded claim wording",
+      "claim": "Disney and ETH researchers rebuilt a person's teeth from a few photos",
+      "edition": "main-21",
+      "id": "f4e2179cd9ad3b",
+      "sources": [
+        "https://studios.disneyresearch.com/2016/11/11/model-based-teeth-reconstruction/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "originalDate: \"2016-11-11\"",
+      "edition": "main-21",
+      "id": "f9834315d8774c",
+      "sources": [
+        "https://studios.disneyresearch.com/2016/11/11/model-based-teeth-reconstruction/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "A 2016 paper fitted a tooth model learned from dental scans to mouth photos, matching visible teeth and filling in hidden ones.",
+      "edition": "main-21",
+      "id": "4cfe9cbf40bcfd",
+      "sources": [
+        "https://studios.disneyresearch.com/2016/11/11/model-based-teeth-reconstruction/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "A 2016 paper from Disney Research, ETH Zürich and the Max Planck Institute for Informatics presented a way to reconstruct a specific person's full tooth row from a sparse set of photographs of the mouth.",
+      "edition": "main-21",
+      "id": "8916bad4f759da",
+      "sources": [
+        "https://studios.disneyresearch.com/2016/11/11/model-based-teeth-reconstruction/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "The work appeared at ACM SIGGRAPH Asia 2016 and is listed on the [Disney Research Studios publication page](https://studios.disneyresearch.com/2016/11/11/model-based-teeth-reconstruction/).",
+      "edition": "main-21",
+      "id": "b04ffac0b6e08a",
+      "sources": [
+        "https://studios.disneyresearch.com/2016/11/11/model-based-teeth-reconstruction/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "The page lists seven authors, among them Chenglei Wu of ETH Zürich and Derek Bradley and Thabo Beeler of Disney Research.",
+      "edition": "main-21",
+      "id": "6b253e5d50f2e5",
+      "sources": [
+        "https://studios.disneyresearch.com/2016/11/11/model-based-teeth-reconstruction/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "The [abstract](https://studios.disneyresearch.com/2016/11/11/model-based-teeth-reconstruction/) notes that image-based methods could already capture detailed geometry of whole faces and of regions such as hair, eyes and eyelids.",
+      "edition": "main-21",
+      "id": "3f403bd028b576",
+      "sources": [
+        "https://studios.disneyresearch.com/2016/11/11/model-based-teeth-reconstruction/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "The mouth cavity, and teeth in particular, had received very little attention.",
+      "edition": "main-21",
+      "id": "16399faf45a112",
+      "sources": [
+        "https://studios.disneyresearch.com/2016/11/11/model-based-teeth-reconstruction/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "The authors write that accurate teeth are essential if a digital face is to show facial expressions realistically.",
+      "edition": "main-21",
+      "id": "bdd32df1faefef",
+      "sources": [
+        "https://studios.disneyresearch.com/2016/11/11/model-based-teeth-reconstruction/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "At the time, they say, high-quality face animation relied on tooth row models created by tedious manual work.",
+      "edition": "main-21",
+      "id": "7c81cbc941128a",
+      "sources": [
+        "https://studios.disneyresearch.com/2016/11/11/model-based-teeth-reconstruction/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "Dental intra-oral scanners existed, but the paper describes them as invasive, expensive, cumbersome to use and not readily available.",
+      "edition": "main-21",
+      "id": "fc4334ec37c146",
+      "sources": [
+        "https://studios.disneyresearch.com/2016/11/11/model-based-teeth-reconstruction/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "The approach starts from a parametric tooth row prior learned from high-quality dental scans.",
+      "edition": "main-21",
+      "id": "0ae51ba7322ad2",
+      "sources": [
+        "https://studios.disneyresearch.com/2016/11/11/model-based-teeth-reconstruction/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "In plain terms, the system has a statistical idea of what tooth rows look like before it sees any photo of the person.",
+      "edition": "main-21",
+      "id": "9d2f55b795b209",
+      "sources": [
+        "https://studios.disneyresearch.com/2016/11/11/model-based-teeth-reconstruction/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "The method works inside photogrammetric multi-camera setups used for whole faces.",
+      "edition": "main-21",
+      "id": "c7c69247a09034",
+      "sources": [
+        "https://studios.disneyresearch.com/2016/11/11/model-based-teeth-reconstruction/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "The abstract adds that it also allows teeth modelling from normal uncalibrated photographs and even short videos captured with a mobile phone.",
+      "edition": "main-21",
+      "id": "a3c75fded450f0",
+      "sources": [
+        "https://studios.disneyresearch.com/2016/11/11/model-based-teeth-reconstruction/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "The paper presents a tool for digital faces.",
+      "edition": "main-21",
+      "id": "cfc093dac1adb3",
+      "sources": [
+        "https://studios.disneyresearch.com/2016/11/11/model-based-teeth-reconstruction/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "The publication page makes no claim about clinical accuracy or treatment, and none is made here.",
+      "edition": "main-21",
+      "id": "12a09987db8faf",
+      "sources": [
+        "https://studios.disneyresearch.com/2016/11/11/model-based-teeth-reconstruction/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "- [Disney Research Studios: Model-Based Teeth Reconstruction](https://studios.disneyresearch.com/2016/11/11/model-based-teeth-reconstruction/), ACM SIGGRAPH Asia 2016, 11 November 2016",
+      "edition": "main-21",
+      "id": "011234c922c7b8",
+      "sources": [
+        "https://studios.disneyresearch.com/2016/11/11/model-based-teeth-reconstruction/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "Teeth are a small part of a face, but they show every time a digital character speaks or smiles.",
+      "edition": "main-21",
+      "id": "4de907ce85e27f",
+      "sources": [
+        "https://studios.disneyresearch.com/2016/11/11/model-based-teeth-reconstruction/"
+      ],
+      "verdict": "not supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "That matters for realism.",
+      "edition": "main-21",
+      "id": "e5e404f8736800",
+      "sources": [
+        "https://studios.disneyresearch.com/2016/11/11/model-based-teeth-reconstruction/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "A model-based reconstruction step then fits teeth to the photographs so that, in the authors' words, \"visible teeth are accurately matched and occluded teeth plausibly synthesized.\" The second half of that sentence is the important one.",
+      "edition": "main-21",
+      "id": "70693967305c0f",
+      "sources": [
+        "https://studios.disneyresearch.com/2016/11/11/model-based-teeth-reconstruction/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "Teeth hidden from the camera are not measured.",
+      "edition": "main-21",
+      "id": "5b35f6153b8349",
+      "sources": [
+        "https://studios.disneyresearch.com/2016/11/11/model-based-teeth-reconstruction/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "They are filled in by the model so that the result is plausible.",
+      "edition": "main-21",
+      "id": "2e92a98780426c",
+      "sources": [
+        "https://studios.disneyresearch.com/2016/11/11/model-based-teeth-reconstruction/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "The tooth row it produces is partly observed and partly inferred, which is a sensible trade for animation but different from a scan made for diagnosis.",
+      "edition": "main-21",
+      "id": "d1847fd8473997",
+      "sources": [
+        "https://studios.disneyresearch.com/2016/11/11/model-based-teeth-reconstruction/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "For viewers judging a synthetic face, the paper is a reminder of how much of a convincing digital human is reconstructed rather than recorded.",
+      "edition": "main-21",
+      "id": "678ea4f5387ef5",
+      "sources": [
+        "https://studios.disneyresearch.com/2016/11/11/model-based-teeth-reconstruction/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "A smile on screen can combine teeth that a camera saw with teeth a model predicted, and the two are meant to be indistinguishable.",
+      "edition": "main-21",
+      "id": "5bfb5dc3f4d2a6",
+      "sources": [
+        "https://studios.disneyresearch.com/2016/11/11/model-based-teeth-reconstruction/"
+      ],
+      "verdict": "partly"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "pubDate: 2026-11-27",
+      "edition": "main-21",
+      "id": "96a08f7de9ee36",
+      "sources": [
+        "https://uncanny.news/rss.xml"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "The gap in face capture",
+      "edition": "main-21",
+      "id": "1f234cd161a40a",
+      "sources": [
+        "https://studios.disneyresearch.com/2016/11/11/model-based-teeth-reconstruction/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "A model fills in what the camera misses",
+      "edition": "main-21",
+      "id": "1f45fcfef71f32",
+      "sources": [
+        "https://studios.disneyresearch.com/2016/11/11/model-based-teeth-reconstruction/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "A graphics result, not a dental record",
+      "edition": "main-21",
+      "id": "85e656287e7155",
+      "sources": [
+        "https://studios.disneyresearch.com/2016/11/11/model-based-teeth-reconstruction/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "first public RSS date",
+      "claim": "Fri, 27 Nov 2026 00:00:00 GMT",
+      "edition": "main-21",
+      "id": "044800a8d3caae",
+      "sources": [
+        "https://uncanny.news/rss.xml"
+      ],
+      "verdict": "supported"
+    }
+  ],
+  "checkTiming": "Independent public-copy audit; first-publication check timing unconfirmed",
+  "checker": "GPT-6.2 Astra",
+  "checkerEffort": "high",
+  "events": [
+    {
+      "at": "2026-11-27T22:36:49Z",
+      "changes": [],
+      "date": "2026-11-27",
+      "description": "First verified public edition.",
+      "effort": null,
+      "kind": "publication",
+      "model": "Claude Opus 5.5",
+      "release": "main-12",
+      "sources": [
+        "https://studios.disneyresearch.com/2016/11/11/model-based-teeth-reconstruction/"
+      ],
+      "verdict": null
+    },
+    {
+      "at": "2026-11-27T22:49:55Z",
+      "changes": [
+        {
+          "after": "11 November 2016",
+          "before": "",
+          "field": "Original date"
+        }
+      ],
+      "date": "2026-11-27",
+      "description": "The byline’s original date was added or clarified.",
+      "effort": null,
+      "kind": "revision",
+      "model": null,
+      "release": "main-14",
+      "sources": [
+        "https://studios.disneyresearch.com/2016/11/11/model-based-teeth-reconstruction/"
+      ],
+      "verdict": null
+    },
+    {
+      "at": "2026-11-28T03:57:23Z",
+      "changes": [
+        {
+          "after": "Teeth are a small part of a face, but they can be visible when a digital character speaks or smiles. A 2016 paper from Disney Research, ETH Zürich and the Max Planck Institute for Informatics presented a way to reconstruct a specific person’s full tooth row from a sparse set of photographs of the mouth. The work appeared at ACM SIGGRAPH Asia 2016 and is listed on the Disney Research Studios publication page.",
+          "before": "Teeth are a small part of a face, but they show every time a digital character speaks or smiles. A 2016 paper from Disney Research, ETH Zürich and the Max Planck Institute for Informatics presented a way to reconstruct a specific person’s full tooth row from a sparse set of photographs of the mouth. The work appeared at ACM SIGGRAPH Asia 2016 and is listed on the Disney Research Studios publication page.",
+          "field": "Article text"
+        },
+        {
+          "after": "Correction, 28 November 2026. An earlier version said teeth show every time a character speaks or smiles.",
+          "before": "",
+          "field": "Published notice"
+        }
+      ],
+      "date": "2026-11-28",
+      "description": "Correction, 28 November 2026. An earlier version said teeth show every time a character speaks or smiles.",
+      "effort": "medium",
+      "kind": "revision",
+      "model": "Claude Opus 5.5",
+      "release": "main-34",
+      "sources": [
+        "https://studios.disneyresearch.com/2016/11/11/model-based-teeth-reconstruction/"
+      ],
+      "verdict": null
+    },
+    {
+      "at": null,
+      "changes": [],
+      "date": "2026-11-28",
+      "description": "The independent claim audit reconciled the assessed copy and its public amendments. Public headline, article text, source links and both dates matched the checked edition.",
+      "effort": "high",
+      "kind": "check",
+      "model": "GPT-6.2 Astra",
+      "release": null,
+      "sources": [
+        "https://studios.disneyresearch.com/2016/11/11/model-based-teeth-reconstruction/"
+      ],
+      "verdict": "Public copy verified"
+    }
+  ],
+  "findings": [
+    {
+      "changes": [
+        {
+          "after": "but they can be visible when a digital character speaks or smiles.",
+          "before": "but they show every time a digital character speaks or smiles.",
+          "field": "Article text"
+        }
+      ],
+      "claim": "Teeth are a small part of a face, but they show every time a digital character speaks or smiles.",
+      "disposition": "Writer amendment recorded",
+      "flaggedAt": "2026-11-28T03:33:47Z",
+      "flagger": "GPT-6.2 Astra",
+      "flaggerEffort": "high",
+      "id": "4de907ce85e27f",
+      "reason": "Correction, 28 November 2026. An earlier version said teeth show every time a character speaks or smiles.",
+      "recordScope": "Public release",
+      "release": "main-34",
+      "rewriteCommitsAt": [
+        "2026-11-28T03:42:31Z"
+      ],
+      "rewriter": "Claude Opus 5.5",
+      "rewriterEffort": "medium",
+      "rewrittenAt": "2026-11-28T03:42:31Z",
+      "sourceLocators": [],
+      "sources": [
+        "https://studios.disneyresearch.com/2016/11/11/model-based-teeth-reconstruction/"
+      ],
+      "verdict": "not supported",
+      "verifiedLiveAt": "2026-11-28T03:57:23Z"
+    }
+  ],
+  "firstDraftAt": null,
+  "firstRelease": "main-12",
+  "firstVerifiedUTC": "2026-11-27T22:36:49Z",
+  "originalDate": "11 November 2016",
+  "publishedDate": "2026-11-27",
+  "sources": [
+    "https://studios.disneyresearch.com/2016/11/11/model-based-teeth-reconstruction/"
+  ],
+  "writer": "Claude Opus 5.5",
+  "writerChanges": [
+    {
+      "after": "but they can be visible when a digital character speaks or smiles.",
+      "amendmentGroup": "4de907ce85e27f",
+      "before": "but they show every time a digital character speaks or smiles.",
+      "finding": "4de907ce85e27f"
+    },
+    {
+      "after": "*Correction, 28 November 2026. An earlier version said teeth show every time a character speaks or smiles.*",
+      "amendmentGroup": "d8b16e1bae1b21",
+      "before": "",
+      "finding": null
+    }
+  ],
+  "writerEffort": null
+}

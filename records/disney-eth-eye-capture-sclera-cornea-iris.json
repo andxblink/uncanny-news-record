@@ -1,0 +1,486 @@
+{
+  "assessments": [
+    {
+      "basis": "recorded claim wording",
+      "claim": "Disney and ETH researchers captured the eye as three different materials",
+      "edition": "main-21",
+      "id": "3ae211f315d8e1",
+      "sources": [
+        "https://studios.disneyresearch.com/2014/11/19/high-quality-capture-of-eyes/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "originalDate: \"2014-11-19\"",
+      "edition": "main-21",
+      "id": "bd911a1ec55d1f",
+      "sources": [
+        "https://studios.disneyresearch.com/2014/11/19/high-quality-capture-of-eyes/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "A 2014 Disney Research paper reconstructed the sclera, cornea and iris separately, because each part of the eye looks and behaves differently.",
+      "edition": "main-21",
+      "id": "009e2447885ae0",
+      "sources": [
+        "https://studios.disneyresearch.com/2014/11/19/high-quality-capture-of-eyes/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "A 2014 paper from Disney Research and ETH Zürich argued that this misses something, and proposed a capture system that rebuilds each visible part of a real eye on its own terms.",
+      "edition": "main-21",
+      "id": "eb9cb13f14e73b",
+      "sources": [
+        "https://studios.disneyresearch.com/2014/11/19/high-quality-capture-of-eyes/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "The work, presented at ACM SIGGRAPH Asia 2014 and listed on the [Disney Research Studios publication page](https://studios.disneyresearch.com/2014/11/19/high-quality-capture-of-eyes/) states that there is \"a lot of individuality to every eye.\"",
+      "edition": "main-21",
+      "id": "8d63c745632036",
+      "sources": [
+        "https://studios.disneyresearch.com/2014/11/19/high-quality-capture-of-eyes/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "The authors are Pascal Berard, Derek Bradley, Maurizio Nitti, Thabo Beeler and Markus Gross, with affiliations at Disney Research and ETH Zürich.",
+      "edition": "main-21",
+      "id": "263ca0e1c4982e",
+      "sources": [
+        "https://studios.disneyresearch.com/2014/11/19/high-quality-capture-of-eyes/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "According to the [abstract](https://studios.disneyresearch.com/2014/11/19/high-quality-capture-of-eyes/), the system reconstructs all the visible parts of the eye: the white sclera, the transparent cornea and the coloured iris, which deforms non-rigidly.",
+      "edition": "main-21",
+      "id": "bb917709491107",
+      "sources": [
+        "https://studios.disneyresearch.com/2014/11/19/high-quality-capture-of-eyes/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "These parts do not look alike to a camera.",
+      "edition": "main-21",
+      "id": "22298e41ef0556",
+      "sources": [
+        "https://studios.disneyresearch.com/2014/11/19/high-quality-capture-of-eyes/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "The iris changes shape as the pupil opens and closes.",
+      "edition": "main-21",
+      "id": "a8b7a7c9b93697",
+      "sources": [
+        "https://studios.disneyresearch.com/2014/11/19/high-quality-capture-of-eyes/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "The researchers write that the components \"exhibit very different appearance properties.\" Their answer is a hybrid reconstruction method that handles each part individually while respecting how the parts depend on one another.",
+      "edition": "main-21",
+      "id": "4c64fd1f1c95ae",
+      "sources": [
+        "https://studios.disneyresearch.com/2014/11/19/high-quality-capture-of-eyes/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "The result, the abstract says, is a complete model of both shape and texture that changes over time, which the authors describe as captured at an unprecedented level of detail.",
+      "edition": "main-21",
+      "id": "870b88d916c6f0",
+      "sources": [
+        "https://studios.disneyresearch.com/2014/11/19/high-quality-capture-of-eyes/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "The team frames the work as a tool for graphics.",
+      "edition": "main-21",
+      "id": "059cad22524569",
+      "sources": [
+        "https://studios.disneyresearch.com/2014/11/19/high-quality-capture-of-eyes/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "The authors go further and say they expect the findings to change their field's current assumptions about human eyes, and the way eyes are modelled in the future.",
+      "edition": "main-21",
+      "id": "eb125592454e8e",
+      "sources": [
+        "https://studios.disneyresearch.com/2014/11/19/high-quality-capture-of-eyes/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "That is the researchers' own expectation, not a measured outcome.",
+      "edition": "main-21",
+      "id": "65a98754d91477",
+      "sources": [
+        "https://studios.disneyresearch.com/2014/11/19/high-quality-capture-of-eyes/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "The publication describes how to acquire eye detail.",
+      "edition": "main-21",
+      "id": "ac9621c759af49",
+      "sources": [
+        "https://studios.disneyresearch.com/2014/11/19/high-quality-capture-of-eyes/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "It does not report a test of whether viewers judge a digital face as more real when its eyes are captured this way.",
+      "edition": "main-21",
+      "id": "1e7e81e7424c0a",
+      "sources": [
+        "https://studios.disneyresearch.com/2014/11/19/high-quality-capture-of-eyes/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "Detail in a model and a viewer's sense of presence are separate questions, and the abstract addresses only the first.",
+      "edition": "main-21",
+      "id": "c0ba9150ff61b2",
+      "sources": [
+        "https://studios.disneyresearch.com/2014/11/19/high-quality-capture-of-eyes/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "Even so, the paper makes a point that matters for anyone judging synthetic faces.",
+      "edition": "main-21",
+      "id": "499420e9fa6aba",
+      "sources": [
+        "https://studios.disneyresearch.com/2014/11/19/high-quality-capture-of-eyes/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "- [Disney Research Studios: High-Quality Capture of Eyes](https://studios.disneyresearch.com/2014/11/19/high-quality-capture-of-eyes/), ACM SIGGRAPH Asia 2014, 19 November 2014",
+      "edition": "main-21",
+      "id": "e1eaeee0c4d741",
+      "sources": [
+        "https://studios.disneyresearch.com/2014/11/19/high-quality-capture-of-eyes/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "Close-up of a human eye showing iris texture and the fine red vessels running over the white sclera.",
+      "edition": "main-21",
+      "id": "b7a85173302107",
+      "sources": [
+        "https://commons.wikimedia.org/wiki/File:Human_eye_with_blood_vessels.jpg"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "ROTFLOLEB, CC BY-SA 3.0, via Wikimedia Commons",
+      "edition": "main-21",
+      "id": "3fac95201cdcbc",
+      "sources": [
+        "https://commons.wikimedia.org/wiki/File:Human_eye_with_blood_vessels.jpg"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "Digital eyes are often built from a generic template.",
+      "edition": "main-21",
+      "id": "5a4f23586623e6",
+      "sources": [
+        "https://disneyresearch.s3.amazonaws.com/wp-content/uploads/20141203013516/High-Quality-Capture-of-Eyes-Pub-Paper.pdf"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "The sclera is opaque and white.",
+      "edition": "main-21",
+      "id": "c8e3e79beb7a64",
+      "sources": [
+        "https://disneyresearch.s3.amazonaws.com/wp-content/uploads/20141203013516/High-Quality-Capture-of-Eyes-Pub-Paper.pdf"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "The cornea is transparent, so a camera sees through it rather than its surface.",
+      "edition": "main-21",
+      "id": "71723a50023819",
+      "sources": [
+        "https://disneyresearch.s3.amazonaws.com/wp-content/uploads/20141203013516/High-Quality-Capture-of-Eyes-Pub-Paper.pdf"
+      ],
+      "verdict": "partly"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "The captured eyes, the authors write, will \"enable the creation of more believable digital humans.\" They also name possible uses outside computer graphics, such as ophthalmology.",
+      "edition": "main-21",
+      "id": "bf19ff4182386c",
+      "sources": [
+        "https://studios.disneyresearch.com/2014/11/19/high-quality-capture-of-eyes/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "The page offers a downloadable eye capture dataset alongside the paper.",
+      "edition": "main-21",
+      "id": "998b999c85520f",
+      "sources": [
+        "https://studios.disneyresearch.com/2014/11/19/high-quality-capture-of-eyes/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "Eyes draw attention, and a convincing eye is not one surface but several materials, each of which light treats differently.",
+      "edition": "main-21",
+      "id": "f6542521c6db63",
+      "sources": [
+        "https://studios.disneyresearch.com/2014/11/19/high-quality-capture-of-eyes/"
+      ],
+      "verdict": "partly"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "A digital eye that renders the cornea, sclera and iris with one shortcut leaves differences that a capture system like this one was designed to record.",
+      "edition": "main-21",
+      "id": "d6ceb0f156d93e",
+      "sources": [
+        "https://disneyresearch.s3.amazonaws.com/wp-content/uploads/20141203013516/High-Quality-Capture-of-Eyes-Pub-Paper.pdf"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "pubDate: 2026-11-27",
+      "edition": "main-21",
+      "id": "2f20512af03ac4",
+      "sources": [
+        "https://uncanny.news/rss.xml"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "Three parts, three problems",
+      "edition": "main-21",
+      "id": "9136316fb43fc2",
+      "sources": [
+        "https://studios.disneyresearch.com/2014/11/19/high-quality-capture-of-eyes/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "Built for digital humans",
+      "edition": "main-21",
+      "id": "2ee69b668d95e1",
+      "sources": [
+        "https://studios.disneyresearch.com/2014/11/19/high-quality-capture-of-eyes/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "first public RSS date",
+      "claim": "Fri, 27 Nov 2026 00:00:00 GMT",
+      "edition": "main-21",
+      "id": "0407ec131fa6b7",
+      "sources": [
+        "https://uncanny.news/rss.xml"
+      ],
+      "verdict": "supported"
+    }
+  ],
+  "checkTiming": "Independent public-copy audit; first-publication check timing unconfirmed",
+  "checker": "GPT-6.2 Astra",
+  "checkerEffort": "high",
+  "events": [
+    {
+      "at": "2026-11-27T22:36:49Z",
+      "changes": [],
+      "date": "2026-11-27",
+      "description": "First verified public edition.",
+      "effort": null,
+      "kind": "publication",
+      "model": "Claude Opus 5.5",
+      "release": "main-12",
+      "sources": [
+        "https://studios.disneyresearch.com/2014/11/19/high-quality-capture-of-eyes/"
+      ],
+      "verdict": null
+    },
+    {
+      "at": "2026-11-27T22:49:55Z",
+      "changes": [
+        {
+          "after": "19 November 2014",
+          "before": "",
+          "field": "Original date"
+        },
+        {
+          "after": "Digital eyes are often built from a generic template. A 2014 paper from Disney Research and ETH Zürich argued that this misses something, and proposed a capture system that rebuilds each visible part of a real eye on its own terms. The work, presented at ACM SIGGRAPH Asia 2014 and listed on the Disney Research Studios publication page states that there is “a lot of individuality to every eye.”",
+          "before": "Digital eyes are often built from a generic template. A 2014 paper from Disney Research and ETH Zürich argued that this misses something, and proposed a capture system that rebuilds each visible part of a real eye on its own terms. The work, presented at ACM SIGGRAPH Asia 2014 and listed on the Disney Research Studios publication page, states that there is “a lot of individuality to every eye.”",
+          "field": "Article text"
+        }
+      ],
+      "date": "2026-11-27",
+      "description": "The published article changed in this edition.",
+      "effort": null,
+      "kind": "revision",
+      "model": null,
+      "release": "main-14",
+      "sources": [
+        "https://studios.disneyresearch.com/2014/11/19/high-quality-capture-of-eyes/"
+      ],
+      "verdict": null
+    },
+    {
+      "at": "2026-11-28T03:57:23Z",
+      "changes": [
+        {
+          "after": "These parts do not look alike to a camera. The sclera is opaque and white. The cornea is transparent, so the system reconstructs its shape from LED reflections on its surface combined with how it refracts the iris behind it. The iris changes shape as the pupil opens and closes. The researchers write that the components “exhibit very different appearance properties.” Their answer is a hybrid reconstruction method that handles each part individually while respecting how the parts depend on one another.",
+          "before": "These parts do not look alike to a camera. The sclera is opaque and white. The cornea is transparent, so a camera sees through it rather than its surface. The iris changes shape as the pupil opens and closes. The researchers write that the components “exhibit very different appearance properties.” Their answer is a hybrid reconstruction method that handles each part individually while respecting how the parts depend on one another.",
+          "field": "Article text"
+        },
+        {
+          "after": "Correction, 28 November 2026. An earlier version said a camera sees through the cornea rather than its surface. The system uses reflections on the corneal surface as well as refraction.",
+          "before": "",
+          "field": "Published notice"
+        }
+      ],
+      "date": "2026-11-28",
+      "description": "Correction, 28 November 2026. An earlier version said a camera sees through the cornea rather than its surface. The system uses reflections on the corneal surface as well as refraction.",
+      "effort": "medium",
+      "kind": "revision",
+      "model": "Claude Opus 5.5",
+      "release": "main-34",
+      "sources": [
+        "https://studios.disneyresearch.com/2014/11/19/high-quality-capture-of-eyes/"
+      ],
+      "verdict": null
+    },
+    {
+      "at": null,
+      "changes": [],
+      "date": "2026-11-28",
+      "description": "The independent claim audit reconciled the assessed copy and its public amendments. Public headline, article text, source links and both dates matched the checked edition.",
+      "effort": "high",
+      "kind": "check",
+      "model": "GPT-6.2 Astra",
+      "release": null,
+      "sources": [
+        "https://studios.disneyresearch.com/2014/11/19/high-quality-capture-of-eyes/"
+      ],
+      "verdict": "Public copy verified"
+    }
+  ],
+  "findings": [
+    {
+      "changes": [],
+      "claim": "Digital eyes are often built from a generic template.",
+      "disposition": "Finding retracted",
+      "flaggedAt": "2026-11-28T03:33:47Z",
+      "flagger": "GPT-6.2 Astra",
+      "flaggerEffort": "high",
+      "id": "5a4f23586623e6",
+      "reason": "The introduction and Figure 2 of the full paper support the statement about generic eye templates.",
+      "recordScope": "Published wording",
+      "release": null,
+      "rewriteCommitsAt": [],
+      "rewriter": null,
+      "rewriterEffort": null,
+      "rewrittenAt": null,
+      "sourceLocators": [],
+      "sources": [
+        "https://studios.disneyresearch.com/2014/11/19/high-quality-capture-of-eyes/",
+        "https://disneyresearch.s3.amazonaws.com/wp-content/uploads/20141203013516/High-Quality-Capture-of-Eyes-Pub-Paper.pdf"
+      ],
+      "verdict": "partly",
+      "verifiedLiveAt": null
+    },
+    {
+      "changes": [
+        {
+          "after": "The cornea is transparent, so the system reconstructs its shape from LED reflections on its surface combined with how it refracts the iris behind it.",
+          "before": "The cornea is transparent, so a camera sees through it rather than its surface.",
+          "field": "Article text"
+        }
+      ],
+      "claim": "The cornea is transparent, so a camera sees through it rather than its surface.",
+      "disposition": "Writer amendment recorded",
+      "flaggedAt": "2026-11-28T03:33:47Z",
+      "flagger": "GPT-6.2 Astra",
+      "flaggerEffort": "high",
+      "id": "71723a50023819",
+      "reason": "Correction, 28 November 2026. An earlier version said a camera sees through the cornea rather than its surface. The system uses reflections on the corneal surface as well as refraction.",
+      "recordScope": "Public release",
+      "release": "main-34",
+      "rewriteCommitsAt": [
+        "2026-11-28T03:42:31Z"
+      ],
+      "rewriter": "Claude Opus 5.5",
+      "rewriterEffort": "medium",
+      "rewrittenAt": "2026-11-28T03:42:31Z",
+      "sourceLocators": [],
+      "sources": [
+        "https://studios.disneyresearch.com/2014/11/19/high-quality-capture-of-eyes/"
+      ],
+      "verdict": "partly",
+      "verifiedLiveAt": "2026-11-28T03:57:23Z"
+    }
+  ],
+  "firstDraftAt": null,
+  "firstRelease": "main-12",
+  "firstVerifiedUTC": "2026-11-27T22:36:49Z",
+  "originalDate": "19 November 2014",
+  "publishedDate": "2026-11-27",
+  "sources": [
+    "https://studios.disneyresearch.com/2014/11/19/high-quality-capture-of-eyes/"
+  ],
+  "writer": "Claude Opus 5.5",
+  "writerChanges": [
+    {
+      "after": "The cornea is transparent, so the system reconstructs its shape from LED reflections on its surface combined with how it refracts the iris behind it.",
+      "amendmentGroup": "71723a50023819",
+      "before": "The cornea is transparent, so a camera sees through it rather than its surface.",
+      "finding": "71723a50023819"
+    },
+    {
+      "after": "*Correction, 28 November 2026. An earlier version said a camera sees through the cornea rather than its surface. The system uses reflections on the corneal surface as well as refraction.*",
+      "amendmentGroup": "6509ba32992387",
+      "before": "",
+      "finding": null
+    }
+  ],
+  "writerEffort": null
+}

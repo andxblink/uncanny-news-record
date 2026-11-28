@@ -1,0 +1,234 @@
+{
+  "assessments": [
+    {
+      "basis": "prepublication review",
+      "claim": "One model, one photo, three detail levels trade quality for setup time",
+      "id": "assessment-1",
+      "sources": [],
+      "verdict": "PASS"
+    },
+    {
+      "basis": "prepublication review",
+      "claim": "Sparse construction about 131 ms versus about 1565 ms, with worse reconstruction scores",
+      "id": "assessment-2",
+      "sources": [],
+      "verdict": "PASS"
+    },
+    {
+      "basis": "prepublication review",
+      "claim": "2026-11-28",
+      "id": "assessment-3",
+      "sources": [],
+      "verdict": "ACTIVATION"
+    },
+    {
+      "basis": "prepublication review",
+      "claim": "Preprint posted on Research Square on 2026-11-27",
+      "id": "assessment-4",
+      "sources": [],
+      "verdict": "PASS"
+    },
+    {
+      "basis": "prepublication review",
+      "claim": "Science",
+      "id": "assessment-5",
+      "sources": [],
+      "verdict": "PASS"
+    },
+    {
+      "basis": "prepublication review",
+      "claim": null,
+      "id": "assessment-6",
+      "sources": [],
+      "verdict": "PASS"
+    },
+    {
+      "basis": "prepublication review",
+      "claim": "standard",
+      "id": "assessment-7",
+      "sources": [],
+      "verdict": "PASS"
+    },
+    {
+      "basis": "prepublication review",
+      "claim": "Northeastern University in Shenyang, China",
+      "id": "assessment-8",
+      "sources": [],
+      "verdict": "PASS"
+    },
+    {
+      "basis": "prepublication review",
+      "claim": "One portrait produces a selectable-detail animatable 3D head",
+      "id": "assessment-9",
+      "sources": [],
+      "verdict": "PASS"
+    },
+    {
+      "basis": "prepublication review",
+      "claim": "UniResAvatar; authors, DOI and PDF refer to same preprint",
+      "id": "assessment-10",
+      "sources": [],
+      "verdict": "PASS"
+    },
+    {
+      "basis": "prepublication review",
+      "claim": "Small 3D Gaussians on a standard head mesh",
+      "id": "assessment-11",
+      "sources": [],
+      "verdict": "PASS"
+    },
+    {
+      "basis": "prepublication review",
+      "claim": "Shared trained model at 1,256, 5,023 and 20,018 Gaussians",
+      "id": "assessment-12",
+      "sources": [],
+      "verdict": "PASS"
+    },
+    {
+      "basis": "prepublication review",
+      "claim": "VFHQ test set, 50 clips",
+      "id": "assessment-13",
+      "sources": [],
+      "verdict": "PASS"
+    },
+    {
+      "basis": "prepublication review",
+      "claim": "131.122 ms sparse versus 1565.106 ms dense on one NVIDIA L40",
+      "id": "assessment-14",
+      "sources": [],
+      "verdict": "PASS"
+    },
+    {
+      "basis": "prepublication review",
+      "claim": "Peak graphics memory falls from 3713.9 MB to 3117.4 MB",
+      "id": "assessment-15",
+      "sources": [],
+      "verdict": "PASS"
+    },
+    {
+      "basis": "prepublication review",
+      "claim": "Higher density scores better on all three generated-versus-target image measures",
+      "id": "assessment-16",
+      "sources": [],
+      "verdict": "PASS"
+    },
+    {
+      "basis": "prepublication review",
+      "claim": "Densest model beats four earlier public methods on PSNR, SSIM and LPIPS in authors’ tests",
+      "id": "assessment-17",
+      "sources": [],
+      "verdict": "PASS"
+    },
+    {
+      "basis": "prepublication review",
+      "claim": "Earlier methods lead on identity similarity and expression error",
+      "id": "assessment-18",
+      "sources": [],
+      "verdict": "PASS"
+    },
+    {
+      "basis": "prepublication review",
+      "claim": "Time is one-time base avatar construction from source photo",
+      "id": "assessment-19",
+      "sources": [],
+      "verdict": "PASS"
+    },
+    {
+      "basis": "prepublication review",
+      "claim": "Model loading and image preprocessing excluded",
+      "id": "assessment-20",
+      "sources": [],
+      "verdict": "PASS"
+    },
+    {
+      "basis": "prepublication review",
+      "claim": "No per-frame animation or rendering time reported",
+      "id": "assessment-21",
+      "sources": [],
+      "verdict": "PASS"
+    },
+    {
+      "basis": "prepublication review",
+      "claim": "Automatic quality metrics; no viewer study or measured human realism/naturalness judgment",
+      "id": "assessment-22",
+      "sources": [],
+      "verdict": "PASS"
+    },
+    {
+      "basis": "prepublication review",
+      "claim": "Only three trained levels tested",
+      "id": "assessment-23",
+      "sources": [],
+      "verdict": "PASS"
+    },
+    {
+      "basis": "prepublication review",
+      "claim": "Hair, accessories and large movements may show stretched textures or distorted outlines",
+      "id": "assessment-24",
+      "sources": [],
+      "verdict": "PASS"
+    },
+    {
+      "basis": "prepublication review",
+      "claim": "AI authorship, claim check and disclosure link",
+      "id": "assessment-25",
+      "sources": [],
+      "verdict": "PASS"
+    },
+    {
+      "basis": "prepublication review",
+      "claim": "Headline, description and narrative against primary text",
+      "id": "assessment-26",
+      "sources": [],
+      "verdict": "PASS"
+    }
+  ],
+  "checkTiming": "Exact revision checked before first publication",
+  "checker": "GPT-6.2 Astra",
+  "checkerEffort": "high",
+  "events": [
+    {
+      "at": null,
+      "changes": [],
+      "date": "2026-11-28",
+      "description": "An independently checked revision matched the file released to readers.",
+      "effort": "high",
+      "kind": "check",
+      "model": "GPT-6.2 Astra",
+      "release": null,
+      "sources": [
+        "https://doi.org/10.21203/rs.3.rs-11744592/v1",
+        "https://assets-eu.researchsquare.com/files/rs-11744592/v1_covered.pdf"
+      ],
+      "verdict": "Passed before publication"
+    },
+    {
+      "at": "2026-11-28T03:59:25Z",
+      "changes": [],
+      "date": "2026-11-28",
+      "description": "First verified public edition.",
+      "effort": "medium",
+      "kind": "publication",
+      "model": "Claude Opus 5.5",
+      "release": "main-35",
+      "sources": [
+        "https://doi.org/10.21203/rs.3.rs-11744592/v1",
+        "https://assets-eu.researchsquare.com/files/rs-11744592/v1_covered.pdf"
+      ],
+      "verdict": null
+    }
+  ],
+  "findings": [],
+  "firstDraftAt": "2026-11-28T03:54:52Z",
+  "firstRelease": "main-35",
+  "firstVerifiedUTC": "2026-11-28T03:59:25Z",
+  "originalDate": "27 November 2026 (Preprint posted on Research Square)",
+  "publishedDate": "2026-11-28",
+  "sources": [
+    "https://doi.org/10.21203/rs.3.rs-11744592/v1",
+    "https://assets-eu.researchsquare.com/files/rs-11744592/v1_covered.pdf"
+  ],
+  "writer": "Claude Opus 5.5",
+  "writerChanges": [],
+  "writerEffort": "medium"
+}

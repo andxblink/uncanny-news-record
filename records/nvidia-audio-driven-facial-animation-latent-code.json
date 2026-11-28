@@ -1,0 +1,388 @@
+{
+  "assessments": [
+    {
+      "basis": "recorded claim wording",
+      "claim": "2026-11-27",
+      "edition": "main-21",
+      "id": "cf6d688fb10ee1",
+      "sources": [
+        "https://uncanny.news/rss.xml"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "Speech alone leaves part of a digital face undecided, NVIDIA researchers found",
+      "edition": "main-21",
+      "id": "af81e75b4b68a4",
+      "sources": [
+        "https://research.nvidia.com/publication/2017-07_audio-driven-facial-animation-joint-end-end-learning-pose-and-emotion"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "2017-07-30",
+      "edition": "main-21",
+      "id": "ea9c8c8967a01c",
+      "sources": [
+        "https://research.nvidia.com/publication/2017-07_audio-driven-facial-animation-joint-end-end-learning-pose-and-emotion"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "A 2017 NVIDIA and Remedy paper drove a 3D face from audio and added a learned code for the expression that sound cannot explain.",
+      "edition": "main-21",
+      "id": "3b697759f6807f",
+      "sources": [
+        "https://research.nvidia.com/publication/2017-07_audio-driven-facial-animation-joint-end-end-learning-pose-and-emotion"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "A voice recording does not contain everything a face does while speaking.",
+      "edition": "main-21",
+      "id": "6c84754614fef7",
+      "sources": [
+        "https://research.nvidia.com/publication/2017-07_audio-driven-facial-animation-joint-end-end-learning-pose-and-emotion"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "That was the starting point of a machine learning method presented at SIGGRAPH 2017 by Tero Karras, Timo Aila, Samuli Laine, Antti Herva and Jaakko Lehtinen.",
+      "edition": "main-21",
+      "id": "da2435b2767fa8",
+      "sources": [
+        "https://research.nvidia.com/publication/2017-07_audio-driven-facial-animation-joint-end-end-learning-pose-and-emotion"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "Their paper, listed on NVIDIA Research's publication page, describes a network that drives 3D facial animation from audio in real time and with low latency, and that learns a separate code for the variation in expression that \"cannot be explained by the audio alone.",
+      "edition": "main-21",
+      "id": "7faf6708e3af28",
+      "sources": [
+        "https://research.nvidia.com/publication/2017-07_audio-driven-facial-animation-joint-end-end-learning-pose-and-emotion"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "NVIDIA Research: Audio-Driven Facial Animation by Joint End-to-End Learning of Pose and Emotion, SIGGRAPH 2017, 30 July 2017",
+      "edition": "main-21",
+      "id": "9c0d9f37cb68bb",
+      "sources": [
+        "https://research.nvidia.com/publication/2017-07_audio-driven-facial-animation-joint-end-end-learning-pose-and-emotion"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "According to the abstract, the deep neural network learns a mapping from input waveforms to the 3D vertex coordinates of a face model.",
+      "edition": "main-21",
+      "id": "a12a394c16d736",
+      "sources": [
+        "https://research.nvidia.com/publication/2017-07_audio-driven-facial-animation-joint-end-end-learning-pose-and-emotion"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "In plain terms, it takes the raw sound of speech and outputs the positions of the points that make up a digital face.",
+      "edition": "main-21",
+      "id": "1605d736290c17",
+      "sources": [
+        "https://research.nvidia.com/publication/2017-07_audio-driven-facial-animation-joint-end-end-learning-pose-and-emotion"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "The training data was small.",
+      "edition": "main-21",
+      "id": "07eb618f6af74d",
+      "sources": [
+        "https://research.nvidia.com/publication/2017-07_audio-driven-facial-animation-joint-end-end-learning-pose-and-emotion"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "The authors trained the network with 3 to 5 minutes of high-quality animation data captured with traditional, vision-based performance capture methods.",
+      "edition": "main-21",
+      "id": "72e8f40b251498",
+      "sources": [
+        "https://research.nvidia.com/publication/2017-07_audio-driven-facial-animation-joint-end-end-learning-pose-and-emotion"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "Herva is listed with Remedy Entertainment, a game studio.",
+      "edition": "main-21",
+      "id": "22f39ee3976f4d",
+      "sources": [
+        "https://research.nvidia.com/publication/2017-07_audio-driven-facial-animation-joint-end-end-learning-pose-and-emotion"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "Lehtinen is listed with NVIDIA and Aalto University.",
+      "edition": "main-21",
+      "id": "c95a5f2900b673",
+      "sources": [
+        "https://research.nvidia.com/publication/2017-07_audio-driven-facial-animation-joint-end-end-learning-pose-and-emotion"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "The paper treats facial expression as only partly determined by sound.",
+      "edition": "main-21",
+      "id": "1400950eddf4b9",
+      "sources": [
+        "https://research.nvidia.com/publication/2017-07_audio-driven-facial-animation-joint-end-end-learning-pose-and-emotion"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "Alongside the mapping, the network \"simultaneously discovers a compact, latent code\" that separates out variations in facial expression which the audio does not explain.",
+      "edition": "main-21",
+      "id": "407136d20d5ee3",
+      "sources": [
+        "https://research.nvidia.com/publication/2017-07_audio-driven-facial-animation-joint-end-end-learning-pose-and-emotion"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "When the trained system runs, the authors say, this latent code can serve as an intuitive control for the emotional state of the animated face.",
+      "edition": "main-21",
+      "id": "1f883fe17d49e5",
+      "sources": [
+        "https://research.nvidia.com/publication/2017-07_audio-driven-facial-animation-joint-end-end-learning-pose-and-emotion"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "The code steers the digital face.",
+      "edition": "main-21",
+      "id": "e763c376186d4d",
+      "sources": [
+        "https://research.nvidia.com/publication/2017-07_audio-driven-facial-animation-joint-end-end-learning-pose-and-emotion"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "It is not a reading of the speaker's actual emotion, and the paper's summary does not claim that the system detects how a speaker feels.",
+      "edition": "main-21",
+      "id": "63c4ac2f570eec",
+      "sources": [
+        "https://research.nvidia.com/publication/2017-07_audio-driven-facial-animation-joint-end-end-learning-pose-and-emotion"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "what the audio drives, and expression the audio leaves open.",
+      "edition": "main-21",
+      "id": "dc1231a9c27b00",
+      "sources": [
+        "https://research.nvidia.com/publication/2017-07_audio-driven-facial-animation-joint-end-end-learning-pose-and-emotion"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "That makes the expression an input chosen by whoever uses the system.",
+      "edition": "main-21",
+      "id": "8d13ea7e5e551c",
+      "sources": [
+        "https://research.nvidia.com/sites/default/files/publications/karras2017siggraph-paper_0.pdf"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "In this system the second part came from a learned control that a person sets, not from the speaker.",
+      "edition": "main-21",
+      "id": "8f5ab851047889",
+      "sources": [
+        "https://research.nvidia.com/sites/default/files/publications/karras2017siggraph-paper_0.pdf"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "The authors state that their primary goal was to model the speaking style of a single actor.",
+      "edition": "main-21",
+      "id": "c8a06dfaf8f78e",
+      "sources": [
+        "https://research.nvidia.com/publication/2017-07_audio-driven-facial-animation-joint-end-end-learning-pose-and-emotion"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "Even so, they report that the model gives \"reasonable results\" when driven with audio from other speakers with a different gender, accent or language, which they say they demonstrate with a user study.",
+      "edition": "main-21",
+      "id": "54eadaa6efb791",
+      "sources": [
+        "https://research.nvidia.com/publication/2017-07_audio-driven-facial-animation-joint-end-end-learning-pose-and-emotion"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "The publication page does not give the study's figures, so its size and scores are not reported here.",
+      "edition": "main-21",
+      "id": "8df71badca36c3",
+      "sources": [
+        "https://research.nvidia.com/publication/2017-07_audio-driven-facial-animation-joint-end-end-learning-pose-and-emotion"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "The authors list in-game dialogue, low-cost localization, virtual reality avatars and telepresence as uses.",
+      "edition": "main-21",
+      "id": "bb299c01b6a9d7",
+      "sources": [
+        "https://research.nvidia.com/publication/2017-07_audio-driven-facial-animation-joint-end-end-learning-pose-and-emotion"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "This post was written with AI.",
+      "edition": "main-21",
+      "id": "34261447fa058f",
+      "sources": [
+        "https://uncanny.news/legal/ai-disclosure/"
+      ],
+      "verdict": "supported"
+    },
+    {
+      "basis": "recorded claim wording",
+      "claim": "Every claim was checked against the linked sources.",
+      "edition": "main-21",
+      "id": "7bb096f8543bf8",
+      "sources": [
+        "https://uncanny.news/legal/ai-disclosure/"
+      ],
+      "verdict": "partly"
+    },
+    {
+      "basis": "first public RSS date",
+      "claim": "Fri, 27 Nov 2026 00:00:00 GMT",
+      "edition": "main-21",
+      "id": "8937916161a637",
+      "sources": [
+        "https://uncanny.news/rss.xml"
+      ],
+      "verdict": "supported"
+    }
+  ],
+  "checkTiming": "Independent public-copy audit; first-publication check timing unconfirmed",
+  "checker": "GPT-6.2 Astra",
+  "checkerEffort": "high",
+  "events": [
+    {
+      "at": "2026-11-27T22:53:45Z",
+      "changes": [],
+      "date": "2026-11-27",
+      "description": "First verified public edition.",
+      "effort": null,
+      "kind": "publication",
+      "model": "Claude Opus 5.5",
+      "release": "main-15",
+      "sources": [
+        "https://research.nvidia.com/publication/2017-07_audio-driven-facial-animation-joint-end-end-learning-pose-and-emotion"
+      ],
+      "verdict": null
+    },
+    {
+      "at": null,
+      "changes": [],
+      "date": "2026-11-28",
+      "description": "The independent claim audit reconciled the assessed copy and its public amendments. Public headline, article text, source links and both dates matched the checked edition.",
+      "effort": "high",
+      "kind": "check",
+      "model": "GPT-6.2 Astra",
+      "release": null,
+      "sources": [
+        "https://research.nvidia.com/publication/2017-07_audio-driven-facial-animation-joint-end-end-learning-pose-and-emotion"
+      ],
+      "verdict": "Public copy verified"
+    }
+  ],
+  "findings": [
+    {
+      "changes": [],
+      "claim": "That makes the expression an input chosen by whoever uses the system.",
+      "disposition": "Source suggestion recorded",
+      "flaggedAt": "2026-11-28T02:49:33Z",
+      "flagger": "GPT-6.2 Astra",
+      "flaggerEffort": "high",
+      "id": "8d13ea7e5e551c",
+      "reason": "The review checked the scope of the cited passage.",
+      "recordScope": "Published wording",
+      "release": null,
+      "rewriteCommitsAt": [],
+      "rewriter": null,
+      "rewriterEffort": null,
+      "rewrittenAt": null,
+      "sourceLocators": [
+        "Section 5.1"
+      ],
+      "sources": [
+        "https://research.nvidia.com/sites/default/files/publications/karras2017siggraph-paper_0.pdf"
+      ],
+      "verdict": "supported",
+      "verifiedLiveAt": null
+    },
+    {
+      "changes": [],
+      "claim": "In this system the second part came from a learned control that a person sets, not from the speaker.",
+      "disposition": "Source suggestion recorded",
+      "flaggedAt": "2026-11-28T02:49:33Z",
+      "flagger": "GPT-6.2 Astra",
+      "flaggerEffort": "high",
+      "id": "8f5ab851047889",
+      "reason": "The review checked the scope of the cited passage.",
+      "recordScope": "Published wording",
+      "release": null,
+      "rewriteCommitsAt": [],
+      "rewriter": null,
+      "rewriterEffort": null,
+      "rewrittenAt": null,
+      "sourceLocators": [
+        "Section 5.1"
+      ],
+      "sources": [
+        "https://research.nvidia.com/sites/default/files/publications/karras2017siggraph-paper_0.pdf"
+      ],
+      "verdict": "supported",
+      "verifiedLiveAt": null
+    }
+  ],
+  "firstDraftAt": null,
+  "firstRelease": "main-15",
+  "firstVerifiedUTC": "2026-11-27T22:53:45Z",
+  "originalDate": "30 July 2017",
+  "publishedDate": "2026-11-27",
+  "sources": [
+    "https://research.nvidia.com/publication/2017-07_audio-driven-facial-animation-joint-end-end-learning-pose-and-emotion"
+  ],
+  "writer": "Claude Opus 5.5",
+  "writerChanges": [],
+  "writerEffort": null
+}

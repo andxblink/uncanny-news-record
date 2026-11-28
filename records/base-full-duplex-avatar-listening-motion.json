@@ -1001,7 +1001,8 @@
     "events/base-full-duplex-avatar-listening-motion/0003-rewrite.json",
     "events/base-full-duplex-avatar-listening-motion/0004-review.json",
     "events/base-full-duplex-avatar-listening-motion/0005-rewrite.json",
-    "events/base-full-duplex-avatar-listening-motion/0006-review.json"
+    "events/base-full-duplex-avatar-listening-motion/0006-review.json",
+    "events/base-full-duplex-avatar-listening-motion/0007-rewrite.json"
   ],
   "findings": {
     "1cd1af3bda288b0db0a1": {
@@ -1009,8 +1010,8 @@
       "evidence": "Section 3.1 uses the user microphone for listening and interruptions. The emitted speech is the sole interface to the dialogue backend. Table 4 demonstrates five integrations.",
       "flaggedAt": "2026-11-28T10:37:21.344000Z",
       "id": "1cd1af3bda288b0db0a1",
-      "rewrite": "events/base-full-duplex-avatar-listening-motion/0005-rewrite.json",
-      "rewrittenAt": "2026-11-28T11:12:22.213000Z",
+      "rewrite": "events/base-full-duplex-avatar-listening-motion/0007-rewrite.json",
+      "rewrittenAt": "2026-11-28T11:37:05.265000Z",
       "source": "https://arxiv.org/html/2611.30388v1",
       "verdict": "partly"
     },
@@ -1019,8 +1020,8 @@
       "evidence": "Section 3.1 generates speaking gestures from reply audio. Listening and turn-taking also need user microphone activity. Table 4 supports backend swaps without retraining.",
       "flaggedAt": "2026-11-28T10:37:21.344000Z",
       "id": "28e1026024cd811f5de8",
-      "rewrite": "events/base-full-duplex-avatar-listening-motion/0005-rewrite.json",
-      "rewrittenAt": "2026-11-28T11:12:22.213000Z",
+      "rewrite": "events/base-full-duplex-avatar-listening-motion/0007-rewrite.json",
+      "rewrittenAt": "2026-11-28T11:37:05.265000Z",
       "source": "https://arxiv.org/html/2611.30388v1",
       "verdict": "partly"
     },
@@ -1029,6 +1030,8 @@
       "evidence": "Section 4.4 and Table 4 support the hardware, latency and five-backend results. Section 5 presents the transcript proposal. The story links the full paper in the preceding viewer-study paragraph but provides no source link beside either the live-test paragraph or the new proposal.",
       "flaggedAt": "2026-11-28T11:16:15.748000Z",
       "id": "4d8a7285de3a3c4e33a6",
+      "rewrite": "events/base-full-duplex-avatar-listening-motion/0007-rewrite.json",
+      "rewrittenAt": "2026-11-28T11:37:05.265000Z",
       "source": "https://arxiv.org/html/2611.30388v1",
       "verdict": "partly"
     },
@@ -1037,8 +1040,8 @@
       "evidence": "Section 3.1 uses microphone activity for listening and Table 4 tests five backends. The authors provide neither a test of every voice AI nor a perceptual study of attentiveness.",
       "flaggedAt": "2026-11-28T10:37:21.344000Z",
       "id": "a20ed91e46caa3cf180d",
-      "rewrite": "events/base-full-duplex-avatar-listening-motion/0005-rewrite.json",
-      "rewrittenAt": "2026-11-28T11:12:22.213000Z",
+      "rewrite": "events/base-full-duplex-avatar-listening-motion/0007-rewrite.json",
+      "rewrittenAt": "2026-11-28T11:37:05.265000Z",
       "source": "https://arxiv.org/html/2611.30388v1",
       "verdict": "partly"
     },
@@ -1047,8 +1050,8 @@
       "evidence": "The byline identifies United Arab Emirates University. Section 3.1 distinguishes the reply audio used for speaking motion from the microphone activity also used to animate conversational states.",
       "flaggedAt": "2026-11-28T10:37:21.344000Z",
       "id": "aa0978238ee3b454f4e4",
-      "rewrite": "events/base-full-duplex-avatar-listening-motion/0005-rewrite.json",
-      "rewrittenAt": "2026-11-28T11:12:22.213000Z",
+      "rewrite": "events/base-full-duplex-avatar-listening-motion/0007-rewrite.json",
+      "rewrittenAt": "2026-11-28T11:37:05.265000Z",
       "source": "https://arxiv.org/html/2611.30388v1",
       "verdict": "partly"
     },
@@ -1057,8 +1060,8 @@
       "evidence": "Section 3.1 lists all five states. It explicitly requires voice activity from the user microphone as well as reply-audio events to select them.",
       "flaggedAt": "2026-11-28T10:37:21.344000Z",
       "id": "af342d775c907930bc9d",
-      "rewrite": "events/base-full-duplex-avatar-listening-motion/0005-rewrite.json",
-      "rewrittenAt": "2026-11-28T11:12:22.213000Z",
+      "rewrite": "events/base-full-duplex-avatar-listening-motion/0007-rewrite.json",
+      "rewrittenAt": "2026-11-28T11:37:05.265000Z",
       "source": "https://arxiv.org/html/2611.30388v1",
       "verdict": "partly"
     },
@@ -1067,8 +1070,8 @@
       "evidence": "Section 5 ties motion quality to prosody and rules out gestures whose selection depends purely on semantic content. It does not rule out all meaningful cues: Section 3.1 explicitly generates listener feedback from voice activity.",
       "flaggedAt": "2026-11-28T10:52:38.475000Z",
       "id": "edf2ddf1725753c7d17a",
-      "rewrite": "events/base-full-duplex-avatar-listening-motion/0005-rewrite.json",
-      "rewrittenAt": "2026-11-28T11:12:22.213000Z",
+      "rewrite": "events/base-full-duplex-avatar-listening-motion/0007-rewrite.json",
+      "rewrittenAt": "2026-11-28T11:37:05.265000Z",
       "source": "https://arxiv.org/html/2611.30388v1",
       "verdict": "partly"
     }

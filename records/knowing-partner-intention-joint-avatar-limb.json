@@ -221,7 +221,8 @@
   "checkerEffort": "high",
   "events": [
     "events/knowing-partner-intention-joint-avatar-limb/0001-draft.json",
-    "events/knowing-partner-intention-joint-avatar-limb/0002-review.json"
+    "events/knowing-partner-intention-joint-avatar-limb/0002-review.json",
+    "events/knowing-partner-intention-joint-avatar-limb/0003-rewrite.json"
   ],
   "findings": {
     "7e25d33706057b524220": {
@@ -229,16 +230,17 @@
       "evidence": "26 July 2022 dates the journal article. The first author’s IEEE VR poster teaser identifies the finding and carries a publication timestamp of 24 February 2022 at 22:12 Pacific time, or 25 February in Berlin. The conference links the teaser for poster D35.",
       "flaggedAt": "2026-11-28T11:12:42.483000Z",
       "id": "7e25d33706057b524220",
+      "rewrite": "events/knowing-partner-intention-joint-avatar-limb/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T11:46:12.577000Z",
       "source": "https://www.youtube.com/watch?v=Ht86aJO09Vo",
       "verdict": "not supported"
     }
   },
-  "originalDate": "2022-07-26",
+  "originalDate": "2022-02-25",
   "publishedDate": "2026-11-28",
   "sources": [
-    "https://doi.org/10.1038/s41598-022-15932-x",
-    "https://www.nature.com/articles/s41598-022-15932-x.pdf",
-    "https://api.crossref.org/works/10.1038/s41598-022-15932-x"
+    "https://www.youtube.com/watch?v=Ht86aJO09Vo",
+    "https://ieeevr.org/2022/program/posters/"
   ],
   "writer": "Claude Opus 5.5",
   "writerEffort": "medium"

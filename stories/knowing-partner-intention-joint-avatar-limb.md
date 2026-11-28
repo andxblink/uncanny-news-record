@@ -2,7 +2,7 @@
 
 A 2022 Toyohashi study had two people control one avatar's arms; knowing the partner's target raised ownership and agency toward the partner's arm.
 
-In virtual reality, two people can share one body. In a 2022 experiment, each of two participants controlled one arm of a single avatar while both saw it from the same first-person view. They felt the arm their partner moved was less their own than the arm they moved themselves. But that gap narrowed when they knew what their partner was reaching for. The study, [Knowing the intention behind limb movements of a partner increases embodiment towards the limb of joint avatar](https://doi.org/10.1038/s41598-022-15932-x), by Harin Hapuarachchi and Michiteru Kitazaki of Toyohashi University of Technology in Japan, was published in Scientific Reports on 26 July 2022.
+In virtual reality, two people can share one body. In a 2022 experiment, each of two participants controlled one arm of a single avatar while both saw it from the same first-person view. They felt the arm their partner moved was less their own than the arm they moved themselves. But that gap narrowed when they knew what their partner was reaching for. The study, [Knowing the intention behind limb movements of a partner increases embodiment towards the limb of joint avatar](https://doi.org/10.1038/s41598-022-15932-x), by Harin Hapuarachchi and Michiteru Kitazaki of Toyohashi University of Technology in Japan, was published in Scientific Reports on 26 July 2022. The authors had earlier presented the finding as a [poster](https://ieeevr.org/2022/program/posters/) at the IEEE VR 2022 conference, with a [teaser video](https://www.youtube.com/watch?v=Ht86aJO09Vo) published on 25 February 2022.
 
 ## The setup
 
@@ -28,6 +28,8 @@ Shared or partly controlled avatars raise a concern the authors name directly: h
 
 ## Sources
 
+- [IEEE VR 2022: Posters, booth D35](https://ieeevr.org/2022/program/posters/), 2022
+- [Harin Hapuarachchi: IEEEVR 2022 Poster Teaser video](https://www.youtube.com/watch?v=Ht86aJO09Vo), 25 February 2022
 - [Scientific Reports: Knowing the intention behind limb movements of a partner increases embodiment towards the limb of joint avatar](https://doi.org/10.1038/s41598-022-15932-x), 26 July 2022
 - [Hapuarachchi, Kitazaki: full article (PDF)](https://www.nature.com/articles/s41598-022-15932-x.pdf), Sci Rep 12:11453
 - [Crossref: record for doi:10.1038/s41598-022-15932-x](https://api.crossref.org/works/10.1038/s41598-022-15932-x), published online 26 July 2022

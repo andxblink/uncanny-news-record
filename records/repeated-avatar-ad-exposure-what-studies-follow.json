@@ -293,7 +293,8 @@
   "checkerEffort": "high",
   "events": [
     "events/repeated-avatar-ad-exposure-what-studies-follow/0001-draft.json",
-    "events/repeated-avatar-ad-exposure-what-studies-follow/0002-review.json"
+    "events/repeated-avatar-ad-exposure-what-studies-follow/0002-review.json",
+    "events/repeated-avatar-ad-exposure-what-studies-follow/0003-rewrite.json"
   ],
   "findings": {
     "19d078d03371815beca3": {
@@ -301,6 +302,8 @@
       "evidence": "Chapter 5.5 and Figure 5.3 describe sponsored watch posts on days 1 and 29, with credibility and persuasion measured at both endpoints. The authors varied the posts slightly. The heading obscures a directly relevant advertising comparison.",
       "flaggedAt": "2026-11-28T10:52:25.057000Z",
       "id": "19d078d03371815beca3",
+      "rewrite": "events/repeated-avatar-ad-exposure-what-studies-follow/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T11:12:22.213000Z",
       "source": "https://www.swocc.nl/publicatie/virtual-influencers/",
       "verdict": "not supported"
     },
@@ -309,6 +312,8 @@
       "evidence": "Study 1 tested choice among passers-by about six weeks later without matching individuals. Study 2 matched respondents for a maximum of four weeks. The six-week finding cannot be described as six-week individual follow-up.",
       "flaggedAt": "2026-11-28T10:52:25.057000Z",
       "id": "34e113f42fdede2cd94f",
+      "rewrite": "events/repeated-avatar-ad-exposure-what-studies-follow/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T11:12:22.213000Z",
       "source": "https://people.duke.edu/~jch8/bio/Papers/Kronrod%20Huber%20Ad%20wearout%20IJRM%202019.pdf",
       "verdict": "partly"
     },
@@ -317,6 +322,8 @@
       "evidence": "The time-by-condition interaction had p = .660. The authors found no significant difference in slopes. They did not establish numerical equality or equivalence.",
       "flaggedAt": "2026-11-28T10:52:25.057000Z",
       "id": "477398a0f5e53e8dc2f2",
+      "rewrite": "events/repeated-avatar-ad-exposure-what-studies-follow/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T11:12:22.213000Z",
       "source": "https://pure.uva.nl/ws/files/355017986/Making_and_breaking_parasocial_relationships_with_human_and_virtual_influencers.pdf",
       "verdict": "partly"
     },
@@ -325,6 +332,8 @@
       "evidence": "The screen supports the narrower multi-week or multi-month criterion. “Over time” alone also includes repetitions minutes or days apart, beyond that criterion. The field experiment measured ad-level outcomes over short delivery windows.",
       "flaggedAt": "2026-11-28T10:52:25.057000Z",
       "id": "5092abf49db97bfc2e17",
+      "rewrite": "events/repeated-avatar-ad-exposure-what-studies-follow/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T11:12:22.213000Z",
       "source": "https://www.mdpi.com/0718-1876/21/10/337",
       "verdict": "partly"
     },
@@ -333,6 +342,8 @@
       "evidence": "The review covers repeated measurement of the same people viewing the identical avatar advertisement over weeks or months. It cannot establish an absence across research or across ten viewings in one sitting.",
       "flaggedAt": "2026-11-28T10:52:25.057000Z",
       "id": "aab3db588f809ed340c7",
+      "rewrite": "events/repeated-avatar-ad-exposure-what-studies-follow/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T11:12:22.213000Z",
       "source": "https://pure.uva.nl/ws/files/355017986/Making_and_breaking_parasocial_relationships_with_human_and_virtual_influencers.pdf",
       "verdict": "partly"
     },
@@ -341,6 +352,8 @@
       "evidence": "The UK item measures opinions of ads featuring AI actors. The US item measures acceptability of businesses generating people or voices. Neither directly measures dislike of people themselves.",
       "flaggedAt": "2026-11-28T10:52:25.057000Z",
       "id": "b93b69a28387e9537a46",
+      "rewrite": "events/repeated-avatar-ad-exposure-what-studies-follow/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T11:12:22.213000Z",
       "source": "https://datawrapper.dwcdn.net/rDZW3/2/",
       "verdict": "partly"
     },
@@ -349,6 +362,8 @@
       "evidence": "The UK survey included prior viewers and asked for current opinions without a controlled first exposure. Gallup also surveyed adults about a practice. A single survey occasion does not establish a first impression.",
       "flaggedAt": "2026-11-28T10:52:25.057000Z",
       "id": "f9b45e5cafc26fc1a3ac",
+      "rewrite": "events/repeated-avatar-ad-exposure-what-studies-follow/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T11:12:22.213000Z",
       "source": "https://datawrapper.dwcdn.net/rDZW3/2/",
       "verdict": "not supported"
     }
@@ -370,7 +385,8 @@
     "https://api.openalex.org/works/https://doi.org/10.1016/j.jbusres.2026.116049",
     "https://api.openalex.org/works/https://doi.org/10.63125/jdpgjb08",
     "https://api.openalex.org/works/https://doi.org/10.5281/zenodo.21734550",
-    "https://people.duke.edu/~jch8/bio/Papers/Kronrod%20Huber%20Ad%20wearout%20IJRM%202019.pdf"
+    "https://people.duke.edu/~jch8/bio/Papers/Kronrod%20Huber%20Ad%20wearout%20IJRM%202019.pdf",
+    "https://www.swocc.nl/publicatie/virtual-influencers/"
   ],
   "writer": "Claude Opus 5.5",
   "writerEffort": "medium"

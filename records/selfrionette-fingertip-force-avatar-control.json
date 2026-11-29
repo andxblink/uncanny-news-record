@@ -1,9 +1,190 @@
 {
-  "assessments": [],
-  "events": [
-    "events/selfrionette-fingertip-force-avatar-control/0001-draft.json"
+  "assessments": [
+    {
+      "checkedAt": "2026-11-28T11:35:39.276000Z",
+      "claim": "Selfrionette lets VR users steer a whole avatar by pressing with their fingertips",
+      "evidence": "Figure 1 and Section 3 show whole-body motion including stepping and reaching driven by fingertip forces.",
+      "id": "8687702a79b25bf296b4",
+      "source": "https://arxiv.org/pdf/2611.03052v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:39.276000Z",
+      "claim": "A UIST 2024 paper, now on arXiv, tested a fingertip force controller for VR avatars against body and finger tracking in two small user studies.",
+      "evidence": "The abstract identifies two within-participant comparisons with body and finger tracking, one for reaching and one for haptic interaction. The description is one sentence of 143 characters.",
+      "id": "b37fa7a56661e29b1e3a",
+      "source": "https://arxiv.org/pdf/2611.03052v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:39.276000Z",
+      "claim": "The desk plans publication on 28 November 2026 in Europe/Berlin.",
+      "evidence": "The story date matches the Berlin calendar day at review. This is a planned editorial date. Actual release requires a publication record.",
+      "id": "22bc2c4822fa6404d61b",
+      "source": "https://uncanny.news/process/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:39.276000Z",
+      "claim": "Original date of the reported work: 2024-10-11.",
+      "evidence": "The university’s 2 May 2024 exhibition report identifies Selfrionette as its exhibit at Maker Faire Kyoto on 27–28 April 2024. This dates public demonstration of the device. The 11 October date belongs to the subsequent UIST proceedings paper.",
+      "id": "de38f8de9e5f918ffa6e",
+      "source": "https://www.naist.jp/sankan/content/topics/topics2024/topics_report_240430_MFK202424.html",
+      "verdict": "not supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:39.276000Z",
+      "claim": "The arXiv version was posted on 2 November 2026.",
+      "evidence": "The v1 history records submission on 2 November 2026. The arXiv DOI metadata identifies that day as Submitted and gives only the month for Available. Neither field establishes the first public posting day.",
+      "id": "5eba3c7b80543c481943",
+      "source": "https://api.datacite.org/dois/10.48550/arxiv.2611.03052",
+      "verdict": "partly"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:39.276000Z",
+      "claim": "Paper title and attribution: Takeru Hashimoto (University of Tokyo) and Yutaro Hirao (Nara Institute of Science and Technology).",
+      "evidence": "The manuscript title page gives the title reproduced in the story and lists Takeru Hashimoto (University of Tokyo) and Yutaro Hirao (Nara Institute of Science and Technology).",
+      "id": "49f2a89e38e4a76d56b3",
+      "source": "https://arxiv.org/pdf/2611.03052v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:39.276000Z",
+      "claim": "Topic: Avatar control",
+      "evidence": "The 1800 by 1350 illustration shows the words “Avatar control” centred on a full-bleed grey gradient. The label matches the lettering and the 50%, 50% focus lies within it. This observation comes from the reviewed artwork. The desk disclosure describes its editorial graphics policy.",
+      "id": "7d7a6cb0ae25bba2a40b",
+      "source": "https://uncanny.news/legal/ai-disclosure",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:39.276000Z",
+      "claim": null,
+      "evidence": null,
+      "id": "a41d96588c0978786f10",
+      "source": "https://www.fontshare.com/fonts/switzer",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:39.276000Z",
+      "claim": "The UIST 2024 proceedings paper was published online on 11 October 2024. The later arXiv manuscript is author-prepared.",
+      "evidence": "ACM’s deposit identifies the proceedings, paper title, authors and online publication date. The arXiv version comments separately identify the later author-prepared copy.",
+      "id": "05d5396c8bad4db47c4d",
+      "source": "https://api.crossref.org/works/10.1145/3654777.3676409",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:39.276000Z",
+      "claim": "Fixed fingertips operate a load-cell controller with five directions in total.",
+      "evidence": "Section 3 and Figure 1 specify five degrees of freedom per hand: three axes for the index finger and one each for thumb and middle finger. The unqualified system-wide total and the term directions obscure the per-hand measurement.",
+      "id": "b174e6022463fe91a984",
+      "source": "https://arxiv.org/pdf/2611.03052v1",
+      "verdict": "partly"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:39.276000Z",
+      "claim": "Index force moves each virtual hand, thumb input controls stepping and the middle finger closes the hand. Fixed fingers experience reaction forces, with gains simulating weight and underwater resistance.",
+      "evidence": "Sections 3–4 map hand position, step height and grip to finger forces and illustrate changes in apparent resistance. The introduction motivates operation in limited space and with limited mobility.",
+      "id": "e2f5516b971af75d57df",
+      "source": "https://arxiv.org/pdf/2611.03052v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:39.276000Z",
+      "claim": "Eighteen people, nine men and nine women, compared reaching under the force, body-tracking and finger-tracking conditions.",
+      "evidence": "Sections 5.1–5.3 give the three conditions, sample composition and reaching task.",
+      "id": "18f6411c835edfcbcb1d",
+      "source": "https://arxiv.org/pdf/2611.03052v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:39.276000Z",
+      "claim": "Body tracking scored highest for ownership, agency and self-location. Force and finger tracking did not differ on those scores. Finger tracking felt more tiring and all usability comparisons differed.",
+      "evidence": "Section 5.8 and Figure 8 report pairwise questionnaire tests for embodiment, fatigue and SUS, including the finger-versus-force fatigue difference.",
+      "id": "d652b14ffbd6728f0085",
+      "source": "https://arxiv.org/pdf/2611.03052v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:39.276000Z",
+      "claim": "Eight people judged weight, friction and compliance. Embodiment did not significantly differ between force and body tracking. Force was rated more realistic than finger tracking and comparable to body tracking.",
+      "evidence": "Sections 6.2–6.7 describe the ranking task, embodiment comparisons and realism ratings. Comparable realism is the authors’ interpretation, without an equivalence test.",
+      "id": "09cacd70351449c5f079",
+      "source": "https://arxiv.org/pdf/2611.03052v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:39.276000Z",
+      "claim": "Mental workload on NASA-TLX was significantly lower for body tracking than either alternative.",
+      "evidence": "Section 6.6 tests the total NASA-TLX, a composite covering physical demand, temporal demand, effort and other dimensions as well as mental demand. Mental demand is described as following a similar trend without the claimed pairwise significance for that subscale.",
+      "id": "ebc6afd9b68404470c58",
+      "source": "https://arxiv.org/pdf/2611.03052v1",
+      "verdict": "partly"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:39.276000Z",
+      "claim": "Practice lasted about five minutes. Some struggled after ten repetitions. A practiced author averaged 1.50 seconds versus 1.24 with tracking. Longer use and larger samples are needed.",
+      "evidence": "Sections 5.9 and 7 and Figure 12 support the practice duration, quoted need for longer use, repetition count and one-person timing. The times describe an experienced author, separately from the participant averages. Section 6.7 calls for validation with more participants.",
+      "id": "482ceb5134f3f88a2e0b",
+      "source": "https://arxiv.org/pdf/2611.03052v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:39.276000Z",
+      "claim": "Touch ratings held up, but full ownership did not appear within a few minutes.",
+      "evidence": "Sections 5–6 support lower relative embodiment in reaching and similar haptic realism ratings. They do not establish an absolute threshold for full ownership or show that nobody experienced it.",
+      "id": "7c334edc93bbcbf0edf6",
+      "source": "https://arxiv.org/pdf/2611.03052v1",
+      "verdict": "partly"
+    }
   ],
-  "findings": {},
+  "checker": "GPT-6.2 Astra",
+  "checkerEffort": "high",
+  "events": [
+    "events/selfrionette-fingertip-force-avatar-control/0001-draft.json",
+    "events/selfrionette-fingertip-force-avatar-control/0002-review.json"
+  ],
+  "findings": {
+    "5eba3c7b80543c481943": {
+      "claim": "The arXiv version was posted on 2 November 2026.",
+      "evidence": "The v1 history records submission on 2 November 2026. The arXiv DOI metadata identifies that day as Submitted and gives only the month for Available. Neither field establishes the first public posting day.",
+      "flaggedAt": "2026-11-28T11:35:39.276000Z",
+      "id": "5eba3c7b80543c481943",
+      "source": "https://api.datacite.org/dois/10.48550/arxiv.2611.03052",
+      "verdict": "partly"
+    },
+    "7c334edc93bbcbf0edf6": {
+      "claim": "Touch ratings held up, but full ownership did not appear within a few minutes.",
+      "evidence": "Sections 5–6 support lower relative embodiment in reaching and similar haptic realism ratings. They do not establish an absolute threshold for full ownership or show that nobody experienced it.",
+      "flaggedAt": "2026-11-28T11:35:39.276000Z",
+      "id": "7c334edc93bbcbf0edf6",
+      "source": "https://arxiv.org/pdf/2611.03052v1",
+      "verdict": "partly"
+    },
+    "b174e6022463fe91a984": {
+      "claim": "Fixed fingertips operate a load-cell controller with five directions in total.",
+      "evidence": "Section 3 and Figure 1 specify five degrees of freedom per hand: three axes for the index finger and one each for thumb and middle finger. The unqualified system-wide total and the term directions obscure the per-hand measurement.",
+      "flaggedAt": "2026-11-28T11:35:39.276000Z",
+      "id": "b174e6022463fe91a984",
+      "source": "https://arxiv.org/pdf/2611.03052v1",
+      "verdict": "partly"
+    },
+    "de38f8de9e5f918ffa6e": {
+      "claim": "Original date of the reported work: 2024-10-11.",
+      "evidence": "The university’s 2 May 2024 exhibition report identifies Selfrionette as its exhibit at Maker Faire Kyoto on 27–28 April 2024. This dates public demonstration of the device. The 11 October date belongs to the subsequent UIST proceedings paper.",
+      "flaggedAt": "2026-11-28T11:35:39.276000Z",
+      "id": "de38f8de9e5f918ffa6e",
+      "source": "https://www.naist.jp/sankan/content/topics/topics2024/topics_report_240430_MFK202424.html",
+      "verdict": "not supported"
+    },
+    "ebc6afd9b68404470c58": {
+      "claim": "Mental workload on NASA-TLX was significantly lower for body tracking than either alternative.",
+      "evidence": "Section 6.6 tests the total NASA-TLX, a composite covering physical demand, temporal demand, effort and other dimensions as well as mental demand. Mental demand is described as following a similar trend without the claimed pairwise significance for that subscale.",
+      "flaggedAt": "2026-11-28T11:35:39.276000Z",
+      "id": "ebc6afd9b68404470c58",
+      "source": "https://arxiv.org/pdf/2611.03052v1",
+      "verdict": "partly"
+    }
+  },
   "originalDate": "2024-10-11",
   "publishedDate": "2026-11-28",
   "sources": [

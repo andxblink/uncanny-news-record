@@ -263,7 +263,8 @@
     "events/disney-local-anatomy-facial-performance-retargeting/0001-draft.json",
     "events/disney-local-anatomy-facial-performance-retargeting/0002-review.json",
     "events/disney-local-anatomy-facial-performance-retargeting/0003-rewrite.json",
-    "events/disney-local-anatomy-facial-performance-retargeting/0004-review.json"
+    "events/disney-local-anatomy-facial-performance-retargeting/0004-review.json",
+    "events/disney-local-anatomy-facial-performance-retargeting/0005-rewrite.json"
   ],
   "findings": {
     "4d01f2056770481f3242": {
@@ -281,6 +282,8 @@
       "evidence": "The introduction warns about slight inaccuracies. Figure 7 identifies unintended eye closure and transferred wrinkles. The study compares retargeters with each other. It measures neither uncanny-valley risk nor the share attributable to capture, retargeting or rendering.",
       "flaggedAt": "2026-11-28T12:06:14.445000Z",
       "id": "58786fe57a47809ed74f",
+      "rewrite": "events/disney-local-anatomy-facial-performance-retargeting/0005-rewrite.json",
+      "rewrittenAt": "2026-11-28T17:45:04.062000Z",
       "source": "https://studios.disneyresearch.com/app/uploads/2022/07/Local-Anatomically-Constrained-Facial-Performance-Retargeting-1.pdf",
       "verdict": "partly"
     },
@@ -289,6 +292,8 @@
       "evidence": "Section 4.3 reports 45 respondents and prints 45%, 44% and 11%. No integer number out of 45 rounds to 45%: 20/45 gives 44% and 21/45 gives 47% at whole-percent precision. The paper supplies no category counts. Attribute the discrepancy or omit the breakdown.",
       "flaggedAt": "2026-11-28T12:06:14.445000Z",
       "id": "58eed6377ec68694a3db",
+      "rewrite": "events/disney-local-anatomy-facial-performance-retargeting/0005-rewrite.json",
+      "rewrittenAt": "2026-11-28T17:45:04.062000Z",
       "source": "https://studios.disneyresearch.com/app/uploads/2022/07/Local-Anatomically-Constrained-Facial-Performance-Retargeting-1.pdf",
       "verdict": "partly"
     },
@@ -306,8 +311,6 @@
   "originalDate": "2022-07-22",
   "publishedDate": "2026-11-28",
   "sources": [
-    "https://studios.disneyresearch.com/2022/07/24/local-anatomically-constrained-facial-performance-retargeting/",
-    "https://api.crossref.org/works/10.1145/3528223.3530114",
     "https://studios.disneyresearch.com/app/uploads/2022/07/Local-Anatomically-Constrained-Facial-Performance-Retargeting-1.pdf"
   ],
   "writer": "Claude Opus 5.5",

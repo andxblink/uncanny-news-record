@@ -16,13 +16,13 @@ The method runs in two steps. It first transfers local expression detail patch b
 
 The authors compared their method with a 20-shape blendshape model, deformation transfer and simple delta transfer. They report that the other methods produced unrealistic shapes around the eyes and mouth, copied the source actor's wrinkles onto the target, or lost the intended expression. They also report results comparable to a public 236-shape production-style rig.
 
-In a user study, 45 participants judged 10 static expression transfers and 10 animated performances. Of the participants, 45 percent were not familiar with computer graphics, 44 percent had graphics experience but not in retargeting, and 11 percent knew retargeting. The new method was picked as the best retarget in 7 of 10 expressions and 9 of 10 animations, and as the most realistic in 8 of 10 animations. Ties were counted twice.
+In a user study, 45 participants judged 10 static expression transfers and 10 animated performances. They ranged from people unfamiliar with computer graphics to people familiar with retargeting methods. The new method was picked as the best retarget in 7 of 10 expressions and 9 of 10 animations, and as the most realistic in 8 of 10 animations. Ties were counted twice.
 
 Retargeting took about one minute per frame on a desktop CPU. The authors note one limit: the input shapes for each character must be in semantic correspondence, and creating them by capture or sculpting "requires time and effort from artists".
 
 ## Why it matters
 
-The paper notes that "even the slightest inaccuracies can make the result look uncanny", and its comparisons show what those look like: eyes that close when they should not, or wrinkles carried over from the source actor. It names the uncanny valley as the bar for human-to-human transfer and shows how much of that risk sits in the retargeting step, not only in capture or rendering.
+The paper notes that "even the slightest inaccuracies can make the result look uncanny", and its comparisons show what those look like: eyes that close when they should not, or wrinkles carried over from the source actor. It names avoiding the uncanny valley as the bar for human-to-human transfer. The user study compared retargeting methods with one another. It did not measure uncanny reactions, or how much of that risk comes from retargeting rather than capture or rendering.
 
 ## Sources
 

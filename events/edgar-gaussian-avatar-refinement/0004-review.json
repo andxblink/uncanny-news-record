@@ -1,0 +1,133 @@
+{
+  "at": "2026-11-28T12:06:14.445000Z",
+  "claims": [
+    {
+      "claim": "EDGAR trains a repair model for 3D head avatars on deliberately broken renderings",
+      "evidence": "The abstract describes pairing deliberately degraded avatar renders with clean targets to teach the diffusion model to correct artifacts.",
+      "id": "e068d3fae64af2d3440e",
+      "source": "https://arxiv.org/pdf/2611.07909v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "KAIST researchers report a diffusion model that learns from simulated avatar failures to remove blur and stretching from 3D head avatars.",
+      "evidence": "The KAIST team trains conditional diffusion on degraded avatar renders to correct recoverable appearance errors.",
+      "id": "e8f1480d8892798d7837",
+      "source": "https://arxiv.org/pdf/2611.07909v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Planned publication day in Europe/Berlin is 28 November 2026.",
+      "evidence": "The proposed date matches the Berlin calendar on review. Actual publication day remains subject to confirmation at activation.",
+      "id": "5469fa7b01ca74333d61",
+      "source": "https://uncanny.news/process/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The arXiv version became available in November 2026.",
+      "evidence": "The arXiv DOI deposit records v1 availability as 2026-11. Its submitted and updated fields contain separate day-level timestamps.",
+      "id": "0bb3884a2c8774e7932e",
+      "source": "https://api.datacite.org/dois/10.48550/arxiv.2611.07909",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The authors submitted v1 to arXiv on November 5, 2026.",
+      "evidence": "The v1 submission history records 12:25:51 UTC on November 5. The source entries use the manuscript date.",
+      "id": "1fca883d86fe022ec361",
+      "source": "https://arxiv.org/abs/2611.07909v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Paper title and attribution: Kwan Yun, Minhyeok Bang, Colette Suhjung Koo and Junyong Noh (KAIST Visual Media Lab).",
+      "evidence": "The manuscript title page gives the title reproduced in the story and lists Kwan Yun, Minhyeok Bang, Colette Suhjung Koo and Junyong Noh (KAIST Visual Media Lab).",
+      "id": "aa55db37ade46d80d934",
+      "source": "https://arxiv.org/pdf/2611.07909v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Topic: Avatar detail",
+      "evidence": "The centered lettering reads “Avatar detail” on the gradient artwork.",
+      "id": "b520578a215e4fe4c6fe",
+      "source": "https://arxiv.org/abs/2611.07909v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": null,
+      "evidence": null,
+      "id": "d60cf4192053a426d5fb",
+      "source": "https://uncanny.news/process/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "ACM Transactions on Graphics published EDGAR online on November 25, 2026.",
+      "evidence": "The ACM DOI deposit identifies a journal article and gives November 25 in the published-online field. The arXiv author comment also records acceptance.",
+      "id": "1a42e3ad8d98458dd191",
+      "source": "https://api.crossref.org/works/10.1145/3864021",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Limited input leaves Gaussian head geometry and texture underconstrained, causing blur, stretch and temporal instability.",
+      "evidence": "The abstract names all three quoted artifacts and relates them to monocular video or image reconstruction.",
+      "id": "e32c8c484a04a5dfbb02",
+      "source": "https://arxiv.org/pdf/2611.07909v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "EDGAR-SET combines degraded, reference and ground-truth images, using 99 real-capture and 1,500 synthetic identities and about 400,000 high-resolution images.",
+      "evidence": "The dataset and implementation sections describe the triplets, NeRSemble-derived real split, synthetic identity count and total collection size.",
+      "id": "89bafb3d37ac4a2a33cf",
+      "source": "https://arxiv.org/pdf/2611.07909v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A one-step diffusion model uses Sapiens identity features. Refined views retrain one avatar, which runs at its original speed.",
+      "evidence": "Sections 3 and 4 support one-time refinement with no diffusion during final rendering. Table 8 gives base versus refined FPS of 50.3 versus 49.4, 813.8 versus 826.3 and 153.4 versus 156.1. The conclusion says approximately the base rate. Qualify the speed claim.",
+      "id": "439eae298cd3b0324c3a",
+      "source": "https://arxiv.org/pdf/2611.07909v1",
+      "verdict": "partly"
+    },
+    {
+      "claim": "CAP4D, RGBAvatar and GaussianAvatars show method-dependent gains versus raw outputs and SDEdit-style refinement.",
+      "evidence": "The quantitative evaluation compares raw, SDEdit and EDGAR renderings. The conclusion qualifies the improvements by method and metric.",
+      "id": "091943139e211702ee79",
+      "source": "https://arxiv.org/pdf/2611.07909v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A single RTX 3090 refined avatars in 5.04, 7.96 and 16.60 minutes on average.",
+      "evidence": "Table 8 reports these mean one-time costs respectively for CAP4D, RGBAvatar and GaussianAvatars.",
+      "id": "7e3a7a0b80394fc2187a",
+      "source": "https://arxiv.org/pdf/2611.07909v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Fifteen web participants each saw 20 animated pairs. CAP4D comparisons favoured EDGAR by 87.33%, 91.33% and 96.67%, and CAP4D plus SDEdit by 94.67%, 98.0% and 98.0%.",
+      "evidence": "Section 4.7 and Table 11 give randomized video pairs and the six selection rates, ordered by animation quality, identity preservation and overall preference.",
+      "id": "49fcc3a18260a855d091",
+      "source": "https://arxiv.org/pdf/2611.07909v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Unseen regions, major structural errors, mouth interiors and translucency remain challenging. Temporal error improved for two pipelines and worsened for GaussianAvatars.",
+      "evidence": "The final limitations section names all four issues and reports lower mean temporal warping error for CAP4D and RGBAvatar and higher error for GaussianAvatars.",
+      "id": "f6d8fd6ad7f73e5a5283",
+      "source": "https://arxiv.org/pdf/2611.07909v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The survey evaluated avatar quality, identity preservation and preference. The limitations concern technical failures.",
+      "evidence": "Section 4.7 compares rendered avatar pairs against an identity reference. The study contains no real-versus-rendered discrimination task. Section 5 discusses structural and temporal failures without analyzing consent or misuse.",
+      "id": "9906194310cd0c7f8667",
+      "source": "https://arxiv.org/pdf/2611.07909v1",
+      "verdict": "supported"
+    }
+  ],
+  "decision": "HOLD",
+  "effort": "high",
+  "kind": "review",
+  "model": "GPT-6.2 Astra",
+  "publicMarkdownSHA256": "c90bff2517c6fb831ed7dac256aa7727140033b385b47c332eb3eb4a14850a53",
+  "retractions": {},
+  "role": "Checker",
+  "story": "edgar-gaussian-avatar-refinement",
+  "terms": "CC BY 4.0 for original editorial text and data. Third-party quotations retain their original rights."
+}

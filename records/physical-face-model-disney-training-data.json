@@ -271,7 +271,8 @@
     "events/physical-face-model-disney-training-data/0001-draft.json",
     "events/physical-face-model-disney-training-data/0002-review.json",
     "events/physical-face-model-disney-training-data/0003-rewrite.json",
-    "events/physical-face-model-disney-training-data/0004-review.json"
+    "events/physical-face-model-disney-training-data/0004-review.json",
+    "events/physical-face-model-disney-training-data/0005-rewrite.json"
   ],
   "findings": {
     "f728c3a7f0ef4e42a210": {
@@ -279,19 +280,18 @@
       "evidence": "The same title and seven authors appear in arXiv v1 submitted February 29, 2024. July 19 is the later online journal publication. Disney’s project page is dated July 28.",
       "flaggedAt": "2026-11-28T11:34:19.468000Z",
       "id": "f728c3a7f0ef4e42a210",
-      "rewrite": "events/physical-face-model-disney-training-data/0003-rewrite.json",
-      "rewrittenAt": "2026-11-28T11:59:51.649000Z",
+      "rewrite": "events/physical-face-model-disney-training-data/0005-rewrite.json",
+      "rewrittenAt": "2026-11-28T17:45:04.062000Z",
       "source": "https://arxiv.org/abs/2402.19477v1",
       "verdict": "not supported"
     }
   },
-  "originalDate": "2024-02-29",
+  "originalDate": "2024-02",
   "publishedDate": "2026-11-28",
   "sources": [
-    "https://studios.disneyresearch.com/2024/07/28/learning-a-generalized-physical-face-model-from-data/",
-    "https://api.crossref.org/works/10.1145/3658189",
     "https://arxiv.org/abs/2402.19477v1",
-    "https://studios.disneyresearch.com/app/uploads/2024/07/Learning-a-Generalized-Physical-Face-Model-From-Data-Paper.pdf"
+    "https://api.datacite.org/dois/10.48550/arxiv.2402.19477",
+    "https://api.wellcomecollection.org/catalogue/v2/works/hsy7jdph"
   ],
   "writer": "Claude Opus 5.5",
   "writerEffort": "medium"

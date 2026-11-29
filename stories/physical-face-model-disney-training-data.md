@@ -29,6 +29,6 @@ A simulated face behaves like flesh over bone instead of a surface pushed into s
 - [DisneyResearch|Studios: Learning a Generalized Physical Face Model From Data](https://studios.disneyresearch.com/2024/07/28/learning-a-generalized-physical-face-model-from-data/), 28 July 2024
 - [Yang et al.: paper (PDF)](https://studios.disneyresearch.com/app/uploads/2024/07/Learning-a-Generalized-Physical-Face-Model-From-Data-Paper.pdf), July 2024
 - [Crossref: ACM Transactions on Graphics record](https://api.crossref.org/works/10.1145/3658189), 19 July 2024
-- [arXiv: Learning a Generalized Physical Face Model From Data](https://arxiv.org/abs/2402.19477v1), 29 February 2024
+- [arXiv: Learning a Generalized Physical Face Model From Data](https://arxiv.org/abs/2402.19477v1), submitted 29 February 2024
 
 *This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

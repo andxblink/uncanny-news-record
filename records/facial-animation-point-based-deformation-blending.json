@@ -394,7 +394,8 @@
     "events/facial-animation-point-based-deformation-blending/0004-review.json",
     "events/facial-animation-point-based-deformation-blending/0005-rewrite.json",
     "events/facial-animation-point-based-deformation-blending/0006-review.json",
-    "events/facial-animation-point-based-deformation-blending/0007-publication.json"
+    "events/facial-animation-point-based-deformation-blending/0007-publication.json",
+    "events/facial-animation-point-based-deformation-blending/0008-live-check.json"
   ],
   "findings": {
     "77fd45448d9dd65eca01": {
@@ -418,6 +419,10 @@
       "verdict": "partly"
     }
   },
+  "firstRelease": "main-78",
+  "firstVerifiedUTC": "2026-11-28T17:49:04.930103Z",
+  "latestRelease": "main-78",
+  "latestVerifiedUTC": "2026-11-28T17:49:04.930103Z",
   "originalDate": "2026-10",
   "publishedDate": "2026-11-28",
   "sources": [

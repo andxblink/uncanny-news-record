@@ -311,7 +311,8 @@
     "events/zara-single-image-avatar-relighting/0001-draft.json",
     "events/zara-single-image-avatar-relighting/0002-review.json",
     "events/zara-single-image-avatar-relighting/0003-rewrite.json",
-    "events/zara-single-image-avatar-relighting/0004-review.json"
+    "events/zara-single-image-avatar-relighting/0004-review.json",
+    "events/zara-single-image-avatar-relighting/0005-rewrite.json"
   ],
   "findings": {
     "0797fae3de8891fdc820": {
@@ -329,6 +330,8 @@
       "evidence": "Tables II and III and section V.D.2 support better performance on the three scanned-set measures. PSNR and SSIM rise, but LPIPS falls. For relit RGB, ZARA scores 0.0427 LPIPS versus 0.0546 and 0.0534 for the fitted methods. Use “better results” for the three metrics.",
       "flaggedAt": "2026-11-28T12:06:37.880000Z",
       "id": "0ff9c528eafa241b9cbd",
+      "rewrite": "events/zara-single-image-avatar-relighting/0005-rewrite.json",
+      "rewrittenAt": "2026-11-28T17:36:38.326000Z",
       "source": "https://arxiv.org/pdf/2611.10562v1",
       "verdict": "partly"
     },

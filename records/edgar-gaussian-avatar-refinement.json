@@ -271,6 +271,174 @@
       "id": "9906194310cd0c7f8667",
       "source": "https://arxiv.org/pdf/2611.07909v1",
       "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T17:50:49.320000Z",
+      "claim": "EDGAR trains a repair model for 3D head avatars on deliberately broken renderings",
+      "evidence": "The abstract and Figure 1 describe learning to repair deliberately degraded Gaussian head renderings.",
+      "id": "e068d3fae64af2d3440e",
+      "source": "https://arxiv.org/pdf/2611.07909v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T17:50:49.320000Z",
+      "claim": "KAIST researchers report a diffusion model that learns from simulated avatar failures to remove blur and stretching from 3D head avatars.",
+      "evidence": "The title page identifies the KAIST lab. The abstract names blur and stretching among the correctable reconstruction artifacts.",
+      "id": "e8f1480d8892798d7837",
+      "source": "https://arxiv.org/pdf/2611.07909v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T17:50:49.320000Z",
+      "claim": "The planned Berlin publication day is 28 November 2026.",
+      "evidence": "The candidate specifies the Berlin review day. At review the public story URL returned 404 and the feed contained no entry for this story. Actual publication remains unconfirmed and the date must be checked at activation.",
+      "id": "5469fa7b01ca74333d61",
+      "source": "https://uncanny.news/rss.xml",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T17:50:49.320000Z",
+      "claim": "The draft gives November 2026 as the original public source date.",
+      "evidence": "The month is correct but arXiv Graphics lists this paper under new submissions on 6 November. Use 2026-11-06 for the public preprint date and link the listing. The submission on 5 November and ACM online publication on 25 November are distinct events.",
+      "id": "0bb3884a2c8774e7932e",
+      "source": "https://arxiv.org/catchup/cs.GR/2026-11-06?abs=False&page=1",
+      "verdict": "partly"
+    },
+    {
+      "checkedAt": "2026-11-28T17:50:49.320000Z",
+      "claim": "The authors submitted v1 to arXiv on November 5, 2026.",
+      "evidence": "The v1 submission history gives 5 November 2026. The PDF also carries that version date.",
+      "id": "1fca883d86fe022ec361",
+      "source": "https://arxiv.org/abs/2611.07909v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T17:50:49.320000Z",
+      "claim": "Paper title and attribution: Kwan Yun, Minhyeok Bang, Colette Suhjung Koo and Junyong Noh (KAIST Visual Media Lab).",
+      "evidence": "The first page lists Kwan Yun, Minhyeok Bang, Colette Suhjung Koo and Junyong Noh, each at the KAIST Visual Media Lab, under the title used in the source link.",
+      "id": "aa55db37ade46d80d934",
+      "source": "https://arxiv.org/pdf/2611.07909v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T17:50:49.320000Z",
+      "claim": "A 3D head avatar rendering from the earlier HQ3DAvatar paper, not from EDGAR, bares its teeth in a snarl, with a blue box marking the mouth",
+      "evidence": "Page 17, Figure 16, upper-left panel of HQ3DAvatar shows the snarling avatar with the teeth exposed and a box around the mouth. It illustrates an earlier paper.",
+      "id": "b520578a215e4fe4c6fe",
+      "source": "https://pure.mpg.de/rest/items/item_3605474_2/component/file_3605475/content?download=true",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T17:50:49.320000Z",
+      "claim": "“HQ3DAvatar,” Teotia et al. (2024), Fig. 16, detail, CC BY 4.0. Cropped. https://doi.org/10.1145/3649889 • https://creativecommons.org/licenses/by/4.0/",
+      "evidence": "The author-held article carries CC BY 4.0 on page 1. Figure 16 has no separate credit. The caption identifies the authors, year, figure, licence and crop and links the DOI and licence. The Max Planck repository supplies the publisher PDF.",
+      "id": "d60cf4192053a426d5fb",
+      "source": "https://pure.mpg.de/rest/items/item_3605474_2/component/file_3605475/content?download=true",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T17:50:49.320000Z",
+      "claim": "ACM Transactions on Graphics published EDGAR online on November 25, 2026.",
+      "evidence": "The publisher’s Crossref deposit for DOI 10.1145/3864021 identifies ACM Transactions on Graphics and records online publication on 25 November 2026.",
+      "id": "1a42e3ad8d98458dd191",
+      "source": "https://api.crossref.org/works/10.1145/3864021",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T17:50:49.320000Z",
+      "claim": "Limited input leaves Gaussian head geometry and texture underconstrained, causing blur, stretch and temporal instability.",
+      "evidence": "The abstract attributes the three quoted artifacts to insufficient constraints on geometry and texture from image or monocular-video input. The introduction describes 3D Gaussian primitives and photorealistic head synthesis.",
+      "id": "e32c8c484a04a5dfbb02",
+      "source": "https://arxiv.org/pdf/2611.07909v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T17:50:49.320000Z",
+      "claim": "EDGAR-SET combines degraded, reference and ground-truth images, using 99 real-capture and 1,500 synthetic identities and about 400,000 high-resolution images.",
+      "evidence": "Section 3 describes 400K high-resolution images and degraded, reference and ground-truth triplets. Section 4.1 gives 99 NeRSemble identities and 1,500 synthetic identities.",
+      "id": "89bafb3d37ac4a2a33cf",
+      "source": "https://arxiv.org/pdf/2611.07909v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T17:50:49.320000Z",
+      "claim": "One-step Sapiens-guided diffusion supplies views for retraining one avatar. The final avatar renders at approximately the base rate.",
+      "evidence": "The abstract describes a single diffusion step conditioned on Sapiens features and optimization of one underlying avatar with the refined views. Table 8 gives refined versus base FPS of 49.4/50.3, 826.3/813.8 and 156.1/153.4 on the RTX 3090. The revised approximation fits all three comparisons.",
+      "id": "439eae298cd3b0324c3a",
+      "source": "https://arxiv.org/pdf/2611.07909v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T17:50:49.320000Z",
+      "claim": "CAP4D, RGBAvatar and GaussianAvatars show method-dependent gains versus raw outputs and SDEdit-style refinement.",
+      "evidence": "Sections 4.2–4.4 compare the three pipelines with their raw and diffusion-edited outputs. The direction and magnitude vary by metric and starting method, as the article qualifies.",
+      "id": "091943139e211702ee79",
+      "source": "https://arxiv.org/pdf/2611.07909v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T17:50:49.320000Z",
+      "claim": "A single RTX 3090 refined avatars in 5.04, 7.96 and 16.60 minutes on average.",
+      "evidence": "Table 8 gives average refinement times of 5.04 minutes for CAP4D, 7.96 for RGBAvatar and 16.60 for GaussianAvatars. This is a one-time optimization.",
+      "id": "7e3a7a0b80394fc2187a",
+      "source": "https://arxiv.org/pdf/2611.07909v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T17:50:49.320000Z",
+      "claim": "Fifteen web participants each saw 20 animated pairs. CAP4D comparisons favoured EDGAR by 87.33%, 91.33% and 96.67%, and CAP4D plus SDEdit by 94.67%, 98.0% and 98.0%.",
+      "evidence": "Section 4.7 describes 15 people and 20 randomized video pairs per person. Table 11 gives 87.33, 91.33 and 96.67 percent versus CAP4D and 94.67, 98.0 and 98.0 versus CAP4D plus SDEdit, in the stated criterion order.",
+      "id": "49fcc3a18260a855d091",
+      "source": "https://arxiv.org/pdf/2611.07909v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T17:50:49.320000Z",
+      "claim": "Unseen regions, major structural errors, mouth interiors and translucency remain challenging. Temporal error improved for two pipelines and worsened for GaussianAvatars.",
+      "evidence": "Section 5 identifies severe structure errors, unseen regions, mouth interiors and translucent surfaces. Mean temporal warping error fell for CAP4D and RGBAvatar and rose for GaussianAvatars.",
+      "id": "f6d8fd6ad7f73e5a5283",
+      "source": "https://arxiv.org/pdf/2611.07909v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T17:50:49.320000Z",
+      "claim": "The survey evaluated avatar quality, identity preservation and preference. The limitations concern technical failures.",
+      "evidence": "Section 4.7 measured preference, identity preservation and animation quality between reconstructed videos. Section 5 discusses persistent visual and temporal errors. Neither section reports a real-footage discrimination test or an analysis of consent or misuse.",
+      "id": "9906194310cd0c7f8667",
+      "source": "https://arxiv.org/pdf/2611.07909v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T17:50:49.320000Z",
+      "claim": "The approved lead meets the full-head composition requirement.",
+      "evidence": "The crop removes the crown visible in the upper-left source panel. It is already missing in the WebP and remains missing in article and card views at both widths. Reframe that panel to keep the full head and blue mouth box, then reapprove the derivative.",
+      "id": "9544928db51dae047dbc",
+      "source": "https://pure.mpg.de/rest/items/item_3605474_2/component/file_3605475/content?download=true",
+      "verdict": "partly"
+    },
+    {
+      "checkedAt": "2026-11-28T17:50:49.320000Z",
+      "claim": "The article and section card preserve the approved 4:3 frame and focal point.",
+      "evidence": null,
+      "id": "d72c8122ff7f8d318924",
+      "source": "https://pure.mpg.de/rest/items/item_3605474_2/component/file_3605475/content?download=true",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T17:50:49.320000Z",
+      "claim": null,
+      "evidence": null,
+      "id": "a27ec39a9f44151292bf",
+      "source": "https://pure.mpg.de/rest/items/item_3605474_2/component/file_3605475/content?download=true",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T17:50:49.320000Z",
+      "claim": null,
+      "evidence": null,
+      "id": "66d1e869f52778826ef9",
+      "source": "https://uncanny.news/legal/ai-disclosure",
+      "verdict": "supported"
     }
   ],
   "checker": "GPT-6.2 Astra",
@@ -280,7 +448,8 @@
     "events/edgar-gaussian-avatar-refinement/0002-review.json",
     "events/edgar-gaussian-avatar-refinement/0003-rewrite.json",
     "events/edgar-gaussian-avatar-refinement/0004-review.json",
-    "events/edgar-gaussian-avatar-refinement/0005-rewrite.json"
+    "events/edgar-gaussian-avatar-refinement/0005-rewrite.json",
+    "events/edgar-gaussian-avatar-refinement/0006-review.json"
   ],
   "findings": {
     "0bb3884a2c8774e7932e": {
@@ -321,6 +490,14 @@
       "rewrite": "events/edgar-gaussian-avatar-refinement/0005-rewrite.json",
       "rewrittenAt": "2026-11-28T17:45:04.062000Z",
       "source": "https://arxiv.org/pdf/2611.07909v1",
+      "verdict": "partly"
+    },
+    "9544928db51dae047dbc": {
+      "claim": "The approved lead meets the full-head composition requirement.",
+      "evidence": "The crop removes the crown visible in the upper-left source panel. It is already missing in the WebP and remains missing in article and card views at both widths. Reframe that panel to keep the full head and blue mouth box, then reapprove the derivative.",
+      "flaggedAt": "2026-11-28T17:50:49.320000Z",
+      "id": "9544928db51dae047dbc",
+      "source": "https://pure.mpg.de/rest/items/item_3605474_2/component/file_3605475/content?download=true",
       "verdict": "partly"
     },
     "9906194310cd0c7f8667": {

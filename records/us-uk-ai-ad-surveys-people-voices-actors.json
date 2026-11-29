@@ -737,7 +737,8 @@
     "events/us-uk-ai-ad-surveys-people-voices-actors/0003-rewrite.json",
     "events/us-uk-ai-ad-surveys-people-voices-actors/0004-review.json",
     "events/us-uk-ai-ad-surveys-people-voices-actors/0005-rewrite.json",
-    "events/us-uk-ai-ad-surveys-people-voices-actors/0006-review.json"
+    "events/us-uk-ai-ad-surveys-people-voices-actors/0006-review.json",
+    "events/us-uk-ai-ad-surveys-people-voices-actors/0007-rewrite.json"
   ],
   "findings": {
     "36a2a63ee648fb5ae1ec": {
@@ -814,12 +815,8 @@
   "originalDate": "2026-08-19",
   "publishedDate": "2026-11-28",
   "sources": [
-    "https://news.gallup.com/poll/713222/americans-aren-sold-businesses-using-ai-advertising.aspx",
     "https://www.gallup.com/file/analytics/715169/Gallup-Bentley-University-Business_In_Society_Study_2026-Report.pdf",
-    "https://yougov.com/en-gb/articles/55180-half-of-britons-have-seen-ai-generated-actors-in-ads-and-they-dont-like-them",
-    "https://datawrapper.dwcdn.net/rDZW3/2/",
-    "https://datawrapper.dwcdn.net/nDDfq/1/",
-    "https://datawrapper.dwcdn.net/IKZVn/2/"
+    "https://datawrapper.dwcdn.net/rDZW3/2/dataset.csv"
   ],
   "writer": "Claude Opus 5.5",
   "writerEffort": "medium"

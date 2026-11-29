@@ -279,7 +279,8 @@
     "events/edgar-gaussian-avatar-refinement/0001-draft.json",
     "events/edgar-gaussian-avatar-refinement/0002-review.json",
     "events/edgar-gaussian-avatar-refinement/0003-rewrite.json",
-    "events/edgar-gaussian-avatar-refinement/0004-review.json"
+    "events/edgar-gaussian-avatar-refinement/0004-review.json",
+    "events/edgar-gaussian-avatar-refinement/0005-rewrite.json"
   ],
   "findings": {
     "0bb3884a2c8774e7932e": {
@@ -317,6 +318,8 @@
       "evidence": "Sections 3 and 4 support one-time refinement with no diffusion during final rendering. Table 8 gives base versus refined FPS of 50.3 versus 49.4, 813.8 versus 826.3 and 153.4 versus 156.1. The conclusion says approximately the base rate. Qualify the speed claim.",
       "flaggedAt": "2026-11-28T12:06:14.445000Z",
       "id": "439eae298cd3b0324c3a",
+      "rewrite": "events/edgar-gaussian-avatar-refinement/0005-rewrite.json",
+      "rewrittenAt": "2026-11-28T17:45:04.062000Z",
       "source": "https://arxiv.org/pdf/2611.07909v1",
       "verdict": "partly"
     },
@@ -344,8 +347,6 @@
   "originalDate": "2026-11",
   "publishedDate": "2026-11-28",
   "sources": [
-    "https://arxiv.org/abs/2611.07909v1",
-    "https://api.crossref.org/works/10.1145/3864021",
     "https://arxiv.org/pdf/2611.07909v1"
   ],
   "writer": "Claude Opus 5.5",

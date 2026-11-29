@@ -10,7 +10,7 @@ Head avatars made with Gaussian splatting, which builds a face from many small 3
 
 EDGAR treats those faults as something a model can learn to fix. The team built a training set, EDGAR-SET, that pairs degraded avatar renderings with the correct image and a reference image of the same person. It combines a real-capture part with 99 identities, built from the NeRSemble dataset, and a synthetic part with 1,500 identities. The paper describes the whole set as 400,000 high-resolution images. A one-step diffusion model, guided by identity features from the self-supervised Sapiens model, learns to turn the broken frames back into clean ones.
 
-The repaired views are then used to retrain one avatar, so the finished avatar runs at its original speed without the diffusion model in the loop.
+The repaired views are then used to retrain one avatar, so the diffusion model is not needed when the finished avatar is rendered. The paper says the refined avatar keeps approximately the original rendering rate. On one NVIDIA RTX 3090 it measured 49.4 frames per second against 50.3 before refinement for CAP4D, 826.3 against 813.8 for RGBAvatar and 156.1 against 153.4 for GaussianAvatars.
 
 ## What the paper reports
 

@@ -1,9 +1,214 @@
 {
-  "assessments": [],
-  "events": [
-    "events/zara-single-image-avatar-relighting/0001-draft.json"
+  "assessments": [
+    {
+      "checkedAt": "2026-11-28T11:35:39.276000Z",
+      "claim": "ZARA preprint builds a relightable, animatable 3D avatar from one photo",
+      "evidence": "The abstract introduces a single-image Gaussian avatar with pose control and estimated materials for new lighting.",
+      "id": "f90ec91df4630020b5c5",
+      "source": "https://arxiv.org/pdf/2611.10562v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:39.276000Z",
+      "claim": "A preprint reports a feed-forward model that turns a single image into a 3D avatar with material maps, so it can be posed and lit anew in about 21 seconds.",
+      "evidence": "The abstract and Table III describe a feed-forward material-aware reconstruction in 21.05 seconds including rendering and relighting. The description is one sentence of 155 characters.",
+      "id": "a835c524b8057a39742c",
+      "source": "https://arxiv.org/pdf/2611.10562v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:39.276000Z",
+      "claim": "The desk plans publication on 28 November 2026 in Europe/Berlin.",
+      "evidence": "The story date matches the Berlin calendar day at review. This is a planned editorial date. Actual release requires a publication record.",
+      "id": "b097efc80aa241ef8c44",
+      "source": "https://uncanny.news/process/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:39.276000Z",
+      "claim": "Original date of the reported work: 2026-11-07.",
+      "evidence": "The v1 history records submission on 7 November 2026. The arXiv DOI metadata identifies that day as Submitted and gives only the month for Available. Neither field establishes the first public posting day.",
+      "id": "612f873089e7a13fd02b",
+      "source": "https://api.datacite.org/dois/10.48550/arxiv.2611.10562",
+      "verdict": "partly"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:39.276000Z",
+      "claim": "The arXiv version was posted on 7 November 2026.",
+      "evidence": "The v1 history records submission on 7 November 2026. The arXiv DOI metadata identifies that day as Submitted and gives only the month for Available. Neither field establishes the first public posting day.",
+      "id": "82b0c0e1e66e52bbd293",
+      "source": "https://api.datacite.org/dois/10.48550/arxiv.2611.10562",
+      "verdict": "partly"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:39.276000Z",
+      "claim": "Paper title and attribution: Yixiao Chen, Dongdong Weng, Chengfeng Zhao, Tao Gong, Zhihe Zhao, Zhe Zhu, Yue Liu and Yuan Liu.",
+      "evidence": "The manuscript title page gives the title reproduced in the story and lists Yixiao Chen, Dongdong Weng, Chengfeng Zhao, Tao Gong, Zhihe Zhao, Zhe Zhu, Yue Liu and Yuan Liu.",
+      "id": "7032d52b8825a48ddbaf",
+      "source": "https://arxiv.org/pdf/2611.10562v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:39.276000Z",
+      "claim": "Topic: Avatar lighting",
+      "evidence": "The 1800 by 1350 illustration shows the words “Avatar lighting” centred on a full-bleed grey gradient. The label matches the lettering and the 50%, 50% focus lies within it. This observation comes from the reviewed artwork. The desk disclosure describes its editorial graphics policy.",
+      "id": "f1e3594be8a8c30d4196",
+      "source": "https://uncanny.news/legal/ai-disclosure",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:39.276000Z",
+      "claim": null,
+      "evidence": null,
+      "id": "9c23076314fceeffa409",
+      "source": "https://www.fontshare.com/fonts/switzer",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:39.276000Z",
+      "claim": "The paper has not been peer reviewed.",
+      "evidence": "The arXiv record identifies a manuscript and gives no journal reference or statement from the authors about review history. It supports describing the item as an arXiv preprint, but does not establish that no peer review occurred.",
+      "id": "840ce3f6f9c7bebfdced",
+      "source": "https://arxiv.org/abs/2611.10562v1",
+      "verdict": "partly"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:39.276000Z",
+      "claim": "Input illumination persists in fast avatars, whereas relightable approaches often require individual video and optimization.",
+      "evidence": "The abstract uses the quoted wording about illumination. The introduction and Table III contrast two-stage single-image baselines with video-based optimization per subject. The lamp and shadow are illustrative examples.",
+      "id": "bd85b3874e7b9e109eca",
+      "source": "https://arxiv.org/pdf/2611.10562v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:39.276000Z",
+      "claim": "Per-Gaussian albedo, roughness and normals allow new lighting and animation. Pseudo-material supervision and MatFace compensate for missing labels and unreliable face estimates.",
+      "evidence": "Sections III–IV describe material prediction and face regularization. Figure 3 shows how estimated maps supply supervision.",
+      "id": "8fa6c3f5ef16e88256fa",
+      "source": "https://arxiv.org/pdf/2611.10562v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:39.276000Z",
+      "claim": "About 1.8 million frames from scans, multiview captures and previously collected online videos trained the model in roughly seven days on eight H200s.",
+      "evidence": "Sections V.A–B identify Human4DiT-3D, DNA-Rendering and Human4DiT-collected YouTube and BiliBili video, then specify the frame count, hardware and duration.",
+      "id": "4db0c6fcd15a81ec3ef0",
+      "source": "https://arxiv.org/pdf/2611.10562v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:39.276000Z",
+      "claim": "On one H200 ZARA took 21.05 seconds, combined baselines 101.70 and 97.23 seconds, and person-specific methods 2.3 and 6.6 hours.",
+      "evidence": "Table III and Section V.C distinguish the end-to-end single-image pipelines (LHM or IDOL with UniRelight) from per-person optimization for IntrinsicAvatar and DNF-Avatar.",
+      "id": "57f440231345b8cf9b3a",
+      "source": "https://arxiv.org/pdf/2611.10562v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:39.276000Z",
+      "claim": "ZARA leads the single-image baselines on reported comparisons and has comparable synthetic results and stronger scanned-set image metrics against fitted methods.",
+      "evidence": "Tables II–III report albedo and relit RGB on Human4DiT-3D and RANA. The authors single out PSNR, SSIM and LPIPS on the scanned set. The two single-image baselines supply no normal predictions.",
+      "id": "0ff9c528eafa241b9cbd",
+      "source": "https://arxiv.org/pdf/2611.10562v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:39.276000Z",
+      "claim": "Both person-specific methods recovered normals more accurately on both sets.",
+      "evidence": "Table II reports scanned-set mean angular errors of 9.521 and 17.785 degrees for the two fitted methods versus 13.703 for ZARA. Only one fitted method wins there. Both win on RANA.",
+      "id": "12e56fdb27c65059126b",
+      "source": "https://arxiv.org/pdf/2611.10562v1",
+      "verdict": "not supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:39.276000Z",
+      "claim": "Faulty material labels become visible in relighting, and skin loses some softness without subsurface scattering.",
+      "evidence": "The limitations discussion and Figure 9 trace relighting errors to inaccurate material priors and identify missing subsurface light transport.",
+      "id": "9f360b069956a820e223",
+      "source": "https://arxiv.org/pdf/2611.10562v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:39.276000Z",
+      "claim": "The authors demonstrate garment recolouring.",
+      "evidence": "Figure 8 changes albedo to recolour a garment and shows the relit result.",
+      "id": "1a27aaaa868b49ae7496",
+      "source": "https://arxiv.org/pdf/2611.10562v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:39.276000Z",
+      "claim": "Single-image relighting lowers acquisition effort and can make a copy convincing in new footage.",
+      "evidence": "The introduction motivates consistent illumination and Table III supports lower acquisition cost. The study evaluates benchmark images and videos without a viewer test of whether a copied person convinces an audience.",
+      "id": "0797fae3de8891fdc820",
+      "source": "https://arxiv.org/pdf/2611.10562v1",
+      "verdict": "partly"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:39.276000Z",
+      "claim": "The paper does not discuss consent or the use of photos of real people.",
+      "evidence": "The manuscript gives no substantive consent discussion. Section V.A and Figures 4–5 explicitly describe using real-world human imagery, including online human videos. A blanket claim that it does not discuss such use is too broad.",
+      "id": "fbbcbb6fa9be9b3eebb2",
+      "source": "https://arxiv.org/pdf/2611.10562v1",
+      "verdict": "partly"
+    }
   ],
-  "findings": {},
+  "checker": "GPT-6.2 Astra",
+  "checkerEffort": "high",
+  "events": [
+    "events/zara-single-image-avatar-relighting/0001-draft.json",
+    "events/zara-single-image-avatar-relighting/0002-review.json"
+  ],
+  "findings": {
+    "0797fae3de8891fdc820": {
+      "claim": "Single-image relighting lowers acquisition effort and can make a copy convincing in new footage.",
+      "evidence": "The introduction motivates consistent illumination and Table III supports lower acquisition cost. The study evaluates benchmark images and videos without a viewer test of whether a copied person convinces an audience.",
+      "flaggedAt": "2026-11-28T11:35:39.276000Z",
+      "id": "0797fae3de8891fdc820",
+      "source": "https://arxiv.org/pdf/2611.10562v1",
+      "verdict": "partly"
+    },
+    "12e56fdb27c65059126b": {
+      "claim": "Both person-specific methods recovered normals more accurately on both sets.",
+      "evidence": "Table II reports scanned-set mean angular errors of 9.521 and 17.785 degrees for the two fitted methods versus 13.703 for ZARA. Only one fitted method wins there. Both win on RANA.",
+      "flaggedAt": "2026-11-28T11:35:39.276000Z",
+      "id": "12e56fdb27c65059126b",
+      "source": "https://arxiv.org/pdf/2611.10562v1",
+      "verdict": "not supported"
+    },
+    "612f873089e7a13fd02b": {
+      "claim": "Original date of the reported work: 2026-11-07.",
+      "evidence": "The v1 history records submission on 7 November 2026. The arXiv DOI metadata identifies that day as Submitted and gives only the month for Available. Neither field establishes the first public posting day.",
+      "flaggedAt": "2026-11-28T11:35:39.276000Z",
+      "id": "612f873089e7a13fd02b",
+      "source": "https://api.datacite.org/dois/10.48550/arxiv.2611.10562",
+      "verdict": "partly"
+    },
+    "82b0c0e1e66e52bbd293": {
+      "claim": "The arXiv version was posted on 7 November 2026.",
+      "evidence": "The v1 history records submission on 7 November 2026. The arXiv DOI metadata identifies that day as Submitted and gives only the month for Available. Neither field establishes the first public posting day.",
+      "flaggedAt": "2026-11-28T11:35:39.276000Z",
+      "id": "82b0c0e1e66e52bbd293",
+      "source": "https://api.datacite.org/dois/10.48550/arxiv.2611.10562",
+      "verdict": "partly"
+    },
+    "840ce3f6f9c7bebfdced": {
+      "claim": "The paper has not been peer reviewed.",
+      "evidence": "The arXiv record identifies a manuscript and gives no journal reference or statement from the authors about review history. It supports describing the item as an arXiv preprint, but does not establish that no peer review occurred.",
+      "flaggedAt": "2026-11-28T11:35:39.276000Z",
+      "id": "840ce3f6f9c7bebfdced",
+      "source": "https://arxiv.org/abs/2611.10562v1",
+      "verdict": "partly"
+    },
+    "fbbcbb6fa9be9b3eebb2": {
+      "claim": "The paper does not discuss consent or the use of photos of real people.",
+      "evidence": "The manuscript gives no substantive consent discussion. Section V.A and Figures 4–5 explicitly describe using real-world human imagery, including online human videos. A blanket claim that it does not discuss such use is too broad.",
+      "flaggedAt": "2026-11-28T11:35:39.276000Z",
+      "id": "fbbcbb6fa9be9b3eebb2",
+      "source": "https://arxiv.org/pdf/2611.10562v1",
+      "verdict": "partly"
+    }
+  },
   "originalDate": "2026-11-07",
   "publishedDate": "2026-11-28",
   "sources": [

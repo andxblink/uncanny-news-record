@@ -1,0 +1,140 @@
+{
+  "at": "2026-11-28T17:41:32.082000Z",
+  "claims": [
+    {
+      "claim": "KAIST's PDB moves expressions between different 3D faces with fewer surface artifacts",
+      "evidence": "The abstract and Table 4 report cross-mesh transfer and lower local surface error than the dense displacement comparator NFS. NFR scored better on that particular surface metric.",
+      "id": "15b374eb4b0829a4a5cd",
+      "source": "https://arxiv.org/pdf/2610.08672v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A preprint describes a retargeting method that carries expressions onto another mesh via 512 control points, handling 11,649 frames in 50 seconds.",
+      "evidence": "Section 5 identifies the chosen control count. Table 5 gives 00:50 for 11,649 Multiface frames including target setup.",
+      "id": "12da7792938c4bc8d0ed",
+      "source": "https://arxiv.org/pdf/2610.08672v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The intended publication date is 28 November 2026 in Berlin.",
+      "evidence": "The story date matches the Berlin calendar at review and the date on the public disclosure page. Activation determines the actual publication day.",
+      "id": "f77494f8649ccfbbe7d2",
+      "source": "https://uncanny.news/legal/ai-disclosure/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The preprint became available in October 2026. Its submission date was 6 October.",
+      "evidence": "The v1 DOI deposit records availability at month precision (2026-10), with a separate submission timestamp on 6 October.",
+      "id": "bdc1aeaccf0415ba52de",
+      "source": "https://api.datacite.org/dois/10.48550/arxiv.2610.08672",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Two views of a fictional head show a change in expression and displaced cheek controls in blue pixels",
+      "evidence": "Two blue face views show different mouth shapes with a dotted connection at cheek level.",
+      "id": "beae91c107b92025ff4e",
+      "source": "https://uncanny.news/legal/ai-disclosure/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "AI-generated illustration by uncanny.news",
+      "evidence": "The disclosure’s Images section describes blue FLUX.1 [schnell] artwork. The individual generation record identifies the desk commission and its crop treatment. Its delivered PNG, the approved lead and the image named by this revision have identical SHA-256 digests.",
+      "id": "642633a1478826c17db0",
+      "source": "https://uncanny.news/legal/ai-disclosure/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The article describes an arXiv preprint.",
+      "evidence": "The arXiv record identifies v1 as a submitted manuscript. The revised text makes no assertion about referee history.",
+      "id": "77fd45448d9dd65eca01",
+      "source": "https://arxiv.org/abs/2610.08672v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Sihun Cha, Hyeonseung Shin, Suah Yu and Junyong Noh developed PDB at KAIST’s Visual Media Lab.",
+      "evidence": "The first page gives all four names and the lab affiliation under the title Point-Based Deformation Blending for Facial Animation Retargeting.",
+      "id": "ddf9afa42f9061d46b20",
+      "source": "https://arxiv.org/pdf/2610.08672v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Expression transfer across differently structured meshes can add local surface noise or unintended movement in another region.",
+      "evidence": "The abstract and introduction distinguish dense vertex displacement noise from coupling introduced by the global solve for triangle Jacobians.",
+      "id": "8e82cc6b5cf43bfcdaf5",
+      "source": "https://arxiv.org/pdf/2610.08672v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "PDB predicts 512 control points from the source and reusable weights from the neutral target, using self-retargeting examples for training.",
+      "evidence": "Figure 1 and section 3 distinguish frame-specific control positions from weights computed once for a target. A matrix product reconstructs the mesh. Self-retargeting supplies training supervision without paired expressions across identities.",
+      "id": "1ebe34703358af2be302",
+      "source": "https://arxiv.org/pdf/2610.08672v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "PDB reduced reconstruction and round-trip errors relative to NFR, NFS and NC and better preserved surface structure than the dense displacement method.",
+      "evidence": "Table 2 compares average self and cyclic errors. Table 4 puts PDB ahead of NFS on local surface error but behind NFR. The narrow dense-displacement comparison is supported.",
+      "id": "7244032e49621c4775d7",
+      "source": "https://arxiv.org/pdf/2610.08672v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "For 11,649 Multiface frames PDB took 50 seconds, NFS 2:29 and NFR 17:32. Mesh preprocessing added about 15 seconds to the comparators.",
+      "evidence": "Table 5 includes one-time target setup in each end-to-end measurement. The adjacent text attributes roughly 15 seconds to mesh-dependent work, without separately timing each inference stage.",
+      "id": "f0365c6c3233005d63a3",
+      "source": "https://arxiv.org/pdf/2610.08672v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Thirty people, including 14 with relevant experience, viewed 28 clips and scored expression similarity and visual quality.",
+      "evidence": "The perceptual evaluation uses seven self and 21 cross clips. Participants selected one of four methods for expression similarity and rated visual quality on a 1–5 scale. Figures 12 and 13 put PDB first in both settings.",
+      "id": "0eb9c0f83be4c6d9482b",
+      "source": "https://arxiv.org/pdf/2610.08672v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Stylized faces were demonstrated, but wrinkles and abrupt motion may be missed. The 512-point choice was heuristic.",
+      "evidence": "Figure 14 shows stylized targets. Section 5 contains the quoted qualification and describes concentration around eyes and mouth, variation across people and the absence of an optimized control count.",
+      "id": "0a7f5d09875ab25803c9",
+      "source": "https://arxiv.org/pdf/2610.08672v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "PDB retains localized deformation influence and rebuilds the target surface with a single matrix product.",
+      "evidence": "The abstract and method identify localization as an observed property of learned weights. The conclusion describes the direct product as the reconstruction operation.",
+      "id": "d4bc3e4b54d8324bc97a",
+      "source": "https://arxiv.org/pdf/2610.08672v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The illustration uses a focal point of 50% from the left and 50% from the top.",
+      "evidence": null,
+      "id": "b50b476f845503fe71c4",
+      "source": "https://uncanny.news/legal/ai-disclosure/",
+      "verdict": "supported"
+    },
+    {
+      "claim": null,
+      "evidence": null,
+      "id": "d8668701208f68609be8",
+      "source": "https://uncanny.news/legal/ai-disclosure/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The inline references and source list identify the sources used in the story.",
+      "evidence": "Both links resolve to the same v1 paper. The bibliography labels 6 October as submission, and the DOI deposit records October as the month of availability.",
+      "id": "e65f970c29538fb36674",
+      "source": "https://arxiv.org/abs/2610.08672v1",
+      "verdict": "supported"
+    }
+  ],
+  "decision": "PASS",
+  "effort": "high",
+  "kind": "review",
+  "model": "GPT-6.2 Astra",
+  "publicMarkdownSHA256": "34276f6472eba101931e172dc6293e3eaab2c515a86552c3732c4ef01d44f951",
+  "retractions": {},
+  "role": "Checker",
+  "story": "facial-animation-point-based-deformation-blending",
+  "terms": "CC BY 4.0 for original editorial text and data. Third-party quotations retain their original rights."
+}

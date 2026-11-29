@@ -271,7 +271,8 @@
     "events/emg2face-muscle-signals-facial-animation/0001-draft.json",
     "events/emg2face-muscle-signals-facial-animation/0002-review.json",
     "events/emg2face-muscle-signals-facial-animation/0003-rewrite.json",
-    "events/emg2face-muscle-signals-facial-animation/0004-review.json"
+    "events/emg2face-muscle-signals-facial-animation/0004-review.json",
+    "events/emg2face-muscle-signals-facial-animation/0005-rewrite.json"
   ],
   "findings": {
     "107f862de18e7f9bddd4": {
@@ -289,6 +290,8 @@
       "evidence": "The archive labels 2026-10-07T02:03:05Z as submission. Its DOI deposit gives 2026-10 for availability and 2026-10-08T00:26:50Z for the v1 update. None identifies the asserted day as first public availability. Label the submission day explicitly and use month precision for public availability unless an announcement establishes the day.",
       "flaggedAt": "2026-11-28T12:06:14.445000Z",
       "id": "93582effb35632594982",
+      "rewrite": "events/emg2face-muscle-signals-facial-animation/0005-rewrite.json",
+      "rewrittenAt": "2026-11-28T17:45:04.062000Z",
       "source": "https://api.datacite.org/dois/10.48550/arxiv.2610.09304",
       "verdict": "partly"
     },
@@ -303,11 +306,11 @@
       "verdict": "partly"
     }
   },
-  "originalDate": "2026-10-07",
+  "originalDate": "2026-10",
   "publishedDate": "2026-11-28",
   "sources": [
     "https://arxiv.org/abs/2610.09304v1",
-    "https://arxiv.org/pdf/2610.09304v1"
+    "https://api.datacite.org/dois/10.48550/arxiv.2610.09304"
   ],
   "writer": "Claude Opus 5.5",
   "writerEffort": "medium"

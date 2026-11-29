@@ -245,7 +245,8 @@
   "checkerEffort": "high",
   "events": [
     "events/us-uk-ai-ad-surveys-people-voices-actors/0001-draft.json",
-    "events/us-uk-ai-ad-surveys-people-voices-actors/0002-review.json"
+    "events/us-uk-ai-ad-surveys-people-voices-actors/0002-review.json",
+    "events/us-uk-ai-ad-surveys-people-voices-actors/0003-rewrite.json"
   ],
   "findings": {
     "36a2a63ee648fb5ae1ec": {
@@ -253,6 +254,8 @@
       "evidence": "The publisher’s prose gives 76%. The two negative entries in the prior-viewer chart sum to 76.6%, which rounds to 77%. The corresponding all-adult entries sum to 74.3%. Attribute 76% to the written summary and acknowledge the discrepancy.",
       "flaggedAt": "2026-11-28T10:52:25.057000Z",
       "id": "36a2a63ee648fb5ae1ec",
+      "rewrite": "events/us-uk-ai-ad-surveys-people-voices-actors/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T11:12:22.213000Z",
       "source": "https://datawrapper.dwcdn.net/rDZW3/2/",
       "verdict": "partly"
     },
@@ -261,6 +264,8 @@
       "evidence": "Wording, population, field dates, subject, response scale and denominator vary together. Neither survey measures how much of the difference wording caused.",
       "flaggedAt": "2026-11-28T10:52:25.057000Z",
       "id": "4eb015cdb3d3a9a72f6e",
+      "rewrite": "events/us-uk-ai-ad-surveys-people-voices-actors/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T11:12:22.213000Z",
       "source": "https://datawrapper.dwcdn.net/rDZW3/2/",
       "verdict": "not supported"
     },
@@ -269,6 +274,8 @@
       "evidence": "The two instruments use different questions and response categories. Neither randomised wording or estimated its effect on either result.",
       "flaggedAt": "2026-11-28T10:52:25.057000Z",
       "id": "8236970d9303587d1311",
+      "rewrite": "events/us-uk-ai-ad-surveys-people-voices-actors/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T11:12:22.213000Z",
       "source": "https://www.gallup.com/file/analytics/715169/Gallup-Bentley-University-Business_In_Society_Study_2026-Report.pdf",
       "verdict": "partly"
     },
@@ -277,6 +284,8 @@
       "evidence": "The article lacks a complete questionnaire, but its embedded opinion and trust charts print question stems. The opinion item asks about the ad featuring the actors. The purpose chart’s data download gives the purpose wording.",
       "flaggedAt": "2026-11-28T10:52:25.057000Z",
       "id": "dfe74ae7cefb3d6b9e23",
+      "rewrite": "events/us-uk-ai-ad-surveys-people-voices-actors/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T11:12:22.213000Z",
       "source": "https://datawrapper.dwcdn.net/rDZW3/2/",
       "verdict": "partly"
     },
@@ -285,6 +294,8 @@
       "evidence": "YouGov’s prose uses dislike as shorthand. The chart asks for a positive or negative opinion of the advertisements. Its prior-viewer column gives 27.2% fairly and 49.4% very negative. Distinguish the measured object and the publisher’s prose summary.",
       "flaggedAt": "2026-11-28T10:52:25.057000Z",
       "id": "e054158fe4dbbea5c861",
+      "rewrite": "events/us-uk-ai-ad-surveys-people-voices-actors/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T11:12:22.213000Z",
       "source": "https://datawrapper.dwcdn.net/rDZW3/2/",
       "verdict": "partly"
     }
@@ -295,7 +306,10 @@
     "https://news.gallup.com/poll/713222/americans-aren-sold-businesses-using-ai-advertising.aspx",
     "https://www.gallup.com/analytics/512066/bentley-business-in-society.aspx",
     "https://www.gallup.com/file/analytics/715169/Gallup-Bentley-University-Business_In_Society_Study_2026-Report.pdf",
-    "https://yougov.com/en-gb/articles/55180-half-of-britons-have-seen-ai-generated-actors-in-ads-and-they-dont-like-them"
+    "https://yougov.com/en-gb/articles/55180-half-of-britons-have-seen-ai-generated-actors-in-ads-and-they-dont-like-them",
+    "https://datawrapper.dwcdn.net/rDZW3/2/",
+    "https://datawrapper.dwcdn.net/nDDfq/1/",
+    "https://datawrapper.dwcdn.net/IKZVn/2/"
   ],
   "writer": "Claude Opus 5.5",
   "writerEffort": "medium"

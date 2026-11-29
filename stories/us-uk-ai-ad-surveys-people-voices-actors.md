@@ -1,8 +1,8 @@
 # Two polls on AI people in ads asked different questions. The answers differ too
 
-Gallup asked Americans whether disclosed AI people or voices in ads are acceptable. YouGov asked Britons about AI actors. The wording shapes each result.
+Gallup asked Americans whether disclosed AI people or voices in ads are acceptable. YouGov asked Britons for their opinion of ads with AI actors. The questions and answer scales differ.
 
-Two large polls from 2026 suggest the public in the United States and Britain is wary of synthetic people in advertising. They did not ask the same thing. Gallup asked whether a disclosed use is acceptable. YouGov asked about liking, purpose, trust and disclosure in separate questions. Read side by side, the wording explains much of the difference in the numbers.
+Two large polls from 2026 suggest the public in the United States and Britain is wary of synthetic people in advertising. They did not ask the same thing. Gallup asked whether a disclosed use is acceptable. YouGov asked for an overall opinion of the ads, and asked about purpose, trust and disclosure in separate questions. Neither poll can say how much of the gap between their numbers comes from the wording.
 
 This is the first of three pieces asking whether people get used to avatars in advertising. The [second](https://uncanny.news/stories/repeated-avatar-ad-exposure-what-studies-follow) looks for studies that followed the same viewers over time, and the [third](https://uncanny.news/stories/proposed-year-long-avatar-ad-familiarity-test) sets out a proposed year-long test.
 
@@ -16,17 +16,19 @@ A separate general question asked how people feel about businesses using AI to c
 
 ## The UK questions: actors, liking and labels
 
-[YouGov polled 2,012 UK adults](https://yougov.com/en-gb/articles/55180-half-of-britons-have-seen-ai-generated-actors-in-ads-and-they-dont-like-them) online on 6 and 7 July 2026, through its self-serve survey tool. Results are weighted, with a 2% margin of error for the overall sample. The article reports results but does not print the full question wording.
+[YouGov polled 2,012 UK adults](https://yougov.com/en-gb/articles/55180-half-of-britons-have-seen-ai-generated-actors-in-ads-and-they-dont-like-them) online on 6 and 7 July 2026, through its self-serve survey tool. Results are weighted, with a 2% margin of error for the overall sample. The article does not include a full questionnaire, but its charts print the question stems for opinion and trust, and the data behind the purpose chart gives that wording too.
 
-Its subject was "AI-generated actors" in online ads, not people or voices in general. In all, 69% of Britons said they had seen such ads. Among those who had seen them, 76% said they do not like them. YouGov does not state how many respondents that base contains.
+Its subject was "AI-generated actors" in online ads, not people or voices in general. In all, 69% of Britons said they had seen such ads.
 
-Disclosure was its own question: 94% said companies should disclose AI-generated actors, and 2% said they should not. Acceptability was asked by purpose, from humour (45%) and background characters (44%) down to financial claims (7%) and health claims (6%). Asked about trust, 78% said they would trust a brand less if it used AI-generated actors. Our [earlier report](https://uncanny.news/stories/yougov-uk-ai-actors-ads-disclosure) covers the UK poll in more detail.
+The opinion question asked: "Overall, do you have a positive or negative opinion of advertisements featuring AI-generated actors?" It asks about the ads, not about the synthetic actors themselves. YouGov's written summary says 76% of those who had seen such ads "don't like them". In the chart, 27.2% of that group gave a fairly negative and 49.4% a very negative opinion, which together make 76.6%. Across all adults the two negative answers add up to 74.3%. YouGov does not state how many respondents the prior-viewer group contains.
+
+Disclosure was its own question: 94% said companies should disclose AI-generated actors, and 2% said they should not. That is a preference about labelling, not a judgement of a labelled ad. Acceptability was asked by purpose: "Do you think it is acceptable or unacceptable for advertisers to use AI-generated actors in each of the following areas?" Answers ran from humour (45%) and background characters (44%) down to financial claims (7%) and health claims (6%). Asked "Would you be more or less likely to trust a brand that used AI-generated actors, or would it make no difference?", 78% said less likely. Our [earlier report](https://uncanny.news/stories/yougov-uk-ai-actors-ads-disclosure) covers the UK poll in more detail.
 
 ## Why the numbers do not line up
 
-Gallup builds disclosure into its acceptability question. YouGov measures disclosure as a preference beside it. Gallup's 62% describes all US adults judging a labelled practice. YouGov's 76% describes only those who said they had seen AI actors, and it measures liking rather than acceptability. YouGov's purpose list shows that acceptance in Britain depends on what the synthetic actor is doing, a distinction Gallup's single people-or-voices item cannot show.
+Gallup builds disclosure into its acceptability question. YouGov asks whether disclosure should happen, as a separate preference. Gallup's 62% describes all US adults judging a labelled practice on an acceptable or unacceptable scale. YouGov's 76% describes only those who said they had seen AI actors, on a five-point opinion scale about the ads. YouGov's purpose list shows that acceptance in Britain depends on what the synthetic actor is doing, a distinction Gallup's single people-or-voices item cannot show.
 
-The two polls also differ in country, month, survey method and the term used for the synthetic person. Neither poll tested whether respondents could tell AI-generated people from real ones. Both measure stated attitudes, not what people do when an ad appears.
+The two polls also differ in country, month, survey method and the term used for the synthetic person. Wording, population, timing, subject, answer scale and base all change at once, and neither poll varied its wording to measure the effect. The difference in the numbers cannot be assigned to any one of these. Neither poll tested whether respondents could tell AI-generated people from real ones. Both measure stated attitudes, not what people do when an ad appears.
 
 ## Sources
 

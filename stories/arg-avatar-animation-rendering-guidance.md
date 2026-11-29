@@ -1,8 +1,8 @@
-# ARG-Avatar preprint builds animated 3D body avatars from a few photos with a small model
+# ARG-Avatar paper builds 3D body avatars from a few photos with 68M trainable parameters
 
-Carnegie Mellon researchers report a 68M-parameter model that reconstructs animatable 3D avatars from casual photos in about two seconds.
+Carnegie Mellon researchers report a model with 68M trainable parameters that builds animatable 3D avatars from six photos in 2.3 seconds.
 
-Researchers at Carnegie Mellon University's Robotics Institute report a way to turn a handful of casual photos or video frames of a person into a full-body 3D avatar that can be posed and animated, using far less model capacity and training compute than recent systems. The preprint, [ARG-Avatar: Animation-Rendering Guidance for Efficient Feedforward Avatar Reconstruction](https://arxiv.org/abs/2611.22207v1), by Jianjin Xu, Soham Dasgupta and Fernando De la Torre, was posted on 17 November 2026. It has not been peer reviewed.
+Researchers at Carnegie Mellon University's Robotics Institute report a way to turn a handful of casual photos or video frames of a person into a full-body 3D avatar that can be posed and animated, using far fewer trainable parameters and less training compute than recent systems. The preprint, [ARG-Avatar: Animation-Rendering Guidance for Efficient Feedforward Avatar Reconstruction](https://arxiv.org/abs/2611.22207v1), by Jianjin Xu, Soham Dasgupta and Fernando De la Torre, was posted on arXiv as a preprint on 17 November 2026. Xu first presented ARG-Avatar, including its 68 million trainable parameters, in a [Robotics Institute talk](https://www.ri.cmu.edu/event/ri-phd-speaking-qual-jianjin-xu/) on 30 September 2026.
 
 ## The question behind it
 
@@ -12,7 +12,7 @@ Their answer is to stop making the network learn geometry it could be given. Eac
 
 ## What the paper reports
 
-ARG-Avatar has 68 million trainable parameters, against 609 million for LHM++, the strongest baseline in the comparison. It was trained only on public datasets, 64,142 sequences from 6,821 subjects, in about 125 H100-equivalent GPU-hours. The paper lists 1,695 GPU-hours for LHM++.
+ARG-Avatar has 68 million trainable parameters, against 609 million for LHM++, the strongest baseline in the comparison. It was trained only on public datasets, 64,142 sequences from 6,821 subjects, in about 125 H100-equivalent GPU-hours. The paper lists 1,695 H100-equivalent GPU-hours for LHM++, converted from its training on A100 GPUs.
 
 With six input views, the authors report a PSNR of 30.82 dB on NeuMan, a benchmark not used in training, against 28.09 dB for LHM++. PSNR is a pixel-level measure of how closely rendered images match real ones. The authors report that the method beat all compared baselines on every dataset when given two or more input images. Six-view reconstruction took 2.3 seconds, against 14.2 seconds for LHM++.
 
@@ -20,7 +20,7 @@ The paper also shows where the method is weaker. With a single input image, its 
 
 ## Why it matters
 
-The authors frame low-cost avatar creation as a route to virtual spaces in which anyone can appear as a personalised 3D reconstruction of themselves. Their claim is about efficiency rather than a new level of realism: comparable or better image scores from a model a fraction of the size.
+The authors frame low-cost avatar creation as a route to virtual spaces in which anyone can appear as a personalised 3D reconstruction of themselves. Their claim is about efficiency rather than a new level of realism: comparable or better image scores from a fraction of the trainable parameters. Counting a frozen backbone it reuses, ARG-Avatar has 908 million parameters in total, against 939 million for LHM++.
 
 The results come from the authors' own evaluation. For the baselines they used a different pose tracker than for their own model, and they report that their re-run of LHM++ closely matched the figures in its original paper. The paper does not include a viewer study of how lifelike the avatars appear, and it does not address consent for reconstructing a person from photos.
 
@@ -28,5 +28,6 @@ The results come from the authors' own evaluation. For the baselines they used a
 
 - [arXiv: ARG-Avatar: Animation-Rendering Guidance for Efficient Feedforward Avatar Reconstruction](https://arxiv.org/abs/2611.22207v1), 17 November 2026
 - [Xu, Dasgupta, De la Torre: ARG-Avatar (PDF)](https://arxiv.org/pdf/2611.22207v1), 17 November 2026
+- [Carnegie Mellon Robotics Institute: RI PhD Speaking Qual, Jianjin Xu](https://www.ri.cmu.edu/event/ri-phd-speaking-qual-jianjin-xu/), 30 September 2026
 
 *This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

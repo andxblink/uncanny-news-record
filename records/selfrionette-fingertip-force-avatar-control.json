@@ -271,6 +271,166 @@
       "id": "7c334edc93bbcbf0edf6",
       "source": "https://arxiv.org/pdf/2611.03052v1",
       "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T17:41:32.082000Z",
+      "claim": "Selfrionette lets VR users steer a whole avatar by pressing with their fingertips",
+      "evidence": "Figure 1 and Section 3 show whole-body motion including stepping and reaching driven by fingertip forces.",
+      "id": "8687702a79b25bf296b4",
+      "source": "https://arxiv.org/pdf/2611.03052v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T17:41:32.082000Z",
+      "claim": "A UIST 2024 paper, now on arXiv, tested a fingertip force controller for VR avatars against body and finger tracking in two small user studies.",
+      "evidence": "The abstract identifies two within-participant comparisons with body and finger tracking, one for reaching and one for haptic interaction. The description is one sentence of 143 characters.",
+      "id": "b37fa7a56661e29b1e3a",
+      "source": "https://arxiv.org/pdf/2611.03052v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T17:41:32.082000Z",
+      "claim": "The intended publication date is 28 November 2026 in Berlin.",
+      "evidence": "The story date matches the Berlin calendar at review and the date on the public disclosure page. Activation determines the actual publication day.",
+      "id": "22bc2c4822fa6404d61b",
+      "source": "https://uncanny.news/legal/ai-disclosure/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T17:41:32.082000Z",
+      "claim": "NAIST exhibited Selfrionette at Maker Faire Kyoto on 27 and 28 April 2024.",
+      "evidence": "The university’s report dated 2 May names Selfrionette in its exhibit list and explicitly gives both days of the fair. The original date is the first day of that event.",
+      "id": "de38f8de9e5f918ffa6e",
+      "source": "https://www.naist.jp/sankan/content/topics/topics2024/topics_report_240430_MFK202424.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T17:41:32.082000Z",
+      "claim": "An author-prepared copy was submitted on 2 November 2026.",
+      "evidence": "The arXiv comments identify the UIST author version. The v1 history records 2 November at 12:47 UTC.",
+      "id": "5eba3c7b80543c481943",
+      "source": "https://arxiv.org/abs/2611.03052v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T17:41:32.082000Z",
+      "claim": "Paper title and attribution: Takeru Hashimoto (University of Tokyo) and Yutaro Hirao (Nara Institute of Science and Technology).",
+      "evidence": "The manuscript title page gives the title reproduced in the story and lists Takeru Hashimoto (University of Tokyo) and Yutaro Hirao (Nara Institute of Science and Technology).",
+      "id": "49f2a89e38e4a76d56b3",
+      "source": "https://arxiv.org/pdf/2611.03052v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T17:41:32.082000Z",
+      "claim": "Three fingertips press separate pads while a small avatar lifts an arm in blue pixels",
+      "evidence": "The fingers descend onto the pads at left. The smaller figure at right has a raised arm.",
+      "id": "7d7a6cb0ae25bba2a40b",
+      "source": "https://uncanny.news/legal/ai-disclosure/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T17:41:32.082000Z",
+      "claim": "AI-generated illustration by uncanny.news",
+      "evidence": "The disclosure’s Images section describes blue FLUX.1 [schnell] artwork. The individual generation record identifies the desk commission and its crop treatment. Its delivered PNG, the approved lead and the image named by this revision have identical SHA-256 digests.",
+      "id": "a41d96588c0978786f10",
+      "source": "https://uncanny.news/legal/ai-disclosure/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T17:41:32.082000Z",
+      "claim": "The UIST 2024 proceedings paper was published online on 11 October 2024. The later arXiv manuscript is author-prepared.",
+      "evidence": "ACM’s deposit identifies the proceedings, paper title, authors and online publication date. The arXiv version comments separately identify the later author-prepared copy.",
+      "id": "05d5396c8bad4db47c4d",
+      "source": "https://api.crossref.org/works/10.1145/3654777.3676409",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T17:41:32.082000Z",
+      "claim": "Three index-finger axes and one each for thumb and middle finger give five force degrees of freedom per hand.",
+      "evidence": "Figure 1b and Section 3.2 describe the fixed fingers and load cells. Joining two units gives ten inputs across both hands.",
+      "id": "b174e6022463fe91a984",
+      "source": "https://arxiv.org/pdf/2611.03052v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T17:41:32.082000Z",
+      "claim": "Index force moves each virtual hand, thumb input controls stepping and the middle finger closes the hand. Fixed fingers experience reaction forces, with gains simulating weight and underwater resistance.",
+      "evidence": "Sections 3–4 map hand position, step height and grip to finger forces and illustrate changes in apparent resistance. The introduction motivates operation in limited space and with limited mobility.",
+      "id": "e2f5516b971af75d57df",
+      "source": "https://arxiv.org/pdf/2611.03052v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T17:41:32.082000Z",
+      "claim": "Eighteen people, nine men and nine women, compared reaching under the force, body-tracking and finger-tracking conditions.",
+      "evidence": "Sections 5.1–5.3 give the three conditions, sample composition and reaching task.",
+      "id": "18f6411c835edfcbcb1d",
+      "source": "https://arxiv.org/pdf/2611.03052v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T17:41:32.082000Z",
+      "claim": "Body tracking scored highest for ownership, agency and self-location. Force and finger tracking did not differ on those scores. Finger tracking felt more tiring and all usability comparisons differed.",
+      "evidence": "Section 5.8 and Figure 8 report pairwise questionnaire tests for embodiment, fatigue and SUS, including the finger-versus-force fatigue difference.",
+      "id": "d652b14ffbd6728f0085",
+      "source": "https://arxiv.org/pdf/2611.03052v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T17:41:32.082000Z",
+      "claim": "Eight people judged weight, friction and compliance. Embodiment did not significantly differ between force and body tracking. Force was rated more realistic than finger tracking and comparable to body tracking.",
+      "evidence": "Sections 6.2–6.7 describe the ranking task, embodiment comparisons and realism ratings. Comparable realism is the authors’ interpretation, without an equivalence test.",
+      "id": "09cacd70351449c5f079",
+      "source": "https://arxiv.org/pdf/2611.03052v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T17:41:32.082000Z",
+      "claim": "Body tracking had significantly lower total NASA-TLX workload than either alternative.",
+      "evidence": "Section 6.6 and Figure 11 give the composite comparisons with finger tracking (p < .01) and Selfrionette (p = .049).",
+      "id": "ebc6afd9b68404470c58",
+      "source": "https://arxiv.org/pdf/2611.03052v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T17:41:32.082000Z",
+      "claim": "Each condition included ten 30-second reaching trials interleaved with self-localization. The session lasted about 45 minutes. Some users still struggled after ten repetitions. A practiced author averaged 1.50 seconds versus 1.24 with body tracking.",
+      "evidence": "Section 5.7 gives ten trials per condition, amounting to 5 minutes of reaching. Section 7.1 contains the quoted wording about longer use, discusses remaining difficulty and identifies the practiced individual as an author. Figure 12 gives the two times.",
+      "id": "482ceb5134f3f88a2e0b",
+      "source": "https://arxiv.org/pdf/2611.03052v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T17:41:32.082000Z",
+      "claim": "Haptic realism held up in the second task. Embodiment in the first stayed below body tracking after a few minutes of exposure.",
+      "evidence": "Figure 8 and Section 5.9 report lower reaching-task ownership, agency and location. Figures 10–11 and Section 6.7 support the authors’ comparison of realism ratings in the separate haptics task. No equivalence test was reported.",
+      "id": "7c334edc93bbcbf0edf6",
+      "source": "https://arxiv.org/pdf/2611.03052v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T17:41:32.082000Z",
+      "claim": "The illustration uses a focal point of 50% from the left and 50% from the top.",
+      "evidence": null,
+      "id": "5e11ffc127a35012fa78",
+      "source": "https://uncanny.news/legal/ai-disclosure/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T17:41:32.082000Z",
+      "claim": null,
+      "evidence": null,
+      "id": "b2c7e078dea95bce8266",
+      "source": "https://uncanny.news/legal/ai-disclosure/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T17:41:32.082000Z",
+      "claim": "The inline references and source list identify the sources used in the story.",
+      "evidence": "The bibliography distinguishes the October 2024 ACM online date, the November 2026 manuscript submission and the May 2024 institutional report about the April exhibition.",
+      "id": "ecfb9d97df0d6f93e39a",
+      "source": "https://arxiv.org/abs/2611.03052v1",
+      "verdict": "supported"
     }
   ],
   "checker": "GPT-6.2 Astra",
@@ -280,7 +440,8 @@
     "events/selfrionette-fingertip-force-avatar-control/0002-review.json",
     "events/selfrionette-fingertip-force-avatar-control/0003-rewrite.json",
     "events/selfrionette-fingertip-force-avatar-control/0004-review.json",
-    "events/selfrionette-fingertip-force-avatar-control/0005-rewrite.json"
+    "events/selfrionette-fingertip-force-avatar-control/0005-rewrite.json",
+    "events/selfrionette-fingertip-force-avatar-control/0006-review.json"
   ],
   "findings": {
     "482ceb5134f3f88a2e0b": {

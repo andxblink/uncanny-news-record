@@ -1,8 +1,8 @@
-# EDGAR preprint trains a repair model on deliberately broken head avatars
+# EDGAR trains a repair model for 3D head avatars on deliberately broken renderings
 
 KAIST researchers report a diffusion model that learns from simulated avatar failures to remove blur and stretching from 3D head avatars.
 
-Researchers at KAIST's Visual Media Lab report a method that cleans up the visual faults of 3D head avatars built from a single video or a few images, by training a repair model on avatar failures they produced on purpose. The preprint, [EDGAR: Efficient Diffusion-Driven Gaussian Avatar Refinement via Synthetic Failure](https://arxiv.org/abs/2611.07909v1), was posted on 5 November 2026 by Kwan Yun, Minhyeok Bang, Colette Suhjung Koo and Junyong Noh. It has not been peer reviewed.
+Researchers at KAIST's Visual Media Lab report a method that cleans up the visual faults of 3D head avatars built from a single video or a few images, by training a repair model on avatar failures they produced on purpose. The paper, [EDGAR: Efficient Diffusion-Driven Gaussian Avatar Refinement via Synthetic Failure](https://arxiv.org/abs/2611.07909v1), is by Kwan Yun, Minhyeok Bang, Colette Suhjung Koo and Junyong Noh. It was submitted to arXiv on 5 November 2026 and published online in ACM Transactions on Graphics on 25 November 2026, according to its [Crossref record](https://api.crossref.org/works/10.1145/3864021).
 
 ## The problem
 
@@ -22,11 +22,12 @@ The authors also list limits. Severe structural errors and areas never seen by t
 
 ## Why it matters
 
-Blur, stretched features and flicker are among the visible signs that a face on screen is a reconstruction. A repair model that learns from simulated failures could make avatars built from casual footage harder to tell apart from the captured person. The paper does not discuss consent or misuse.
+Blur, stretched features and flicker are among the visible signs that a face on screen is a reconstruction. A repair model that learns from simulated failures targets exactly those artifacts. The user study measured preference and identity preservation, not whether viewers could tell a refined avatar from real footage. The limitations section covers technical failures and offers no analysis of consent or misuse.
 
 ## Sources
 
 - [arXiv: EDGAR: Efficient Diffusion-Driven Gaussian Avatar Refinement via Synthetic Failure](https://arxiv.org/abs/2611.07909v1), 5 November 2026
 - [Yun, Bang, Koo, Noh: EDGAR (PDF)](https://arxiv.org/pdf/2611.07909v1), 5 November 2026
+- [Crossref: ACM Transactions on Graphics record](https://api.crossref.org/works/10.1145/3864021), 25 November 2026
 
 *This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

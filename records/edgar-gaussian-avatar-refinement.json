@@ -141,7 +141,8 @@
   "checkerEffort": "high",
   "events": [
     "events/edgar-gaussian-avatar-refinement/0001-draft.json",
-    "events/edgar-gaussian-avatar-refinement/0002-review.json"
+    "events/edgar-gaussian-avatar-refinement/0002-review.json",
+    "events/edgar-gaussian-avatar-refinement/0003-rewrite.json"
   ],
   "findings": {
     "0bb3884a2c8774e7932e": {
@@ -149,6 +150,8 @@
       "evidence": "The v1 history records submission on 5 November 2026. The arXiv DOI metadata identifies that day as Submitted and gives only the month for Available. Neither field establishes the first public posting day. The subsequent ACM publication was on 25 November.",
       "flaggedAt": "2026-11-28T11:35:39.276000Z",
       "id": "0bb3884a2c8774e7932e",
+      "rewrite": "events/edgar-gaussian-avatar-refinement/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T11:59:51.649000Z",
       "source": "https://api.datacite.org/dois/10.48550/arxiv.2611.07909",
       "verdict": "partly"
     },
@@ -157,6 +160,8 @@
       "evidence": "ACM’s DOI metadata identifies a Transactions on Graphics journal article published online on 25 November 2026. The authors also declare journal acceptance in the arXiv comments.",
       "flaggedAt": "2026-11-28T11:35:39.276000Z",
       "id": "1a42e3ad8d98458dd191",
+      "rewrite": "events/edgar-gaussian-avatar-refinement/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T11:59:51.649000Z",
       "source": "https://api.crossref.org/works/10.1145/3864021",
       "verdict": "not supported"
     },
@@ -165,6 +170,8 @@
       "evidence": "The v1 history records submission on 5 November 2026. The arXiv DOI metadata identifies that day as Submitted and gives only the month for Available. Neither field establishes the first public posting day.",
       "flaggedAt": "2026-11-28T11:35:39.276000Z",
       "id": "1fca883d86fe022ec361",
+      "rewrite": "events/edgar-gaussian-avatar-refinement/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T11:59:51.649000Z",
       "source": "https://api.datacite.org/dois/10.48550/arxiv.2611.07909",
       "verdict": "partly"
     },
@@ -173,6 +180,8 @@
       "evidence": "The preference task compares two avatar outputs against an identity reference. It identifies visible artifacts and tests preference and fidelity, but does not test real-versus-synthetic discrimination. The limitations discussion addresses technical failures and gives no consent or misuse analysis.",
       "flaggedAt": "2026-11-28T11:35:39.276000Z",
       "id": "9906194310cd0c7f8667",
+      "rewrite": "events/edgar-gaussian-avatar-refinement/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T11:59:51.649000Z",
       "source": "https://arxiv.org/pdf/2611.07909v1",
       "verdict": "partly"
     },
@@ -181,14 +190,17 @@
       "evidence": "The abstract describes deliberately degrading renderings for training. ACM published the paper online on 25 November 2026, before this story’s planned date. Calling it a preprint alone obscures its publication status.",
       "flaggedAt": "2026-11-28T11:35:39.276000Z",
       "id": "e068d3fae64af2d3440e",
+      "rewrite": "events/edgar-gaussian-avatar-refinement/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T11:59:51.649000Z",
       "source": "https://api.crossref.org/works/10.1145/3864021",
       "verdict": "partly"
     }
   },
-  "originalDate": "2026-11-05",
+  "originalDate": "2026-11",
   "publishedDate": "2026-11-28",
   "sources": [
     "https://arxiv.org/abs/2611.07909v1",
+    "https://api.crossref.org/works/10.1145/3864021",
     "https://arxiv.org/pdf/2611.07909v1"
   ],
   "writer": "Claude Opus 5.5",

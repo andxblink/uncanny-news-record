@@ -2,7 +2,7 @@
 
 KAIST researchers report a diffusion model that learns from simulated avatar failures to remove blur and stretching from 3D head avatars.
 
-Researchers at KAIST's Visual Media Lab report a method that cleans up the visual faults of 3D head avatars built from a single video or a few images, by training a repair model on avatar failures they produced on purpose. The paper, [EDGAR: Efficient Diffusion-Driven Gaussian Avatar Refinement via Synthetic Failure](https://arxiv.org/abs/2611.07909v1), is by Kwan Yun, Minhyeok Bang, Colette Suhjung Koo and Junyong Noh. It was submitted to arXiv on 5 November 2026 and published online in ACM Transactions on Graphics on 25 November 2026, according to its [Crossref record](https://api.crossref.org/works/10.1145/3864021).
+Researchers at KAIST's Visual Media Lab report a method that cleans up the visual faults of 3D head avatars built from a single video or a few images, by training a repair model on avatar failures they produced on purpose. The paper, [EDGAR: Efficient Diffusion-Driven Gaussian Avatar Refinement via Synthetic Failure](https://arxiv.org/abs/2611.07909v1), is by Kwan Yun, Minhyeok Bang, Colette Suhjung Koo and Junyong Noh. It was submitted to arXiv on 5 November 2026 and appeared among new submissions in arXiv's [Graphics listing](https://arxiv.org/catchup/cs.GR/2026-11-06) on 6 November. ACM Transactions on Graphics published it online on 25 November 2026, according to its [Crossref record](https://api.crossref.org/works/10.1145/3864021).
 
 ## The problem
 
@@ -28,6 +28,7 @@ Blur, stretched features and flicker are among the visible signs that a face on 
 
 - [arXiv: EDGAR: Efficient Diffusion-Driven Gaussian Avatar Refinement via Synthetic Failure](https://arxiv.org/abs/2611.07909v1), 5 November 2026
 - [Yun, Bang, Koo, Noh: EDGAR (PDF)](https://arxiv.org/pdf/2611.07909v1), 5 November 2026
+- [arXiv: Graphics, new submissions](https://arxiv.org/catchup/cs.GR/2026-11-06), 6 November 2026
 - [Crossref: ACM Transactions on Graphics record](https://api.crossref.org/works/10.1145/3864021), 25 November 2026
 
 *This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

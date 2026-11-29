@@ -449,7 +449,8 @@
     "events/edgar-gaussian-avatar-refinement/0003-rewrite.json",
     "events/edgar-gaussian-avatar-refinement/0004-review.json",
     "events/edgar-gaussian-avatar-refinement/0005-rewrite.json",
-    "events/edgar-gaussian-avatar-refinement/0006-review.json"
+    "events/edgar-gaussian-avatar-refinement/0006-review.json",
+    "events/edgar-gaussian-avatar-refinement/0007-rewrite.json"
   ],
   "findings": {
     "0bb3884a2c8774e7932e": {
@@ -457,8 +458,8 @@
       "evidence": "The v1 history records submission on 5 November 2026. The arXiv DOI metadata identifies that day as Submitted and gives only the month for Available. Neither field establishes the first public posting day. The subsequent ACM publication was on 25 November.",
       "flaggedAt": "2026-11-28T11:35:39.276000Z",
       "id": "0bb3884a2c8774e7932e",
-      "rewrite": "events/edgar-gaussian-avatar-refinement/0003-rewrite.json",
-      "rewrittenAt": "2026-11-28T11:59:51.649000Z",
+      "rewrite": "events/edgar-gaussian-avatar-refinement/0007-rewrite.json",
+      "rewrittenAt": "2026-11-28T18:00:24.352000Z",
       "source": "https://api.datacite.org/dois/10.48550/arxiv.2611.07909",
       "verdict": "partly"
     },
@@ -497,6 +498,8 @@
       "evidence": "The crop removes the crown visible in the upper-left source panel. It is already missing in the WebP and remains missing in article and card views at both widths. Reframe that panel to keep the full head and blue mouth box, then reapprove the derivative.",
       "flaggedAt": "2026-11-28T17:50:49.320000Z",
       "id": "9544928db51dae047dbc",
+      "rewrite": "events/edgar-gaussian-avatar-refinement/0007-rewrite.json",
+      "rewrittenAt": "2026-11-28T18:00:24.352000Z",
       "source": "https://pure.mpg.de/rest/items/item_3605474_2/component/file_3605475/content?download=true",
       "verdict": "partly"
     },
@@ -521,10 +524,12 @@
       "verdict": "partly"
     }
   },
-  "originalDate": "2026-11",
+  "originalDate": "2026-11-06",
   "publishedDate": "2026-11-28",
   "sources": [
-    "https://arxiv.org/pdf/2611.07909v1"
+    "https://arxiv.org/catchup/cs.GR/2026-11-06",
+    "https://arxiv.org/abs/2611.07909v1",
+    "https://api.crossref.org/works/10.1145/3864021"
   ],
   "writer": "Claude Opus 5.5",
   "writerEffort": "medium"

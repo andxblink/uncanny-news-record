@@ -1,0 +1,133 @@
+{
+  "at": "2026-11-28T12:06:14.445000Z",
+  "claims": [
+    {
+      "claim": "emg2face animates a detailed 3D face from facial muscle signals instead of video",
+      "evidence": "Figure 1 and sections 3–4 show EMG-only prediction from electrode grids. Synchronized video supplies the training reference.",
+      "id": "ed7ff5f86537c2fbd037",
+      "source": "https://arxiv.org/pdf/2610.09304v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "UBC and Google researchers drove a high-resolution face model from 64 skin electrodes in 25 people, with a median vertex error of 0.43 mm.",
+      "evidence": "The abstract and Figure 7 describe 64 channels, 25 participants and a median 0.43 mm error against video-fitted geometry.",
+      "id": "522f8324402def6ac8f6",
+      "source": "https://arxiv.org/pdf/2610.09304v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Planned publication day in Europe/Berlin is 28 November 2026.",
+      "evidence": "The proposed date matches the Berlin calendar on review. Actual publication day remains subject to confirmation at activation.",
+      "id": "dad0ecc8bfc7d1ec811d",
+      "source": "https://uncanny.news/process/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The lead and source dates identify 2026-10-07 as the public posting day.",
+      "evidence": "The archive labels 2026-10-07T02:03:05Z as submission. Its DOI deposit gives 2026-10 for availability and 2026-10-08T00:26:50Z for the v1 update. None identifies the asserted day as first public availability. Label the submission day explicitly and use month precision for public availability unless an announcement establishes the day.",
+      "id": "93582effb35632594982",
+      "source": "https://api.datacite.org/dois/10.48550/arxiv.2610.09304",
+      "verdict": "partly"
+    },
+    {
+      "claim": "Topic: Facial motion",
+      "evidence": "The centered lettering reads “Facial motion” on the gradient artwork.",
+      "id": "1541f880a9a655076f28",
+      "source": "https://arxiv.org/abs/2610.09304v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": null,
+      "evidence": null,
+      "id": "8ed413602ee72d33f082",
+      "source": "https://uncanny.news/process/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The article describes an arXiv preprint without a journal reference.",
+      "evidence": "The arXiv record identifies v1 as a submitted manuscript and displays no journal reference.",
+      "id": "107f862de18e7f9bddd4",
+      "source": "https://arxiv.org/abs/2610.09304v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Researchers affiliated with UBC and Google developed emg2face.",
+      "evidence": "The byline identifies Ganidhu Abey, Wendy Greening, Ashika Kamboj, Leonhard Helminger, Abhijeet Ghosh, Karel Petranek, Sergio Orts Escolano and Dinesh K. Pai. Ghosh and Pai also list Imperial College London and Vital Mechanics Research, respectively.",
+      "id": "30398f7a71a07e770db8",
+      "source": "https://arxiv.org/pdf/2610.09304v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Headsets occlude expressions, optical capture has limited views and privacy concerns, and muscle signals can drive the fitted face without video at inference.",
+      "evidence": "The introduction distinguishes visible surface motion from underlying activity and discusses oblique headset views. Figure 1 shows the sensor pipeline. A camera supplies training and evaluation labels.",
+      "id": "4fe1938578c7771b8922",
+      "source": "https://arxiv.org/pdf/2610.09304v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Two textile grids of 32 electrodes each recorded forehead and cheek at 2,048 Hz with synchronized video.",
+      "evidence": "Section 3 describes the two grids, 64 channels and front-facing video. Section 3.2 and the discussion report agreement of matched tone onsets within 0.2 milliseconds, a synchronization measure rather than the video frame interval.",
+      "id": "822a924a18bbe9b06503",
+      "source": "https://arxiv.org/pdf/2610.09304v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Staged GNM fitting uses 478 MediaPipe landmarks. The network predicts 383 expression weights from EMG at 100 Hz.",
+      "evidence": "Sections 3.3–3.4 and Figure 5 detail the staged video fit, temporal network, output weights and resampling.",
+      "id": "dc2fb8225f3d04115a45",
+      "source": "https://arxiv.org/pdf/2610.09304v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Twenty-five people aged 19 to 70 performed eight cued tasks including brow movements, blinks, smiling and counting to five.",
+      "evidence": "Section 3 gives participant ages, task examples and repeated blocks. The task set emphasizes the upper face and includes speech.",
+      "id": "81adfbf22a2a0a964542",
+      "source": "https://arxiv.org/pdf/2610.09304v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "On held-out repetitions median correlation was 0.76, range 0.48 to 0.92. Explained variance was 64%, vertex error 0.43 mm versus 0.87 mm for the mean face, and eye performance matched the rest.",
+      "evidence": "Section 4.1 and Figure 7 give those participant summaries against the camera-derived fit. The eye comparison is normalized to mean-face error, with a median ratio of 0.50 for both regions.",
+      "id": "f566d73921cf2f16a841",
+      "source": "https://arxiv.org/pdf/2610.09304v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Forehead-only correlation was 0.72 and variance explained 57%. Seven lower-quality recordings had weaker scores and missed most blinks. Expressions transferred to human and non-human characters.",
+      "evidence": "The forehead ablation reports both values. Section 4.1 and Appendix B distinguish signs of poor contact from a diagnosis and attribute ten missed or strongly underestimated blinks to the seven recordings. The transfer figure includes a squirrel.",
+      "id": "fe1bb099393013c9158f",
+      "source": "https://arxiv.org/pdf/2610.09304v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A 1.3-second delay, bulky amplifiers, per-person video training, limited speech evaluation and single-camera ground truth restrict deployment.",
+      "evidence": "The discussion identifies noncausal context as too slow for live use, describes the equipment and participant-specific training, and explicitly calls the single-camera MediaPipe reference a major limitation for depth and forehead motion.",
+      "id": "9cafa2686c56ee659939",
+      "source": "https://arxiv.org/pdf/2610.09304v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Facial movement conveys information critical for human social communication. Camera-independent inference could help future headset avatars.",
+      "evidence": "The abstract contains the quoted words. The occlusion experiment and discussion support this as a potential application of a per-person laboratory result.",
+      "id": "873cfa439eb0826361d6",
+      "source": "https://arxiv.org/pdf/2610.09304v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The main evaluation used uncovered faces. The headset is illustrative and the mask test involved one participant.",
+      "evidence": "Figure 1 identifies the illustrated headset. Section 4 describes the 25-person video-fitted benchmark. The occlusion experiment describes a sleep mask covering one participant’s eyes and forehead.",
+      "id": "2044c3c51266f9a56c55",
+      "source": "https://arxiv.org/pdf/2610.09304v1",
+      "verdict": "supported"
+    }
+  ],
+  "decision": "HOLD",
+  "effort": "high",
+  "kind": "review",
+  "model": "GPT-6.2 Astra",
+  "publicMarkdownSHA256": "b8f2ebaf7a6a773887661b0a366cfea75673af0a3f140b3c65bcde0ac62d6402",
+  "retractions": {},
+  "role": "Checker",
+  "story": "emg2face-muscle-signals-facial-animation",
+  "terms": "CC BY 4.0 for original editorial text and data. Third-party quotations retain their original rights."
+}

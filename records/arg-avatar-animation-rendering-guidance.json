@@ -1100,7 +1100,8 @@
     "events/arg-avatar-animation-rendering-guidance/0006-review.json",
     "events/arg-avatar-animation-rendering-guidance/0007-rewrite.json",
     "events/arg-avatar-animation-rendering-guidance/0008-review.json",
-    "events/arg-avatar-animation-rendering-guidance/0009-publication.json"
+    "events/arg-avatar-animation-rendering-guidance/0009-publication.json",
+    "events/arg-avatar-animation-rendering-guidance/0010-live-check.json"
   ],
   "findings": {
     "3ba65779515e6a9c793b": {
@@ -1194,6 +1195,10 @@
       "verdict": "partly"
     }
   },
+  "firstRelease": "main-78",
+  "firstVerifiedUTC": "2026-11-28T17:49:04.930103Z",
+  "latestRelease": "main-78",
+  "latestVerifiedUTC": "2026-11-28T17:49:04.930103Z",
   "originalDate": "2026-09-30",
   "publishedDate": "2026-11-28",
   "sources": [

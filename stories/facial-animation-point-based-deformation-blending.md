@@ -2,7 +2,7 @@
 
 A preprint describes a retargeting method that carries expressions onto another mesh via 512 control points, handling 11,649 frames in 50 seconds.
 
-Researchers at KAIST's Visual Media Lab describe a method for transferring a facial performance from one 3D face onto another, even when the two meshes are built differently, while avoiding the bumps and cross-talk between facial regions that earlier methods can introduce. The preprint, [PDB: Point-Based Deformation Blending for Facial Animation Retargeting](https://arxiv.org/abs/2610.08672v1), was posted on 6 October 2026 by Sihun Cha, Hyeonseung Shin, Suah Yu and Junyong Noh. It is posted on arXiv as a preprint.
+Researchers at KAIST's Visual Media Lab describe a method for transferring a facial performance from one 3D face onto another, even when the two meshes are built differently, while avoiding the bumps and cross-talk between facial regions that earlier methods can introduce. The preprint, [PDB: Point-Based Deformation Blending for Facial Animation Retargeting](https://arxiv.org/abs/2610.08672v1), was submitted to arXiv on 6 October 2026 by Sihun Cha, Hyeonseung Shin, Suah Yu and Junyong Noh. It is posted on arXiv as a preprint.
 
 ## The problem
 
@@ -28,7 +28,7 @@ Retargeting is the step that puts a captured performance onto a different face, 
 
 ## Sources
 
-- [arXiv: PDB: Point-Based Deformation Blending for Facial Animation Retargeting](https://arxiv.org/abs/2610.08672v1), 6 October 2026
-- [Cha, Shin, Yu, Noh: PDB (PDF)](https://arxiv.org/pdf/2610.08672v1), 6 October 2026
+- [arXiv: PDB: Point-Based Deformation Blending for Facial Animation Retargeting](https://arxiv.org/abs/2610.08672v1), submitted 6 October 2026
+- [Cha, Shin, Yu, Noh: PDB (PDF)](https://arxiv.org/pdf/2610.08672v1), submitted 6 October 2026
 
 *This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

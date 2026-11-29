@@ -2,7 +2,7 @@
 
 A CUHK-Shenzhen preprint finds longer voice prompts improve speech rhythm and intonation in cloned speech, with gains levelling off near 10 minutes.
 
-Voice cloning from a few seconds of audio captures what a person sounds like, but not how they speak. A preprint posted on 14 October 2026 tests what happens when a text-to-speech model is given minutes of someone's speech instead. It reports that rhythm, emphasis and intonation moved closer to the real speaker as the prompt grew to about 10 minutes, with little further gain beyond that. The paper, [Long-Prompt Zero-Shot TTS: Benchmarking Prosody Reproduction Beyond Voice Cloning](https://arxiv.org/abs/2610.19774v1), is by Dekun Chen, Renjie Xu, Yingda Shen, Qinke Ni and Zhizheng Wu of The Chinese University of Hong Kong, Shenzhen. Wu is also affiliated with Amphion Technology. It has not been peer reviewed.
+Voice cloning from a few seconds of audio usually captures what a person sounds like, but offers only limited evidence of how they speak. A preprint posted on 14 October 2026 tests what happens when a text-to-speech model is given minutes of someone's speech instead. It reports that rhythm, emphasis and intonation moved closer to the real speaker as the prompt grew to about 10 minutes, with little further gain beyond that. The paper, [Long-Prompt Zero-Shot TTS: Benchmarking Prosody Reproduction Beyond Voice Cloning](https://arxiv.org/abs/2610.19774v1), is by Dekun Chen, Renjie Xu, Yingda Shen, Qinke Ni and Zhizheng Wu of The Chinese University of Hong Kong, Shenzhen. Wu is also affiliated with Amphion Technology. It is an arXiv preprint.
 
 ## Timbre versus manner
 
@@ -18,13 +18,13 @@ The authors built a reference system, LPTTS, on the Qwen3TTS model. An added enc
 
 With 10-minute prompts, LPTTS scored better than the base model with a 10-second prompt on most prosody metrics. It also beat versions of the base model fine-tuned separately on each of the 37 speakers on six of eight prosody metrics in each language, with lower error rates and comparable voice similarity. Those fine-tuned models paid for their prosody gains with intelligibility: error rates rose from 0.73 to 1.78 percent in Chinese and from 1.32 to 1.93 percent in English.
 
-Three listeners per language rated 100 test items for how closely the prosody matched the real recording, on a 1 to 5 scale. LPTTS scored 3.529 in Chinese and 3.533 in English, against 2.941 and 3.133 for the short-prompt base model.
+In a listening test of 100 items balanced across the two languages and speakers, three listeners proficient in the relevant language rated each output for how closely its prosody matched the real recording, on a 1 to 5 scale. LPTTS scored 3.529 in Chinese and 3.533 in English, against 2.941 and 3.133 for the short-prompt base model.
 
 When the authors varied only the prompt length, from 30 seconds to 30 minutes, prosody metrics typically peaked around 10 minutes, while voice similarity stayed roughly flat. They describe the gains as non-monotonic and saturating beyond 10 minutes.
 
 ## Why it matters
 
-Most voice cloning tests stop at whether a clone is intelligible and sounds like the speaker. This benchmark scores manner of speaking separately, against real recordings of the same sentences. Its results suggest that minutes of someone's recorded speech, rather than seconds, bring a synthetic voice closer to how that person actually talks, without training a separate model for them.
+Conventional voice cloning measures check whether a clone is intelligible and sounds like the speaker. This benchmark scores manner of speaking separately, against real recordings of the same sentences. Its results suggest that minutes of someone's recorded speech, rather than seconds, bring a synthetic voice closer to how that person actually talks, without training a separate model for them.
 
 ## Sources
 

@@ -149,7 +149,8 @@
   "checkerEffort": "high",
   "events": [
     "events/long-prompt-speech-prosody-benchmark/0001-draft.json",
-    "events/long-prompt-speech-prosody-benchmark/0002-review.json"
+    "events/long-prompt-speech-prosody-benchmark/0002-review.json",
+    "events/long-prompt-speech-prosody-benchmark/0003-rewrite.json"
   ],
   "findings": {
     "023f3a2712d586b5f0cf": {
@@ -157,6 +158,8 @@
       "evidence": "The authors describe materials to be released on acceptance. arXiv records a preprint. It does not document whether any referee has already reviewed it.",
       "flaggedAt": "2026-11-28T11:34:19.468000Z",
       "id": "023f3a2712d586b5f0cf",
+      "rewrite": "events/long-prompt-speech-prosody-benchmark/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T11:59:51.649000Z",
       "source": "https://arxiv.org/abs/2610.19774v1",
       "verdict": "partly"
     },
@@ -165,6 +168,8 @@
       "evidence": "Section 4.1 specifies 100 items total balanced across both languages and speakers, with three proficient listeners per output. Table 1 gives the stated four P-MOS values. Wording should distinguish the total from 100 per language and per-output ratings from a fixed panel of three per language.",
       "flaggedAt": "2026-11-28T11:34:19.468000Z",
       "id": "a1899fd3d0f35824a395",
+      "rewrite": "events/long-prompt-speech-prosody-benchmark/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T11:59:51.649000Z",
       "source": "https://arxiv.org/pdf/2610.19774v1",
       "verdict": "partly"
     },
@@ -173,6 +178,8 @@
       "evidence": "The introduction describes conventional measures and cites other prosody evaluations. It does not count tests or establish that a majority stop at the two measures. The proposed matched-text comparison and the interpretation for LPTTS are supported.",
       "flaggedAt": "2026-11-28T11:34:19.468000Z",
       "id": "a305483e5381d51fc7ac",
+      "rewrite": "events/long-prompt-speech-prosody-benchmark/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T11:59:51.649000Z",
       "source": "https://arxiv.org/pdf/2610.19774v1",
       "verdict": "partly"
     },
@@ -181,6 +188,8 @@
       "evidence": "The introduction says short samples usually supply good timbre evidence but only limited evidence of prosody. They contain local rate, pauses, emphasis and intonation. They do not entirely lack information about speaking style.",
       "flaggedAt": "2026-11-28T11:34:19.468000Z",
       "id": "bb089fdcbe7d0e750d91",
+      "rewrite": "events/long-prompt-speech-prosody-benchmark/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T11:59:51.649000Z",
       "source": "https://arxiv.org/pdf/2610.19774v1",
       "verdict": "partly"
     }

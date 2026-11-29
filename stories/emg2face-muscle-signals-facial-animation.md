@@ -1,8 +1,8 @@
-# emg2face reads facial muscle signals to animate a 3D face hidden behind a VR headset
+# emg2face animates a detailed 3D face from facial muscle signals instead of video
 
 UBC and Google researchers drove a high-resolution face model from 64 skin electrodes in 25 people, with a median vertex error of 0.43 mm.
 
-Researchers from the University of British Columbia and Google report that electrical signals from facial muscles, picked up by fabric electrode grids on the skin, can drive a detailed 3D face model without any camera looking at the face. The preprint, [emg2face: Expressive Facial Animation with High-Density Surface EMG](https://arxiv.org/abs/2610.09304v1), was posted on 7 October 2026 by Ganidhu Abey, Wendy Greening, Ashika Kamboj, Leonhard Helminger, Abhijeet Ghosh, Karel Petranek, Sergio Orts Escolano and Dinesh K. Pai. It has not been peer reviewed.
+Researchers from the University of British Columbia and Google report that electrical signals from facial muscles, picked up by fabric electrode grids on the skin, can drive a detailed 3D face model without any camera looking at the face. The preprint, [emg2face: Expressive Facial Animation with High-Density Surface EMG](https://arxiv.org/abs/2610.09304v1), was posted on 7 October 2026 by Ganidhu Abey, Wendy Greening, Ashika Kamboj, Leonhard Helminger, Abhijeet Ghosh, Karel Petranek, Sergio Orts Escolano and Dinesh K. Pai. It is an arXiv preprint with no journal reference.
 
 ## The problem
 
@@ -12,7 +12,7 @@ The team used two textile grids with 32 electrodes each, one on the forehead, wh
 
 ## What the paper reports
 
-Twenty-five participants, aged 19 to 70, performed eight cued expressions, mostly of the upper face, such as brow raises and blinks, plus smiling and counting from one to five. On held-out repetitions, the median correlation between predicted and video-fitted expression weights was 0.76, ranging from 0.48 to 0.92 across people. Predictions explained a median 64 percent of the variance in facial motion. The median vertex error was 0.43 mm, about half the 0.87 mm error of a face that simply held each person's average expression. The eye region, which a headset hides, was predicted as well as the rest of the face.
+Twenty-five participants, aged 19 to 70, performed eight cued expressions, mostly of the upper face, such as brow raises and blinks, plus smiling and counting from one to five. On held-out repetitions, the median correlation between predicted and video-fitted expression weights was 0.76, ranging from 0.48 to 0.92 across people. Predictions explained a median 64 percent of the variance in facial motion. The median vertex error was 0.43 mm, about half the 0.87 mm error of a face that simply held each person's average expression. The eye region, which a headset hides, was predicted as well as the rest of the face. The 25-person evaluation used uncovered faces: the paper shows a headset only as an illustration and tested occlusion with a sleep mask on one person.
 
 With the forehead grid alone, the median correlation dropped to 0.72 and explained variance to 57 percent. Seven participants with signs of poor electrode contact scored lower and missed most blinks. The paper also shows expressions transferred to other human faces and to non-human characters, including a squirrel.
 

@@ -133,7 +133,8 @@
   "checkerEffort": "high",
   "events": [
     "events/emg2face-muscle-signals-facial-animation/0001-draft.json",
-    "events/emg2face-muscle-signals-facial-animation/0002-review.json"
+    "events/emg2face-muscle-signals-facial-animation/0002-review.json",
+    "events/emg2face-muscle-signals-facial-animation/0003-rewrite.json"
   ],
   "findings": {
     "107f862de18e7f9bddd4": {
@@ -141,6 +142,8 @@
       "evidence": "The archive lists v1 with supplementary material and no journal reference. This establishes preprint status but does not document the history of peer review.",
       "flaggedAt": "2026-11-28T11:34:19.468000Z",
       "id": "107f862de18e7f9bddd4",
+      "rewrite": "events/emg2face-muscle-signals-facial-animation/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T11:59:51.649000Z",
       "source": "https://arxiv.org/abs/2610.09304v1",
       "verdict": "partly"
     },
@@ -149,6 +152,8 @@
       "evidence": "Figure 1 labels the headset as an illustration. The 25-person evaluation used visible faces. The additional occlusion experiment used a sleep mask on one person. The paper demonstrates muscle-driven animation but does not report a test with a VR headset.",
       "flaggedAt": "2026-11-28T11:34:19.468000Z",
       "id": "ed7ff5f86537c2fbd037",
+      "rewrite": "events/emg2face-muscle-signals-facial-animation/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T11:59:51.649000Z",
       "source": "https://arxiv.org/pdf/2610.09304v1",
       "verdict": "partly"
     }

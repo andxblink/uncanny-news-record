@@ -1,9 +1,190 @@
 {
-  "assessments": [],
-  "events": [
-    "events/known-voice-cloning-character-personality/0001-draft.json"
+  "assessments": [
+    {
+      "checkedAt": "2026-11-28T11:35:39.276000Z",
+      "claim": "A familiar cloned voice did little to pass its owner's personality to a virtual character",
+      "evidence": "Sections 4–5 report selective changes in personality ratings, with no significant trait result common to both studies. The headline refers to perceived personality.",
+      "id": "606c5f4a1e14b60ad1bc",
+      "source": "https://arxiv.org/pdf/2610.18669v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:39.276000Z",
+      "claim": "Two studies from Augsburg, Paris and DFKI found only selective, non-repeating signs that a known cloned voice made a virtual character seem like its owner.",
+      "evidence": "The affiliations and Sections 4.1–4.2 identify the three research groups and different significant measures in the two samples. The description is one sentence of 155 characters.",
+      "id": "2369c4ed7c894844e395",
+      "source": "https://arxiv.org/pdf/2610.18669v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:39.276000Z",
+      "claim": "The desk plans publication on 28 November 2026 in Europe/Berlin.",
+      "evidence": "The story date matches the Berlin calendar day at review. This is a planned editorial date. Actual release requires a publication record.",
+      "id": "792b6be779a37d26ff52",
+      "source": "https://uncanny.news/process/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:39.276000Z",
+      "claim": "Original date of the reported work: 2026-10-13.",
+      "evidence": "ACM records the online publication of the CHI extended abstract on 13 April 2026. The later paper explicitly says that both studies and their core findings already appeared there.",
+      "id": "83e0c4590055ea9fb527",
+      "source": "https://api.crossref.org/works/10.1145/3772363.3799332",
+      "verdict": "not supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:39.276000Z",
+      "claim": "The arXiv version was posted on 13 October 2026.",
+      "evidence": "The v1 history records submission on 13 October 2026. The arXiv DOI metadata identifies that day as Submitted and gives only the month for Available. Neither field establishes the first public posting day.",
+      "id": "6787e71792b8fdb50e83",
+      "source": "https://api.datacite.org/dois/10.48550/arxiv.2610.18669",
+      "verdict": "partly"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:39.276000Z",
+      "claim": "Paper title and attribution: Johanna Magdalena Kuch, Maud van Lier, Daksitha Senel Withanage Don, Patrick Gebhard, Tanja Schneeberger and Elisabeth André, affiliated with Augsburg University, CNRS and Sorbonne Université, and DFKI.",
+      "evidence": "The manuscript title page gives the title reproduced in the story and lists Johanna Magdalena Kuch, Maud van Lier, Daksitha Senel Withanage Don, Patrick Gebhard, Tanja Schneeberger and Elisabeth André, affiliated with Augsburg University, CNRS and Sorbonne Université, and DFKI.",
+      "id": "f6bf88772df53b4121d1",
+      "source": "https://arxiv.org/pdf/2610.18669v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:39.276000Z",
+      "claim": "Topic: Character voices",
+      "evidence": "The 1800 by 1350 illustration shows the words “Character voices” centred on a full-bleed grey gradient. The label matches the lettering and the 50%, 50% focus lies within it. This observation comes from the reviewed artwork. The desk disclosure describes its editorial graphics policy.",
+      "id": "00ce9db40b59c4782c98",
+      "source": "https://uncanny.news/legal/ai-disclosure",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:39.276000Z",
+      "claim": null,
+      "evidence": null,
+      "id": "b278a22aff185f376f53",
+      "source": "https://www.fontshare.com/fonts/switzer",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:39.276000Z",
+      "claim": "The authors say the paper was accepted for the Robophilosophy 2026 LNCS proceedings with publication expected in December.",
+      "evidence": "The first-page footnote identifies acceptance and an expected December 2026 publication for LNCS volume 17299. The prior-version note on page 14 distinguishes the earlier CHI poster reporting the same data.",
+      "id": "abe0a619c994ad35d84f",
+      "source": "https://arxiv.org/pdf/2610.18669v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:39.276000Z",
+      "claim": "Short reference recordings can provide recognizable speech clones. Prior work motivated a test of whether voice familiarity transfers social impressions.",
+      "evidence": "The abstract and introduction distinguish earlier personalization findings and the hypothetical concern about perceiving agents as capable social actors.",
+      "id": "c6db4cab2e8ec91ff2ac",
+      "source": "https://arxiv.org/pdf/2610.18669v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:39.276000Z",
+      "claim": "People rated a familiar person from memory, then one character speaking with a familiar and an unfamiliar cloned voice. Appearance and words stayed constant within each study.",
+      "evidence": "Section 3 explains the randomized order of character ratings, the fixed first memory rating and the controlled visual and verbal stimuli. Figure 1 distinguishes the two studies’ characters.",
+      "id": "6a232c5dec7e138ba151",
+      "source": "https://arxiv.org/pdf/2610.18669v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:39.276000Z",
+      "claim": "Authorized voice material was used with OpenVoice in Study 1 and XTTSv2 in Study 2.",
+      "evidence": "Sections 3 and 3.2 identify permission or authorized materials and name each system.",
+      "id": "ad6648073a54fbba07bf",
+      "source": "https://arxiv.org/pdf/2610.18669v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:39.276000Z",
+      "claim": "Study 1 involved 17 valid participants in a teaching setting and their own lecturer’s voice.",
+      "evidence": "Section 3 reports 18 completed responses and one exclusion for unfamiliarity. Participants responded during a lecture or tutorial.",
+      "id": "b9bf1c29776ca231bf0e",
+      "source": "https://arxiv.org/pdf/2610.18669v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:39.276000Z",
+      "claim": "Known-voice ratings were closer for likability and agreeableness, without significant differences for competence or the remaining personality dimensions.",
+      "evidence": "Section 4.1 gives p = .010 for likability and .038 for agreeableness and reports no other significant effects.",
+      "id": "a208390182d144360bc9",
+      "source": "https://arxiv.org/pdf/2610.18669v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:39.276000Z",
+      "claim": "Study 2 was preregistered. Of 208 starters, 65 valid respondents remained after exclusions. Recruitment centred on Reddit communities for two creators.",
+      "evidence": "Section 3 describes recruitment, supplemental channels and the preregistered exclusions for incomplete responses, attention checks and recognition.",
+      "id": "132d8f1da9b1c8322a99",
+      "source": "https://arxiv.org/pdf/2610.18669v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:39.276000Z",
+      "claim": "Only extraversion showed the predicted effect in Study 2. Likability, competence and trust were nonsignificant. The Study 1 results did not recur, and neither study corrected for multiple comparisons.",
+      "evidence": "Sections 3.3 and 4.2 document separate unadjusted tests and one significant directional result, for extraversion. Statistical significance is what distinguishes that outcome.",
+      "id": "52488c7ee5df8a4a28cd",
+      "source": "https://arxiv.org/pdf/2610.18669v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:39.276000Z",
+      "claim": "Rigid facial movement was the most frequent theme in both voice conditions. Recognition, imperfect copying and voice–appearance mismatches were also reported.",
+      "evidence": "Section 4.3 reports 17 recognition mentions in the known-voice condition, exceeding its 13 facial-rigidity mentions. Rigidity was prominent across conditions (15 unknown, 13 known). Mismatch was more frequent with the known voice (3 versus 1). The within-condition superlative is unsupported.",
+      "id": "e37966998da6f4717463",
+      "source": "https://arxiv.org/pdf/2610.18669v1",
+      "verdict": "partly"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:39.276000Z",
+      "claim": "The authors say their findings moderate concerns about manipulation. A familiar voice cues expectations without reconstructing the person and can highlight mismatch.",
+      "evidence": "The abstract contains the quoted fragment and Section 5 interprets selective rating shifts and qualitative fit comments. The outcome was perceived character traits, without a direct behavioural test of manipulation.",
+      "id": "54da1f54b24d031ec648",
+      "source": "https://arxiv.org/pdf/2610.18669v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:39.276000Z",
+      "claim": "The authors discourage default familiar voices in social robots or use without explicit consent, and call for mechanisms to track, update and withdraw permission.",
+      "evidence": "The ethical discussion makes those recommendations and describes ongoing control over cloning permissions.",
+      "id": "4ca59438c273663119bf",
+      "source": "https://arxiv.org/pdf/2610.18669v1",
+      "verdict": "supported"
+    }
   ],
-  "findings": {},
+  "checker": "GPT-6.2 Astra",
+  "checkerEffort": "high",
+  "events": [
+    "events/known-voice-cloning-character-personality/0001-draft.json",
+    "events/known-voice-cloning-character-personality/0002-review.json"
+  ],
+  "findings": {
+    "6787e71792b8fdb50e83": {
+      "claim": "The arXiv version was posted on 13 October 2026.",
+      "evidence": "The v1 history records submission on 13 October 2026. The arXiv DOI metadata identifies that day as Submitted and gives only the month for Available. Neither field establishes the first public posting day.",
+      "flaggedAt": "2026-11-28T11:35:39.276000Z",
+      "id": "6787e71792b8fdb50e83",
+      "source": "https://api.datacite.org/dois/10.48550/arxiv.2610.18669",
+      "verdict": "partly"
+    },
+    "83e0c4590055ea9fb527": {
+      "claim": "Original date of the reported work: 2026-10-13.",
+      "evidence": "ACM records the online publication of the CHI extended abstract on 13 April 2026. The later paper explicitly says that both studies and their core findings already appeared there.",
+      "flaggedAt": "2026-11-28T11:35:39.276000Z",
+      "id": "83e0c4590055ea9fb527",
+      "source": "https://api.crossref.org/works/10.1145/3772363.3799332",
+      "verdict": "not supported"
+    },
+    "e37966998da6f4717463": {
+      "claim": "Rigid facial movement was the most frequent theme in both voice conditions. Recognition, imperfect copying and voice–appearance mismatches were also reported.",
+      "evidence": "Section 4.3 reports 17 recognition mentions in the known-voice condition, exceeding its 13 facial-rigidity mentions. Rigidity was prominent across conditions (15 unknown, 13 known). Mismatch was more frequent with the known voice (3 versus 1). The within-condition superlative is unsupported.",
+      "flaggedAt": "2026-11-28T11:35:39.276000Z",
+      "id": "e37966998da6f4717463",
+      "source": "https://arxiv.org/pdf/2610.18669v1",
+      "verdict": "partly"
+    }
+  },
   "originalDate": "2026-10-13",
   "publishedDate": "2026-11-28",
   "sources": [

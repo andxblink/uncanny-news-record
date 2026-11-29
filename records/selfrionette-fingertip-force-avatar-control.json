@@ -279,7 +279,8 @@
     "events/selfrionette-fingertip-force-avatar-control/0001-draft.json",
     "events/selfrionette-fingertip-force-avatar-control/0002-review.json",
     "events/selfrionette-fingertip-force-avatar-control/0003-rewrite.json",
-    "events/selfrionette-fingertip-force-avatar-control/0004-review.json"
+    "events/selfrionette-fingertip-force-avatar-control/0004-review.json",
+    "events/selfrionette-fingertip-force-avatar-control/0005-rewrite.json"
   ],
   "findings": {
     "482ceb5134f3f88a2e0b": {
@@ -287,6 +288,8 @@
       "evidence": "Section 5.7 times the session at about 45 minutes. Ten measured 30-second reaching trials give five minutes of reaching per condition, interleaved with self-localization. The five minutes were measured exposure rather than a separate practice period. Section 7.1 and Figure 12 support the quotation, ten repetitions and both single-author times.",
       "flaggedAt": "2026-11-28T12:07:36.190000Z",
       "id": "482ceb5134f3f88a2e0b",
+      "rewrite": "events/selfrionette-fingertip-force-avatar-control/0005-rewrite.json",
+      "rewrittenAt": "2026-11-28T17:36:38.326000Z",
       "source": "https://arxiv.org/pdf/2611.03052v1",
       "verdict": "partly"
     },

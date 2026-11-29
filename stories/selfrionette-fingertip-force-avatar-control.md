@@ -18,11 +18,11 @@ The second study, with eight participants, asked people to judge weight, frictio
 
 ## Limits
 
-The sessions were short, about five minutes of practice in the first study, and the authors write that "longer usage duration is needed to instill a sense of embodiment". Some participants still struggled after ten repetitions. One of the authors, after more practice, reached an average reaching time of 1.50 seconds against 1.24 seconds with body tracking. The authors say larger samples are needed.
+Exposure was brief. In the first study, each condition consisted of ten 30-second reaching trials, about five minutes of reaching in all, alternating with a self-localization task, in a session of about 45 minutes. The authors write that "longer usage duration is needed to instill a sense of embodiment". Some participants still struggled after ten repetitions. One of the authors, after more practice, reached an average reaching time of 1.50 seconds against 1.24 seconds with body tracking. The authors say larger samples are needed.
 
 ## Why it matters
 
-How strongly someone feels an avatar is theirs depends on how its movements and touch line up with their own. Selfrionette tests whether that link can survive when the real body barely moves. The early answer from these two small studies is mixed: haptic realism held up, while embodiment in the reaching task stayed below body tracking after a few minutes of practice.
+How strongly someone feels an avatar is theirs depends on how its movements and touch line up with their own. Selfrionette tests whether that link can survive when the real body barely moves. The early answer from these two small studies is mixed: haptic realism held up, while embodiment in the reaching task stayed below body tracking after about five minutes of reaching per condition.
 
 ## Sources
 

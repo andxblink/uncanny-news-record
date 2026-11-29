@@ -1,9 +1,190 @@
 {
-  "assessments": [],
-  "events": [
-    "events/long-prompt-speech-prosody-benchmark/0001-draft.json"
+  "assessments": [
+    {
+      "checkedAt": "2026-11-28T11:34:19.468000Z",
+      "claim": "Benchmark tests whether minutes of recorded speech help TTS copy how a person talks",
+      "evidence": "The task definition in §2.1 asks whether additional prompt speech improves reproduction of speaker-specific prosody without target-speaker training.",
+      "id": "0b114dc112a88d477028",
+      "source": "https://arxiv.org/pdf/2610.19774v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:34:19.468000Z",
+      "claim": "A CUHK-Shenzhen preprint finds longer voice prompts improve speech rhythm and intonation in cloned speech, with gains levelling off near 10 minutes.",
+      "evidence": "Figure 3 varies duration at fixed model weights. Timing and intonation improve overall and several measures peak near ten minutes. The description contains 148 characters and one sentence.",
+      "id": "d19cb7b55a49cfd0f33f",
+      "source": "https://arxiv.org/pdf/2610.19774v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:34:19.468000Z",
+      "claim": "Planned Berlin publication day: 2026-11-28",
+      "evidence": "The Berlin calendar returned 28 November 2026 at review. This verifies the planned day only. Actual publication requires a release record.",
+      "id": "f81adba41488a238222c",
+      "source": "https://timeapi.io/api/time/current/zone?timeZone=Europe%2FBerlin",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:34:19.468000Z",
+      "claim": "2026-10-14 as the original preprint date and posting date in the lead and sources.",
+      "evidence": "The v1 submission is dated 2026-10-14T08:23:44Z. The v1 update is dated 2026-10-15T00:54:19Z. The originalDate matches the dated arXiv submission. The regular evening announcement in US Eastern time falls on the next UTC calendar day. State the submission date as such.",
+      "id": "d6ef2018d72809afd69d",
+      "source": "https://api.datacite.org/dois/10.48550/arxiv.2610.19774",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:34:19.468000Z",
+      "claim": "Topic: Speech rhythm",
+      "evidence": "The 1800 by 1350 desk image shows the centered words “Speech rhythm” on a full-bleed blue-gray gradient. The center focal point falls on the type. The linked paper supplies the topic.",
+      "id": "4d3df3d850de3f85d9a2",
+      "source": "https://arxiv.org/abs/2610.19774v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:34:19.468000Z",
+      "claim": null,
+      "evidence": null,
+      "id": "44989b71038cff72dfb7",
+      "source": "https://www.fontshare.com/fonts/switzer",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:34:19.468000Z",
+      "claim": "The article identifies the paper as a preprint and says it has not been peer reviewed.",
+      "evidence": "The authors describe materials to be released on acceptance. arXiv records a preprint. It does not document whether any referee has already reviewed it.",
+      "id": "023f3a2712d586b5f0cf",
+      "source": "https://arxiv.org/abs/2610.19774v1",
+      "verdict": "partly"
+    },
+    {
+      "checkedAt": "2026-11-28T11:34:19.468000Z",
+      "claim": "Chen, Xu, Shen, Ni and Wu wrote the paper on long-prompt zero-shot TTS.",
+      "evidence": "The title page names Dekun Chen, Renjie Xu, Yingda Shen, Qinke Ni and Zhizheng Wu, all at The Chinese University of Hong Kong, Shenzhen. Wu also lists Amphion Technology.",
+      "id": "cbfa93d0c5d8fd0efc56",
+      "source": "https://arxiv.org/pdf/2610.19774v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:34:19.468000Z",
+      "claim": "A few seconds capture voice identity but cannot capture how someone speaks.",
+      "evidence": "The introduction says short samples usually supply good timbre evidence but only limited evidence of prosody. They contain local rate, pauses, emphasis and intonation. They do not entirely lack information about speaking style.",
+      "id": "bb089fdcbe7d0e750d91",
+      "source": "https://arxiv.org/pdf/2610.19774v1",
+      "verdict": "partly"
+    },
+    {
+      "checkedAt": "2026-11-28T11:34:19.468000Z",
+      "claim": "Long prompts supply evidence of personal habits and context at inference without retraining for the target speaker.",
+      "evidence": "Sections 1 and 2.1 distinguish relatively stable timbre from context-dependent prosody and define synthesis with fixed target-speaker parameters.",
+      "id": "cc200342e44922449a56",
+      "source": "https://arxiv.org/pdf/2610.19774v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:34:19.468000Z",
+      "claim": "LP-TTS-Bench has 37 speakers, 17 Chinese and 20 English, 63.95 prompt hours and 2,728 held-out items.",
+      "evidence": "Section 2.1 lists both language groups, audio duration and test count. Each target text has a recording by its target speaker.",
+      "id": "c20d2c3a10b664551dc6",
+      "source": "https://arxiv.org/pdf/2610.19774v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:34:19.468000Z",
+      "claim": "Evaluation uses intelligibility, voice similarity, speed, pauses, prominence, intonation, pitch range and two model-based scores.",
+      "evidence": "Section 2.2 uses character error rate for Chinese and word error rate for English, embedding similarity, five alignment measures, MPM-SIM and AutoPCP. The article omits the Chinese character-error distinction.",
+      "id": "dd32fd66e67d72808ccf",
+      "source": "https://arxiv.org/pdf/2610.19774v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:34:19.468000Z",
+      "claim": "Qwen3TTS underlies LPTTS, with a 32-vector prompt encoder and a separate timbre encoder. Training used about 50,000 bilingual hours and a teacher tuned on about 20 hours of one game voice.",
+      "evidence": "Figure 2 and sections 3 and 4.1 specify eight global and 24 local vectors, the native speaker encoder, bilingual encoder training and a single expressive teacher speaker disjoint from the benchmark.",
+      "id": "1510324e0ef8b0d68284",
+      "source": "https://arxiv.org/pdf/2610.19774v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:34:19.468000Z",
+      "claim": "Ten-minute LPTTS beats the ten-second base on most prosody scores and beats 37 individually tuned models on six of eight in each language.",
+      "evidence": "Sections 4.1–4.2 and Table 1 compare base, individually tuned and long-prompt systems. The eight comparison measures include the listening score. LPTTS has lower character or word error and comparable speaker similarity relative to the tuned systems.",
+      "id": "8479d1ea98eb3d54797a",
+      "source": "https://arxiv.org/pdf/2610.19774v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:34:19.468000Z",
+      "claim": "Adaptation raised Chinese errors from 0.73 to 1.78 percent and English errors from 1.32 to 1.93 percent.",
+      "evidence": "Table 1 gives those base and SFT values as percentages, respectively Chinese CER and English WER.",
+      "id": "6b812fc59173fb8618f1",
+      "source": "https://arxiv.org/pdf/2610.19774v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:34:19.468000Z",
+      "claim": "Three listeners per language rated 100 items on a five-point scale. Chinese scores were 3.529 against 2.941 and English scores 3.533 against 3.133.",
+      "evidence": "Section 4.1 specifies 100 items total balanced across both languages and speakers, with three proficient listeners per output. Table 1 gives the stated four P-MOS values. Wording should distinguish the total from 100 per language and per-output ratings from a fixed panel of three per language.",
+      "id": "a1899fd3d0f35824a395",
+      "source": "https://arxiv.org/pdf/2610.19774v1",
+      "verdict": "partly"
+    },
+    {
+      "checkedAt": "2026-11-28T11:34:19.468000Z",
+      "claim": "With only prompt duration varied from 30 seconds to 30 minutes, gains generally peaked near ten minutes and voice similarity stayed roughly flat.",
+      "evidence": "Section 4.3 and Figure 3 fix the checkpoint and use nested prompt prefixes. Gains vary by metric and do not rise monotonically.",
+      "id": "9f09f913035a0fb0bea0",
+      "source": "https://arxiv.org/pdf/2610.19774v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:34:19.468000Z",
+      "claim": "Most voice cloning tests stop at intelligibility and identity. These matched recordings show why measuring prosody separately matters.",
+      "evidence": "The introduction describes conventional measures and cites other prosody evaluations. It does not count tests or establish that a majority stop at the two measures. The proposed matched-text comparison and the interpretation for LPTTS are supported.",
+      "id": "a305483e5381d51fc7ac",
+      "source": "https://arxiv.org/pdf/2610.19774v1",
+      "verdict": "partly"
+    }
   ],
-  "findings": {},
+  "checker": "GPT-6.2 Astra",
+  "checkerEffort": "high",
+  "events": [
+    "events/long-prompt-speech-prosody-benchmark/0001-draft.json",
+    "events/long-prompt-speech-prosody-benchmark/0002-review.json"
+  ],
+  "findings": {
+    "023f3a2712d586b5f0cf": {
+      "claim": "The article identifies the paper as a preprint and says it has not been peer reviewed.",
+      "evidence": "The authors describe materials to be released on acceptance. arXiv records a preprint. It does not document whether any referee has already reviewed it.",
+      "flaggedAt": "2026-11-28T11:34:19.468000Z",
+      "id": "023f3a2712d586b5f0cf",
+      "source": "https://arxiv.org/abs/2610.19774v1",
+      "verdict": "partly"
+    },
+    "a1899fd3d0f35824a395": {
+      "claim": "Three listeners per language rated 100 items on a five-point scale. Chinese scores were 3.529 against 2.941 and English scores 3.533 against 3.133.",
+      "evidence": "Section 4.1 specifies 100 items total balanced across both languages and speakers, with three proficient listeners per output. Table 1 gives the stated four P-MOS values. Wording should distinguish the total from 100 per language and per-output ratings from a fixed panel of three per language.",
+      "flaggedAt": "2026-11-28T11:34:19.468000Z",
+      "id": "a1899fd3d0f35824a395",
+      "source": "https://arxiv.org/pdf/2610.19774v1",
+      "verdict": "partly"
+    },
+    "a305483e5381d51fc7ac": {
+      "claim": "Most voice cloning tests stop at intelligibility and identity. These matched recordings show why measuring prosody separately matters.",
+      "evidence": "The introduction describes conventional measures and cites other prosody evaluations. It does not count tests or establish that a majority stop at the two measures. The proposed matched-text comparison and the interpretation for LPTTS are supported.",
+      "flaggedAt": "2026-11-28T11:34:19.468000Z",
+      "id": "a305483e5381d51fc7ac",
+      "source": "https://arxiv.org/pdf/2610.19774v1",
+      "verdict": "partly"
+    },
+    "bb089fdcbe7d0e750d91": {
+      "claim": "A few seconds capture voice identity but cannot capture how someone speaks.",
+      "evidence": "The introduction says short samples usually supply good timbre evidence but only limited evidence of prosody. They contain local rate, pauses, emphasis and intonation. They do not entirely lack information about speaking style.",
+      "flaggedAt": "2026-11-28T11:34:19.468000Z",
+      "id": "bb089fdcbe7d0e750d91",
+      "source": "https://arxiv.org/pdf/2610.19774v1",
+      "verdict": "partly"
+    }
+  },
   "originalDate": "2026-10-14",
   "publishedDate": "2026-11-28",
   "sources": [

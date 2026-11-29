@@ -535,7 +535,8 @@
     "events/arg-avatar-animation-rendering-guidance/0001-draft.json",
     "events/arg-avatar-animation-rendering-guidance/0002-review.json",
     "events/arg-avatar-animation-rendering-guidance/0003-rewrite.json",
-    "events/arg-avatar-animation-rendering-guidance/0004-review.json"
+    "events/arg-avatar-animation-rendering-guidance/0004-review.json",
+    "events/arg-avatar-animation-rendering-guidance/0005-rewrite.json"
   ],
   "findings": {
     "3ba65779515e6a9c793b": {
@@ -553,6 +554,8 @@
       "evidence": "The university lists the talk on 30 September and its abstract names the model and trainable parameter count. It does not identify this as Xu’s first presentation. Removing “first” would bring the sentence within the evidence.",
       "flaggedAt": "2026-11-28T11:51:16.311000Z",
       "id": "4d7bf4e2d04c0c63727b",
+      "rewrite": "events/arg-avatar-animation-rendering-guidance/0005-rewrite.json",
+      "rewrittenAt": "2026-11-28T11:59:51.649000Z",
       "source": "https://www.ri.cmu.edu/event/ri-phd-speaking-qual-jianjin-xu/",
       "verdict": "partly"
     },
@@ -621,8 +624,8 @@
   "publishedDate": "2026-11-28",
   "sources": [
     "https://arxiv.org/abs/2611.22207v1",
-    "https://arxiv.org/pdf/2611.22207v1",
-    "https://www.ri.cmu.edu/event/ri-phd-speaking-qual-jianjin-xu/"
+    "https://www.ri.cmu.edu/event/ri-phd-speaking-qual-jianjin-xu/",
+    "https://arxiv.org/pdf/2611.22207v1"
   ],
   "writer": "Claude Opus 5.5",
   "writerEffort": "medium"

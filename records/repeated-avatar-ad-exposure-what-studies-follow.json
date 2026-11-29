@@ -1315,7 +1315,8 @@
     "events/repeated-avatar-ad-exposure-what-studies-follow/0005-rewrite.json",
     "events/repeated-avatar-ad-exposure-what-studies-follow/0006-review.json",
     "events/repeated-avatar-ad-exposure-what-studies-follow/0007-rewrite.json",
-    "events/repeated-avatar-ad-exposure-what-studies-follow/0008-review.json"
+    "events/repeated-avatar-ad-exposure-what-studies-follow/0008-review.json",
+    "events/repeated-avatar-ad-exposure-what-studies-follow/0009-rewrite.json"
   ],
   "findings": {
     "0687ab5fbe305632e011": {
@@ -1343,6 +1344,8 @@
       "evidence": "Methods, pp. 960–961: assignment was by app code at entry. The authors recruited 192 and excluded seven for low participation after entry. The 185 are the final analysis sample. Describe them as the users included in the analysis.",
       "flaggedAt": "2026-11-28T17:41:22.597000Z",
       "id": "28918968a85a73cabc64",
+      "rewrite": "events/repeated-avatar-ad-exposure-what-studies-follow/0009-rewrite.json",
+      "rewrittenAt": "2026-11-28T17:45:04.062000Z",
       "source": "https://pure.uva.nl/ws/files/355017986/Making_and_breaking_parasocial_relationships_with_human_and_virtual_influencers.pdf",
       "verdict": "partly"
     },
@@ -1450,17 +1453,7 @@
   "originalDate": "2026-11-28",
   "publishedDate": "2026-11-28",
   "sources": [
-    "https://pure.uva.nl/ws/files/355017986/Making_and_breaking_parasocial_relationships_with_human_and_virtual_influencers.pdf",
-    "https://www.scribd.com/document/1000896016/2-Breves-Van-Berlo-2024-Read-Only-Chapter-2-5",
-    "https://aaasite.memberclicks.net/assets/Proceedings/AAA_2026-Proceedings.pdf",
-    "https://www.swocc.nl/publicatie/virtual-influencers/",
-    "https://dare.uva.nl/id/8cdbe584-93be-449f-bc14-94dc31505112",
-    "https://doi.org/10.1007/s11747-026-01186-w",
-    "https://doi.org/10.1080/10447318.2026.2702718",
-    "https://arxiv.org/abs/2101.05028",
-    "https://people.duke.edu/~jch8/bio/Papers/Kronrod%20Huber%20Ad%20wearout%20IJRM%202019.pdf",
-    "https://openalex.org/",
-    "https://commons.wikimedia.org/wiki/File:Lady_LayLa_%E8%90%8A%E6%8B%89_%E5%A4%AA%E7%A9%BA%E7%A4%BE%E7%BE%A4%E7%85%A7.png"
+    "https://pure.uva.nl/ws/files/355017986/Making_and_breaking_parasocial_relationships_with_human_and_virtual_influencers.pdf"
   ],
   "writer": "Claude Opus 5.5",
   "writerEffort": "medium"

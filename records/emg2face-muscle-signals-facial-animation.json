@@ -596,7 +596,8 @@
     "events/emg2face-muscle-signals-facial-animation/0006-review.json",
     "events/emg2face-muscle-signals-facial-animation/0007-rewrite.json",
     "events/emg2face-muscle-signals-facial-animation/0008-review.json",
-    "events/emg2face-muscle-signals-facial-animation/0009-publication.json"
+    "events/emg2face-muscle-signals-facial-animation/0009-publication.json",
+    "events/emg2face-muscle-signals-facial-animation/0010-live-check.json"
   ],
   "findings": {
     "107f862de18e7f9bddd4": {
@@ -630,6 +631,10 @@
       "verdict": "partly"
     }
   },
+  "firstRelease": "main-84",
+  "firstVerifiedUTC": "2026-11-28T18:11:00.156023Z",
+  "latestRelease": "main-84",
+  "latestVerifiedUTC": "2026-11-28T18:11:00.156023Z",
   "originalDate": "2026-10-08",
   "publishedDate": "2026-11-28",
   "sources": [

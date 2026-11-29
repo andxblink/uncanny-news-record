@@ -1,0 +1,233 @@
+{
+  "at": "2026-11-28T17:45:01.146000Z",
+  "capturedAt": "2026-11-28T18:11:06.639633Z",
+  "claims": [
+    {
+      "claim": "Two polls on AI people in ads asked different questions and returned different answers.",
+      "evidence": "Figure 17 measures acceptability given disclosure. YouGov’s opinion chart rates the ads themselves. The headline makes no claim about which country is more accepting.",
+      "id": "42ccb7ca294cc54d5596",
+      "source": "https://www.gallup.com/file/analytics/715169/Gallup-Bentley-University-Business_In_Society_Study_2026-Report.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Gallup asked Americans about disclosed use of AI people or voices. YouGov asked Britons about ads featuring AI actors.",
+      "evidence": "The opinion chart subtitle asks for an overall assessment. Figure 17 names the business use and explicitly conditions the answer on disclosure. The description has 142 characters and the headline has 79.",
+      "id": "8236970d9303587d1311",
+      "source": "https://datawrapper.dwcdn.net/rDZW3/2/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The candidate is dated 28 November 2026.",
+      "evidence": null,
+      "id": "692bf124d177c96bb3ef",
+      "source": "https://uncanny.news/stories/us-uk-ai-ad-surveys-people-voices-actors/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The US poll article appeared on 19 August 2026.",
+      "evidence": "Gallup places that date above Julie Ray’s article. It is the original news date used here.",
+      "id": "f15777ac5010cdf85f79",
+      "source": "https://news.gallup.com/poll/713222/americans-aren-sold-businesses-using-ai-advertising.aspx",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The body meets the short-post length.",
+      "evidence": "Counting prose after removing headings, link destinations, bibliography, disclosure and front matter gives 513 words.",
+      "id": "7eae48e797c1cb13e707",
+      "source": "https://uncanny.news/stories/us-uk-ai-ad-surveys-people-voices-actors/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The desk chart depicts US acceptance of clearly disclosed AI people or voices in ads.",
+      "evidence": "The original desk graphic redraws the final row of Figure 17, printed page 31. It uses its own bars, labelling and colours. The pinned WebP matches the delivered graphic byte for byte. It shows the US base, survey dates and source. The alternative text correctly pairs 62% with unacceptable and 38% with acceptable. The credit names the desk and Bentley–Gallup and links the original report.",
+      "id": "389402d8a0f5113f96d5",
+      "source": "https://www.gallup.com/file/analytics/715169/Gallup-Bentley-University-Business_In_Society_Study_2026-Report.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": null,
+      "evidence": null,
+      "id": "220ea7eb816819dffe4f",
+      "source": "https://uncanny.news/stories/us-uk-ai-ad-surveys-people-voices-actors/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The closing line identifies AI authorship and links the disclosure.",
+      "evidence": "The line matches the prescribed footer and the live destination explains the publication’s AI writing and source-checking process.",
+      "id": "34ff56bc758197b5dde7",
+      "source": "https://uncanny.news/legal/ai-disclosure/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Both polls suggest wariness of synthetic performers in advertising.",
+      "evidence": "The disclosed people-or-voices item has a majority negative response. Both columns in the UK opinion chart also have a majority in the two negative categories.",
+      "id": "b15b92783d5e91436c65",
+      "source": "https://news.gallup.com/poll/713222/americans-aren-sold-businesses-using-ai-advertising.aspx",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The polls do not identify the size of a wording effect.",
+      "evidence": "The published instruments use different stems in different populations. Neither reports a randomized wording comparison for these results.",
+      "id": "4eb015cdb3d3a9a72f6e",
+      "source": "https://datawrapper.dwcdn.net/rDZW3/2/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "This is the first of three pieces, followed by a review of repeated exposure and a proposed year-long test.",
+      "evidence": "Both exact target slugs exist in the same release tree, carry the same edition date and identify this comparison as the first piece. Their descriptions match the link promises. Both public routes returned 404 during this pre-release review.",
+      "id": "c073f85b202bf3f4a044",
+      "source": "https://uncanny.news/stories/repeated-avatar-ad-exposure-what-studies-follow/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The Gallup Panel web study covered 3,270 US adults on 4 to 11 May 2026.",
+      "evidence": "The methodology names the online panel, completed interviews, age floor of 18 and May field period.",
+      "id": "506569b621a766873ab4",
+      "source": "https://www.gallup.com/file/analytics/715169/Gallup-Bentley-University-Business_In_Society_Study_2026-Report.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The sampling margin near 50% is ±2.4 percentage points.",
+      "evidence": "The 2026 methodology specifies that margin for the full adult sample at 95% confidence.",
+      "id": "7f9f90f15184bcab739e",
+      "source": "https://www.gallup.com/file/analytics/715169/Gallup-Bentley-University-Business_In_Society_Study_2026-Report.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Figure 17 asks about business use of AI if that use is clearly disclosed.",
+      "evidence": "The full quoted stem matches the printed question on page 31, including its acceptability alternatives, expansion of AI and final disclosure condition.",
+      "id": "6c6cb1f744889a83ebf6",
+      "source": "https://www.gallup.com/file/analytics/715169/Gallup-Bentley-University-Business_In_Society_Study_2026-Report.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "For creating people or voices in advertisements, 62% answered unacceptable and 38% acceptable.",
+      "evidence": "The quoted item matches the bottom row on page 31. The legend combines very and somewhat for each response. The embedded Gallup data table independently reproduces both percentages.",
+      "id": "9e115f2c043bfde2b0a9",
+      "source": "https://www.gallup.com/file/analytics/715169/Gallup-Bentley-University-Business_In_Society_Study_2026-Report.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "75% accepted brainstorming or early drafts and 53% accepted final text, images or videos.",
+      "evidence": "The first and second bars of Figure 17 give those acceptable shares under the same disclosure condition.",
+      "id": "5b3ffb38907046d55c96",
+      "source": "https://www.gallup.com/file/analytics/715169/Gallup-Bentley-University-Business_In_Society_Study_2026-Report.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "73% of 18- to 29-year-olds found creating ad people or voices unacceptable.",
+      "evidence": "The age chart embedded in Gallup’s article gives 73 in the unacceptable column for people or voices among ages 18 to 29. The article gives the same result.",
+      "id": "714ab256f90250540070",
+      "source": "https://datawrapper.dwcdn.net/28kT1/1/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "YouGov polled 2,012 UK adults online on 6 and 7 July 2026.",
+      "evidence": "The closing methodology gives the mode, full adult sample, dates and demographic weighting.",
+      "id": "761f728cb94a44a1d139",
+      "source": "https://yougov.com/en-gb/articles/55180-half-of-britons-have-seen-ai-generated-actors-in-ads-and-they-dont-like-them",
+      "verdict": "supported"
+    },
+    {
+      "claim": "YouGov asked for an overall positive or negative opinion of ads featuring AI-generated actors.",
+      "evidence": "The full quoted sentence matches the chart subtitle. The table offers five ordered opinions and a separate unsure option.",
+      "id": "dfe74ae7cefb3d6b9e23",
+      "source": "https://datawrapper.dwcdn.net/rDZW3/2/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "69% said they had seen such online ads.",
+      "evidence": "The opening findings give 69% for any reported viewing. The distinct figure of 49% describes frequent viewing.",
+      "id": "5231db34d463446a39d3",
+      "source": "https://yougov.com/en-gb/articles/55180-half-of-britons-have-seen-ai-generated-actors-in-ads-and-they-dont-like-them",
+      "verdict": "supported"
+    },
+    {
+      "claim": "YouGov says 76% of prior viewers do not like the ads.",
+      "evidence": "The opening paragraph uses the quoted words about dislike explicitly for people who had seen the ads.",
+      "id": "e054158fe4dbbea5c861",
+      "source": "https://yougov.com/en-gb/articles/55180-half-of-britons-have-seen-ai-generated-actors-in-ads-and-they-dont-like-them",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The stated full base is 2,012 and YouGov supplies no prior-viewer count.",
+      "evidence": "The subtitle states the full base. The second data column names prior viewers but contains only percentages. The accompanying methodology gives no subgroup size.",
+      "id": "5fcabe310c6d63c6ddd2",
+      "source": "https://datawrapper.dwcdn.net/rDZW3/2/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Negative responses sum to 76.6% among prior viewers and 74.3% overall.",
+      "evidence": "The two displayed negative rows give 27.2 + 49.4 = 76.6 for prior viewers and 25.8 + 48.5 = 74.3 for the full sample. The article attributes its sums separately from YouGov’s prose.",
+      "id": "36a2a63ee648fb5ae1ec",
+      "source": "https://datawrapper.dwcdn.net/rDZW3/2/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "94% favoured disclosing AI actors.",
+      "evidence": "The awareness paragraph reports a separate preference for companies to disclose this use. The opinion stem contains no disclosure condition.",
+      "id": "564c4ad57e2b4aba51ec",
+      "source": "https://yougov.com/en-gb/articles/55180-half-of-britons-have-seen-ai-generated-actors-in-ads-and-they-dont-like-them",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Acceptability ranges from 45.4% for humour to 5.9% for health claims.",
+      "evidence": "The underlying area-specific question and seven-row dataset put humour highest and promoting health claims lowest in the acceptable column. The article does not quote the embed’s inconsistent generic subtitle.",
+      "id": "5a1f9dccd1bfec36a4d6",
+      "source": "https://datawrapper.dwcdn.net/nDDfq/1/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "78% of all Britons polled said they would be less likely to trust a brand using AI actors.",
+      "evidence": "The combined much/somewhat less likely row reads 78 in the all-Britons column. The question is hypothetical.",
+      "id": "f9e04c478e938d31a769",
+      "source": "https://datawrapper.dwcdn.net/IKZVn/2/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The earlier report gives further details of the UK poll.",
+      "evidence": "The public link opens the 27 November article covering disclosure, prior exposure, trust and individual uses.",
+      "id": "2aeb6581b4b8db8a4832",
+      "source": "https://uncanny.news/stories/yougov-uk-ai-actors-ads-disclosure/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The US 62% describes the whole sample. The written UK 76% and calculated 76.6% describe prior viewers.",
+      "evidence": "Figure 17 gives the combined unacceptable share among US adults. The UK article specifies prior viewers, as does the second opinion data column. The five UK opinion levels include a neutral midpoint.",
+      "id": "b539c0a5d80aae64e0aa",
+      "source": "https://datawrapper.dwcdn.net/rDZW3/2/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "These stated attitudes cannot attribute a difference to country, month, terminology, wording, scale or base.",
+      "evidence": "Comparing Figure 17 with the UK opinion item changes all six features together. Both results are survey responses, with no observation of how respondents acted when an ad appeared.",
+      "id": "9d16336317588af58a53",
+      "source": "https://www.gallup.com/file/analytics/715169/Gallup-Bentley-University-Business_In_Society_Study_2026-Report.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The bibliography identifies the US article and report, UK article and three UK charts with their dates.",
+      "evidence": "Gallup’s dateline is 19 August and its report cover says 2026. YouGov dates the article 15 July. The opinion and trust chart publication metadata both say 9 July. The purpose chart creation date is in July. All six source links open the identified originals.",
+      "id": "7ddfcf0d3dcd40cc509b",
+      "source": "https://yougov.com/en-gb/articles/55180-half-of-britons-have-seen-ai-generated-actors-in-ads-and-they-dont-like-them",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The chart preserves readable response labels in the article and card treatments at phone and desktop sizes.",
+      "evidence": "At the 390-pixel viewport the article shows the full chart at 358 pixels wide. The card reduces the same chart to about 109 by 81 pixels. Its two bars remain visible, but their category labels and percentages are too small to read reliably at native display size. The larger article and desktop treatments preserve the labels. Provide a legible phone-card treatment and recheck it at actual size.",
+      "id": "f77010a1e94531d3982b",
+      "source": "https://www.gallup.com/file/analytics/715169/Gallup-Bentley-University-Business_In_Society_Study_2026-Report.pdf",
+      "verdict": "partly"
+    }
+  ],
+  "decision": "HOLD",
+  "effort": "high",
+  "kind": "review",
+  "model": "GPT-6.2 Astra",
+  "publicMarkdownSHA256": "63caa6957c94b4ed7818a8796c15cae09550a91d1f26062e9ec4e76f7b7ecef3",
+  "retractions": {},
+  "reviewRequestedAt": "2026-11-28T17:42:12.378000Z",
+  "role": "Checker",
+  "story": "us-uk-ai-ad-surveys-people-voices-actors",
+  "terms": "CC BY 4.0 for original editorial text and data. Third-party quotations retain their original rights."
+}

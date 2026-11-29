@@ -285,7 +285,8 @@
   "checkerEffort": "high",
   "events": [
     "events/proposed-year-long-avatar-ad-familiarity-test/0001-draft.json",
-    "events/proposed-year-long-avatar-ad-familiarity-test/0002-review.json"
+    "events/proposed-year-long-avatar-ad-familiarity-test/0002-review.json",
+    "events/proposed-year-long-avatar-ad-familiarity-test/0003-rewrite.json"
   ],
   "findings": {
     "15083f2a746a859cf29c": {
@@ -293,6 +294,8 @@
       "evidence": "The review describes refreshment samples for attrition diagnosis under assumptions. Parallel trends cannot establish a unique cause or rule out simultaneous effects of exposure and changing sample composition.",
       "flaggedAt": "2026-11-28T10:52:25.057000Z",
       "id": "15083f2a746a859cf29c",
+      "rewrite": "events/proposed-year-long-avatar-ad-familiarity-test/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T11:12:22.213000Z",
       "source": "https://sites.duke.edu/hillygus/files/2014/05/StatisticalScience.pdf",
       "verdict": "not supported"
     },
@@ -301,6 +304,8 @@
       "evidence": "Section 3.2 specifies one assigned delay per person. Section 3.2.2.1 reports 402 initial respondents and 309 returnees. Two responses describes completers only.",
       "flaggedAt": "2026-11-28T10:52:25.057000Z",
       "id": "34f3eb19ed97215d923d",
+      "rewrite": "events/proposed-year-long-avatar-ad-familiarity-test/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T11:12:22.213000Z",
       "source": "https://people.duke.edu/~jch8/bio/Papers/Kronrod%20Huber%20Ad%20wearout%20IJRM%202019.pdf",
       "verdict": "partly"
     },
@@ -309,6 +314,8 @@
       "evidence": "The text asserts that day but supplies no dated public protocol or other independent support. The 2013 and 2019 methods papers predate the proposal.",
       "flaggedAt": "2026-11-28T10:52:25.057000Z",
       "id": "51c5dbd79b47e64f72a7",
+      "rewrite": "events/proposed-year-long-avatar-ad-familiarity-test/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T11:12:22.213000Z",
       "source": "https://uncanny.news/stories/proposed-year-long-avatar-ad-familiarity-test",
       "verdict": "not supported"
     },
@@ -317,6 +324,8 @@
       "evidence": "Repeated questioning and selective retention also distinguish returning participants from newcomers. The design supplies no repeatedly surveyed comparison panel shielded from the repeated ad.",
       "flaggedAt": "2026-11-28T10:52:25.057000Z",
       "id": "55ecc264313c78cd5f54",
+      "rewrite": "events/proposed-year-long-avatar-ad-familiarity-test/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T11:12:22.213000Z",
       "source": "https://sites.duke.edu/hillygus/files/2014/05/StatisticalScience.pdf",
       "verdict": "partly"
     },
@@ -325,6 +334,8 @@
       "evidence": "The subsequent section also varies the AI label within each avatar condition. Only comparisons made at the same label status hold that feature constant.",
       "flaggedAt": "2026-11-28T10:52:25.057000Z",
       "id": "57954b2689e3f18898d4",
+      "rewrite": "events/proposed-year-long-avatar-ad-familiarity-test/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T11:12:22.213000Z",
       "source": "https://uncanny.news/stories/proposed-year-long-avatar-ad-familiarity-test",
       "verdict": "partly"
     },
@@ -333,6 +344,8 @@
       "evidence": "Study 2 found annoyance decaying faster while memory remained relatively stable. This shows different rates of change. It does not establish opposite changes in trust or eeriness and message recall.",
       "flaggedAt": "2026-11-28T10:52:25.057000Z",
       "id": "755d1c718c5d0310f735",
+      "rewrite": "events/proposed-year-long-avatar-ad-familiarity-test/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T11:12:22.213000Z",
       "source": "https://people.duke.edu/~jch8/bio/Papers/Kronrod%20Huber%20Ad%20wearout%20IJRM%202019.pdf",
       "verdict": "partly"
     },
@@ -341,6 +354,8 @@
       "evidence": "Annoyance is a response to repetition. A participant can experience it and subsequently drop out. Restricting the concept of fatigue to people who stay makes the categories artificially exclusive.",
       "flaggedAt": "2026-11-28T10:52:25.057000Z",
       "id": "82c842a01229c2074f22",
+      "rewrite": "events/proposed-year-long-avatar-ad-familiarity-test/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T11:12:22.213000Z",
       "source": "https://people.duke.edu/~jch8/bio/Papers/Kronrod%20Huber%20Ad%20wearout%20IJRM%202019.pdf",
       "verdict": "partly"
     },
@@ -349,6 +364,8 @@
       "evidence": "The bounded screen did not quantify the evidence base. The longitudinal watch study measured later responses to a virtual presenter, although the sponsored executions differed.",
       "flaggedAt": "2026-11-28T10:52:25.057000Z",
       "id": "a148722856264781c218",
+      "rewrite": "events/proposed-year-long-avatar-ad-familiarity-test/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T11:12:22.213000Z",
       "source": "https://www.swocc.nl/publicatie/virtual-influencers/",
       "verdict": "partly"
     },
@@ -357,6 +374,8 @@
       "evidence": "The review describes refreshment sampling as one strategy for diagnosing panel bias. It does not make this a universal requirement for credible repeated-exposure research.",
       "flaggedAt": "2026-11-28T10:52:25.057000Z",
       "id": "b0134a1600bce400b8f8",
+      "rewrite": "events/proposed-year-long-avatar-ad-familiarity-test/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T11:12:22.213000Z",
       "source": "https://sites.duke.edu/hillygus/files/2014/05/StatisticalScience.pdf",
       "verdict": "partly"
     },
@@ -365,6 +384,8 @@
       "evidence": "The proposed comparison can reveal observed differences before departure. The review explains why observed panel responses alone cannot establish missing outcomes or whether attrition biases the results.",
       "flaggedAt": "2026-11-28T10:52:25.057000Z",
       "id": "c1ef8a2dc0aef0e166ee",
+      "rewrite": "events/proposed-year-long-avatar-ad-familiarity-test/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T11:12:22.213000Z",
       "source": "https://sites.duke.edu/hillygus/files/2014/05/StatisticalScience.pdf",
       "verdict": "partly"
     },
@@ -373,6 +394,8 @@
       "evidence": "The methods describe a proposed experiment. Neither cited paper records when this particular proposal was developed, and no dated public proposal is supplied.",
       "flaggedAt": "2026-11-28T10:52:25.057000Z",
       "id": "ccd94a5891f83b95bd82",
+      "rewrite": "events/proposed-year-long-avatar-ad-familiarity-test/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T11:12:22.213000Z",
       "source": "https://uncanny.news/stories/proposed-year-long-avatar-ad-familiarity-test",
       "verdict": "not supported"
     },
@@ -381,11 +404,13 @@
       "evidence": "The UK chart includes both all adults and respondents who remember earlier ads. It asks for current opinions, without timing first exposure. Neither poll measures a first-view response.",
       "flaggedAt": "2026-11-28T10:52:25.057000Z",
       "id": "efc38f6125e58366f131",
+      "rewrite": "events/proposed-year-long-avatar-ad-familiarity-test/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T11:12:22.213000Z",
       "source": "https://datawrapper.dwcdn.net/rDZW3/2/",
       "verdict": "not supported"
     }
   },
-  "originalDate": "2026-11-27",
+  "originalDate": "2026-11-28",
   "publishedDate": "2026-11-28",
   "sources": [
     "https://people.duke.edu/~jch8/bio/Papers/Kronrod%20Huber%20Ad%20wearout%20IJRM%202019.pdf",

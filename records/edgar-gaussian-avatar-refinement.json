@@ -1,9 +1,190 @@
 {
-  "assessments": [],
-  "events": [
-    "events/edgar-gaussian-avatar-refinement/0001-draft.json"
+  "assessments": [
+    {
+      "checkedAt": "2026-11-28T11:35:39.276000Z",
+      "claim": "EDGAR preprint trains a repair model on deliberately broken head avatars",
+      "evidence": "The abstract describes deliberately degrading renderings for training. ACM published the paper online on 25 November 2026, before this story’s planned date. Calling it a preprint alone obscures its publication status.",
+      "id": "e068d3fae64af2d3440e",
+      "source": "https://api.crossref.org/works/10.1145/3864021",
+      "verdict": "partly"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:39.276000Z",
+      "claim": "KAIST researchers report a diffusion model that learns from simulated avatar failures to remove blur and stretching from 3D head avatars.",
+      "evidence": "The KAIST team trains conditional diffusion on degraded avatar renders to correct recoverable appearance errors. The description is one sentence of 137 characters.",
+      "id": "e8f1480d8892798d7837",
+      "source": "https://arxiv.org/pdf/2611.07909v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:39.276000Z",
+      "claim": "The desk plans publication on 28 November 2026 in Europe/Berlin.",
+      "evidence": "The story date matches the Berlin calendar day at review. This is a planned editorial date. Actual release requires a publication record.",
+      "id": "5469fa7b01ca74333d61",
+      "source": "https://uncanny.news/process/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:39.276000Z",
+      "claim": "Original date of the reported work: 2026-11-05.",
+      "evidence": "The v1 history records submission on 5 November 2026. The arXiv DOI metadata identifies that day as Submitted and gives only the month for Available. Neither field establishes the first public posting day. The subsequent ACM publication was on 25 November.",
+      "id": "0bb3884a2c8774e7932e",
+      "source": "https://api.datacite.org/dois/10.48550/arxiv.2611.07909",
+      "verdict": "partly"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:39.276000Z",
+      "claim": "The arXiv version was posted on 5 November 2026.",
+      "evidence": "The v1 history records submission on 5 November 2026. The arXiv DOI metadata identifies that day as Submitted and gives only the month for Available. Neither field establishes the first public posting day.",
+      "id": "1fca883d86fe022ec361",
+      "source": "https://api.datacite.org/dois/10.48550/arxiv.2611.07909",
+      "verdict": "partly"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:39.276000Z",
+      "claim": "Paper title and attribution: Kwan Yun, Minhyeok Bang, Colette Suhjung Koo and Junyong Noh (KAIST Visual Media Lab).",
+      "evidence": "The manuscript title page gives the title reproduced in the story and lists Kwan Yun, Minhyeok Bang, Colette Suhjung Koo and Junyong Noh (KAIST Visual Media Lab).",
+      "id": "aa55db37ade46d80d934",
+      "source": "https://arxiv.org/pdf/2611.07909v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:39.276000Z",
+      "claim": "Topic: Avatar detail",
+      "evidence": "The 1800 by 1350 illustration shows the words “Avatar detail” centred on a full-bleed grey gradient. The label matches the lettering and the 50%, 50% focus lies within it. This observation comes from the reviewed artwork. The desk disclosure describes its editorial graphics policy.",
+      "id": "b520578a215e4fe4c6fe",
+      "source": "https://uncanny.news/legal/ai-disclosure",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:39.276000Z",
+      "claim": null,
+      "evidence": null,
+      "id": "d60cf4192053a426d5fb",
+      "source": "https://www.fontshare.com/fonts/switzer",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:39.276000Z",
+      "claim": "The paper has not been peer reviewed.",
+      "evidence": "ACM’s DOI metadata identifies a Transactions on Graphics journal article published online on 25 November 2026. The authors also declare journal acceptance in the arXiv comments.",
+      "id": "1a42e3ad8d98458dd191",
+      "source": "https://api.crossref.org/works/10.1145/3864021",
+      "verdict": "not supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:39.276000Z",
+      "claim": "Limited input leaves Gaussian head geometry and texture underconstrained, causing blur, stretch and temporal instability.",
+      "evidence": "The abstract names all three quoted artifacts and relates them to monocular video or image reconstruction.",
+      "id": "e32c8c484a04a5dfbb02",
+      "source": "https://arxiv.org/pdf/2611.07909v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:39.276000Z",
+      "claim": "EDGAR-SET combines degraded, reference and ground-truth images, using 99 real-capture and 1,500 synthetic identities and about 400,000 high-resolution images.",
+      "evidence": "The dataset and implementation sections describe the triplets, NeRSemble-derived real split, synthetic identity count and total collection size.",
+      "id": "89bafb3d37ac4a2a33cf",
+      "source": "https://arxiv.org/pdf/2611.07909v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:39.276000Z",
+      "claim": "A one-step diffusion model uses self-supervised Sapiens features, then repaired views supervise one avatar that renders without per-frame diffusion.",
+      "evidence": "The abstract and method describe reference-identity conditioning and the shared Gaussian update. Table 8 reports approximately baseline throughput, with small measured differences.",
+      "id": "439eae298cd3b0324c3a",
+      "source": "https://arxiv.org/pdf/2611.07909v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:39.276000Z",
+      "claim": "CAP4D, RGBAvatar and GaussianAvatars show method-dependent gains versus raw outputs and SDEdit-style refinement.",
+      "evidence": "The quantitative evaluation compares raw, SDEdit and EDGAR renderings. The conclusion qualifies the improvements by method and metric.",
+      "id": "091943139e211702ee79",
+      "source": "https://arxiv.org/pdf/2611.07909v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:39.276000Z",
+      "claim": "A single RTX 3090 refined avatars in 5.04, 7.96 and 16.60 minutes on average.",
+      "evidence": "Table 8 reports these mean one-time costs respectively for CAP4D, RGBAvatar and GaussianAvatars.",
+      "id": "7e3a7a0b80394fc2187a",
+      "source": "https://arxiv.org/pdf/2611.07909v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:39.276000Z",
+      "claim": "Fifteen web participants each saw 20 animated pairs. CAP4D comparisons favoured EDGAR by 87.33%, 91.33% and 96.67%, and CAP4D plus SDEdit by 94.67%, 98.0% and 98.0%.",
+      "evidence": "Section 4.7 and Table 11 give randomized video pairs and the six selection rates, ordered by animation quality, identity preservation and overall preference.",
+      "id": "49fcc3a18260a855d091",
+      "source": "https://arxiv.org/pdf/2611.07909v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:39.276000Z",
+      "claim": "Unseen regions, major structural errors, mouth interiors and translucency remain challenging. Temporal error improved for two pipelines and worsened for GaussianAvatars.",
+      "evidence": "The final limitations section names all four issues and reports lower mean temporal warping error for CAP4D and RGBAvatar and higher error for GaussianAvatars.",
+      "id": "f6d8fd6ad7f73e5a5283",
+      "source": "https://arxiv.org/pdf/2611.07909v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:39.276000Z",
+      "claim": "Simulated-failure repair could make a casually captured avatar harder to distinguish from a person. Consent and misuse are not discussed.",
+      "evidence": "The preference task compares two avatar outputs against an identity reference. It identifies visible artifacts and tests preference and fidelity, but does not test real-versus-synthetic discrimination. The limitations discussion addresses technical failures and gives no consent or misuse analysis.",
+      "id": "9906194310cd0c7f8667",
+      "source": "https://arxiv.org/pdf/2611.07909v1",
+      "verdict": "partly"
+    }
   ],
-  "findings": {},
+  "checker": "GPT-6.2 Astra",
+  "checkerEffort": "high",
+  "events": [
+    "events/edgar-gaussian-avatar-refinement/0001-draft.json",
+    "events/edgar-gaussian-avatar-refinement/0002-review.json"
+  ],
+  "findings": {
+    "0bb3884a2c8774e7932e": {
+      "claim": "Original date of the reported work: 2026-11-05.",
+      "evidence": "The v1 history records submission on 5 November 2026. The arXiv DOI metadata identifies that day as Submitted and gives only the month for Available. Neither field establishes the first public posting day. The subsequent ACM publication was on 25 November.",
+      "flaggedAt": "2026-11-28T11:35:39.276000Z",
+      "id": "0bb3884a2c8774e7932e",
+      "source": "https://api.datacite.org/dois/10.48550/arxiv.2611.07909",
+      "verdict": "partly"
+    },
+    "1a42e3ad8d98458dd191": {
+      "claim": "The paper has not been peer reviewed.",
+      "evidence": "ACM’s DOI metadata identifies a Transactions on Graphics journal article published online on 25 November 2026. The authors also declare journal acceptance in the arXiv comments.",
+      "flaggedAt": "2026-11-28T11:35:39.276000Z",
+      "id": "1a42e3ad8d98458dd191",
+      "source": "https://api.crossref.org/works/10.1145/3864021",
+      "verdict": "not supported"
+    },
+    "1fca883d86fe022ec361": {
+      "claim": "The arXiv version was posted on 5 November 2026.",
+      "evidence": "The v1 history records submission on 5 November 2026. The arXiv DOI metadata identifies that day as Submitted and gives only the month for Available. Neither field establishes the first public posting day.",
+      "flaggedAt": "2026-11-28T11:35:39.276000Z",
+      "id": "1fca883d86fe022ec361",
+      "source": "https://api.datacite.org/dois/10.48550/arxiv.2611.07909",
+      "verdict": "partly"
+    },
+    "9906194310cd0c7f8667": {
+      "claim": "Simulated-failure repair could make a casually captured avatar harder to distinguish from a person. Consent and misuse are not discussed.",
+      "evidence": "The preference task compares two avatar outputs against an identity reference. It identifies visible artifacts and tests preference and fidelity, but does not test real-versus-synthetic discrimination. The limitations discussion addresses technical failures and gives no consent or misuse analysis.",
+      "flaggedAt": "2026-11-28T11:35:39.276000Z",
+      "id": "9906194310cd0c7f8667",
+      "source": "https://arxiv.org/pdf/2611.07909v1",
+      "verdict": "partly"
+    },
+    "e068d3fae64af2d3440e": {
+      "claim": "EDGAR preprint trains a repair model on deliberately broken head avatars",
+      "evidence": "The abstract describes deliberately degrading renderings for training. ACM published the paper online on 25 November 2026, before this story’s planned date. Calling it a preprint alone obscures its publication status.",
+      "flaggedAt": "2026-11-28T11:35:39.276000Z",
+      "id": "e068d3fae64af2d3440e",
+      "source": "https://api.crossref.org/works/10.1145/3864021",
+      "verdict": "partly"
+    }
+  },
   "originalDate": "2026-11-05",
   "publishedDate": "2026-11-28",
   "sources": [

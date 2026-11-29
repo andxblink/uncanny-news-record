@@ -474,7 +474,8 @@
     "events/long-prompt-speech-prosody-benchmark/0004-review.json",
     "events/long-prompt-speech-prosody-benchmark/0005-rewrite.json",
     "events/long-prompt-speech-prosody-benchmark/0006-review.json",
-    "events/long-prompt-speech-prosody-benchmark/0007-publication.json"
+    "events/long-prompt-speech-prosody-benchmark/0007-publication.json",
+    "events/long-prompt-speech-prosody-benchmark/0008-live-check.json"
   ],
   "findings": {
     "023f3a2712d586b5f0cf": {
@@ -528,6 +529,10 @@
       "verdict": "partly"
     }
   },
+  "firstRelease": "main-80",
+  "firstVerifiedUTC": "2026-11-28T17:58:28.515902Z",
+  "latestRelease": "main-80",
+  "latestVerifiedUTC": "2026-11-28T17:58:28.515902Z",
   "originalDate": "2026-10-15",
   "publishedDate": "2026-11-28",
   "sources": [

@@ -14,7 +14,7 @@ The authors made two changes. They trained networks to produce deformations comp
 
 Training used an existing dataset of 336 identities and 13,000 face scans. Because it held only skin, the bones were pre-fitted with a parametric skeletal model called SCULPTOR. Tests covered 28 unseen identities with 529 scans and five unseen performance sequences of about 10 seconds each.
 
-Once fitted, the model offers animation controls, transfers performances between characters and supports physical effects. The project page lists collision avoidance, gravity, paralysis and bone reshaping. On one RTX A6000 GPU, fitting took about 7 seconds per frame and the simulation about 2.6 seconds.
+Once fitted, the model offers animation controls, transfers performances between characters and supports physical effects. The project page lists collision avoidance, gravity, paralysis and bone reshaping. Per frame, fitting took about 7 seconds and the simulation about 2.6 seconds, measured on a system with one RTX A6000 GPU and a 16-core CPU. The paper does not say which processor ran each step.
 
 ## Limits
 

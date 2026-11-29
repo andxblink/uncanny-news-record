@@ -433,7 +433,8 @@
     "events/physical-face-model-disney-training-data/0003-rewrite.json",
     "events/physical-face-model-disney-training-data/0004-review.json",
     "events/physical-face-model-disney-training-data/0005-rewrite.json",
-    "events/physical-face-model-disney-training-data/0006-review.json"
+    "events/physical-face-model-disney-training-data/0006-review.json",
+    "events/physical-face-model-disney-training-data/0007-rewrite.json"
   ],
   "findings": {
     "bd4ec1d2232242ed0bef": {
@@ -441,6 +442,8 @@
       "evidence": "Section 5, Timing, reports per-frame latent optimization and simulation on a system with one RTX A6000 and a 16-core CPU. It gives no per-stage processor allocation. Attribute both times to the measured system, or supply a primary source establishing GPU execution of both stages.",
       "flaggedAt": "2026-11-28T17:52:59.091000Z",
       "id": "bd4ec1d2232242ed0bef",
+      "rewrite": "events/physical-face-model-disney-training-data/0007-rewrite.json",
+      "rewrittenAt": "2026-11-28T18:00:24.352000Z",
       "source": "https://studios.disneyresearch.com/app/uploads/2024/07/Learning-a-Generalized-Physical-Face-Model-From-Data-Paper.pdf",
       "verdict": "partly"
     },
@@ -458,9 +461,8 @@
   "originalDate": "2024-02",
   "publishedDate": "2026-11-28",
   "sources": [
-    "https://arxiv.org/abs/2402.19477v1",
-    "https://api.datacite.org/dois/10.48550/arxiv.2402.19477",
-    "https://api.wellcomecollection.org/catalogue/v2/works/hsy7jdph"
+    "https://arxiv.org/pdf/2402.19477v1",
+    "https://arxiv.org/abs/2402.19477v1"
   ],
   "writer": "Claude Opus 5.5",
   "writerEffort": "medium"

@@ -1,0 +1,252 @@
+{
+  "at": "2026-11-28T11:51:16.311000Z",
+  "claims": [
+    {
+      "claim": "ARG-Avatar paper builds 3D body avatars from a few photos with 68M trainable parameters",
+      "evidence": "Figure 1 describes animatable full-body reconstruction from several views. Appendix F counts 68M trainable weights.",
+      "id": "a6aadb375dc7ceabbe2d",
+      "source": "https://arxiv.org/pdf/2611.22207v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Carnegie Mellon researchers report a model with 68M trainable parameters that builds animatable 3D avatars from six photos in 2.3 seconds.",
+      "evidence": "The byline identifies Carnegie Mellon. The efficiency comparison gives 2.3 seconds for six views and Appendix F reports 68M trainable parameters.",
+      "id": "f3fc98485cfa5385d0c5",
+      "source": "https://arxiv.org/pdf/2611.22207v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The intended Berlin publication day is 28 November 2026.",
+      "evidence": "The story specifies 28 November 2026 for the planned Berlin edition. The publication day requires confirmation at activation.",
+      "id": "ad791b89190953feddc3",
+      "source": "https://uncanny.news/legal/ai-disclosure/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The original date is 2026-09-30.",
+      "evidence": "Carnegie Mellon’s dated event entry names Xu and describes ARG-Avatar and its 68M trainable weights on 30 September 2026.",
+      "id": "e209c0a4a9a57f00006b",
+      "source": "https://www.ri.cmu.edu/event/ri-phd-speaking-qual-jianjin-xu/",
+      "verdict": "supported"
+    },
+    {
+      "claim": null,
+      "evidence": null,
+      "id": "607ce5cccc4258e3208b",
+      "source": "https://uncanny.news/legal/ai-disclosure/",
+      "verdict": "supported"
+    },
+    {
+      "claim": null,
+      "evidence": null,
+      "id": "cba940e36fa59aeb8ffc",
+      "source": "https://uncanny.news/legal/ai-disclosure/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The desk assigns this story to News.",
+      "evidence": "The subject is the reconstruction of animatable human figures.",
+      "id": "cf2a3d3142c62abd097f",
+      "source": "https://arxiv.org/abs/2611.22207v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Researchers at Carnegie Mellon University's Robotics Institute report a way to turn a handful of casual photos or video frames of a person into a full-body 3D avatar that can be posed and animated, using far fewer trainable parameters and less training compute than recent systems.",
+      "evidence": "Figure 1 shows photographs or monocular frames as inputs and posed avatars as outputs. Appendix F compares trainable weights and equivalent training hours.",
+      "id": "3ba65779515e6a9c793b",
+      "source": "https://arxiv.org/pdf/2611.22207v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The preprint, ARG-Avatar: Animation-Rendering Guidance for Efficient Feedforward Avatar Reconstruction, by Jianjin Xu, Soham Dasgupta and Fernando De la Torre, was posted on arXiv as a preprint on 17 November 2026.",
+      "evidence": "The v1 submission history and title page give the stated title, date and the three Robotics Institute authors.",
+      "id": "5a1fe006b952b5d16302",
+      "source": "https://arxiv.org/pdf/2611.22207v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The work was posted on arXiv as a preprint.",
+      "evidence": "The arXiv v1 record identifies the manuscript as a preprint submitted on 17 November 2026.",
+      "id": "702008d132fab39c8462",
+      "source": "https://arxiv.org/abs/2611.22207v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Feedforward methods predict an avatar in a single pass through a network, which takes seconds rather than the tens of minutes or hours that per-person fitting can need.",
+      "evidence": "The introduction compares a forward evaluation lasting seconds with optimization repeated for each individual.",
+      "id": "d143b16cb41a6f300b9e",
+      "source": "https://arxiv.org/pdf/2611.22207v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "According to the paper, recent systems in this group have relied on scale: one comparison system, IDOL, was trained on 102,000 sequences, and the LHM series on about 300,000 internal videos.",
+      "evidence": null,
+      "id": "9d46ced257af9ced1415",
+      "source": "https://arxiv.org/pdf/2611.22207v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The authors ask whether that growth is necessary.",
+      "evidence": "The introduction explicitly asks whether reconstruction requires continued scaling.",
+      "id": "2247a88ca188f5435cf2",
+      "source": "https://arxiv.org/pdf/2611.22207v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Their answer is to stop making the network learn geometry it could be given.",
+      "evidence": "The method uses known correspondences between body geometry and image observations.",
+      "id": "0291b2a0615ed9189ef9",
+      "source": "https://arxiv.org/pdf/2611.22207v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Each avatar element is attached to a known body template and moved with it, so the system can compute where that element will appear in an image after it is animated and rendered.",
+      "evidence": "Section 3 attaches avatar primitives to a deformable body template and projects them into the input views.",
+      "id": "501e147d564fa8912597",
+      "source": "https://arxiv.org/pdf/2611.22207v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Two components, which the authors call FACRoPE and Intermediate Token Rendering, use that information to steer the model's attention to the matching image patches.",
+      "evidence": "Section 3 describes coordinate-aware attention and rendering of intermediate token features to guide patch correspondence.",
+      "id": "3bb31d46874d7998a9ad",
+      "source": "https://arxiv.org/pdf/2611.22207v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "ARG-Avatar has 68 million trainable parameters, against 609 million for LHM++, the strongest baseline in the comparison.",
+      "evidence": "The efficiency comparison gives 68M versus 609M trainable weights and identifies LHM++ as the strongest baseline.",
+      "id": "732a45aee8c1d3580da6",
+      "source": "https://arxiv.org/pdf/2611.22207v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "It was trained only on public datasets, 64,142 sequences from 6,821 subjects, in about 125 H100-equivalent GPU-hours.",
+      "evidence": "Appendices E and F give the public training corpus and a compute estimate converted from four RTX A6000 GPUs.",
+      "id": "c28d8e0599db2cd33cd6",
+      "source": "https://arxiv.org/pdf/2611.22207v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The paper lists 1,695 H100-equivalent GPU-hours for LHM++, converted from its training on A100 GPUs.",
+      "evidence": "Appendix F converts the LHM++ run on 32 A100 GPUs to 1,695 H100-equivalent GPU-hours.",
+      "id": "52ed5aaec543c5e0e563",
+      "source": "https://arxiv.org/pdf/2611.22207v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "With six input views, the authors report a PSNR of 30.82 dB on NeuMan, a benchmark not used in training, against 28.09 dB for LHM++.",
+      "evidence": "Table 1 compares novel-pose PSNR at six views on held-out NeuMan. The two cited scores are in decibels.",
+      "id": "d6c328b9441197ab613c",
+      "source": "https://arxiv.org/pdf/2611.22207v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "PSNR is a pixel-level measure of how closely rendered images match real ones.",
+      "evidence": "Section 4.1 compares renderings with corresponding ground-truth images. PSNR expresses pixel reconstruction error in decibels.",
+      "id": "97f7ba8283669540d47d",
+      "source": "https://arxiv.org/pdf/2611.22207v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The authors report that the method beat all compared baselines on every dataset when given two or more input images.",
+      "evidence": "Section 4.2 makes the dataset-level claim for multiple inputs. Table 1 shows that it does not amount to winning each individual metric.",
+      "id": "6a9b0bc61e8db1de634d",
+      "source": "https://arxiv.org/pdf/2611.22207v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Six-view reconstruction took 2.3 seconds, against 14.2 seconds for LHM++.",
+      "evidence": "The efficiency discussion gives the six-view timings including ARG-Avatar’s body-estimation forward pass.",
+      "id": "90b0b9d5d82baf13d2c9",
+      "source": "https://arxiv.org/pdf/2611.22207v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The paper also shows where the method is weaker.",
+      "evidence": "Table 1 also reports poorer single-view novel-pose reconstruction on NeuMan.",
+      "id": "946a7ac45633b2c7a1dc",
+      "source": "https://arxiv.org/pdf/2611.22207v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "With a single input image, its NeuMan score of 27.02 dB is below the 27.71 dB the authors measured for LHM++.",
+      "evidence": "The single-view novel-pose PSNR column of Table 1 gives these values for ARG-Avatar and LHM++.",
+      "id": "01e85a552274738c1d87",
+      "source": "https://arxiv.org/pdf/2611.22207v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "They say this is expected because the model is not trained to fill in regions the camera never saw, and they argue that users in practice can capture several photos with a smartphone.",
+      "evidence": "The authors discuss unseen body regions and the practicality of collecting more views with a phone.",
+      "id": "b15496137e22bfb7239e",
+      "source": "https://arxiv.org/pdf/2611.22207v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The authors frame low-cost avatar creation as a route to virtual spaces in which anyone can appear as a personalised 3D reconstruction of themselves.",
+      "evidence": "The introduction motivates accessible representations of people for virtual environments.",
+      "id": "f54009de55fa94b19b65",
+      "source": "https://arxiv.org/pdf/2611.22207v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Their claim is about efficiency rather than a new level of realism: comparable or better image scores from a fraction of the trainable parameters.",
+      "evidence": "Table 1 compares image scores. Appendix F reports 68M versus 609M trainable parameters.",
+      "id": "5560bbf47244af9edfa1",
+      "source": "https://arxiv.org/pdf/2611.22207v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The results come from the authors' own evaluation.",
+      "evidence": "Section 4 describes experiments performed by the team with the comparison models.",
+      "id": "1e36bc4d9ceb5dc9cae1",
+      "source": "https://arxiv.org/pdf/2611.22207v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "For the baselines they used a different pose tracker than for their own model, and they report that their re-run of LHM++ closely matched the figures in its original paper.",
+      "evidence": "Section 4.1 assigns SAM3DBody to ARG-Avatar and LHM-Track to the baselines. Its two- and four-view NeuMan reproductions are close to the cited original results.",
+      "id": "787557749d7920fab4e1",
+      "source": "https://arxiv.org/pdf/2611.22207v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The paper does not include a viewer study of how lifelike the avatars appear, and it does not address consent for reconstructing a person from photos.",
+      "evidence": "The evaluation presents image metrics and visual examples. The paper gives neither a human realism rating experiment nor a subject-consent procedure for reconstruction.",
+      "id": "be444125493b5c90e178",
+      "source": "https://arxiv.org/pdf/2611.22207v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The cited arXiv record and PDF identify the paper, its authors and the stated submission date or dates.",
+      "evidence": "The title and author order match the cited version. The source dates correspond to the arXiv submission history.",
+      "id": "234f91f0d05eeae3972f",
+      "source": "https://arxiv.org/abs/2611.22207v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Xu first presented ARG-Avatar, including its 68 million trainable parameters, in a Robotics Institute talk on 30 September 2026.",
+      "evidence": "The university lists the talk on 30 September and its abstract names the model and trainable parameter count. It does not identify this as Xu’s first presentation. Removing “first” would bring the sentence within the evidence.",
+      "id": "4d7bf4e2d04c0c63727b",
+      "source": "https://www.ri.cmu.edu/event/ri-phd-speaking-qual-jianjin-xu/",
+      "verdict": "partly"
+    },
+    {
+      "claim": "Counting a frozen backbone it reuses, ARG-Avatar has 908 million parameters in total, against 939 million for LHM++.",
+      "evidence": "Appendix F gives totals of 908M for ARG-Avatar and 939M for LHM++, including frozen weights.",
+      "id": "422876682e052f532404",
+      "source": "https://arxiv.org/pdf/2611.22207v1",
+      "verdict": "supported"
+    }
+  ],
+  "decision": "HOLD",
+  "effort": "high",
+  "kind": "review",
+  "model": "GPT-6.2 Astra",
+  "publicMarkdownSHA256": "7ae7bcad7076f82c9cb658299ae34cd88972c17eff78818a893f2b957c346e62",
+  "retractions": {},
+  "role": "Checker",
+  "story": "arg-avatar-animation-rendering-guidance",
+  "terms": "CC BY 4.0 for original editorial text and data. Third-party quotations retain their original rights."
+}

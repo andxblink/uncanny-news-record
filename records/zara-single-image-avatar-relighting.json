@@ -157,7 +157,8 @@
   "checkerEffort": "high",
   "events": [
     "events/zara-single-image-avatar-relighting/0001-draft.json",
-    "events/zara-single-image-avatar-relighting/0002-review.json"
+    "events/zara-single-image-avatar-relighting/0002-review.json",
+    "events/zara-single-image-avatar-relighting/0003-rewrite.json"
   ],
   "findings": {
     "0797fae3de8891fdc820": {
@@ -165,6 +166,8 @@
       "evidence": "The introduction motivates consistent illumination and Table III supports lower acquisition cost. The study evaluates benchmark images and videos without a viewer test of whether a copied person convinces an audience.",
       "flaggedAt": "2026-11-28T11:35:39.276000Z",
       "id": "0797fae3de8891fdc820",
+      "rewrite": "events/zara-single-image-avatar-relighting/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T11:59:51.649000Z",
       "source": "https://arxiv.org/pdf/2611.10562v1",
       "verdict": "partly"
     },
@@ -173,6 +176,8 @@
       "evidence": "Table II reports scanned-set mean angular errors of 9.521 and 17.785 degrees for the two fitted methods versus 13.703 for ZARA. Only one fitted method wins there. Both win on RANA.",
       "flaggedAt": "2026-11-28T11:35:39.276000Z",
       "id": "12e56fdb27c65059126b",
+      "rewrite": "events/zara-single-image-avatar-relighting/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T11:59:51.649000Z",
       "source": "https://arxiv.org/pdf/2611.10562v1",
       "verdict": "not supported"
     },
@@ -181,6 +186,8 @@
       "evidence": "The v1 history records submission on 7 November 2026. The arXiv DOI metadata identifies that day as Submitted and gives only the month for Available. Neither field establishes the first public posting day.",
       "flaggedAt": "2026-11-28T11:35:39.276000Z",
       "id": "612f873089e7a13fd02b",
+      "rewrite": "events/zara-single-image-avatar-relighting/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T11:59:51.649000Z",
       "source": "https://api.datacite.org/dois/10.48550/arxiv.2611.10562",
       "verdict": "partly"
     },
@@ -189,6 +196,8 @@
       "evidence": "The v1 history records submission on 7 November 2026. The arXiv DOI metadata identifies that day as Submitted and gives only the month for Available. Neither field establishes the first public posting day.",
       "flaggedAt": "2026-11-28T11:35:39.276000Z",
       "id": "82b0c0e1e66e52bbd293",
+      "rewrite": "events/zara-single-image-avatar-relighting/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T11:59:51.649000Z",
       "source": "https://api.datacite.org/dois/10.48550/arxiv.2611.10562",
       "verdict": "partly"
     },
@@ -197,6 +206,8 @@
       "evidence": "The arXiv record identifies a manuscript and gives no journal reference or statement from the authors about review history. It supports describing the item as an arXiv preprint, but does not establish that no peer review occurred.",
       "flaggedAt": "2026-11-28T11:35:39.276000Z",
       "id": "840ce3f6f9c7bebfdced",
+      "rewrite": "events/zara-single-image-avatar-relighting/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T11:59:51.649000Z",
       "source": "https://arxiv.org/abs/2611.10562v1",
       "verdict": "partly"
     },
@@ -205,11 +216,13 @@
       "evidence": "The manuscript gives no substantive consent discussion. Section V.A and Figures 4–5 explicitly describe using real-world human imagery, including online human videos. A blanket claim that it does not discuss such use is too broad.",
       "flaggedAt": "2026-11-28T11:35:39.276000Z",
       "id": "fbbcbb6fa9be9b3eebb2",
+      "rewrite": "events/zara-single-image-avatar-relighting/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T11:59:51.649000Z",
       "source": "https://arxiv.org/pdf/2611.10562v1",
       "verdict": "partly"
     }
   },
-  "originalDate": "2026-11-07",
+  "originalDate": "2026-11",
   "publishedDate": "2026-11-28",
   "sources": [
     "https://arxiv.org/abs/2611.10562v1",

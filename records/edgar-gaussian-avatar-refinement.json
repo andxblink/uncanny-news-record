@@ -620,7 +620,8 @@
     "events/edgar-gaussian-avatar-refinement/0006-review.json",
     "events/edgar-gaussian-avatar-refinement/0007-rewrite.json",
     "events/edgar-gaussian-avatar-refinement/0008-review.json",
-    "events/edgar-gaussian-avatar-refinement/0009-publication.json"
+    "events/edgar-gaussian-avatar-refinement/0009-publication.json",
+    "events/edgar-gaussian-avatar-refinement/0010-live-check.json"
   ],
   "findings": {
     "0bb3884a2c8774e7932e": {
@@ -694,6 +695,10 @@
       "verdict": "partly"
     }
   },
+  "firstRelease": "main-84",
+  "firstVerifiedUTC": "2026-11-28T18:11:00.156023Z",
+  "latestRelease": "main-84",
+  "latestVerifiedUTC": "2026-11-28T18:11:00.156023Z",
   "originalDate": "2026-11-06",
   "publishedDate": "2026-11-28",
   "sources": [

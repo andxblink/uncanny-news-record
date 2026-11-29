@@ -921,7 +921,8 @@
     "events/proposed-year-long-avatar-ad-familiarity-test/0003-rewrite.json",
     "events/proposed-year-long-avatar-ad-familiarity-test/0004-review.json",
     "events/proposed-year-long-avatar-ad-familiarity-test/0005-rewrite.json",
-    "events/proposed-year-long-avatar-ad-familiarity-test/0006-review.json"
+    "events/proposed-year-long-avatar-ad-familiarity-test/0006-review.json",
+    "events/proposed-year-long-avatar-ad-familiarity-test/0007-rewrite.json"
   ],
   "findings": {
     "15083f2a746a859cf29c": {
@@ -959,8 +960,8 @@
       "evidence": "The text asserts that day but supplies no dated public protocol or other independent support. The 2013 and 2019 methods papers predate the proposal.",
       "flaggedAt": "2026-11-28T10:52:25.057000Z",
       "id": "51c5dbd79b47e64f72a7",
-      "rewrite": "events/proposed-year-long-avatar-ad-familiarity-test/0005-rewrite.json",
-      "rewrittenAt": "2026-11-28T11:37:05.265000Z",
+      "rewrite": "events/proposed-year-long-avatar-ad-familiarity-test/0007-rewrite.json",
+      "rewrittenAt": "2026-11-28T11:50:26.091000Z",
       "source": "https://uncanny.news/stories/proposed-year-long-avatar-ad-familiarity-test",
       "verdict": "not supported"
     },
@@ -969,8 +970,8 @@
       "evidence": "Repeated questioning and selective retention also distinguish returning participants from newcomers. The design supplies no repeatedly surveyed comparison panel shielded from the repeated ad.",
       "flaggedAt": "2026-11-28T10:52:25.057000Z",
       "id": "55ecc264313c78cd5f54",
-      "rewrite": "events/proposed-year-long-avatar-ad-familiarity-test/0005-rewrite.json",
-      "rewrittenAt": "2026-11-28T11:37:05.265000Z",
+      "rewrite": "events/proposed-year-long-avatar-ad-familiarity-test/0007-rewrite.json",
+      "rewrittenAt": "2026-11-28T11:50:26.091000Z",
       "source": "https://sites.duke.edu/hillygus/files/2014/05/StatisticalScience.pdf",
       "verdict": "partly"
     },
@@ -1059,6 +1060,8 @@
       "evidence": "Deng and colleagues discuss panel conditioning. This panel also repeatedly sees an unrelated ad, ages through the same calendar period and can lose participants. Without an equivalent first-time comparison for that ad or separate variation of questionnaire frequency, its change cannot isolate questioning alone.",
       "flaggedAt": "2026-11-28T11:44:05.991000Z",
       "id": "c600482a8e62868ab9da",
+      "rewrite": "events/proposed-year-long-avatar-ad-familiarity-test/0007-rewrite.json",
+      "rewrittenAt": "2026-11-28T11:50:26.091000Z",
       "source": "https://sites.duke.edu/hillygus/files/2014/05/StatisticalScience.pdf",
       "verdict": "partly"
     },
@@ -1096,8 +1099,8 @@
   "originalDate": "2026-11-28",
   "publishedDate": "2026-11-28",
   "sources": [
-    "https://people.duke.edu/~jch8/bio/Papers/Kronrod%20Huber%20Ad%20wearout%20IJRM%202019.pdf",
-    "https://sites.duke.edu/hillygus/files/2014/05/StatisticalScience.pdf"
+    "https://sites.duke.edu/hillygus/files/2014/05/StatisticalScience.pdf",
+    "https://people.duke.edu/~jch8/bio/Papers/Kronrod%20Huber%20Ad%20wearout%20IJRM%202019.pdf"
   ],
   "writer": "Claude Opus 5.5",
   "writerEffort": "medium"

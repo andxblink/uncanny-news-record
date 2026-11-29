@@ -1,9 +1,158 @@
 {
-  "assessments": [],
-  "events": [
-    "events/emg2face-muscle-signals-facial-animation/0001-draft.json"
+  "assessments": [
+    {
+      "checkedAt": "2026-11-28T11:34:19.468000Z",
+      "claim": "emg2face reads facial muscle signals to animate a 3D face hidden behind a VR headset",
+      "evidence": "Figure 1 labels the headset as an illustration. The 25-person evaluation used visible faces. The additional occlusion experiment used a sleep mask on one person. The paper demonstrates muscle-driven animation but does not report a test with a VR headset.",
+      "id": "ed7ff5f86537c2fbd037",
+      "source": "https://arxiv.org/pdf/2610.09304v1",
+      "verdict": "partly"
+    },
+    {
+      "checkedAt": "2026-11-28T11:34:19.468000Z",
+      "claim": "UBC and Google researchers drove a high-resolution face model from 64 skin electrodes in 25 people, with a median vertex error of 0.43 mm.",
+      "evidence": "The abstract and Figure 7 describe 64 channels, 25 participants and a median 0.43 mm error against video-fitted geometry. The description contains 138 characters and one sentence.",
+      "id": "522f8324402def6ac8f6",
+      "source": "https://arxiv.org/pdf/2610.09304v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:34:19.468000Z",
+      "claim": "Planned Berlin publication day: 2026-11-28",
+      "evidence": "The Berlin calendar returned 28 November 2026 at review. This verifies the planned day only. Actual publication requires a release record.",
+      "id": "dad0ecc8bfc7d1ec811d",
+      "source": "https://timeapi.io/api/time/current/zone?timeZone=Europe%2FBerlin",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:34:19.468000Z",
+      "claim": "2026-10-07 as the original preprint date and posting date in the lead and sources.",
+      "evidence": "The v1 submission is dated 2026-10-07T02:03:05Z. The v1 update is dated 2026-10-08T00:26:50Z. The originalDate matches the dated arXiv submission. The regular evening announcement in US Eastern time falls on the next UTC calendar day. State the submission date as such.",
+      "id": "93582effb35632594982",
+      "source": "https://api.datacite.org/dois/10.48550/arxiv.2610.09304",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:34:19.468000Z",
+      "claim": "Topic: Facial motion",
+      "evidence": "The 1800 by 1350 desk image shows the centered words “Facial motion” on a full-bleed blue-gray gradient. The center focal point falls on the type. The linked paper supplies the topic.",
+      "id": "1541f880a9a655076f28",
+      "source": "https://arxiv.org/abs/2610.09304v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:34:19.468000Z",
+      "claim": null,
+      "evidence": null,
+      "id": "8ed413602ee72d33f082",
+      "source": "https://www.fontshare.com/fonts/switzer",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:34:19.468000Z",
+      "claim": "The article identifies the paper as a preprint and says it has not been peer reviewed.",
+      "evidence": "The archive lists v1 with supplementary material and no journal reference. This establishes preprint status but does not document the history of peer review.",
+      "id": "107f862de18e7f9bddd4",
+      "source": "https://arxiv.org/abs/2610.09304v1",
+      "verdict": "partly"
+    },
+    {
+      "checkedAt": "2026-11-28T11:34:19.468000Z",
+      "claim": "Researchers affiliated with UBC and Google developed emg2face.",
+      "evidence": "The byline identifies Ganidhu Abey, Wendy Greening, Ashika Kamboj, Leonhard Helminger, Abhijeet Ghosh, Karel Petranek, Sergio Orts Escolano and Dinesh K. Pai. Ghosh and Pai also list Imperial College London and Vital Mechanics Research, respectively.",
+      "id": "30398f7a71a07e770db8",
+      "source": "https://arxiv.org/pdf/2610.09304v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:34:19.468000Z",
+      "claim": "Headsets occlude expressions, optical capture has limited views and privacy concerns, and muscle signals can drive the fitted face without video at inference.",
+      "evidence": "The introduction distinguishes visible surface motion from underlying activity and discusses oblique headset views. Figure 1 shows the sensor pipeline. A camera supplies training and evaluation labels.",
+      "id": "4fe1938578c7771b8922",
+      "source": "https://arxiv.org/pdf/2610.09304v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:34:19.468000Z",
+      "claim": "Two textile grids of 32 electrodes each recorded forehead and cheek at 2,048 Hz with synchronized video.",
+      "evidence": "Section 3 describes the two grids, 64 channels and front-facing video. Section 3.2 and the discussion report agreement of matched tone onsets within 0.2 milliseconds, a synchronization measure rather than the video frame interval.",
+      "id": "822a924a18bbe9b06503",
+      "source": "https://arxiv.org/pdf/2610.09304v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:34:19.468000Z",
+      "claim": "Staged GNM fitting uses 478 MediaPipe landmarks. The network predicts 383 expression weights from EMG at 100 Hz.",
+      "evidence": "Sections 3.3–3.4 and Figure 5 detail the staged video fit, temporal network, output weights and resampling.",
+      "id": "dc2fb8225f3d04115a45",
+      "source": "https://arxiv.org/pdf/2610.09304v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:34:19.468000Z",
+      "claim": "Twenty-five people aged 19 to 70 performed eight cued tasks including brow movements, blinks, smiling and counting to five.",
+      "evidence": "Section 3 gives participant ages, task examples and repeated blocks. The task set emphasizes the upper face and includes speech.",
+      "id": "81adfbf22a2a0a964542",
+      "source": "https://arxiv.org/pdf/2610.09304v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:34:19.468000Z",
+      "claim": "On held-out repetitions median correlation was 0.76, range 0.48 to 0.92. Explained variance was 64%, vertex error 0.43 mm versus 0.87 mm for the mean face, and eye performance matched the rest.",
+      "evidence": "Section 4.1 and Figure 7 give those participant summaries against the camera-derived fit. The eye comparison is normalized to mean-face error, with a median ratio of 0.50 for both regions.",
+      "id": "f566d73921cf2f16a841",
+      "source": "https://arxiv.org/pdf/2610.09304v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:34:19.468000Z",
+      "claim": "Forehead-only correlation was 0.72 and variance explained 57%. Seven lower-quality recordings had weaker scores and missed most blinks. Expressions transferred to human and non-human characters.",
+      "evidence": "The forehead ablation reports both values. Section 4.1 and Appendix B distinguish signs of poor contact from a diagnosis and attribute ten missed or strongly underestimated blinks to the seven recordings. The transfer figure includes a squirrel.",
+      "id": "fe1bb099393013c9158f",
+      "source": "https://arxiv.org/pdf/2610.09304v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:34:19.468000Z",
+      "claim": "A 1.3-second delay, bulky amplifiers, per-person video training, limited speech evaluation and single-camera ground truth restrict deployment.",
+      "evidence": "The discussion identifies noncausal context as too slow for live use, describes the equipment and participant-specific training, and explicitly calls the single-camera MediaPipe reference a major limitation for depth and forehead motion.",
+      "id": "9cafa2686c56ee659939",
+      "source": "https://arxiv.org/pdf/2610.09304v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:34:19.468000Z",
+      "claim": "Facial movement conveys information critical for human social communication. Camera-independent inference could help future headset avatars.",
+      "evidence": "The abstract contains the quoted words. The occlusion experiment and discussion support this as a potential application of a per-person laboratory result.",
+      "id": "873cfa439eb0826361d6",
+      "source": "https://arxiv.org/pdf/2610.09304v1",
+      "verdict": "supported"
+    }
   ],
-  "findings": {},
+  "checker": "GPT-6.2 Astra",
+  "checkerEffort": "high",
+  "events": [
+    "events/emg2face-muscle-signals-facial-animation/0001-draft.json",
+    "events/emg2face-muscle-signals-facial-animation/0002-review.json"
+  ],
+  "findings": {
+    "107f862de18e7f9bddd4": {
+      "claim": "The article identifies the paper as a preprint and says it has not been peer reviewed.",
+      "evidence": "The archive lists v1 with supplementary material and no journal reference. This establishes preprint status but does not document the history of peer review.",
+      "flaggedAt": "2026-11-28T11:34:19.468000Z",
+      "id": "107f862de18e7f9bddd4",
+      "source": "https://arxiv.org/abs/2610.09304v1",
+      "verdict": "partly"
+    },
+    "ed7ff5f86537c2fbd037": {
+      "claim": "emg2face reads facial muscle signals to animate a 3D face hidden behind a VR headset",
+      "evidence": "Figure 1 labels the headset as an illustration. The 25-person evaluation used visible faces. The additional occlusion experiment used a sleep mask on one person. The paper demonstrates muscle-driven animation but does not report a test with a VR headset.",
+      "flaggedAt": "2026-11-28T11:34:19.468000Z",
+      "id": "ed7ff5f86537c2fbd037",
+      "source": "https://arxiv.org/pdf/2610.09304v1",
+      "verdict": "partly"
+    }
+  },
   "originalDate": "2026-10-07",
   "publishedDate": "2026-11-28",
   "sources": [

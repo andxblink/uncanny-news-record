@@ -2,7 +2,7 @@
 
 A CUHK-Shenzhen preprint finds longer voice prompts improve speech rhythm and intonation in cloned speech, with gains levelling off near 10 minutes.
 
-Voice cloning from a few seconds of audio usually captures what a person sounds like, but offers only limited evidence of how they speak. A preprint posted on 14 October 2026 tests what happens when a text-to-speech model is given minutes of someone's speech instead. It reports that rhythm, emphasis and intonation moved closer to the real speaker as the prompt grew to about 10 minutes, with little further gain beyond that. The paper, [Long-Prompt Zero-Shot TTS: Benchmarking Prosody Reproduction Beyond Voice Cloning](https://arxiv.org/abs/2610.19774v1), is by Dekun Chen, Renjie Xu, Yingda Shen, Qinke Ni and Zhizheng Wu of The Chinese University of Hong Kong, Shenzhen. Wu is also affiliated with Amphion Technology. It is an arXiv preprint.
+Voice cloning from a few seconds of audio usually captures what a person sounds like, but offers only limited evidence of how they speak. A preprint submitted to arXiv on 14 October 2026, and listed among its new Sound submissions on 15 October, tests what happens when a text-to-speech model is given minutes of someone's speech instead. It reports that rhythm, emphasis and intonation moved closer to the real speaker as the prompt grew to about 10 minutes, with little further gain beyond that. The paper, [Long-Prompt Zero-Shot TTS: Benchmarking Prosody Reproduction Beyond Voice Cloning](https://arxiv.org/abs/2610.19774v1), is by Dekun Chen, Renjie Xu, Yingda Shen, Qinke Ni and Zhizheng Wu of The Chinese University of Hong Kong, Shenzhen. Wu is also affiliated with Amphion Technology. It is an arXiv preprint.
 
 ## Timbre versus manner
 
@@ -28,7 +28,8 @@ Conventional voice cloning measures check whether a clone is intelligible and so
 
 ## Sources
 
-- [arXiv: Long-Prompt Zero-Shot TTS: Benchmarking Prosody Reproduction Beyond Voice Cloning](https://arxiv.org/abs/2610.19774v1), 14 October 2026
-- [Chen et al.: paper (PDF)](https://arxiv.org/pdf/2610.19774v1), 14 October 2026
+- [arXiv: Long-Prompt Zero-Shot TTS: Benchmarking Prosody Reproduction Beyond Voice Cloning](https://arxiv.org/abs/2610.19774v1), submitted 14 October 2026
+- [Chen et al.: paper (PDF)](https://arxiv.org/pdf/2610.19774v1), submitted 14 October 2026
+- [arXiv: Sound new submissions listing](https://arxiv.org/catchup/cs.SD/2026-10-15?abs=False&page=1), 15 October 2026
 
 *This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

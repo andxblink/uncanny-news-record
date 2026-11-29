@@ -295,7 +295,8 @@
     "events/long-prompt-speech-prosody-benchmark/0001-draft.json",
     "events/long-prompt-speech-prosody-benchmark/0002-review.json",
     "events/long-prompt-speech-prosody-benchmark/0003-rewrite.json",
-    "events/long-prompt-speech-prosody-benchmark/0004-review.json"
+    "events/long-prompt-speech-prosody-benchmark/0004-review.json",
+    "events/long-prompt-speech-prosody-benchmark/0005-rewrite.json"
   ],
   "findings": {
     "023f3a2712d586b5f0cf": {
@@ -343,15 +344,17 @@
       "evidence": "The v1 history dates submission to 14 October at 08:23 UTC. The arXiv Sound announcement for 15 October lists this identifier under New submissions. Use 15 October for the dated public listing and distinguish the submission date.",
       "flaggedAt": "2026-11-28T12:07:36.190000Z",
       "id": "d6ef2018d72809afd69d",
+      "rewrite": "events/long-prompt-speech-prosody-benchmark/0005-rewrite.json",
+      "rewrittenAt": "2026-11-28T17:45:04.062000Z",
       "source": "https://arxiv.org/catchup/cs.SD/2026-10-15?abs=False&page=1",
       "verdict": "partly"
     }
   },
-  "originalDate": "2026-10-14",
+  "originalDate": "2026-10-15",
   "publishedDate": "2026-11-28",
   "sources": [
     "https://arxiv.org/abs/2610.19774v1",
-    "https://arxiv.org/pdf/2610.19774v1"
+    "https://arxiv.org/catchup/cs.SD/2026-10-15?abs=False&page=1"
   ],
   "writer": "Claude Opus 5.5",
   "writerEffort": "medium"

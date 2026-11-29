@@ -1,46 +1,34 @@
-# Proposed: a year-long test of whether avatar ads grow familiar or just tiresome
+# Proposed: a year-long test of familiarity and fatigue with repeated avatar ads
 
 A proposed study design, not yet run: the same people see the same ad six times over a year, fronted by one of four avatars or a human presenter.
 
-This article is a proposed study design. It is published here on 28 November 2026, and that is also the date of the design. No one has run the study and no one has been recruited for it. It addresses a question the [previous piece in this series](https://uncanny.news/stories/repeated-avatar-ad-exposure-what-studies-follow) left open: when people see the same avatar ad again and again, do they get used to the synthetic presenter, or simply tired of the ad?
+This article is a proposed study design, published on 28 November 2026, the date of the design. No one has run it or been recruited for it. It addresses a question the [previous piece in this series](https://uncanny.news/stories/repeated-avatar-ad-exposure-what-studies-follow) left open: when people see the same avatar ad again and again, do they grow familiar with the synthetic presenter, tired of the ad, or both?
 
-The [first piece](https://uncanny.news/stories/us-uk-ai-ad-surveys-people-voices-actors) showed that the polls asked for current opinions on a single occasion, without recording when anyone first saw such an ad. A panel that shows the same ad at set intervals could track how reactions change with repeated viewing.
+The published poll results in the [first piece](https://uncanny.news/stories/us-uk-ai-ad-surveys-people-voices-actors) report opinions at one point in time, and none of those published items measures change from a first viewing. Among the studies described in the second piece, none tested an unchanged avatar ad over months.
 
 ## Same people, same ad, six waves
 
-Under the proposal, the same participants watch the same ad at weeks 0, 1, 4, 12, 26 and 52. Each person is assigned at random to one of five versions. Four use an avatar presenter, and the fifth uses a real human presenter for comparison. Script, voice, length and product stay the same in every version.
+Under the proposal, a panel of people watches the same ad at weeks 0, 1, 4, 12, 26 and 52. Each person is assigned at random to one of five versions: a photoreal, a stylised and a deliberately uncanny avatar, the photoreal avatar at an older apparent age, and a human presenter. Script, voice, length and product stay fixed. Half of each avatar group sees the ad labelled as AI-generated and half without a label.
 
-The intervals borrow from advertising research. Ann Kronrod and Joel Huber [found](https://people.duke.edu/~jch8/bio/Papers/Kronrod%20Huber%20Ad%20wearout%20IJRM%202019.pdf) that annoyance with a frequently repeated ad faded faster than memory of the brand, so that preference could reverse within weeks. In their online experiment, each participant was assigned one delay of one day, one week, two weeks or four weeks before a second session. Of 402 people who took part in the first session, 309 returned. The proposed panel would extend the span to a year and measure the same people at every wave.
+A single comparison between two versions that differ in several features cannot say which feature mattered. The crossed design narrows some contrasts: the two photoreal avatars differ in apparent age, and the label is compared within each avatar. Stylised and uncanny avatars still differ from the photoreal one in many visual features at once.
 
-## Keeping the presenters comparable
+## What each group sees
 
-An avatar can differ from a human in rendering style, apparent age and whether it is labelled as AI. If each version changes more than one of these at once, a result cannot be traced to any of them.
+At each wave a fresh sample of people who have not seen the ad is assigned to the same versions and labels, sees its assigned version once, and answers the same questions at the same point after viewing. That gives a first-view baseline for each wave.
 
-The proposal therefore keeps apparent age matched across a photoreal avatar, a stylised avatar, a deliberately uncanny avatar and the human presenter. The fourth avatar is the photoreal one shown at an older apparent age, so it differs from its photoreal partner in age alone. Disclosure is crossed with every avatar version: half of each avatar group sees the ad labelled as AI-generated, and half sees it without a label. The presenter alone differs only in comparisons made at the same label status.
+The main comparison is between groups: how the panel's answers differ from first-time viewers at the same wave, and how that gap changes across waves. If both groups shift, for example after AI news, only the panel's extra shift would be linked to repetition.
 
-Some differences remain. A stylised or uncanny avatar differs from a photoreal one in many visual features at once, so a difference between them points to the style as a whole, not to one feature. Keeping the voice identical means the human presenter is matched to a shared recording, which may itself look unusual. The results would describe the visual presenter, not voice cloning.
+A second panel answers the same general questions at the same waves but sees an unrelated ad without a presenter, to estimate how repeated questioning alone moves answers, an effect known as panel conditioning. Brand recall is not comparable across ads for different brands, so recall would be compared with the fresh samples instead.
 
-## Telling repetition apart from other changes
+A [review by Deng, Hillygus and colleagues](https://sites.duke.edu/hillygus/files/2014/05/StatisticalScience.pdf) in Statistical Science describes how refreshment samples help diagnose attrition bias under stated assumptions, and notes that whether attrition causes bias cannot be known from the observed panel data alone. The proposal would compare earlier answers of leavers and stayers, since those who keep returning may differ. Even so, the design could suggest an effect of repetition, not prove it.
 
-Opinions about AI can shift over a year for reasons that have nothing to do with the ad. A fresh sample of people who have never seen the ad would answer the same questions at each wave. If the panel and the fresh samples change in the same way, that points to something affecting everyone, such as wider news about AI. It cannot rule out that repetition and a changing sample both played a part.
+## Familiarity and fatigue, measured apart
 
-A change confined to the panel would fit repeated exposure, but it would also fit two other explanations. People who answer the same questions many times can change their answers because of the questioning itself, an effect known as panel conditioning. And the people who stay in a panel may differ from those who leave. To separate the first of these, the proposal adds a comparison panel that answers the same questions at the same waves but sees an unrelated ad without a presenter. Only a change that appears in the ad panel and not in the comparison panel would point to the repeated ad.
+Each wave would measure familiarity with the presenter, such as how well people feel they know them, and fatigue with the ad, such as annoyance and wanting to skip it, as separate scales. Both can rise together, so neither would be treated as the opposite of the other. Trust, eeriness, recall of brand and message, and a choice between brands would be measured alongside. Kronrod and Huber [found](https://people.duke.edu/~jch8/bio/Papers/Kronrod%20Huber%20Ad%20wearout%20IJRM%202019.pdf) that annoyance with a repeated ad faded faster than brand memory, in an online experiment with delays of one day to four weeks.
 
-A [review by Yiting Deng, D. Sunshine Hillygus and colleagues](https://sites.duke.edu/hillygus/files/2014/05/StatisticalScience.pdf) in Statistical Science describes how refreshment samples help diagnose and adjust for bias from attrition, under stated assumptions. It notes that whether attrition causes bias cannot be known from the observed panel data alone. The same review discusses panel conditioning.
+## Limits
 
-## Dropout and fatigue
-
-Dropout and ad fatigue overlap. Someone who grows tired of the ad may also leave the study. The proposal would analyse everyone who completes each wave and compare the earlier answers of those who later leave with the answers of those who stay. That shows whether leavers differed before they left. It cannot show what they would have answered had they stayed, and it cannot by itself establish whether attrition biases the results.
-
-## Feelings, memory and choices
-
-Each wave would measure trust and eeriness separately from recall of the brand and message. Kronrod and Huber's result is a reminder that the two can change at different speeds: annoyance faded quickly while brand memory stayed relatively stable. A behavioural measure, such as a choice between brands at the end of a wave, would show whether stated feelings translate into what people pick.
-
-## What it could and could not show
-
-If the study ran, it could show whether reactions to one ad with one presenter change over six forced viewings in a year, and whether that change differs between avatar styles, labels and a human presenter. It could not show what happens with the many daily exposures of a heavy campaign, with ads people scroll past rather than watch on request, or with other avatars, products and audiences. Within one version, familiarity with the presenter and familiarity with the ad build up together.
-
-The work screened for this series does not show whether audiences get used to the same synthetic presenter in the same ad over months. This design combines repeat viewers, one unchanged ad, matched presenters, fresh samples and a comparison panel. Other designs could answer parts of the question.
+If run, the study could describe how reactions to one ad change over six forced viewings in a year, and whether that change differs by presenter and label. It could not show what happens in a heavy campaign, with ads people scroll past, or with other avatars, products and audiences. Keeping the voice identical means results concern the visual presenter, not voice cloning.
 
 ## Sources
 

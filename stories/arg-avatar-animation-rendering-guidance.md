@@ -2,7 +2,7 @@
 
 Carnegie Mellon researchers report a model with 68M trainable parameters that builds animatable 3D avatars from six photos in 2.3 seconds.
 
-Researchers at Carnegie Mellon University's Robotics Institute report a way to turn a handful of casual photos or video frames of a person into a full-body 3D avatar that can be posed and animated, using far fewer trainable parameters and less training compute than recent systems. The preprint, [ARG-Avatar: Animation-Rendering Guidance for Efficient Feedforward Avatar Reconstruction](https://arxiv.org/abs/2611.22207v1), by Jianjin Xu, Soham Dasgupta and Fernando De la Torre, was posted on arXiv as a preprint on 17 November 2026. Xu presented ARG-Avatar, including its 68 million trainable parameters, in a [Robotics Institute talk](https://www.ri.cmu.edu/event/ri-phd-speaking-qual-jianjin-xu/) on 30 September 2026.
+Researchers at Carnegie Mellon University's Robotics Institute report a way to turn a handful of casual photos or video frames of a person into a full-body 3D avatar that can be posed and animated, using far fewer trainable parameters and less training compute than recent systems. The preprint, [ARG-Avatar: Animation-Rendering Guidance for Efficient Feedforward Avatar Reconstruction](https://arxiv.org/abs/2611.22207v1), by Jianjin Xu, Soham Dasgupta and Fernando De la Torre, was submitted to arXiv as a preprint on 17 November 2026. Xu presented ARG-Avatar, including its 68 million trainable parameters, in a [Robotics Institute talk](https://www.ri.cmu.edu/event/ri-phd-speaking-qual-jianjin-xu/) on 30 September 2026.
 
 ## The question behind it
 
@@ -26,8 +26,8 @@ The results come from the authors' own evaluation. For the baselines they used a
 
 ## Sources
 
-- [arXiv: ARG-Avatar: Animation-Rendering Guidance for Efficient Feedforward Avatar Reconstruction](https://arxiv.org/abs/2611.22207v1), 17 November 2026
-- [Xu, Dasgupta, De la Torre: ARG-Avatar (PDF)](https://arxiv.org/pdf/2611.22207v1), 17 November 2026
+- [arXiv: ARG-Avatar: Animation-Rendering Guidance for Efficient Feedforward Avatar Reconstruction](https://arxiv.org/abs/2611.22207v1), submitted 17 November 2026
+- [Xu, Dasgupta, De la Torre: ARG-Avatar (PDF)](https://arxiv.org/pdf/2611.22207v1), submitted 17 November 2026
 - [Carnegie Mellon Robotics Institute: RI PhD Speaking Qual, Jianjin Xu](https://www.ri.cmu.edu/event/ri-phd-speaking-qual-jianjin-xu/), 30 September 2026
 
 *This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

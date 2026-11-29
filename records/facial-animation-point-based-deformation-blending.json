@@ -125,7 +125,8 @@
   "checkerEffort": "high",
   "events": [
     "events/facial-animation-point-based-deformation-blending/0001-draft.json",
-    "events/facial-animation-point-based-deformation-blending/0002-review.json"
+    "events/facial-animation-point-based-deformation-blending/0002-review.json",
+    "events/facial-animation-point-based-deformation-blending/0003-rewrite.json"
   ],
   "findings": {
     "77fd45448d9dd65eca01": {
@@ -133,6 +134,8 @@
       "evidence": "Coauthor Hyeonseung Shin lists the paper in the preprint category. This verifies the publication category but does not establish that no referee has reviewed the manuscript.",
       "flaggedAt": "2026-11-28T11:34:19.468000Z",
       "id": "77fd45448d9dd65eca01",
+      "rewrite": "events/facial-animation-point-based-deformation-blending/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T11:59:51.649000Z",
       "source": "https://hyeonseungshin90.github.io/",
       "verdict": "partly"
     }

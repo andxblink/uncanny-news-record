@@ -127,6 +127,142 @@
       "id": "810dde4117eadd8c72c3",
       "source": "https://studios.disneyresearch.com/app/uploads/2024/07/Learning-a-Generalized-Physical-Face-Model-From-Data-Paper.pdf",
       "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T12:07:36.190000Z",
+      "claim": "How Disney Research learned one physics-based face model from 336 people",
+      "evidence": "The training-data subsection identifies 336 individuals. The authors fit a common physical model across identities, including faces withheld from training.",
+      "id": "de85dfa81565677bf1a2",
+      "source": "https://studios.disneyresearch.com/app/uploads/2024/07/Learning-a-Generalized-Physical-Face-Model-From-Data-Paper.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T12:07:36.190000Z",
+      "claim": "A SIGGRAPH 2024 paper trained a generalized physical face model on 13,000 scans so new faces can be simulated from one scan or photo without manual setup.",
+      "evidence": "The training-data subsection lists 13,000 scans. Figures 4 and 5 show automatic fitting from single scans and photographs. The description contains 154 characters and one sentence.",
+      "id": "1703be2eb9717d6c1ead",
+      "source": "https://studios.disneyresearch.com/app/uploads/2024/07/Learning-a-Generalized-Physical-Face-Model-From-Data-Paper.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T12:07:36.190000Z",
+      "claim": "The intended Berlin publication day is 28 November 2026.",
+      "evidence": "The dated draft matches the Berlin calendar day of this review. Actual publication is prospective until activation.",
+      "id": "c239817f0b7bb3de608e",
+      "source": "https://uncanny.news/process/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T12:07:36.190000Z",
+      "claim": "The story uses 29 February 2024 as the original public date.",
+      "evidence": "The v1 history verifies submission at 18:59 UTC on 29 February. The DOI deposit labels availability only as February 2024 and the v1 update as 1 March UTC. Neither supplies a day-stamped public posting. Use month precision for availability, or identify the exact day only as submission.",
+      "id": "f728c3a7f0ef4e42a210",
+      "source": "https://api.datacite.org/dois/10.48550/arxiv.2402.19477",
+      "verdict": "partly"
+    },
+    {
+      "checkedAt": "2026-11-28T12:07:36.190000Z",
+      "claim": "Topic: Face models",
+      "evidence": "The centered words on the 1800 by 1350 gradient read “Face models”.",
+      "id": "cbba5a42186d3a595059",
+      "source": "https://uncanny.news/legal/ai-disclosure",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T12:07:36.190000Z",
+      "claim": null,
+      "evidence": null,
+      "id": "860146dccaf64a938b3f",
+      "source": "https://www.fontshare.com/fonts/switzer",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T12:07:36.190000Z",
+      "claim": "ACM Transactions on Graphics publication for SIGGRAPH.",
+      "evidence": "The ACM deposit identifies volume 43, issue 4, article 94, published online on July 19, 2024.",
+      "id": "7b2b173d507713a930cf",
+      "source": "https://api.crossref.org/works/10.1145/3658189",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T12:07:36.190000Z",
+      "claim": "The date and conference label of the Disney project page.",
+      "evidence": "Disney lists July 28, 2024 and SIGGRAPH 2024. This is the project-page date, independent of the journal date.",
+      "id": "2e3a2b85511f15cc652b",
+      "source": "https://studios.disneyresearch.com/2024/07/28/learning-a-generalized-physical-face-model-from-data/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T12:07:36.190000Z",
+      "claim": "Seven authors from DisneyResearch Studios, ETH Zurich and the University of Wisconsin Madison wrote the physical-face paper.",
+      "evidence": "The title page lists Lingchen Yang, Gaspard Zoss, Prashanth Chandran, Markus Gross, Barbara Solenthaler, Eftychios Sifakis and Derek Bradley, with the three stated affiliations.",
+      "id": "8d38d3e1272e670a0623",
+      "source": "https://studios.disneyresearch.com/app/uploads/2024/07/Learning-a-Generalized-Physical-Face-Model-From-Data-Paper.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T12:07:36.190000Z",
+      "claim": "Prior physical setups were practical for only a few lead characters, requiring skin tracking, a skeleton, soft-tissue geometry and a dedicated network trained with finite-element simulation.",
+      "evidence": "The introduction contains the hero-character quotation about the shape-targeting approach. It describes the material space between skeleton and skin and the cost of an identity-specific simulation inside training.",
+      "id": "2b43f5f771715ec4f6e2",
+      "source": "https://studios.disneyresearch.com/app/uploads/2024/07/Learning-a-Generalized-Physical-Face-Model-From-Data-Paper.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T12:07:36.190000Z",
+      "claim": "The team learned physically compatible deformations without running simulation during training and automated prediction of each identity’s skin, bone and soft tissue.",
+      "evidence": "The method and conclusion distinguish the simulation-free training objective from physical simulation at inference. The authors report lower training time and memory requirements.",
+      "id": "2e6bd9dce7b287ee3710",
+      "source": "https://studios.disneyresearch.com/app/uploads/2024/07/Learning-a-Generalized-Physical-Face-Model-From-Data-Paper.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T12:07:36.190000Z",
+      "claim": "Training used 336 identities and 13,000 skin scans, with bones fitted using SCULPTOR. Tests used 529 scans of 28 unseen identities and five unseen sequences of about ten seconds.",
+      "evidence": "The training-data and test-set subsections give those counts and name SCULPTOR. The five dynamic sequences were new performances by five identities seen during training.",
+      "id": "9015185ed15a6ce005d6",
+      "source": "https://studios.disneyresearch.com/app/uploads/2024/07/Learning-a-Generalized-Physical-Face-Model-From-Data-Paper.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T12:07:36.190000Z",
+      "claim": "Fitted models offer animation controls, performance transfer, collision handling, gravity, simulated paralysis and bone reshaping.",
+      "evidence": "The abstract, introduction and application figures demonstrate fitting from a scan or an image, swapping identity codes and applying physical constraints or external forces.",
+      "id": "e612c485944f11adee72",
+      "source": "https://studios.disneyresearch.com/app/uploads/2024/07/Learning-a-Generalized-Physical-Face-Model-From-Data-Paper.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T12:07:36.190000Z",
+      "claim": "Per-frame fitting took about seven seconds and simulation about 2.6 seconds on the reported single-GPU system.",
+      "evidence": "The timing subsection and Table 1 distinguish latent optimization, constraint generation and simulation. The hardware was one RTX A6000 plus a 16-core CPU.",
+      "id": "bd4ec1d2232242ed0bef",
+      "source": "https://studios.disneyresearch.com/app/uploads/2024/07/Learning-a-Generalized-Physical-Face-Model-From-Data-Paper.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T12:07:36.190000Z",
+      "claim": "Mouth interiors are poorly tracked, biological accuracy is not guaranteed, and identity-specific details and non-human faces can be difficult.",
+      "evidence": "The closing limitations paragraph explains that the model ignores the teeth region, contains the quoted biological-accuracy caveat and describes reduced specificity and out-of-distribution failures.",
+      "id": "34833b3d8915afda3e5e",
+      "source": "https://studios.disneyresearch.com/app/uploads/2024/07/Learning-a-Generalized-Physical-Face-Model-From-Data-Paper.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T12:07:36.190000Z",
+      "claim": "The prior process often required a skilled artist and lengthy training. Automatic fitting could make physical face behavior feasible for more characters.",
+      "evidence": "The abstract contains the quoted wording about prior setup. The introduction presents wider access as an aim. This is a potential production benefit, not a measured adoption result.",
+      "id": "810dde4117eadd8c72c3",
+      "source": "https://studios.disneyresearch.com/app/uploads/2024/07/Learning-a-Generalized-Physical-Face-Model-From-Data-Paper.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T12:07:36.190000Z",
+      "claim": "The same seven authors submitted the manuscript to arXiv on 29 February 2024.",
+      "evidence": "The v1 record lists the title, all seven names and the submission timestamp. Disney separately dates its SIGGRAPH project page to July.",
+      "id": "da600eebcc747ce7b029",
+      "source": "https://arxiv.org/abs/2402.19477v1",
+      "verdict": "supported"
     }
   ],
   "checker": "GPT-6.2 Astra",
@@ -134,7 +270,8 @@
   "events": [
     "events/physical-face-model-disney-training-data/0001-draft.json",
     "events/physical-face-model-disney-training-data/0002-review.json",
-    "events/physical-face-model-disney-training-data/0003-rewrite.json"
+    "events/physical-face-model-disney-training-data/0003-rewrite.json",
+    "events/physical-face-model-disney-training-data/0004-review.json"
   ],
   "findings": {
     "f728c3a7f0ef4e42a210": {

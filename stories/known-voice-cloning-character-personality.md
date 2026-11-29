@@ -2,7 +2,7 @@
 
 Two studies from Augsburg, Paris and DFKI found only selective, non-repeating signs that a known cloned voice made a virtual character seem like its owner.
 
-Giving a virtual character the cloned voice of someone people know did not reliably make them see that person's personality in the character, according to two studies posted on arXiv on 13 October 2026. The paper, [Known-Voice Cloning and the Limits of Personality Transfer for Character Design](https://arxiv.org/abs/2610.18669v1), is by Johanna Magdalena Kuch, Maud van Lier, Daksitha Senel Withanage Don, Patrick Gebhard, Tanja Schneeberger and Elisabeth André, from Augsburg University, CNRS and Sorbonne Université in Paris, and the German Research Center for Artificial Intelligence (DFKI). The preprint states that it has been accepted for the Robophilosophy 2026 proceedings in the Lecture Notes in Computer Science, with publication expected in December 2026.
+Giving a virtual character the cloned voice of someone people know did not reliably make them see that person's personality in the character, according to a paper submitted to arXiv on 13 October 2026. Both of its studies had already appeared in an extended abstract for CHI 2026, which ACM published on 13 April 2026, according to its [Crossref record](https://api.crossref.org/works/10.1145/3772363.3799332). The paper, [Known-Voice Cloning and the Limits of Personality Transfer for Character Design](https://arxiv.org/abs/2610.18669v1), is by Johanna Magdalena Kuch, Maud van Lier, Daksitha Senel Withanage Don, Patrick Gebhard, Tanja Schneeberger and Elisabeth André, from Augsburg University, CNRS and Sorbonne Université in Paris, and the German Research Center for Artificial Intelligence (DFKI). The preprint states that it has been accepted for the Robophilosophy 2026 proceedings in the Lecture Notes in Computer Science, with publication expected in December 2026.
 
 ## The question
 
@@ -16,7 +16,7 @@ Study 1 ran in a university lecture with 17 valid participants, using the voice 
 
 Study 2 was preregistered and ran online with 65 valid participants, drawn mainly from Reddit communities around two social media content creators. Of 208 people who started the survey, the others were excluded under preregistered criteria, including incomplete responses, failed attention checks and insufficient recognition of the creator. Here only extraversion moved in the predicted direction. Likability, competence and trust showed no significant effect, so the first study's results did not repeat. Neither study corrected for multiple comparisons.
 
-Open answers in the second study pointed elsewhere. The most frequent theme in both voice conditions was the character's rigid, artificial facial movement, which some participants found uncanny or unsettling. People often recognised the cloned voice but noted where it differed from the original. Voice and appearance mismatch came up more often with the familiar voice.
+Open answers in the second study pointed elsewhere. Rigid, artificial facial movement was prominent in both voice conditions, with 15 mentions for the unfamiliar voice and 13 for the familiar one, and some participants found it uncanny or unsettling. With the familiar voice, recognition came up 17 times, though people noted where the clone differed from the original. Voice and appearance mismatch came up three times with the familiar voice and once with the unfamiliar one.
 
 ## Why it matters
 
@@ -26,5 +26,6 @@ The authors write that their results "moderate common concerns" that cloned voic
 
 - [arXiv: Known-Voice Cloning and the Limits of Personality Transfer for Character Design](https://arxiv.org/abs/2610.18669v1), 13 October 2026
 - [Kuch et al.: paper (PDF)](https://arxiv.org/pdf/2610.18669v1), 13 October 2026
+- [Crossref: CHI 2026 extended abstract record](https://api.crossref.org/works/10.1145/3772363.3799332), 13 April 2026
 
 *This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

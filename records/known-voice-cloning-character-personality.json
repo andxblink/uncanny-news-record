@@ -157,7 +157,8 @@
   "checkerEffort": "high",
   "events": [
     "events/known-voice-cloning-character-personality/0001-draft.json",
-    "events/known-voice-cloning-character-personality/0002-review.json"
+    "events/known-voice-cloning-character-personality/0002-review.json",
+    "events/known-voice-cloning-character-personality/0003-rewrite.json"
   ],
   "findings": {
     "6787e71792b8fdb50e83": {
@@ -165,6 +166,8 @@
       "evidence": "The v1 history records submission on 13 October 2026. The arXiv DOI metadata identifies that day as Submitted and gives only the month for Available. Neither field establishes the first public posting day.",
       "flaggedAt": "2026-11-28T11:35:39.276000Z",
       "id": "6787e71792b8fdb50e83",
+      "rewrite": "events/known-voice-cloning-character-personality/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T11:59:51.649000Z",
       "source": "https://api.datacite.org/dois/10.48550/arxiv.2610.18669",
       "verdict": "partly"
     },
@@ -173,6 +176,8 @@
       "evidence": "ACM records the online publication of the CHI extended abstract on 13 April 2026. The later paper explicitly says that both studies and their core findings already appeared there.",
       "flaggedAt": "2026-11-28T11:35:39.276000Z",
       "id": "83e0c4590055ea9fb527",
+      "rewrite": "events/known-voice-cloning-character-personality/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T11:59:51.649000Z",
       "source": "https://api.crossref.org/works/10.1145/3772363.3799332",
       "verdict": "not supported"
     },
@@ -181,13 +186,16 @@
       "evidence": "Section 4.3 reports 17 recognition mentions in the known-voice condition, exceeding its 13 facial-rigidity mentions. Rigidity was prominent across conditions (15 unknown, 13 known). Mismatch was more frequent with the known voice (3 versus 1). The within-condition superlative is unsupported.",
       "flaggedAt": "2026-11-28T11:35:39.276000Z",
       "id": "e37966998da6f4717463",
+      "rewrite": "events/known-voice-cloning-character-personality/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T11:59:51.649000Z",
       "source": "https://arxiv.org/pdf/2610.18669v1",
       "verdict": "partly"
     }
   },
-  "originalDate": "2026-10-13",
+  "originalDate": "2026-04-13",
   "publishedDate": "2026-11-28",
   "sources": [
+    "https://api.crossref.org/works/10.1145/3772363.3799332",
     "https://arxiv.org/abs/2610.18669v1",
     "https://arxiv.org/pdf/2610.18669v1"
   ],

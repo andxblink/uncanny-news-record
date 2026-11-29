@@ -24,7 +24,7 @@ They also list open problems. Extremely long facial hair was not tested. Hair wh
 
 ## Why it matters
 
-The method serves two kinds of digital double. One keeps the actor's real facial hair for a more faithful digital actor. The other discards the hair and keeps the estimated skin, producing a clean-shaven double, in the authors' words, without requiring the actor to shave. Either way, the actor's own appearance no longer has to change to suit the capture system.
+The method serves two kinds of digital double. One keeps the actor's real facial hair for a more faithful digital actor. The other discards the hair and keeps the estimated skin, producing a clean-shaven double, in the authors' words, without requiring the actor to shave. For the five actors tested on this rig, the facial hair could stay in place during capture.
 
 ## Sources
 

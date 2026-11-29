@@ -133,7 +133,8 @@
   "checkerEffort": "high",
   "events": [
     "events/disney-local-anatomy-facial-performance-retargeting/0001-draft.json",
-    "events/disney-local-anatomy-facial-performance-retargeting/0002-review.json"
+    "events/disney-local-anatomy-facial-performance-retargeting/0002-review.json",
+    "events/disney-local-anatomy-facial-performance-retargeting/0003-rewrite.json"
   ],
   "findings": {
     "4d01f2056770481f3242": {
@@ -141,6 +142,8 @@
       "evidence": "The abstract describes the anatomical constraint on the global fit after local transfer. Table 1 records first place for nine of ten animated examples, including ties. The description contains 152 characters and two sentences. The brief requires one.",
       "flaggedAt": "2026-11-28T11:34:19.468000Z",
       "id": "4d01f2056770481f3242",
+      "rewrite": "events/disney-local-anatomy-facial-performance-retargeting/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T11:59:51.649000Z",
       "source": "https://studios.disneyresearch.com/app/uploads/2022/07/Local-Anatomically-Constrained-Facial-Performance-Retargeting-1.pdf",
       "verdict": "partly"
     },
@@ -149,11 +152,13 @@
       "evidence": "The publisher deposit distinguishes July as the issue month and July 22 as the online publication day. Use the available day for the paper. The Disney project page followed on July 24.",
       "flaggedAt": "2026-11-28T11:34:19.468000Z",
       "id": "90fd8f3da0f4e58cd3d0",
+      "rewrite": "events/disney-local-anatomy-facial-performance-retargeting/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T11:59:51.649000Z",
       "source": "https://api.crossref.org/works/10.1145/3528223.3530114",
       "verdict": "partly"
     }
   },
-  "originalDate": "2022-07",
+  "originalDate": "2022-07-22",
   "publishedDate": "2026-11-28",
   "sources": [
     "https://studios.disneyresearch.com/2022/07/24/local-anatomically-constrained-facial-performance-retargeting/",

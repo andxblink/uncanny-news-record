@@ -1,8 +1,8 @@
 # Disney Research method moves an actor's performance to a new face from 20 shapes
 
-A SIGGRAPH 2022 paper transfers facial performances patch by patch under anatomical limits. Viewers chose it as the best retarget in 9 of 10 animations.
+A SIGGRAPH 2022 paper transfers facial performances under anatomical limits, and viewers ranked it best in 9 of 10 animations, ties included.
 
-When a digital character speaks or frowns in a film, the motion has often been captured from a real actor and transferred to the character's face. That transfer step, called performance retargeting, is where a convincing capture can still turn uncanny. A 2022 paper from DisneyResearch|Studios and ETH Zurich describes a method designed to keep that step both cheap to set up and free of artifacts. [Local Anatomically-Constrained Facial Performance Retargeting](https://studios.disneyresearch.com/2022/07/24/local-anatomically-constrained-facial-performance-retargeting/) is by Prashanth Chandran, Loïc Ciccone, Markus Gross and Derek Bradley. It appeared in ACM Transactions on Graphics in July 2022, according to its [Crossref record](https://api.crossref.org/works/10.1145/3528223.3530114), as a SIGGRAPH 2022 paper.
+When a digital character speaks or frowns in a film, the motion has often been captured from a real actor and transferred to the character's face. That transfer step, called performance retargeting, is where a convincing capture can still turn uncanny. A 2022 paper from DisneyResearch|Studios and ETH Zurich describes a method designed to keep that step both cheap to set up and free of artifacts. [Local Anatomically-Constrained Facial Performance Retargeting](https://studios.disneyresearch.com/2022/07/24/local-anatomically-constrained-facial-performance-retargeting/) is by Prashanth Chandran, Loïc Ciccone, Markus Gross and Derek Bradley. It was published online in ACM Transactions on Graphics on 22 July 2022, in the July issue, according to its [Crossref record](https://api.crossref.org/works/10.1145/3528223.3530114), as a SIGGRAPH 2022 paper.
 
 ## The problem
 
@@ -28,6 +28,6 @@ The paper notes that "even the slightest inaccuracies can make the result look u
 
 - [DisneyResearch|Studios: Local Anatomically-Constrained Facial Performance Retargeting](https://studios.disneyresearch.com/2022/07/24/local-anatomically-constrained-facial-performance-retargeting/), 24 July 2022
 - [Chandran, Ciccone, Gross, Bradley: paper (PDF)](https://studios.disneyresearch.com/app/uploads/2022/07/Local-Anatomically-Constrained-Facial-Performance-Retargeting-1.pdf), July 2022
-- [Crossref: ACM Transactions on Graphics record](https://api.crossref.org/works/10.1145/3528223.3530114), July 2022
+- [Crossref: ACM Transactions on Graphics record](https://api.crossref.org/works/10.1145/3528223.3530114), 22 July 2022
 
 *This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

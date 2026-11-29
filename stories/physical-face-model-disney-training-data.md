@@ -2,7 +2,7 @@
 
 A SIGGRAPH 2024 paper trained a generalized physical face model on 13,000 scans so new faces can be simulated from one scan or photo without manual setup.
 
-Physics-based facial animation simulates skin, soft tissue and bone, so a face can respond to gravity, avoid collisions or show the effect of a changed jaw. It has usually been reserved for a few lead characters, because each face needs its own setup. A 2024 paper from DisneyResearch|Studios, ETH Zurich and the University of Wisconsin Madison describes one model trained on hundreds of people that can be fitted to a new face from a single 3D scan, or even a single image. [Learning a Generalized Physical Face Model From Data](https://studios.disneyresearch.com/2024/07/28/learning-a-generalized-physical-face-model-from-data/) is by Lingchen Yang, Gaspard Zoss, Prashanth Chandran, Markus Gross, Barbara Solenthaler, Eftychios Sifakis and Derek Bradley. It appeared in ACM Transactions on Graphics for SIGGRAPH 2024, with an online date of 19 July 2024 in its [Crossref record](https://api.crossref.org/works/10.1145/3658189).
+Physics-based facial animation simulates skin, soft tissue and bone, so a face can respond to gravity, avoid collisions or show the effect of a changed jaw. It has usually been reserved for a few lead characters, because each face needs its own setup. A 2024 paper from DisneyResearch|Studios, ETH Zurich and the University of Wisconsin Madison describes one model trained on hundreds of people that can be fitted to a new face from a single 3D scan, or even a single image. [Learning a Generalized Physical Face Model From Data](https://studios.disneyresearch.com/2024/07/28/learning-a-generalized-physical-face-model-from-data/) is by Lingchen Yang, Gaspard Zoss, Prashanth Chandran, Markus Gross, Barbara Solenthaler, Eftychios Sifakis and Derek Bradley. It appeared in ACM Transactions on Graphics for SIGGRAPH 2024, with an online date of 19 July 2024 in its [Crossref record](https://api.crossref.org/works/10.1145/3658189). The same paper, by the same seven authors, had been submitted to [arXiv](https://arxiv.org/abs/2402.19477v1) on 29 February 2024.
 
 ## Why physical faces were rare
 
@@ -29,5 +29,6 @@ A simulated face behaves like flesh over bone instead of a surface pushed into s
 - [DisneyResearch|Studios: Learning a Generalized Physical Face Model From Data](https://studios.disneyresearch.com/2024/07/28/learning-a-generalized-physical-face-model-from-data/), 28 July 2024
 - [Yang et al.: paper (PDF)](https://studios.disneyresearch.com/app/uploads/2024/07/Learning-a-Generalized-Physical-Face-Model-From-Data-Paper.pdf), July 2024
 - [Crossref: ACM Transactions on Graphics record](https://api.crossref.org/works/10.1145/3658189), 19 July 2024
+- [arXiv: Learning a Generalized Physical Face Model From Data](https://arxiv.org/abs/2402.19477v1), 29 February 2024
 
 *This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

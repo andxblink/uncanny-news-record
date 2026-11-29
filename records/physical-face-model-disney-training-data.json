@@ -596,7 +596,8 @@
     "events/physical-face-model-disney-training-data/0006-review.json",
     "events/physical-face-model-disney-training-data/0007-rewrite.json",
     "events/physical-face-model-disney-training-data/0008-review.json",
-    "events/physical-face-model-disney-training-data/0009-publication.json"
+    "events/physical-face-model-disney-training-data/0009-publication.json",
+    "events/physical-face-model-disney-training-data/0010-live-check.json"
   ],
   "findings": {
     "bd4ec1d2232242ed0bef": {
@@ -620,6 +621,10 @@
       "verdict": "not supported"
     }
   },
+  "firstRelease": "main-84",
+  "firstVerifiedUTC": "2026-11-28T18:11:00.156023Z",
+  "latestRelease": "main-84",
+  "latestVerifiedUTC": "2026-11-28T18:11:00.156023Z",
   "originalDate": "2024-02",
   "publishedDate": "2026-11-28",
   "sources": [

@@ -987,7 +987,8 @@
     "events/us-uk-ai-ad-surveys-people-voices-actors/0005-rewrite.json",
     "events/us-uk-ai-ad-surveys-people-voices-actors/0006-review.json",
     "events/us-uk-ai-ad-surveys-people-voices-actors/0007-rewrite.json",
-    "events/us-uk-ai-ad-surveys-people-voices-actors/0008-review.json"
+    "events/us-uk-ai-ad-surveys-people-voices-actors/0008-review.json",
+    "events/us-uk-ai-ad-surveys-people-voices-actors/0009-rewrite.json"
   ],
   "findings": {
     "36a2a63ee648fb5ae1ec": {
@@ -1065,6 +1066,8 @@
       "evidence": "At the 390-pixel viewport the article shows the full chart at 358 pixels wide. The card reduces the same chart to about 109 by 81 pixels. Its two bars remain visible, but their category labels and percentages are too small to read reliably at native display size. The larger article and desktop treatments preserve the labels. Provide a legible phone-card treatment and recheck it at actual size.",
       "flaggedAt": "2026-11-28T17:45:01.146000Z",
       "id": "f77010a1e94531d3982b",
+      "rewrite": "events/us-uk-ai-ad-surveys-people-voices-actors/0009-rewrite.json",
+      "rewrittenAt": "2026-11-28T18:00:24.352000Z",
       "source": "https://www.gallup.com/file/analytics/715169/Gallup-Bentley-University-Business_In_Society_Study_2026-Report.pdf",
       "verdict": "partly"
     }
@@ -1072,8 +1075,8 @@
   "originalDate": "2026-08-19",
   "publishedDate": "2026-11-28",
   "sources": [
-    "https://www.gallup.com/file/analytics/715169/Gallup-Bentley-University-Business_In_Society_Study_2026-Report.pdf",
-    "https://datawrapper.dwcdn.net/rDZW3/2/dataset.csv"
+    "https://news.gallup.com/poll/713222/americans-aren-sold-businesses-using-ai-advertising.aspx",
+    "https://www.gallup.com/file/analytics/715169/Gallup-Bentley-University-Business_In_Society_Study_2026-Report.pdf"
   ],
   "writer": "Claude Opus 5.5",
   "writerEffort": "medium"

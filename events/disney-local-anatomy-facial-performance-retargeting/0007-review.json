@@ -1,0 +1,156 @@
+{
+  "at": "2026-11-28T18:01:21.984000Z",
+  "claims": [
+    {
+      "claim": "Disney Research method moves an actor's performance to a new face from 20 shapes",
+      "evidence": "Section 3.1 sets the input maximum at 20 corresponding facial shapes for each character. Figure 6 demonstrates the transfer using 20.",
+      "id": "b24b8954e4573a7d9ff4",
+      "source": "https://studios.disneyresearch.com/app/uploads/2022/07/Local-Anatomically-Constrained-Facial-Performance-Retargeting-1.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A SIGGRAPH 2022 paper transfers facial performances under anatomical limits, and viewers ranked it best in 9 of 10 animations, ties included.",
+      "evidence": "The Disney project lists SIGGRAPH 2022. The abstract describes anatomical constraints on the target surface. Table 1 gives the method nine first-place animated transfers out of ten examples, including ties.",
+      "id": "4d01f2056770481f3242",
+      "source": "https://studios.disneyresearch.com/app/uploads/2022/07/Local-Anatomically-Constrained-Facial-Performance-Retargeting-1.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "28 November 2026 is the planned Berlin publication day.",
+      "evidence": null,
+      "id": "e4d3b4a83cf58b32a2c0",
+      "source": "https://uncanny.news/stories/disney-local-anatomy-facial-performance-retargeting/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "ACM published the article online on July 22, 2022.",
+      "evidence": "The ACM deposit for this DOI gives 2022-07-22 in the published-online field. Its print entry gives only July 2022.",
+      "id": "90fd8f3da0f4e58cd3d0",
+      "source": "https://api.crossref.org/works/10.1145/3528223.3530114",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Two fictional face shapes side by side in scattered blue pixels, the second filled in more densely than the first",
+      "evidence": "The left and right halves of the native grid contain 111 and 360 blue pixels respectively. Direct inspection shows two separated face shapes on a pale field.",
+      "id": "348b95f4a8ab9fd11c3a",
+      "source": "https://uncanny.news/legal/ai-disclosure/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "AI-generated illustration by uncanny.news",
+      "evidence": "The approved asset record credits uncanny.news. The desk identifies two FLUX schnell inputs for the composition. The linked disclosure describes the publication’s blue pixel treatment for fictional AI illustrations.",
+      "id": "ccce0ac0ada78f68598c",
+      "source": "https://uncanny.news/legal/ai-disclosure/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "ACM Transactions on Graphics publication for SIGGRAPH.",
+      "evidence": "The Crossref container title is ACM Transactions on Graphics, volume 41, issue 4. The PDF citation identifies article 168 in the July issue. Disney labels the project SIGGRAPH 2022.",
+      "id": "176427454a999cabe765",
+      "source": "https://api.crossref.org/works/10.1145/3528223.3530114",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The date and conference label of the Disney project page.",
+      "evidence": "Disney displays July 24, 2022 alongside the project title and lists SIGGRAPH 2022 as the venue.",
+      "id": "a3a566ae838a9261b2f1",
+      "source": "https://studios.disneyresearch.com/2022/07/24/local-anatomically-constrained-facial-performance-retargeting/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Prashanth Chandran, Loïc Ciccone, Markus Gross and Derek Bradley wrote the DisneyResearch Studios and ETH Zurich paper.",
+      "evidence": "The PDF title block lists Chandran, Ciccone, Gross and Bradley in article order. It lists DisneyResearch|Studios for all four and ETH Zurich for Chandran and Gross.",
+      "id": "b26f2653670c39d62ff8",
+      "source": "https://studios.disneyresearch.com/app/uploads/2022/07/Local-Anatomically-Constrained-Facial-Performance-Retargeting-1.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The authors describe performance transfer as the primary method in high-end visual effects and discuss two longstanding methods, blendshape retargeting and deformation transfer.",
+      "evidence": "The abstract and introduction describe capture followed by transfer, the cost of large rigs and artifacts from per-element deformation. The introduction describes the two established studio methods and their ages as of 2022. The quoted wording about high-end visual effects and the abstract’s uncanny-valley threshold both match.",
+      "id": "380ab9417e94ad775eab",
+      "source": "https://studios.disneyresearch.com/app/uploads/2022/07/Local-Anatomically-Constrained-Facial-Performance-Retargeting-1.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The method transfers expression detail locally, fits the global surface under anatomical constraints and leaves blendshape controls for artist adjustments. Examples used 20 or fewer shapes per character.",
+      "evidence": "The abstract and sections 3.1 to 3.3 describe corresponding shapes, local patch fitting, global anatomical constraints and artist-adjustable controls. Section 3.1 gives the input bound for every reported result.",
+      "id": "0cb095ebaddcf2c651bf",
+      "source": "https://studios.disneyresearch.com/app/uploads/2022/07/Local-Anatomically-Constrained-Facial-Performance-Retargeting-1.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The authors compared a 20-shape blendshape model, deformation transfer and delta transfer, and reported comparable results to a public 236-shape rig.",
+      "evidence": "Section 4.2 and Figure 7 compare the small rig, deformation transfer and delta transfer. The text singles out eye and mouth geometry, copied wrinkles and lost expression. Figure 6 compares the public 236-shape rig visually with the 20-shape setup.",
+      "id": "5f2261c2690bced8bf6a",
+      "source": "https://studios.disneyresearch.com/app/uploads/2022/07/Local-Anatomically-Constrained-Facial-Performance-Retargeting-1.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "45 participants with different levels of graphics experience evaluated ten static and ten animated transfers.",
+      "evidence": "Section 4.3 specifies 45 respondents from different graphics and retargeting backgrounds. Each respondent assessed static and animated examples, with ten examples in each set.",
+      "id": "58eed6377ec68694a3db",
+      "source": "https://studios.disneyresearch.com/app/uploads/2022/07/Local-Anatomically-Constrained-Facial-Performance-Retargeting-1.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The method ranked first in seven static and nine animated best-retarget comparisons, and in eight animation realism comparisons. Ties counted twice.",
+      "evidence": "In Table 1 the authors’ row reads 7 for best static transfer, 9 for best animated transfer and 8 for most realistic animation. The caption gives ten examples per column and explains the double counting of ties.",
+      "id": "944798ea8e23b06933ac",
+      "source": "https://studios.disneyresearch.com/app/uploads/2022/07/Local-Anatomically-Constrained-Facial-Performance-Retargeting-1.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The offline method took about one minute per frame on a desktop CPU and required corresponding input shapes whose creation takes artists time.",
+      "evidence": "Section 4.5 times the offline solve at one minute per frame on an i7-7700K with 20 shapes and 400 patches. Sections 3.1 and 5 explain the semantic matching requirement, capture or sculpting, and the quoted artist effort.",
+      "id": "a28cbaf04bcdadd7beac",
+      "source": "https://studios.disneyresearch.com/app/uploads/2022/07/Local-Anatomically-Constrained-Facial-Performance-Retargeting-1.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Errors include unwanted eye closure and transferred wrinkles. The study compares retargets and perceived realism without measuring uncanny reactions or isolating their causes.",
+      "evidence": "The introduction contains the quoted warning about small inaccuracies. Figure 7 and its discussion identify inappropriate eye closure and transferred wrinkles. The questions in section 4.3 elicit judgments of transfer fidelity and animation realism. They supply no measure of uncanny reactions or attribution to a production stage.",
+      "id": "58786fe57a47809ed74f",
+      "source": "https://studios.disneyresearch.com/app/uploads/2022/07/Local-Anatomically-Constrained-Facial-Performance-Retargeting-1.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The desk description for the approved illustration agrees with the visible details.",
+      "evidence": "The earlier finding concerned a desk description that attributed a raised mouth corner, different jawlines and a cheek patch to the finished illustration. The corrected asset index, individual records and clearance lists now describe the two adjacent blue pixel faces and the denser face on the right. Visual inspection confirms that description. The article and approved PNG retain their original checksums.",
+      "id": "f4a75b721df7232980f0",
+      "source": "https://uncanny.news/legal/ai-disclosure/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The approved lead retains its subject in article, homepage and card treatments at phone and desktop sizes.",
+      "evidence": "The 1344 by 1008 PNG reproduces its 64 by 48 grid exactly in 21-pixel square blocks. The phone and desktop article, homepage and card renderings preserve the gap and both face shapes at the centered focal position.",
+      "id": "6771c4840a5582bc4844",
+      "source": "https://uncanny.news/legal/ai-disclosure/",
+      "verdict": "supported"
+    },
+    {
+      "claim": null,
+      "evidence": null,
+      "id": "ce00a007b0017bc7e1c0",
+      "source": "https://uncanny.news/legal/ai-disclosure/",
+      "verdict": "supported"
+    },
+    {
+      "claim": null,
+      "evidence": null,
+      "id": "13be5b1bdacc30cc7eb4",
+      "source": "https://uncanny.news/legal/ai-disclosure/",
+      "verdict": "supported"
+    }
+  ],
+  "decision": "PASS",
+  "effort": "high",
+  "kind": "review",
+  "model": "GPT-6.2 Astra",
+  "publicMarkdownSHA256": "23eef5a663973e3ef9995512f4fd3739420aab11781c25824c75d3f49ada503a",
+  "retractions": {
+    "f4a75b721df7232980f0": "The earlier finding concerned a desk description that attributed a raised mouth corner, different jawlines and a cheek patch to the finished illustration. The corrected asset index, individual records and clearance lists now describe the two adjacent blue pixel faces and the denser face on the right. Visual inspection confirms that description. The article and approved PNG retain their original checksums."
+  },
+  "role": "Checker",
+  "story": "disney-local-anatomy-facial-performance-retargeting",
+  "terms": "CC BY 4.0 for original editorial text and data. Third-party quotations retain their original rights."
+}

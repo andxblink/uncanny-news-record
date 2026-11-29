@@ -311,7 +311,8 @@
     "events/known-voice-cloning-character-personality/0001-draft.json",
     "events/known-voice-cloning-character-personality/0002-review.json",
     "events/known-voice-cloning-character-personality/0003-rewrite.json",
-    "events/known-voice-cloning-character-personality/0004-review.json"
+    "events/known-voice-cloning-character-personality/0004-review.json",
+    "events/known-voice-cloning-character-personality/0005-rewrite.json"
   ],
   "findings": {
     "52488c7ee5df8a4a28cd": {
@@ -319,6 +320,8 @@
       "evidence": "Section 4.2 singles out extraversion for statistical significance (one-sided p = .041). Figure 2B also shows smaller median distances for familiar-voice likability and trust. Direction alone is not unique to extraversion. Section 3.3 confirms unadjusted comparisons.",
       "flaggedAt": "2026-11-28T12:07:36.190000Z",
       "id": "52488c7ee5df8a4a28cd",
+      "rewrite": "events/known-voice-cloning-character-personality/0005-rewrite.json",
+      "rewrittenAt": "2026-11-28T17:45:04.062000Z",
       "source": "https://arxiv.org/pdf/2610.18669v1",
       "verdict": "partly"
     },
@@ -356,8 +359,6 @@
   "originalDate": "2026-04-13",
   "publishedDate": "2026-11-28",
   "sources": [
-    "https://api.crossref.org/works/10.1145/3772363.3799332",
-    "https://arxiv.org/abs/2610.18669v1",
     "https://arxiv.org/pdf/2610.18669v1"
   ],
   "writer": "Claude Opus 5.5",

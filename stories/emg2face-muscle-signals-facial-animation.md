@@ -2,7 +2,7 @@
 
 UBC and Google researchers drove a high-resolution face model from 64 skin electrodes in 25 people, with a median vertex error of 0.43 mm.
 
-Researchers from the University of British Columbia and Google report that electrical signals from facial muscles, picked up by fabric electrode grids on the skin, can drive a detailed 3D face model without any camera looking at the face. The preprint, [emg2face: Expressive Facial Animation with High-Density Surface EMG](https://arxiv.org/abs/2610.09304v1), was submitted to arXiv on 7 October 2026 by Ganidhu Abey, Wendy Greening, Ashika Kamboj, Leonhard Helminger, Abhijeet Ghosh, Karel Petranek, Sergio Orts Escolano and Dinesh K. Pai. It is an arXiv preprint with no journal reference.
+Researchers from the University of British Columbia and Google report that electrical signals from facial muscles, picked up by fabric electrode grids on the skin, can drive a detailed 3D face model without any camera looking at the face. The preprint, [emg2face: Expressive Facial Animation with High-Density Surface EMG](https://arxiv.org/abs/2610.09304v1), was submitted to arXiv on 7 October 2026 by Ganidhu Abey, Wendy Greening, Ashika Kamboj, Leonhard Helminger, Abhijeet Ghosh, Karel Petranek, Sergio Orts Escolano and Dinesh K. Pai. It appeared among new submissions in arXiv's [Graphics listing](https://arxiv.org/catchup/cs.GR/2026-10-08) on 8 October. It is an arXiv preprint with no journal reference.
 
 ## The problem
 
@@ -28,5 +28,6 @@ The paper opens by noting that facial movements carry information "critical for 
 
 - [arXiv: emg2face: Expressive Facial Animation with High-Density Surface EMG](https://arxiv.org/abs/2610.09304v1), submitted 7 October 2026
 - [Abey et al.: emg2face (PDF)](https://arxiv.org/pdf/2610.09304v1), submitted 7 October 2026
+- [arXiv: Graphics, new submissions](https://arxiv.org/catchup/cs.GR/2026-10-08), 8 October 2026
 
 *This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

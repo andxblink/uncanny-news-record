@@ -957,7 +957,8 @@
     "events/how-we-choose-story-images/0007-publication.json",
     "events/how-we-choose-story-images/0008-live-check.json",
     "events/how-we-choose-story-images/0009-rewrite.json",
-    "events/how-we-choose-story-images/0010-review.json"
+    "events/how-we-choose-story-images/0010-review.json",
+    "events/how-we-choose-story-images/0011-rewrite.json"
   ],
   "findings": {
     "26363fe07db535dd5046": {
@@ -965,8 +966,8 @@
       "evidence": "The new disclosure establishes a selection rule. At the stated cutoff the layered robot story still had a typographic lead. The census records 23 such credits. This contradicts the opening claim about every existing image.",
       "flaggedAt": "2026-11-28T12:55:12.362000Z",
       "id": "26363fe07db535dd5046",
-      "rewrite": "events/how-we-choose-story-images/0005-rewrite.json",
-      "rewrittenAt": "2026-11-28T13:16:48.833000Z",
+      "rewrite": "events/how-we-choose-story-images/0011-rewrite.json",
+      "rewrittenAt": "2026-11-29T14:20:22.874000Z",
       "source": "https://uncanny.news/stories/musculoskeletal-face-robot-skin-action-units/",
       "verdict": "not supported"
     },
@@ -1028,10 +1029,8 @@
   "originalDate": "2026-11-28",
   "publishedDate": "2026-11-28",
   "sources": [
-    "https://uncanny.news/legal/ai-disclosure/",
-    "https://uncanny.news/image-records/stories/musculoskeletal-face-robot-skin-action-units.json",
-    "https://uncanny.news/image-records/stories/little-mermaid-ariel-digital-double-framestore.json",
-    "https://uncanny.news/stories/little-mermaid-ariel-digital-double-framestore/"
+    "https://uncanny.news/process/snapshots/how-we-make-our-images-evidence.json",
+    "https://uncanny.news/legal/ai-disclosure/"
   ],
   "writer": "Claude Opus 5.5",
   "writerEffort": "medium"

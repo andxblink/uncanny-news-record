@@ -1,0 +1,253 @@
+{
+  "at": "2026-11-29T14:18:38.762000Z",
+  "capturedAt": "2026-11-29T14:18:50.276182Z",
+  "claims": [
+    {
+      "claim": "How we make our images",
+      "evidence": "The fixed evidence file identifies the report by title and documents the chart, photograph and generated illustration examples.",
+      "id": "9612feb58377ca270b75",
+      "source": "https://uncanny.news/process/snapshots/how-we-make-our-images-evidence.json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The card dates the chart, commercially cleared photo or figure, and labelled blue pixel order to 28 November, excludes logos and acknowledges incomplete rollout.",
+      "evidence": "The main-68 disclosure gives this priority order and excludes brand artwork. The census still counted 23 typography leads that afternoon. The Christie production record supplies the blue palette and AI credit.",
+      "id": "b09b78c45d376ea65a29",
+      "source": "https://uncanny.news/process/snapshots/how-we-make-our-images-evidence.json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The report was first published on 28 November 2026.",
+      "evidence": "The main-75 publication receipt records first activation on 28 November at 13:35 UTC. The amended publication field retains that date.",
+      "id": "39a91945ab9a9c6b23d1",
+      "source": "https://uncanny.news/stories/how-we-choose-story-images/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The original reporting date is 28 November 2026.",
+      "evidence": "The 28 November evidence excerpt dates the desk census to that afternoon. The original and revised date fields both give 28 November.",
+      "id": "e651689a3304d320f33b",
+      "source": "https://uncanny.news/process/snapshots/how-we-make-our-images-evidence.json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The body attributes a fixed three-route order for lead images, including company stories, to the disclosure currently linked. It excludes logos and dates the incomplete rollout to the 13:46 census.",
+      "evidence": "The verified main-68 disclosure and fixed evidence file support the historical order. The updated lead correctly dates it, but the next paragraph says the desk “now chooses” from three routes and that the linked disclosure “sets it out”. That page allows typography, editorial-only photos and scholarly excerpts and gives no such fixed sequence.",
+      "id": "26363fe07db535dd5046",
+      "source": "https://uncanny.news/legal/ai-disclosure/",
+      "verdict": "partly"
+    },
+    {
+      "claim": "The linked attachment contains a fixed excerpt of the desk records underlying this report and is included with the story.",
+      "evidence": null,
+      "id": "94175c820179cb7a5d55",
+      "source": "https://uncanny.news/process/snapshots/how-we-make-our-images-evidence.json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Kaneko and colleagues report 40 of 47 movements with muscles alone and 30 of the same 47 with silicone skin.",
+      "evidence": "Table II and the results in version 1 distinguish muscle actuation from actuation with skin. The reported successes are 40 and 30 respectively across the same 47 target action units. The source packet records the 24 November version date.",
+      "id": "1cd8648c4de81382acd1",
+      "source": "https://arxiv.org/html/2611.32413v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The two-bar chart uses Python-generated SVG, Google Chrome for Testing, Playwright, sharp, lossless WebP, Switzer and a 1,440 by 1,080 canvas. Its credit names Table II.",
+      "evidence": "The chart event identifies Table II, the two bars and their credit. Its renderer record specifies Python, SVG, Google Chrome for Testing, Playwright, sharp, lossless WebP, Switzer and the 1440 by 1080 output.",
+      "id": "ed3aa299922c0742b2b6",
+      "source": "https://uncanny.news/image-records/stories/musculoskeletal-face-robot-skin-action-units.json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "At 13:46 Berlin time on 28 November 2026 the chart was ready for a later edition and the live robot story still used typography.",
+      "evidence": "The dated census identifies the robot lead as typography. The chart production record identifies its prepared asset. The story history still shows typography as the last released image before the cutoff.",
+      "id": "8892ae0d6325d9d19b8b",
+      "source": "https://uncanny.news/stories/musculoskeletal-face-robot-skin-action-units/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The android story leads with a 4:3 crop of Repliee Q2 and acknowledges the crop.",
+      "evidence": "The current page shows Repliee Q2 and names the crop in its image credit. The main-68 photo record gives final dimensions of 1200 by 900.",
+      "id": "828c5c86834e72d33bda",
+      "source": "https://uncanny.news/stories/android-motion-mismatch-fmri-prediction/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Commons credits BradBeattie at English Wikipedia and identifies CC BY-SA 3.0, permitting commercial use with attribution and share-alike terms.",
+      "evidence": "The Commons file page attributes the photo to BradBeattie at English Wikipedia and identifies the Attribution-ShareAlike 3.0 Unported licence. The terms permit commercial reuse with attribution and require share-alike treatment for adaptations.",
+      "id": "fa284392587c2d5bbf8e",
+      "source": "https://commons.wikimedia.org/wiki/File:Repliee_Q2.jpg",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The Christie and BBC Maestro Commons search returned no file, prompting an illustration commission.",
+      "evidence": "The linked Commons file-namespace query completed with no file pages. The historical source decision records the same search result and the choice to commission the illustration.",
+      "id": "600c716b7cf5f4b6f0f3",
+      "source": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=%22Agatha+Christie%22+%22BBC+Maestro%22&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Cextmetadata&iiextmetadatafilter=LicenseShortName%7CLicenseUrl%7CArtist%7CAttribution%7CImageDescription&format=json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "FLUX.1 [schnell] generated the Christie illustration.",
+      "evidence": "The model card identifies the schnell text-to-image model. The selected Christie source record names the matching fal deployment.",
+      "id": "454c7ca5b774f7a457dc",
+      "source": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The selected request used seed 176615794 and a prompt opening with the microphone and open book description. It requested a large unbranded subject, a light grey background, invented faces and no writing. The model returned 1,408 by 1,056 pixels.",
+      "evidence": "The selected Christie request records seed 176615794 and a 1408 by 1056 return. Its prompt begins with the quoted microphone and book sentences and includes the branding, backdrop, face and lettering constraints.",
+      "id": "a49cee453e7725292e9a",
+      "source": "https://uncanny.news/process/snapshots/how-we-make-our-images-evidence.json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The published Christie PNG is 1,344 by 1,008, on a 64 by 48 grid of 21-pixel blocks, using #4E74DE and #F5F8FF.",
+      "evidence": "The asset checksum matches the selected PNG checked in the earlier review. The image record and retained pixel check agree on 1344 by 1008 pixels, 21-pixel squares, the 64 by 48 grid and both hex colours.",
+      "id": "3b6768bc0d1f2041b8a0",
+      "source": "https://uncanny.news/stories/agatha-christie-bbc-maestro-actor-speech-conversion/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The Christie story used two metered requests at USD 0.006 each. Its AI illustration credit links to the disclosure.",
+      "evidence": "Both Christie requests have two billed units at USD 0.003 each. The story displays the quoted uncanny.news AI credit linked to the disclosure.",
+      "id": "d34621001af5c6dfd55f",
+      "source": "https://uncanny.news/stories/agatha-christie-bbc-maestro-actor-speech-conversion/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The report uses a replacement pixel illustration of a fictional picture editor examining framed artwork, credited to uncanny.news as AI-generated.",
+      "evidence": null,
+      "id": "14c62c093452d41219b5",
+      "source": "https://uncanny.news/process/snapshots/how-we-make-our-images-evidence.json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The edition introducing the rule changed 160 leads, comprising 148 pixel illustrations, seven licensed photographs and five study figures. The rollout reserved 26 other stories for charts.",
+      "evidence": "Grouping the main-68 verification entries gives 148 pixel leads, seven photographs and five study figures, totalling 160. The scope inventory separately reserves 26 for chart scoring.",
+      "id": "5ecbd0de9881c29736ee",
+      "source": "https://uncanny.news/process/snapshots/how-we-make-our-images-evidence.json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Four delivered illustrations for pending stories were set aside for charts.",
+      "evidence": "The evidence excerpt names four pending stories. Their delivered assets and chart reservations were reconciled in the retained review, separately from the main-68 releases.",
+      "id": "2c16c031d9cb0110533a",
+      "source": "https://uncanny.news/process/snapshots/how-we-make-our-images-evidence.json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Through the census, the original and bespoke batches together used 401 requests across 217 stories. The retry distribution was 62 with one, 126 with two and 29 with three.",
+      "evidence": "Grouping the first batch by slug gives 391 requests across 216 stories and counts of 64, 129 and 23 for one, two and three attempts. The ten bespoke requests overlap nine slugs. Together the groups give 401 requests across 217 stories, distributed 62, 126 and 29. The recorded Berlin windows are 13:05 to 13:19 and 13:32 to 13:40.",
+      "id": "9481591e2626aef922ce",
+      "source": "https://uncanny.news/process/snapshots/how-we-make-our-images-evidence.json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The records count attempts without explaining every retry.",
+      "evidence": "The meter supplies units and a story association per request. The retained production records do not identify a cause for every repeated attempt.",
+      "id": "ea565ed1415d776b4364",
+      "source": "https://uncanny.news/process/snapshots/how-we-make-our-images-evidence.json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The original batch cost USD 2.346 for 782 megapixel units and the bespoke batch USD 0.060 for 20. Together they cost USD 2.406 for 802 units.",
+      "evidence": "The batch records sum to 782 and 20 units. At USD 0.003 per unit these cost USD 2.346 and USD 0.060, for 802 units and USD 2.406 through the cutoff.",
+      "id": "f3d4c1cefd12abaa6f92",
+      "source": "https://uncanny.news/process/snapshots/how-we-make-our-images-evidence.json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The ECB rate for 27 November 2026 was 1.0957 US dollars per euro.",
+      "evidence": "The ECB daily series gives 1.0957 USD per EUR for 27 November 2026.",
+      "id": "a22b0e7e864a95d71ce2",
+      "source": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD.EUR.SP00.A?lastNObservations=3&format=csvdata",
+      "verdict": "supported"
+    },
+    {
+      "claim": "An earlier ten-image pilot adds an estimated USD 0.060, bringing metered cost plus estimate to USD 2.466 or EUR 2.2506 against a EUR 10 budget.",
+      "evidence": "The seven pilot and three sample entries carry dimension-based estimates of USD 0.006 apiece. Adding USD 0.060 to USD 2.406 and dividing by 1.0957 gives EUR 2.2506 to four decimal places. The budget record gives EUR 10.",
+      "id": "85660132412e9df1d7eb",
+      "source": "https://uncanny.news/process/snapshots/how-we-make-our-images-evidence.json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "At the 13:46 check, 284 sitemap pages had 156 AI illustration credits, 21 desk chart credits, 23 typography credits and 84 other credits. Classification used credit wording.",
+      "evidence": "The archived credit tally at 12:46:40 UTC gives 156 illustration, 21 chart and 23 typography credits. Its other categories contain 50, nine, five and 20 credits, giving 84 and a total of 284. These categories describe displayed attribution.",
+      "id": "34f17b05ced0d29b0e92",
+      "source": "https://uncanny.news/process/snapshots/how-we-make-our-images-evidence.json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Per-story image records and an anonymous cost ledger were planned. Their addresses returned not found at the 13:45 check.",
+      "evidence": "The fixed snapshot dates the three missing endpoints to 13:45 Berlin on 28 November. The update distinguishes this historical observation from the subsequently published records.",
+      "id": "0a2fc448a334cc0af7df",
+      "source": "https://uncanny.news/process/snapshots/how-we-make-our-images-evidence.json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The process dashboard excludes lead images from its wording comparison.",
+      "evidence": "The dashboard methodology explicitly excludes presentation and lead images from the comparison of story wording and source links.",
+      "id": "73f89fa4243717855c3e",
+      "source": "https://uncanny.news/process/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The post was written with AI and every claim was checked against the linked sources.",
+      "evidence": "The editorial history records the AI writer and independent review of the original story. The linked evidence, primary sources and release histories were checked again for the correction.",
+      "id": "c16396a56e95eca05554",
+      "source": "https://uncanny.news/legal/ai-disclosure/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The 29 November update identifies three further uses allowed by the current disclosure.",
+      "evidence": "The live disclosure expressly permits desk typography for some leads, publisher photographs supplied for editorial reporting only and scholarly figure excerpts when the story discusses the research.",
+      "id": "eaf3b6a32a0d38e10f18",
+      "source": "https://uncanny.news/legal/ai-disclosure/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Per-story image records are now published.",
+      "evidence": "The public index and the two story-specific JSON records linked in this report returned successfully and identify release events for their named stories.",
+      "id": "1b6a13ac935ffc5354d1",
+      "source": "https://uncanny.news/image-records/index.json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The robot chart went live at 13:52 Berlin time after the main-68 census.",
+      "evidence": "The public record gives activation of the replacement in main-69 at 12:52:54 UTC on 28 November, or 13:52 Berlin time.",
+      "id": "7b35ec64175ea6afbb84",
+      "source": "https://uncanny.news/image-records/stories/musculoskeletal-face-robot-skin-action-units.json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The 84 remaining credits included the Ariel digital-double story’s Disney still supplied for editorial use only, outside the commercially reusable route.",
+      "evidence": "The main-68 story credits Disney for the supplied still. The public image history describes its licence as editorial use only and shows the still remained in place through the census.",
+      "id": "d92a2102d11f303b5aef",
+      "source": "https://uncanny.news/image-records/stories/little-mermaid-ariel-digital-double-framestore.json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The editorial still was replaced by a public-domain photograph at 14:14 Berlin time.",
+      "evidence": "The main-72 activation at 13:14:26 UTC corresponds to 14:14 in Berlin. The replacement photo credits Cameron Smith, The White House, and records public-domain status.",
+      "id": "b5669b66d34b2f15c7d2",
+      "source": "https://uncanny.news/image-records/stories/little-mermaid-ariel-digital-double-framestore.json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The correction is dated 29 November 2026 and accurately identifies what changed in the card, update and census section.",
+      "evidence": null,
+      "id": "5a724d96614b6d6f271f",
+      "source": "https://uncanny.news/stories/how-we-choose-story-images/",
+      "verdict": "supported"
+    }
+  ],
+  "decision": "HOLD",
+  "effort": "high",
+  "kind": "review",
+  "model": "GPT-6.2 Astra",
+  "publicMarkdownSHA256": "74a428a948d0ff184111bac70ee7b4e459d3a6d4514f41101f0a46e79f234fd3",
+  "retractions": {},
+  "role": "Checker",
+  "story": "how-we-choose-story-images",
+  "terms": "CC BY 4.0 for original editorial text and data. Third-party quotations retain their original rights."
+}

@@ -2003,7 +2003,8 @@
     "events/how-we-choose-story-images/0013-rewrite.json",
     "events/how-we-choose-story-images/0014-review.json",
     "events/how-we-choose-story-images/0015-rewrite.json",
-    "events/how-we-choose-story-images/0016-review.json"
+    "events/how-we-choose-story-images/0016-review.json",
+    "events/how-we-choose-story-images/0017-rewrite.json"
   ],
   "findings": {
     "26363fe07db535dd5046": {
@@ -2031,6 +2032,8 @@
       "evidence": null,
       "flaggedAt": "2026-11-29T15:05:07.543000Z",
       "id": "47476fdc4ed9ed9dfc01",
+      "rewrite": "events/how-we-choose-story-images/0017-rewrite.json",
+      "rewrittenAt": "2026-11-29T15:07:19.120000Z",
       "source": "https://uncanny.news/process/snapshots/how-we-make-our-images-evidence.json",
       "verdict": "partly"
     },
@@ -2102,8 +2105,7 @@
   "originalDate": "2026-11-28",
   "publishedDate": "2026-11-28",
   "sources": [
-    "https://uncanny.news/legal/ai-disclosure/",
-    "https://uncanny.news/image-records/stories/how-we-choose-story-images.json"
+    "https://uncanny.news/process/snapshots/how-we-make-our-images-evidence.json"
   ],
   "writer": "Claude Opus 5.5",
   "writerEffort": "medium"

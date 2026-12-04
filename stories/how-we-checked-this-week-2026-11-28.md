@@ -24,7 +24,7 @@ Some items do carry their own time. Each of the 284 stories has a first verified
 
 ## What these counts do not show
 
-An assessment row can cover one fact, several related facts, a date or an editorial check, so 8,518 is not a count of unique claims. A finding describes the version that was reviewed, not the current text. A supported verdict does not by itself mean a suggestion was made: some of the 47 record a source suggestion, others were deferred. The 703 are change entries. One entry can replace a date, change a source or rewrite a paragraph, and a passage edited in successive drafts counts once per draft. The number is neither a measure of how much text changed nor a count of errors.
+An assessment row can cover one fact, several related facts, a date or an editorial check, so 8,518 is not a count of unique claims. A finding describes the version that was reviewed, not the current text. A supported verdict does not by itself mean a suggestion was made: some of the 47 record a source suggestion, others were deferred. The 703 are change entries. One entry can replace a date, change a source or rewrite a paragraph, and the same edit can be logged more than once when more than one finding led to it. The number is not a measure of how much text changed, a count of errors or a count of distinct edits.
 
 ## Sources
 
@@ -35,4 +35,6 @@ An assessment row can cover one fact, several related facts, a date or an editor
 - [uncanny.news editorial record: edition files at commit 1b615d4](https://github.com/andxblink/uncanny-news-record/tree/1b615d47699131e7aecb4c3f08b2e8dae190bba2/releases), 28 November 2026
 - [uncanny.news editorial record: rewrite event example at commit 1b615d4](https://github.com/andxblink/uncanny-news-record/blob/1b615d47699131e7aecb4c3f08b2e8dae190bba2/events/avatar-valence-workplace-ageism-embodiment/0003-rewrite.json), 28 November 2026
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*Correction, 29 November 2026. An earlier version said that a passage edited in successive drafts counts once per draft in the 703 entries. The writers' log does not count that way. In our [story on TIME's The March](https://uncanny.news/stories/time-the-march-virtual-king-archival-sound/), one sentence was changed in two successive edits, and the log holds three entries for them, because two findings led to the first edit. In the 654-entry log behind our first 271 stories, 487 entries record a passage with different old and new wording. Counted once per story, commit and wording, they are 417 distinct changes. The total of 703 entries is unchanged.*
+
+*This post was written with AI. The counts were checked against the linked sources. The 29 November correction draws on the desk's private writer logs and the site's Git history. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

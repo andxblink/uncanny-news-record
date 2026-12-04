@@ -35,4 +35,6 @@ The icons are freely available, and the Commission says they can be used without
 - [European Commission: Guidelines on AI transparency obligations](https://digital-strategy.ec.europa.eu/en/policies/guidelines-ai-transparency-obligations), July 2026
 - [AI Act Service Desk: Article 50, Transparency obligations](https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50), accessed 27 November 2026
 
+*Correction, 29 November 2026. An earlier version gave 10 June 2026 as the original date without saying that it is when the code of practice containing the icons was released. On 28 November we clarified the date and added the Commission’s announcement to the sources.*
+
 *This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

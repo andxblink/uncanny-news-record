@@ -1037,7 +1037,8 @@
     "events/how-we-checked-this-week-2026-11-28/0007-rewrite.json",
     "events/how-we-checked-this-week-2026-11-28/0008-review.json",
     "events/how-we-checked-this-week-2026-11-28/0009-rewrite.json",
-    "events/how-we-checked-this-week-2026-11-28/0010-review.json"
+    "events/how-we-checked-this-week-2026-11-28/0010-review.json",
+    "events/how-we-checked-this-week-2026-11-28/0011-rewrite.json"
   ],
   "findings": {
     "41bdabcb01537d8798ec": {
@@ -1055,6 +1056,8 @@
       "evidence": "The time and the distinction between run finish and commit time are right. The component is shared, but in this version it labels these times \"Resolving rewrites\", so the page carrying the note will not show the label it describes.",
       "flaggedAt": "2026-12-03T14:19:14.899000Z",
       "id": "5b703693d2e975f4dddc",
+      "rewrite": "events/how-we-checked-this-week-2026-11-28/0011-rewrite.json",
+      "rewrittenAt": "2026-12-03T14:23:25.043000Z",
       "source": "https://uncanny.news/stories/how-we-checked-this-week-2026-11-28/",
       "verdict": "partly"
     },
@@ -1093,6 +1096,8 @@
       "evidence": "The page now live shows that label six times with that time. The page component in this version of the site no longer has a \"Writer commits\" label: the release built from it shows the same time under \"Resolving rewrites\", so the sentence is wrong for the page it will appear on.",
       "flaggedAt": "2026-12-03T14:19:14.899000Z",
       "id": "8990108c26e95fadadf4",
+      "rewrite": "events/how-we-checked-this-week-2026-11-28/0011-rewrite.json",
+      "rewrittenAt": "2026-12-03T14:23:25.043000Z",
       "source": "https://uncanny.news/stories/how-we-checked-this-week-2026-11-28/",
       "verdict": "partly"
     },
@@ -1111,6 +1116,8 @@
       "evidence": "The word change from sentence to passage is accurate. The once-per-finding statement was added to the body section on what the counts do not show, not to the 29 November correction, and the note omits that the correction also now says the wording is nonempty.",
       "flaggedAt": "2026-12-03T14:19:14.899000Z",
       "id": "bd835bebad37667a2973",
+      "rewrite": "events/how-we-checked-this-week-2026-11-28/0011-rewrite.json",
+      "rewrittenAt": "2026-12-03T14:23:25.043000Z",
       "source": "https://uncanny.news/stories/how-we-checked-this-week-2026-11-28/",
       "verdict": "partly"
     },

@@ -32,7 +32,7 @@ v03 dropped Mori’s traced line into the reference line-chart component. Lead f
 
 [Masked screenshots of v04. The axis ends before the right-hand labels.](https://uncanny.news/process/snapshots/mori/v04-pair.png)
 
-v04 switched to a shape-preserving cubic curve through the trace. The desk reported no overshoot, and Lead presented it as smooth. The operator asked: “Why is it not round?” and objected that labels on the right squeezed the plot. A minute later Lead explained the visible corner at the peak as the curve method flattening at a turning point.
+v04 switched to a shape-preserving cubic curve through the trace. The desk reported no overshoot, and Lead presented it as smooth. The operator asked: “Why is it not round?” and objected that labels on the right squeezed the plot. Less than 40 seconds after the first of those objections, Lead explained the visible corner at the peak as the curve method flattening at a turning point.
 
 [Masked screenshots of v05. The curve is covered; only the Prosthetic hand label is restored.](https://uncanny.news/process/snapshots/mori/v05-pair.png)
 
@@ -60,7 +60,7 @@ Presenting v09, Lead noted that Valley sat almost against the 100% tick and sugg
 
 ## What we learned
 
-Mori’s figure is a sketch. From v03 to v07, every curve that followed our trace or landmarks drew a complaint about its shape, and no fitting method we tried removed every visible flaw. Lead blamed residual tracing noise for the bumps in v05, but no comparison separated Mori’s hand from our scanning, digitising or curve fitting. Zooming to 400% helped people see corners and bumps. Our automated checks included backward steps, overshoot and turning points, and the formula generator also asserted the signs and order of the end, crest and trough values. None of them scored smoothness or label clearance. The nominal 3.9-unit gap between a side label’s anchor and its marker edge, for example, is a 6-unit offset minus half the 4.2-unit marker. It does not prove the letters clear the curve. The shape problems were found by eye.
+Mori’s figure is a sketch. From v03 to v07, every curve that followed our trace or landmarks drew a complaint about its shape, and no fitting method we tried removed every visible flaw. Lead blamed residual tracing noise for the bumps in v05, but no comparison separated Mori’s hand from our scanning, digitising or curve fitting. Zooming to 400% helped people see corners and bumps. The automated checks run while the ten versions were drawn covered backward steps, overshoot and turning points, and the formula generator also asserted the signs and order of the end, crest and trough values. None of them scored smoothness or label clearance. The nominal 3.9-unit gap between a side label’s anchor and its marker edge, for example, is a 6-unit offset minus half the 4.2-unit marker. It does not by itself prove the letters clear the curve. A separate layout check, run just after 13:00 UTC on 28 November once v10 was on the site, did test that. It rendered the final chart’s lettering apart from its curve, axes and markers at 390 and 1,440 pixels wide and found no pixel where the two overlap. The same check found 264 and 2,200 overlapping pixels in a test chart drawn with a label across its line. It shows that the letters do not touch the marks, not how much space separates them. The shape problems were found by eye.
 
 ## Images and rights
 
@@ -71,5 +71,7 @@ Versions v01 to v07 are shown as masked screenshots or, for v03, a drawn layout 
 - [IEEE Spectrum: The Uncanny Valley: The Original Essay by Masahiro Mori](https://spectrum.ieee.org/the-uncanny-valley), 12 June 2012 (Figure 1)
 - [uncanny.news: The 1970 essay that named the uncanny valley](https://uncanny.news/stories/mori-1970-uncanny-valley-essay/), 27 November 2026
 - [uncanny.news: Mori chart source chronicle](https://uncanny.news/process/snapshots/mori/source-chronicle.json), 28 November 2026
+
+*Correction, 29 November 2026. This report said of “our automated checks” that “none of them scored smoothness or label clearance.” That held for the checks run while the versions were drawn. A layout check run on the final chart shortly after 13:00 UTC on 28 November did test whether its lettering overlapped the curve, axes and markers. The What we learned section now describes that check and its limits. The report also said that Lead explained the corner in v04 “a minute later”. The message times put Lead’s reply less than 40 seconds after the operator’s first objection, and the sentence now says so.*
 
 *This post was written with AI. Claims about Mori’s figure are checked against the linked sources. Claims about our own process are checked against our internal messages, session logs and render files, summarised with hashes in the source chronicle. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

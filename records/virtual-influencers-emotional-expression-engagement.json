@@ -173,7 +173,8 @@
   "checkerEffort": "high",
   "events": [
     "events/virtual-influencers-emotional-expression-engagement/0001-draft.json",
-    "events/virtual-influencers-emotional-expression-engagement/0002-review.json"
+    "events/virtual-influencers-emotional-expression-engagement/0002-review.json",
+    "events/virtual-influencers-emotional-expression-engagement/0003-rewrite.json"
   ],
   "findings": {
     "1aee68a961ce50b92e6b": {
@@ -181,6 +182,8 @@
       "evidence": "Sections 4 and 5 report 118 users and positive regression slopes. The researchers varied the posts and measured perceived authenticity and presence. They did not assign either perception independently to identify a causal increase in empathy. The description is one sentence of 148 characters.",
       "flaggedAt": "2026-11-28T11:35:18.827000Z",
       "id": "1aee68a961ce50b92e6b",
+      "rewrite": "events/virtual-influencers-emotional-expression-engagement/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T11:59:51.649000Z",
       "source": "https://doi.org/10.3389/fpsyg.2025.1544037",
       "verdict": "partly"
     },
@@ -189,6 +192,8 @@
       "evidence": "The rated posts were text only, but section 4.4 says participants saw illustrative images of the influencers during the introduction. The text-only qualification applies to the stimuli.",
       "flaggedAt": "2026-11-28T11:35:18.827000Z",
       "id": "44ba67db2b05181aeb51",
+      "rewrite": "events/virtual-influencers-emotional-expression-engagement/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T11:59:51.649000Z",
       "source": "https://doi.org/10.3389/fpsyg.2025.1544037",
       "verdict": "partly"
     },
@@ -197,6 +202,8 @@
       "evidence": "Tables 3 and 5 support positive associations and the attractiveness-by-escapism interaction. Section 4 treats cognitive understanding and shared affect as reported outcomes. Causal language exceeds the design for the perception ratings.",
       "flaggedAt": "2026-11-28T11:35:18.827000Z",
       "id": "5b9e044920720f484e87",
+      "rewrite": "events/virtual-influencers-emotional-expression-engagement/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T11:59:51.649000Z",
       "source": "https://doi.org/10.3389/fpsyg.2025.1544037",
       "verdict": "partly"
     },
@@ -205,6 +212,8 @@
       "evidence": "Sections 4.3 and 5.4 relate emotional posts and empathy ratings to willingness to interact. The headline’s unqualified engagement can read as observed behaviour.",
       "flaggedAt": "2026-11-28T11:35:18.827000Z",
       "id": "7c499f233e3d216b76be",
+      "rewrite": "events/virtual-influencers-emotional-expression-engagement/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T11:59:51.649000Z",
       "source": "https://doi.org/10.3389/fpsyg.2025.1544037",
       "verdict": "partly"
     }

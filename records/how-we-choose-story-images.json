@@ -1609,7 +1609,8 @@
     "events/how-we-choose-story-images/0011-rewrite.json",
     "events/how-we-choose-story-images/0012-review.json",
     "events/how-we-choose-story-images/0013-rewrite.json",
-    "events/how-we-choose-story-images/0014-review.json"
+    "events/how-we-choose-story-images/0014-review.json",
+    "events/how-we-choose-story-images/0015-rewrite.json"
   ],
   "findings": {
     "26363fe07db535dd5046": {
@@ -1667,6 +1668,8 @@
       "evidence": null,
       "flaggedAt": "2026-11-29T14:58:35.701000Z",
       "id": "c16396a56e95eca05554",
+      "rewrite": "events/how-we-choose-story-images/0015-rewrite.json",
+      "rewrittenAt": "2026-11-29T15:00:37.568000Z",
       "source": "https://uncanny.news/legal/ai-disclosure/",
       "verdict": "partly"
     },
@@ -1675,6 +1678,8 @@
       "evidence": "The live disclosure still mentions typography for some leads. The disclosure supplied by this exact commit instead says those leads were replaced and explicitly corrects the former statement of current use. It retains editorial-only photographs and scholarly quotations. The update and its opening cross-reference misdescribe the disclosure the candidate would publish.",
       "flaggedAt": "2026-11-29T14:58:35.701000Z",
       "id": "eaf3b6a32a0d38e10f18",
+      "rewrite": "events/how-we-choose-story-images/0015-rewrite.json",
+      "rewrittenAt": "2026-11-29T15:00:37.568000Z",
       "source": "https://uncanny.news/legal/ai-disclosure/",
       "verdict": "partly"
     },
@@ -1696,10 +1701,8 @@
   "originalDate": "2026-11-28",
   "publishedDate": "2026-11-28",
   "sources": [
-    "https://uncanny.news/stories/how-we-choose-story-images/",
-    "https://uncanny.news/image-records/stories/how-we-choose-story-images.json",
-    "https://uncanny.news/image-records/stories/time-the-march-virtual-king-archival-sound.json",
-    "https://uncanny.news/image-records/stories/monkeys-uncanny-valley-synthetic-faces-2009.json"
+    "https://uncanny.news/legal/ai-disclosure/",
+    "https://uncanny.news/image-records/stories/how-we-choose-story-images.json"
   ],
   "writer": "Claude Opus 5.5",
   "writerEffort": "medium"

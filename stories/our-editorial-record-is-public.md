@@ -1,6 +1,6 @@
 # Our editorial record is public: what you can verify, and what it cannot show
 
-Our exported checks and corrections sit in a signed public Git repository. In the desk's own runs on 28 November, signatures and hashes verified and upgraded copies of the timestamp proofs reached Bitcoin.
+Our exported checks and corrections sit in a signed public Git repository. Its manifest lists 893 file hashes, and a later index shows edition main-58 anchored in Bitcoin block 977,933. The report also sets out what the desk's own verification runs found.
 
 The record of how uncanny.news stories were checked and corrected is now a public Git repository, [uncanny-news-record](https://github.com/andxblink/uncanny-news-record) on GitHub. It holds the public text of each story, one JSON record per story with its sources, assessments, findings and revisions, and one file per verified public edition. This report describes the repository at commit [`1b615d4`](https://github.com/andxblink/uncanny-news-record/tree/1b615d47699131e7aecb4c3f08b2e8dae190bba2), made at 12:54 Berlin time on 28 November 2026, unless it names a later commit.
 
@@ -51,5 +51,7 @@ Uncanny News licenses its own editorial text and original data in the repository
 - [Creative Commons: Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/), accessed 28 November 2026
 
 *Correction, 3 December 2026. The summary said that signatures and hashes verify and that fresh timestamp upgrades reach Bitcoin, without saying that these are results of the desk's own runs on 28 November. It now says so. The Git checks are described as run on a copy of the repository in a new temporary directory, since the run log does not record the clone itself. The timestamp section said the Merkle root required by every proof matched both explorers. The run logs show that check for main-03 and block 977,933, and show that both explorers agree on the root of each block, so the section now says that. The times, tool versions and counts in this report match the desk's run logs.*
+
+*Correction, 3 December 2026 (second). The summary said that in the desk's own runs on 28 November, signatures and hashes verified and upgraded copies of the timestamp proofs reached Bitcoin. Readers see that summary on pages where the desk's run logs are not described, so it now states only what the public record itself shows: the manifest's 893 file hashes and the later index that lists main-58 in block 977,933. The desk's run results are given, with their limits, in the body.*
 
 *This post was written with AI. Its claims were checked against the linked sources. The results of the desk's own verification runs were checked against the desk's run logs, which this post does not link. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

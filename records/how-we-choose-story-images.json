@@ -2776,7 +2776,8 @@
     "events/how-we-choose-story-images/0018-review.json",
     "events/how-we-choose-story-images/0019-rewrite.json",
     "events/how-we-choose-story-images/0020-rewrite.json",
-    "events/how-we-choose-story-images/0021-review.json"
+    "events/how-we-choose-story-images/0021-review.json",
+    "events/how-we-choose-story-images/0022-rewrite.json"
   ],
   "findings": {
     "26363fe07db535dd5046": {
@@ -2877,6 +2878,7 @@
   "originalDate": "2026-11-28",
   "publishedDate": "2026-11-28",
   "sources": [
+    "https://data-api.ecb.europa.eu/service/data/EXR/D.USD.EUR.SP00.A?lastNObservations=3&format=csvdata",
     "https://uncanny.news/process/snapshots/how-we-make-our-images-evidence.json"
   ],
   "writer": "Claude Opus 5.5",

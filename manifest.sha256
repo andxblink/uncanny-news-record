@@ -298,6 +298,8 @@ b6414bc86f12bb73c2c14a903e6f4c0821fcc49775f8719d36848b56182b59d6  events/how-we-
 5efab59b8de9d6a4166a4614757d789f8cbb19f8fb74992095ef7bc3112bdf90  events/how-we-choose-story-images/0020-rewrite.sha256
 5c2e6282c34c754d35ef8472a003dc357cbf7ef758bb5fa80e3aaa3b944d8bcf  events/how-we-choose-story-images/0021-review.json
 b76868379a0b52fcdc2f83129b2130f2926d605ccfcb775d820182755db4565e  events/how-we-choose-story-images/0021-review.sha256
+3d839b2885829964749cb24d10319e1cfa99b608f74a960105fd57bfe2ec9207  events/how-we-choose-story-images/0022-rewrite.json
+760a1a85e3948a314b6cc9c03ac47510ca51acb3e4b0ac91927e97980903f318  events/how-we-choose-story-images/0022-rewrite.sha256
 38e7926829dbd0d131baa77f7922195a51d708f914c67ce1f3ce2f30cf5fd932  events/how-we-redrew-moris-uncanny-valley-graph/0001-draft.json
 d42fe647977663baac1b1297d765e9989200ceca5a06b90c8b4610e8b5a14488  events/how-we-redrew-moris-uncanny-valley-graph/0001-draft.sha256
 e99f73c71d95b85f178e7d163c059c999237d257d0804347ba8d0c655d7b4434  events/how-we-redrew-moris-uncanny-valley-graph/0002-review.json
@@ -1027,7 +1029,7 @@ f355c4ca690051d2572015d323e881a6de4b24f7976535f8c4b6e4a661c9bac7  records/hirosh
 078f582754091019fb77af921c63947962b84c1a1b4ff7fd3b88c34f03d4a373  records/horizon-forbidden-west-aloy-skeletal-joints.json
 3a74110f4ae07a636b91afa86b75134c89b8858497cb266cb426185e28fcf523  records/how-we-checked-271-stories.json
 9b0264c4e9739f792bb1f43eeeb754fa8fccc7f8ca06398c93e7d08b70b9662c  records/how-we-checked-this-week-2026-11-28.json
-1a78cbb5fbff7b0b02dc9befa8c56ee7781e6133d95970fea351e67465c2100f  records/how-we-choose-story-images.json
+8c55e1bb30c7c833babb01979d4c208924c8d988c16d8a4d3d5daf93e3109304  records/how-we-choose-story-images.json
 91eb3370552bc2020c37e21c0c46a9bf605e3af9fe870a0bb4ca3ca0d58cbdd8  records/how-we-redrew-moris-uncanny-valley-graph.json
 6fc7ef806b46bc3a5a2584601443b5bdce8b3f9a7e3100bda0bcc3e441046049  records/human-virtual-influencer-health-supplement-eye-tracking.json
 b92b458b4f643de8cf9927e327928c7863356b627f0c7b79c1c3ba95e27cfba2  records/human-virtual-influencer-images-appearance-dissatisfaction.json
@@ -1364,7 +1366,7 @@ e1f05cdf7e98cc7939a210a542713561efae3c8d43f8c7c07cddfa7158c5b060  releases/main-
 25d2890dc206bb9f8e1b447b805d889f9a1d89e7a51e96ed9b846d05a69f6943  releases/main-89.json
 2fdcc2d54c4253bbd521b1d1a20cb8b70092a8504592b55a3c7c190ad21c082e  releases/main-90.json
 5fa8edb452b16c72b09a8e6e67cc03e6313fe3e16c78ea99543fcbedb876a3e6  releases/main-91.json
-d73da09f287f4f7b6f15a2e8584035189f42b135abc42fcdbbd452a81e8ae6cb  rights.json
+9cb9cec2175d3f9fd9319f280d9e87b0a4d3c4b6fe769a220099cf6e08d7bbd0  rights.json
 b11bd0987ec5924d73866600c8b57d8a409f51e390e7e651b8175c2307c8ce2a  stories/abba-voyage-ilm-lasers-reflect-digital-costumes.md
 a78a71e9164ee1187c55c9f89937c1f231539e30d1f906df73a6ac137094c002  stories/adobe-project-morpheus-ai-frame-level-face-editing.md
 e983d5c95a999364279148568a406eccc4519bc32eab45b9ca63e76e79d49f34  stories/aerie-real-no-ai-pledge-pamela-anderson.md
@@ -1483,7 +1485,7 @@ eeef684ef16b9a718f8c690a06df72fddd92b52bad2cb9d266feeb16de7ca5aa  stories/hirosh
 f88221d50fc9ac73bb53e9848dcec572f4083e0e57e2745993c8233b0b188950  stories/horizon-forbidden-west-aloy-skeletal-joints.md
 64a3d0d0a528da2f8bf17106accf3e208c2d1231836d5e72b967683b4278f704  stories/how-we-checked-271-stories.md
 cb8fc82040854eac428cfa18dbf1cc6a36edb8e4510cd8e51696ddd0650a4d58  stories/how-we-checked-this-week-2026-11-28.md
-059d113c240fa0156e038a444e5dcc1e1068a585bb7b88f6615b77a0187e0df3  stories/how-we-choose-story-images.md
+eb535ac412419d5b116c2ddeed08f97b283e7d6c8aa062af11d1b39839912ead  stories/how-we-choose-story-images.md
 464357489109c27c37f8706d839515adb542ec3798f0acd39f3bb9d96f733312  stories/how-we-redrew-moris-uncanny-valley-graph.md
 7c8cd098f621b091cf3893109975dd106c3ab26dc9948592739d9138344c8437  stories/human-virtual-influencer-health-supplement-eye-tracking.md
 121f45072cb0a4fec68f9de45ce225754961c3f1836f05f07a7f65c6862eebd9  stories/human-virtual-influencer-images-appearance-dissatisfaction.md

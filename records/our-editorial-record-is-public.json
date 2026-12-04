@@ -1269,7 +1269,8 @@
     "events/our-editorial-record-is-public/0007-rewrite.json",
     "events/our-editorial-record-is-public/0008-review.json",
     "events/our-editorial-record-is-public/0009-publication.json",
-    "events/our-editorial-record-is-public/0010-live-check.json"
+    "events/our-editorial-record-is-public/0010-live-check.json",
+    "events/our-editorial-record-is-public/0011-rewrite.json"
   ],
   "findings": {
     "03302f6aebae2192a20a": {
@@ -1380,18 +1381,8 @@
   "originalDate": "2026-11-28",
   "publishedDate": "2026-11-28",
   "sources": [
-    "https://github.com/andxblink/uncanny-news-record",
     "https://github.com/andxblink/uncanny-news-record/tree/1b615d47699131e7aecb4c3f08b2e8dae190bba2",
-    "https://github.com/andxblink/uncanny-news-record/blob/1b615d47699131e7aecb4c3f08b2e8dae190bba2/README.md",
-    "https://opentimestamps.org/",
-    "https://github.com/andxblink/uncanny-news-record/blob/1b615d47699131e7aecb4c3f08b2e8dae190bba2/timestamps/index.json",
-    "https://github.com/andxblink/uncanny-news-record/blob/14ac70afaaf72385285b6cf4864df7d9c0d7a8c0/timestamps/index.json",
-    "https://blockstream.info/block/000000000000000000006850acb1cc16940949ec3a178b33d4bace7ad91e909a",
-    "https://mempool.space/block/000000000000000000006850acb1cc16940949ec3a178b33d4bace7ad91e909a",
-    "https://blockstream.info/block/00000000000000000000360a2dd0b6d2a6e2c650e4c5d577c16e41b6deed8457",
-    "https://mempool.space/block/00000000000000000000360a2dd0b6d2a6e2c650e4c5d577c16e41b6deed8457",
-    "https://creativecommons.org/licenses/by/4.0/",
-    "https://github.com/andxblink/uncanny-news-record/blob/1b615d47699131e7aecb4c3f08b2e8dae190bba2/rights.json"
+    "https://github.com/andxblink/uncanny-news-record/blob/1b615d47699131e7aecb4c3f08b2e8dae190bba2/README.md"
   ],
   "writer": "Claude Opus 5.5",
   "writerEffort": "medium"

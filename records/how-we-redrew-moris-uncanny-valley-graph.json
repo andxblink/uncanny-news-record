@@ -1743,6 +1743,382 @@
       "id": "6a14f56897faa0fbc4f5",
       "source": "https://uncanny.news/stories/agatha-christie-bbc-maestro-actor-speech-conversion/",
       "verdict": "partly"
+    },
+    {
+      "checkedAt": "2026-12-03T14:26:02.768000Z",
+      "claim": "How we redrew Mori’s uncanny valley graph",
+      "evidence": "The chronicle records the newsroom's redraw of Mori's Figure 1 relation from the earlier gradient through the final schematic, which matches the headline.",
+      "id": "a9279159f88a2484dd59",
+      "source": "https://uncanny.news/process/snapshots/mori/source-chronicle.json",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-03T14:26:02.768000Z",
+      "claim": "Ten versions in under an hour: how a traced sketch of Mori’s curve became a drawn formula, and who decided what along the way.",
+      "evidence": "The ten numbered renders run from 12:03 to 12:45 UTC, about 42.5 minutes, moving from traced and landmark curves to an analytic formula. The chronicle attributes each piece of feedback and each decision to a role.",
+      "id": "be584eb2fc327c5b706f",
+      "source": "https://uncanny.news/process/snapshots/mori/source-chronicle.json",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-03T14:26:02.768000Z",
+      "claim": "The Berlin publication date is 28 November 2026.",
+      "evidence": "The process page dates this report's publication to 28 November 2026; the first release went live at about 13:35 UTC, which is 14:35 the same day in Berlin.",
+      "id": "2eee3e876f953904f328",
+      "source": "https://uncanny.news/process/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-03T14:26:02.768000Z",
+      "claim": "All redrawing work took place on 28 November 2026 (UTC).",
+      "evidence": "Every dated entry in the chronicle, from the 11:56 gradient feedback to the 12:45 final render, carries a 28 November 2026 UTC time.",
+      "id": "d917d7ba656ed7b7f78e",
+      "source": "https://uncanny.news/process/snapshots/mori/source-chronicle.json",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-03T14:26:02.768000Z",
+      "claim": "The lead image is a schematic after Mori credited to uncanny.news: a blue curve rises past Industrial robot and Toy robot, drops to a labelled Valley, then climbs past Prosthetic hand and Bunraku puppet to Healthy person, with Affinity at left and Human likeness along the bottom.",
+      "evidence": "The lead image hash equals the chronicle's v10 source WebP. Its six labels, signed Affinity axis and Human likeness axis match the alt text, and the credit names the newsroom diagram after Mori.",
+      "id": "c7088df2d1a022da36fd",
+      "source": "https://uncanny.news/stories/mori-1970-uncanny-valley-essay/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-03T14:26:02.768000Z",
+      "claim": "The chart went through ten new versions on 28 November, rendered in under an hour, from a mint line on a gradient to a formula sampled at 2,049 points, via a traced cubic, a basis spline on averaged trace points and two landmark fits.",
+      "evidence": "The version records run from a traced shape-preserving cubic to an averaged basis spline, then nine and fifteen landmark fits, then an analytic function plotted at 2,049 positions.",
+      "id": "d7fa101879dfc0071726",
+      "source": "https://uncanny.news/process/snapshots/mori/source-chronicle.json",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-03T14:26:02.768000Z",
+      "claim": "IEEE Spectrum's 2012 English translation describes Figure 1 as the proposed relation between human likeness and the perceiver's affinity.",
+      "evidence": "The IEEE page is dated 12 June 2012 and its Figure 1 caption contains the quoted clause verbatim.",
+      "id": "5d4dc26981a309049f0d",
+      "source": "https://spectrum.ieee.org/the-uncanny-valley",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-03T14:26:02.768000Z",
+      "claim": "Mori drew a hypothesis, not measured data, and none of the versions contains measured affinity values.",
+      "evidence": "IEEE presents a proposed relationship. The newsroom versions use traced coordinates, landmarks or a designed formula, and the chronicle states that no version contains measurements.",
+      "id": "39c67f3ce9cea8dc2779",
+      "source": "https://spectrum.ieee.org/the-uncanny-valley",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-03T14:26:02.768000Z",
+      "claim": "The operator is the human who runs the site, Lead is a Claude assistant editor, and every version from the gradient through the final file was rendered by commands run under GPT-6.2-Astra at medium effort.",
+      "evidence": "Session records tie all eleven rendering stages, the gradient plus v01 to v10, to GPT-6.2-Astra at medium effort with successful exits. Lead's messages come from the Claude agent provider.",
+      "id": "7f447fddc2500822a38d",
+      "source": "https://uncanny.news/process/snapshots/mori/source-chronicle.json",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-03T14:26:02.768000Z",
+      "claim": "The quotations are the operator's own words.",
+      "evidence": "Each quoted phrase appears in a human-origin message: “AI slop”, “That's still AI slop.”, “Why is it not round?”, “unclean”, “still strange”, and both v09 excerpts in one message at 12:44:24 UTC.",
+      "id": "a5ea6bc6ce1b82fd3c84",
+      "source": "https://uncanny.news/process/snapshots/mori/source-chronicle.json",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-03T14:26:02.768000Z",
+      "claim": "The earlier image was a mint curve on a dark teal gradient with a dashed zero line, built from a canvas fill and three Bézier segments. At 11:56 UTC the operator dismissed the existing graphs as AI slop and asked for the EU AI Talk system in blue.",
+      "evidence": "The chronicle's pre-v01 entry describes the mint path, gradient, dashed zero and three cubic segments, and records the 11:56 operator message about the graphs as a group.",
+      "id": "714c97d27a180cb103a8",
+      "source": "https://uncanny.news/process/snapshots/mori/source-chronicle.json",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-03T14:26:02.768000Z",
+      "claim": "v01 put a continuous blue line on a light card with right-hand labels and leaders; the operator called it still AI slop and pointed to the pixel treatment.",
+      "evidence": "The v01 entry and comparison image show the light card and right-side labels. The operator's 12:04 reply rejects it and refers to the reference pixel treatment.",
+      "id": "f50b1c7688b388f1775d",
+      "source": "https://uncanny.news/process/snapshots/mori/source-chronicle.json",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-03T14:26:02.768000Z",
+      "claim": "v02 snapped traced points to square cells with a blue valley cell; the operator disliked the look, kept graphs as featured images and chose to port the reference chart components.",
+      "evidence": "The v02 entry records the cell grid and blue trough cell, and the operator messages between 12:08 and 12:10 reject the look, keep chart leads and select the component port.",
+      "id": "a60e26a902a2e719c274",
+      "source": "https://uncanny.news/process/snapshots/mori/source-chronicle.json",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-03T14:26:02.768000Z",
+      "claim": "v03 placed the trace in the reference line-chart component; Lead called it smooth and proposed Switzer and a dark colon; the operator accepted on condition of a smooth curve; Lead's relay flagged angular segments.",
+      "evidence": "Lead's 12:14 presentation, the operator's 12:15 conditional acceptance and the following relay naming Switzer, a dark colon and angular segments are all recorded in the v03 entry.",
+      "id": "d942edbfedf9353b6705",
+      "source": "https://uncanny.news/process/snapshots/mori/source-chronicle.json",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-03T14:26:02.768000Z",
+      "claim": "v04 used a shape-preserving cubic; the desk reported no overshoot; Lead presented it as smooth; the operator asked “Why is it not round?” and objected that labels on the right squeezed the plot; Lead explained the corner as flattening at a turning point.",
+      "evidence": "The v04 entry records the method, the desk's no-overshoot report, Lead's smooth presentation, the operator's question and layout objection, and Lead's flattening explanation.",
+      "id": "7bfc9aad5784bfc8aeac",
+      "source": "https://uncanny.news/process/snapshots/mori/source-chronicle.json",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-03T14:26:02.768000Z",
+      "claim": "Lead replied about 37 seconds after the operator's question and about 22 seconds after the layout objection, in the next clock minute.",
+      "evidence": "The operator's question is timed 12:19:40.147 UTC and the layout objection 12:19:55.820. Lead's reply at 12:20:17.546 comes 37.4 and 21.7 seconds later, and the chronicle shows the reply in minute 12:20.",
+      "id": "e43bba0abda0db9f379f",
+      "source": "https://uncanny.news/process/snapshots/mori/source-chronicle.json",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-03T14:26:02.768000Z",
+      "claim": "v05 widened the plot, moved labels inline, averaged 308 stroke-centre points and fitted a basis spline; a 4,001-sample check found no backward steps.",
+      "evidence": "The v05 records give 308 trace points, a basis spline, 4,001 samples and zero backtracks.",
+      "id": "135eb8c55d3a882c359c",
+      "source": "https://uncanny.news/process/snapshots/mori/source-chronicle.json",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-03T14:26:02.768000Z",
+      "claim": "The operator called v05 unclean; Lead saw a bumpy trough, a kink near Prosthetic hand and an uneven climb and blamed tracing noise, which the automated check did not measure.",
+      "evidence": "The operator's 12:23 message calls it unclean, and Lead's relay names the three defects and attributes them to trace noise. The path check measured backtracking only.",
+      "id": "b58d3945dcff4ecc7665",
+      "source": "https://uncanny.news/process/snapshots/mori/source-chronicle.json",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-03T14:26:02.768000Z",
+      "claim": "v06 kept nine landmarks; over 8,001 samples a natural cubic overshot by about 1.24 units and a monotone curve did not, so the monotone curve was chosen; Lead saw a flat crest; no human assessment of v06 was found.",
+      "evidence": "The v06 check records nine landmarks, 8,001 samples, a natural-cubic overshoot of 1.239 and zero for monotone. The critique is Lead's, and no human-origin v06 assessment is recorded.",
+      "id": "cd2e162589e0abe3d5d3",
+      "source": "https://uncanny.news/process/snapshots/mori/source-chronicle.json",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-03T14:26:02.768000Z",
+      "claim": "v07 used fifteen landmarks with a centripetal Catmull–Rom curve, and also tried a basis spline using them as control points; the largest local excursions were about 0.029 and 6.775 units.",
+      "evidence": "The v07 check records fifteen landmarks, 0.029126 units for centripetal Catmull–Rom and 6.775401 for the basis spline.",
+      "id": "66bce40f71605a45d757",
+      "source": "https://uncanny.news/process/snapshots/mori/source-chronicle.json",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-03T14:26:02.768000Z",
+      "claim": "Lead described zero overshoot, which overstated the check; the operator called the crest “still strange”, asked about moving away from the data and flagged inconsistent pointer lines.",
+      "evidence": "Lead's zero-overshoot shorthand exceeds the recorded 0.029-unit excursion. The operator's messages at 12:27 and 12:29 raise the crest, the distance from the data and the pointer lines.",
+      "id": "697bfaf35005f9483bbe",
+      "source": "https://uncanny.news/process/snapshots/mori/source-chronicle.json",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-03T14:26:02.768000Z",
+      "claim": "v08 is 0.3x + 0.7x² − 1.1·exp(−0.5·((x − 0.863)/0.072)²) on 0 to 1, sampled at 2,049 points; a 10,001-point derivative check found two turning points near 67.3% and 85.6%; these are design choices.",
+      "evidence": "The v08 provenance gives the formula, the unit domain, 2,049 render positions, 10,001 derivative checks and extrema at 0.673 and 0.856. It marks the curve as a design, not measurements.",
+      "id": "c9d803fe417efec5d98b",
+      "source": "https://uncanny.news/process/snapshots/mori/source-chronicle.json",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-03T14:26:02.768000Z",
+      "claim": "v08 removed leaders and placed labels beside markers; Lead saw the two robot labels touching the curve and asked for room; no explicit acceptance of v08 is established.",
+      "evidence": "The v08 entry records zero leaders and marker-side labels, Lead's 12:33 clearance request, and notes that explicit acceptance of v08 was not established.",
+      "id": "108b2106c324abebb1c5",
+      "source": "https://uncanny.news/process/snapshots/mori/source-chronicle.json",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-03T14:26:02.768000Z",
+      "claim": "At 12:35 the operator asked for text clear of the line and a rotated axis label; the relay named Affinity vertical and Human likeness horizontal; v09 raised labels, shifted Industrial robot right, put Valley under the trough and added a rotated Affinity label.",
+      "evidence": "The v09 entry records the 12:35 operator request, the relay naming both axes and the listed layout changes.",
+      "id": "4c090c5767a3754c7ca6",
+      "source": "https://uncanny.news/process/snapshots/mori/source-chronicle.json",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-03T14:26:02.768000Z",
+      "claim": "Lead noted Valley against the 100% tick; at 12:44 the operator accepted v09 (“yes, slowly”) on condition of a separating line; Lead relayed a bottom baseline; the desk rendered v10 at 12:45.",
+      "evidence": "The chronicle records Lead's 12:42 note on Valley, the operator's 12:44 conditional acceptance quoting the separating-line request, the 12:44 baseline relay and the 12:45 final render. The earlier reviews in the public editorial record checked the raw 12:44 message and found the “yes, slowly” excerpt in it as well.",
+      "id": "ad38c9424cc22c4b3aff",
+      "source": "https://uncanny.news/process/snapshots/mori/source-chronicle.json",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-03T14:26:02.768000Z",
+      "claim": "v10 moved the horizontal axis to a baseline below the trough, put Valley above and left of the low point, set ticks and percentages under the plot, and uses plus and minus marks for sign.",
+      "evidence": "The final chart on the Mori story shows the baseline below the trough, Valley upper left, ticks beneath and plus and minus signs on the Affinity axis.",
+      "id": "772b0616c3bcbab8fe80",
+      "source": "https://uncanny.news/stories/mori-1970-uncanny-valley-essay/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-03T14:26:02.768000Z",
+      "claim": "The chart on the Mori story matched the v10 file in a pixel comparison run on 28 November.",
+      "evidence": "The live check on 28 November recorded the served image matching the v10 design, with a much smaller pixel difference against v10 than against v09.",
+      "id": "e44b1fb3310b95841b12",
+      "source": "https://uncanny.news/stories/mori-1970-uncanny-valley-essay/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-03T14:26:02.768000Z",
+      "claim": "From v03 to v07 every traced or landmark curve drew a shape complaint, and no comparison separated Mori's hand from scanning or fitting as the cause of the v05 bumps.",
+      "evidence": "The feedback rows record shape objections for each version from v03 to v07. No record isolates the cause of the v05 wobble.",
+      "id": "b596477376f10a6d2e74",
+      "source": "https://uncanny.news/process/snapshots/mori/source-chronicle.json",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-03T14:26:02.768000Z",
+      "claim": "The development checks covered backward steps, overshoot and turning points, plus sign and order assertions in the formula generator; none scored smoothness or label clearance; the 3.9-unit gap is a 6-unit offset minus half a 4.2-unit marker.",
+      "evidence": "The version records list backtrack, excursion and derivative checks and the generator assertions. The chronicle gives the 3.9-unit nominal gap and says it does not establish glyph clearance; 6 − 4.2/2 = 3.9.",
+      "id": "e890dc153a1aa044dba6",
+      "source": "https://uncanny.news/process/snapshots/mori/source-chronicle.json",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-03T14:26:02.768000Z",
+      "claim": "A separate production check at 13:02:42 UTC on 28 November, after the final redraw and before publication, rasterised the v10 lettering apart from its plotted marks at 390 and 1,440 pixels wide and found zero overlapping pixels; a crossing-label control found 264 and 2,200; it shows no overlap, not a minimum distance.",
+      "evidence": "Desk session logs show the check completing at 13:02:42 UTC, after the 12:45 final render and before the 13:35 publication. Both rows for the v10 asset report zero overlap and the control reports 264 and 2,200; the checker counts shared dark pixels, not spacing.",
+      "id": "83ec577d8ef38459653a",
+      "source": "https://uncanny.news/process/snapshots/mori/source-chronicle.json",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-03T14:26:02.768000Z",
+      "claim": "v01 to v07 are masked or, for v03, a drawn substitute because their geometry followed Figure 1 without a reuse grant; the licensed v03 component contributes no pixels; pre-v01 and v08 are unmasked; the final chart is computed from the formula.",
+      "evidence": "The chronicle rights section states these scopes, and the published comparison images match the chronicle hashes.",
+      "id": "e42a67bd2fd3c88b550d",
+      "source": "https://uncanny.news/process/snapshots/mori/source-chronicle.json",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-03T14:26:02.768000Z",
+      "claim": "The source chronicle gives each version's render time, change, feedback and decisions, and a SHA-256 hash for each image, including the unpublished v09 file and the final source WebP.",
+      "evidence": "The public chronicle is byte-identical to the repository copy. All nine public comparison PNGs match its hashes, and its last two hashes identify the v09 WebP and the v10 source WebP.",
+      "id": "938ff23ad9290bace35c",
+      "source": "https://uncanny.news/process/snapshots/mori/source-chronicle.json",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-03T14:26:02.768000Z",
+      "claim": "The sources are the 2012 IEEE translation, the 27 November 2026 Mori story and the 28 November 2026 chronicle.",
+      "evidence": "The IEEE page is dated 12 June 2012, the Mori story displays 27 November 2026 and the chronicle dates the work to 28 November 2026.",
+      "id": "69aaa7544737144882c8",
+      "source": "https://uncanny.news/stories/mori-1970-uncanny-valley-essay/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-03T14:26:02.768000Z",
+      "claim": "The post was written with AI; Mori claims are checked against linked sources and process claims against internal messages, logs and renders summarised in the chronicle.",
+      "evidence": "The disclosure page is reachable and the editorial record names a Claude writer. The checks above rest on the IEEE translation and on messages, session logs and renders summarised in the chronicle.",
+      "id": "44b089735e0ca0b33ecd",
+      "source": "https://uncanny.news/legal/ai-disclosure/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-03T14:26:02.768000Z",
+      "claim": "Pre-v01 comparison image and alt text.",
+      "evidence": "The served PNG matches the chronicle hash and shows the mint curve on a dark teal gradient with a dotted zero line.",
+      "id": "7c4fb5945244a5d430c9",
+      "source": "https://uncanny.news/process/snapshots/mori/pre-v01-pair.png",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-03T14:26:02.768000Z",
+      "claim": "v01 comparison image and alt text.",
+      "evidence": "The served PNG matches the chronicle hash; the line is masked and three example names sit to the right.",
+      "id": "15e544f4cda49a14a324",
+      "source": "https://uncanny.news/process/snapshots/mori/v01-pair.png",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-03T14:26:02.768000Z",
+      "claim": "v02 comparison image and alt text.",
+      "evidence": "The served PNG matches the chronicle hash with the cell path and valley cell covered.",
+      "id": "72579e5c2f0e01b88bcc",
+      "source": "https://uncanny.news/process/snapshots/mori/v02-pair.png",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-03T14:26:02.768000Z",
+      "claim": "v03 layout substitute and alt text.",
+      "evidence": "The served PNG matches the chronicle hash; both panels are grey boxes with only the tick row and source line drawn.",
+      "id": "59dbb41b1a394294da1e",
+      "source": "https://uncanny.news/process/snapshots/mori/v03-pair.png",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-03T14:26:02.768000Z",
+      "claim": "v04 comparison image and alt text.",
+      "evidence": "The served PNG matches the chronicle hash, with the mask ending before the right-hand labels.",
+      "id": "f125c90b48af15676cc2",
+      "source": "https://uncanny.news/process/snapshots/mori/v04-pair.png",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-03T14:26:02.768000Z",
+      "claim": "v05 comparison image and alt text.",
+      "evidence": "The served PNG matches the chronicle hash; the curve is covered and only the Prosthetic hand label is shown.",
+      "id": "3cf45728ad7eb8a9cf92",
+      "source": "https://uncanny.news/process/snapshots/mori/v05-pair.png",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-03T14:26:02.768000Z",
+      "claim": "v06 comparison image and alt text.",
+      "evidence": "The served PNG matches the chronicle hash with landmark positions and curve covered.",
+      "id": "d96ec4886fdd5a4a4936",
+      "source": "https://uncanny.news/process/snapshots/mori/v06-pair.png",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-03T14:26:02.768000Z",
+      "claim": "v07 comparison image and alt text.",
+      "evidence": "The served PNG matches the chronicle hash with the fifteen landmark positions and curve covered.",
+      "id": "39946a1240b5a23269e3",
+      "source": "https://uncanny.news/process/snapshots/mori/v07-pair.png",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-03T14:26:02.768000Z",
+      "claim": "v08 comparison image and alt text.",
+      "evidence": "The served PNG matches the chronicle hash and keeps the smooth formula curve with labels beside square markers and no leaders.",
+      "id": "930253e91de57d590c61",
+      "source": "https://uncanny.news/process/snapshots/mori/v08-pair.png",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-03T14:26:02.768000Z",
+      "claim": "The 29 November correction says the report had stated that none of “our automated checks” scored smoothness or label clearance and that Lead replied “a minute later”, and describes both replacements.",
+      "evidence": "The page published before that correction contains both earlier phrasings, and the 29 November rewrite in the public record replaced them as described.",
+      "id": "88bbe7771d4281c4bb05",
+      "source": "https://github.com/andxblink/uncanny-news-record",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-03T14:26:02.768000Z",
+      "claim": "The 3 December correction says the 29 November note placed the check “shortly after 13:00 UTC” and the v04 reply “less than 40 seconds” after the first objection, and now gives 13:02:42 UTC, about 37 and about 22 seconds.",
+      "evidence": "Both quoted phrases appear in the 29 November note. Session logs give 13:02:42 UTC for the check, and message times give 37.4 and 21.7 seconds for the reply.",
+      "id": "a14e09e06a9702302b24",
+      "source": "https://uncanny.news/process/snapshots/mori/source-chronicle.json",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-03T14:26:02.768000Z",
+      "claim": "The related-stories row was headed “Elsewhere in sport” although its four stories sit in Screen, Science, Surveys and Voices; the heading was corrected to “From other sections” in the shared component on 29 November and appears from the release that carries the note.",
+      "evidence": "The report page still shows the old heading over four stories whose sections are Screen, Science, Surveys and Voices. The shared component was changed to “From other sections” on 29 November, and that change is part of the release carrying this note, so the wording now matches.",
+      "id": "c9e086414067703a533b",
+      "source": "https://uncanny.news/stories/how-we-redrew-moris-uncanny-valley-graph/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-03T14:26:02.768000Z",
+      "claim": "The Christie card described its image as a microphone, book and headphones; the image was generated from a prompt for a microphone on its stand beside an open book, with no headphones; the alt text was corrected in the site source on 29 November to “A microphone angles over an open book in blue pixel art.” and appears from the release that carries the note.",
+      "evidence": null,
+      "id": "6a14f56897faa0fbc4f5",
+      "source": "https://uncanny.news/stories/agatha-christie-bbc-maestro-actor-speech-conversion/",
+      "verdict": "supported"
     }
   ],
   "checker": "Claude Opus 5.5",
@@ -1760,7 +2136,8 @@
     "events/how-we-redrew-moris-uncanny-valley-graph/0010-review.json",
     "events/how-we-redrew-moris-uncanny-valley-graph/0011-rewrite.json",
     "events/how-we-redrew-moris-uncanny-valley-graph/0012-review.json",
-    "events/how-we-redrew-moris-uncanny-valley-graph/0013-rewrite.json"
+    "events/how-we-redrew-moris-uncanny-valley-graph/0013-rewrite.json",
+    "events/how-we-redrew-moris-uncanny-valley-graph/0014-review.json"
   ],
   "findings": {
     "44b089735e0ca0b33ecd": {

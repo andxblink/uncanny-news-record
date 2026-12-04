@@ -1,0 +1,274 @@
+{
+  "at": "2026-12-03T14:19:14.899000Z",
+  "capturedAt": "2026-12-03T14:20:01.451044Z",
+  "claims": [
+    {
+      "claim": "The weekly totals are 284 published stories, 8,518 assessments and 549 findings.",
+      "evidence": "The four rows of the fixed main-65 file add up to 284 published stories, 8,518 assessments and 549 findings by verdict. Counting the 284 signed story records independently gives the same three totals.",
+      "id": "95ed4fc846fc1814b06a",
+      "source": "https://uncanny.news/process/snapshots/main-65-weekly-trends.json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The reporting window runs from Monday 23 November 2026, 00:00 Berlin time, to 12:56 Berlin time on Saturday 28 November 2026.",
+      "evidence": "The fixed file gives a week start of Monday 23 November at Berlin midnight and a cutoff of 11:56:05 UTC on Saturday 28 November, which is 12:56:05 in Berlin.",
+      "id": "8f21dc98503aed76fb57",
+      "source": "https://uncanny.news/process/snapshots/main-65-weekly-trends.json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The Berlin publication date is 28 November 2026.",
+      "evidence": "The process page states that calendar publication dates follow the story byline, and the report's byline date is 28 November 2026. The published page shows the same date.",
+      "id": "c4b5addac5d60ea2f7b4",
+      "source": "https://uncanny.news/process/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The report gives 28 November 2026 as its original date.",
+      "evidence": "The published page shows 28 November 2026 as the original date, kept separate from the later dated corrections.",
+      "id": "64ac992f77a69382eb85",
+      "source": "https://uncanny.news/stories/how-we-checked-this-week-2026-11-28/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "This is the first weekly desk count.",
+      "evidence": "The pinned inventory of published stories contains no earlier weekly count from the desk.",
+      "id": "09f0a96534e8bbcf6782",
+      "source": "https://github.com/andxblink/uncanny-news-record/tree/1b615d47699131e7aecb4c3f08b2e8dae190bba2/stories",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The window ends at 12:56:05 Berlin time, 11:56:05 UTC, on Saturday 28 November, the records-through time of the main-65 dashboard data.",
+      "evidence": "The fixed main-65 file names that edition and gives 11:56:05 UTC on 28 November as its as-of time. Berlin was one hour ahead of UTC.",
+      "id": "e8e99d1a2023817ee9d8",
+      "source": "https://uncanny.news/process/snapshots/main-65-weekly-trends.json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A fixed copy of the main-65 data is published, and the story records are in a signed editorial record at commit 1b615d4.",
+      "evidence": "The published snapshot is reachable and hashes to the digest recorded for it. Git reports a good signature on the pinned record commit.",
+      "id": "c8b593660743212a4217",
+      "source": "https://github.com/andxblink/uncanny-news-record/tree/1b615d47699131e7aecb4c3f08b2e8dae190bba2",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The process dashboard refreshes as records arrive, so its current totals may differ from these.",
+      "evidence": "The live dashboard now reports records through 29 November 2026, later than the main-65 cutoff, and its totals are higher than the weekly figures.",
+      "id": "aed4c14676a1e954f478",
+      "source": "https://uncanny.news/process/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The trend table has four rows, two dated 27 November and two dated 28 November, split by credited model and effort where recorded.",
+      "evidence": "The fixed file has two rows dated 27 November and two dated 28 November. They carry model and effort fields, some of which are empty.",
+      "id": "8bf1fcbaea0c91d0a583",
+      "source": "https://uncanny.news/process/snapshots/main-65-weekly-trends.json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The 284 stories comprise 170 dated 27 November and 114 dated 28 November.",
+      "evidence": "Grouping the 284 signed story records by publication date gives 170 for 27 November and 114 for 28 November, matching the published column of the fixed file.",
+      "id": "ea06064b3ea3f5295015",
+      "source": "https://github.com/andxblink/uncanny-news-record/tree/1b615d47699131e7aecb4c3f08b2e8dae190bba2/records",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The checking model recorded 8,518 assessments.",
+      "evidence": "The signed story records hold 8,518 assessment rows in total, the same figure as the checker row of the fixed file.",
+      "id": "ab9c2ee635846fb6fe5c",
+      "source": "https://github.com/andxblink/uncanny-news-record/tree/1b615d47699131e7aecb4c3f08b2e8dae190bba2/records",
+      "verdict": "supported"
+    },
+    {
+      "claim": "All 549 findings were routed to the writer: 434 partly supported, 66 not supported, 2 with an unreachable source and 47 supported.",
+      "evidence": "All 549 findings in the signed records carry a routing time. Grouped by verdict they give 434, 66, 2 and 47, matching the fixed file.",
+      "id": "2118209a98aac988c003",
+      "source": "https://github.com/andxblink/uncanny-news-record/tree/1b615d47699131e7aecb4c3f08b2e8dae190bba2/records",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Some of the 47 supported findings record a source suggestion and others were deferred.",
+      "evidence": "Among the 47 supported findings, 17 carry a source-suggestion disposition and 13 a deferred disposition.",
+      "id": "7ad4c47f92bb4ddbff68",
+      "source": "https://github.com/andxblink/uncanny-news-record/tree/1b615d47699131e7aecb4c3f08b2e8dae190bba2/records",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Six findings were later retracted.",
+      "evidence": "Six findings in the signed records carry the retracted disposition, and the fixed file reports six retracted findings.",
+      "id": "a7e5a12663ed55dd6862",
+      "source": "https://github.com/andxblink/uncanny-news-record/tree/1b615d47699131e7aecb4c3f08b2e8dae190bba2/records",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The writers' change log has 703 entries.",
+      "evidence": "The fixed file reports 703 applied corrections, all in the 28 November writer row.",
+      "id": "4c976c743b54e717348d",
+      "source": "https://uncanny.news/process/snapshots/main-65-weekly-trends.json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Daily row totals cannot show the hour at which an event happened inside its day.",
+      "evidence": "Each trend row carries only a date and contributor fields with counts, and no event times.",
+      "id": "f0159110fcef38c76959",
+      "source": "https://uncanny.news/process/snapshots/main-65-weekly-trends.json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Most assessments carry no time of their own; the dashboard files them by audit or review day, and all sit under 28 November.",
+      "evidence": "Of 8,518 signed assessment rows, 832 have their own check time. The fixed file puts every assessment on 28 November.",
+      "id": "138f657a3a8012219bba",
+      "source": "https://github.com/andxblink/uncanny-news-record/tree/1b615d47699131e7aecb4c3f08b2e8dae190bba2/records",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A finding is dated to when it was routed to the writer.",
+      "evidence": "The process page explains that a finding timestamp records when it was sent for routing to the writer.",
+      "id": "7e7d9e1150d7c9d68a3f",
+      "source": "https://uncanny.news/process/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Writer changes are dated by the writer's commit for older stories and by the recorded rewrite event for newer ones.",
+      "evidence": "The linked rewrite event records its own time of 11:46:12.577 UTC on 28 November. The process page describes commit dating for the earlier audited stories.",
+      "id": "8055bc8834c8d157c0f3",
+      "source": "https://github.com/andxblink/uncanny-news-record/blob/1b615d47699131e7aecb4c3f08b2e8dae190bba2/events/avatar-valence-workplace-ageism-embodiment/0003-rewrite.json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A story's publication date follows its byline.",
+      "evidence": "The process page states that calendar publication dates follow the story byline.",
+      "id": "3a689132992d1f88431f",
+      "source": "https://uncanny.news/process/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The revision history at the foot of this report shows its six corrections under the label \"Writer commits\" at 12:50:26 UTC on 28 November.",
+      "evidence": "The page now live shows that label six times with that time. The page component in this version of the site no longer has a \"Writer commits\" label: the release built from it shows the same time under \"Resolving rewrites\", so the sentence is wrong for the page it will appear on.",
+      "id": "8990108c26e95fadadf4",
+      "source": "https://uncanny.news/stories/how-we-checked-this-week-2026-11-28/",
+      "verdict": "partly"
+    },
+    {
+      "claim": "12:50:26 UTC is when the writer run finished, as its rewrite event records it.",
+      "evidence": "The desk's rewrite event for these six corrections is timed 12:50:26.513 UTC on 28 November, and the published revision history shows that time for the writer correction.",
+      "id": "434f6294143fa0f7bf29",
+      "source": "https://uncanny.news/stories/how-we-checked-this-week-2026-11-28/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The Git commit holding all six corrections, 6608e02, has a committer time of 12:49:33 UTC, 53 seconds before the run finished.",
+      "evidence": "The published revision history names commit 6608e02 for the writer correction that resolves all six findings. The desk's Git history gives that commit a committer time of 12:49:33 UTC, 53.5 seconds before the rewrite event.",
+      "id": "95e7a681ba4b662a03cc",
+      "source": "https://uncanny.news/stories/how-we-checked-this-week-2026-11-28/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "All 284 stories have a first verified online time between 22:54 Berlin on Friday 27 November and 12:51 Berlin on Saturday, inside the window.",
+      "evidence": "The earliest and latest first verified times in the 284 signed records convert to 22:54:44 on Friday and 12:51:52 on Saturday, Berlin time.",
+      "id": "8c57c63532c8a0899973",
+      "source": "https://github.com/andxblink/uncanny-news-record/tree/1b615d47699131e7aecb4c3f08b2e8dae190bba2/releases",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The site's first edition went online on Friday evening, so this week holds the whole public history of the site to date.",
+      "evidence": "The first edition record, main-03, was verified at 22:54:44 Berlin time on Friday 27 November, and every story in the pinned inventory falls inside the stated window.",
+      "id": "88eb4c1400cefa8e0e7e",
+      "source": "https://github.com/andxblink/uncanny-news-record/tree/1b615d47699131e7aecb4c3f08b2e8dae190bba2/releases/main-03.json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Later weekly reports will count only their own week.",
+      "evidence": "This is a statement of the desk's intended scope for later reports, made on the published page.",
+      "id": "9346b02de9e1a01f7577",
+      "source": "https://uncanny.news/stories/how-we-checked-this-week-2026-11-28/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "An assessment row can cover one fact, several related facts, a date or an editorial check, so 8,518 is not a count of unique claims.",
+      "evidence": "The signed assessment rows include single facts, grouped facts, dates and editorial checks, and later reviews reassess successive versions.",
+      "id": "9b12e38b346a74c8117a",
+      "source": "https://uncanny.news/process/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A finding describes the version that was reviewed, not the current text.",
+      "evidence": "The pinned review and rewrite events tie each finding to the wording under review, which later versions change.",
+      "id": "4c9a544938d3630c9ecc",
+      "source": "https://github.com/andxblink/uncanny-news-record/tree/1b615d47699131e7aecb4c3f08b2e8dae190bba2/events",
+      "verdict": "supported"
+    },
+    {
+      "claim": "One entry can replace a date, change a source or rewrite a paragraph; one edit is logged once for each finding that led to it, so 703 is not a measure of text changed, errors or distinct edits.",
+      "evidence": "Every one of the 654 historical writer entries names the finding behind it. In the TIME story record one replacement appears twice because two findings led to it.",
+      "id": "7e5e53487f0b76338fe7",
+      "source": "https://uncanny.news/stories/time-the-march-virtual-king-archival-sound/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The illustration shows a desk calendar, a sheet of paper and a pen in blue pixels and is an AI-generated illustration by uncanny.news.",
+      "evidence": "The image is a blue pixel illustration with a gridded calendar shape and paper and pen forms. The credit names uncanny.news and links to the AI disclosure page.",
+      "id": "b86ee137d4911bca19de",
+      "source": "https://uncanny.news/legal/ai-disclosure/",
+      "verdict": "supported"
+    },
+    {
+      "claim": null,
+      "evidence": null,
+      "id": "d8359aedb6694280e593",
+      "source": "https://uncanny.news/our-process/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The 29 November correction accurately describes what the earlier version said.",
+      "evidence": "The earlier published version said a passage edited in successive drafts counts once per draft in the 703 entries, as the correction states.",
+      "id": "846cfbbe19a52c3d0121",
+      "source": "https://uncanny.news/stories/how-we-checked-this-week-2026-11-28/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "In the TIME story one passage was changed in two successive edits and the log holds three entries for them, because two findings led to the first edit.",
+      "evidence": "The writer log has two entries from two findings for the first replacement of that passage and one entry for the later edit, three in all. The signed TIME record holds both copies and the later change.",
+      "id": "541567838cbae5283d81",
+      "source": "https://uncanny.news/stories/time-the-march-virtual-king-archival-sound/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "In the 654-entry log behind the first 271 stories, 487 entries record nonempty, differing old and new wording, which are 417 distinct changes by story, commit and wording.",
+      "evidence": "The 654 historical entries in the signed records include 487 with nonempty, differing old and new wording. Grouping them by story, commit and wording in the desk's writer log gives 417.",
+      "id": "7eacac3024f088ca0732",
+      "source": "https://github.com/andxblink/uncanny-news-record/tree/1b615d47699131e7aecb4c3f08b2e8dae190bba2/records",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The 3 December correction says the revision history below the report labels the time of its six corrections \"Writer commits\" and that this label comes from a component shared by all stories.",
+      "evidence": "The time and the distinction between run finish and commit time are right. The component is shared, but in this version it labels these times \"Resolving rewrites\", so the page carrying the note will not show the label it describes.",
+      "id": "5b703693d2e975f4dddc",
+      "source": "https://uncanny.news/stories/how-we-checked-this-week-2026-11-28/",
+      "verdict": "partly"
+    },
+    {
+      "claim": "The 3 December correction says the 29 November correction now says \"passage\" instead of \"sentence\" and states that the 703 entries log an edit once per finding that led to it.",
+      "evidence": "The word change from sentence to passage is accurate. The once-per-finding statement was added to the body section on what the counts do not show, not to the 29 November correction, and the note omits that the correction also now says the wording is nonempty.",
+      "id": "bd835bebad37667a2973",
+      "source": "https://uncanny.news/stories/how-we-checked-this-week-2026-11-28/",
+      "verdict": "partly"
+    },
+    {
+      "claim": null,
+      "evidence": "The writer record names an AI model, the counts reproduce from the linked snapshot and signed record, and the commit-level grouping in the correction comes from the desk's writer log.",
+      "id": "41bdabcb01537d8798ec",
+      "source": "https://uncanny.news/legal/ai-disclosure/",
+      "verdict": "supported"
+    }
+  ],
+  "decision": "HOLD",
+  "effort": "high",
+  "kind": "review",
+  "model": "Claude Opus 5.5",
+  "publicMarkdownSHA256": "670505c7394a568f5ec9d71a6c50f394022b07e30913797b19848ba910f1ad52",
+  "retractions": {},
+  "role": "Checker",
+  "story": "how-we-checked-this-week-2026-11-28",
+  "terms": "CC BY 4.0 for original editorial text and data. Third-party quotations retain their original rights."
+}

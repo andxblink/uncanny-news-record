@@ -1,12 +1,14 @@
 # How we make our images
 
-A chart when the source gives a clear number, then a photo or figure cleared for commercial use, then a labelled blue pixel illustration. No logos.
+The image order set on 28 November: a chart when the source gives a clear number, then a photo or figure cleared for commercial use, then a labelled blue pixel illustration. No logos. Not every story had switched that afternoon.
+
+*Update, 29 November 2026. This report describes the image order announced on 28 November 2026 and how far it had reached the site by 13:46 Berlin time that day. Our current [AI disclosure](https://uncanny.news/legal/ai-disclosure/) also allows desk typography for some leads, photographs that publishers supply for editorial reporting only, and quoted portions of scholarly figures when a story discusses the research. Per-story image records, which returned "not found" at 13:45 on 28 November, are now published.*
 
 uncanny.news now chooses lead images from three routes, tried in a fixed order. Our [AI disclosure](https://uncanny.news/legal/ai-disclosure/) sets it out: a story with a clear numerical result gets a chart drawn from the cited source. Otherwise the desk looks for a photograph or figure that fits and is free to use commercially, and records its source and licence. If none qualifies, the story gets a pixel illustration of its central subject. The same order applies to company stories, and logos or brand marks are never used as artwork. When the desk counted at 13:46 Berlin time on 28 November 2026, not every published story had been switched to this order, as the count at the end of this report shows. The facts below come from the desk's records, published as a [fixed evidence file](https://uncanny.news/process/snapshots/how-we-make-our-images-evidence.json) alongside this report.
 
 ## A chart, when the source has the number
 
-For a [story on a layered robot face](https://uncanny.news/stories/musculoskeletal-face-robot-skin-action-units/), the desk drew a two-bar chart from Table II of the [authors' paper](https://arxiv.org/html/2611.32413v1): 40 of 47 target facial movements with the muscles alone and 30 of 47 with the silicone skin attached. The chart was built as SVG by a Python script, rendered in Google Chrome for Testing through Playwright and saved by sharp as a lossless WebP, 1,440 by 1,080 pixels, set in Switzer. Its credit names the paper's table. At the desk's check at 13:46 Berlin time on 28 November 2026, the chart was ready for a later edition and the live story still showed the older typographic image.
+For a [story on a layered robot face](https://uncanny.news/stories/musculoskeletal-face-robot-skin-action-units/), the desk drew a two-bar chart from Table II of the [authors' paper](https://arxiv.org/html/2611.32413v1): 40 of 47 target facial movements with the muscles alone and 30 of 47 with the silicone skin attached. The chart was built as SVG by a Python script, rendered in Google Chrome for Testing through Playwright and saved by sharp as a lossless WebP, 1,440 by 1,080 pixels, set in Switzer. Its credit names the paper's table. At the desk's check at 13:46 Berlin time on 28 November 2026, the chart was ready for a later edition and the live story still showed the older typographic image. The story's [image record](https://uncanny.news/image-records/stories/musculoskeletal-face-robot-skin-action-units.json) shows the chart going live at 13:52 Berlin time.
 
 ## A photo or figure, when one is cleared
 
@@ -24,7 +26,7 @@ Up to the 13:46 check, image generation for the rollout and for stories still in
 
 ## What the site showed at 13:46
 
-At 13:46 Berlin time, the 284 story pages in the site map carried 156 credits for the desk's AI illustrations, 21 for desk charts and 23 for desk typography. The other 84 credited photos, study figures, desk graphics and other sourced images. Desk typography is not one of the three routes, so at that count those 23 pages, among them the layered robot face story, had not been switched to the new rule. That count sorts credit lines. It is not a licence audit. Per-story image records and an anonymous cost ledger are planned under /image-records/, but those addresses returned "not found" when checked at 13:45. The [process dashboard](https://uncanny.news/process/) leaves lead images out of its wording comparison.
+At 13:46 Berlin time, the 284 story pages in the site map carried 156 credits for the desk's AI illustrations, 21 for desk charts and 23 for desk typography. The other 84 credited photos, study figures, desk graphics and other sourced images. Desk typography is not one of the three routes, so at that count those 23 pages, among them the layered robot face story, had not been switched to the new rule. The 84 also included a still from Disney's The Little Mermaid on our [story about Ariel's digital double](https://uncanny.news/stories/little-mermaid-ariel-digital-double-framestore/), credited as supplied for editorial use only, a licence that excludes commercial reuse. Its [image record](https://uncanny.news/image-records/stories/little-mermaid-ariel-digital-double-framestore.json) shows the still replaced by a public domain photograph at 14:14 Berlin time. That count sorts credit lines. It is not a licence audit. Per-story image records and an anonymous cost ledger are planned under /image-records/, but those addresses returned "not found" when checked at 13:45. The [process dashboard](https://uncanny.news/process/) leaves lead images out of its wording comparison.
 
 ## Sources
 
@@ -40,5 +42,10 @@ At 13:46 Berlin time, the 284 story pages in the site map carried 156 credits fo
 - [European Central Bank: US dollar reference rates](https://data-api.ecb.europa.eu/service/data/EXR/D.USD.EUR.SP00.A?lastNObservations=3&format=csvdata), 27 November 2026
 - [uncanny.news: site map](https://uncanny.news/sitemap-0.xml), 28 November 2026
 - [uncanny.news: process dashboard](https://uncanny.news/process/), 28 November 2026
+- [uncanny.news: image record for the layered robot face story](https://uncanny.news/image-records/stories/musculoskeletal-face-robot-skin-action-units.json), accessed 29 November 2026
+- [uncanny.news: The Little Mermaid digital double story](https://uncanny.news/stories/little-mermaid-ariel-digital-double-framestore/), accessed 29 November 2026
+- [uncanny.news: image record for The Little Mermaid story](https://uncanny.news/image-records/stories/little-mermaid-ariel-digital-double-framestore.json), accessed 29 November 2026
+
+*Correction, 29 November 2026. The summary of this report described the image order without saying that it had not reached every story when we counted. It now dates the order and says so. The update at the top names the further image types our current AI disclosure allows, and the count section names the editorial-use still that was still on the site at 13:46.*
 
 *This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

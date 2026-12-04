@@ -683,7 +683,8 @@
     "events/how-we-choose-story-images/0005-rewrite.json",
     "events/how-we-choose-story-images/0006-review.json",
     "events/how-we-choose-story-images/0007-publication.json",
-    "events/how-we-choose-story-images/0008-live-check.json"
+    "events/how-we-choose-story-images/0008-live-check.json",
+    "events/how-we-choose-story-images/0009-rewrite.json"
   ],
   "findings": {
     "26363fe07db535dd5046": {
@@ -755,17 +756,9 @@
   "publishedDate": "2026-11-28",
   "sources": [
     "https://uncanny.news/legal/ai-disclosure/",
-    "https://uncanny.news/process/snapshots/how-we-make-our-images-evidence.json",
-    "https://uncanny.news/stories/musculoskeletal-face-robot-skin-action-units/",
-    "https://arxiv.org/html/2611.32413v1",
-    "https://uncanny.news/stories/android-motion-mismatch-fmri-prediction/",
-    "https://commons.wikimedia.org/wiki/File:Repliee_Q2.jpg",
-    "https://uncanny.news/stories/agatha-christie-bbc-maestro-actor-speech-conversion/",
-    "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=%22Agatha+Christie%22+%22BBC+Maestro%22&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Cextmetadata&iiextmetadatafilter=LicenseShortName%7CLicenseUrl%7CArtist%7CAttribution%7CImageDescription&format=json",
-    "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
-    "https://data-api.ecb.europa.eu/service/data/EXR/D.USD.EUR.SP00.A?lastNObservations=3&format=csvdata",
-    "https://uncanny.news/sitemap-0.xml",
-    "https://uncanny.news/process/"
+    "https://uncanny.news/image-records/stories/musculoskeletal-face-robot-skin-action-units.json",
+    "https://uncanny.news/image-records/stories/little-mermaid-ariel-digital-double-framestore.json",
+    "https://uncanny.news/stories/little-mermaid-ariel-digital-double-framestore/"
   ],
   "writer": "Claude Opus 5.5",
   "writerEffort": "medium"

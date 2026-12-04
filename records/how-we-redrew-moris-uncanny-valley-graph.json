@@ -2540,7 +2540,8 @@
     "events/how-we-redrew-moris-uncanny-valley-graph/0014-review.json",
     "events/how-we-redrew-moris-uncanny-valley-graph/0015-rewrite.json",
     "events/how-we-redrew-moris-uncanny-valley-graph/0016-rewrite.json",
-    "events/how-we-redrew-moris-uncanny-valley-graph/0017-review.json"
+    "events/how-we-redrew-moris-uncanny-valley-graph/0017-review.json",
+    "events/how-we-redrew-moris-uncanny-valley-graph/0018-rewrite.json"
   ],
   "findings": {
     "44b089735e0ca0b33ecd": {
@@ -2628,6 +2629,8 @@
       "evidence": "The passage quotes the first sentence of the operator's 12:15:29 UTC message verbatim. The same message has a second sentence about spacing bar charts for the featured-image size, which the passage leaves out, so the reply is not quoted in full.",
       "flaggedAt": "2026-12-03T15:20:29.844000Z",
       "id": "ccf936bcb5b2aa27df3a",
+      "rewrite": "events/how-we-redrew-moris-uncanny-valley-graph/0018-rewrite.json",
+      "rewrittenAt": "2026-12-03T15:24:20.499000Z",
       "source": "https://github.com/andxblink/uncanny-news-record",
       "verdict": "partly"
     },

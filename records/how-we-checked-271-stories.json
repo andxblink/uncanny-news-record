@@ -1206,7 +1206,8 @@
     "events/how-we-checked-271-stories/0008-review.json",
     "events/how-we-checked-271-stories/0009-rewrite.json",
     "events/how-we-checked-271-stories/0010-rewrite.json",
-    "events/how-we-checked-271-stories/0011-review.json"
+    "events/how-we-checked-271-stories/0011-review.json",
+    "events/how-we-checked-271-stories/0012-rewrite.json"
   ],
   "findings": {
     "1472afc263a33c45e7b0": {
@@ -1214,6 +1215,8 @@
       "evidence": "In the record and in the desk's log, the 350 timed findings have 370 change-log entries: 332 findings with one entry, 16 with two and 2 with three. The desk's timing replay matched 359 of those entries to a wording change between verified editions. The sentence gives 359 but explains it only by findings having several entries, which would give 370, so it should say that 359 is the matched subset.",
       "flaggedAt": "2026-12-03T15:23:44.419000Z",
       "id": "1472afc263a33c45e7b0",
+      "rewrite": "events/how-we-checked-271-stories/0012-rewrite.json",
+      "rewrittenAt": "2026-12-03T15:24:31.522000Z",
       "source": "https://github.com/andxblink/uncanny-news-record/tree/1b615d47699131e7aecb4c3f08b2e8dae190bba2/records",
       "verdict": "partly"
     },

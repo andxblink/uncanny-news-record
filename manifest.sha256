@@ -276,6 +276,8 @@ f6a311dfec63f977e3e4c08f7b9289953bf9ad3cfc0d6253af38056d883cb569  events/how-we-
 7cecdb92f52db27f14a37c7853b8c522456cb4a691b8f96e80922aecefe36b04  events/how-we-choose-story-images/0017-rewrite.sha256
 9ea042e6c5816c2ee79946d290682bbef8cb29a69f62495ca76ac7265f5173ad  events/how-we-choose-story-images/0018-review.json
 c25bbf772ef71987a43ebca62caee7e1cdfe8ead7ada44a597e712befbe0bfa7  events/how-we-choose-story-images/0018-review.sha256
+10313e8ac381362aad7e9c44b4b9a99b1fbb4a003c20f30a93f618dc5fb05a06  events/how-we-choose-story-images/0019-rewrite.json
+09c6432b7292a0dd0fdc4332843f2558a8c3b6709eaa4e0ed674fbe9ab5216a2  events/how-we-choose-story-images/0019-rewrite.sha256
 38e7926829dbd0d131baa77f7922195a51d708f914c67ce1f3ce2f30cf5fd932  events/how-we-redrew-moris-uncanny-valley-graph/0001-draft.json
 d42fe647977663baac1b1297d765e9989200ceca5a06b90c8b4610e8b5a14488  events/how-we-redrew-moris-uncanny-valley-graph/0001-draft.sha256
 e99f73c71d95b85f178e7d163c059c999237d257d0804347ba8d0c655d7b4434  events/how-we-redrew-moris-uncanny-valley-graph/0002-review.json
@@ -993,7 +995,7 @@ f355c4ca690051d2572015d323e881a6de4b24f7976535f8c4b6e4a661c9bac7  records/hirosh
 078f582754091019fb77af921c63947962b84c1a1b4ff7fd3b88c34f03d4a373  records/horizon-forbidden-west-aloy-skeletal-joints.json
 4a0d757c56dd6a449fc7b0e3166b0604b7437c6e7a3cad19f1e68824b62e5c74  records/how-we-checked-271-stories.json
 15bf4164b2e7850ba2fbf1429fe8fa004e395130b69bc3cdc993e4949246b160  records/how-we-checked-this-week-2026-11-28.json
-005a19f743212e4d86c96b6fe56cd9e77721f468184e19b4cf241a98e01cb705  records/how-we-choose-story-images.json
+29a31cfdd09f3d6a2bb01dc3f6cf670cc586a458bcb82e7f045765d93a8d5dea  records/how-we-choose-story-images.json
 3216d89e74bcedbe1042e7508f2eb1d5e26d5a7a6c4f20da986be478f7ac50cb  records/how-we-redrew-moris-uncanny-valley-graph.json
 6fc7ef806b46bc3a5a2584601443b5bdce8b3f9a7e3100bda0bcc3e441046049  records/human-virtual-influencer-health-supplement-eye-tracking.json
 b92b458b4f643de8cf9927e327928c7863356b627f0c7b79c1c3ba95e27cfba2  records/human-virtual-influencer-images-appearance-dissatisfaction.json
@@ -1330,7 +1332,7 @@ e1f05cdf7e98cc7939a210a542713561efae3c8d43f8c7c07cddfa7158c5b060  releases/main-
 25d2890dc206bb9f8e1b447b805d889f9a1d89e7a51e96ed9b846d05a69f6943  releases/main-89.json
 2fdcc2d54c4253bbd521b1d1a20cb8b70092a8504592b55a3c7c190ad21c082e  releases/main-90.json
 5fa8edb452b16c72b09a8e6e67cc03e6313fe3e16c78ea99543fcbedb876a3e6  releases/main-91.json
-aaa0c236a904aa50aee05e79d0fc02b4877d6c32da838fe62264c2e9e544e343  rights.json
+caebfb2a4b61732ed0bd94207528899449ff27dc2dc7dfec6a36a9428f69d2a1  rights.json
 b11bd0987ec5924d73866600c8b57d8a409f51e390e7e651b8175c2307c8ce2a  stories/abba-voyage-ilm-lasers-reflect-digital-costumes.md
 a78a71e9164ee1187c55c9f89937c1f231539e30d1f906df73a6ac137094c002  stories/adobe-project-morpheus-ai-frame-level-face-editing.md
 e983d5c95a999364279148568a406eccc4519bc32eab45b9ca63e76e79d49f34  stories/aerie-real-no-ai-pledge-pamela-anderson.md
@@ -1449,7 +1451,7 @@ eeef684ef16b9a718f8c690a06df72fddd92b52bad2cb9d266feeb16de7ca5aa  stories/hirosh
 f88221d50fc9ac73bb53e9848dcec572f4083e0e57e2745993c8233b0b188950  stories/horizon-forbidden-west-aloy-skeletal-joints.md
 1004c928ef606231f0fb32fe29b42b4997eb30fcb34ade8d9d25fdb52a13b66a  stories/how-we-checked-271-stories.md
 b8657e344196d2e0b8590da8fd94b6f87e5c6fe0f8689c564d75b73830dfec73  stories/how-we-checked-this-week-2026-11-28.md
-566e19800f87f6f9328f02bde6af7a12f0b845011cc1b7cffb61a5f8f0faf253  stories/how-we-choose-story-images.md
+059d113c240fa0156e038a444e5dcc1e1068a585bb7b88f6615b77a0187e0df3  stories/how-we-choose-story-images.md
 317094c3927aff4421ec025ca1490729c79c0414beda7fc000f5cbd0ab489c03  stories/how-we-redrew-moris-uncanny-valley-graph.md
 7c8cd098f621b091cf3893109975dd106c3ab26dc9948592739d9138344c8437  stories/human-virtual-influencer-health-supplement-eye-tracking.md
 121f45072cb0a4fec68f9de45ce225754961c3f1836f05f07a7f65c6862eebd9  stories/human-virtual-influencer-images-appearance-dissatisfaction.md

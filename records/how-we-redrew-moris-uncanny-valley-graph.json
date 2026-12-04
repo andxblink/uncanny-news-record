@@ -1759,7 +1759,8 @@
     "events/how-we-redrew-moris-uncanny-valley-graph/0009-rewrite.json",
     "events/how-we-redrew-moris-uncanny-valley-graph/0010-review.json",
     "events/how-we-redrew-moris-uncanny-valley-graph/0011-rewrite.json",
-    "events/how-we-redrew-moris-uncanny-valley-graph/0012-review.json"
+    "events/how-we-redrew-moris-uncanny-valley-graph/0012-review.json",
+    "events/how-we-redrew-moris-uncanny-valley-graph/0013-rewrite.json"
   ],
   "findings": {
     "44b089735e0ca0b33ecd": {
@@ -1787,6 +1788,8 @@
       "evidence": null,
       "flaggedAt": "2026-12-03T14:22:31.489000Z",
       "id": "6a14f56897faa0fbc4f5",
+      "rewrite": "events/how-we-redrew-moris-uncanny-valley-graph/0013-rewrite.json",
+      "rewrittenAt": "2026-12-03T14:23:25.043000Z",
       "source": "https://uncanny.news/stories/agatha-christie-bbc-maestro-actor-speech-conversion/",
       "verdict": "partly"
     },
@@ -1835,6 +1838,8 @@
       "evidence": null,
       "flaggedAt": "2026-12-03T14:22:31.489000Z",
       "id": "c9e086414067703a533b",
+      "rewrite": "events/how-we-redrew-moris-uncanny-valley-graph/0013-rewrite.json",
+      "rewrittenAt": "2026-12-03T14:23:25.043000Z",
       "source": "https://uncanny.news/stories/how-we-redrew-moris-uncanny-valley-graph/",
       "verdict": "partly"
     },

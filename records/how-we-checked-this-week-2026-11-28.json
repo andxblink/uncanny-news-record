@@ -2044,7 +2044,8 @@
     "events/how-we-checked-this-week-2026-11-28/0014-review.json",
     "events/how-we-checked-this-week-2026-11-28/0015-amendment-live.json",
     "events/how-we-checked-this-week-2026-11-28/0016-rewrite.json",
-    "events/how-we-checked-this-week-2026-11-28/0017-review.json"
+    "events/how-we-checked-this-week-2026-11-28/0017-review.json",
+    "events/how-we-checked-this-week-2026-11-28/0018-rewrite.json"
   ],
   "findings": {
     "41bdabcb01537d8798ec": {
@@ -2092,6 +2093,8 @@
       "evidence": "This holds for the 512 findings from the 28 November audit, which the process page dates to when their packet was sent for routing to the writer. For the 37 findings on the 13 newer stories the process page says the timestamp records the review event, and in the record each of those findings carries exactly its review's time, so the sentence does not cover every finding.",
       "flaggedAt": "2026-12-04T16:23:32.339000Z",
       "id": "7e7d9e1150d7c9d68a3f",
+      "rewrite": "events/how-we-checked-this-week-2026-11-28/0018-rewrite.json",
+      "rewrittenAt": "2026-12-04T16:26:08.073000Z",
       "source": "https://uncanny.news/process/",
       "verdict": "partly"
     },
@@ -2153,10 +2156,6 @@
   "originalDate": "2026-11-28",
   "publishedDate": "2026-11-28",
   "sources": [
-    "https://github.com/andxblink/uncanny-news-record/tree/1b615d47699131e7aecb4c3f08b2e8dae190bba2",
-    "https://github.com/andxblink/uncanny-news-record/blob/1b615d47699131e7aecb4c3f08b2e8dae190bba2/events/avatar-valence-workplace-ageism-embodiment/0003-rewrite.json",
-    "https://uncanny.news/process/snapshots/main-65-weekly-trends.json",
-    "https://github.com/andxblink/uncanny-news-record",
     "https://uncanny.news/process/"
   ],
   "writer": "Claude Opus 5.5",

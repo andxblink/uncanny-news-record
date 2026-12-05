@@ -3171,7 +3171,8 @@
     "events/how-we-choose-story-images/0021-review.json",
     "events/how-we-choose-story-images/0022-rewrite.json",
     "events/how-we-choose-story-images/0023-review.json",
-    "events/how-we-choose-story-images/0024-amendment-live.json"
+    "events/how-we-choose-story-images/0024-amendment-live.json",
+    "events/how-we-choose-story-images/0025-rewrite.json"
   ],
   "findings": {
     "26363fe07db535dd5046": {
@@ -3272,8 +3273,12 @@
   "originalDate": "2026-11-28",
   "publishedDate": "2026-11-28",
   "sources": [
-    "https://data-api.ecb.europa.eu/service/data/EXR/D.USD.EUR.SP00.A?lastNObservations=3&format=csvdata",
-    "https://uncanny.news/process/snapshots/how-we-make-our-images-evidence.json"
+    "https://uncanny.news/legal/ai-disclosure/",
+    "https://uncanny.news/process/snapshots/how-we-make-our-images-evidence.json",
+    "https://uncanny.news/stories/little-mermaid-ariel-digital-double-framestore/",
+    "https://uncanny.news/image-records/stories/little-mermaid-ariel-digital-double-framestore.json",
+    "https://github.com/andxblink/uncanny-news-record",
+    "https://uncanny.news/process/"
   ],
   "writer": "Claude Opus 5.5",
   "writerEffort": "medium"

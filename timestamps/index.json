@@ -734,5 +734,38 @@
     "sha256": "d0d04b6d71efffa51d7e4838b0b1b75a5d3912545911ef7a24e6f4594146ffc9",
     "status": "anchored",
     "target": "releases/main-93.json"
+  },
+  "main-95.json": {
+    "calendars": [
+      "https://alice.btc.calendar.opentimestamps.org",
+      "https://bob.btc.calendar.opentimestamps.org",
+      "https://btc.calendar.catallaxy.com",
+      "https://finney.calendar.eternitywall.com"
+    ],
+    "sha256": "843f7e9a0722c0f369ad73930db4cf185d89b63b5299346595b98219f9557f6f",
+    "status": "pending",
+    "target": "releases/main-95.json"
+  },
+  "main-96.json": {
+    "calendars": [
+      "https://alice.btc.calendar.opentimestamps.org",
+      "https://bob.btc.calendar.opentimestamps.org",
+      "https://btc.calendar.catallaxy.com",
+      "https://finney.calendar.eternitywall.com"
+    ],
+    "sha256": "ba093710bc63aa629fd5efd0b2c848dcc443bf2ad1a03191778d0fd2699079e0",
+    "status": "pending",
+    "target": "releases/main-96.json"
+  },
+  "main-97.json": {
+    "calendars": [
+      "https://alice.btc.calendar.opentimestamps.org",
+      "https://bob.btc.calendar.opentimestamps.org",
+      "https://btc.calendar.catallaxy.com",
+      "https://finney.calendar.eternitywall.com"
+    ],
+    "sha256": "ba4f9ddec215a94fb41b44b4841386782498597f716d3cc8eb62d9747b293e34",
+    "status": "pending",
+    "target": "releases/main-97.json"
   }
 }

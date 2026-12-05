@@ -1,6 +1,6 @@
 # YouTube starts rolling out a tool that flags AI copies of artists' singing voices
 
-YouTube says its new tool scans for AI-generated content that imitates a participating artist's singing voice and lets the artist choose removal or not.
+YouTube says its tool scans for AI-generated content imitating a participating artist's singing voice and lets the artist choose whether to request removal.
 
 YouTube says it is starting to roll out a tool that looks for AI-generated content imitating an artist's singing voice. The company announced it in a [YouTube Blog post](https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/) on 4 December 2026 by Waleed Diab, its Global Head of Recorded Music Business Development. The tool is for artists and their representatives. The post gives no dates, regions or sign-up details for the rollout.
 

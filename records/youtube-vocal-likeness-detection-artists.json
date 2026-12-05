@@ -269,7 +269,8 @@
   "checkerEffort": "high",
   "events": [
     "events/youtube-vocal-likeness-detection-artists/0001-draft.json",
-    "events/youtube-vocal-likeness-detection-artists/0002-review.json"
+    "events/youtube-vocal-likeness-detection-artists/0002-review.json",
+    "events/youtube-vocal-likeness-detection-artists/0003-rewrite.json"
   ],
   "findings": {
     "2cb3f4c44785060b9f22": {
@@ -277,6 +278,8 @@
       "evidence": "The scanning part matches the post. But the post says the artist chooses whether to request removal or leave the content up, not whether it is removed; the story's own body stresses that a match removes nothing and that YouTube's handling of requests is unknown, so 'choose removal' overstates the artist's control. Suggested fix: 'lets the artist choose whether to request removal'.",
       "flaggedAt": "2026-12-05T06:08:27.677000Z",
       "id": "2cb3f4c44785060b9f22",
+      "rewrite": "events/youtube-vocal-likeness-detection-artists/0003-rewrite.json",
+      "rewrittenAt": "2026-12-05T06:10:02.665000Z",
       "source": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/",
       "verdict": "partly"
     }
@@ -284,11 +287,7 @@
   "originalDate": "2026-12-04",
   "publishedDate": "2026-12-05",
   "sources": [
-    "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/",
-    "https://support.google.com/youtube/answer/16440338?hl=en",
-    "https://blog.youtube/news-and-events/made-on-youtube-2025/",
-    "https://blog.youtube/news-and-events/youtube-likeness-detection-ai-protection/",
-    "https://blog.youtube/news-and-events/youtube-music-ai-labels/"
+    "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/"
   ],
   "writer": "Claude Opus 5.5",
   "writerEffort": "medium"

@@ -22,7 +22,7 @@ The person who watched the results was the author, who also led the project and 
 
 The author then added measured amounts of similar flaws to the videos on purpose. At the strength at which a person first noticed them, they changed the lip readers' scores by about a thirtieth of the improvement the training had brought, or less. Blurring the untouched character's mouth even made it easier for both readers to read. A lip reader used to steer training would therefore not punish, and might reward, the very softness a person objects to, the paper concludes.
 
-The author traced the twitch to the way LatentSync places the face: it locates the face afresh in every frame, so the redrawn area jumped by about two pixels from frame to frame. Smoothing those positions over neighbouring frames removed most of it. Other changes removed a stutter, visible joins between video segments, and the blurred mouth, partly by lighting the character so its teeth show.
+The author traced the twitch to the way LatentSync places the face: it locates the face afresh in every frame, so the redrawn area jumped by about two pixels from frame to frame. Smoothing those positions over neighbouring frames removed most of it. Other changes reduced a stutter and visible joins between video segments, and made the blurred mouth clearer, partly by lighting the character so its teeth show. The mouth still stayed softer than in the engine's own render, and the upper teeth remained faint in some examples.
 
 ## Limits
 

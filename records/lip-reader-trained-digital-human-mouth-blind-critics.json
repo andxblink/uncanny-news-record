@@ -561,7 +561,8 @@
     "events/lip-reader-trained-digital-human-mouth-blind-critics/0003-publication.json",
     "events/lip-reader-trained-digital-human-mouth-blind-critics/0004-live-check.json",
     "events/lip-reader-trained-digital-human-mouth-blind-critics/0005-rewrite.json",
-    "events/lip-reader-trained-digital-human-mouth-blind-critics/0006-review.json"
+    "events/lip-reader-trained-digital-human-mouth-blind-critics/0006-review.json",
+    "events/lip-reader-trained-digital-human-mouth-blind-critics/0007-rewrite.json"
   ],
   "findings": {
     "5f8072b48c3a8e70e358": {
@@ -569,6 +570,8 @@
       "evidence": "The fixes and the teeth-revealing lighting are as described, but the paper shows reduction rather than removal: chunk-start flicker fell from 2.77 to 2.12, every neural system keeps only about half the render's detail so the mouth stays softer than the render, and upper teeth remain faint on some lines. Its proposed human study is meant to test whether the fixes removed the defects, so 'reduced' fits the evidence better than 'removed'.",
       "flaggedAt": "2026-12-04T07:23:44.832000Z",
       "id": "5f8072b48c3a8e70e358",
+      "rewrite": "events/lip-reader-trained-digital-human-mouth-blind-critics/0007-rewrite.json",
+      "rewrittenAt": "2026-12-04T07:25:22.519000Z",
       "source": "https://arxiv.org/html/2612.05183v1",
       "verdict": "partly"
     }

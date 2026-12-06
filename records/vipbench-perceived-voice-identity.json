@@ -223,6 +223,230 @@
       "id": "24d4c47482360ae04f25",
       "source": "https://uncanny.news/legal/ai-disclosure/",
       "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:50:40.022000Z",
+      "claim": "VIPBench: listeners often hear a voice clone as a different person",
+      "evidence": "Table 10 records a different-person answer in 40.7% of responses to a recording paired with a clone of its speaker.",
+      "id": "e7620c914fdb355a64ea",
+      "source": "https://arxiv.org/pdf/2611.05638v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:50:40.022000Z",
+      "claim": "A Northwestern benchmark of 124,876 listener judgments finds that voice clones split listeners and that speaker models only partly match human hearing.",
+      "evidence": "The abstract gives the judgment count, the Northwestern affiliations and the gap between listener agreement and model predictions.",
+      "id": "2c41bcb2d1e4a584abe1",
+      "source": "https://arxiv.org/pdf/2611.05638v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:50:40.022000Z",
+      "claim": "The initial benchmark data release was May 6, 2026.",
+      "evidence": "The authors’ changelog dates the initial v1.0 dataset to May 6, the expanded v1.1 to September 30, and the camera-ready v1.2 documentation to November 3.",
+      "id": "b7c92f7554a97208f563",
+      "source": "https://huggingface.co/datasets/sendfuze/vipbench/blob/main/CHANGELOG.md",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:50:40.022000Z",
+      "claim": "Listeners answered different in 41% of same-speaker clone trials.",
+      "evidence": "Table 10, type 3, reports 40.7% of responses against the identity label. This counts decisions, not unique listeners.",
+      "id": "63717a2a093f41388bb7",
+      "source": "https://arxiv.org/pdf/2611.05638v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:50:40.022000Z",
+      "claim": "Xudong Tang and Matthew Groh of Northwestern wrote the VIPBench paper.",
+      "evidence": "The title page lists both authors and their Northwestern affiliations.",
+      "id": "f35ad5d90437cd1e7850",
+      "source": "https://arxiv.org/pdf/2611.05638v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:50:40.022000Z",
+      "claim": "The paper was posted November 3, 2026 and identifies the NeurIPS evaluations and datasets track.",
+      "evidence": "The v1 submission history gives November 3. The authors report acceptance as a track poster.",
+      "id": "a60da0cc4105928ad4db",
+      "source": "https://arxiv.org/abs/2611.05638v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:50:40.022000Z",
+      "claim": "Conventional speaker benchmarks test recording labels. The authors distinguish that target from perceived identity and cite implications for rights, security and everyday life.",
+      "evidence": "The abstract and introduction distinguish the source identity from the identity heard by a listener.",
+      "id": "9154d9e47883bdd39cf9",
+      "source": "https://arxiv.org/pdf/2611.05638v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:50:40.022000Z",
+      "claim": "There were 124,876 same-or-different judgments from 1,290 English-speaking listeners on 9,800 pairs.",
+      "evidence": "Sections 3.1 and 3.2 and Table 2 distinguish responses, listeners and pairs.",
+      "id": "e31c3cb53225f11b9041",
+      "source": "https://arxiv.org/pdf/2611.05638v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:50:40.022000Z",
+      "claim": "The 100 public figures speak American English, with balance across five dialect groups, two genders and two age brackets.",
+      "evidence": "Section 3.1 assigns five celebrity speakers to each of 20 cells. The authors describe the five sociophonetic categories as coarse sampling groups.",
+      "id": "b84d5bb8b09722781dd9",
+      "source": "https://arxiv.org/pdf/2611.05638v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:50:40.022000Z",
+      "claim": "Real clips came from public interviews and podcasts. Cartesia Sonic 3 produced the clones and two-speaker morphs.",
+      "evidence": "Sections 3.1 and 9.2 describe the conversational excerpts and the commercial system's cloning and voice-mixing functions.",
+      "id": "d1bc36d8755ecf0bf42c",
+      "source": "https://arxiv.org/pdf/2611.05638v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:50:40.022000Z",
+      "claim": "An institutional review board approved the use of public figures' voices for cloning. Listeners were recruited through Centaur AI and consented.",
+      "evidence": "Sections 3 and 9.3 separately describe the protocol and participant consent.",
+      "id": "68d8609ebf4018672b96",
+      "source": "https://arxiv.org/pdf/2611.05638v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:50:40.022000Z",
+      "claim": "Different recordings of one real speaker received a mean same-person share of 0.69 per pair.",
+      "evidence": "Table 2 gives this mean for the 400 type-2 pairs.",
+      "id": "ab6d6241668e2e6d6324",
+      "source": "https://arxiv.org/pdf/2611.05638v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:50:40.022000Z",
+      "claim": "A real recording paired with its speaker's clone received a mean same-person share of 0.59 per pair.",
+      "evidence": "Table 2 gives this mean for the 400 type-3 pairs.",
+      "id": "7449690bcb6c9bb5b4a4",
+      "source": "https://arxiv.org/pdf/2611.05638v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:50:40.022000Z",
+      "claim": "For the 400 clone pairs, 26% had a different-person majority and 16% tied.",
+      "evidence": "Table 10 reports 26.0% and 15.8% of pairs respectively.",
+      "id": "3a1cd8d916c5d29d79ad",
+      "source": "https://arxiv.org/pdf/2611.05638v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:50:40.022000Z",
+      "claim": "The authors suggest a bank relying on recording labels would likely accept a clone. Their experiment measured listener judgments and model scores.",
+      "evidence": "The introduction uses a hypothetical bank to explain why perceived identity matters. The evaluation tasks compare model outputs with listeners and metadata.",
+      "id": "0bc5353bf022e4fdc0b4",
+      "source": "https://arxiv.org/pdf/2611.05638v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:50:40.022000Z",
+      "claim": "Eleven public speech models were assessed for agreement between similarity scores and human judgments.",
+      "evidence": "The evaluation uses embedding similarities and lists the eleven checkpoints in Table 14.",
+      "id": "dd119cf2c034c4de8c1b",
+      "source": "https://arxiv.org/pdf/2611.05638v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:50:40.022000Z",
+      "claim": "No model attained the ceiling determined by variability in listener judgments.",
+      "evidence": "The appendix estimates reliability by randomly dividing listeners and correcting split-half agreement. Table 3 compares models to that estimate.",
+      "id": "3531a50de628715d37fe",
+      "source": "https://arxiv.org/pdf/2611.05638v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:50:40.022000Z",
+      "claim": "Resemblyzer accounted for 61% of explainable variance and beat 72% of listeners in agreement with the majority.",
+      "evidence": "The main results give the fraction of the estimated ceiling. The listener comparison excludes tied pairs and reports majority agreement of 0.79.",
+      "id": "5993e496dcf0e25f9cc5",
+      "source": "https://arxiv.org/pdf/2611.05638v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:50:40.022000Z",
+      "claim": "Speaker-supervised models aligned better with listeners than self-supervised models.",
+      "evidence": "The Task 1 correlations in Table 3 separate the tested supervised and self-supervised groups.",
+      "id": "5ca0dc064c719eccb2d6",
+      "source": "https://arxiv.org/pdf/2611.05638v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:50:40.022000Z",
+      "claim": "On pairs of real recordings, resemblyzer had a 12% equal error rate against speaker labels but aligned with listeners as well as four models below 2%.",
+      "evidence": "Table 15 and its discussion give the genuine-pair EERs for Set A. The introduction explicitly compares those four supervised models with resemblyzer on perceptual alignment.",
+      "id": "1c946408b0e5f9427b66",
+      "source": "https://arxiv.org/pdf/2611.05638v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:50:40.022000Z",
+      "claim": "Speaker-label and listener judgments rank the three model types alike, while their within-supervised rankings diverge.",
+      "evidence": "The appendix compares metadata AUC and listener correlation on Set C. Resemblyzer leads on Task 1 and has the highest genuine-pair EER among the supervised models.",
+      "id": "6d76b32777955e7750ea",
+      "source": "https://arxiv.org/pdf/2611.05638v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:50:40.022000Z",
+      "claim": null,
+      "evidence": null,
+      "id": "6c1b9e460be542cc70c8",
+      "source": "https://arxiv.org/pdf/2611.05638v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:50:40.022000Z",
+      "claim": "The main set used one generator and the second-system check could not settle whether a result was system-specific.",
+      "evidence": "Section 9.2 identifies the unresolved result as the size of the Task 4 slope ratio and names CosyVoice 2 as the smaller replication.",
+      "id": "735a484d4df30ea0b705",
+      "source": "https://arxiv.org/pdf/2611.05638v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:50:40.022000Z",
+      "claim": "The authors discuss fraudulent calls and withhold advice on making clones more convincing.",
+      "evidence": "Section 9.3 identifies this misuse and distinguishes release of verification details from guidance to improve deception.",
+      "id": "b66b0b88c6e707f301b8",
+      "source": "https://arxiv.org/pdf/2611.05638v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:50:40.022000Z",
+      "claim": "The paper acknowledges VeryAI funding and support and declares no competing interests.",
+      "evidence": "Both statements appear in the acknowledgments immediately after section 9.3.",
+      "id": "c51cb6588a916d9258b4",
+      "source": "https://arxiv.org/pdf/2611.05638v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:50:40.022000Z",
+      "claim": "The planned Berlin publication date is November 28, 2026.",
+      "evidence": "The dated article metadata agrees with the Berlin calendar day at review. Actual activation requires a release receipt.",
+      "id": "dd282e4a7ca0862c8b23",
+      "source": "https://uncanny.news/process/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:50:40.022000Z",
+      "claim": null,
+      "evidence": null,
+      "id": "661dbd5908f2906394f1",
+      "source": "https://uncanny.news/legal/ai-disclosure/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:50:40.022000Z",
+      "claim": null,
+      "evidence": null,
+      "id": "24d4c47482360ae04f25",
+      "source": "https://uncanny.news/legal/ai-disclosure/",
+      "verdict": "supported"
     }
   ],
   "checker": "GPT-6.2 Astra",
@@ -230,7 +454,8 @@
   "events": [
     "events/vipbench-perceived-voice-identity/0001-draft.json",
     "events/vipbench-perceived-voice-identity/0002-review.json",
-    "events/vipbench-perceived-voice-identity/0003-rewrite.json"
+    "events/vipbench-perceived-voice-identity/0003-rewrite.json",
+    "events/vipbench-perceived-voice-identity/0004-review.json"
   ],
   "findings": {
     "0bc5353bf022e4fdc0b4": {

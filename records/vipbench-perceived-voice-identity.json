@@ -1044,7 +1044,8 @@
     "events/vipbench-perceived-voice-identity/0006-review.json",
     "events/vipbench-perceived-voice-identity/0007-rewrite.json",
     "events/vipbench-perceived-voice-identity/0008-review.json",
-    "events/vipbench-perceived-voice-identity/0009-publication.json"
+    "events/vipbench-perceived-voice-identity/0009-publication.json",
+    "events/vipbench-perceived-voice-identity/0010-live-check.json"
   ],
   "findings": {
     "08bbc7ab2a16693e73ee": {
@@ -1098,6 +1099,10 @@
       "verdict": "not supported"
     }
   },
+  "firstRelease": "main-99",
+  "firstVerifiedUTC": "2026-12-06T06:13:04.955428Z",
+  "latestRelease": "main-99",
+  "latestVerifiedUTC": "2026-12-06T06:13:04.955428Z",
   "originalDate": "2026-05-06",
   "publishedDate": "2026-12-06",
   "sources": [

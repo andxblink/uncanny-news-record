@@ -777,7 +777,8 @@
     "events/vipbench-perceived-voice-identity/0003-rewrite.json",
     "events/vipbench-perceived-voice-identity/0004-review.json",
     "events/vipbench-perceived-voice-identity/0005-rewrite.json",
-    "events/vipbench-perceived-voice-identity/0006-review.json"
+    "events/vipbench-perceived-voice-identity/0006-review.json",
+    "events/vipbench-perceived-voice-identity/0007-rewrite.json"
   ],
   "findings": {
     "08bbc7ab2a16693e73ee": {
@@ -785,6 +786,8 @@
       "evidence": "The paper tests eleven publicly available speech models that output embeddings compared by cosine similarity, but only six are supervised speaker models. The four self-supervised models and Whisper are general speech models not trained with speaker labels, so 'speaker-recognition models' misdescribes five of the eleven; 'speech models' would match the paper.",
       "flaggedAt": "2026-12-06T06:07:43.309000Z",
       "id": "08bbc7ab2a16693e73ee",
+      "rewrite": "events/vipbench-perceived-voice-identity/0007-rewrite.json",
+      "rewrittenAt": "2026-12-06T06:08:12.736000Z",
       "source": "https://arxiv.org/pdf/2611.05638v1",
       "verdict": "partly"
     },
@@ -832,9 +835,7 @@
   "originalDate": "2026-05-06",
   "publishedDate": "2026-12-06",
   "sources": [
-    "https://arxiv.org/abs/2611.05638v1",
-    "https://arxiv.org/pdf/2611.05638v1",
-    "https://huggingface.co/datasets/sendfuze/vipbench/blob/main/CHANGELOG.md"
+    "https://arxiv.org/pdf/2611.05638v1"
   ],
   "writer": "Claude Opus 5.5",
   "writerEffort": "medium"

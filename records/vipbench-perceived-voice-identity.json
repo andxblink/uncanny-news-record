@@ -455,7 +455,8 @@
     "events/vipbench-perceived-voice-identity/0001-draft.json",
     "events/vipbench-perceived-voice-identity/0002-review.json",
     "events/vipbench-perceived-voice-identity/0003-rewrite.json",
-    "events/vipbench-perceived-voice-identity/0004-review.json"
+    "events/vipbench-perceived-voice-identity/0004-review.json",
+    "events/vipbench-perceived-voice-identity/0005-rewrite.json"
   ],
   "findings": {
     "0bc5353bf022e4fdc0b4": {
@@ -500,8 +501,9 @@
     }
   },
   "originalDate": "2026-05-06",
-  "publishedDate": "2026-11-28",
+  "publishedDate": "2026-12-06",
   "sources": [
+    "https://arxiv.org/abs/2611.05638v1",
     "https://arxiv.org/pdf/2611.05638v1",
     "https://huggingface.co/datasets/sendfuze/vipbench/blob/main/CHANGELOG.md"
   ],

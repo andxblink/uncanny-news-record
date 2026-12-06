@@ -229,7 +229,8 @@
   "checkerEffort": "high",
   "events": [
     "events/vipbench-perceived-voice-identity/0001-draft.json",
-    "events/vipbench-perceived-voice-identity/0002-review.json"
+    "events/vipbench-perceived-voice-identity/0002-review.json",
+    "events/vipbench-perceived-voice-identity/0003-rewrite.json"
   ],
   "findings": {
     "0bc5353bf022e4fdc0b4": {
@@ -237,6 +238,8 @@
       "evidence": "The introduction offers a hypothetical bank and calls acceptance likely. The study measured listening judgments and model scores, not bank authentication decisions.",
       "flaggedAt": "2026-11-28T11:13:06.369000Z",
       "id": "0bc5353bf022e4fdc0b4",
+      "rewrite": "events/vipbench-perceived-voice-identity/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T11:46:12.577000Z",
       "source": "https://arxiv.org/pdf/2611.05638v1",
       "verdict": "partly"
     },
@@ -245,6 +248,8 @@
       "evidence": "Table 15 uses equal error rate at the threshold balancing false accepts and false rejects, on the genuine-recording subset. These figures are not general identification error rates.",
       "flaggedAt": "2026-11-28T11:13:06.369000Z",
       "id": "1c946408b0e5f9427b66",
+      "rewrite": "events/vipbench-perceived-voice-identity/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T11:46:12.577000Z",
       "source": "https://arxiv.org/pdf/2611.05638v1",
       "verdict": "partly"
     },
@@ -253,6 +258,8 @@
       "evidence": "The appendix reports a rank correlation of 0.84 between metadata AUC and perceptual correlation on non-morph pairs. Rankings diverged within the supervised group.",
       "flaggedAt": "2026-11-28T11:13:06.369000Z",
       "id": "6d76b32777955e7750ea",
+      "rewrite": "events/vipbench-perceived-voice-identity/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T11:46:12.577000Z",
       "source": "https://arxiv.org/pdf/2611.05638v1",
       "verdict": "partly"
     },
@@ -261,15 +268,17 @@
       "evidence": "November 3 dates the arXiv paper and version 1.2. The authors date the initial benchmark release to May 6, 2026 and the expanded release to September 30.",
       "flaggedAt": "2026-11-28T11:13:06.369000Z",
       "id": "b7c92f7554a97208f563",
+      "rewrite": "events/vipbench-perceived-voice-identity/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T11:46:12.577000Z",
       "source": "https://huggingface.co/datasets/sendfuze/vipbench/blob/main/CHANGELOG.md",
       "verdict": "not supported"
     }
   },
-  "originalDate": "2026-11-03",
+  "originalDate": "2026-05-06",
   "publishedDate": "2026-11-28",
   "sources": [
-    "https://arxiv.org/abs/2611.05638v1",
-    "https://arxiv.org/pdf/2611.05638v1"
+    "https://arxiv.org/pdf/2611.05638v1",
+    "https://huggingface.co/datasets/sendfuze/vipbench/blob/main/CHANGELOG.md"
   ],
   "writer": "Claude Opus 5.5",
   "writerEffort": "medium"

@@ -269,7 +269,8 @@
   "checkerEffort": "high",
   "events": [
     "events/audio-deepfake-datasets-trivial-shortcuts/0001-draft.json",
-    "events/audio-deepfake-datasets-trivial-shortcuts/0002-review.json"
+    "events/audio-deepfake-datasets-trivial-shortcuts/0002-review.json",
+    "events/audio-deepfake-datasets-trivial-shortcuts/0003-rewrite.json"
   ],
   "findings": {
     "1a428f820f59ef3d9833": {
@@ -277,6 +278,8 @@
       "evidence": "The two-threshold band rule, including the 0.8 to 3.1 second FakeOrReal example, applies to the scalar features duration, silence and loudness. For the spoken words the authors trained a cross-validated logistic regression on word-frequency vectors, not a simple threshold rule.",
       "flaggedAt": "2026-12-07T06:06:55.997000Z",
       "id": "1a428f820f59ef3d9833",
+      "rewrite": "events/audio-deepfake-datasets-trivial-shortcuts/0003-rewrite.json",
+      "rewrittenAt": "2026-12-07T06:07:24.465000Z",
       "source": "https://arxiv.org/pdf/2612.07089v1",
       "verdict": "partly"
     },
@@ -285,6 +288,8 @@
       "evidence": "Duration, silence and loudness were computed for every clip of the 2.9 million files. The spoken words were transcribed only for up to 10,000 clips per class and corpus, 364,377 clips in total, not for every clip.",
       "flaggedAt": "2026-12-07T06:06:55.997000Z",
       "id": "7d95f53f0f1f3c11848d",
+      "rewrite": "events/audio-deepfake-datasets-trivial-shortcuts/0003-rewrite.json",
+      "rewrittenAt": "2026-12-07T06:07:24.465000Z",
       "source": "https://arxiv.org/pdf/2612.07089v1",
       "verdict": "partly"
     }
@@ -292,7 +297,6 @@
   "originalDate": "2026-12-04",
   "publishedDate": "2026-12-07",
   "sources": [
-    "https://arxiv.org/abs/2612.07089",
     "https://arxiv.org/pdf/2612.07089v1"
   ],
   "writer": "Claude Opus 5.5",

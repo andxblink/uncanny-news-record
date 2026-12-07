@@ -10,9 +10,9 @@ A deepfake detector is software that listens to a recording and estimates whethe
 
 ## What the audit found
 
-The team measured simple properties of every clip in 20 widely used collections, 2.9 million files in total: how long each clip lasts, how much silence it contains, how loud it is, and what words are spoken. For each property they fitted the simplest possible rule, such as "call a clip fake if it lasts between 0.8 and 3.1 seconds".
+The team measured how long each clip lasts, how much silence it contains and how loud it is for every clip in 20 widely used collections, 2.9 million files in total. They also transcribed up to 10,000 clips per class, real or fake, in each collection, 364,377 clips in all, to check what words are spoken. For length, silence and loudness they fitted the simplest possible rule, such as "call a clip fake if it lasts between 0.8 and 3.1 seconds". For the spoken words they trained a basic statistical model that counts which words appear, and tested it on clips it had not seen.
 
-They report each rule's equal error rate. In plain words, this is the share of mistakes at the setting where the rule wrongly calls real clips fake exactly as often as it wrongly calls fake clips real. A rule no better than a coin toss scores 50 percent. Lower means the property gives the answer away.
+They report each test's equal error rate. In plain words, this is the share of mistakes at the setting where the test wrongly calls real clips fake exactly as often as it wrongly calls fake clips real. A test no better than a coin toss scores 50 percent. Lower means the property gives the answer away.
 
 In 15 of the 20 collections, at least one single property reached 35 percent or lower. Silence before the speech starts sorted one collection, MLAAD with its paired real recordings, at 2.9 percent. In FakeOrReal, a popular collection, fake clips last 2.3 seconds on average and real ones 5.2 seconds, so length alone reached 16.1 percent. The spoken words alone reached 9.6 percent there, because the real and fake clips read different kinds of text. Combining the simple properties brought four collections below 10 percent.
 

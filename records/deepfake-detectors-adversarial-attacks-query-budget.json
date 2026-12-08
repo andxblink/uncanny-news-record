@@ -278,9 +278,14 @@
   "events": [
     "events/deepfake-detectors-adversarial-attacks-query-budget/0001-draft.json",
     "events/deepfake-detectors-adversarial-attacks-query-budget/0002-review.json",
-    "events/deepfake-detectors-adversarial-attacks-query-budget/0003-publication.json"
+    "events/deepfake-detectors-adversarial-attacks-query-budget/0003-publication.json",
+    "events/deepfake-detectors-adversarial-attacks-query-budget/0004-live-check.json"
   ],
   "findings": {},
+  "firstRelease": "main-102",
+  "firstVerifiedUTC": "2026-12-08T06:12:04.215933Z",
+  "latestRelease": "main-102",
+  "latestVerifiedUTC": "2026-12-08T06:12:04.215933Z",
   "originalDate": "2026-12-06",
   "publishedDate": "2026-12-08",
   "sources": [

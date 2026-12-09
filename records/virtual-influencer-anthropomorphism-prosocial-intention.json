@@ -1,9 +1,198 @@
 {
-  "assessments": [],
-  "events": [
-    "events/virtual-influencer-anthropomorphism-prosocial-intention/0001-draft.json"
+  "assessments": [
+    {
+      "checkedAt": "2026-11-28T11:35:18.827000Z",
+      "claim": "Survey ties human-like virtual activists to green intentions through parasocial bonds",
+      "evidence": "Tables 5 and 6 link human-likeness ratings, one-sided attachment and environmental intentions in a survey.",
+      "id": "cf97e48326da4b3dbc9f",
+      "source": "https://doi.org/10.3389/fpsyg.2026.1899105",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:18.827000Z",
+      "claim": "A Frontiers in Psychology study of 209 Prolific respondents links virtual influencers' perceived human likeness to intentions to act for the environment.",
+      "evidence": "Sections 3.1 and 4.2 identify 209 retained Prolific respondents and describe the model relating perceived human qualities to intended environmental action. The description is one sentence of 153 characters.",
+      "id": "47d0eca379276b3738e0",
+      "source": "https://doi.org/10.3389/fpsyg.2026.1899105",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:18.827000Z",
+      "claim": "Lan Su, Xiaolong Pan and Xinyao Duan represent Quanzhou Normal University, Monash University Malaysia and Universiti Malaya, respectively.",
+      "evidence": "The article’s byline assigns each named author to the corresponding numbered affiliation.",
+      "id": "4b7818b6f77afc918116",
+      "source": "https://doi.org/10.3389/fpsyg.2026.1899105",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:18.827000Z",
+      "claim": "The finding describes people who follow virtual-influencer accounts.",
+      "evidence": "Section 3.1 allowed people who had seen or followed an influencer or activist. Viewing was enough, so follower status is unverified for the full sample.",
+      "id": "6a20f8f042ec2e6400a7",
+      "source": "https://doi.org/10.3389/fpsyg.2026.1899105",
+      "verdict": "partly"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:18.827000Z",
+      "claim": "Human likeness combines appearance, moral virtue, cognition and emotional qualities. The model relates these to a perceived personal bond, attitudes, environmental self-identity and intention.",
+      "evidence": "Section 2 distinguishes human form and expression, moral attributes, thought and reasoning, and perceived feelings. Figure 1 and Table 2 identify the other constructs and their questionnaire measures.",
+      "id": "60dd98647dd4f661e2ec",
+      "source": "https://doi.org/10.3389/fpsyg.2026.1899105",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:18.827000Z",
+      "claim": "Prolific participants from multiple countries completed an English questionnaire. The invitation mentioned Lil Miquela and screened for seeing or following such a figure in the prior six months.",
+      "evidence": "Section 3.1 gives the invitation example, survey language and eligibility question. Table 1 lists the US, China and other nationalities.",
+      "id": "866ae64df1d9cc6be2f6",
+      "source": "https://doi.org/10.3389/fpsyg.2026.1899105",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:18.827000Z",
+      "claim": "Of 299 responses, 209 remained and 41.63 percent identified as male.",
+      "evidence": "Section 3.1 describes eligibility, completion-code and time exclusions. Table 1 records 87 men among 209 retained responses, or 41.63 percent.",
+      "id": "fe008615b68a837bd93b",
+      "source": "https://doi.org/10.3389/fpsyg.2026.1899105",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:18.827000Z",
+      "claim": "Anthropomorphism significantly increased parasocial interaction and attitudes. Interaction predicted attitudes, environmental identity and prosocial intention.",
+      "evidence": "Table 5 supports the direction and significance of these estimated paths. Section 6 acknowledges that the single-wave design cannot establish that perceived likeness increased either response.",
+      "id": "38ac6c2d47a7161f9c48",
+      "source": "https://doi.org/10.3389/fpsyg.2026.1899105",
+      "verdict": "partly"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:18.827000Z",
+      "claim": "Both attitudes and environmental self-identity predicted intention and partially mediated the link with parasocial interaction.",
+      "evidence": "Tables 5 and 6 report direct predictors and positive indirect paths through each mediator, with a remaining direct link from parasocial interaction.",
+      "id": "37d400297f98af5a60d4",
+      "source": "https://doi.org/10.3389/fpsyg.2026.1899105",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:18.827000Z",
+      "claim": "The model R² was 0.677 for intention and 0.180 for environmental identity.",
+      "evidence": "Section 4.2 assigns these explained-variance values to the two named outcomes.",
+      "id": "df4753ff1730b30e0ebe",
+      "source": "https://doi.org/10.3389/fpsyg.2026.1899105",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:18.827000Z",
+      "claim": "The fuzzy-set analysis classified environmental self-identity as necessary for high intention, with consistency 0.984.",
+      "evidence": "Section 4.3.2 and Table 7 give this consistency for high intention within the analyzed sample.",
+      "id": "af691398a8bb787feef4",
+      "source": "https://doi.org/10.3389/fpsyg.2026.1899105",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:18.827000Z",
+      "claim": "Purposive sampling, prior familiarity, a cross-sectional design and an intention measure limit inference about other people, causation and action.",
+      "evidence": "Sections 3.1 and 6 describe the recruitment restrictions and single survey. Table 2 lists reported intentions rather than observed actions.",
+      "id": "9344c148db4bd2afbcba",
+      "source": "https://doi.org/10.3389/fpsyg.2026.1899105",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:18.827000Z",
+      "claim": "The proposed pathway extends beyond commercial persuasion and depends on whether people already see themselves as environmentally minded.",
+      "evidence": "The discussion extends the model to activism. Identity and intention were recorded together. Table 7 supports an identity association, but the survey did not establish when respondents acquired that identity.",
+      "id": "5ef150dd17c036168fdb",
+      "source": "https://doi.org/10.3389/fpsyg.2026.1899105",
+      "verdict": "partly"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:18.827000Z",
+      "claim": "Topic: Human likeness",
+      "evidence": "The centered lettering reads “Human likeness” on a full-bleed pale gradient. The topic wording identifies the complete visible subject.",
+      "id": "7678ca3c59b628f0016c",
+      "source": "https://doi.org/10.3389/fpsyg.2026.1899105",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:18.827000Z",
+      "claim": null,
+      "evidence": null,
+      "id": "29d0fc0b8cc9b8363eab",
+      "source": "https://doi.org/10.3389/fpsyg.2026.1899105",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:18.827000Z",
+      "claim": "The planned Berlin publication date is 2026-11-28.",
+      "evidence": "The date entered for this edition matches the Berlin calendar day of review. Actual publication requires a release record.",
+      "id": "206f05f4d14d79aa8118",
+      "source": "https://uncanny.news/process/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:18.827000Z",
+      "claim": "From anthropomorphism to prosocial intention: a PLS-SEM and fsQCA study of virtual influencers appeared in Frontiers in Psychology on 2026-07-28.",
+      "evidence": "The publisher gives this title and date under Original Research, with an acceptance date and named reviewers. Crossref independently records the online publication date.",
+      "id": "2944bcca84b6a00b9eb4",
+      "source": "https://doi.org/10.3389/fpsyg.2026.1899105",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:18.827000Z",
+      "claim": "The published article is open access under CC BY 4.0.",
+      "evidence": "Crossref’s license entry specifies the version of record and links the Attribution 4.0 International terms with no delay.",
+      "id": "8978253eac3f7695e51f",
+      "source": "https://api.crossref.org/works/10.3389/fpsyg.2026.1899105",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:18.827000Z",
+      "claim": "The original research date is 2026-07-28.",
+      "evidence": "The publisher’s online publication field gives this date. Submission and acceptance are separate milestones. No earlier public release of these results was identified.",
+      "id": "abd1e4881000ce43aea3",
+      "source": "https://api.crossref.org/works/10.3389/fpsyg.2026.1899105",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:18.827000Z",
+      "claim": "The study recruitment notice preceded the journal report.",
+      "evidence": "Section 3.1 dates the Prolific posting to 12 December 2024. It invited participants and did not report findings.",
+      "id": "c1c3c8b74cf3720a1602",
+      "source": "https://doi.org/10.3389/fpsyg.2026.1899105",
+      "verdict": "supported"
+    }
   ],
-  "findings": {},
+  "checker": "GPT-6.2 Astra",
+  "checkerEffort": "high",
+  "events": [
+    "events/virtual-influencer-anthropomorphism-prosocial-intention/0001-draft.json",
+    "events/virtual-influencer-anthropomorphism-prosocial-intention/0002-review.json"
+  ],
+  "findings": {
+    "38ac6c2d47a7161f9c48": {
+      "claim": "Anthropomorphism significantly increased parasocial interaction and attitudes. Interaction predicted attitudes, environmental identity and prosocial intention.",
+      "evidence": "Table 5 supports the direction and significance of these estimated paths. Section 6 acknowledges that the single-wave design cannot establish that perceived likeness increased either response.",
+      "flaggedAt": "2026-11-28T11:35:18.827000Z",
+      "id": "38ac6c2d47a7161f9c48",
+      "source": "https://doi.org/10.3389/fpsyg.2026.1899105",
+      "verdict": "partly"
+    },
+    "5ef150dd17c036168fdb": {
+      "claim": "The proposed pathway extends beyond commercial persuasion and depends on whether people already see themselves as environmentally minded.",
+      "evidence": "The discussion extends the model to activism. Identity and intention were recorded together. Table 7 supports an identity association, but the survey did not establish when respondents acquired that identity.",
+      "flaggedAt": "2026-11-28T11:35:18.827000Z",
+      "id": "5ef150dd17c036168fdb",
+      "source": "https://doi.org/10.3389/fpsyg.2026.1899105",
+      "verdict": "partly"
+    },
+    "6a20f8f042ec2e6400a7": {
+      "claim": "The finding describes people who follow virtual-influencer accounts.",
+      "evidence": "Section 3.1 allowed people who had seen or followed an influencer or activist. Viewing was enough, so follower status is unverified for the full sample.",
+      "flaggedAt": "2026-11-28T11:35:18.827000Z",
+      "id": "6a20f8f042ec2e6400a7",
+      "source": "https://doi.org/10.3389/fpsyg.2026.1899105",
+      "verdict": "partly"
+    }
+  },
   "originalDate": "2026-07-28",
   "publishedDate": "2026-11-28",
   "sources": [

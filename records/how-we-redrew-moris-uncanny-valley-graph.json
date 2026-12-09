@@ -4310,7 +4310,8 @@
     "events/how-we-redrew-moris-uncanny-valley-graph/0024-rewrite.json",
     "events/how-we-redrew-moris-uncanny-valley-graph/0025-review.json",
     "events/how-we-redrew-moris-uncanny-valley-graph/0026-rewrite.json",
-    "events/how-we-redrew-moris-uncanny-valley-graph/0027-review.json"
+    "events/how-we-redrew-moris-uncanny-valley-graph/0027-review.json",
+    "events/how-we-redrew-moris-uncanny-valley-graph/0028-rewrite.json"
   ],
   "findings": {
     "443f064cf412c782d6e6": {
@@ -4318,6 +4319,8 @@
       "evidence": null,
       "flaggedAt": "2026-12-09T07:14:18.372000Z",
       "id": "443f064cf412c782d6e6",
+      "rewrite": "events/how-we-redrew-moris-uncanny-valley-graph/0028-rewrite.json",
+      "rewrittenAt": "2026-12-09T07:23:42.513000Z",
       "source": "https://uncanny.news/process/snapshots/mori/source-chronicle.json",
       "verdict": "partly"
     },
@@ -4366,6 +4369,8 @@
       "evidence": "The operator quotations match human-origin messages, Lead’s “a plain black colon” is attributed to Lead, and the notes quote the report’s earlier wording. But the Images and rights section quotes “plain dark colon” as Lead’s, and those words are the chronicle’s own summary of Lead’s proposal, not Lead’s message, which said “a plain black colon”. That quotation is neither the operator’s words nor Lead’s.",
       "flaggedAt": "2026-12-09T07:14:18.372000Z",
       "id": "a5ea6bc6ce1b82fd3c84",
+      "rewrite": "events/how-we-redrew-moris-uncanny-valley-graph/0028-rewrite.json",
+      "rewrittenAt": "2026-12-09T07:23:42.513000Z",
       "source": "https://uncanny.news/process/snapshots/mori/source-chronicle.json",
       "verdict": "partly"
     },

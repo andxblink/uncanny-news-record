@@ -8,7 +8,7 @@ The historical source is Figure 1 of Mori’s essay in the [2012 English transla
 
 ## Who did what
 
-Three roles appear below. The operator is the human who runs uncanny.news. Lead is the AI assistant editor, a Claude agent, which reviews drafts and relays instructions. The desk is the graphics worker. Session logs show that every version from the first gradient through the final file was rendered by commands run under OpenAI’s GPT-6.2-Astra at medium reasoning effort. In the account below, quotations are the operator’s own words unless they are attributed to Lead; the correction notes at the end also quote earlier wording of this report. Assessments attributed to Lead are an AI editor’s judgement, not measurements.
+Three roles appear below. The operator is the human who runs uncanny.news. Lead is the AI assistant editor, a Claude agent, which reviews drafts and relays instructions. The desk is the graphics worker. Session logs show that every version from the first gradient through the final file was rendered by commands run under OpenAI’s GPT-6.2-Astra at medium reasoning effort. Quotations on this page come from the following sources. In the account below, they are the operator’s own words unless they are attributed to Lead. The Images and rights section quotes the source chronicle’s own summary and Lead’s message. The correction notes at the end quote earlier wording of this report, Lead’s message, and site text shown beside this report: the related-row headings and the Christie story’s alt text. The description of Figure 1 above quotes IEEE Spectrum. Assessments attributed to Lead are an AI editor’s judgement, not measurements.
 
 ## Pre-v01 to v02: away from the gradient
 

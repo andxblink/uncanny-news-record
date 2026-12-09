@@ -1180,7 +1180,8 @@
     "events/alania-turkish-voice-cloning-evaluation/0006-review.json",
     "events/alania-turkish-voice-cloning-evaluation/0007-rewrite.json",
     "events/alania-turkish-voice-cloning-evaluation/0008-review.json",
-    "events/alania-turkish-voice-cloning-evaluation/0009-publication.json"
+    "events/alania-turkish-voice-cloning-evaluation/0009-publication.json",
+    "events/alania-turkish-voice-cloning-evaluation/0010-live-check.json"
   ],
   "findings": {
     "159d166266b431352a58": {
@@ -1244,6 +1245,10 @@
       "verdict": "partly"
     }
   },
+  "firstRelease": "main-103",
+  "firstVerifiedUTC": "2026-12-09T06:03:23.500265Z",
+  "latestRelease": "main-103",
+  "latestVerifiedUTC": "2026-12-09T06:03:23.500265Z",
   "originalDate": "2026-10-05",
   "publishedDate": "2026-12-09",
   "sources": [

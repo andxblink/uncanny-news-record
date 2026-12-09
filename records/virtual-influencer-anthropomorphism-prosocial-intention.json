@@ -165,7 +165,8 @@
   "checkerEffort": "high",
   "events": [
     "events/virtual-influencer-anthropomorphism-prosocial-intention/0001-draft.json",
-    "events/virtual-influencer-anthropomorphism-prosocial-intention/0002-review.json"
+    "events/virtual-influencer-anthropomorphism-prosocial-intention/0002-review.json",
+    "events/virtual-influencer-anthropomorphism-prosocial-intention/0003-rewrite.json"
   ],
   "findings": {
     "38ac6c2d47a7161f9c48": {
@@ -173,6 +174,8 @@
       "evidence": "Table 5 supports the direction and significance of these estimated paths. Section 6 acknowledges that the single-wave design cannot establish that perceived likeness increased either response.",
       "flaggedAt": "2026-11-28T11:35:18.827000Z",
       "id": "38ac6c2d47a7161f9c48",
+      "rewrite": "events/virtual-influencer-anthropomorphism-prosocial-intention/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T11:59:51.649000Z",
       "source": "https://doi.org/10.3389/fpsyg.2026.1899105",
       "verdict": "partly"
     },
@@ -181,6 +184,8 @@
       "evidence": "The discussion extends the model to activism. Identity and intention were recorded together. Table 7 supports an identity association, but the survey did not establish when respondents acquired that identity.",
       "flaggedAt": "2026-11-28T11:35:18.827000Z",
       "id": "5ef150dd17c036168fdb",
+      "rewrite": "events/virtual-influencer-anthropomorphism-prosocial-intention/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T11:59:51.649000Z",
       "source": "https://doi.org/10.3389/fpsyg.2026.1899105",
       "verdict": "partly"
     },
@@ -189,6 +194,8 @@
       "evidence": "Section 3.1 allowed people who had seen or followed an influencer or activist. Viewing was enough, so follower status is unverified for the full sample.",
       "flaggedAt": "2026-11-28T11:35:18.827000Z",
       "id": "6a20f8f042ec2e6400a7",
+      "rewrite": "events/virtual-influencer-anthropomorphism-prosocial-intention/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T11:59:51.649000Z",
       "source": "https://doi.org/10.3389/fpsyg.2026.1899105",
       "verdict": "partly"
     }

@@ -2,7 +2,7 @@
 
 A Frontiers in Psychology study of 209 Prolific respondents links virtual influencers' perceived human likeness to intentions to act for the environment.
 
-The more human a virtual influencer seemed to people who follow such accounts, the stronger the one-sided bond they reported with it, and that bond went with better attitudes toward the influencer and stronger intentions to act for the environment. That is the finding of a survey published in Frontiers in Psychology on 28 July 2026. The article, [From anthropomorphism to prosocial intention: a PLS-SEM and fsQCA study of virtual influencers](https://doi.org/10.3389/fpsyg.2026.1899105), is by Lan Su of Quanzhou Normal University, Xiaolong Pan of Monash University Malaysia and Xinyao Duan of Universiti Malaya. It is open access under a CC BY 4.0 licence.
+The more human a virtual influencer seemed to people who had seen or followed such accounts, the stronger the one-sided bond they reported with it, and that bond went with better attitudes toward the influencer and stronger intentions to act for the environment. That is the finding of a survey published in Frontiers in Psychology on 28 July 2026. The article, [From anthropomorphism to prosocial intention: a PLS-SEM and fsQCA study of virtual influencers](https://doi.org/10.3389/fpsyg.2026.1899105), is by Lan Su of Quanzhou Normal University, Xiaolong Pan of Monash University Malaysia and Xinyao Duan of Universiti Malaya. It is open access under a CC BY 4.0 licence.
 
 ## What was measured
 
@@ -16,7 +16,7 @@ Participants were recruited on Prolific from several countries and answered an E
 
 ## What it found
 
-The authors report that anthropomorphism significantly increased parasocial interaction and attitudes toward the influencer. Parasocial interaction in turn predicted attitudes, environmental self-identity and prosocial intention. Attitudes and environmental self-identity both predicted intention directly and carried part of the effect of parasocial interaction.
+In the authors' model, anthropomorphism had significant positive paths to parasocial interaction and to attitudes toward the influencer. Parasocial interaction in turn predicted attitudes, environmental self-identity and prosocial intention. Attitudes and environmental self-identity both predicted intention directly and carried part of the effect of parasocial interaction. Because the data come from a single survey wave, the authors note, these paths cannot show that perceived likeness caused either response.
 
 The model's R² was 0.677 for prosocial intention but only 0.180 for environmental self-identity. A second method, fuzzy-set qualitative comparative analysis, found environmental self-identity to be a necessary condition for high intention, with a consistency of 0.984.
 
@@ -26,7 +26,7 @@ The authors note that purposive sampling of people already familiar with virtual
 
 ## Why it matters
 
-The authors present the work as extending virtual influencer research beyond commercial persuasion. It asks whether perceived human likeness, including whether a synthetic persona seems to feel and reason, helps it move people toward causes. Its answer runs through relationship and identity: seeming human matters through the bond people form with the persona, and through whether they already see themselves as environmentally minded.
+The authors present the work as extending virtual influencer research beyond commercial persuasion. It asks whether perceived human likeness, including whether a synthetic persona seems to feel and reason, helps it move people toward causes. In the survey's model, the answer runs through relationship and identity: perceived human likeness went with the bond people reported, and high intention went with environmental self-identity. Identity and intention were recorded at the same time, so the survey cannot say which came first.
 
 ## Sources
 

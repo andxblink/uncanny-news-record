@@ -2415,7 +2415,8 @@
     "events/how-we-checked-this-week-2026-11-28/0017-review.json",
     "events/how-we-checked-this-week-2026-11-28/0018-rewrite.json",
     "events/how-we-checked-this-week-2026-11-28/0019-review.json",
-    "events/how-we-checked-this-week-2026-11-28/0020-amendment-live.json"
+    "events/how-we-checked-this-week-2026-11-28/0020-amendment-live.json",
+    "events/how-we-checked-this-week-2026-11-28/0021-rewrite.json"
   ],
   "findings": {
     "41bdabcb01537d8798ec": {
@@ -2526,7 +2527,12 @@
   "originalDate": "2026-11-28",
   "publishedDate": "2026-11-28",
   "sources": [
-    "https://uncanny.news/process/"
+    "https://github.com/andxblink/uncanny-news-record/tree/1b615d47699131e7aecb4c3f08b2e8dae190bba2",
+    "https://github.com/andxblink/uncanny-news-record/tree/1b615d47699131e7aecb4c3f08b2e8dae190bba2/records",
+    "https://uncanny.news/process/",
+    "https://uncanny.news/process/snapshots/main-65-weekly-trends.json",
+    "https://api.github.com/repos/andxblink/uncanny-news-record/git/trees/1b615d47699131e7aecb4c3f08b2e8dae190bba2?recursive=1",
+    "https://raw.githubusercontent.com/andxblink/uncanny-news-record/1b615d47699131e7aecb4c3f08b2e8dae190bba2/records/time-the-march-virtual-king-archival-sound.json"
   ],
   "writer": "Claude Opus 5.5",
   "writerEffort": "medium"

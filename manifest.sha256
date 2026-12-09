@@ -330,6 +330,8 @@ d83ecf9cc8f7accc2c0191190765b99fcba9d9b6f16a155132bbb424df1b27fe  events/how-we-
 e0140a76a2d4bea06315488b11c8cdcce2534a786d08c77722ad28de832fac14  events/how-we-checked-this-week-2026-11-28/0019-review.sha256
 5b3493ea4fa59e6f39590236cd9fb0e90d13e8f46cf1ad3509de34b72e474c05  events/how-we-checked-this-week-2026-11-28/0020-amendment-live.json
 e719a93773c44c9a9c3fde091ce6703a0a9a2ef3ce243e703375a18e93ec9c7b  events/how-we-checked-this-week-2026-11-28/0020-amendment-live.sha256
+402ccdbddadf5401a4870b5b16a95f3be396588f4355c909a4f93821b98be3aa  events/how-we-checked-this-week-2026-11-28/0021-rewrite.json
+5851f030ed8de67e7c05fc91de74e2985d8cab95857d6e7d25c995c5adc14f79  events/how-we-checked-this-week-2026-11-28/0021-rewrite.sha256
 ac506bfbf7466863e33189313dee41e51903e87c28161dfe304a8dfaa8bfaa7b  events/how-we-choose-story-images/0001-draft.json
 b136758d780c62885704e41665c3ee571f1b8bf290a1f4d85b6d907e21089b7c  events/how-we-choose-story-images/0001-draft.sha256
 71c3a58de7da4243dfad8ecec9cca1d749cbc24b7afbd38a798fe183df245ec9  events/how-we-choose-story-images/0002-review.json
@@ -1203,7 +1205,7 @@ f355c4ca690051d2572015d323e881a6de4b24f7976535f8c4b6e4a661c9bac7  records/hirosh
 18210ca119666bb655793f890f826d3a540a2e6233ca60258e27cf03c3d21d1e  records/hm-ai-digital-twins-30-models.json
 078f582754091019fb77af921c63947962b84c1a1b4ff7fd3b88c34f03d4a373  records/horizon-forbidden-west-aloy-skeletal-joints.json
 2415dd7d4836a2dc46d19dc09fc38b6bc03f5d6fc255275a66aaefbd2e8ad63e  records/how-we-checked-271-stories.json
-291a4e32d4eeaa5024095bae3d279b7c5ddf7624cb31346fda5f65d320aa7832  records/how-we-checked-this-week-2026-11-28.json
+2638825f8b5e7fead65e3394cac9f17c85a99ec86ad7f66b68e6f3f67067d7c5  records/how-we-checked-this-week-2026-11-28.json
 e037a468d02f73d07a9315816d1955c116e407560f748cb7340b39ed6b283d33  records/how-we-choose-story-images.json
 e1e7f808600f97f242b9fbb5ec81ee58e96073c73e123eff491192110bb9697a  records/how-we-redrew-moris-uncanny-valley-graph.json
 6fc7ef806b46bc3a5a2584601443b5bdce8b3f9a7e3100bda0bcc3e441046049  records/human-virtual-influencer-health-supplement-eye-tracking.json
@@ -1560,7 +1562,7 @@ ba093710bc63aa629fd5efd0b2c848dcc443bf2ad1a03191778d0fd2699079e0  releases/main-
 ba4f9ddec215a94fb41b44b4841386782498597f716d3cc8eb62d9747b293e34  releases/main-97.json
 8503f5aa7f2513db5fdebb100da76fd1843b7414134798fe09fa3cd2343fccbf  releases/main-98.json
 95914a39c5b85f3e15b897a84435cbdfeae13d38a4bb1e6387a872908e1c56d1  releases/main-99.json
-8ac6ee8d4d6731e86d8d6f5377c62f308c50ec4fceca7151f976d206a0744c45  rights.json
+e406742ee75affc0c648df68f38a544c49a8dbfcb07c2304d1dc68bdaa2badc5  rights.json
 b11bd0987ec5924d73866600c8b57d8a409f51e390e7e651b8175c2307c8ce2a  stories/abba-voyage-ilm-lasers-reflect-digital-costumes.md
 a78a71e9164ee1187c55c9f89937c1f231539e30d1f906df73a6ac137094c002  stories/adobe-project-morpheus-ai-frame-level-face-editing.md
 e983d5c95a999364279148568a406eccc4519bc32eab45b9ca63e76e79d49f34  stories/aerie-real-no-ai-pledge-pamela-anderson.md
@@ -1683,7 +1685,7 @@ eeef684ef16b9a718f8c690a06df72fddd92b52bad2cb9d266feeb16de7ca5aa  stories/hirosh
 83f01e7198c34b36232801d2c062d42d72ac56bedce5f2d90bc29c7ef43e0e2f  stories/hm-ai-digital-twins-30-models.md
 f88221d50fc9ac73bb53e9848dcec572f4083e0e57e2745993c8233b0b188950  stories/horizon-forbidden-west-aloy-skeletal-joints.md
 584262a684628cdfd775a4e12d5b6ff0ec23ad16ca4ae7dd52ed54d6ec2cd544  stories/how-we-checked-271-stories.md
-8db483cbff12327cf76ed04abc4a65c1d52646ae00c4030e29385b45a55f4881  stories/how-we-checked-this-week-2026-11-28.md
+29256fa9f702c8ec46b6335c67221b35e6db550594b35ed2a46c12f0bc102958  stories/how-we-checked-this-week-2026-11-28.md
 795b474f437c748255a011f7d317cd090192b0a5f27363ea1aaf0b76e88c084a  stories/how-we-choose-story-images.md
 f40ad4d9fa515fb525040b3b270b1dc34466be9ae438e736e24c12eb24022f10  stories/how-we-redrew-moris-uncanny-valley-graph.md
 7c8cd098f621b091cf3893109975dd106c3ab26dc9948592739d9138344c8437  stories/human-virtual-influencer-health-supplement-eye-tracking.md

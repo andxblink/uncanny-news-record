@@ -881,7 +881,8 @@
     "events/alania-turkish-voice-cloning-evaluation/0003-rewrite.json",
     "events/alania-turkish-voice-cloning-evaluation/0004-review.json",
     "events/alania-turkish-voice-cloning-evaluation/0005-rewrite.json",
-    "events/alania-turkish-voice-cloning-evaluation/0006-review.json"
+    "events/alania-turkish-voice-cloning-evaluation/0006-review.json",
+    "events/alania-turkish-voice-cloning-evaluation/0007-rewrite.json"
   ],
   "findings": {
     "159d166266b431352a58": {
@@ -919,6 +920,8 @@
       "evidence": "The fix was reference-only mode plus per-chunk checks. But the serving section says the first chunk streams as it is generated and a chunk is sent unchecked if waiting would stall playback, so not every piece is checked before sending.",
       "flaggedAt": "2026-12-08T12:07:59.515000Z",
       "id": "a2c1150d48c83ae63a8e",
+      "rewrite": "events/alania-turkish-voice-cloning-evaluation/0007-rewrite.json",
+      "rewrittenAt": "2026-12-08T12:08:46.638000Z",
       "source": "https://arxiv.org/pdf/2611.13845v1",
       "verdict": "partly"
     },

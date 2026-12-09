@@ -1,7 +1,315 @@
 {
-  "assessments": [],
+  "assessments": [
+    {
+      "checkedAt": "2026-12-08T12:08:07.213000Z",
+      "claim": "Flawed AI images, not AI labels, made vaccination ads less credible in a study.",
+      "evidence": "Low-quality AI images were rated less credible than originals and high-quality AI images, and the disclosure label had no main effect on credibility. The stimuli were vaccination advertisements.",
+      "id": "1acc93b8f000353e91ee",
+      "source": "https://arxiv.org/pdf/2612.10063v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-08T12:08:07.213000Z",
+      "claim": "In a webcam eye-tracking study of 155 adults, visibly flawed AI images lowered ad credibility, while an AI label made no overall difference.",
+      "evidence": "The abstract reports 155 adults, webcam eye tracking, lower credibility for low-quality AI images and no main effect of the label.",
+      "id": "4e99dc98aaec70fe4c1d",
+      "source": "https://arxiv.org/pdf/2612.10063v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-08T12:08:07.213000Z",
+      "claim": "The study was posted to arXiv on 6 December 2026.",
+      "evidence": "The arXiv record shows the paper as submitted on 6 December 2026, and the PDF carries the same date.",
+      "id": "2d5f78a6b1a1d51fb0b6",
+      "source": "https://arxiv.org/abs/2612.10063",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-08T12:08:07.213000Z",
+      "claim": "The prospective Berlin publication date is 9 December 2026.",
+      "evidence": "The process page states that calendar publication dates follow the story byline, and the story's byline date is 9 December 2026.",
+      "id": "2216422bfc3a110a7e30",
+      "source": "https://uncanny.news/process/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-08T12:08:07.213000Z",
+      "claim": "The study is by Alkistis Kotsafti-Apergi, Elli Rizouli, Chrysanthi Nega and Panagiotis Kourtesis.",
+      "evidence": "The arXiv record lists exactly these four authors in this order.",
+      "id": "b0ac0bf6dc7fabb277ef",
+      "source": "https://arxiv.org/abs/2612.10063",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-08T12:08:07.213000Z",
+      "claim": "The authors come from universities and colleges in Athens with further affiliations in Edinburgh and Amsterdam.",
+      "evidence": "Affiliations are the National and Kapodistrian University of Athens, Deree The American University of Greece and The American College of Greece, plus the University of Edinburgh and the University of Amsterdam.",
+      "id": "89946815414385b5cff6",
+      "source": "https://arxiv.org/pdf/2612.10063v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-08T12:08:07.213000Z",
+      "claim": "The authors write: \"Image quality, not disclosure, shaped credibility.\"",
+      "evidence": "This sentence closes the paper's abstract word for word.",
+      "id": "ce3b2b7523182eff80cd",
+      "source": "https://arxiv.org/pdf/2612.10063v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-08T12:08:07.213000Z",
+      "claim": "The authors note that platforms and regulators propose disclosure labels as the main way to make AI content transparent.",
+      "evidence": "The introduction calls labels disclosing AI-generated content the main transparency tool proposed by platforms and regulators.",
+      "id": "558165ce28d5a0e22a57",
+      "source": "https://arxiv.org/pdf/2612.10063v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-08T12:08:07.213000Z",
+      "claim": "The label was a strip of text above each picture reading \"AI-Generated\" on AI pictures and \"Human-Made\" on the original photographs.",
+      "evidence": "The method describes a text label in a strip above the image reading Human-Made for originals and AI-Generated for AI images, with the same font, size and position throughout.",
+      "id": "cebe56ad3d52f757c8bc",
+      "source": "https://arxiv.org/pdf/2612.10063v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-08T12:08:07.213000Z",
+      "claim": "The four advertisements came from the \"Risk Less. Do More.\" seasonal vaccination campaign of the U.S. Department of Health and Human Services and each shows people with visible faces above a blue banner with a slogan.",
+      "evidence": "The stimuli section names this open-access HHS campaign promoting seasonal vaccination and describes four themes showing one or more people with visible faces above a blue banner with a slogan and logo.",
+      "id": "be059f36b362057d53be",
+      "source": "https://arxiv.org/pdf/2612.10063v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-08T12:08:07.213000Z",
+      "claim": "Two AI versions of each ad were made with Google's Nano Banana Pro, one prompted for a photorealistic image without visible flaws and one for deliberate flaws such as odd lighting, inconsistent textures or stiff poses, with banner text and layout unchanged.",
+      "evidence": "The paper states both versions were created with Nano Banana Pro (Google), describes the two prompts with these example flaws, and says text and layout were identical across the three versions.",
+      "id": "5f2d1675463cecfaaa72",
+      "source": "https://arxiv.org/pdf/2612.10063v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-08T12:08:07.213000Z",
+      "claim": "The 155 participants were students recruited at The American College of Greece, with an average age of 22.1.",
+      "evidence": "Participants were recruited in person at The American College of Greece, the limitations describe them as students from a single institution, and the mean age was 22.10 years.",
+      "id": "58e3fdde0937104fb992",
+      "source": "https://arxiv.org/pdf/2612.10063v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-08T12:08:07.213000Z",
+      "claim": "Each participant saw all 12 advertisements for 30 seconds each and then rated how accurate, authentic and believable each was on a 1 to 7 scale.",
+      "evidence": "Each participant viewed 12 ads, each displayed for 30 seconds, followed by the three-item Message Credibility Scale with the words accurate, authentic and believable on a 7-point scale.",
+      "id": "83589b5d2b94a41e6aca",
+      "source": "https://arxiv.org/pdf/2612.10063v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-08T12:08:07.213000Z",
+      "claim": "Participants were randomly assigned to labels, with 82 seeing labels and 73 not.",
+      "evidence": "The paper reports random assignment to the Labels (n = 82) and No Labels (n = 73) conditions.",
+      "id": "e58fd98ca70e783f4693",
+      "source": "https://arxiv.org/pdf/2612.10063v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-08T12:08:07.213000Z",
+      "claim": "A webcam recorded where people looked, using software that estimates gaze from the camera image.",
+      "evidence": "Gaze was recorded with Gorilla's webcam eye-tracking module based on WebGazer.",
+      "id": "3b1e883a54fc94dfd32f",
+      "source": "https://arxiv.org/pdf/2612.10063v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-08T12:08:07.213000Z",
+      "claim": "The model put credibility at 4.95 for originals, 4.68 for high-quality AI images and 3.80 for flawed AI images, averaged over both groups.",
+      "evidence": "The estimated marginal means pooled over disclosure are 4.95, 4.68 and 3.80 for the three fidelity levels.",
+      "id": "b2c03fe92417123e53b8",
+      "source": "https://arxiv.org/pdf/2612.10063v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-08T12:08:07.213000Z",
+      "claim": "Flawed images scored 1.15 points below the originals, a standardised difference of 0.82.",
+      "evidence": "Table 4 gives the original minus low-quality AI contrast as 1.15 with d = 0.82.",
+      "id": "4944f20e7951580adb03",
+      "source": "https://arxiv.org/pdf/2612.10063v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-08T12:08:07.213000Z",
+      "claim": "The gap between originals and high-quality AI images was not reliable once differences between individual pictures were allowed for; the authors call them \"similar but not demonstrably equivalent\".",
+      "evidence": "The 0.27 difference had Holm p = .104 in the mixed model tested against picture variability, and the discussion uses the quoted phrase.",
+      "id": "4aa5c199fe2ae2c0e6cd",
+      "source": "https://arxiv.org/pdf/2612.10063v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-08T12:08:07.213000Z",
+      "claim": "The label made no overall difference to credibility.",
+      "evidence": "Disclosure had no main effect, F(1, 151.2) = 0.18, p = .673.",
+      "id": "6e84fb550ce39aa46651",
+      "source": "https://arxiv.org/pdf/2612.10063v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-08T12:08:07.213000Z",
+      "claim": "The \"Human-Made\" label nudged originals up by 0.35 points, but this did not survive correction for multiple tests.",
+      "evidence": "The Labels minus No Labels difference for originals was 0.35 with Holm p = .088.",
+      "id": "9c2c2ef3ff287a9c86f2",
+      "source": "https://arxiv.org/pdf/2612.10063v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-08T12:08:07.213000Z",
+      "claim": "The \"AI-Generated\" label did not detectably change ratings of either kind of AI image.",
+      "evidence": "The paper reports Holm p of .801 or above for both AI fidelity levels.",
+      "id": "a696d0959d574780bd19",
+      "source": "https://arxiv.org/pdf/2612.10063v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-08T12:08:07.213000Z",
+      "claim": "Where people looked did not change with the label or image quality, and flawed images were not looked at for longer.",
+      "evidence": "No effect of fidelity, disclosure or their interaction on any area of interest survived correction, and the discussion says low-quality images were not looked at for longer.",
+      "id": "bc5e826635302dfbe436",
+      "source": "https://arxiv.org/pdf/2612.10063v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-08T12:08:07.213000Z",
+      "claim": "Among 81 labelled participants with usable eye tracking, a look of at least 0.1 seconds landed on the label in 35.5 percent of trials, and 14 never looked at it.",
+      "evidence": "Table 2 covers 81 participants and gives 35.5 percent of trials with a look of at least 100 ms, and the text states 14 participants never looked at the label.",
+      "id": "471e7d8ca7639ab26285",
+      "source": "https://arxiv.org/pdf/2612.10063v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-08T12:08:07.213000Z",
+      "claim": "When people looked at the label, the median look lasted 380 milliseconds.",
+      "evidence": "Table 2 and the results give a median dwell per look of 380 ms.",
+      "id": "870874bbc5cae5f164ae",
+      "source": "https://arxiv.org/pdf/2612.10063v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-08T12:08:07.213000Z",
+      "claim": "People more positive about AI rated the flawed AI images higher, but not the other two kinds.",
+      "evidence": "The attitude slope was significant only for low-quality AI images (Holm p = .002) and not for originals or high-quality AI images (Holm p = .808).",
+      "id": "047fa025e163b88f6bfa",
+      "source": "https://arxiv.org/pdf/2612.10063v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-08T12:08:07.213000Z",
+      "claim": "Article 50(4) of the AI Act requires deployers of AI generating or manipulating image, audio or video deep fakes to disclose that the content is artificially generated or manipulated.",
+      "evidence": "Paragraph 4 of Article 50 sets this disclosure duty for deployers of AI systems producing deep fake image, audio or video content.",
+      "id": "573649d9d0881cf4388b",
+      "source": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-08T12:08:07.213000Z",
+      "claim": "Article 50(5) requires this information in a clear and distinguishable manner by the time of first exposure.",
+      "evidence": "Paragraph 5 requires the information to be provided in a clear and distinguishable manner at the latest at the time of the first interaction or exposure.",
+      "id": "105a50b8183c4c2cd214",
+      "source": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-08T12:08:07.213000Z",
+      "claim": "The paper does not mention the EU law and did not test whether its images would count as deep fakes.",
+      "evidence": "The full text contains no reference to the AI Act or EU regulation, and deep fakes appear only in a cited detection study.",
+      "id": "d2708f046cc121e7bdba",
+      "source": "https://arxiv.org/pdf/2612.10063v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-08T12:08:07.213000Z",
+      "claim": "The authors advise that \"label designs should be tested for noticing before they are required.\"",
+      "evidence": "The practical implications section contains this sentence word for word.",
+      "id": "53ae2cfdc33a89f33e51",
+      "source": "https://arxiv.org/pdf/2612.10063v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-08T12:08:07.213000Z",
+      "claim": "The authors add that \"a label cannot be assumed to be seen just because it is on the screen\".",
+      "evidence": "The discussion contains this phrase word for word.",
+      "id": "0ee97cfbcd3deb2c41bf",
+      "source": "https://arxiv.org/pdf/2612.10063v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-08T12:08:07.213000Z",
+      "claim": "The paper is a preprint that has not been peer reviewed.",
+      "evidence": "The paper is marked as a preprint and the arXiv record carries no journal reference.",
+      "id": "ef372dda2bb783ef6db5",
+      "source": "https://arxiv.org/abs/2612.10063",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-08T12:08:07.213000Z",
+      "claim": "Participants were young students from one institution, the pictures came from a single campaign, and only one label design, position and wording was tested.",
+      "evidence": "The limitations list a young student convenience sample from a single institution, 12 ads from one vaccination campaign, and one label design in one position with one wording.",
+      "id": "d90b1478c302f2bf9d9e",
+      "source": "https://arxiv.org/pdf/2612.10063v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-08T12:08:07.213000Z",
+      "claim": "Webcam tracking is less precise than laboratory equipment; the label strip was 77 pixels tall while typical tracking error was about 125 pixels, so some looks were probably missed.",
+      "evidence": "The paper notes webcam tracking has lower accuracy than laboratory systems, and that the 77-pixel strip was smaller than the median calibration error of about 125 pixels, so some looks were probably missed.",
+      "id": "b3dad28201ec9db372dd",
+      "source": "https://arxiv.org/pdf/2612.10063v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-08T12:08:07.213000Z",
+      "claim": "Credibility was the only outcome, and the authors did not ask whether people thought a picture was AI-made.",
+      "evidence": "The limitations state credibility was the only outcome and recommend asking whether participants believe an image is AI-generated; the discussion says perceived origin was not measured.",
+      "id": "a57139d435f3a6b94e5b",
+      "source": "https://arxiv.org/pdf/2612.10063v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-08T12:08:07.213000Z",
+      "claim": "The study's data and materials are openly available.",
+      "evidence": "The OSF project is public and holds materials, data, code and results folders, as the data availability statement says.",
+      "id": "f54a5d08e8ee0326edcc",
+      "source": "https://doi.org/10.17605/OSF.IO/MBTPR",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-08T12:08:07.213000Z",
+      "claim": "The lead chart shows model-estimated credibility of 4.95 [4.49 to 5.42], 4.68 [4.22 to 5.15] and 3.80 [3.33 to 4.26] for original, high-quality AI and low-quality AI images, pooled over 155 adults in both groups.",
+      "evidence": "All plotted means and 95 percent intervals match the paper's pooled estimates, and marker and interval positions are drawn to one consistent linear scale.",
+      "id": "b7c68ba06135ee0037ab",
+      "source": "https://arxiv.org/pdf/2612.10063v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-08T12:08:07.213000Z",
+      "claim": "The image alt text gives the three means and intervals on a 1 to 7 scale for 155 adults, pooled over label and no-label groups.",
+      "evidence": "Every number and description in the alt text matches the pooled estimated marginal means in the results section.",
+      "id": "f0a509d6d1a2378c06a5",
+      "source": "https://arxiv.org/pdf/2612.10063v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-08T12:08:07.213000Z",
+      "claim": "The chart was drawn using data from Kotsafti-Apergi et al., arXiv 2612.10063, licensed CC BY 4.0.",
+      "evidence": "The arXiv record links the paper to a CC BY 4.0 licence, and the plotted data come from that paper.",
+      "id": "b34e3618cca2e6465d40",
+      "source": "https://arxiv.org/abs/2612.10063",
+      "verdict": "supported"
+    }
+  ],
+  "checker": "Claude Opus 5.5",
+  "checkerEffort": "high",
   "events": [
-    "events/ai-health-ads-image-quality-not-labels-credibility/0001-draft.json"
+    "events/ai-health-ads-image-quality-not-labels-credibility/0001-draft.json",
+    "events/ai-health-ads-image-quality-not-labels-credibility/0002-review.json"
   ],
   "findings": {},
   "originalDate": "2026-12-06",

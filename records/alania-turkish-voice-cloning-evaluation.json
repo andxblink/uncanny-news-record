@@ -295,6 +295,334 @@
       "id": "4dc445698b8f39ed6e1a",
       "source": "https://arxiv.org/abs/2611.13845v1",
       "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:51:16.311000Z",
+      "claim": "Alania-2 report details Turkish voice cloning and the limits of its consent checks",
+      "evidence": "Sections 8 and 12 cover the cloning methods and their different consent checks.",
+      "id": "633b140f2f83dcfce80c",
+      "source": "https://arxiv.org/pdf/2611.13845v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:51:16.311000Z",
+      "claim": "A PatientDesk AI technical report on Turkish speech synthesis reports what made its voice clones fail and admits instant clones rely on a consent statement.",
+      "evidence": "Sections 8 and 12 describe failures in early instant cloning and the reliance on customer attestation.",
+      "id": "e67e1f3b6c113a9f8d45",
+      "source": "https://arxiv.org/pdf/2611.13845v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:51:16.311000Z",
+      "claim": "The intended Berlin publication day is 28 November 2026.",
+      "evidence": "The story specifies 28 November 2026 for the planned Berlin edition. The publication day requires confirmation at activation.",
+      "id": "ec3baa3fcc5579ad15cb",
+      "source": "https://uncanny.news/legal/ai-disclosure/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:51:16.311000Z",
+      "claim": "The original date is 2026-10-05.",
+      "evidence": "The dated company launch announcement introduces Alania-2 as its new default Turkish voice on 5 October 2026 and describes cloning with consent.",
+      "id": "3c79e51578f11b9e2608",
+      "source": "https://speech.patientdesk.ai/en/blog/alania-2",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:51:16.311000Z",
+      "claim": null,
+      "evidence": null,
+      "id": "2a82dd90b79148e682c7",
+      "source": "https://uncanny.news/legal/ai-disclosure/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:51:16.311000Z",
+      "claim": null,
+      "evidence": null,
+      "id": "0063536a0b09cdcd9104",
+      "source": "https://uncanny.news/legal/ai-disclosure/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:51:16.311000Z",
+      "claim": "The desk assigns this story to Voices.",
+      "evidence": "The study concerns Turkish speech synthesis and voice cloning.",
+      "id": "193596bdd78db5ddd5ae",
+      "source": "https://arxiv.org/abs/2611.13845v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:51:16.311000Z",
+      "claim": "A technical report posted on 10 November 2026 describes Alania-2, a Turkish text-to-speech model that can copy a voice from a short recording or from a small adapter trained in minutes.",
+      "evidence": "The v1 record dates the report. Section 8 describes reference-based synthesis and short adapter training.",
+      "id": "30dd52de2748705fba4f",
+      "source": "https://arxiv.org/pdf/2611.13845v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:51:16.311000Z",
+      "claim": "The preprint, Alania-2: Turkish text-to-speech with instant and fine-tuned voice cloning, is by Sezgin Saygili, Emre Kaplaner, Oncel Ozgul and Fikri San Koktas of PatientDesk AI, which built the system.",
+      "evidence": "The title page gives the four names, paper title and PatientDesk AI affiliation. The report describes the company’s own service.",
+      "id": "9bec23e134fc41fdbfcc",
+      "source": "https://arxiv.org/pdf/2611.13845v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:51:16.311000Z",
+      "claim": "It is posted on arXiv as a technical report, and the company does not release the model weights.",
+      "evidence": "The authors describe their own system in an arXiv technical report. Its release section and the launch announcement specify that the model weights stay closed.",
+      "id": "b89f6a03c82d171775b6",
+      "source": "https://arxiv.org/pdf/2611.13845v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:51:16.311000Z",
+      "claim": "According to the paper, Alania-2 has 488 million parameters and was trained from scratch on 18,195 hours of Turkish speech.",
+      "evidence": "The abstract and training section identify a 488M model initialized from scratch and 18,195 hours in its base training mix.",
+      "id": "e5faf64697e47a71550f",
+      "source": "https://arxiv.org/pdf/2611.13845v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:51:16.311000Z",
+      "claim": "Only 1,772 hours were real recordings.",
+      "evidence": "Table 2 attributes 1,772 base-training hours to filtered real recordings.",
+      "id": "aa64cbfb7647200d251e",
+      "source": "https://arxiv.org/pdf/2611.13845v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:51:16.311000Z",
+      "claim": "The other 16,423 hours, about 90 percent, were synthetic speech generated by a larger teacher model and filtered automatically.",
+      "evidence": "Table 2 and the synthesis pipeline identify the larger teacher, automatic filtering and 16,423 synthetic hours in the base mix.",
+      "id": "241efcc9b891b797737b",
+      "source": "https://arxiv.org/pdf/2611.13845v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:51:16.311000Z",
+      "claim": "It was built for telephone voice assistants and long-form narration.",
+      "evidence": "The introduction identifies phone-line service and longer narrated material as target uses.",
+      "id": "efce1fd550d2c64b3122",
+      "source": "https://arxiv.org/pdf/2611.13845v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:51:16.311000Z",
+      "claim": "On a public benchmark of 495 Turkish sentences scored by speech recognition, the authors report a word error rate of 1.44 percent for that release, against 5.99 percent for their previous system.",
+      "evidence": "Section 6.1 and Table 5 compare automatic transcriptions on Freya-TR-Eval. The 1.44% result includes API checks and retries, against 1.51% for the bare model and 5.99% for Alania-1.",
+      "id": "7eda6155cc9684feeac5",
+      "source": "https://arxiv.org/pdf/2611.13845v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:51:16.311000Z",
+      "claim": "Without its text normalizer, none of 96 test sentences with digits kept all its critical parts, against 86 with it.",
+      "evidence": "The normalization test uses digit-bearing sentences and counts preservation of all critical items after synthesis and transcription. The results are zero and 86 out of 96.",
+      "id": "98301f27ed37f0065b8a",
+      "source": "https://arxiv.org/pdf/2611.13845v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:51:16.311000Z",
+      "claim": "The system offers two kinds of clone.",
+      "evidence": "Section 8 distinguishes instant conditioning and professional adapter training.",
+      "id": "7a6a42ce0fb4162c2f10",
+      "source": "https://arxiv.org/pdf/2611.13845v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:51:16.311000Z",
+      "claim": "An instant clone uses a reference recording at request time.",
+      "evidence": "Section 8 describes conditioning each request on the reference voice.",
+      "id": "eae0ccfc2aab4687bdea",
+      "source": "https://arxiv.org/pdf/2611.13845v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:51:16.311000Z",
+      "claim": "A professional clone is a small low-rank adapter trained on one to five minutes of a person's speech.",
+      "evidence": "Sections 8 and 8.3 describe a low-rank adapter and the typical one-to-five-minute upload range.",
+      "id": "ba260c365650175e7639",
+      "source": "https://arxiv.org/pdf/2611.13845v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:51:16.311000Z",
+      "claim": "The authors report that their first approach, in which the model continued the reference recording, caused users to report skipped words, silent gaps and loops.",
+      "evidence": "Section 8.1 traces the three user complaints to the initial continuation mode.",
+      "id": "a2c261a92dda2e3a5e3c",
+      "source": "https://arxiv.org/pdf/2611.13845v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:51:16.311000Z",
+      "claim": "Switching to conditioning on the reference audio alone, together with checks on each generated chunk, cut skipped words from 21.9 to 1.7 percent over 200 streams.",
+      "evidence": "Section 8.1 describes the paired changes. Figure 7 compares 200 streams per condition with matched seeds and texts and gives the quoted skipping rates.",
+      "id": "a672c7744aefa5a15c3b",
+      "source": "https://arxiv.org/pdf/2611.13845v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:51:16.311000Z",
+      "claim": "Similarity rose from 0.56 with a five-second reference to between 0.64 and 0.67 at 20 to 30 seconds, but longer references made the model break down.",
+      "evidence": "Figure 8 tests four speakers at fixed durations. The reference-only mode deteriorates at 60 and 120 seconds after peaking around 20 to 30 seconds.",
+      "id": "9714a3d6a6df49a7cd5e",
+      "source": "https://arxiv.org/pdf/2611.13845v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:51:16.311000Z",
+      "claim": "Adapter training took 84 to 126 seconds on one A100 GPU and the paper reports large similarity gains over instant clones in every run.",
+      "evidence": "Section 8.3 separates A100 training time from total job time. Figure 9 compares adapter and instant-clone similarity on held-out material.",
+      "id": "c9b9216a1d1533c02c6b",
+      "source": "https://arxiv.org/pdf/2611.13845v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:51:16.311000Z",
+      "claim": "These are machine measures.",
+      "evidence": "Section 8 measures speaker similarity with embeddings and errors with automatic transcription.",
+      "id": "e85ffd852c1cc61f8531",
+      "source": "https://arxiv.org/pdf/2611.13845v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:51:16.311000Z",
+      "claim": "The report says it does not yet include a listening test with many listeners.",
+      "evidence": "The limitations identify multi-listener evaluation as future work.",
+      "id": "0034a42f8aba7e44d9a4",
+      "source": "https://arxiv.org/pdf/2611.13845v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:51:16.311000Z",
+      "claim": "Choices that required listening were made in blind comparisons by one native speaker, and its only naturalness score, UTMOS22, was trained on English.",
+      "evidence": "The evaluation discussion identifies one Turkish-speaking blind assessor and the English-trained naturalness predictor.",
+      "id": "3e91c2313f7a37b51f81",
+      "source": "https://arxiv.org/pdf/2611.13845v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:51:16.311000Z",
+      "claim": "The authors write that cloning a voice without agreement can enable fraud, harassment and disinformation.",
+      "evidence": "Section 12 identifies all three potential uses of unauthorized cloning.",
+      "id": "7a7a9c1cdb2aa8810b7c",
+      "source": "https://arxiv.org/pdf/2611.13845v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:51:16.311000Z",
+      "claim": "Every clone requires the user to state that they have the speaker's consent.",
+      "evidence": "Section 12 says the service records a user declaration for each cloned voice.",
+      "id": "442486b1613bb20bc43d",
+      "source": "https://arxiv.org/pdf/2611.13845v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:51:16.311000Z",
+      "claim": "Professional clones also require the speaker to read a random sentence aloud live, which must match the uploaded recordings.",
+      "evidence": "Section 8.4 requires live reading of randomized Turkish text, a transcript check and a speaker match.",
+      "id": "0829e25a1ed5135b7c14",
+      "source": "https://arxiv.org/pdf/2611.13845v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:51:16.311000Z",
+      "claim": "On 13 consenting speakers, with 84 same-speaker pairs and 2,460 different-speaker pairs, the report says the chosen threshold accepted 0.45 percent of impostor pairs.",
+      "evidence": "Section 8.4 gives the speaker and pair counts and reports 0.45 percent impostor acceptance at the selected threshold.",
+      "id": "4fb7438767e0908bd868",
+      "source": "https://arxiv.org/pdf/2611.13845v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:51:16.311000Z",
+      "claim": "The authors also list the gaps.",
+      "evidence": "Section 12 explicitly discusses limitations of the safeguards.",
+      "id": "2aeab22ca0dadefada6d",
+      "source": "https://arxiv.org/pdf/2611.13845v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:51:16.311000Z",
+      "claim": "Instant clones have no live verification, so only the user's consent statement stands in the way of misuse.",
+      "evidence": "Section 12 identifies self-declaration as the sole consent check for the instant path.",
+      "id": "c19c2b6b0eca696165e8",
+      "source": "https://arxiv.org/pdf/2611.13845v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:51:16.311000Z",
+      "claim": "Generated audio is not yet watermarked, and there is no specific policy on public figures' voices beyond requiring consent.",
+      "evidence": "Section 12 describes the lack of watermarking and a separate public-figure voice policy.",
+      "id": "51bce27744c71f639e8f",
+      "source": "https://arxiv.org/pdf/2611.13845v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:51:16.311000Z",
+      "claim": "They say every response is labelled as AI-generated and that they plan watermarking and live checks for instant clones.",
+      "evidence": "Sections 9 and 12 locate disclosure in response headers. The conclusion lists watermarking and live verification for instant voices as future work.",
+      "id": "8cbc05181777f810e571",
+      "source": "https://arxiv.org/pdf/2611.13845v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:51:16.311000Z",
+      "claim": "The consent checks differ between instant and professional cloning.",
+      "evidence": "Sections 8.4 and 12 distinguish the declaration for instant cloning from the additional live reading for professional clones.",
+      "id": "a887d98425d86227b8bc",
+      "source": "https://arxiv.org/pdf/2611.13845v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:51:16.311000Z",
+      "claim": "The tests describe release alania-v2 of October 2026.",
+      "evidence": "The system-version paragraph in Section 6.1 identifies the tested model as the October 2026 alania-v2 release.",
+      "id": "159d166266b431352a58",
+      "source": "https://arxiv.org/pdf/2611.13845v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:51:16.311000Z",
+      "claim": "The cited arXiv record and PDF identify the paper, its authors and the stated submission date or dates.",
+      "evidence": "The title and author order match the cited version. The source dates correspond to the arXiv submission history.",
+      "id": "4dc445698b8f39ed6e1a",
+      "source": "https://arxiv.org/abs/2611.13845v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:51:16.311000Z",
+      "claim": "PatientDesk first announced Alania-2 on 5 October 2026, including voice cloning with the speaker's consent.",
+      "evidence": "The company introduces the new default model on its 5 October launch page. The opening paragraph and feature table describe cloning with the speaker’s consent.",
+      "id": "bec0d708a77e8bfbce48",
+      "source": "https://speech.patientdesk.ai/en/blog/alania-2",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:51:16.311000Z",
+      "claim": "According to the report, a fine-tuned alania-v2.1 replaced it in the service on 11 October.",
+      "evidence": "Section 6.1 dates replacement by a style-control fine-tune, alania-v2.1, to 11 October.",
+      "id": "bb5e57c66552b6ffd8cb",
+      "source": "https://arxiv.org/pdf/2611.13845v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:51:16.311000Z",
+      "claim": "Speaker similarity on clean references was 0.569 against 0.568.",
+      "evidence": "Section 8.1 gives 0.569 and 0.568 on clean references for the two conditions.",
+      "id": "8abab287f83cef3484e6",
+      "source": "https://arxiv.org/pdf/2611.13845v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:51:16.311000Z",
+      "claim": "It also gives a rejection rate of 0.5 percent for genuine readings, but one rejected pair out of 84 would already be 1.2 percent, and the report does not explain how that rate was counted.",
+      "evidence": "Section 8.4 also reports 0.5 percent rejected genuine readings. A single rejection among 84 pairs would be 1.2 percent. The passage gives no alternative denominator or averaging method.",
+      "id": "8d5a7268d23bf970be8e",
+      "source": "https://arxiv.org/pdf/2611.13845v1",
+      "verdict": "supported"
     }
   ],
   "checker": "GPT-6.2 Astra",
@@ -302,7 +630,8 @@
   "events": [
     "events/alania-turkish-voice-cloning-evaluation/0001-draft.json",
     "events/alania-turkish-voice-cloning-evaluation/0002-review.json",
-    "events/alania-turkish-voice-cloning-evaluation/0003-rewrite.json"
+    "events/alania-turkish-voice-cloning-evaluation/0003-rewrite.json",
+    "events/alania-turkish-voice-cloning-evaluation/0004-review.json"
   ],
   "findings": {
     "159d166266b431352a58": {

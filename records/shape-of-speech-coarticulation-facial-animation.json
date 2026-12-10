@@ -819,7 +819,8 @@
     "events/shape-of-speech-coarticulation-facial-animation/0005-rewrite.json",
     "events/shape-of-speech-coarticulation-facial-animation/0006-review.json",
     "events/shape-of-speech-coarticulation-facial-animation/0007-rewrite.json",
-    "events/shape-of-speech-coarticulation-facial-animation/0008-review.json"
+    "events/shape-of-speech-coarticulation-facial-animation/0008-review.json",
+    "events/shape-of-speech-coarticulation-facial-animation/0009-rewrite.json"
   ],
   "findings": {
     "20b19483a9b1dbecc498": {
@@ -855,6 +856,8 @@
       "evidence": "The trial screenshot in Figure 6 shows a lower-face crop with the jaw and chin in frame, but the paper never states that the jaw and chin moved in the clips, and still images cannot show that movement. Saying the clips showed the whole lower face, including jaw and chin, would match the source.",
       "flaggedAt": "2026-12-09T12:09:49.163000Z",
       "id": "68e2561836e55bed408b",
+      "rewrite": "events/shape-of-speech-coarticulation-facial-animation/0009-rewrite.json",
+      "rewrittenAt": "2026-12-09T12:10:12.684000Z",
       "source": "https://arxiv.org/pdf/2610.03436v1",
       "verdict": "partly"
     },

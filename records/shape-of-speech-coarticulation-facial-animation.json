@@ -513,7 +513,8 @@
     "events/shape-of-speech-coarticulation-facial-animation/0003-rewrite.json",
     "events/shape-of-speech-coarticulation-facial-animation/0004-review.json",
     "events/shape-of-speech-coarticulation-facial-animation/0005-rewrite.json",
-    "events/shape-of-speech-coarticulation-facial-animation/0006-review.json"
+    "events/shape-of-speech-coarticulation-facial-animation/0006-review.json",
+    "events/shape-of-speech-coarticulation-facial-animation/0007-rewrite.json"
   ],
   "findings": {
     "20b19483a9b1dbecc498": {
@@ -539,6 +540,8 @@
       "evidence": "The word-level test (H1) was indeed not supported. But the paper reports that a second pre-registered test (H2, preference for real over both damped and exaggerated motion) was also not supported, so saying one test failed understates the outcome.",
       "flaggedAt": "2026-12-09T12:06:34.744000Z",
       "id": "65f5727c45e7fdc77dee",
+      "rewrite": "events/shape-of-speech-coarticulation-facial-animation/0007-rewrite.json",
+      "rewrittenAt": "2026-12-09T12:07:17.758000Z",
       "source": "https://arxiv.org/pdf/2610.03436v1",
       "verdict": "partly"
     },
@@ -567,6 +570,8 @@
       "evidence": "The paper confirms the same generic, non-photorealistic face on both sides, a crop to the lower face and identical audio. It says only the motion differs, not only the lip motion; the lower-face clips also show jaw and chin movement, and the manipulation alters the whole vertex trajectory.",
       "flaggedAt": "2026-12-09T12:06:34.744000Z",
       "id": "c58549057ea2f0dc5f31",
+      "rewrite": "events/shape-of-speech-coarticulation-facial-animation/0007-rewrite.json",
+      "rewrittenAt": "2026-12-09T12:07:17.758000Z",
       "source": "https://arxiv.org/pdf/2610.03436v1",
       "verdict": "partly"
     }

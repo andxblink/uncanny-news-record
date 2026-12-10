@@ -868,7 +868,8 @@
     "events/tabletop-avatar-gaze-remote-experts/0006-review.json",
     "events/tabletop-avatar-gaze-remote-experts/0007-rewrite.json",
     "events/tabletop-avatar-gaze-remote-experts/0008-review.json",
-    "events/tabletop-avatar-gaze-remote-experts/0009-publication.json"
+    "events/tabletop-avatar-gaze-remote-experts/0009-publication.json",
+    "events/tabletop-avatar-gaze-remote-experts/0010-live-check.json"
   ],
   "findings": {
     "16d69870659fb1261824": {
@@ -942,6 +943,10 @@
       "verdict": "partly"
     }
   },
+  "firstRelease": "main-105",
+  "firstVerifiedUTC": "2026-12-10T06:03:42.661623Z",
+  "latestRelease": "main-105",
+  "latestVerifiedUTC": "2026-12-10T06:03:42.661623Z",
   "originalDate": "2026-10-19",
   "publishedDate": "2026-12-10",
   "sources": [

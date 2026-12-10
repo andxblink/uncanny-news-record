@@ -1,34 +1,38 @@
 # Speech-driven 3D faces hit the right mouth shapes but flatten the path between them
 
-An NJIT preprint finds four talking-face methods trace flatter lip paths than real speech, and viewers preferred real motion in 237 of 323 sentence trials.
+An NJIT preprint finds four talking-face programs trace flatter lip paths than real speech, and viewers preferred real motion in 237 of 323 sentence trials.
 
-Animated faces driven by speech can land on the right mouth shapes and still move wrongly in between, according to a preprint submitted to arXiv on 2 October 2026. Danzel Serrano and Przemyslaw Musialski of the New Jersey Institute of Technology propose a way to measure that in-between motion, and report that all four current methods they tested trace flatter lip paths than captured human speech. The paper, [The Shape of Speech: A Geometric Measure of Coarticulation for Speech-Driven 3D Facial Animation](https://arxiv.org/abs/2610.03436v1), was under review when submitted, according to its arXiv comments.
+Computer-animated faces that move their lips to a voice recording can reach the right mouth shapes and still move wrongly in between, according to a preprint submitted to the arXiv research archive on 2 October 2026. Danzel Serrano and Przemyslaw Musialski of the New Jersey Institute of Technology propose a way to measure that in-between motion. All four animation programs they tested moved the lips along flatter paths than real people do. The [paper](https://arxiv.org/abs/2610.03436v1) was under review when submitted, according to its arXiv listing.
 
 ## What is being measured
 
-In real speech, each sound is shaped by its neighbours, a process called coarticulation. A /m/ between two spread vowels, for example, closes the lips along a path shaped by those vowels. According to the [paper](https://arxiv.org/pdf/2610.03436v1), common measures such as lip vertex error and lip-sync scores check how close the face is to a reference, or whether the timing matches the audio, but neither is designed to isolate the shape of that path.
+When people talk, the lips start preparing for the next sound while still finishing the current one. Speech scientists call this coarticulation. The [paper](https://arxiv.org/pdf/2610.03436v1) gives an example: in "too", the lips already narrow for the "oo" while the "t" is being formed. So the path between two sounds carries part of the speech.
 
-The authors' measure compares the length of the lip path through a vowel, consonant and vowel with the shortest route through those three positions. Because it is a ratio, simply making the mouth move more does not improve the score. It needs only a forced alignment of the audio, so it can be used where no captured reference exists.
+The usual checks for animated speech measure how far animated lips are from a recorded real face, or whether they move in time with the audio. Neither, the authors write, is designed to look at the shape of the path.
+
+Their measure takes a vowel, a consonant and a vowel in a row and compares the length of the lip path with the shortest route through those three mouth positions. Because it is a ratio, simply making the mouth move more does not raise the score. It needs only a forced alignment, software that marks when each sound starts and ends in the audio, so it works even without a recording of a real face to compare against.
 
 ## What the paper reports
 
-The four methods tested were DiffPoseTalk, ARTalk, FaceFormer and CodeTalker. All four flattened the lip trajectories. Compared with ground truth at matched frame rates, the first three showed clear deficits, which the authors equate to removing 15 to 60 percent of the fast component of real articulation. CodeTalker's deficit was marginal on the main measure and clear on a companion measure.
+The researchers tested four published research programs that turn audio into 3D face motion: CodeTalker, FaceFormer, DiffPoseTalk and ARTalk. Compared with captured motion of real speakers reading English, all four traced flatter lip paths. For three the gap was clear. For CodeTalker it was marginal on the main measure and clear on a second one.
 
-A preregistered study on Prolific then asked whether viewers notice. After exclusions it had 97 usable sessions and 3,523 judgments. Participants watched two lower-face clips side by side with the same audio and rated which matched it better.
+To give the gap a scale, the authors smoothed real recordings to remove the quick, fine movement of the lips. The three clear gaps equal removing 15 to 60 percent of that fast movement.
 
-Damping real lip motion was penalised. With that fast component removed entirely, viewers preferred the real version in 74.1 percent of trials. Exaggerated motion, by contrast, showed no detected penalty over the tested range. In full sentences, viewers preferred real motion over method output in 237 of 323 trials, or 73.4 percent. For single words, which last under a second, the share fell to 53.9 percent, with 17.0 percent rated equal.
+A study, its questions and analysis fixed before data collection, then tested whether viewers notice. Paid volunteers recruited through Prolific, an online research platform, took part on desktop computers. After excluding sessions that failed an obvious control comparison, 97 sessions with 3,523 judgments remained. Each trial showed two clips of the same generic, non-photorealistic 3D face, cropped to the lower half, playing the same audio. Only the lip motion differed. Viewers rated on a seven-point scale which clip matched the voice better.
+
+Viewers penalised weakened lip motion. When the fast movement was removed entirely, the real version won 74.1 percent of trials. Exaggerated motion, by contrast, showed no detected penalty over the range tested. In full sentences, viewers preferred real motion over the programs' output in 237 of 323 trials, or 73.4 percent. For single words, clips lasting under a second, real motion was preferred in 53.9 percent of trials and the two were rated equal in 17.0 percent.
 
 ## Limits
 
-The study did not support one of its preregistered hypotheses: the score did not predict which individual word clip viewers would prefer. The authors write that their results "do not support using the score as a proxy for individual viewer judgments". Matching the score exactly would close only about 8 percent of the distance between a method's lip motion and real speech. The findings cover read English on one capture setup.
+One of the study's planned tests failed: the score did not predict which individual word clip viewers would prefer. The authors write that their results "do not support using the score as a proxy for individual viewer judgments", meaning it cannot stand in for asking viewers about a single clip. It also covers only part of what separates animated from real lips: changing an animation so that it matches the real score exactly moves the lips by only about 8 percent of the distance between that animation and the real motion. The findings cover read English recorded with one capture setup.
 
 ## Why it matters
 
-This work identifies a specific, measurable way in which current animation falls short of human speech, one that standard lip-sync scores are not designed to catch, and links it to viewer preference at the sentence level.
+The paper names a specific way animated faces fall short of human speech, one that common lip-sync checks are not designed to isolate, and links it to what viewers preferred in whole sentences.
 
 ## Sources
 
-- [arXiv: The Shape of Speech: A Geometric Measure of Coarticulation for Speech-Driven 3D Facial Animation](https://arxiv.org/abs/2610.03436v1), 2 October 2026
-- [Serrano, Musialski: paper (PDF)](https://arxiv.org/pdf/2610.03436v1), 2 October 2026
+- [arXiv: The Shape of Speech: A Geometric Measure of Coarticulation for Speech-Driven 3D Facial Animation](https://arxiv.org/abs/2610.03436v1), submitted 2 October 2026
+- [Serrano, Musialski: paper (PDF)](https://arxiv.org/pdf/2610.03436v1), submitted 2 October 2026
 
 *This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

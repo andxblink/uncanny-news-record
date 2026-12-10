@@ -1,0 +1,260 @@
+{
+  "at": "2026-12-09T12:06:50.940000Z",
+  "capturedAt": "2026-12-09T12:07:01.433710Z",
+  "claims": [
+    {
+      "claim": "Remote experts steered a tabletop avatar's gaze best from inside its head",
+      "evidence": "The paper concludes that the VR condition, in which the expert sees through the avatar's first-person view with direct head control, gave the strongest overall performance and user experience of the three methods.",
+      "id": "a9f5234998459c459e70",
+      "source": "https://arxiv.org/pdf/2610.26360v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "In a 29-person study, people guiding a colleague through a virtual plant did best looking through their avatar's eyes and worst steering it with a touchpad.",
+      "evidence": "The study had 29 participants acting as remote experts guiding an operator in a virtual plant. VR ranked best overall, while Touch was slowest and scored lowest on usability and embodiment.",
+      "id": "bae31a2e92e79dc13c11",
+      "source": "https://arxiv.org/pdf/2610.26360v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The prospective Berlin publication date is 10 December 2026.",
+      "evidence": "The process page says a story's publication date follows its byline, and the story's byline date is 10 December 2026.",
+      "id": "2e7d5181a8a735d35370",
+      "source": "https://uncanny.news/process/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The paper was posted to arXiv on 19 October 2026.",
+      "evidence": "The arXiv submission history lists version 1 as submitted on Monday 19 October 2026.",
+      "id": "cc3b719ad21cff762b55",
+      "source": "https://arxiv.org/abs/2610.26360v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Remote experts found it easiest to show a colleague where to look when they stepped fully inside their avatar and looked through its eyes.",
+      "evidence": "VR, the fully immersive first-person condition, had the highest usability scores and was the most preferred method in both tasks.",
+      "id": "214591bcd28a4922862d",
+      "source": "https://arxiv.org/pdf/2610.26360v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The researchers are at Siemens, Graz University of Technology, the Know-Center in Graz and Bonn-Rhein-Sieg University of Applied Sciences.",
+      "evidence": "The author affiliations list Siemens AG, Graz University of Technology, Know-Center GmbH in Graz and Bonn-Rhein-Sieg University of Applied Sciences.",
+      "id": "f86141dc7f8f238b1011",
+      "source": "https://api.crossref.org/works/10.1145/3822517.3848661",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Steering the avatar's gaze with a small touchpad was the slowest method and the least liked.",
+      "evidence": "Touch took significantly longer than VR in both tasks and had the highest mean completion times. It had the lowest usability score, and no one preferred it in the same-machine task, while two did in the two-machine task.",
+      "id": "56e7336ece1a478a7a6e",
+      "source": "https://arxiv.org/pdf/2610.26360v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The paper is titled Remote Expert Evaluation of Tabletop Avatar Gaze Control in Asymmetric Multi-Scale MR–VR Collaboration, by Carlos Mosquera, Neven Elsayed, Ernst Kruijff, Joseph Newman, Valeriya Lehrbaum and Eduardo Veas.",
+      "evidence": "The arXiv record shows this exact title and these six authors in this order.",
+      "id": "df14c1916c7ddb0fc31f",
+      "source": "https://arxiv.org/abs/2610.26360v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The paper appeared in the proceedings of ACM VRST 2026, held in Sendai, Japan.",
+      "evidence": "Crossref lists the paper in the Proceedings of the 32nd ACM Symposium on Virtual Reality Software and Technology, VRST '26, with the event located in Sendai, Japan.",
+      "id": "b86781cdce1422ff3a00",
+      "source": "https://api.crossref.org/works/10.1145/3822517.3848661",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Crossref dates the published version to 16 November 2026.",
+      "evidence": "The Crossref record gives 16 November 2026 as the published, online and print date.",
+      "id": "df5bb4ad2ae7b1c02a26",
+      "source": "https://api.crossref.org/works/10.1145/3822517.3848661",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The expert wears a Meta Quest 3 headset in mixed reality that shows the real room with virtual objects.",
+      "evidence": "The apparatus section says the expert used a Quest 3 mixed reality headset with full-color passthrough.",
+      "id": "49d516a8f2d6ee3579b5",
+      "source": "https://arxiv.org/pdf/2610.26360v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A miniature 3D model of the whole factory sits on a real table, with the expert's small human-figure avatar inside it.",
+      "evidence": "The system places a scaled World-in-Miniature of the plant on a physical tabletop to give a global overview, and each user is represented by a full-body avatar.",
+      "id": "60957f8f4c22767f2f6e",
+      "source": "https://arxiv.org/pdf/2610.26360v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The expert moves and turns the avatar with a hand-sized round controller on the table.",
+      "evidence": "The tangible prop is a cylindrical device 45 mm across, tracked on the tabletop, which controls the avatar's position and orientation.",
+      "id": "e2b4b802f600b341e7c7",
+      "source": "https://arxiv.org/pdf/2610.26360v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The operator sits at a desktop computer and walks through a full-size virtual version of the same factory.",
+      "evidence": "The operator used a desktop PC with desktop virtual reality and an egocentric view of the plant at full scale.",
+      "id": "b48d2a13346d078117d6",
+      "source": "https://arxiv.org/pdf/2610.26360v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Inside the miniature, the expert's avatar and the operator are the same size, and a thin line from each avatar's head shows where that person is looking.",
+      "evidence": "The paper says the expert's avatar and the operator share the same scale inside the miniature, and a ray rendered as a thin line from each avatar's head shows its viewing direction.",
+      "id": "3e2982c1d0cd1dc84b65",
+      "source": "https://arxiv.org/pdf/2610.26360v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Interviews with three industry experts showed that the expert also needs to see what the avatar sees from inside the plant.",
+      "evidence": "Unstructured interviews with three XR industry experts produced the requirement that the expert see from the operator's perspective inside the plant.",
+      "id": "1ab625bec9bc7128d972",
+      "source": "https://arxiv.org/pdf/2610.26360v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "In VR, the expert switched into full virtual reality and saw the plant through the avatar's eyes, aiming its gaze by turning their own head.",
+      "evidence": "The VR condition moves the expert into fully immersive VR at the avatar's position, with gaze controlled by head movement.",
+      "id": "e5ccdabf15526a53d559",
+      "source": "https://arxiv.org/pdf/2610.26360v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "In Head, the expert stayed at the table and watched the avatar's view on a floating screen of about 1 by 0.5 metres, still aiming with head movement.",
+      "evidence": "The Head condition used a floating rectangular preview of about 1.0 by 0.5 m, with gaze controlled directly by head movements while the expert stayed in the tabletop view.",
+      "id": "bd505c2254503e9c5565",
+      "source": "https://arxiv.org/pdf/2610.26360v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "In Touch, the view appeared on a small round screen about 30 centimetres across mounted on the controller, and gaze was aimed with a touchpad on the controller.",
+      "evidence": "The Touch condition showed the avatar's view on a small circular screen of about 30 cm diameter mounted on the tangible prop, with gaze controlled through the prop's integrated touchpad.",
+      "id": "a61989172831c7faad81",
+      "source": "https://arxiv.org/pdf/2610.26360v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The 29 volunteers, 18 men and 11 women recruited from the company, played the expert in two fault-finding tasks.",
+      "evidence": "The results section reports 29 participants, 18 men and 11 women, voluntarily recruited from the company, who acted as remote experts in two fault-detection tasks.",
+      "id": "08a277cdc692e015a92f",
+      "source": "https://arxiv.org/pdf/2610.26360v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The operator was a study supervisor following a script.",
+      "evidence": "The procedure states the operator was a study supervisor who followed a standardized script.",
+      "id": "8a4b93276fc1a472f39f",
+      "source": "https://arxiv.org/pdf/2610.26360v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "In one task both people inspected the same machine; in the other they inspected two identical machines in different parts of the plant.",
+      "evidence": "Same Machine had both collaborators on one machine, and Twin Machine had them on two identical machines in separate locations.",
+      "id": "320c1105a355b0a39c9e",
+      "source": "https://arxiv.org/pdf/2610.26360v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "In both tasks, Touch took significantly longer than VR.",
+      "evidence": "Post-hoc Wilcoxon tests found Touch significantly slower than VR in the same-machine task and in the two-machine task.",
+      "id": "074b2a512e1d6090cae7",
+      "source": "https://arxiv.org/pdf/2610.26360v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "In the same-machine task, experts using VR had to pick up and reposition the avatar significantly less often than with Head or Touch.",
+      "evidence": "VR had significantly fewer overshoots than Head and Touch in that task, so the comparison holds. But the measure counts how often the expert released gaze control to reposition the avatar by re-selecting the prop, which is held against the table, and the paper never says the prop was picked up.",
+      "id": "16d69870659fb1261824",
+      "source": "https://arxiv.org/pdf/2610.26360v1",
+      "verdict": "partly"
+    },
+    {
+      "claim": "On the System Usability Scale, VR scored highest, then Head, then Touch.",
+      "evidence": "The paper reports VR with the highest SUS scores, followed by Head and then Touch, with a significant Friedman effect.",
+      "id": "3d2e16f10219f2727577",
+      "source": "https://arxiv.org/pdf/2610.26360v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The same order held for every embodiment question, such as how natural it felt to control the avatar and whether it felt like an extension of oneself.",
+      "evidence": "Across all embodiment items, including naturalness of control and the avatar feeling like an extension of the self, VR rated highest, followed by Head, then Touch.",
+      "id": "12b6f794849cdaef2dd2",
+      "source": "https://arxiv.org/pdf/2610.26360v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "In the same-machine task, 18 of 29 chose VR, 2 chose Head and 9 rated VR and Head equally.",
+      "evidence": "The paper gives exactly these counts, which add up to 29.",
+      "id": "3e4715c2c28d3cbb2446",
+      "source": "https://arxiv.org/pdf/2610.26360v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "In the two-machine task, 11 chose VR, 7 Head, 2 Touch, 8 rated VR and Head equally and 1 picked all three.",
+      "evidence": "The paper gives exactly these counts, which add up to 29.",
+      "id": "8c7253d163aabfa82a0c",
+      "source": "https://arxiv.org/pdf/2610.26360v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Participants rated the collaboration positively overall; switching into the avatar's first-person view was rated lower but still positive.",
+      "evidence": "Collaboration items had means between 4.38 and 4.59, and the transition into first-person view was rated somewhat lower but still positive at a mean of 3.86.",
+      "id": "f681a8a409c7854a48bf",
+      "source": "https://arxiv.org/pdf/2610.26360v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The authors studied only the expert's side, with one expert and one operator, and did not analyse learning or fatigue across each person's 36 trials.",
+      "evidence": "The limitations section says the study focused on the expert user, tested a single expert and operator, and did not analyse learning or fatigue across the 36 trials each participant completed.",
+      "id": "0e0e551c19f38064ced4",
+      "source": "https://arxiv.org/pdf/2610.26360v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The authors call the placement of the Head screen and the Touch touchpad design flaws that their small pilot with experts missed, and ask for a larger, more varied sample.",
+      "evidence": "The paper names Head's screen positioning and Touch's touchpad usability as design flaws missed by its small expert-only pilot, and calls for a larger, more diverse sample. The story's wording ties placement to the touchpad too, but the paper blames the touchpad's small control area and the button hold, not where it sits.",
+      "id": "e6a12a1c597952577f71",
+      "source": "https://arxiv.org/pdf/2610.26360v1",
+      "verdict": "partly"
+    },
+    {
+      "claim": "Using the avatar's own eyes went with faster work than the touchpad and a stronger sense of being the avatar, but because each condition changed display and control together, the study cannot say which made the difference.",
+      "evidence": "VR was significantly faster than Touch and rated highest on embodiment. The authors say the conditions bundle visualization, display and control, so causal attribution to individual factors is not possible.",
+      "id": "d6fa680137ac9b769139",
+      "source": "https://arxiv.org/pdf/2610.26360v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Lead image alt: a woman wearing a white headset stands at a table holding a small round controller over a miniature virtual factory on the tabletop.",
+      "evidence": "The lead image shows a woman in a white Quest-style headset at a table, her hand on a small round prop amid a virtual miniature factory, matching Figure 1(c).",
+      "id": "d81c095d3f02c49e14b5",
+      "source": "https://arxiv.org/pdf/2610.26360v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The image is Mosquera et al. (2026), Fig. 1(c), licensed CC BY 4.0, cropped.",
+      "evidence": "The lead image matches panel (c) of Figure 1 in the paper. Both the paper and the Crossref record give a Creative Commons Attribution 4.0 licence.",
+      "id": "fed3eb32af16b630db09",
+      "source": "https://api.crossref.org/works/10.1145/3822517.3848661",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The sources list gives 19 October 2026 for the arXiv page and PDF and 16 November 2026 for the Crossref record.",
+      "evidence": "arXiv lists version 1 on 19 October 2026, and Crossref gives 16 November 2026 as the publication date.",
+      "id": "17de1d342240b52fbd37",
+      "source": "https://arxiv.org/abs/2610.26360v1",
+      "verdict": "supported"
+    }
+  ],
+  "decision": "HOLD",
+  "effort": "high",
+  "kind": "review",
+  "model": "Claude Opus 5.5",
+  "publicMarkdownSHA256": "711dec0b31f7ae00042d1687f0889dd5a31e9d320e7f13b6fdc34a1f44d5ec9b",
+  "retractions": {},
+  "role": "Checker",
+  "story": "tabletop-avatar-gaze-remote-experts",
+  "terms": "CC BY 4.0 for original editorial text and data. Third-party quotations retain their original rights."
+}

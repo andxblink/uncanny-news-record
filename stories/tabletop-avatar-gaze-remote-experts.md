@@ -14,7 +14,7 @@ Interviews with three industry experts showed that the expert also needs to see 
 
 The 29 volunteers, 18 men and 11 women recruited from the company, played the expert in two fault-finding tasks. The operator was a study supervisor following a script. In one task both people inspected the same machine. In the other they inspected two identical machines in different parts of the plant.
 
-In both tasks, Touch took significantly longer than VR, meaning the gap was larger than chance alone would likely explain. In the same-machine task, experts using VR also had to pick up and reposition the avatar significantly less often than with Head or Touch. On the System Usability Scale, a standard questionnaire on how easy a system is to use, VR scored highest, then Head, then Touch. The same order held for every question about embodiment, the sense of being in the avatar's body, such as how natural it felt to control and whether it felt like an extension of oneself.
+In both tasks, Touch took significantly longer than VR, meaning the gap was larger than chance alone would likely explain. In the same-machine task, experts using VR also had to stop steering the gaze and re-select the controller to reposition the avatar significantly less often than with Head or Touch. On the System Usability Scale, a standard questionnaire on how easy a system is to use, VR scored highest, then Head, then Touch. The same order held for every question about embodiment, the sense of being in the avatar's body, such as how natural it felt to control and whether it felt like an extension of oneself.
 
 Preferences followed suit. In the same-machine task, 18 of 29 participants chose VR, 2 chose Head and 9 rated VR and Head equally. In the two-machine task, 11 chose VR, 7 Head, 2 Touch, 8 rated VR and Head equally and 1 picked all three.
 
@@ -22,7 +22,7 @@ Participants rated the collaboration positively overall. Switching into the avat
 
 ## Limits
 
-The authors studied only the expert's side, with one expert and one operator, and did not analyse learning or fatigue across each person's 36 trials. They call the placement of the Head screen and the Touch touchpad design flaws that their small pilot with experts missed, and ask for a larger, more varied sample.
+The authors studied only the expert's side, with one expert and one operator, and did not analyse learning or fatigue across each person's 36 trials. They call two problems design flaws that their small pilot with experts missed: where the Head screen was positioned, and how hard the Touch touchpad was to use, with its small control area and a button that had to be held down while using it. They ask for a larger, more varied sample.
 
 ## Why it matters
 

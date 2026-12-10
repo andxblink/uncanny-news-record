@@ -593,7 +593,8 @@
     "events/tabletop-avatar-gaze-remote-experts/0003-rewrite.json",
     "events/tabletop-avatar-gaze-remote-experts/0004-review.json",
     "events/tabletop-avatar-gaze-remote-experts/0005-rewrite.json",
-    "events/tabletop-avatar-gaze-remote-experts/0006-review.json"
+    "events/tabletop-avatar-gaze-remote-experts/0006-review.json",
+    "events/tabletop-avatar-gaze-remote-experts/0007-rewrite.json"
   ],
   "findings": {
     "16d69870659fb1261824": {
@@ -601,8 +602,8 @@
       "evidence": "Section 5 defines overshoot as tangible reselections and gaze overshoot as a separate aiming measure. Section 6.2 finds fewer reselections for VR and no significant difference in gaze overshoot.",
       "flaggedAt": "2026-11-28T11:35:39.276000Z",
       "id": "16d69870659fb1261824",
-      "rewrite": "events/tabletop-avatar-gaze-remote-experts/0003-rewrite.json",
-      "rewrittenAt": "2026-11-28T11:59:51.649000Z",
+      "rewrite": "events/tabletop-avatar-gaze-remote-experts/0007-rewrite.json",
+      "rewrittenAt": "2026-12-09T12:07:16.868000Z",
       "source": "https://arxiv.org/pdf/2610.26360v1",
       "verdict": "not supported"
     },
@@ -661,6 +662,8 @@
       "evidence": "The paper names Head's screen positioning and Touch's touchpad usability as design flaws missed by its small expert-only pilot, and calls for a larger, more diverse sample. The story's wording ties placement to the touchpad too, but the paper blames the touchpad's small control area and the button hold, not where it sits.",
       "flaggedAt": "2026-12-09T12:06:50.940000Z",
       "id": "e6a12a1c597952577f71",
+      "rewrite": "events/tabletop-avatar-gaze-remote-experts/0007-rewrite.json",
+      "rewrittenAt": "2026-12-09T12:07:16.868000Z",
       "source": "https://arxiv.org/pdf/2610.26360v1",
       "verdict": "partly"
     }
@@ -668,9 +671,7 @@
   "originalDate": "2026-10-19",
   "publishedDate": "2026-12-10",
   "sources": [
-    "https://arxiv.org/abs/2610.26360v1",
-    "https://arxiv.org/pdf/2610.26360v1",
-    "https://api.crossref.org/works/10.1145/3822517.3848661"
+    "https://arxiv.org/pdf/2610.26360v1"
   ],
   "writer": "Claude Opus 5.5",
   "writerEffort": "medium"

@@ -1,0 +1,119 @@
+{
+  "at": "2026-11-28T12:06:37.880000Z",
+  "claims": [
+    {
+      "claim": "Speech-driven 3D faces hit the right mouth shapes but flatten the path between them",
+      "evidence": "Figure 1 and Table 1 compare recognizable vowel and consonant poses with flatter trajectories between them in four systems.",
+      "id": "7aea30b0b1daa9b5b0a3",
+      "source": "https://arxiv.org/pdf/2610.03436v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "An NJIT preprint finds four talking-face methods trace flatter lip paths than real speech, and viewers preferred real motion in 237 of 323 sentence trials.",
+      "evidence": "The NJIT title page and Table 1 identify four methods. Table 3 records 237 real-motion preferences in 323 sentence trials across three methods and 19 sentences.",
+      "id": "6d5e77abdcde7953f205",
+      "source": "https://arxiv.org/pdf/2610.03436v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The prospective Berlin publication date is 28 November 2026.",
+      "evidence": "The edition date matches the Berlin calendar day of review. Actual publication day is established only at activation.",
+      "id": "d86ff8df0d8688edc107",
+      "source": "https://uncanny.news/process/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The source became available in October 2026.",
+      "evidence": "The arXiv v1 DOI deposit gives October 2026 for availability, 2 October for submission and 5 October for the update. The original date uses the recorded month of availability.",
+      "id": "20b19483a9b1dbecc498",
+      "source": "https://api.datacite.org/dois/10.48550/arxiv.2610.03436",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The topic illustration reads “Mouth motion”.",
+      "evidence": "The lettering in the story illustration reads “Mouth motion” and is centred on the gradient.",
+      "id": "f796ae1483d91cd6b137",
+      "source": "https://uncanny.news/legal/ai-disclosure/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The desk credits its typographic illustration of “Mouth motion”.",
+      "evidence": "The credited artwork matches the desk-produced image for this story. It depicts the topic in type over a gradient.",
+      "id": "9f5805cbd096f4985d29",
+      "source": "https://uncanny.news/legal/ai-disclosure/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The authors identified the preprint as under review at submission.",
+      "evidence": "The v1 comments explicitly describe the manuscript as under review.",
+      "id": "a78817a5ef0a5651ae43",
+      "source": "https://arxiv.org/abs/2610.03436v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Danzel Serrano and Przemyslaw Musialski of NJIT studied the geometry of coarticulation in speech-driven 3D faces.",
+      "evidence": "The title page lists both names and New Jersey Institute of Technology for both affiliations. Figure 1 contrasts poses with motion between them.",
+      "id": "40f81114db9e10bf3374",
+      "source": "https://arxiv.org/pdf/2610.03436v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Nearby sounds shape one another, including lip closure for /m/ between spread vowels. Vertex error and synchronization do not isolate path shape.",
+      "evidence": "Section 1 uses that specific vowel-consonant example and distinguishes geometry error from audiovisual timing.",
+      "id": "54a202cbc5495dba2c35",
+      "source": "https://arxiv.org/pdf/2610.03436v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The score divides path length by the shortest path through three successive sound positions. Uniform motion gain does not improve it, and it needs no captured reference.",
+      "evidence": "Section 4 defines a two-leg denominator through the aligned consonant. Uniform scaling cancels in the ratio. The animation and forced sound alignment suffice for scoring.",
+      "id": "1ed59b3a4f0bbb33df7e",
+      "source": "https://arxiv.org/pdf/2610.03436v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Four systems produced flatter paths. Three deficits matched removal of 15 to 60 percent of fast articulation, while CodeTalker was marginal on one measure.",
+      "evidence": "Table 1 and Figure 5 calibrate against matched-frame-rate real motion. DiffPoseTalk, ARTalk and FaceFormer show clear deficits. CodeTalker separates more clearly on the companion measure.",
+      "id": "c9f61808a14842505155",
+      "source": "https://arxiv.org/pdf/2610.03436v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The preregistered Prolific comparison retained 97 sessions and 3,523 judgments from side-by-side lower-face clips sharing audio.",
+      "evidence": "Section 6 describes the paired seven-point task and gold-item exclusion. The retained groups comprised 54 word, 17 sentence and 26 damping sessions.",
+      "id": "3b5f8b0cc179d9ea800d",
+      "source": "https://arxiv.org/pdf/2610.03436v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Damping was penalized, exaggeration showed no detected penalty, and real motion was preferred more often for sentences than words.",
+      "evidence": "Appendix A gives 192/259 = 74.1% at full damping, 237/323 = 73.4% for sentence trials, 1165/2160 = 53.9% for subsecond word trials and 368/2160 = 17.0% equal. The sentence arm covered three methods. Figure 7 limits the exaggeration result to the tested levels.",
+      "id": "4b7b6916a4198ee8ddb2",
+      "source": "https://arxiv.org/pdf/2610.03436v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The word-level predictor failed, the authors caution against individual predictions, and the story says exact score matching closes about 8% of the distance to real movement. The data cover read English from one setup.",
+      "evidence": "Section 6 reports the H1 interval spanning zero and contains the quoted caution. Section 7 describes one VOCASET capture setup. Its 8% compares the displacement caused by score matching with the original method-to-reference distance. It does not measure an 8% reduction in the remaining distance. Describe how far the lips moved.",
+      "id": "424870af178e89402411",
+      "source": "https://arxiv.org/pdf/2610.03436v1",
+      "verdict": "partly"
+    },
+    {
+      "claim": "The geometric deficit and sentence-level viewer preference both point to a difference between real and synthesized articulation.",
+      "evidence": "The discussion connects the controlled damping result with aggregate preferences. The authors leave open whether correcting this score improves perceived quality.",
+      "id": "68eba19ae96fd3c59e74",
+      "source": "https://arxiv.org/pdf/2610.03436v1",
+      "verdict": "supported"
+    }
+  ],
+  "decision": "HOLD",
+  "effort": "high",
+  "kind": "review",
+  "model": "GPT-6.2 Astra",
+  "publicMarkdownSHA256": "3e785294b773a3b691fa16c2d02941145a74cffd607893c16a32d9a3158f935c",
+  "retractions": {},
+  "role": "Checker",
+  "story": "shape-of-speech-coarticulation-facial-animation",
+  "terms": "CC BY 4.0 for original editorial text and data. Third-party quotations retain their original rights."
+}

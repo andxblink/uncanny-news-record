@@ -1,8 +1,8 @@
 # Speech-driven 3D faces hit the right mouth shapes but flatten the path between them
 
-An NJIT preprint measures lip paths in four talking-face methods and finds them flatter than real speech. Viewers preferred real motion in 73.4% of sentences.
+An NJIT preprint finds four talking-face methods trace flatter lip paths than real speech, and viewers preferred real motion in 237 of 323 sentence trials.
 
-Animated faces driven by speech can land on the right mouth shapes and still move wrongly in between, according to a preprint posted on 2 October 2026. Danzel Serrano and Przemyslaw Musialski of the New Jersey Institute of Technology propose a way to measure that in-between motion, and report that all four current methods they tested trace flatter lip paths than captured human speech. The paper, [The Shape of Speech: A Geometric Measure of Coarticulation for Speech-Driven 3D Facial Animation](https://arxiv.org/abs/2610.03436v1), is under review and has not been peer reviewed.
+Animated faces driven by speech can land on the right mouth shapes and still move wrongly in between, according to a preprint submitted to arXiv on 2 October 2026. Danzel Serrano and Przemyslaw Musialski of the New Jersey Institute of Technology propose a way to measure that in-between motion, and report that all four current methods they tested trace flatter lip paths than captured human speech. The paper, [The Shape of Speech: A Geometric Measure of Coarticulation for Speech-Driven 3D Facial Animation](https://arxiv.org/abs/2610.03436v1), was under review when submitted, according to its arXiv comments.
 
 ## What is being measured
 

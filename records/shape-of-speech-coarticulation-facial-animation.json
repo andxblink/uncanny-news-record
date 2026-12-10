@@ -125,7 +125,8 @@
   "checkerEffort": "high",
   "events": [
     "events/shape-of-speech-coarticulation-facial-animation/0001-draft.json",
-    "events/shape-of-speech-coarticulation-facial-animation/0002-review.json"
+    "events/shape-of-speech-coarticulation-facial-animation/0002-review.json",
+    "events/shape-of-speech-coarticulation-facial-animation/0003-rewrite.json"
   ],
   "findings": {
     "20b19483a9b1dbecc498": {
@@ -133,6 +134,8 @@
       "evidence": "The v1 submission is dated 2026-10-02T15:16:49Z. The v1 update is dated 2026-10-05T01:06:17Z. October 2 was Friday. The normal Friday submission appeared in the Sunday evening Eastern announcement cycle, October 5 UTC. Cite October 2 as submission, not as the public posting day.",
       "flaggedAt": "2026-11-28T11:34:19.468000Z",
       "id": "20b19483a9b1dbecc498",
+      "rewrite": "events/shape-of-speech-coarticulation-facial-animation/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T11:59:51.649000Z",
       "source": "https://api.datacite.org/dois/10.48550/arxiv.2610.03436",
       "verdict": "partly"
     },
@@ -141,6 +144,8 @@
       "evidence": "Table 1 compares four methods. Appendix A pools 237 real-motion choices across 323 sentence trials, not 73.4% of distinct sentences. The description contains 158 characters and two sentences. The brief requires one.",
       "flaggedAt": "2026-11-28T11:34:19.468000Z",
       "id": "6d5e77abdcde7953f205",
+      "rewrite": "events/shape-of-speech-coarticulation-facial-animation/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T11:59:51.649000Z",
       "source": "https://arxiv.org/pdf/2610.03436v1",
       "verdict": "partly"
     },
@@ -149,11 +154,13 @@
       "evidence": "The arXiv comments expressly say the manuscript is under review. This supports that status at submission, but does not establish that no referee has reviewed it or that review is still pending today.",
       "flaggedAt": "2026-11-28T11:34:19.468000Z",
       "id": "a78817a5ef0a5651ae43",
+      "rewrite": "events/shape-of-speech-coarticulation-facial-animation/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T11:59:51.649000Z",
       "source": "https://arxiv.org/abs/2610.03436v1",
       "verdict": "partly"
     }
   },
-  "originalDate": "2026-10-02",
+  "originalDate": "2026-10",
   "publishedDate": "2026-11-28",
   "sources": [
     "https://arxiv.org/abs/2610.03436v1",

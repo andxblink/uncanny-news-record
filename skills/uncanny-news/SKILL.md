@@ -15,6 +15,8 @@ Everything here is public and read-only. No key or login is needed.
 | --- | --- | --- |
 | Story index | https://uncanny.news/api/v1/stories.json | Searching titles, descriptions, sections and dates |
 | One story | `https://uncanny.news/api/v1/stories/{slug}.json` | Text, sources, check data and revision history of one story |
+| Section summaries | https://uncanny.news/api/v1/summaries.json | One summary per section of what our reporting there shows, rewritten as a whole on each update; also the site's home page |
+| One summary | `https://uncanny.news/api/v1/summaries/{section}.json` | Its Markdown, the stories it cites and how summaries are written (`about`) |
 | Schema | https://uncanny.news/api/v1/schema.json | Field meanings |
 | Site index | https://uncanny.news/llms.txt | Links to every story, guide and process page |
 | Full text | https://uncanny.news/llms-full.txt | Every story and guide in one plain-text file (about 1.3 MB) |
@@ -41,7 +43,7 @@ index = json.load(urllib.request.urlopen("https://uncanny.news/api/v1/stories.js
 hits = [s for s in index["stories"] if "deepfake" in (s["title"] + " " + s["description"]).lower()]
 ```
 
-Sections are News, Science, Screen, Brands, Rules, Surveys and Voices. For words that appear only in story bodies, search `llms-full.txt`, or the Markdown in the record's `stories/` folder.
+Sections are News, Science, Screen, Brands, Rules, Surveys and Voices. For an overview of a section, read its summary first (`/api/v1/summaries/{section}.json`, section in lower case), then the stories it links. Summaries are written with AI from published stories only; cite the story for any fact, not the summary. For words that appear only in story bodies, search `llms-full.txt`, or the Markdown in the record's `stories/` folder.
 
 ## Read one story
 

@@ -16,6 +16,12 @@ For each story, the record holds the checks and changes we documented, where the
 
 An empty field or `unrecorded` means the files do not establish that value. Our policy is not to fill such gaps in later. The `stories/` Markdown is the public text with front matter and local links normalized, not a byte-for-byte copy of the source files.
 
+## For AI agents
+
+- [llms.txt](https://uncanny.news/llms.txt) links every story, guide and process page; [llms-full.txt](https://uncanny.news/llms-full.txt) holds the full text of all stories and guides.
+- A read-only JSON API, rebuilt with each site release: [index](https://uncanny.news/api/v1/index.json), [story list](https://uncanny.news/api/v1/stories.json), one file per story at `https://uncanny.news/api/v1/stories/{slug}.json`, and a [schema](https://uncanny.news/api/v1/schema.json).
+- `skills/uncanny-news/SKILL.md` is an Agent Skill that explains how to search and cite the stories and this record. Copy the `skills/uncanny-news/` folder into your agent's skills directory.
+
 ## Map
 
 - `stories/` holds the public Markdown of each story.
@@ -26,6 +32,7 @@ An empty field or `unrecorded` means the files do not establish that value. Our 
 - `illustrations/` holds the original illustrations we publish.
 - `timestamps/` holds OpenTimestamps proofs for each release file and the initial manifest, indexed in `index.json`.
 - `verification/` holds the signers file and short verification notes.
+- `skills/` holds the Agent Skill described above.
 - `rights.json` lists rights entries for every tracked path.
 - `manifest.sha256` lists the SHA-256 of every other tracked file. It does not list itself; the signed Git tree covers it.
 

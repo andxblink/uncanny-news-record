@@ -157,7 +157,8 @@
   "checkerEffort": "high",
   "events": [
     "events/tabletop-avatar-gaze-remote-experts/0001-draft.json",
-    "events/tabletop-avatar-gaze-remote-experts/0002-review.json"
+    "events/tabletop-avatar-gaze-remote-experts/0002-review.json",
+    "events/tabletop-avatar-gaze-remote-experts/0003-rewrite.json"
   ],
   "findings": {
     "16d69870659fb1261824": {
@@ -165,6 +166,8 @@
       "evidence": "Section 5 defines overshoot as tangible reselections and gaze overshoot as a separate aiming measure. Section 6.2 finds fewer reselections for VR and no significant difference in gaze overshoot.",
       "flaggedAt": "2026-11-28T11:35:39.276000Z",
       "id": "16d69870659fb1261824",
+      "rewrite": "events/tabletop-avatar-gaze-remote-experts/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T11:59:51.649000Z",
       "source": "https://arxiv.org/pdf/2610.26360v1",
       "verdict": "not supported"
     },
@@ -173,6 +176,8 @@
       "evidence": "The v1 history records submission on 19 October 2026. The arXiv DOI metadata identifies that day as Submitted and gives only the month for Available. Neither field establishes the first public posting day.",
       "flaggedAt": "2026-11-28T11:35:39.276000Z",
       "id": "636166a16fb224569ea3",
+      "rewrite": "events/tabletop-avatar-gaze-remote-experts/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T11:59:51.649000Z",
       "source": "https://api.datacite.org/dois/10.48550/arxiv.2610.26360",
       "verdict": "partly"
     },
@@ -181,6 +186,8 @@
       "evidence": "The system displays the expert’s gaze and the subjective embodiment ratings favoured VR. The performance analysis measured overall task time and did not isolate time to aim. Display and control changed together.",
       "flaggedAt": "2026-11-28T11:35:39.276000Z",
       "id": "737c4feb880a47788e4b",
+      "rewrite": "events/tabletop-avatar-gaze-remote-experts/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T11:59:51.649000Z",
       "source": "https://arxiv.org/pdf/2610.26360v1",
       "verdict": "partly"
     },
@@ -189,6 +196,8 @@
       "evidence": "The title page includes Siemens and Graz affiliations. Sections 5–6 describe company volunteers performing an expert-role simulation. Only the design interviews explicitly recruited industry experts.",
       "flaggedAt": "2026-11-28T11:35:39.276000Z",
       "id": "a9f5234998459c459e70",
+      "rewrite": "events/tabletop-avatar-gaze-remote-experts/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T11:59:51.649000Z",
       "source": "https://arxiv.org/pdf/2610.26360v1",
       "verdict": "partly"
     },
@@ -197,6 +206,8 @@
       "evidence": "Sections 5.1.1 and 6 describe company volunteers playing the expert role. VR led on overall performance and ratings, but gaze overshoot did not differ significantly. The summary implies measured aiming superiority in actual experts. The description is one sentence of 126 characters.",
       "flaggedAt": "2026-11-28T11:35:39.276000Z",
       "id": "bae31a2e92e79dc13c11",
+      "rewrite": "events/tabletop-avatar-gaze-remote-experts/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T11:59:51.649000Z",
       "source": "https://arxiv.org/pdf/2610.26360v1",
       "verdict": "partly"
     },
@@ -205,11 +216,13 @@
       "evidence": "The v1 history records submission on 19 October 2026. The arXiv DOI metadata identifies that day as Submitted and gives only the month for Available. Neither field establishes the first public posting day. The ACM proceedings appeared later.",
       "flaggedAt": "2026-11-28T11:35:39.276000Z",
       "id": "cc3b719ad21cff762b55",
+      "rewrite": "events/tabletop-avatar-gaze-remote-experts/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T11:59:51.649000Z",
       "source": "https://api.datacite.org/dois/10.48550/arxiv.2610.26360",
       "verdict": "partly"
     }
   },
-  "originalDate": "2026-10-19",
+  "originalDate": "2026-10",
   "publishedDate": "2026-11-28",
   "sources": [
     "https://arxiv.org/abs/2610.26360v1",

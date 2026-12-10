@@ -1,0 +1,119 @@
+{
+  "at": "2026-11-28T11:34:19.468000Z",
+  "claims": [
+    {
+      "claim": "Speech-driven 3D faces hit the right mouth shapes but flatten the path between them",
+      "evidence": "Figure 1 and Table 1 compare recognizable vowel and consonant poses with flatter trajectories between them in four systems.",
+      "id": "7aea30b0b1daa9b5b0a3",
+      "source": "https://arxiv.org/pdf/2610.03436v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "An NJIT preprint measures lip paths in four talking-face methods and finds them flatter than real speech. Viewers preferred real motion in 73.4% of sentences.",
+      "evidence": "Table 1 compares four methods. Appendix A pools 237 real-motion choices across 323 sentence trials, not 73.4% of distinct sentences. The description contains 158 characters and two sentences. The brief requires one.",
+      "id": "6d5e77abdcde7953f205",
+      "source": "https://arxiv.org/pdf/2610.03436v1",
+      "verdict": "partly"
+    },
+    {
+      "claim": "Planned Berlin publication day: 2026-11-28",
+      "evidence": "The Berlin calendar returned 28 November 2026 at review. This verifies the planned day only. Actual publication requires a release record.",
+      "id": "d86ff8df0d8688edc107",
+      "source": "https://timeapi.io/api/time/current/zone?timeZone=Europe%2FBerlin",
+      "verdict": "supported"
+    },
+    {
+      "claim": "2026-10-02 as the original preprint date and posting date in the lead and sources.",
+      "evidence": "The v1 submission is dated 2026-10-02T15:16:49Z. The v1 update is dated 2026-10-05T01:06:17Z. October 2 was Friday. The normal Friday submission appeared in the Sunday evening Eastern announcement cycle, October 5 UTC. Cite October 2 as submission, not as the public posting day.",
+      "id": "20b19483a9b1dbecc498",
+      "source": "https://api.datacite.org/dois/10.48550/arxiv.2610.03436",
+      "verdict": "partly"
+    },
+    {
+      "claim": "Topic: Mouth motion",
+      "evidence": "The 1800 by 1350 desk image shows the centered words “Mouth motion” on a full-bleed blue-gray gradient. The center focal point falls on the type. The linked paper supplies the topic.",
+      "id": "f796ae1483d91cd6b137",
+      "source": "https://arxiv.org/abs/2610.03436v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": null,
+      "evidence": null,
+      "id": "9f5805cbd096f4985d29",
+      "source": "https://www.fontshare.com/fonts/switzer",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The article identifies the paper as a preprint and says it has not been peer reviewed.",
+      "evidence": "The arXiv comments expressly say the manuscript is under review. This supports that status at submission, but does not establish that no referee has reviewed it or that review is still pending today.",
+      "id": "a78817a5ef0a5651ae43",
+      "source": "https://arxiv.org/abs/2610.03436v1",
+      "verdict": "partly"
+    },
+    {
+      "claim": "Danzel Serrano and Przemyslaw Musialski of NJIT studied the geometry of coarticulation in speech-driven 3D faces.",
+      "evidence": "The title page lists both names and New Jersey Institute of Technology for both affiliations. Figure 1 contrasts poses with motion between them.",
+      "id": "40f81114db9e10bf3374",
+      "source": "https://arxiv.org/pdf/2610.03436v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Nearby sounds shape one another, including lip closure for /m/ between spread vowels. Vertex error and synchronization do not isolate path shape.",
+      "evidence": "Section 1 uses that specific vowel-consonant example and distinguishes geometry error from audiovisual timing.",
+      "id": "54a202cbc5495dba2c35",
+      "source": "https://arxiv.org/pdf/2610.03436v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The score divides path length by the shortest path through three successive sound positions. Uniform motion gain does not improve it, and it needs no captured reference.",
+      "evidence": "Section 4 defines a two-leg denominator through the aligned consonant. Uniform scaling cancels in the ratio. The animation and forced sound alignment suffice for scoring.",
+      "id": "1ed59b3a4f0bbb33df7e",
+      "source": "https://arxiv.org/pdf/2610.03436v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Four systems produced flatter paths. Three deficits matched removal of 15 to 60 percent of fast articulation, while CodeTalker was marginal on one measure.",
+      "evidence": "Table 1 and Figure 5 calibrate against matched-frame-rate real motion. DiffPoseTalk, ARTalk and FaceFormer show clear deficits. CodeTalker separates more clearly on the companion measure.",
+      "id": "c9f61808a14842505155",
+      "source": "https://arxiv.org/pdf/2610.03436v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The preregistered Prolific comparison retained 97 sessions and 3,523 judgments from side-by-side lower-face clips sharing audio.",
+      "evidence": "Section 6 describes the paired seven-point task and gold-item exclusion. The retained groups comprised 54 word, 17 sentence and 26 damping sessions.",
+      "id": "3b5f8b0cc179d9ea800d",
+      "source": "https://arxiv.org/pdf/2610.03436v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Damping was penalized, exaggeration showed no detected penalty, and real motion was preferred more often for sentences than words.",
+      "evidence": "Appendix A gives 192/259 = 74.1% at full damping, 237/323 = 73.4% for sentence trials, 1165/2160 = 53.9% for subsecond word trials and 368/2160 = 17.0% equal. The sentence arm covered three methods. Figure 7 limits the exaggeration result to the tested levels.",
+      "id": "4b7b6916a4198ee8ddb2",
+      "source": "https://arxiv.org/pdf/2610.03436v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Individual word preferences were not predicted, exact score matching closes about 8 percent of the motion gap, and the corpus was read English in one setup.",
+      "evidence": "Section 6 rejects H1 and contains the quoted warning against using the score for individual judgments. The discussion gives the roughly 8% displacement estimate and identifies VOCASET, one language and one capture setup.",
+      "id": "424870af178e89402411",
+      "source": "https://arxiv.org/pdf/2610.03436v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The geometric deficit and sentence-level viewer preference both point to a difference between real and synthesized articulation.",
+      "evidence": "The discussion connects the controlled damping result with aggregate preferences. The authors leave open whether correcting this score improves perceived quality.",
+      "id": "68eba19ae96fd3c59e74",
+      "source": "https://arxiv.org/pdf/2610.03436v1",
+      "verdict": "supported"
+    }
+  ],
+  "decision": "HOLD",
+  "effort": "high",
+  "kind": "review",
+  "model": "GPT-6.2 Astra",
+  "publicMarkdownSHA256": "d0ea5fe6d1e85d6eaeef274efd3ad17f46aefe82bbba58b3820f486cc9182491",
+  "retractions": {},
+  "role": "Checker",
+  "story": "shape-of-speech-coarticulation-facial-animation",
+  "terms": "CC BY 4.0 for original editorial text and data. Third-party quotations retain their original rights."
+}

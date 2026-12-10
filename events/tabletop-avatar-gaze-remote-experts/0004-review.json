@@ -1,0 +1,147 @@
+{
+  "at": "2026-11-28T12:06:37.880000Z",
+  "claims": [
+    {
+      "claim": "Siemens-led study tests three ways to steer a tabletop avatar's gaze in a miniature plant",
+      "evidence": "The first author lists Siemens and Graz. Figures 1 and 2 show the miniature plant and the three avatar gaze interfaces.",
+      "id": "a9f5234998459c459e70",
+      "source": "https://arxiv.org/pdf/2610.26360v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "In a 29-person study, volunteers acting as remote experts did best overall with full VR control of a tabletop avatar's view and worst with a touchpad.",
+      "evidence": "Sections 5 and 6 describe 29 company volunteers playing the expert role. Figures 3 to 5 show task times, preferences and usability for the three conditions.",
+      "id": "bae31a2e92e79dc13c11",
+      "source": "https://arxiv.org/pdf/2610.26360v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The prospective Berlin publication date is 28 November 2026.",
+      "evidence": "The edition date matches the Berlin calendar day of review. Actual publication day is established only at activation.",
+      "id": "2e7d5181a8a735d35370",
+      "source": "https://uncanny.news/process/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The source became available in October 2026.",
+      "evidence": "The arXiv v1 DOI deposit gives October 2026 for availability, 19 October for submission and 20 October for the update. The original date uses the recorded month of availability.",
+      "id": "cc3b719ad21cff762b55",
+      "source": "https://api.datacite.org/dois/10.48550/arxiv.2610.26360",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The cited version was submitted on 19 October 2026.",
+      "evidence": "The arXiv v1 submission history gives that exact day. The lead identifies the milestone associated with the dates in the source list.",
+      "id": "636166a16fb224569ea3",
+      "source": "https://arxiv.org/abs/2610.26360v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Paper title and attribution: Carlos Mosquera, Neven Elsayed, Ernst Kruijff, Joseph Newman, Valeriya Lehrbaum and Eduardo Veas, with Siemens and Graz University of Technology among the affiliations.",
+      "evidence": "The manuscript title page gives the title reproduced in the story and lists Carlos Mosquera, Neven Elsayed, Ernst Kruijff, Joseph Newman, Valeriya Lehrbaum and Eduardo Veas, with Siemens and Graz University of Technology among the affiliations.",
+      "id": "1888b4e40903c1aae709",
+      "source": "https://arxiv.org/pdf/2610.26360v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The topic illustration reads “Gaze control”.",
+      "evidence": "The lettering in the story illustration reads “Gaze control” and is centred on the gradient.",
+      "id": "d81c095d3f02c49e14b5",
+      "source": "https://uncanny.news/legal/ai-disclosure/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The desk credits its typographic illustration of “Gaze control”.",
+      "evidence": "The credited artwork matches the desk-produced image for this story. It depicts the topic in type over a gradient.",
+      "id": "fed3eb32af16b630db09",
+      "source": "https://uncanny.news/legal/ai-disclosure/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The paper was accepted for VRST 2026 and published 16 November 2026.",
+      "evidence": "The ACM deposit gives the proceedings title and the online publication day. The arXiv author comments identify acceptance.",
+      "id": "d86db3b85ab87c6ec0dc",
+      "source": "https://api.crossref.org/works/10.1145/3822517.3848661",
+      "verdict": "supported"
+    },
+    {
+      "claim": "An MR-wearing expert uses a tangible prop to move and turn a miniature avatar on a tabletop, sharing scale with a VR operator inside the model.",
+      "evidence": "Figure 1 and the system description distinguish the miniature overview from the operator’s egocentric view.",
+      "id": "ffb4a2a25576ddfd330b",
+      "source": "https://arxiv.org/pdf/2610.26360v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Three XR industry experts informed the design. VR uses an immersive head-steered view, Head uses a head-steered floating screen, and Touch a prop touchpad and on-avatar screen.",
+      "evidence": "The design interviews and Section 4 describe the need for an internal viewpoint and the three coupled control/display conditions.",
+      "id": "bf6d92d48763982fd4de",
+      "source": "https://arxiv.org/pdf/2610.26360v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Company volunteers acted as remote experts. Eighteen men and eleven women completed same-machine and twin-machine fault-finding conditions with a scripted supervisor.",
+      "evidence": "Sections 5–6 identify 29 participants, the supervisor role and the two task designs. The authors explicitly designed a puzzle for non-experts. The lead’s “remote experts” describes a role rather than a verified qualification.",
+      "id": "99f1066e865e939c471d",
+      "source": "https://arxiv.org/pdf/2610.26360v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Touch took significantly longer than VR in both tasks and was the least preferred method.",
+      "evidence": "Sections 6.2–6.3 report corrected pairwise completion-time results and the two preference tallies. Completion time covers the whole fault-detection task.",
+      "id": "9ba407e4812bac668147",
+      "source": "https://arxiv.org/pdf/2610.26360v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "In the same-machine task VR required fewer prop reselections. Gaze overshoot did not differ significantly.",
+      "evidence": "Section 5.5 defines the two measures separately. Section 6.2.1 reports significantly fewer tangible reselections with VR than with Head or Touch and no significant difference in gaze overshoot.",
+      "id": "16d69870659fb1261824",
+      "source": "https://arxiv.org/pdf/2610.26360v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "VR ranked above Head and Touch for usability and every embodiment item, including natural control and extension of self.",
+      "evidence": "Sections 6.4.1 and 6.4.3 explicitly give the ordering for SUS and all four embodiment items. The ordering describes ratings.",
+      "id": "29f714415d131581bebb",
+      "source": "https://arxiv.org/pdf/2610.26360v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Same-machine preferences were 18 VR, 2 Head and 9 tied. Twin-machine preferences were 11 VR, 7 Head, 2 Touch, 8 tied VR/Head and 1 all three.",
+      "evidence": "Sections 6.2.2 and 6.3.2 give the individual preference counts. Each distribution totals 29.",
+      "id": "4a3d8bad2f3dca9b974a",
+      "source": "https://arxiv.org/pdf/2610.26360v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Participants rated collaboration positively, with a lower but still positive rating for entering the avatar view.",
+      "evidence": "Section 6.4.4 gives a transition mean of 3.86, below partner awareness and communication at 4.59.",
+      "id": "1b5fcdbc4ca7719e603a",
+      "source": "https://arxiv.org/pdf/2610.26360v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Only the expert role was evaluated in one-to-one collaboration. Learning and fatigue over 36 trials went unanalysed. The pilot missed Head screen and Touch control problems. A more diverse, larger sample is needed.",
+      "evidence": "The limitations and interface discussion identify the expert-only pilot, screen position, touchpad design, repeated trials and the restricted sample.",
+      "id": "47a43efac7b2e9552fe2",
+      "source": "https://arxiv.org/pdf/2610.26360v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Avatar gaze communicates attention. The immersive condition was associated with faster task completion and stronger embodiment, with display and control changing together.",
+      "evidence": "Figure 1 depicts the shared gaze cue. Sections 6.2 to 6.4 compare task time and self-ratings. Sections 7 and 8 discuss the bundled interface factors. Head did not differ significantly from VR on completion time.",
+      "id": "737c4feb880a47788e4b",
+      "source": "https://arxiv.org/pdf/2610.26360v1",
+      "verdict": "supported"
+    }
+  ],
+  "decision": "PASS",
+  "effort": "high",
+  "kind": "review",
+  "model": "GPT-6.2 Astra",
+  "publicMarkdownSHA256": "9db7a1163b8892750352d78d7c4a60eea1eeada037b1160ec974440b9f0c7658",
+  "retractions": {},
+  "role": "Checker",
+  "story": "tabletop-avatar-gaze-remote-experts",
+  "terms": "CC BY 4.0 for original editorial text and data. Third-party quotations retain their original rights."
+}

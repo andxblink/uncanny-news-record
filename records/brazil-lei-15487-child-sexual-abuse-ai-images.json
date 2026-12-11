@@ -778,7 +778,8 @@
     "events/brazil-lei-15487-child-sexual-abuse-ai-images/0004-review.json",
     "events/brazil-lei-15487-child-sexual-abuse-ai-images/0005-rewrite.json",
     "events/brazil-lei-15487-child-sexual-abuse-ai-images/0006-review.json",
-    "events/brazil-lei-15487-child-sexual-abuse-ai-images/0007-publication.json"
+    "events/brazil-lei-15487-child-sexual-abuse-ai-images/0007-publication.json",
+    "events/brazil-lei-15487-child-sexual-abuse-ai-images/0008-live-check.json"
   ],
   "findings": {
     "4a57a5411c74a1ed4126": {
@@ -792,6 +793,10 @@
       "verdict": "partly"
     }
   },
+  "firstRelease": "main-116",
+  "firstVerifiedUTC": "2026-12-11T01:07:13.443291Z",
+  "latestRelease": "main-116",
+  "latestVerifiedUTC": "2026-12-11T01:07:13.443291Z",
   "originalDate": "2026-08-06",
   "publishedDate": "2026-12-11",
   "sources": [

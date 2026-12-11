@@ -31,4 +31,4 @@ The studio post does not describe how closely the scanned face matches the origi
 
 *Correction, 28 November 2026. An earlier version credited the CGMagazine review to the wrong writer. It was written by David Walters.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

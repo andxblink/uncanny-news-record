@@ -22,7 +22,7 @@ The study compared a computer-made influencer directly with a real one, using th
 
 ## Limits
 
-This summary is based on the abstract and citation record. The sample was adult women only, so the results do not speak to men, adolescents or other groups. The abstract does not give effect sizes, how many images were shown, or which influencers appeared, and none are reported here. A lack of significant difference between conditions is not proof that the two are identical.
+This story is based on the abstract and citation record. The sample was adult women only, so the results do not speak to men, adolescents or other groups. The abstract does not give effect sizes, how many images were shown, or which influencers appeared, and none are reported here. A lack of significant difference between conditions is not proof that the two are identical.
 
 ## Sources
 
@@ -31,4 +31,6 @@ This summary is based on the abstract and citation record. The sample was adult 
 
 *Correction, 28 November 2026. An earlier version did not say which group the higher body dissatisfaction result was compared with, and stated the authors' tentative conclusion as general.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*Correction, 10 December 2026: the limits paragraph now calls this post a story, not a summary, because our summaries are separate pages. Details in the [revision history](#revision-history).*
+
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

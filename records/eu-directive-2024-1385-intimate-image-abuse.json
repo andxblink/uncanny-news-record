@@ -834,7 +834,8 @@
     "events/eu-directive-2024-1385-intimate-image-abuse/0004-rewrite.json",
     "events/eu-directive-2024-1385-intimate-image-abuse/0005-review.json",
     "events/eu-directive-2024-1385-intimate-image-abuse/0006-rewrite.json",
-    "events/eu-directive-2024-1385-intimate-image-abuse/0007-review.json"
+    "events/eu-directive-2024-1385-intimate-image-abuse/0007-review.json",
+    "events/eu-directive-2024-1385-intimate-image-abuse/0008-rewrite.json"
   ],
   "findings": {
     "309f04faa54ac204432f": {
@@ -842,6 +843,8 @@
       "evidence": "The July 2026 answer does say this, but it no longer describes the bill's stage on 11 December 2026. The federal cabinet adopted the government bill on 7 October 2026, and the Bundestag published it as Drucksache 21/9650 on 9 December 2026, so the story should report the bill as now before parliament.",
       "flaggedAt": "2026-12-10T23:33:56.425000Z",
       "id": "309f04faa54ac204432f",
+      "rewrite": "events/eu-directive-2024-1385-intimate-image-abuse/0008-rewrite.json",
+      "rewrittenAt": "2026-12-10T23:34:55.456000Z",
       "source": "https://dserver.bundestag.de/btd/21/096/2109650.pdf",
       "verdict": "partly"
     },
@@ -879,7 +882,9 @@
   "originalDate": "2024-05-24",
   "publishedDate": "2026-12-11",
   "sources": [
-    "https://eur-lex.europa.eu/eli/dir/2024/1385/oj"
+    "https://www.bundesregierung.de/breg-de/aktuelles/kabinett-digitale-gewalt-2455990",
+    "https://dip.bundestag.de/vorgang/340171",
+    "https://dserver.bundestag.de/btd/21/096/2109650.pdf"
   ],
   "writer": "Claude Opus 5.5",
   "writerEffort": "medium"

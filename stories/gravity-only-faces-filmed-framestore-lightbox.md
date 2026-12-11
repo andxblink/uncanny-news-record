@@ -30,4 +30,4 @@ Framestore says the film won seven Oscars in total, and that its own team receiv
 
 *Correction, 28 November 2026. An earlier version ranked Gravity historically and made claims about common practice and audience attention that the sources do not support.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

@@ -33,4 +33,4 @@ That makes perceived realism more than a matter of taste. In a system whose purp
 - [Scientific Reports: Usability, acceptance, and the role of realism in virtual humans for breathing exercise training](https://doi.org/10.1038/s41598-024-82886-7), January 2025
 - [PubMed: record 39789012](https://pubmed.ncbi.nlm.nih.gov/39789012/), 2025
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

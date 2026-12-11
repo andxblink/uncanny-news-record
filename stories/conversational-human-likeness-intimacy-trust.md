@@ -31,4 +31,4 @@ The abstract does not report effect sizes or the exact scores for each condition
 
 *Correction, 28 November 2026. An earlier version described the self-disclosure conditions as how much the counselor said. The study varied how deeply it disclosed.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

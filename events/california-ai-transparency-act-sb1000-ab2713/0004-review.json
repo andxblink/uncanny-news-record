@@ -1,0 +1,218 @@
+{
+  "at": "2026-12-10T09:26:12.294000Z",
+  "capturedAt": "2026-12-10T09:27:01.521105Z",
+  "claims": [
+    {
+      "claim": "California widens hidden AI disclosure duties and drops the visible label option.",
+      "evidence": "SB 1000 removes the user threshold for covered providers, adds a created-or-altered field to the latent disclosure and narrows an exemption, and it deletes the duty to offer users a manifest (visible) disclosure.",
+      "id": "31c66e147333ef8746e4",
+      "source": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB1000",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Two September laws rewrite the California AI Transparency Act: AI media makers must embed hidden disclosures where feasible, and big platforms must show them.",
+      "evidence": "SB 1000 and AB 2713 were both approved on 30 September 2026 and amend the Act. Covered providers must embed latent disclosures to the extent technically feasible, and AB 2713 requires large online platforms to provide an interface showing whether provenance data identifies content as AI-generated and to let users inspect it.",
+      "id": "f302be254559f7ccf762",
+      "source": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB2713",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The prospective Berlin publication date is 10 December 2026.",
+      "evidence": "The story frontmatter sets pubDate to 2026-12-10, matching the planned Berlin publication day under the site's process.",
+      "id": "7e07207f138aded8706b",
+      "source": "https://uncanny.news/process/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The underlying event date is 30 September 2026, when both bills were signed.",
+      "evidence": "The Governor's release is dated 30 September 2026 and lists SB 1000 and AB 2713 among the bills signed that day; both chaptered texts state approval by the Governor on 30 September 2026.",
+      "id": "a6422cbbc84fb9406bf5",
+      "source": "https://www.gov.ca.gov/2026/09/30/californias-nation-leading-ai-framework-just-got-stronger-governor-newsom-signs-more-first-in-the-nation-worker-protections-and-more/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "On 30 September 2026 Governor Gavin Newsom signed two amendments to the California AI Transparency Act.",
+      "evidence": "The release lists AB 2713 (California AI Transparency Act: system provenance data) and SB 1000 (California AI Transparency Act) as signed on 30 September 2026.",
+      "id": "b93b99479216f98ffd14",
+      "source": "https://www.gov.ca.gov/2026/09/30/californias-nation-leading-ai-framework-just-got-stronger-governor-newsom-signs-more-first-in-the-nation-worker-protections-and-more/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "SB 1000, by Senator Josh Becker, became Chapter 861 of the Statutes of 2026.",
+      "evidence": "The history records chaptering by the Secretary of State as Chapter 861, Statutes of 2026, on 30 September 2026; the chaptered digest names Becker as author.",
+      "id": "aca5f07d725a7add7c18",
+      "source": "https://leginfo.legislature.ca.gov/faces/billHistoryClient.xhtml?bill_id=202520260SB1000",
+      "verdict": "supported"
+    },
+    {
+      "claim": "AB 2713, by Assembly Member Buffy Wicks, became Chapter 856.",
+      "evidence": "The history records Chapter 856, Statutes of 2026, on 30 September 2026; the digest and the Governor's release name Wicks as author.",
+      "id": "852f4dc2f48ed9b57b6b",
+      "source": "https://leginfo.legislature.ca.gov/faces/billHistoryClient.xhtml?bill_id=202520260AB2713",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The act's duties fall on a covered provider, a maker of a generative AI system that produces content such as images, video, audio or text.",
+      "evidence": "Amended Section 22757.1 defines a covered provider as a person that creates, codes or otherwise produces a GenAI system, and defines a GenAI system as AI that can generate synthetic content including text, images, video and audio.",
+      "id": "4355e1ba679622c3a96e",
+      "source": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB1000",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The earlier law covered only systems with over 1,000,000 monthly visitors or users; SB 1000 deletes that threshold so any such system publicly accessible within the state counts.",
+      "evidence": "The Legislative Counsel's digest quotes the old threshold and says the bill deletes it, and the new definition reads 'publicly accessible within the geographic boundaries of the state' with no user count.",
+      "id": "68a85bd8665ec22a8840",
+      "source": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB1000",
+      "verdict": "supported"
+    },
+    {
+      "claim": "To the extent technically feasible, a covered provider must embed a latent disclosure in image, video or audio content its system created or altered, apart from minor modifications such as cropping, resizing or colour changes.",
+      "evidence": "Amended Section 22757.3(a) imposes this duty, and Section 22757.1 lists minor modifications including colour changes, file resizing and cropping.",
+      "id": "d36496c04e7746c5cdbf",
+      "source": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB1000",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The latent disclosure must name the provider, the system and its version, give time and date and a unique identifier, newly state whether the system created or altered the content, and be permanent or extraordinarily difficult to remove or tamper with.",
+      "evidence": "Section 22757.3(a)(1) lists these items with the created-or-altered field as (E), which the digest calls an added requirement, and (a)(2) carries the quoted permanence wording. The 2024 text listed only the first four items.",
+      "id": "b69c5bdd8241f9794888",
+      "source": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB1000",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The earlier law required providers to offer users a visible manifest disclosure option, and SB 1000 deletes that requirement.",
+      "evidence": "The 2024 Section 22757.3(a) required offering a manifest disclosure option; the SB 1000 digest says the bill deletes it, and the amended section contains only the latent disclosure.",
+      "id": "2020a16ddb04e3340f8e",
+      "source": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB1000",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The free AI detection tool is renamed a disclosure verification tool that must accept uploads or links, output detected system provenance data (data not reasonably linkable to a user) and withhold personal information without express consent.",
+      "evidence": "Amended Section 22757.2(a) requires a no-cost disclosure verification tool that accepts uploads or URLs, outputs system provenance data and omits personal information unless the user expressly consents; Section 22757.1 defines system provenance data as not reasonably capable of being associated with a particular user.",
+      "id": "e3fbcec6c638afb68aed",
+      "source": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB1000",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Systems designed to primarily function as assistive technology, which helps people with disabilities, are exempt until 1 January 2029.",
+      "evidence": "Section 22757.5(b) says that before 1 January 2029 the chapter does not apply to such systems, and Section 22757.1 defines assistive technology by reference to individuals with disabilities.",
+      "id": "55a43ca93b56b3cc621c",
+      "source": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB1000",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Until 1 January 2029 a false assistive-technology claim carries a civil penalty of $50,000 per violation, against $5,000 for other violations, with each day counted separately.",
+      "evidence": "New Section 22757.4.1 sets $50,000 per violation for false assistive-technology claims, counts each day as a discrete violation and is repealed on 1 January 2029; Section 22757.4 keeps $5,000 per violation and per-day counting for other violations.",
+      "id": "20a2ff4ab5f362599e9a",
+      "source": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB1000",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The 2024 law exempted exclusively non-user-generated video game, television, streaming, movie or interactive experiences; SB 1000 leaves only exclusively non-user-generated videogames.",
+      "evidence": "SB 942's Section 22757.5 contains the quoted list, and SB 1000's amended Section 22757.5(a) refers only to exclusively non-user-generated videogames.",
+      "id": "db5b6dc95116d8f7c78c",
+      "source": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202320240SB942",
+      "verdict": "supported"
+    },
+    {
+      "claim": "SB 1000 is an urgency statute that shall go into immediate effect.",
+      "evidence": "Section 8 declares the act an urgency statute that 'shall go into immediate effect', and the digest notes a two-thirds vote.",
+      "id": "a98ef2cb75da069e18bb",
+      "source": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB1000",
+      "verdict": "supported"
+    },
+    {
+      "claim": "SB 1000 passed the Senate 33 to 1 and the Assembly 72 to 0.",
+      "evidence": "The history records Senate passage on 19 May 2026 with 33 ayes and 1 no, and Assembly passage on 25 August 2026 with 72 ayes and 0 noes; the later Senate concurrence vote was 40 to 0.",
+      "id": "9cb6703b2d83fd7eba97",
+      "source": "https://leginfo.legislature.ca.gov/faces/billHistoryClient.xhtml?bill_id=202520260SB1000",
+      "verdict": "supported"
+    },
+    {
+      "claim": "AB 2713 rewrites a section first added by AB 853 in 2025.",
+      "evidence": "AB 853, approved on 13 October 2025 as Chapter 674, added Section 22757.3.1, and AB 2713 amends that same section.",
+      "id": "e1d25913d44a97ae8d9a",
+      "source": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB853",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A large online platform is a social media, file-sharing, mass messaging or search service with more than 2,000,000 unique monthly users.",
+      "evidence": "Section 22757.1 defines it as a public-facing social media, file-sharing or mass messaging platform or stand-alone search engine that exceeded 2,000,000 unique monthly users in the preceding 12 months.",
+      "id": "759fa2aabc233bf630ac",
+      "source": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB1000",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Large platforms must detect provenance data and show whether it identifies content as generated or substantially altered by a GenAI system or captured by a capture device.",
+      "evidence": "Amended Section 22757.3.1(a)(1) and (a)(2)(A) require detection of provenance data and a user interface indicating whether system provenance data or a digital signature identifies content in the quoted words.",
+      "id": "390e1cbb4c82acab2215",
+      "source": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB2713",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The 2025 version required detecting only standards-compliant provenance data; AB 2713 asks platforms to detect any provenance data but says they need not act on non-compliant data.",
+      "evidence": "AB 853's subdivision (a)(1) limited detection to data compliant with widely adopted specifications; AB 2713's (a)(1) drops that qualifier and new subdivision (d) says no action is required for non-compliant data.",
+      "id": "22b76037d7010c6c5e1e",
+      "source": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB2713",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Platforms may not knowingly strip system provenance data or digital signatures where technically feasible, now including content downloaded from the platform, and need not display personal information.",
+      "evidence": "Amended subdivision (c) adds 'downloaded from' to uploaded and distributed content, and subdivision (b) says the duties do not require maintaining, displaying or allowing download of personal information.",
+      "id": "0766573aeeb912b15a6b",
+      "source": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB2713",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The platform section becomes operative on 1 January 2027.",
+      "evidence": "Subdivision (e) of amended Section 22757.3.1 states it becomes operative on 1 January 2027.",
+      "id": "6c2a3f70d2a41fc04dcd",
+      "source": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB2713",
+      "verdict": "supported"
+    },
+    {
+      "claim": "AB 2713 passed without a vote against in either house.",
+      "evidence": "The history shows Assembly passage 74 to 0, Senate passage 40 to 0 and Assembly concurrence 78 to 0, with no noes in committee votes either.",
+      "id": "1f790f7859baacf1bcd0",
+      "source": "https://leginfo.legislature.ca.gov/faces/billHistoryClient.xhtml?bill_id=202520260AB2713",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Neither law requires a visible label on the content itself, though AB 2713 requires platforms to provide an interface indicating whether provenance data identifies content as AI-generated or substantially altered.",
+      "evidence": "After SB 1000 the provider duty is latent only, and AB 2713's duty is a platform user interface rather than a mark on the content.",
+      "id": "0399be38b82f4763732c",
+      "source": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB2713",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Text is outside the hidden-disclosure duty, which names image, video and audio, and neither law requires consent before a face or voice is copied.",
+      "evidence": "Section 22757.3(a) covers image, video and audio content only. Neither chaptered text contains a likeness consent rule; the only consent provision concerns personal information output by the verification tool.",
+      "id": "9df05956c64d908ef879",
+      "source": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB1000",
+      "verdict": "supported"
+    },
+    {
+      "claim": "TikTok reads Content Credentials provenance records to label AI uploads.",
+      "evidence": "TikTok's newsroom says it began automatically labelling AI-generated content uploaded from certain other platforms by reading C2PA Content Credentials metadata.",
+      "id": "ed960382084c5efbca8f",
+      "source": "https://newsroom.tiktok.com/en-us/partnering-with-our-industry-to-advance-ai-transparency-and-literacy",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The lead image shows the white California State Capitol in Sacramento with its dome under a clear blue sky, seen from the front across its forecourt; credit Quintin Soloviev, CC BY 4.0, via Wikimedia Commons.",
+      "evidence": "The lead image is a crop of the Commons file, which shows the Capitol's front facade, dome and forecourt under a clear sky. Commons lists Quintin Soloviev as author of this own work under CC BY 4.0; the dome's drum is white and its cap dark bronze.",
+      "id": "ddf9d902cbfdfab0ca21",
+      "source": "https://commons.wikimedia.org/wiki/File:California_State_Capitol_building.jpg",
+      "verdict": "supported"
+    }
+  ],
+  "decision": "PASS",
+  "effort": "high",
+  "kind": "review",
+  "model": "Claude Opus 5.5",
+  "publicMarkdownSHA256": "f5156ab9764e6835e4ac434d9ed2b9996d6bf8054bd961cc6301b63f22462f94",
+  "retractions": {},
+  "role": "Checker",
+  "story": "california-ai-transparency-act-sb1000-ab2713",
+  "terms": "CC BY 4.0 for original editorial text and data. Third-party quotations retain their original rights."
+}

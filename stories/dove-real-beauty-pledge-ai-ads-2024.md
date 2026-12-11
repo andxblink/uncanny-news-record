@@ -33,4 +33,4 @@ Dove's pledge is a commitment by one advertiser that its ads will show real peop
 
 *Correction, 28 November 2026. An earlier version called the prompt guidance a commitment, said it produces more inclusive images and omitted the global breakdown of respondents by age group.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

@@ -1,9 +1,230 @@
 {
-  "assessments": [],
-  "events": [
-    "events/china-supreme-court-ai-face-swap-voice-opinions/0001-draft.json"
+  "assessments": [
+    {
+      "checkedAt": "2026-12-10T08:32:15.717000Z",
+      "claim": "China's top court tells judges unconsented AI face and voice clones infringe rights",
+      "evidence": "Item 4 of the Supreme People's Court opinions tells courts to support claims that unconsented AI processing into an identifiable digital likeness, or an identifiable synthetic voice, infringes the person's rights. The opinions are addressed to courts at all levels.",
+      "id": "a8be0fc2127b776131c7",
+      "source": "https://www.court.gov.cn/zixun/xiangqing/511101.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:32:15.717000Z",
+      "claim": "Opinions from China's Supreme People's Court say AI likenesses and voices made without consent infringe rights, and cover digital replicas of the dead.",
+      "evidence": "Item 4 covers unconsented identifiable likenesses and voices and, in its last sentence, unauthorised digital likenesses of the dead, for which close relatives may sue.",
+      "id": "3735c7bdb7b2ec03ff1e",
+      "source": "https://www.court.gov.cn/zixun/xiangqing/511101.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:32:15.717000Z",
+      "claim": "The prospective Berlin publication date is 10 December 2026.",
+      "evidence": "The planned publication day for this story is 10 December 2026, Berlin time, as set by the desk; the process page describes how stories are checked before release.",
+      "id": "73310a37faafdb6201cd",
+      "source": "https://uncanny.news/process/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:32:15.717000Z",
+      "claim": "The opinions were published on 7 September 2026 (originalDate 2026-09-07).",
+      "evidence": "The court's page is time-stamped 7 September 2026, the press release says the opinions were made public on 7 September, and the signed text is dated 7 September 2026.",
+      "id": "9fad99bb56c727f47ca5",
+      "source": "https://www.court.gov.cn/zixun/xiangqing/511101.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:32:15.717000Z",
+      "claim": "The document number is 法发〔2026〕10号 (Fa Fa [2026] No. 10).",
+      "evidence": "The official text is headed with the number 法发〔2026〕10号.",
+      "id": "c6c6b989dc5ab2ad33a4",
+      "source": "https://www.court.gov.cn/zixun/xiangqing/511101.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:32:15.717000Z",
+      "claim": "The opinions are not a new statute; they are issued to guide people's courts at all levels and rest on existing laws, including the Civil Code.",
+      "evidence": "The preamble says the opinions are issued to guide courts at all levels in handling AI disputes, on the basis of the Civil Code and other listed laws. The press release adds that China has no dedicated AI law yet and the opinions apply existing law.",
+      "id": "d41d036707a4dd6e4af7",
+      "source": "https://www.court.gov.cn/zixun/xiangqing/511101.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:32:15.717000Z",
+      "claim": "The document has 24 numbered items, is dated 7 September 2026 and states no separate start date.",
+      "evidence": "The text runs from item one to item twenty-four in five parts, and the release says 24 articles. It is signed with the date 7 September 2026 and contains no separate effective-date provision.",
+      "id": "b7dde8e5695deadabf08",
+      "source": "https://www.court.gov.cn/zixun/xiangqing/511101.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:32:15.717000Z",
+      "claim": "Item 4 is headed 'AI face swapping and voice imitation' and 'AI resurrection of the dead'.",
+      "evidence": "Item 4's heading names regulating 'AI换脸拟声' and 'AI复活逝者' and similar infringements of personality rights through generative AI.",
+      "id": "855a6082af643dbbee66",
+      "source": "https://www.court.gov.cn/zixun/xiangqing/511101.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:32:15.717000Z",
+      "claim": "Unless the law provides otherwise, unconsented AI processing of a name or portrait into an identifiable virtual digital image that is used or published lets the person claim infringement of name and portrait rights, and courts support it.",
+      "evidence": "Item 4's second sentence says exactly this, including the 'unless the law provides otherwise' qualifier and the term 虚拟数字形象.",
+      "id": "8bd329fe9075d43c9fd3",
+      "source": "https://www.court.gov.cn/zixun/xiangqing/511101.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:32:15.717000Z",
+      "claim": "Unless the law provides otherwise, using a voice as training material without consent and imitating its timbre, intonation and pronunciation style to make an identifiable synthetic voice is supported as a claim of infringed voice rights.",
+      "evidence": "Item 4's third sentence matches, naming 音色、语调和发音风格 and the voice-rights claim.",
+      "id": "e76adbc8cf938065c6f6",
+      "source": "https://www.court.gov.cn/zixun/xiangqing/511101.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:32:15.717000Z",
+      "claim": "Using such a digital likeness or voice to show the person behaving improperly or saying false things, lowering how others regard that person or someone else, counts as infringing the right to reputation.",
+      "evidence": "Item 4 says manipulating an identifiable generated likeness or voice to carry out improper acts or make false statements that lower the social evaluation of that person or others is to be found an infringement of the right to reputation.",
+      "id": "06d25bcf932887f94ee5",
+      "source": "https://www.court.gov.cn/zixun/xiangqing/511101.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:32:15.717000Z",
+      "claim": "When a dead person's digital likeness is made or used without authorisation and their name, portrait or reputation is harmed, close relatives can sue under Article 994 of the Civil Code.",
+      "evidence": "Item 4's last sentence says courts support close relatives' claims under Civil Code Article 994 in this situation.",
+      "id": "6202f31adfe1536c6eff",
+      "source": "https://www.court.gov.cn/zixun/xiangqing/511101.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:32:15.717000Z",
+      "claim": "Item 7 makes a generative AI service liable for output infringing reputation, privacy or similar rights if, after a notice with preliminary evidence and the sender's real identity, it does not promptly take steps such as stopping generation; a user who deliberately prompts it is liable too.",
+      "evidence": "Item 7 sets notice-based liability for providers that fail to stop generating infringing content, requires the notice to contain preliminary evidence and the right holder's real identity, and makes users who maliciously induce infringing output by prompts liable.",
+      "id": "d27226f599088eff1018",
+      "source": "https://www.court.gov.cn/zixun/xiangqing/511101.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:32:15.717000Z",
+      "claim": "Item 10: when a business uses AI to impersonate celebrities to sell goods and it amounts to fraud, courts support consumers' punitive damages claims under Article 55 of the Consumer Rights Protection Law.",
+      "evidence": "Item 10's final sentence says this, using the term 仿冒名人带货 and citing Article 55.",
+      "id": "ba6b5d8f5b229ed275ae",
+      "source": "https://www.court.gov.cn/zixun/xiangqing/511101.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:32:15.717000Z",
+      "claim": "Item 19: a party obtaining false evidence by methods including deleting or altering labels on generated content to bring a false lawsuit has its claims rejected and can be fined or detained.",
+      "evidence": "Item 19 lists 删除或者篡改生成合成内容标识 among the methods and says courts reject the claims and impose fines or detention depending on severity, with criminal liability where applicable.",
+      "id": "3a65717111c4f61db8ce",
+      "source": "https://www.court.gov.cn/zixun/xiangqing/511101.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:32:15.717000Z",
+      "claim": "The same item asks participants who submit AI-generated filings to check them and say so when submitting them.",
+      "evidence": "Item 19 requires litigation participants who submit AI-generated documents or case research reports to verify the cited law and cases beforehand and explain their use of AI when submitting.",
+      "id": "b9c53527bcc8481d070c",
+      "source": "https://www.court.gov.cn/zixun/xiangqing/511101.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:32:15.717000Z",
+      "claim": "The voice rule names the same three features as a case the court published on 12 June 2025 among six examples on personal rights online.",
+      "evidence": "The court's 12 June 2025 release of six typical cases on infringing personality rights through networks and IT includes case 2, which uses timbre, intonation and pronunciation style as the test of identifiability, the same three features item 4 names.",
+      "id": "bb9e0a92e1e38f00dfcf",
+      "source": "https://www.court.gov.cn/zixun/xiangqing/467631.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:32:15.717000Z",
+      "claim": "Yin made recordings for one company, which passed the audio to a second; the second made AI software reading any text in Yin's voice and sold it; a third company packaged it as its own product for users.",
+      "evidence": "Case 2's facts describe company A receiving Yin's recordings and providing them to company B, which made and sold the AI voice product, and company C, which repackaged it as its own software for users.",
+      "id": "abf79e934a23097703ca",
+      "source": "https://www.court.gov.cn/zixun/xiangqing/467631.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:32:15.717000Z",
+      "claim": "The trial court found an AI voice identifiable when the public can link it to a person by timbre, intonation and pronunciation style.",
+      "evidence": "The court's reasoning in case 2 says a synthetic voice is identifiable if the general public or relevant public can associate it with the person by timbre, intonation and pronunciation style.",
+      "id": "568edbb48ac555b40ab9",
+      "source": "https://www.court.gov.cn/zixun/xiangqing/467631.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:32:15.717000Z",
+      "claim": "Yin claimed 600,000 yuan; the first two companies were ordered to pay 250,000 yuan jointly; the third, which bought in good faith at a reasonable price, owed only an apology.",
+      "evidence": "Yin sought 600,000 yuan from the three companies jointly. The judgment ordered companies A and B to pay 250,000 yuan jointly and B and C to apologise; C was found without fault because it did not know and bought at a reasonable price.",
+      "id": "6eb6ee404cb6f531ec89",
+      "source": "https://www.court.gov.cn/zixun/xiangqing/467631.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:32:15.717000Z",
+      "claim": "A face-swap app company offered Peng's portrait to paying members for face swaps without consent to make money; the court ordered an apology and 3,000 yuan, against a claim of more than 50,000 yuan.",
+      "evidence": "Case 3 says the company put Peng's portrait in its app for paying members to face-swap, for profit and without consent. Peng sought an apology and over 50,000 yuan; the court ordered an apology and 3,000 yuan.",
+      "id": "cc1f924a19de9508c784",
+      "source": "https://www.court.gov.cn/zixun/xiangqing/467631.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:32:15.717000Z",
+      "claim": "The opinions set no damages amounts, and both consent rules apply 'unless the law provides otherwise'.",
+      "evidence": "The opinions contain no monetary amounts, and both consent sentences in item 4 open with 除法律另有规定的外.",
+      "id": "fb8966153e933c03eb03",
+      "source": "https://www.court.gov.cn/zixun/xiangqing/511101.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:32:15.717000Z",
+      "claim": "Apart from the note on AI-generated court filings, the opinions set no labelling duties.",
+      "evidence": "The only reference to content labels is item 19's mention of deleting or altering them as a means of fabricating evidence; no item imposes a duty to label content.",
+      "id": "6ce94299a9fb564e287b",
+      "source": "https://www.court.gov.cn/zixun/xiangqing/511101.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:32:15.717000Z",
+      "claim": "The chart plots 600,000 yuan claimed and 250,000 awarded in the voice case and 3,000 awarded in the face-swap case, with the face-swap claim noted as an apology and over 50,000 yuan.",
+      "evidence": "The values match cases 2 and 3 of the court's release, and the bar lengths are proportional (250,000 is about 42 percent of the 600,000 bar; 3,000 is a sliver).",
+      "id": "6626795889d12a9eae1f",
+      "source": "https://www.court.gov.cn/zixun/xiangqing/467631.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:32:15.717000Z",
+      "claim": "Bar chart of damages in yuan in two 2025 Chinese court cases. Voice clone case: 600,000 claimed, 250,000 awarded. Face-swap template case: 3,000 awarded, against a claim of an apology and over 50,000.",
+      "evidence": "The figures are correct, but the source only shows that the court published the two cases in June 2025; it gives no decision dates, so calling them 2025 court cases is not supported (the chart itself correctly says published in 2025). The alt should say cases the court published in 2025.",
+      "id": "4d969c04389100028ef2",
+      "source": "https://www.court.gov.cn/zixun/xiangqing/467631.html",
+      "verdict": "partly"
+    },
+    {
+      "checkedAt": "2026-12-10T08:32:15.717000Z",
+      "claim": "Chart by uncanny.news using data from the Supreme People's Court of China, typical cases of 12 June 2025.",
+      "evidence": "The credit URL is the Supreme People's Court release of typical cases dated 12 June 2025, which holds all plotted figures.",
+      "id": "b952870511b13f0e1f89",
+      "source": "https://www.court.gov.cn/zixun/xiangqing/467631.html",
+      "verdict": "supported"
+    }
   ],
-  "findings": {},
+  "checker": "Claude Opus 5.5",
+  "checkerEffort": "high",
+  "events": [
+    "events/china-supreme-court-ai-face-swap-voice-opinions/0001-draft.json",
+    "events/china-supreme-court-ai-face-swap-voice-opinions/0002-review.json"
+  ],
+  "findings": {
+    "4d969c04389100028ef2": {
+      "claim": "Bar chart of damages in yuan in two 2025 Chinese court cases. Voice clone case: 600,000 claimed, 250,000 awarded. Face-swap template case: 3,000 awarded, against a claim of an apology and over 50,000.",
+      "evidence": "The figures are correct, but the source only shows that the court published the two cases in June 2025; it gives no decision dates, so calling them 2025 court cases is not supported (the chart itself correctly says published in 2025). The alt should say cases the court published in 2025.",
+      "flaggedAt": "2026-12-10T08:32:15.717000Z",
+      "id": "4d969c04389100028ef2",
+      "source": "https://www.court.gov.cn/zixun/xiangqing/467631.html",
+      "verdict": "partly"
+    }
+  },
   "originalDate": "2026-09-07",
   "publishedDate": "2026-12-10",
   "sources": [

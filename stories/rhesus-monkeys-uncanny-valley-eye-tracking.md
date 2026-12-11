@@ -35,4 +35,4 @@ Animal studies are one way to ask whether the uncanny valley is specific to huma
 
 *Correction, 28 November 2026. An earlier version said the monkeys showed no uncanny valley; the authors largely found no support for one.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

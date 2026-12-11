@@ -28,4 +28,4 @@ Digital Ira aimed past a finished film shot, at a face meant to be seen from any
 
 - [USC Institute for Creative Technologies: Digital Ira: Creating a Real-Time Photoreal Digital Actor](https://vgl.ict.usc.edu/Research/DigitalIra/), SIGGRAPH 2013
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

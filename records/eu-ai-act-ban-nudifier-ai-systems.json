@@ -1,9 +1,318 @@
 {
-  "assessments": [],
-  "events": [
-    "events/eu-ai-act-ban-nudifier-ai-systems/0001-draft.json"
+  "assessments": [
+    {
+      "checkedAt": "2026-12-10T16:26:44.695000Z",
+      "claim": "EU ban on AI systems that make non-consensual intimate images now applies.",
+      "evidence": "Article 5(1)(ba) of the AI Act, inserted by Regulation (EU) 2026/1744, bans AI systems that generate or manipulate realistic intimate material of an identifiable person without consent, and amended Article 113 applies it from 2 December 2026. The title is factual and not sensational.",
+      "id": "4aa5a7d6ee804f5e151c",
+      "source": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:26:44.695000Z",
+      "claim": "Since 2 December 2026 the AI Act bans AI systems that make realistic intimate images of real people without consent, and AI child sexual abuse material.",
+      "evidence": "The regulation inserts points (ba) and (bb) into Article 5(1), covering realistic intimate material of identifiable persons without consent and child sexual abuse material, and amended Article 113(a) applies both from 2 December 2026.",
+      "id": "cb72e7e17aded5ec3322",
+      "source": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:26:44.695000Z",
+      "claim": "The prospective Berlin publication date is 10 December 2026.",
+      "evidence": "The process page says calendar publication dates follow the story byline, and the byline date is 10 December 2026, the planned publication day.",
+      "id": "44dc55de23f79893f450",
+      "source": "https://uncanny.news/process/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:26:44.695000Z",
+      "claim": "The original date of the story's event is 2 December 2026, when the two bans began to apply.",
+      "evidence": "Amended Article 113, third paragraph, point (a), says Article 5(1)(ba) and (bb) and Article 5(1a) and (1b) apply from 2 December 2026.",
+      "id": "efa04dd6631570c6ed5f",
+      "source": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:26:44.695000Z",
+      "claim": "Since 2 December 2026 the AI Act bans AI systems that generate or manipulate realistic images, videos, audio or similar material of an identifiable person's intimate parts, or of an identifiable person engaged in sexually explicit activities, without that person's consent.",
+      "evidence": "The inserted point (ba) uses this wording, adding that consent must be freely given, specific, informed, unambiguous and explicit.",
+      "id": "a55d1cc4f5becad2658c",
+      "source": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:26:44.695000Z",
+      "claim": "A second new ban covers AI systems that generate child sexual abuse material, defined by reference to the EU's 2011 directive, except where a 'without right' defence applies under national law.",
+      "evidence": "Point (bb) bans systems generating or manipulating material or performance within Article 2(c) and (e) of Directive 2011/93/EU, except where a 'without right' defence applies under national law.",
+      "id": "0838d4d816b089c4ce5f",
+      "source": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:26:44.695000Z",
+      "claim": "Both bans were added to Article 5, the Act's list of prohibited AI practices, by Regulation (EU) 2026/1744, the Digital Omnibus on AI.",
+      "evidence": "Article 1, point (7), of the regulation amends Article 5 by inserting points (ba) and (bb) and paragraphs 1a and 1b; its title names it the Digital Omnibus on AI.",
+      "id": "cb25882561ca96bd69f5",
+      "source": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:26:44.695000Z",
+      "claim": "The regulation was signed on 8 July 2026.",
+      "evidence": "The act is dated 8 July 2026 and closes 'Done at Strasbourg, 8 July 2026' with the signatures of the Presidents of Parliament and Council.",
+      "id": "b8a56de541ab6e40e5a3",
+      "source": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:26:44.695000Z",
+      "claim": "The regulation was published in the Official Journal on 24 July 2026.",
+      "evidence": "The Official Journal header of Regulation (EU) 2026/1744 gives the date 24.7.2026.",
+      "id": "4f9e43b9b6aa3d3f7c86",
+      "source": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:26:44.695000Z",
+      "claim": "Spain's government said the ban began as its own amendment, backed by France.",
+      "evidence": "The Moncloa release says the agreement approved the amendment put forward by the Spanish executive ('enmienda planteada por el Ejecutivo español') and that France also backed it. The quoted Spanish wording matches.",
+      "id": "c45e73d4c25cfe6c97f8",
+      "source": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/transformacion-digital-y-funcion-publica/Paginas/2026/070526-lopez-prohibicion-deepfakes-ue.aspx",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:26:44.695000Z",
+      "claim": "The ban was agreed in talks between Parliament, the Council presidency and the Commission that ended early on 7 May 2026.",
+      "evidence": "The Moncloa release says the agreement came in the tripartite negotiation between Parliament, the Council presidency and the Commission that ended in the early hours of 7 May 2026.",
+      "id": "5be8efeaffffe316e97a",
+      "source": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/transformacion-digital-y-funcion-publica/Paginas/2026/070526-lopez-prohibicion-deepfakes-ue.aspx",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:26:44.695000Z",
+      "claim": "The European Parliament gave final approval on 16 June 2026 by 423 votes to 57, with 174 abstentions.",
+      "evidence": "The Parliament press release of 16 June 2026 reports final approval with 423 votes in favour, 57 against and 174 abstentions. The regulation's footnote also dates Parliament's position to 16 June 2026.",
+      "id": "6e9792a7e9b0c2cc8b17",
+      "source": "https://www.europarl.europa.eu/news/en/press-room/20260611IPR45207/ai-act-ep-approves-simplification-measures-and-nudifier-app-ban",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:26:44.695000Z",
+      "claim": "That vote covered the whole omnibus package, which also delays other parts of the AI Act.",
+      "evidence": "The press release describes one vote approving the amendments in the digital omnibus, which also postpones high-risk obligations to 2 December 2027 and 2 August 2028.",
+      "id": "1f38e2e884c82b062625",
+      "source": "https://www.europarl.europa.eu/news/en/press-room/20260611IPR45207/ai-act-ep-approves-simplification-measures-and-nudifier-app-ban",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:26:44.695000Z",
+      "claim": "The regulation records the Council's decision of 29 June 2026.",
+      "evidence": "Footnote 4 of the regulation cites the position of Parliament of 16 June 2026 and the decision of the Council of 29 June 2026.",
+      "id": "023c1c47566f20dc8d5f",
+      "source": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:26:44.695000Z",
+      "claim": "The regulation entered into force on the third day after publication, and the two bans apply from 2 December 2026.",
+      "evidence": "Article 4 provides entry into force on the third day after publication in the Official Journal, and amended Article 113(a) sets 2 December 2026 for points (ba) and (bb).",
+      "id": "4c292b498c7e9f811cbe",
+      "source": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:26:44.695000Z",
+      "claim": "Point (ba) prohibits 'the placing on the market, the putting into service or the use' of such a system without the depicted person's 'freely-given, specific, informed, unambiguous and explicit consent for that generation or manipulation.'",
+      "evidence": "Both quoted phrases appear verbatim in the inserted point (ba).",
+      "id": "e0feb7ccd0cfacbca92f",
+      "source": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:26:44.695000Z",
+      "claim": "Providers are caught when making such material is the system's intended purpose, or when its design or features make that outcome 'reasonably foreseeable and reproducible' without significant technical modification and it lacks 'reasonable and adequate' safeguards to prevent it and to correct reported misuse.",
+      "evidence": "New Article 5(1a)(a) limits the ban on placing on the market or putting into service to these two cases, in this wording, including correction of observed or reported misuse.",
+      "id": "276763298ccff501f07e",
+      "source": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:26:44.695000Z",
+      "claim": "Users are caught only when they use a system for the purpose of making such material.",
+      "evidence": "New Article 5(1a)(b) applies the use ban to a 'deployer' who uses the system for that purpose. Under the AI Act, a deployer excludes use in a personal non-professional activity (Article 3(4)) and Article 2(10) excludes such natural persons' obligations, so 'users' overstates the scope and the story omits this gap.",
+      "id": "3958c04a95c5c1db9d78",
+      "source": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng",
+      "verdict": "partly"
+    },
+    {
+      "checkedAt": "2026-12-10T16:26:44.695000Z",
+      "claim": "Editing that does not increase the exposure of intimate parts already shown, or change the nature of sexual activity already depicted, does not count as manipulation.",
+      "evidence": "New Article 5(1b) says such manipulation shall not constitute manipulation for point (ba).",
+      "id": "5cb88fd7f14c8ecb57a5",
+      "source": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:26:44.695000Z",
+      "claim": "The recitals list examples of safeguards, such as refusal training, output filters and notice-and-action systems.",
+      "evidence": "Recital 12 lists data cleaning, refusal training, output controls, content classification and filtering mechanisms, and notice and action mechanisms among possible safeguards.",
+      "id": "376ed457cee9e305d421",
+      "source": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:26:44.695000Z",
+      "claim": "The recitals say the ban does not cover accidental generation, cartoonish or physically impossible depictions, material showing no identifiable person, or uses such as medical simulations or try-on apps with explicit consent.",
+      "evidence": "Recital 12 says the use ban does not cover accidental generation, excludes cartoonish or physically impossible depictions and material not depicting identifiable persons, and names try-on and medical applications subject to explicit consent.",
+      "id": "7bb3ba944ddf33693b3d",
+      "source": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:26:44.695000Z",
+      "claim": "The recitals describe non-consensual intimate material as 'sexual violence and abuse against individuals, in particular women,' and say the amendment aims 'to protect women, children, other individuals and society.'",
+      "evidence": "Recital 11 contains both quoted phrases verbatim. The claim about who is affected is attributed to the law's own text.",
+      "id": "f08da130cd33a731fc19",
+      "source": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:26:44.695000Z",
+      "claim": "Breaking an Article 5 ban can bring fines of up to EUR 35 000 000 or, for a company, up to 7 % of worldwide annual turnover, whichever is higher, under Article 99(3).",
+      "evidence": "Article 99(3) sets fines of up to EUR 35 000 000 or, for an undertaking, up to 7 % of total worldwide annual turnover for the preceding financial year, whichever is higher, for non-compliance with Article 5.",
+      "id": "3d41850f211226e36b1e",
+      "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202401689",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:26:44.695000Z",
+      "claim": "For small and medium-sized companies, including start-ups, the lower of the two amounts applies.",
+      "evidence": "Article 99(6) says that for SMEs, including start-ups, each fine under paragraphs 3, 4 and 5 is capped at the percentage or amount, whichever is lower.",
+      "id": "924d3156cdf622ae882b",
+      "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202401689",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:26:44.695000Z",
+      "claim": "The omnibus extends the lower-of-the-two rule to small mid-cap companies for Article 5 fines.",
+      "evidence": "New Article 99(6a) applies the lower-of-the-two rule to small mid-caps only for fines under paragraphs 4 and 5, not paragraph 3, which covers Article 5 breaches. In context, the sentence wrongly implies the lower cap applies to small mid-caps breaching these bans.",
+      "id": "fb00b841ccffb110a8c5",
+      "source": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng",
+      "verdict": "not supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:26:44.695000Z",
+      "claim": "Member States set the penalty rules.",
+      "evidence": "Article 99(1), as replaced by the omnibus, says Member States shall lay down the rules on penalties and other enforcement measures.",
+      "id": "6bf9c07f9c1db890d7be",
+      "source": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:26:44.695000Z",
+      "claim": "Under Article 85, anyone can complain to a national market surveillance authority, the body that enforces the Act.",
+      "evidence": "Article 85 lets any natural or legal person with grounds to consider an infringement submit a complaint to the relevant market surveillance authority.",
+      "id": "0ff6e0eb182e092a5212",
+      "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202401689",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:26:44.695000Z",
+      "claim": "The AI Act targets systems, not individual images; removal of a specific image falls under other law.",
+      "evidence": "The inserted Article 5 provisions regulate placing on the market, putting into service and use of AI systems, and recital 16 says the bans are without prejudice to national remedies for individuals. Removal duties appear in Article 23 of Directive (EU) 2024/1385.",
+      "id": "bea895053ce7893581bd",
+      "source": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:26:44.695000Z",
+      "claim": "The 2024 directive on violence against women requires Member States to criminalise making intimate images public without consent, or producing or manipulating material that falsely shows a person in sexually explicit activities and making it public, where serious harm is likely.",
+      "evidence": "Article 5(1)(a) and (b) of Directive (EU) 2024/1385 require these to be criminal offences where the conduct is likely to cause serious harm to the person.",
+      "id": "f6fa665420ff98b4ee38",
+      "source": "https://eur-lex.europa.eu/eli/dir/2024/1385/oj/eng",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:26:44.695000Z",
+      "claim": "The directive requires Member States to ensure such material is promptly removed, including through binding orders to hosting services.",
+      "evidence": "Article 23 requires measures to ensure such material is promptly removed or access disabled, including binding legal orders addressed to hosting service providers.",
+      "id": "58dbe0ad5a3c80ca46cc",
+      "source": "https://eur-lex.europa.eu/eli/dir/2024/1385/oj/eng",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:26:44.695000Z",
+      "claim": "Member States must apply that directive by 14 June 2027.",
+      "evidence": "Article 49 requires Member States to bring the necessary national measures into force by 14 June 2027.",
+      "id": "c0db75b3daa28d0cf8ae",
+      "source": "https://eur-lex.europa.eu/eli/dir/2024/1385/oj/eng",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:26:44.695000Z",
+      "claim": "uncanny.news covered the same regulation's labelling deadline earlier.",
+      "evidence": "The linked story on the Article 50 deepfake disclosure deadline exists in the same site build, and the omnibus sets a 2 December 2026 Article 50(2) deadline for systems already on the market.",
+      "id": "c87e707401c77b025e84",
+      "source": "https://uncanny.news/stories/eu-ai-act-article-50-deepfake-disclosure/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:26:44.695000Z",
+      "claim": "The source list dates the omnibus to 24 July 2026, the AI Act to 12 July 2024, the directive to 24 May 2024, the Parliament release to 16 June 2026 and the Moncloa release to 7 May 2026.",
+      "evidence": "The Official Journal headers give 24.7.2026, 12.7.2024 and 24.5.2024, the Parliament release is dated 16-06-2026 and the Moncloa release 7.5.2026.",
+      "id": "9139aee4ddbca68c5d62",
+      "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202401689",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:26:44.695000Z",
+      "claim": "The lead chart shows the 16 June 2026 vote: 423 for, 57 against, 174 abstentions, on the whole Digital Omnibus on AI.",
+      "evidence": "The plotted values match the press release, and the bar lengths are proportional to them (57 and 174 measure about 56.7 and 173.9 against the 423 bar). The chart is abstract and shows no people.",
+      "id": "fe2f0f18a780c277ae8f",
+      "source": "https://www.europarl.europa.eu/news/en/press-room/20260611IPR45207/ai-act-ep-approves-simplification-measures-and-nudifier-app-ban",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:26:44.695000Z",
+      "claim": "Image alt: bar chart of the European Parliament's final vote on the Digital Omnibus on AI on 16 June 2026: 423 for, 57 against and 174 abstained.",
+      "evidence": "The alt text matches the chart and the press release figures and is neutral in tone.",
+      "id": "ead96ae09d1c6dcf6ff7",
+      "source": "https://www.europarl.europa.eu/news/en/press-room/20260611IPR45207/ai-act-ep-approves-simplification-measures-and-nudifier-app-ban",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:26:44.695000Z",
+      "claim": "Image credit: chart by uncanny.news using data from the European Parliament press release of 16 June 2026.",
+      "evidence": "The credit URL points to the Parliament press release dated 16 June 2026, which carries the plotted figures.",
+      "id": "f6a3ed5cff0bc71ed193",
+      "source": "https://www.europarl.europa.eu/news/en/press-room/20260611IPR45207/ai-act-ep-approves-simplification-measures-and-nudifier-app-ban",
+      "verdict": "supported"
+    }
   ],
-  "findings": {},
+  "checker": "Claude Opus 5.5",
+  "checkerEffort": "high",
+  "events": [
+    "events/eu-ai-act-ban-nudifier-ai-systems/0001-draft.json",
+    "events/eu-ai-act-ban-nudifier-ai-systems/0002-review.json"
+  ],
+  "findings": {
+    "3958c04a95c5c1db9d78": {
+      "claim": "Users are caught only when they use a system for the purpose of making such material.",
+      "evidence": "New Article 5(1a)(b) applies the use ban to a 'deployer' who uses the system for that purpose. Under the AI Act, a deployer excludes use in a personal non-professional activity (Article 3(4)) and Article 2(10) excludes such natural persons' obligations, so 'users' overstates the scope and the story omits this gap.",
+      "flaggedAt": "2026-12-10T16:26:44.695000Z",
+      "id": "3958c04a95c5c1db9d78",
+      "source": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng",
+      "verdict": "partly"
+    },
+    "fb00b841ccffb110a8c5": {
+      "claim": "The omnibus extends the lower-of-the-two rule to small mid-cap companies for Article 5 fines.",
+      "evidence": "New Article 99(6a) applies the lower-of-the-two rule to small mid-caps only for fines under paragraphs 4 and 5, not paragraph 3, which covers Article 5 breaches. In context, the sentence wrongly implies the lower cap applies to small mid-caps breaching these bans.",
+      "flaggedAt": "2026-12-10T16:26:44.695000Z",
+      "id": "fb00b841ccffb110a8c5",
+      "source": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng",
+      "verdict": "not supported"
+    }
+  },
   "originalDate": "2026-12-02",
   "publishedDate": "2026-12-10",
   "sources": [

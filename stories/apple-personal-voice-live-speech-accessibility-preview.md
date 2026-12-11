@@ -20,4 +20,4 @@ This story is based on the original preview. It does not report medical or quali
 
 - [Apple Newsroom: Preview of Live Speech, Personal Voice and other accessibility features](https://www.apple.com/uk/newsroom/2023/05/apple-previews-live-speech-personal-voice-and-more-new-accessibility-features/), 2023-05-16
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

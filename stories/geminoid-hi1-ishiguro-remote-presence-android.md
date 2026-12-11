@@ -33,4 +33,4 @@ Geminoid puts the idea of a replica driven by a real person into a physical body
 
 *Correction, 28 November 2026. An unsupported claim about today's debate was removed.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

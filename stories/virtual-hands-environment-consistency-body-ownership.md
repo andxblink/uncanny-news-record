@@ -24,7 +24,7 @@ The result separates two questions: whether a virtual body looks human and wheth
 
 ## Limits
 
-This summary relies on the abstract and citation record. The abstract does not name the three rendering styles or give effect sizes, so none are reported here. The outcomes are self-reports from a questionnaire, and the study varied hands only, not whole bodies.
+This story relies on the abstract and citation record. The abstract does not name the three rendering styles or give effect sizes, so none are reported here. The outcomes are self-reports from a questionnaire, and the study varied hands only, not whole bodies.
 
 ## Sources
 
@@ -34,4 +34,6 @@ This summary relies on the abstract and citation record. The abstract does not n
 
 *Correction, 28 November 2026. An unsupported claim about how often the two questions are merged was removed.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*Correction, 10 December 2026: the limits paragraph now calls this post a story, not a summary, because our summaries are separate pages. Details in the [revision history](#revision-history).*
+
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

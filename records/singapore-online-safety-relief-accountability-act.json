@@ -318,7 +318,8 @@
   "events": [
     "events/singapore-online-safety-relief-accountability-act/0001-draft.json",
     "events/singapore-online-safety-relief-accountability-act/0002-rewrite.json",
-    "events/singapore-online-safety-relief-accountability-act/0003-review.json"
+    "events/singapore-online-safety-relief-accountability-act/0003-review.json",
+    "events/singapore-online-safety-relief-accountability-act/0004-rewrite.json"
   ],
   "findings": {
     "cc23eb494c87906726e1": {
@@ -326,6 +327,8 @@
       "evidence": "The first two defences match. The third requires the defendant to prove they did not know and had no reason to suspect the material was an intimate image or recording, so the story's wording makes the defence broader than the law; it should add the no-reason-to-suspect condition.",
       "flaggedAt": "2026-12-10T17:02:26.535000Z",
       "id": "cc23eb494c87906726e1",
+      "rewrite": "events/singapore-online-safety-relief-accountability-act/0004-rewrite.json",
+      "rewrittenAt": "2026-12-10T17:02:50.276000Z",
       "source": "https://sso.agc.gov.sg/Act/OSRAA2025",
       "verdict": "partly"
     }

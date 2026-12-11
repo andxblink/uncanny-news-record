@@ -20,7 +20,7 @@ According to the OSC's [guidance on intimate image abuse](https://www.osc.gov.sg
 
 Ignoring a direction without reasonable excuse is a crime (section 71). An individual faces a fine of up to S$20,000, up to 12 months in prison, or both. A company or other organisation faces a fine of up to S$500,000, plus up to S$50,000 for each day the offence continues after conviction.
 
-Victims can also sue. Section 83 bars anyone from sharing material that amounts to intimate image abuse. The person sued can defend themselves by showing their conduct was reasonable, that they had reasonable grounds to believe the victim consented, or that they did not know the material was intimate. The OSC's [page on the right to sue](https://www.osc.gov.sg/statutory-torts/) says victims do not have to report to the OSC before going to court. Courts can award damages and order the harm stopped.
+Victims can also sue. Section 83 bars anyone from sharing material that amounts to intimate image abuse. The person sued can defend themselves by showing their conduct was reasonable, that they had reasonable grounds to believe the victim consented, or that they "did not know and had no reason to suspect" that the material was an intimate image or recording. The OSC's [page on the right to sue](https://www.osc.gov.sg/statutory-torts/) says victims do not have to report to the OSC before going to court. Courts can award damages and order the harm stopped.
 
 ## First figures
 

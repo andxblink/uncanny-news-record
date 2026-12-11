@@ -33,4 +33,4 @@ Both studies point the same way. A system that tops an automated chart has not n
 - [IEEE: Zhang et al., ICIP 2024 proceedings, pages 1218 to 1224](https://doi.org/10.1109/ICIP51287.2024.10647543), October 2024
 - [arXiv: Cutler et al., A multidimensional measurement of photorealistic avatar quality of experience, v3](https://arxiv.org/abs/2411.09066v3), first posted 13 November 2024, v3 dated 5 April 2025
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

@@ -30,4 +30,4 @@ For viewers, the example shows why a digital face can seem to be thinking. Gaze 
 
 *Correction, 28 November 2026. An earlier version said writers tagged the lines.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

@@ -1,0 +1,23 @@
+{
+  "at": "2026-12-10T19:58:52.612000Z",
+  "capturedAt": "2026-12-10T19:59:02.706430Z",
+  "changes": [
+    {
+      "after": "This story relies on the abstract, the citation record and the paper's results. The abstract does not give the number of participants or the odds ratios, so none are reported here. The task involved one kind of rapid finger game, where right and wrong answers were unambiguous.\n",
+      "before": "This summary relies on the abstract and citation record. The abstract does not give the number of participants or the odds ratios, so none are reported here. The task involved one kind of rapid finger game, where right and wrong answers were unambiguous.\n",
+      "field": "Article text"
+    },
+    {
+      "after": "*Correction, 10 December 2026: the limits paragraph now calls this post a story, not a summary, because our summaries are separate pages, and names the paper's results as a source. Details in the [revision history](#revision-history).*\n\n*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](/legal/ai-disclosure).*\n",
+      "before": "*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](/legal/ai-disclosure).*\n",
+      "field": "Article text"
+    }
+  ],
+  "effort": "medium",
+  "kind": "amendment",
+  "model": "Claude Opus 5.5",
+  "parentRelease": "main-113",
+  "role": "Writer",
+  "story": "embodied-avatars-motion-correction-user-awareness",
+  "terms": "CC BY 4.0 for original editorial text and data. Third-party quotations retain their original rights."
+}

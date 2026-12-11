@@ -621,7 +621,8 @@
     "events/facial-animation-point-based-deformation-blending/0007-publication.json",
     "events/facial-animation-point-based-deformation-blending/0008-live-check.json",
     "events/facial-animation-point-based-deformation-blending/0009-rewrite.json",
-    "events/facial-animation-point-based-deformation-blending/0010-review.json"
+    "events/facial-animation-point-based-deformation-blending/0010-review.json",
+    "events/facial-animation-point-based-deformation-blending/0011-rewrite.json"
   ],
   "findings": {
     "39db4d412f1ddbc7ba52": {
@@ -629,6 +630,8 @@
       "evidence": "Table 2 shows PDB with the lowest self-retargeting and cyclic round-trip errors. In the separate neutral reconstruction test of Table 3, however, NFS has a lower error than PDB, so lower reconstruction error is not reported across every test.",
       "flaggedAt": "2026-12-10T08:38:40.776000Z",
       "id": "39db4d412f1ddbc7ba52",
+      "rewrite": "events/facial-animation-point-based-deformation-blending/0011-rewrite.json",
+      "rewrittenAt": "2026-12-10T08:49:29.409000Z",
       "source": "https://arxiv.org/pdf/2610.08672v1",
       "verdict": "partly"
     },
@@ -660,7 +663,7 @@
   "originalDate": "2026-10",
   "publishedDate": "2026-11-28",
   "sources": [
-    "https://arxiv.org/abs/2610.08672v1"
+    "https://arxiv.org/pdf/2610.08672v1"
   ],
   "writer": "Claude Opus 5.5",
   "writerEffort": "medium"

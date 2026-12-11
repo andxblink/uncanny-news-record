@@ -12,7 +12,7 @@ PDB summarises each source expression as a small set of deformed control points,
 
 ## What the paper reports
 
-The authors compared PDB with two recent methods, NFR and NFS, and with a third baseline, NC. They report lower reconstruction and round-trip errors than the compared methods, and better preservation of local surface structure than the dense displacement method they evaluated.
+The authors compared PDB with two recent methods, NFR and NFS, and with a third baseline, NC. They report the lowest average errors of the four methods when a face replays its own expressions and when an expression travels to another face and back. In a separate test that rebuilds a face in its neutral pose, NFS had a slightly lower error than PDB. The authors also report better preservation of local surface structure than the dense displacement method they evaluated.
 
 PDB was also faster end to end. On a Multiface test sequence of 11,649 frames, it took 50 seconds, against 2 minutes 29 seconds for NFS and 17 minutes 32 seconds for NFR. Unlike PDB, the other two need mesh-specific preprocessing, which the authors say added about 15 seconds.
 
@@ -30,5 +30,7 @@ Retargeting is the step that puts a captured performance onto a different face, 
 
 - [arXiv: PDB: Point-Based Deformation Blending for Facial Animation Retargeting](https://arxiv.org/abs/2610.08672v1), submitted 6 October 2026
 - [Cha, Shin, Yu, Noh: PDB (PDF)](https://arxiv.org/pdf/2610.08672v1), submitted 6 October 2026
+
+*Correction, 10 December 2026. An earlier version said PDB had lower reconstruction errors than all compared methods. In the neutral reconstruction test, NFS had a slightly lower error.*
 
 *This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

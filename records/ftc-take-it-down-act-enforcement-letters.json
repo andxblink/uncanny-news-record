@@ -535,7 +535,8 @@
     "events/ftc-take-it-down-act-enforcement-letters/0001-draft.json",
     "events/ftc-take-it-down-act-enforcement-letters/0002-review.json",
     "events/ftc-take-it-down-act-enforcement-letters/0003-rewrite.json",
-    "events/ftc-take-it-down-act-enforcement-letters/0004-review.json"
+    "events/ftc-take-it-down-act-enforcement-letters/0004-review.json",
+    "events/ftc-take-it-down-act-enforcement-letters/0005-rewrite.json"
   ],
   "findings": {
     "4ac2cb29f84417c07c1d": {
@@ -543,6 +544,8 @@
       "evidence": "Email and broadband providers are excluded, but the third exclusion in Section 4(3)(B)(iii) also requires that any chat, comment or interactive features be only incidental to that preselected content, and it does not apply to services in the business of making such images available. The story drops both conditions and so states the exclusion more broadly than the law.",
       "flaggedAt": "2026-12-10T16:55:45.849000Z",
       "id": "4ac2cb29f84417c07c1d",
+      "rewrite": "events/ftc-take-it-down-act-enforcement-letters/0005-rewrite.json",
+      "rewrittenAt": "2026-12-10T16:58:19.503000Z",
       "source": "https://www.govinfo.gov/content/pkg/PLAW-119publ12/html/PLAW-119publ12.htm",
       "verdict": "partly"
     },

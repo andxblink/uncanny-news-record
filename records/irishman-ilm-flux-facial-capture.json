@@ -289,10 +289,18 @@
         "https://uncanny.news/rss.xml"
       ],
       "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T09:28:12.267000Z",
+      "claim": "The closing line now reads: Our rule is to check each claim against the linked sources.",
+      "evidence": "The disclosure page's checking section states the site's rule as checking each factual claim against its source and linking the sources, without claiming every claim was checked, and the new closing line states that same rule. Apart from that one line, the amended story is byte-identical to the released version, and the old line occurred exactly once.",
+      "id": "ca25ef5c8abe216c4fdc",
+      "source": "https://uncanny.news/legal/ai-disclosure/",
+      "verdict": "supported"
     }
   ],
   "checkTiming": "Independent public-copy audit; first-publication check timing unconfirmed",
-  "checker": "GPT-6.2 Astra",
+  "checker": "Claude Opus 5.5",
   "checkerEffort": "high",
   "events": [
     {
@@ -348,7 +356,8 @@
       ],
       "verdict": "Public copy verified"
     },
-    "events/irishman-ilm-flux-facial-capture/0001-amendment.json"
+    "events/irishman-ilm-flux-facial-capture/0001-amendment.json",
+    "events/irishman-ilm-flux-facial-capture/0002-review.json"
   ],
   "findings": [
     {

@@ -36,4 +36,4 @@ The finding fits an earlier [2009 study in which monkeys looked away from realis
 
 *Correction, 28 November 2026. An earlier version said the monkeys stopped avoiding the avatar and generalised several results. Six of eight monkeys clearly avoided the intermediate versions, motion increased avoidance only for the grayscale avatar, heart data came from five monkeys and facial reactions from three.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

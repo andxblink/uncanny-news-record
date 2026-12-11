@@ -26,4 +26,4 @@ The emphasis on silent moments is also worth noting. ShengShu's own framing puts
 
 *Correction, 28 November 2026. An earlier version called the claims untested and made unsupported claims about earlier discussions and viewers.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

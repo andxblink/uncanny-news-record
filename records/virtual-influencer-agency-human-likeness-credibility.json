@@ -269,10 +269,34 @@
         "https://uncanny.news/rss.xml"
       ],
       "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T20:14:24.546000Z",
+      "claim": "This post was written with AI. Our rule is to check each claim against the linked sources.",
+      "evidence": "The AI disclosure page says every post is written with AI and that the site's rule is to check each factual claim against its source and link the sources in the post. The closing line now states that rule rather than claiming every check was done.",
+      "id": "04819c8d6f46ba03d8cd",
+      "source": "https://uncanny.news/legal/ai-disclosure/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T20:14:24.546000Z",
+      "claim": "This story uses the abstract and citation record only. The abstract does not report the number or makeup of participants, how the conditions were presented, effect sizes, or the direction of the human likeness effect, so none of these are stated here. The paper is from 2023 and is covered as background research.",
+      "evidence": "The abstract says human likeness significantly influenced credibility and interaction intention but gives no sample details, presentation method, effect sizes or direction for that effect. The story states no direction and draws only on the abstract and citation record.",
+      "id": "a189320dcb7e4ba758b1",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/37751593/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T20:14:24.546000Z",
+      "claim": "The correction note says the limits paragraph now calls this post a story, not a summary, because the site's summaries are separate pages, and it points to the revision history.",
+      "evidence": "The limits paragraph changed exactly as the note says, and the site publishes its summaries as separate section pages. The story page has a revision history section at the linked anchor.",
+      "id": "497c436d3c26839f14ca",
+      "source": "https://uncanny.news/stories/virtual-influencer-agency-human-likeness-credibility/#revision-history",
+      "verdict": "supported"
     }
   ],
   "checkTiming": "Independent public-copy audit; first-publication check timing unconfirmed",
-  "checker": "GPT-6.2 Astra",
+  "checker": "Claude Opus 5.5",
   "checkerEffort": "high",
   "events": [
     {
@@ -305,7 +329,8 @@
       ],
       "verdict": "Public copy verified"
     },
-    "events/virtual-influencer-agency-human-likeness-credibility/0001-amendment.json"
+    "events/virtual-influencer-agency-human-likeness-credibility/0001-amendment.json",
+    "events/virtual-influencer-agency-human-likeness-credibility/0002-review.json"
   ],
   "findings": [],
   "firstDraftAt": "2026-11-28T02:37:04Z",

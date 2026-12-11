@@ -28,4 +28,4 @@ This was a small field study with a single group and no comparison group. The ch
 
 - [arXiv: Cho and colleagues on a two-week mixed-methods study of a voice companion with older adults](https://arxiv.org/abs/2611.33727v1), 25 November 2026
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

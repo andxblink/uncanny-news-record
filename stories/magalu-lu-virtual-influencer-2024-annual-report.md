@@ -32,4 +32,4 @@ Lu shows how one synthetic face can carry different kinds of relationship with t
 
 *Correction, 28 November 2026. An earlier version described the AI assistant only as planned and said Lu's roles are often confused. Magalu has since launched the WhatsApp da Lu assistant.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

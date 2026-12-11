@@ -25,4 +25,4 @@ Trust in artificial faces has also been tested with robots. An earlier study use
 - [IEEE Transactions on Visualization and Computer Graphics: Lin et al., virtual maze study of interpersonal trust towards virtual humans (DOI)](https://doi.org/10.1109/tvcg.2023.3247095), 2023
 - [PubMed: Measuring Interpersonal Trust towards Virtual Humans, Lin et al.](https://pubmed.ncbi.nlm.nih.gov/37027704/), 2023
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

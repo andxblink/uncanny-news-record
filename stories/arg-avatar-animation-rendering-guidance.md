@@ -30,4 +30,4 @@ The results come from the authors' own evaluation. For the baselines they used a
 - [Xu, Dasgupta, De la Torre: ARG-Avatar (PDF)](https://arxiv.org/pdf/2611.22207v1), submitted 17 November 2026
 - [Carnegie Mellon Robotics Institute: RI PhD Speaking Qual, Jianjin Xu](https://www.ri.cmu.edu/event/ri-phd-speaking-qual-jianjin-xu/), 30 September 2026
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

@@ -193,10 +193,18 @@
         "https://uncanny.news/rss.xml"
       ],
       "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T09:27:58.055000Z",
+      "claim": "The closing line now reads: Our rule is to check each claim against the linked sources.",
+      "evidence": "The released text with only the old closing line swapped for the new one matches the amended story byte for byte, and the diff is that single line. The disclosure page states checking each factual claim against its source as the site's rule, which the new line repeats.",
+      "id": "532f3e215375767d86d7",
+      "source": "https://uncanny.news/legal/ai-disclosure/",
+      "verdict": "supported"
     }
   ],
   "checkTiming": "Exact revision checked before first publication",
-  "checker": "GPT-6.2 Astra",
+  "checker": "Claude Opus 5.5",
   "checkerEffort": "high",
   "events": [
     {
@@ -244,7 +252,8 @@
       ],
       "verdict": "Public copy verified"
     },
-    "events/ordihand-crossed-hands-signing-avatar/0001-amendment.json"
+    "events/ordihand-crossed-hands-signing-avatar/0001-amendment.json",
+    "events/ordihand-crossed-hands-signing-avatar/0002-review.json"
   ],
   "findings": [],
   "firstDraftAt": "2026-11-28T03:05:40Z",

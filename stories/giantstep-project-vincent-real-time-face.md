@@ -28,4 +28,4 @@ The account shows a small studio reaching for real-time faces by combining a com
 
 *Correction, 28 November 2026. An earlier version called facial capture the hardest choice.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

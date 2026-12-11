@@ -26,4 +26,4 @@ The game's story is about androids searching for something human. According to i
 
 - [PlayStation Blog: How Detroit: Become Human's narrative team brought a world of androids to life](https://blog.playstation.com/archive/2018/05/23/how-detroit-become-humans-narrative-team-brought-a-world-of-androids-to-life), 23 May 2018
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

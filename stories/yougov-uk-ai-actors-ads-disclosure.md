@@ -32,4 +32,4 @@ What the survey does show is a public that, in its own account, notices syntheti
 
 *Correction, 28 November 2026. An earlier summary blurred two different groups of respondents, presented an expected brand effect as a measured one and stated an untested explanation as a finding. The chart credit now uses YouGov's required attribution.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

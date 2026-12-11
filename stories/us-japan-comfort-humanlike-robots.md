@@ -32,4 +32,4 @@ For anyone building synthetic people, from social robots to digital humans, comf
 - [PubMed: record 36120116](https://pubmed.ncbi.nlm.nih.gov/36120116/), 2022
 - [Child Development: Creepiness Creeps In: Uncanny Valley Feelings Are Acquired in Childhood](https://doi.org/10.1111/cdev.12999), 2019
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

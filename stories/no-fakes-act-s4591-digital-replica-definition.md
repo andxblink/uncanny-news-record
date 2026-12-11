@@ -38,4 +38,4 @@ Questions about synthetic people often come down to one word: is this really the
 
 *Correction, 28 November 2026. An earlier version placed the bill at the committee stage and said it would need the president's signature. It sits on the Senate calendar, and under Article I, section 7 of the Constitution a bill can also become law without a signature.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

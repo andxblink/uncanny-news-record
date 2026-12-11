@@ -36,4 +36,4 @@ For background on what the code contains and how signing relates to the legal du
 
 *Correction, 28 November 2026. An earlier version gave 2 August as the start of the marking duty without the 2 December 2026 transition for systems already on the market, and said some signers joined for a reason the bulletin does not state.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

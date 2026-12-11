@@ -22,4 +22,4 @@ This report is based on the January announcement. The February debut was a plan 
 
 - [STUDIO 47: press release on the AI weather forecast with a Kachelmann avatar](https://www.studio47.de/services/files/pressemitteilungen/Presseinformation%20120126%20STUDIO%2047%20startet%20KI-Wettervorschau%20mit%20Kachelmann-Avatar.pdf) (PDF, in German), 12 January 2026
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

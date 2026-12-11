@@ -34,4 +34,4 @@ Until now YouTube's likeness tool watched for faces. A voice is part of a person
 - [YouTube Blog: Expanding likeness detection to the entertainment industry](https://blog.youtube/news-and-events/youtube-likeness-detection-ai-protection/), 21 April 2026
 - [YouTube Blog: YouTube Music adds new labels for AI music](https://blog.youtube/news-and-events/youtube-music-ai-labels/), 14 October 2026
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

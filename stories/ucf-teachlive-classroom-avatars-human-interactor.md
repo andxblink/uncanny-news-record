@@ -29,4 +29,4 @@ UCF's magazine reports that research funded by a Gates Foundation grant found im
 - [University of Central Florida, Pegasus: Kickin' It New School](https://www.ucf.edu/pegasus/kickin-new-school/), Spring 2017
 - [UCF College of Community Innovation and Education: About CREST](https://ccie.ucf.edu/crest/about/), undated
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

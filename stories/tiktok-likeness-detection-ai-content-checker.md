@@ -32,4 +32,4 @@ TikTok says its systems have labelled more than 5 billion AI-generated videos to
 
 *Correction, 28 November 2026. An earlier version said TikTok had published no full list of eligible users anywhere. The claim now covers this announcement only.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

@@ -32,4 +32,4 @@ A check built this way can give a useful answer about content from Google's tool
 
 - [Google: How we're bringing AI image verification to the Gemini app](https://blog.google/innovation-and-ai/products/ai-image-verification-gemini-app/), 20 November 2025
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

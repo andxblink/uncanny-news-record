@@ -30,4 +30,4 @@ This study looked at a whole crowd of virtual humans, and at everyday chat model
 - [PubMed record for the same study](https://pubmed.ncbi.nlm.nih.gov/36049003/)
 - [ResearchGate profile of co-author Sai-Keung Wong, listing the September version and the later November issue](https://www.researchgate.net/profile/Sai-Keung-Wong)
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

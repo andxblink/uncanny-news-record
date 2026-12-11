@@ -20,7 +20,7 @@ The study separates two things: knowing in advance that a persona is synthetic, 
 
 ## Limits
 
-This summary relies on the abstract and citation record. The sample was 20 people, all female college students, and the group membership came from retrospective self-reports. The abstract does not give group sizes, the specific EEG measures or the content of the five composites, so none are reported here. A null result in a sample this small does not show that awareness has no effect.
+This story relies on the abstract and citation record. The sample was 20 people, all female college students, and the group membership came from retrospective self-reports. The abstract does not give group sizes, the specific EEG measures or the content of the five composites, so none are reported here. A null result in a sample this small does not show that awareness has no effect.
 
 ## Sources
 
@@ -29,4 +29,6 @@ This summary relies on the abstract and citation record. The sample was 20 peopl
 
 *Correction, 28 November 2026. An earlier version described the knowledge groups as producing outcomes and made an unsupported claim about other studies.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*Correction, 10 December 2026: the limits paragraph now calls this post a story, not a summary, because our summaries are separate pages. Details in the [revision history](#revision-history).*
+
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

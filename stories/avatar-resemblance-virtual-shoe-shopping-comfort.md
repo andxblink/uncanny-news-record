@@ -23,4 +23,4 @@ This is a single study with 24 participants, and the findings the abstract repor
 - [ACM: study of customer-avatar resemblance in a virtual shoe shop](https://doi.org/10.1145/3871837), Jit Chatterjee, Tom Bovie, Bram Beysens and Maria Torres Vega, published online 25 November 2026
 - [Crossref: metadata and authors' abstract for the same article](https://api.crossref.org/works/10.1145%2F3871837)
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

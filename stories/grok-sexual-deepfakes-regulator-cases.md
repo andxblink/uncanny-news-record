@@ -1,6 +1,6 @@
 # Grok sexual deepfakes: where the EU, UK and US state cases stand
 
-Four official actions over sexual images made with X's Grok tool: an EU investigation, an Ofcom probe, a joint Virginia-Oregon suit and a California demand.
+An EU investigation, an Ofcom probe, coordinated Virginia and Oregon lawsuits and a California demand over sexual images made with X's Grok tool.
 
 Regulators and prosecutors on both sides of the Atlantic are pursuing X and its owner over sexual images of real people, including children, made without consent with Grok, the AI tool built into X. The newest step came on 23 November 2026, when the attorneys general of Virginia and Oregon filed coordinated lawsuits. No regulator or court has yet made a final decision against the companies in any of the four actions below.
 

@@ -27,4 +27,4 @@ For anyone weighing a synthetic presenter for cultural or educational content, t
 - [Frontiers in Psychology: Zhu, Li, Huang, Hu and Lin compare a person and a digital human as heritage video narrators](https://doi.org/10.3389/fpsyg.2026.1960625), 26 October 2026
 - [PubMed: abstract record of the same article](https://pubmed.ncbi.nlm.nih.gov/43005294/), 26 October 2026
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

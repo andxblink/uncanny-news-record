@@ -28,4 +28,4 @@ The WHO's own wording keeps those two things apart. It describes an interface de
 
 *Correction, 28 November 2026. An earlier version said most digital humans are built to sell or entertain. The WHO source does not measure that, and the sentence was removed.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

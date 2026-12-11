@@ -347,10 +347,18 @@
         "https://uncanny.news/rss.xml"
       ],
       "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T09:28:08.161000Z",
+      "claim": "The closing line now reads: Our rule is to check each claim against the linked sources.",
+      "evidence": "The released file, with its one old closing line swapped for the new line, equals the amended file byte for byte, and the diff shows no other change. The disclosure page states the same thing as a rule: each factual claim is to be checked against its source before publication, with the sources linked in the post.",
+      "id": "e1c619a98ad17d78a721",
+      "source": "https://uncanny.news/legal/ai-disclosure/",
+      "verdict": "supported"
     }
   ],
   "checkTiming": "Independent public-copy audit; first-publication check timing unconfirmed",
-  "checker": "GPT-6.2 Astra",
+  "checker": "Claude Opus 5.5",
   "checkerEffort": "high",
   "events": [
     {
@@ -426,7 +434,8 @@
       ],
       "verdict": "Public copy verified"
     },
-    "events/tavus-griffin-video-call-48-percent/0001-amendment.json"
+    "events/tavus-griffin-video-call-48-percent/0001-amendment.json",
+    "events/tavus-griffin-video-call-48-percent/0002-review.json"
   ],
   "findings": [
     {

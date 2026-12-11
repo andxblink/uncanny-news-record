@@ -25,4 +25,4 @@ SAM gives an information screen a human-looking face, a uniform and a moving mou
 - [Düsseldorf Airport: press release on the SAM passenger information pilot](https://www.dus.com/de-de/konzern/presse/medieninformationen/sam-passagierinformation), 26 November 2026
 - [invidis: commentary by Florian Rotberg on SAM at the airport](https://invidis.com/news/2026/11/meet-sam-a-digital-human-goes-on-duty-at-the-airport/), 27 November 2026
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

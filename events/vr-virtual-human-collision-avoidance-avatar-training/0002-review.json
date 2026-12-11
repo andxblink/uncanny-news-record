@@ -1,0 +1,204 @@
+{
+  "at": "2026-12-10T12:10:41.912000Z",
+  "capturedAt": "2026-12-10T12:11:03.246943Z",
+  "claims": [
+    {
+      "claim": "Collision feedback in VR helped people walk past a virtual human, study reports.",
+      "evidence": "The abstract says collisions triggered visual and auditory feedback during the calibration phase and that calibration training enhanced avoidance ability. The headline restates that finding and attributes it to the study.",
+      "id": "ba73cebae6f0054a0034",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/43159233/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A VR study varied users' avatars, the virtual human's gender and a feedback phase; the abstract reports effects but gives no sample size or numbers.",
+      "evidence": "The abstract describes full-body versus iconic avatars, a male or female virtual human and a calibration phase with collision feedback. It reports significant influences without any participant count or numerical results.",
+      "id": "20a0b30ea4e8d1992fd2",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/43159233/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The prospective Berlin publication date is 10 December 2026.",
+      "evidence": "The story frontmatter sets the publication date to 10 December 2026, matching the planned Berlin publication day under the site's process page.",
+      "id": "11e07557d400c9913c7e",
+      "source": "https://uncanny.news/process/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The paper was published online ahead of print on 9 December 2026.",
+      "evidence": "The PubMed record gives an electronic article date of 9 December 2026 with publication status ahead of print, and Crossref created the DOI record the same day.",
+      "id": "cbdb86fe803c718fc3a2",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/43159233/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The study appeared in IEEE Transactions on Visualization and Computer Graphics.",
+      "evidence": "Crossref lists the container title as IEEE Transactions on Visualization and Computer Graphics, and PubMed lists the same journal.",
+      "id": "7eea424d826ccbf441dd",
+      "source": "https://api.crossref.org/works/10.1109/TVCG.2026.3761775",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Only in the middle calibration phase did every collision trigger a visual and an audio signal.",
+      "evidence": "The abstract states that participants completed pre-, calibration- and post-phases and that collisions triggered visual and auditory feedback only during the calibration phase.",
+      "id": "d4c1aefc55cefb7d08c7",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/43159233/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The kind of body users saw for themselves, their own gender and social dynamics affected how they walked past the virtual human.",
+      "evidence": "The abstract says avatar type, user gender and social dynamics significantly influence performance and strategy in avoiding the virtual human.",
+      "id": "01d013bcba3862c3bdf6",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/43159233/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The authors are Chen-En Lee, Sai-Keung Wong, Rohith Venkatakrishnan, Roshan Venkatakrishnan, Elizabeth A. Schlesener and Sabarish V. Babu.",
+      "evidence": "Crossref and PubMed list these six authors in this order with these spellings.",
+      "id": "b28afe1e5ab54a11c6de",
+      "source": "https://api.crossref.org/works/10.1109/TVCG.2026.3761775",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The authors are from National Yang Ming Chiao Tung University, the University of Central Florida, Clemson University and Texas A&M University.",
+      "evidence": "Crossref gives Lee and Wong at National Yang Ming Chiao Tung University, both Venkatakrishnans at the University of Central Florida, Schlesener at Clemson University and Babu at Texas A&M University.",
+      "id": "832e3a0d943149a0bd2a",
+      "source": "https://api.crossref.org/works/10.1109/TVCG.2026.3761775",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The publisher's page did not open and no free author copy was found, so the report rests on the abstract.",
+      "evidence": "The DOI resolves to an IEEE Xplore page that returned no readable content to an automated request, and OpenAlex lists the paper as closed access with no repository copy. The story's content stays within the abstract.",
+      "id": "87c04946e625b96e400c",
+      "source": "https://doi.org/10.1109/TVCG.2026.3761775",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Each participant wore either a full-body avatar or an iconic avatar, and the abstract does not describe the iconic avatar.",
+      "evidence": "The abstract says participants were embodied in either a full-body avatar or an iconic avatar and gives no description of the iconic one.",
+      "id": "bfaad64fb979c64fe6f1",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/43159233/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Participants walked along a long, narrow mirrored corridor and had to pass the virtual human without touching it or the walls.",
+      "evidence": "The abstract describes a long narrow mirrored corridor and an instruction to pass the virtual human without contact with it or the walls.",
+      "id": "9bcd4257baa511e16db4",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/43159233/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The virtual human appeared as a male or female character, followed a fixed path and did not react to the participant.",
+      "evidence": "The abstract says the virtual human was male or female and followed a fixed, non-reactive trajectory.",
+      "id": "f03a7649fcad27e357ea",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/43159233/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The authors call it perceptuo-motor calibration and tested whether users \"can be trained to calibrate their performance\".",
+      "evidence": "The quoted words appear verbatim in the abstract, and the term perceptuo-motor calibration appears in the title and findings.",
+      "id": "be62fc8a388081e89d82",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/43159233/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The design compared the two avatar types, pairings of user gender with the virtual human's gender, and performance before and after feedback.",
+      "evidence": "The abstract describes a multifactorial design examining avatar type and the relationship between the user's and the virtual human's gender, across pre-, calibration- and post-phases.",
+      "id": "82d80d804ac82c3abbff",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/43159233/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Calibration training improved people's ability to avoid collisions.",
+      "evidence": "The abstract states that calibration training enhanced avoidance ability.",
+      "id": "36d448b4c08e8445d4dc",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/43159233/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Avatars \"improved spatial awareness and motor control\".",
+      "evidence": "This phrase appears verbatim in the abstract.",
+      "id": "3b717fb0ddc59d541832",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/43159233/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Social dynamics shaped how far people kept from the virtual human and how they moved their bodies as they passed it.",
+      "evidence": "The abstract says social dynamics shaped interpersonal distance and social kinematic behavior, which the story paraphrases fairly.",
+      "id": "6de1945c3b25ba18e5d7",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/43159233/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Calibration, avatar type, user gender and social dynamics all \"significantly influence performance and strategy\".",
+      "evidence": "The abstract lists these four factors and uses the quoted words verbatim.",
+      "id": "56b92b047a20b395f0d3",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/43159233/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The abstract gives no participant count, trial count or measured values, does not say which avatar did better, how gender changed behaviour, what social dynamics covers, or whether gains lasted.",
+      "evidence": "The abstract contains no numbers of any kind and none of the listed details. The story correctly names these gaps without filling them.",
+      "id": "9d58d33bf1b011394c76",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/43159233/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The authors say their results could inform VR systems that support \"safe and socially aware navigation\".",
+      "evidence": "The abstract closes by saying the findings have potential implications for the design of VR systems that support safe and socially aware navigation.",
+      "id": "97541ef070e5e7756fe0",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/43159233/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Wong and Babu were among the authors of an earlier study in which virtual humans' gaze and depicted identity changed how VR users walked past them.",
+      "evidence": "PubMed lists Huang, Wong, Volonte and Babu as authors. Its abstract reports that the virtual humans' perceived ethnicity, gender and gaze moderated users' movement, gaze and collision avoidance.",
+      "id": "240f48a875f63e410273",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/37917527/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The earlier study's source is dated 2024.",
+      "evidence": "PubMed gives the journal issue date as September 2024.",
+      "id": "024a6a376d980bbd6e5f",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/37917527/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "In a 2020 experiment, VR users upgraded viewpoint and control before avatar looks when trying to feel embodied.",
+      "evidence": "The 2020 TVCG abstract reports that point of view and control levels were consistently increased before appearance levels to enhance the sense of embodiment.",
+      "id": "01544fc64cbe14b8847d",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/32070975/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The PubMed record and DOI are dated 9 December 2026 and the Crossref record 2026.",
+      "evidence": "PubMed shows 9 December 2026 as the electronic publication date for the DOI, and the Crossref record was created on that date.",
+      "id": "c54f165f508bc46ddccc",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/43159233/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The lead image shows a man wearing a black virtual reality headset, seen in profile against a pale wall.",
+      "evidence": "The image shows a bearded man in profile wearing a black HTC Vive headset in front of a pale, blurred wall, as described.",
+      "id": "f2399c89e4a57e9fbca5",
+      "source": "https://commons.wikimedia.org/wiki/File:Beard-eyewear-htc-vive-373905.jpg",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The image is by Matthew Henry, CC0, via Wikimedia Commons, cropped by uncanny.news.",
+      "evidence": "Commons names Matthew Henry as author under a CC0 public domain dedication. The published image is a 4:3 crop of the 3:2 original, consistent with the cropping note.",
+      "id": "9d9afb70dfd67c5c30da",
+      "source": "https://commons.wikimedia.org/wiki/File:Beard-eyewear-htc-vive-373905.jpg",
+      "verdict": "supported"
+    }
+  ],
+  "decision": "PASS",
+  "effort": "high",
+  "kind": "review",
+  "model": "Claude Opus 5.5",
+  "publicMarkdownSHA256": "be35965a118e66067805ac3a98b424eccf5120b1de443196d1e5175fb400bb37",
+  "retractions": {},
+  "role": "Checker",
+  "story": "vr-virtual-human-collision-avoidance-avatar-training",
+  "terms": "CC BY 4.0 for original editorial text and data. Third-party quotations retain their original rights."
+}

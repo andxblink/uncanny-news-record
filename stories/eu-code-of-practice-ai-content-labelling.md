@@ -40,4 +40,4 @@ The adequacy assessment is about the code as a tool. It is not an independent ce
 
 *Correction, 28 November 2026. An earlier version defined providers only as companies that build systems and gave the labelling duty to whoever publishes content. The AI Act gives it to deployers.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

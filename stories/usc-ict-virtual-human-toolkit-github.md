@@ -32,4 +32,4 @@ The local option is also relevant to that work. The toolkit senses people throug
 
 *Correction, 28 November 2026. An earlier caption linked the pictured trainer to USC's toolkit, and the story overstated research needs.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

@@ -31,4 +31,4 @@ The sources describe how the character was made. They do not report how audience
 - [Wētā FX: Gemini Man](https://www-ext.wetafx.co.nz/films/filmography/gemini-man), production page
 - [Wētā FX: VFX Contenders: 'Gemini Man' Team Details Creation of a Fully Digital Will Smith](https://www.wetafx.co.nz/articles/vfx-contenders-gemini-man-team-details-creation-of-a-fully-digital-will-smith), republished from The Hollywood Reporter
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

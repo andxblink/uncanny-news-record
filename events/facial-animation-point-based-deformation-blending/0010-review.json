@@ -1,0 +1,211 @@
+{
+  "at": "2026-12-10T08:38:40.776000Z",
+  "capturedAt": "2026-12-10T08:39:01.709087Z",
+  "claims": [
+    {
+      "claim": "KAIST's PDB moves expressions between different 3D faces with fewer surface artifacts",
+      "evidence": "The authors are at KAIST's Visual Media Lab, and PDB retargets expressions across meshes with different structures. The abstract and Section 4.4 report fewer surface artifacts than the dense displacement method NFS, while NFR scores lower on the surface metric but shows region coupling.",
+      "id": "15b374eb4b0829a4a5cd",
+      "source": "https://arxiv.org/pdf/2610.08672v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A preprint describes a retargeting method that carries expressions onto another mesh via 512 control points, handling 11,649 frames in 50 seconds.",
+      "evidence": "Section 4 sets K to 512 control points. Table 5 gives 00:50 for the 11,649-frame Multiface sequence, including target setup.",
+      "id": "12da7792938c4bc8d0ed",
+      "source": "https://arxiv.org/pdf/2610.08672v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The Berlin publication date is 28 November 2026.",
+      "evidence": "The revision history records the first public verification on 28 November 2026 at 17:49 UTC, which is 18:49 on 28 November in Berlin. The page shows the same published date.",
+      "id": "f77494f8649ccfbbe7d2",
+      "source": "https://uncanny.news/stories/facial-animation-point-based-deformation-blending/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The original date is October 2026, the month the preprint was posted to arXiv.",
+      "evidence": "The arXiv submission history lists version 1 on 6 October 2026, so the month is October 2026.",
+      "id": "bdc1aeaccf0415ba52de",
+      "source": "https://arxiv.org/abs/2610.08672v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Image alt: Two views of a fictional head show a change in expression and displaced cheek controls in blue pixels.",
+      "evidence": "The pixel illustration shows two head-shaped point patterns side by side, joined by an arrow, with cross marks at the cheeks of each and differing patterns between them.",
+      "id": "beae91c107b92025ff4e",
+      "source": "https://uncanny.news/stories/facial-animation-point-based-deformation-blending/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Image credit: AI-generated illustration by uncanny.news.",
+      "evidence": "The image history lists the asset as a generated illustration credited to uncanny.news, and the image is a pixel illustration rather than a photograph.",
+      "id": "642633a1478826c17db0",
+      "source": "https://uncanny.news/stories/facial-animation-point-based-deformation-blending/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Researchers at KAIST's Visual Media Lab describe a method for transferring a facial performance between 3D faces built differently.",
+      "evidence": "All four authors list the Visual Media Lab at KAIST, and the abstract describes mesh-agnostic retargeting across meshes with different structures.",
+      "id": "65961e2a0ea7c1d4fe94",
+      "source": "https://arxiv.org/pdf/2610.08672v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The preprint PDB: Point-Based Deformation Blending for Facial Animation Retargeting was submitted to arXiv on 6 October 2026 by Sihun Cha, Hyeonseung Shin, Suah Yu and Junyong Noh.",
+      "evidence": "The arXiv record gives this title, these four authors, and a version 1 submission on 6 October 2026.",
+      "id": "76b5fec664af8d9de8bb",
+      "source": "https://arxiv.org/abs/2610.08672v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "It is posted on arXiv as a preprint.",
+      "evidence": "The arXiv record lists no journal reference or venue, and the manuscript is posted as version 1 on arXiv.",
+      "id": "22cf8a8758db916b6871",
+      "source": "https://arxiv.org/abs/2610.08672v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Per-vertex displacement methods can produce surface noise, while per-triangle Jacobian methods can couple regions that should move independently.",
+      "evidence": "The abstract says per-vertex displacement predictions can exhibit surface noise and the global solve of per-triangle Jacobian methods can introduce undesired coupling between facial regions.",
+      "id": "9c34b87ff139b232fa59",
+      "source": "https://arxiv.org/pdf/2610.08672v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "PDB summarises each source expression as a small set of deformed control points, 512 in the authors' setup.",
+      "evidence": "The abstract describes a compact set of deformed control points, and Section 4 sets the number to K=512.",
+      "id": "c99a6e29969b3e5769bd",
+      "source": "https://arxiv.org/pdf/2610.08672v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A second network looks only at the target face in its neutral pose and predicts each control point's influence; weights are computed once per target and reused for every frame.",
+      "evidence": "The abstract says blending weights are predicted from the target neutral mesh, computed once for a given target and reused across frames.",
+      "id": "049363921f96a2eba40f",
+      "source": "https://arxiv.org/pdf/2610.08672v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The final mesh is a matrix product of weights and control points, with no learned decoder and no global reconstruction step.",
+      "evidence": "The abstract states the target mesh is reconstructed directly as wv, without a learned per-vertex or per-triangle decoder or a global reconstruction solve.",
+      "id": "0ab9da5554738ccd9d1e",
+      "source": "https://arxiv.org/pdf/2610.08672v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The model was trained only on faces reproducing their own expressions and needs no paired examples across people.",
+      "evidence": "The abstract says PDB is trained with self-retargeting reconstruction supervision and supports cross-identity retargeting without paired cross-identity training expressions.",
+      "id": "33950645b0952761b0b8",
+      "source": "https://arxiv.org/pdf/2610.08672v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The authors compared PDB with NFR and NFS and with a third baseline, NC.",
+      "evidence": "Section 4.2 compares PDB with the retargeting methods NFR and NFS and with NC, a neural cage-based deformation method.",
+      "id": "8c82876faea1b47e90b3",
+      "source": "https://arxiv.org/pdf/2610.08672v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The authors report lower reconstruction and round-trip errors than the compared methods.",
+      "evidence": "Table 2 shows PDB with the lowest self-retargeting and cyclic round-trip errors. In the separate neutral reconstruction test of Table 3, however, NFS has a lower error than PDB, so lower reconstruction error is not reported across every test.",
+      "id": "39db4d412f1ddbc7ba52",
+      "source": "https://arxiv.org/pdf/2610.08672v1",
+      "verdict": "partly"
+    },
+    {
+      "claim": "PDB showed better preservation of local surface structure than the dense displacement method evaluated.",
+      "evidence": "Table 4 gives PDB an average Laplacian error of 1.5882 against 2.7837 for NFS, the per-vertex method, and Section 4.4 describes NFS surface noise.",
+      "id": "14633695aa51229d189d",
+      "source": "https://arxiv.org/pdf/2610.08672v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "On a Multiface test sequence of 11,649 frames PDB took 50 seconds, against 2 minutes 29 seconds for NFS and 17 minutes 32 seconds for NFR.",
+      "evidence": "Table 5 lists 11,649 Multiface frames with times of 17:32 for NFR, 02:29 for NFS and 00:50 for PDB.",
+      "id": "f0365c6c3233005d63a3",
+      "source": "https://arxiv.org/pdf/2610.08672v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Unlike PDB, NFR and NFS need mesh-specific preprocessing, which the authors say added about 15 seconds.",
+      "evidence": "Section 4.5 says NFR and NFS require mesh-dependent preprocessing that increased latency by around 15 seconds, while PDB needs none.",
+      "id": "21847ba4969a6c8259d9",
+      "source": "https://arxiv.org/pdf/2610.08672v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "In a user study with 30 participants, 14 with animation or digital content experience, people watched 28 clips.",
+      "evidence": "Section 4.3 reports 30 participants, 14 with prior animation or digital content creation experience, and 28 video clips.",
+      "id": "39fde9650880091e917f",
+      "source": "https://arxiv.org/pdf/2610.08672v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "PDB was chosen most often for preserving the source expression and received the highest visual quality scores on a 1 to 5 scale, for self- and cross-identity retargeting.",
+      "evidence": "Section 4.3 says PDB was most frequently selected for expression similarity and achieved the highest 1 to 5 Likert visual quality scores in both self-retargeting and cross-retargeting.",
+      "id": "1ab601a26bb6e39f3160",
+      "source": "https://arxiv.org/pdf/2610.08672v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The paper shows retargeting onto stylised faces with very different proportions.",
+      "evidence": "Figure 14 shows generalization to unseen stylized target meshes with substantially different geometry and proportions.",
+      "id": "94aa2bc8bb0250965e7f",
+      "source": "https://arxiv.org/pdf/2610.08672v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The authors write that wrinkles and abrupt movements may not be fully captured.",
+      "evidence": "The limitation section says high-frequency components such as wrinkles or abrupt movements may not be fully captured, matching the quoted words.",
+      "id": "73c8050b27c884e23c78",
+      "source": "https://arxiv.org/pdf/2610.08672v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Control points concentrate where faces deform most, around eyes and mouth, so subtle identity-varying details are often missed.",
+      "evidence": "The limitation section says the model places control points in regions with large deformation such as the eyes and mouth and that subtle wrinkles varying across identities are often overlooked.",
+      "id": "9161b0927fa9fef610aa",
+      "source": "https://arxiv.org/pdf/2610.08672v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "512 control points were a heuristic, not an optimised value.",
+      "evidence": "The paper says K=512 was used as a heuristic setting rather than an optimized value.",
+      "id": "00f33c649d9e2d4881d2",
+      "source": "https://arxiv.org/pdf/2610.08672v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "PDB keeps each control point's influence local and rebuilds the surface with one matrix product.",
+      "evidence": "The paper reports localized, sparse support in the learned weights and reconstruction through a single matrix multiplication.",
+      "id": "a6b470a643864971c8fc",
+      "source": "https://arxiv.org/pdf/2610.08672v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Source list: arXiv record, submitted 6 October 2026.",
+      "evidence": "The linked arXiv record shows version 1 submitted on 6 October 2026.",
+      "id": "c93af633679c1ce74e7b",
+      "source": "https://arxiv.org/abs/2610.08672v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Source list: Cha, Shin, Yu, Noh PDF, submitted 6 October 2026.",
+      "evidence": "The linked PDF is version 1 of the same preprint by these four authors.",
+      "id": "2b58f57146b7828ba14c",
+      "source": "https://arxiv.org/pdf/2610.08672v1",
+      "verdict": "supported"
+    }
+  ],
+  "decision": "HOLD",
+  "effort": "high",
+  "kind": "review",
+  "model": "Claude Opus 5.5",
+  "publicMarkdownSHA256": "c91561143782d97222de4416f612c0b28df6ddadb06c84fd0115eb90180d32d9",
+  "retractions": {},
+  "role": "Checker",
+  "story": "facial-animation-point-based-deformation-blending",
+  "terms": "CC BY 4.0 for original editorial text and data. Third-party quotations retain their original rights."
+}

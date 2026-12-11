@@ -261,7 +261,8 @@
   "checkerEffort": "high",
   "events": [
     "events/brazil-lei-15487-child-sexual-abuse-ai-images/0001-draft.json",
-    "events/brazil-lei-15487-child-sexual-abuse-ai-images/0002-review.json"
+    "events/brazil-lei-15487-child-sexual-abuse-ai-images/0002-review.json",
+    "events/brazil-lei-15487-child-sexual-abuse-ai-images/0003-rewrite.json"
   ],
   "findings": {
     "4a57a5411c74a1ed4126": {
@@ -269,6 +270,8 @@
       "evidence": "Lei 15.487 itself adds no removal rule, but ECA article 241-A paragraph 2, added in 2008 by the law the story links and still in force, already makes a service provider punishable when, after official notice, it fails to disable access to such content. Presented as a gap without that rule, the line leaves readers with no takedown route the existing law does provide.",
       "flaggedAt": "2026-12-10T16:46:44.177000Z",
       "id": "4a57a5411c74a1ed4126",
+      "rewrite": "events/brazil-lei-15487-child-sexual-abuse-ai-images/0003-rewrite.json",
+      "rewrittenAt": "2026-12-10T16:51:58.396000Z",
       "source": "https://www.planalto.gov.br/ccivil_03/leis/l8069.htm",
       "verdict": "partly"
     }
@@ -278,6 +281,7 @@
   "sources": [
     "https://legis.senado.leg.br/norma/43648873/publicacao/43649495",
     "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2528433",
+    "https://legis.senado.leg.br/norma/549945/publicacao/34619929",
     "https://legis.senado.leg.br/norma/583454/publicacao/15746178",
     "https://agenciagov.ebc.com.br/noticias/202608/sancionada-lei-que-atualiza-o-eca-e-que-define-e-pune-crimes-sexuais-no-mundo-digital"
   ],

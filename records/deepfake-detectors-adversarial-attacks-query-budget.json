@@ -279,7 +279,8 @@
     "events/deepfake-detectors-adversarial-attacks-query-budget/0001-draft.json",
     "events/deepfake-detectors-adversarial-attacks-query-budget/0002-review.json",
     "events/deepfake-detectors-adversarial-attacks-query-budget/0003-publication.json",
-    "events/deepfake-detectors-adversarial-attacks-query-budget/0004-live-check.json"
+    "events/deepfake-detectors-adversarial-attacks-query-budget/0004-live-check.json",
+    "events/deepfake-detectors-adversarial-attacks-query-budget/0005-rewrite.json"
   ],
   "findings": {},
   "firstRelease": "main-102",
@@ -289,8 +290,7 @@
   "originalDate": "2026-12-06",
   "publishedDate": "2026-12-08",
   "sources": [
-    "https://arxiv.org/abs/2612.09263",
-    "https://arxiv.org/pdf/2612.09263v1"
+    "https://arxiv.org/abs/2612.09263"
   ],
   "writer": "Claude Opus 5.5",
   "writerEffort": "medium"

@@ -29,4 +29,4 @@ The tests used research models, not commercial detection services. DF40's catego
 - [arXiv: SoK: The Practical Robustness Frontier: Cost-Aware Vulnerability Analysis for Deepfake Detectors](https://arxiv.org/abs/2612.09263), 6 December 2026
 - [Shahriyar et al.: SoK: The Practical Robustness Frontier (PDF)](https://arxiv.org/pdf/2612.09263v1), 6 December 2026
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

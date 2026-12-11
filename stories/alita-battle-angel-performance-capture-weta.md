@@ -30,4 +30,4 @@ The Wētā report describes how the character was made. It does not report how a
 
 *Correction, 28 November 2026. An earlier version assigned an unquoted intent to the character's design and made a claim about uncanny valley debates.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

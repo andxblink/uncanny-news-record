@@ -26,4 +26,4 @@ All figures come from Ampixa. The card names hardware only for its timings, amon
 - [Ampixa on Hugging Face: change history of the talkinghead repository](https://huggingface.co/ampixa/talkinghead/commits/main), 26 and 27 November 2026
 - [Ampixa on GitHub: talkinghead code](https://github.com/Ampixa/talkinghead)
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

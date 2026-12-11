@@ -30,4 +30,4 @@ All voices are public figures, so the study cannot say whether listeners treat p
 - [Tang, Groh: VIPBench (PDF)](https://arxiv.org/pdf/2611.05638v1), 3 November 2026
 - [Hugging Face: VIPBench changelog](https://huggingface.co/datasets/sendfuze/vipbench/blob/main/CHANGELOG.md), v1.0 6 May 2026, v1.2 3 November 2026
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

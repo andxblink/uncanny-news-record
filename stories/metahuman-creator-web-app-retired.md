@@ -30,4 +30,4 @@ The retirement schedule also shows something about digital people built on a pla
 
 - [Epic Developer Community: MetaHuman Creator Web Application is being Discontinued](https://forums.unrealengine.com/t/metahuman-creator-web-application-is-being-discontinued/2695297), 5 March 2026
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

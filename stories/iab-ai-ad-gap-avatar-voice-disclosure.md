@@ -30,4 +30,4 @@ The findings are self-reported preferences from a sample of younger consumers, n
 
 - [IAB: The AI Ad Gap Widens](https://www.iab.com/insights/the-ai-gap-widens/), 15 January 2026
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

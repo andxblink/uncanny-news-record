@@ -1,0 +1,260 @@
+{
+  "at": "2026-12-10T08:39:43.414000Z",
+  "capturedAt": "2026-12-10T08:40:01.653998Z",
+  "claims": [
+    {
+      "claim": "Tiny pixel changes fooled 15 deepfake video detectors, and no tested defence held",
+      "evidence": "The paper attacks 15 detectors with perturbations bounded at 8/255 per pixel and reports high evasion rates. Its conclusion says none of the nine evaluated defences gives standalone protection against sustained querying, modified DF40 or adaptive attacks.",
+      "id": "b9dff3d1fae615177389",
+      "source": "https://arxiv.org/pdf/2612.09263v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A study attacked 15 research detectors of face-swap videos. Small, planned pixel changes fooled them all, and none of nine defences held up.",
+      "evidence": "The abstract covers 15 detectors and nine defences on face-swap and reenactment benchmarks, and the ethics section says only research models were tested. White-box attacks reach near-total failure on every undefended detector and no defence holds across regimes.",
+      "id": "0412af87bc7e44b098c7",
+      "source": "https://arxiv.org/pdf/2612.09263v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The Berlin publication date is 8 December 2026.",
+      "evidence": "The story page lists 8 December 2026 as its publication date, and its revision history shows the first edition activated on 8 December 2026 at 06:10 UTC, which is the same day in Berlin.",
+      "id": "f6e4512699d3919cbb01",
+      "source": "https://uncanny.news/stories/deepfake-detectors-adversarial-attacks-query-budget/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The paper was posted to arXiv on 6 December 2026.",
+      "evidence": "The arXiv submission history shows version 1 submitted on 6 December 2026 at 00:09 UTC.",
+      "id": "465f6319c9ed1dbccfcd",
+      "source": "https://arxiv.org/abs/2612.09263",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The paper is by Shaikh Akib Shahriyar and four co-authors from the Rochester Institute of Technology, the Naval Postgraduate School and Washington University in St. Louis.",
+      "evidence": "The title page lists Shahriyar, Brown, Barton, Zhang and Wright, affiliated with those three institutions.",
+      "id": "e11b0f276cd0be5a7a15",
+      "source": "https://arxiv.org/pdf/2612.09263v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The paper is titled SoK: The Practical Robustness Frontier: Cost-Aware Vulnerability Analysis for Deepfake Detectors.",
+      "evidence": "The arXiv record gives exactly this title.",
+      "id": "648e3ecebdd7a3a8d78a",
+      "source": "https://arxiv.org/abs/2612.09263",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The team trained 15 detectors in four families: general image networks, spatial, frequency and video detectors.",
+      "evidence": "The paper groups 15 detectors into Naive CNN, Spatial, Frequency and Video families, and says all 15 were trained or fine-tuned under identical settings.",
+      "id": "ef99c1307b484a48c8ac",
+      "source": "https://arxiv.org/pdf/2612.09263v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The chart labels the families as 3 naive image networks and 4 each of spatial, frequency and video detectors.",
+      "evidence": "The named models are three naive CNNs (Meso4Inception, Xception, EfficientNet-B4), four spatial (FWA, IID, CLIP, Effort), four frequency (F3Net, SPSL, SRM, TSN) and four video (I3D, TimeSformer, TALL, XCLIP), totalling 15.",
+      "id": "b4662ba5b4e230770f71",
+      "source": "https://arxiv.org/pdf/2612.09263v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "They tested on FaceForensics++ and a modified DF40 keeping its 23 face-swap and face-reenactment methods.",
+      "evidence": "The paper evaluates on FF++ and a modified DF40 that keeps all 10 face-swapping and 13 face-reenactment pipelines.",
+      "id": "8b56c18f9c2eaf9ddbeb",
+      "source": "https://arxiv.org/pdf/2612.09263v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "One of the 23 methods is HeyGen, a commercial avatar service.",
+      "evidence": "The DF40 manifest table lists HeyGen in the face-reenactment group under the paradigm Commercial Digital Human.",
+      "id": "ccb3d6396ce851b3d696",
+      "source": "https://arxiv.org/pdf/2612.09263v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "In the main tests each pixel could change by at most 8 of 255 brightness steps.",
+      "evidence": "The paper states that white-box attacks use an L-infinity bound of 8/255 unless noted, and the score-based attack is clipped to the same bound.",
+      "id": "575ceb91b96273cbb0c3",
+      "source": "https://arxiv.org/pdf/2612.09263v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The paper counts contact with the detector in queries, each sending one video and reading the answer.",
+      "evidence": "The Practical Robustness Frontier tracks attack success as a function of the number of target queries, from zero-query transfer up to 25,000 queries.",
+      "id": "c6ef3c353cb8a56a584b",
+      "source": "https://arxiv.org/pdf/2612.09263v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Zero-query transfer builds the attack on the attacker's own detector and submits it once, bypassing rate limits and query monitoring.",
+      "evidence": "Section 5.1 says perturbations are crafted offline against a local surrogate and submitted once, which bypasses rate limits and query monitoring.",
+      "id": "8aff2200a99a501bd87b",
+      "source": "https://arxiv.org/pdf/2612.09263v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "On FaceForensics++ one transfer method reached at least 39 percent success between every pair of detector families.",
+      "evidence": "Finding V1 says CW-L-infinity reaches at least 39% attack success across every family pair on FF++.",
+      "id": "879f2c239b253ede3990",
+      "source": "https://arxiv.org/pdf/2612.09263v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "On DF40, transfer between frequency detectors reached a median of 90.0 percent.",
+      "evidence": "The abstract and Finding V1 report a 90.0% median attack success for Frequency-to-Frequency AutoAttack transfer on modified DF40.",
+      "id": "69f717289f2115e2df88",
+      "source": "https://arxiv.org/pdf/2612.09263v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Success means flipping a verdict the detector had got right.",
+      "evidence": "The metrics section says untargeted attack success, including zero-query transfer, is computed only over videos the target classified correctly before the attack.",
+      "id": "a030f91d745a56f896a7",
+      "source": "https://arxiv.org/pdf/2612.09263v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The authors conclude that \"opacity and rate limits alone cannot protect closed APIs.\"",
+      "evidence": "Finding V1 contains this exact wording.",
+      "id": "58a01f8b9b4ebc987a6c",
+      "source": "https://arxiv.org/pdf/2612.09263v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "With up to 1,000 score queries, frequency detectors broke first, reaching a median 75 percent on DF40 against 27 percent for video detectors.",
+      "evidence": "Table 4 gives median success at 1,000 queries on modified DF40 of 0.75 for Frequency and 0.27 for Video, and Finding V4 says frequency-aware detectors break earliest.",
+      "id": "18c56f2cfe7ca8ffc3f8",
+      "source": "https://arxiv.org/pdf/2612.09263v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The chart shows median success within 1,000 score queries on DF40 of 64, 54, 75 and 27 percent for naive, spatial, frequency and video detectors.",
+      "evidence": "Table 4's DF40 column for median ASR at 1,000 queries reads 0.64, 0.54, 0.75 and 0.27 for the four families, matching every bar after converting to percent.",
+      "id": "4173c445d7029316ff53",
+      "source": "https://arxiv.org/pdf/2612.09263v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "With up to 25,000 label-only queries every image-based family reached 97 to 99 percent success.",
+      "evidence": "Finding V7 and Table 5 report that all frame-level families reach 97 to 99% success by 25,000 hard-label queries, on both FF++ and DF40.",
+      "id": "42e5515e551c740138c2",
+      "source": "https://arxiv.org/pdf/2612.09263v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Three video detectors held to between 66.4 and 71.4 percent on FaceForensics++.",
+      "evidence": "Finding V7 says I3D, TimeSformer and TALL reach only 66.4 to 71.4% success on FF++.",
+      "id": "df8c9293a16da24a1acd",
+      "source": "https://arxiv.org/pdf/2612.09263v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Within 25,000 queries attackers never reached 95 percent of the white-box result on those detectors, a delay of more than 3.6 times the queries the simplest detectors needed, and more than 4.4 times on DF40.",
+      "evidence": "Those three video models stay right-censored with Q95 above 25,000, and the paper puts the delay at more than 3.6 times the naive CNNs on FF++ and more than 4.4 times on modified DF40.",
+      "id": "c2314d3fa43f47dced5f",
+      "source": "https://arxiv.org/pdf/2612.09263v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The authors note detectors are used in content moderation, identity checks and media provenance checks.",
+      "evidence": "The ethics section names moderation, authentication and provenance workflows as where detectors are used.",
+      "id": "94fa993172e0313478d4",
+      "source": "https://arxiv.org/pdf/2612.09263v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Stakeholders include \"users affected by automated authenticity decisions\".",
+      "evidence": "The ethics section lists users affected by automated authenticity decisions as primary stakeholders, in these words.",
+      "id": "2ac00b240d559b232f2b",
+      "source": "https://arxiv.org/pdf/2612.09263v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The nine defences included retraining on attacked examples, extra decision regions and filters that clean an image before checking, and some bought time on video detectors.",
+      "evidence": "The paper evaluates adversarial training variants, boundary-shaping defences (PadNet, DBAT) and purification (DiffPure, IVORY), and says defences give bounded early-query protection on tightly coupled video models.",
+      "id": "8a82a55bd7b5ffd93af6",
+      "source": "https://arxiv.org/pdf/2612.09263v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "In all 16 detector-defence pairs on DF40 the detector ranked real and fake worse than a coin toss within 1,500 queries.",
+      "evidence": "Section 6.4 says attacked ROC-AUC drops below random guessing in all 16 model-defence pairs under 1,500 SimBA-DCT queries.",
+      "id": "e349ecb555a89a77136f",
+      "source": "https://arxiv.org/pdf/2612.09263v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Attacks designed around the defence reached 66.4 to 94.1 percent success on DF40.",
+      "evidence": "Section 6.4 and Table 8 report defence-aware adaptive attacks at 66.4 to 94.1% success.",
+      "id": "ee08c79a1aef96db82ae",
+      "source": "https://arxiv.org/pdf/2612.09263v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The authors advise testing detectors this way, returning only a yes or no answer and watching for unusual query patterns.",
+      "evidence": "The practitioner recommendations call for procurement tests of transfer and query breakpoints, hard binary decisions instead of scores, and stateful query monitoring.",
+      "id": "1dae560476646a907869",
+      "source": "https://arxiv.org/pdf/2612.09263v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The tests used research models, not commercial detection services.",
+      "evidence": "The ethics section says the team evaluated only research models on public benchmarks rather than commercial APIs.",
+      "id": "0fa9919b60fc2c62792a",
+      "source": "https://arxiv.org/pdf/2612.09263v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "DF40's entire-face synthesis and face-editing categories, which hold its diffusion methods, were left out.",
+      "evidence": "The paper excludes DF40's EFS and FE categories, noting that they contain DF40's diffusion methods.",
+      "id": "bf0d13f2ca339e1e36a9",
+      "source": "https://arxiv.org/pdf/2612.09263v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "HeyGen and DeepFaceLab had only 8 and 15 test fakes.",
+      "evidence": "The limitations section gives 8 test fakes for HeyGen and 15 for DeepFaceLab.",
+      "id": "92e457b4cefd236baaa5",
+      "source": "https://arxiv.org/pdf/2612.09263v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Some adaptive tests were limited by computing cost.",
+      "evidence": "The limitations section says computational constraints limited the scale of adaptive evaluation.",
+      "id": "1fba3ae9d40be76099de",
+      "source": "https://arxiv.org/pdf/2612.09263v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Combining different detector types is \"an untested hypothesis\".",
+      "evidence": "The recommendations call pairing architecturally different detectors plausible but say it remains an untested hypothesis.",
+      "id": "20546c3d0f3272a0ba87",
+      "source": "https://arxiv.org/pdf/2612.09263v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The paper is a preprint and the authors withhold their attack code.",
+      "evidence": "The paper is an arXiv v1 posting with no journal reference, and its artifact section says attack-generation scripts and adversarial media are withheld.",
+      "id": "4d3de0a10fcbeaf5be94",
+      "source": "https://arxiv.org/abs/2612.09263",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The chart was drawn by uncanny.news from data in Shahriyar et al., linked to the arXiv PDF.",
+      "evidence": "The chart's values come from Table 4 of this paper, and its footer names Shahriyar et al. and the arXiv number.",
+      "id": "96f61c36d86c84023f1f",
+      "source": "https://arxiv.org/pdf/2612.09263v1",
+      "verdict": "supported"
+    }
+  ],
+  "decision": "PASS",
+  "effort": "high",
+  "kind": "review",
+  "model": "Claude Opus 5.5",
+  "publicMarkdownSHA256": "27daa2de5dc2b58816c992b5ed0aa4b430c2c328baa7d1eb270e6e1f6bd98298",
+  "retractions": {},
+  "role": "Checker",
+  "story": "deepfake-detectors-adversarial-attacks-query-budget",
+  "terms": "CC BY 4.0 for original editorial text and data. Third-party quotations retain their original rights."
+}

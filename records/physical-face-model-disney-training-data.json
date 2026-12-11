@@ -597,7 +597,8 @@
     "events/physical-face-model-disney-training-data/0007-rewrite.json",
     "events/physical-face-model-disney-training-data/0008-review.json",
     "events/physical-face-model-disney-training-data/0009-publication.json",
-    "events/physical-face-model-disney-training-data/0010-live-check.json"
+    "events/physical-face-model-disney-training-data/0010-live-check.json",
+    "events/physical-face-model-disney-training-data/0011-rewrite.json"
   ],
   "findings": {
     "bd4ec1d2232242ed0bef": {
@@ -628,8 +629,7 @@
   "originalDate": "2024-02",
   "publishedDate": "2026-11-28",
   "sources": [
-    "https://arxiv.org/pdf/2402.19477v1",
-    "https://arxiv.org/abs/2402.19477v1"
+    "https://studios.disneyresearch.com/2024/07/28/learning-a-generalized-physical-face-model-from-data/"
   ],
   "writer": "Claude Opus 5.5",
   "writerEffort": "medium"

@@ -31,4 +31,4 @@ A simulated face behaves like flesh over bone instead of a surface pushed into s
 - [Crossref: ACM Transactions on Graphics record](https://api.crossref.org/works/10.1145/3658189), 19 July 2024
 - [arXiv: Learning a Generalized Physical Face Model From Data](https://arxiv.org/abs/2402.19477v1), submitted 29 February 2024
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

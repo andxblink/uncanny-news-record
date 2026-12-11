@@ -237,7 +237,8 @@
   "checkerEffort": "high",
   "events": [
     "events/quebec-cest-expert-committee-malicious-deepfakes/0001-draft.json",
-    "events/quebec-cest-expert-committee-malicious-deepfakes/0002-review.json"
+    "events/quebec-cest-expert-committee-malicious-deepfakes/0002-review.json",
+    "events/quebec-cest-expert-committee-malicious-deepfakes/0003-rewrite.json"
   ],
   "findings": {
     "599e74e3297a9a4141ef": {
@@ -245,6 +246,8 @@
       "evidence": "The page does say several states are adopting regulatory measures, but it links this to growing harms from certain uses of generative AI models in general, in a separate section before deepfakes are introduced, not to the growth of deepfakes recorded in incident databases. The story's 'in response' ties the two together in a way the page does not.",
       "flaggedAt": "2026-12-10T12:12:20.702000Z",
       "id": "599e74e3297a9a4141ef",
+      "rewrite": "events/quebec-cest-expert-committee-malicious-deepfakes/0003-rewrite.json",
+      "rewrittenAt": "2026-12-10T12:12:48.736000Z",
       "source": "https://www.ethique.gouv.qc.ca/projets-en-cours/la-diffusion-des-responsabilites-morales-a-lere-de-lia-generative-une-etude-de-la-proliferation-des-hypertrucages-malveillants/",
       "verdict": "partly"
     }

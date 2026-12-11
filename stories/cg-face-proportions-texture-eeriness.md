@@ -28,4 +28,4 @@ The studies used one computer-generated character and controlled changes to its 
 - [Computers in Human Behavior: Too real for comfort? Uncanny responses to computer generated faces](https://doi.org/10.1016/j.chb.2008.12.026), 2009
 - [PMC: Too real for comfort? Uncanny responses to computer generated faces (author manuscript, PMC4264966)](https://pmc.ncbi.nlm.nih.gov/articles/PMC4264966/)
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

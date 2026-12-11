@@ -30,4 +30,4 @@ For players, the result is a photoreal digital face that is tied closely to a re
 
 *Correction, 28 November 2026. An earlier version repeated the studio’s percentage without checking it against its self-reported counts. Dividing 27 by 4,500 gives 0.6%. It also said actors performed every scene. Digital Domain says the cast acted out several versions of the story.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

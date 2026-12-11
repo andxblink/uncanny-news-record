@@ -21,4 +21,4 @@ Both posts present voice and tone preservation as Google's own description of th
 - [Google: Google I/O 2025: From research to reality](https://blog.google/innovation-and-ai/technology/ai/io-2025-keynote/), 20 May 2025
 - [Google: See the new ways Google Workspace with Gemini can help you at work and at home](https://blog.google/products-and-platforms/products/workspace/google-workspace-gemini-may-2025-updates/), 20 May 2025
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

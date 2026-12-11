@@ -1,0 +1,190 @@
+{
+  "at": "2026-12-10T08:39:43.414000Z",
+  "capturedAt": "2026-12-10T08:40:01.674272Z",
+  "claims": [
+    {
+      "claim": "Why actors were asked to shave for face capture, and a 2022 method that tracked the beard",
+      "evidence": "The introduction explains that actors are consistently asked to shave before facial capture, and the 2022 paper presents a method that reconstructs and tracks facial hair, including full beards, through performances.",
+      "id": "ff15006da0fcf11bda33",
+      "source": "https://studios.disneyresearch.com/app/uploads/2022/07/Facial-Hair-Tracking-for-High-Fidelity-Performance-Capture.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A 2022 Disney Research and ETH Zurich method reconstructs facial hair and the skin beneath it through a performance, so actors need not shave.",
+      "evidence": "The authors are affiliated with DisneyResearch|Studios and ETH Zurich, and the paper tracks dense facial hair and the underlying skin over entire performances, offering clean-shaven doubles without requiring the actor to shave.",
+      "id": "a7547979245e8a0f4f2d",
+      "source": "https://studios.disneyresearch.com/app/uploads/2022/07/Facial-Hair-Tracking-for-High-Fidelity-Performance-Capture.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The Berlin publication date is 28 November 2026.",
+      "evidence": "The story page lists 28 November 2026 as its publication date, and its revision history shows the first edition activated on 28 November 2026 at 18:17 UTC, the same day in Berlin.",
+      "id": "3e6e5f5bd7a6c04affac",
+      "source": "https://uncanny.news/stories/facial-hair-tracking-performance-capture/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The paper's Crossref record gives an online publication date of 22 July 2022.",
+      "evidence": "Crossref lists published-online as 22 July 2022 for this DOI.",
+      "id": "6661f64206a578a1d7ed",
+      "source": "https://api.crossref.org/works/10.1145/3528223.3530116",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Digital doubles of actors are often built from multi-camera face capture.",
+      "evidence": "The introduction says actors increasingly perform in front of multi-camera reconstruction systems that recover their facial performances digitally.",
+      "id": "dca2956dbf6f8245aa2f",
+      "source": "https://studios.disneyresearch.com/app/uploads/2022/07/Facial-Hair-Tracking-for-High-Fidelity-Performance-Capture.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Capture has come with a common request to shave first; beards, moustaches and even eyebrows confuse the reconstruction.",
+      "evidence": "The paper says actors are consistently asked to shave before capture and that eyebrows pose challenges similar to beards and mustaches.",
+      "id": "02ff8a1ff360e7f651ed",
+      "source": "https://studios.disneyresearch.com/app/uploads/2022/07/Facial-Hair-Tracking-for-High-Fidelity-Performance-Capture.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The researchers described it as the first method to reconstruct and track dense 3D facial hair with the skin underneath through an entire performance.",
+      "evidence": "Figure 1 and the abstract present the first method for reconstruction and tracking of dense facial hair with the underlying skin surface for entire performances.",
+      "id": "c3f11842f8f49e225ec8",
+      "source": "https://studios.disneyresearch.com/app/uploads/2022/07/Facial-Hair-Tracking-for-High-Fidelity-Performance-Capture.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The paper is by Sebastian Winberg, Gaspard Zoss, Prashanth Chandran, Paulo Gotardo and Derek Bradley.",
+      "evidence": "Crossref and the paper's title page list these five authors in this order.",
+      "id": "caf27057f5ed72943e3c",
+      "source": "https://api.crossref.org/works/10.1145/3528223.3530116",
+      "verdict": "supported"
+    },
+    {
+      "claim": "It appeared in ACM Transactions on Graphics, volume 41, number 4, for SIGGRAPH 2022.",
+      "evidence": "The Disney Research page labels it ACM SIGGRAPH 2022, and the paper's reference format gives ACM Trans. Graph. 41, 4, Article 165.",
+      "id": "b9620d8b306a9c3375ab",
+      "source": "https://studios.disneyresearch.com/2022/07/24/facial-hair-tracking-for-high-fidelity-performance-capture/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Capture systems built for smooth skin turn many thin overlapping hairs into largely incorrect, shrink-wrapped surfaces.",
+      "evidence": "The introduction says multiview stereo with facial hair most often results in largely incorrect, shrink-wrapped surfaces.",
+      "id": "6fbc56cb154612774009",
+      "source": "https://studios.disneyresearch.com/app/uploads/2022/07/Facial-Hair-Tracking-for-High-Fidelity-Performance-Capture.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "If the character should keep the actor's beard, artists must add it back by hand on top of the shaved skin.",
+      "evidence": "The paper describes artists digitally re-adding facial hair on top of clean-shaven skin geometry as inconvenient and expensive.",
+      "id": "48930561e056402067ca",
+      "source": "https://studios.disneyresearch.com/app/uploads/2022/07/Facial-Hair-Tracking-for-High-Fidelity-Performance-Capture.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Many actors are unwilling to shave, regrowth can take months, and this constrains scheduling of principal photography and face capture.",
+      "evidence": "The introduction says many actors are unwilling to shave, regrowth can take multiple months, and principal photography must be scheduled around the capture.",
+      "id": "1f720aebbab3c4feb89b",
+      "source": "https://studios.disneyresearch.com/app/uploads/2022/07/Facial-Hair-Tracking-for-High-Fidelity-Performance-Capture.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Earlier facial hair methods handled only static faces and did not track hair over time.",
+      "evidence": "The related work says all previous facial hair methods target static faces and do not address performance capture with temporal correspondence.",
+      "id": "fc7c20f852c55a3a457a",
+      "source": "https://studios.disneyresearch.com/app/uploads/2022/07/Facial-Hair-Tracking-for-High-Fidelity-Performance-Capture.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The method uses a standard rig of 14 synchronised colour cameras under uniform lighting, without the 70-plus camera arrays some hair methods need.",
+      "evidence": "The paper uses 14 synchronized color video cameras with uniform LED lighting and contrasts this with a scalp hair method relying on 70 or more cameras.",
+      "id": "a3bca5ad0bacdd953533",
+      "source": "https://studios.disneyresearch.com/app/uploads/2022/07/Facial-Hair-Tracking-for-High-Fidelity-Performance-Capture.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Each actor first performs a small head rotation with a neutral expression, and sparse reconstructions from many frames are registered into one dense reference hairstyle.",
+      "evidence": "Sections 3.4 and 4 describe a quasi-rigid rotation with neutral expression whose per-frame static reconstructions are registered into a single denser reference hairstyle.",
+      "id": "891664dee2d557174c5b",
+      "source": "https://studios.disneyresearch.com/app/uploads/2022/07/Facial-Hair-Tracking-for-High-Fidelity-Performance-Capture.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The hairstyle is tracked through dialogue or a range of expressions and used to guide the skin estimate beneath it.",
+      "evidence": "The paper tracks the reference hairstyle through performances of dialog or random expressions and uses the result to constrain the underlying skin tracking.",
+      "id": "07d6c1cbc8eda180e2f2",
+      "source": "https://studios.disneyresearch.com/app/uploads/2022/07/Facial-Hair-Tracking-for-High-Fidelity-Performance-Capture.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The output has consistent structure over time, fits production animation pipelines and can be edited, with one beard digitally trimmed across a sequence.",
+      "evidence": "The conclusion says the face and hair stay in correspondence and fit production pipelines, and Figure 12 shows a beard trimmed on the sides across a full sequence.",
+      "id": "cadac89dafca5b59c6f9",
+      "source": "https://studios.disneyresearch.com/app/uploads/2022/07/Facial-Hair-Tracking-for-High-Fidelity-Performance-Capture.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The team captured five actors with differing facial hair length, density and colour, from sparse and short to dense full beards.",
+      "evidence": "The results section reports five actors varying in hair length, density and color, and the abstract describes styles from sparse and short to dense full beards.",
+      "id": "2890c3f521f596512910",
+      "source": "https://studios.disneyresearch.com/app/uploads/2022/07/Facial-Hair-Tracking-for-High-Fidelity-Performance-Capture.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The results are qualitative overlays generated automatically without artist cleanup, and not every hair aligns perfectly.",
+      "evidence": "Section 4.1 shows hair overlays on input images, says results were generated without artist intervention or manual cleanup, and concedes not every hair is perfectly aligned.",
+      "id": "20fa7cce3824e00e962f",
+      "source": "https://studios.disneyresearch.com/app/uploads/2022/07/Facial-Hair-Tracking-for-High-Fidelity-Performance-Capture.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Extremely long hair was not tested, hair close to skin colour is a challenge, hairs are not rooted, and skin texture maps under hair were not recovered.",
+      "evidence": "The conclusion lists each of these four open problems.",
+      "id": "6c4d3956d09799aef8e7",
+      "source": "https://studios.disneyresearch.com/app/uploads/2022/07/Facial-Hair-Tracking-for-High-Fidelity-Performance-Capture.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The method serves faithful doubles with real hair and clean-shaven doubles from the estimated skin, without requiring the actor to shave.",
+      "evidence": "The introduction names both applications and uses the phrase without requiring the actor to shave.",
+      "id": "0fb972e2f4ba630188bb",
+      "source": "https://studios.disneyresearch.com/app/uploads/2022/07/Facial-Hair-Tracking-for-High-Fidelity-Performance-Capture.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "For the five actors tested on this rig, the facial hair could stay in place during capture.",
+      "evidence": "All five actors were captured with their facial hair, and the method produced both hair and underlying skin for them.",
+      "id": "62415895e487dd4b351f",
+      "source": "https://studios.disneyresearch.com/app/uploads/2022/07/Facial-Hair-Tracking-for-High-Fidelity-Performance-Capture.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The Disney Research Studios page for the paper is dated 24 July 2022.",
+      "evidence": "The publication page shows the date July 24, 2022.",
+      "id": "a85f95586ed6b998ec79",
+      "source": "https://studios.disneyresearch.com/2022/07/24/facial-hair-tracking-for-high-fidelity-performance-capture/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The lead image shows a close-up of a bearded face in blue pixels on a pale background.",
+      "evidence": "The image is a coarse blue pixel illustration on a pale ground; its dense lower mass below two eye-like clusters reads as a bearded face, matching the alt text.",
+      "id": "5019f749cd95098c9ba0",
+      "source": "https://uncanny.news/stories/facial-hair-tracking-performance-capture/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The image is an AI-generated illustration by uncanny.news.",
+      "evidence": "The story page credits the image as an AI-generated illustration by uncanny.news and links the site's AI disclosure.",
+      "id": "e6c469d6ff85c20af6b1",
+      "source": "https://uncanny.news/stories/facial-hair-tracking-performance-capture/",
+      "verdict": "supported"
+    }
+  ],
+  "decision": "PASS",
+  "effort": "high",
+  "kind": "review",
+  "model": "Claude Opus 5.5",
+  "publicMarkdownSHA256": "a43effceca5b44069627d45e255c4a95e33c8d66ffc352f41dfe83331f01aa21",
+  "retractions": {},
+  "role": "Checker",
+  "story": "facial-hair-tracking-performance-capture",
+  "terms": "CC BY 4.0 for original editorial text and data. Third-party quotations retain their original rights."
+}

@@ -1,0 +1,35 @@
+{
+  "at": "2026-12-10T20:14:24.546000Z",
+  "capturedAt": "2026-12-10T20:15:04.242137Z",
+  "claims": [
+    {
+      "claim": "This post was written with AI. Our rule is to check each claim against the linked sources.",
+      "evidence": "The AI disclosure page says every post is written with AI and that the site's rule is to check each factual claim against its source and link the sources in the post. The closing line now states that rule rather than claiming every check was done.",
+      "id": "38f9b226b74b0e1e4f16",
+      "source": "https://uncanny.news/legal/ai-disclosure/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "This story uses the abstract and citation record. The findings are associations in questionnaire answers about intention, not observed purchases, and the design does not establish cause and effect. The abstract does not name the virtual influencers involved, the country of the sample, how respondents were recruited, or effect sizes, so none of these are reported here.",
+      "evidence": "The abstract describes a questionnaire on purchase intention with 443 valid responses and structural equation modelling, without naming influencers, country, recruitment or effect sizes. The story's statements match the abstract and the citation record.",
+      "id": "12b79bacb99cd2177193",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/42787082/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The correction note says the limits paragraph now calls this post a story, not a summary, because the site's summaries are separate pages, and it points to the revision history.",
+      "evidence": "The limits paragraph changed exactly as the note says, and the site publishes its summaries as separate section pages. The story page has a revision history section at the linked anchor.",
+      "id": "708fa1bf7a3af8d1801e",
+      "source": "https://uncanny.news/stories/virtual-influencers-upcycled-food-willingness/#revision-history",
+      "verdict": "supported"
+    }
+  ],
+  "decision": "PASS",
+  "effort": "high",
+  "kind": "review",
+  "model": "Claude Opus 5.5",
+  "retractions": {},
+  "role": "Checker",
+  "story": "virtual-influencers-upcycled-food-willingness",
+  "terms": "CC BY 4.0 for original editorial text and data. Third-party quotations retain their original rights."
+}

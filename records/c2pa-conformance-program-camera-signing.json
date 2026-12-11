@@ -329,10 +329,18 @@
         "https://uncanny.news/rss.xml"
       ],
       "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T09:27:56.537000Z",
+      "claim": "The closing line now reads: Our rule is to check each claim against the linked sources.",
+      "evidence": "The disclosure page states the site's rule as checking each factual claim against its source before publication and linking the sources in the post. The amended line states the same rule, and the story is otherwise byte-identical to the released version.",
+      "id": "ef3ca6eaeb7e70a7cdc2",
+      "source": "https://uncanny.news/legal/ai-disclosure/",
+      "verdict": "supported"
     }
   ],
   "checkTiming": "Independent public-copy audit; first-publication check timing unconfirmed",
-  "checker": "GPT-6.2 Astra",
+  "checker": "Claude Opus 5.5",
   "checkerEffort": "high",
   "events": [
     {
@@ -413,7 +421,8 @@
       ],
       "verdict": "Public copy verified"
     },
-    "events/c2pa-conformance-program-camera-signing/0001-amendment.json"
+    "events/c2pa-conformance-program-camera-signing/0001-amendment.json",
+    "events/c2pa-conformance-program-camera-signing/0002-review.json"
   ],
   "findings": [
     {

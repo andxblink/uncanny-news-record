@@ -20,4 +20,4 @@ This report is based on the institute's own announcement from July 2022. It desc
 
 - [Fraunhofer IAO: announcement of the Joseph von Fraunhofer avatar](https://www.iao.fraunhofer.de/de/presseservice/aktuelles/2022/joseph-von-fraunhofer-per-avatar-zum-leben-erweckt.html) (in German), 18 July 2022
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

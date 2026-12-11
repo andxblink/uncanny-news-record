@@ -22,7 +22,7 @@ The authors argue that the useful question is not which endorser performs better
 
 ## Limits
 
-This summary relies on the abstract and citation record. The study used one product, one ad format and a student sample from one region. The authors word several results tentatively, and the abstract gives no effect sizes or results for endorser gender, so none are reported here. The fluency mechanism is the authors' proposal, not a measured outcome.
+This story relies on the abstract and citation record. The study used one product, one ad format and a student sample from one region. The authors word several results tentatively, and the abstract gives no effect sizes or results for endorser gender, so none are reported here. The fluency mechanism is the authors' proposal, not a measured outcome.
 
 ## Sources
 
@@ -31,4 +31,6 @@ This summary relies on the abstract and citation record. The study used one prod
 
 *Correction, 28 November 2026. An earlier version said the authors proposed that endorser type decides the outcome. They posit that it moderates the link between attention and evaluation.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*Correction, 10 December 2026: the limits paragraph now calls this post a story, not a summary, because our summaries are separate pages. Details in the [revision history](#revision-history).*
+
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

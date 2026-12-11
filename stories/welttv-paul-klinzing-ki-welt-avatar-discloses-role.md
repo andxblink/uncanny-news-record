@@ -20,4 +20,4 @@ This account rests on the broadcaster's description of its own production, publi
 
 - [WELT: the broadcaster's announcement of its avatar-hosted AI programme](https://www.welt.de/kultur/medien/article6889de5704c6af4608d5bf62/in-eigener-sache-welt-tv-startet-deutschlandweit-erste-von-avatar-moderierte-ki-sendung.html) (in German), 31 July 2025
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

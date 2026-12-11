@@ -27,4 +27,4 @@ This is a qualitative synthesis of earlier experiments. It runs no new study and
 - [Computers and Artificial Intelligence: Xie's systematic review of avatar representation and social presence in social VR](https://journals.zeuspress.org/index.php/CAI/article/view/1838), Zhijing Xie, Zeus Press, 26 November 2026
 - [Computers and Artificial Intelligence: full text of the same review (PDF)](https://journals.zeuspress.org/index.php/CAI/article/download/1838/1708), DOI [10.70267/cai.v3n6.197210](https://doi.org/10.70267/cai.v3n6.197210), 26 November 2026
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

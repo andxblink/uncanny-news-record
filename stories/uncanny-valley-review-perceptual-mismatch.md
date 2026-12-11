@@ -32,4 +32,4 @@ This is a review of previously published studies, not a new experiment and not a
 - [Frontiers in Psychology: A review of empirical evidence on different uncanny valley hypotheses: support for perceptual mismatch as one road to the valley of eeriness](https://doi.org/10.3389/fpsyg.2015.00390), 2015
 - [PMC: full text of the review (PMC4392592)](https://pmc.ncbi.nlm.nih.gov/articles/PMC4392592/)
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

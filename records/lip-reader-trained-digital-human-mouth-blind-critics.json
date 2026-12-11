@@ -839,6 +839,294 @@
       "id": "542b3e3baee99ba52c6b",
       "source": "https://arxiv.org/abs/2612.05183",
       "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:09.348000Z",
+      "claim": "Lip readers taught a digital human's mouth to speak clearly but missed its flaws",
+      "evidence": "The abstract reports that fine-tuning with a lip reader cut word error sharply and that the readers barely registered defects a person saw. 'Speak clearly' is a fair shorthand for readable articulation.",
+      "id": "5f5acfe96e1682421389",
+      "source": "https://arxiv.org/abs/2612.05183",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:09.348000Z",
+      "claim": "Lip-reading software helped train a digital human's mouth to be far easier to read, but it barely noticed flaws a person saw in the videos.",
+      "evidence": "The abstract gives the drop in word error and says defects at the size first noticed moved the readers by at most 0.03 nats against a fine-tuning gain of over 1 nat.",
+      "id": "e0b4fbca0e04a8b8164f",
+      "source": "https://arxiv.org/abs/2612.05183",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:09.348000Z",
+      "claim": "The Berlin publication date is 4 December 2026.",
+      "evidence": "The revision history records the first publication in edition main-93 on 4 December 2026 at 06:40 UTC, which is 4 December in Berlin.",
+      "id": "01a6f2137bd12d5db3cd",
+      "source": "https://uncanny.news/stories/lip-reader-trained-digital-human-mouth-blind-critics/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:09.348000Z",
+      "claim": "The paper was posted to arXiv on 3 December 2026.",
+      "evidence": "The arXiv submission history shows v1 submitted on Thursday, 3 December 2026.",
+      "id": "87127cf42f0c0557af66",
+      "source": "https://arxiv.org/abs/2612.05183",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:09.348000Z",
+      "claim": "The paper is by Kaloyan Chernev of Aifnet.",
+      "evidence": "The arXiv listing names Kaloyan Chernev with the affiliation Aifnet as sole author.",
+      "id": "1417a4617636387f6688",
+      "source": "https://arxiv.org/abs/2612.05183",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:09.348000Z",
+      "claim": "Lip Readers Are Good Teachers but Blind Critics: Lip-Reading-Supervised Latent Diffusion for a Photoreal Digital Human; the title calls lip readers good teachers but blind critics.",
+      "evidence": "This is the exact arXiv title, and the abstract repeats 'The readers are good teachers but blind critics.'",
+      "id": "118569a85598eb2d828a",
+      "source": "https://arxiv.org/abs/2612.05183",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:09.348000Z",
+      "claim": "The character Tess was made with MetaHuman Creator, Epic Games' tool for photoreal people, starting from a preset named Grace.",
+      "evidence": "The protocol says all neural work uses Tess, the author's own MetaHuman Creator character built from Epic's Grace preset; the introduction calls it an Epic MetaHuman.",
+      "id": "8671bd878c094626fc79",
+      "source": "https://arxiv.org/html/2612.05183v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:09.348000Z",
+      "claim": "Tess's lines were spoken by a synthetic voice from ElevenLabs.",
+      "evidence": "Lines are voiced by ElevenLabs v3 with the voice Jessica.",
+      "id": "9f5b313eb02e00a675f7",
+      "source": "https://arxiv.org/html/2612.05183v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:09.348000Z",
+      "claim": "The work serves TuringTest.dev, which measures how human an AI comes across and needs a face for its characters.",
+      "evidence": "The introduction opens: TuringTest.dev measures how human an AI comes across, and its characters need a face.",
+      "id": "e588522985bf1cdddb93",
+      "source": "https://arxiv.org/html/2612.05183v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:09.348000Z",
+      "claim": "When the engine animated the mouth from audio alone, the lips moved plausibly but, in the author's measurements, too little to form words clearly.",
+      "evidence": "The introduction says audio-driven solvers produce plausible but, in the author's measurements, under-articulated lips.",
+      "id": "cd571dd0e3444eba1784",
+      "source": "https://arxiv.org/html/2612.05183v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:09.348000Z",
+      "claim": "LatentSync 1.6, an existing model that redraws the lower face to match the sound, was further trained on renders of Tess.",
+      "evidence": "The method fine-tunes pretrained LatentSync 1.6 on renders of Tess's lines; the pipeline figure shows it redrawing the lower face from the audio.",
+      "id": "152c4d76c1ca72e1bfd9",
+      "source": "https://arxiv.org/html/2612.05183v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:09.348000Z",
+      "claim": "During training the lip reader auto_avsr scored how well it could read the silent output, and the model learned to raise that score.",
+      "evidence": "auto_avsr is the optimisation reader; its teacher-forced loss on the words in each window is a term of the training objective, and both readers read video only.",
+      "id": "713ad84689a6a5cda676",
+      "source": "https://arxiv.org/html/2612.05183v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:09.348000Z",
+      "claim": "AV-HuBERT, from a different family of models, acted as an independent judge and never took part in training.",
+      "evidence": "The paper calls AV-HuBERT a judge from another model family that never enters a loss. It notes the judge was consulted when choosing runs and checkpoints, which the story does not mention, but it was never part of the training objective.",
+      "id": "812750a9f202f4f07e08",
+      "source": "https://arxiv.org/html/2612.05183v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:09.348000Z",
+      "claim": "The test used 60 Harvard sentences, short standard sentences written by others and not used during development.",
+      "evidence": "Test set 5 is 60 Harvard sentences, written by others, averaging 7.7 words, unseen during development and read once.",
+      "id": "fafb6bfb6325a2bd2394",
+      "source": "https://arxiv.org/html/2612.05183v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:09.348000Z",
+      "claim": "Word error is the share of words a lip reader gets wrong.",
+      "evidence": "The paper reports word error rate (WER) as the mean of per-clip WERs for each reader's read of the muted video.",
+      "id": "2465a38a735a1a76e927",
+      "source": "https://arxiv.org/html/2612.05183v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:09.348000Z",
+      "claim": "On the character as the engine drew it, auto_avsr got 74.8% of words wrong and AV-HuBERT 78.2% (Table 3), roughly three words in four.",
+      "evidence": "Table 3 gives the plain render under presentation light at 74.8% and 78.2% on test set 5; 74.8% is about three in four.",
+      "id": "65a6010b7270da168308",
+      "source": "https://arxiv.org/html/2612.05183v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:09.348000Z",
+      "claim": "The unmodified LatentSync model brought this to 53.9% and 67.0%.",
+      "evidence": "Table 3 lists stock LatentSync at 53.9% and 67.0% on test set 5.",
+      "id": "7eb3004255a676d9dbf1",
+      "source": "https://arxiv.org/html/2612.05183v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:09.348000Z",
+      "claim": "The final system reached 22.1% and 31.9%.",
+      "evidence": "Table 3 lists the final run E2 at 22.1% and 31.9% on test set 5.",
+      "id": "b536102ef0d10610c39b",
+      "source": "https://arxiv.org/html/2612.05183v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:09.348000Z",
+      "claim": "The same extra training without the lip reader left error at 67.8% and 77.4%, close to the untouched character.",
+      "evidence": "Control S0, trained without the lip-reading term, reads 67.8% and 77.4%; the paper says it stays near the plain render.",
+      "id": "c468cada66ceace36aee",
+      "source": "https://arxiv.org/html/2612.05183v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:09.348000Z",
+      "claim": "With the lip reader, error fell to 20.9% and 30.7%; the control showed the lip reader caused the gain.",
+      "evidence": "Control S1 reads 20.9% and 30.7%, and the paper concludes the lip-reading term buys nearly all of the gain.",
+      "id": "2b3ead3a64c24df1c7a6",
+      "source": "https://arxiv.org/html/2612.05183v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:09.348000Z",
+      "claim": "The judge's error fell by 46.7 points between the two, which the author reads as evidence the gain was not limited to the training reader.",
+      "evidence": "AV-HuBERT goes from 77.4% to 30.7%, a 46.7-point drop, and the paper says this argues against a gain specific to the optimisation reader.",
+      "id": "5f5c6bec3fba10f0b1a0",
+      "source": "https://arxiv.org/html/2612.05183v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:09.348000Z",
+      "claim": "Both readers were trained on related collections of video.",
+      "evidence": "The paper notes both readers are trained on LRS3, with AV-HuBERT's pre-training adding VoxCeleb2, and lists the shared LRS3-family data as a limitation.",
+      "id": "9b7f9b3524e08e781619",
+      "source": "https://arxiv.org/html/2612.05183v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:09.348000Z",
+      "claim": "The person who watched the results was the author, who led the project and knew which video came from which version.",
+      "evidence": "The acknowledgments say the author set the goals and is the viewer of Section 6, and that section says the viewer was not blind to condition.",
+      "id": "d9d91e16521c28cb2ae9",
+      "source": "https://arxiv.org/html/2612.05183v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:09.348000Z",
+      "claim": "The image flickered around the mouth, the jaw, chin and cheeks twitched, the face showed too little expression, and the mouth interior was a soft dark blur where teeth should be.",
+      "evidence": "The viewer reported flicker, a twitch on the jaw, chin and cheek wrinkles, a lack of expression and a 'smudge blob' mouth; the figure caption describes the interior as a soft dark patch.",
+      "id": "0461e5a78484afb1bf87",
+      "source": "https://arxiv.org/html/2612.05183v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:09.348000Z",
+      "claim": "At the strength a person first noticed, the added flaws changed the lip readers' scores by about a thirtieth of the training improvement, or less.",
+      "evidence": "The abstract says the defects at the size first noticed move the readers by at most 0.03 nats, against a fine-tuning gain of over 1 nat.",
+      "id": "1ea39b79af1ceb8aef46",
+      "source": "https://arxiv.org/abs/2612.05183",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:09.348000Z",
+      "claim": "Blurring the untouched character's mouth made it easier for both readers to read.",
+      "evidence": "The abstract says blurring the plain render's mouth makes it more readable, and Section 6 says this holds for both readers.",
+      "id": "3614ceb078a4e206fa99",
+      "source": "https://arxiv.org/abs/2612.05183",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:09.348000Z",
+      "claim": "A lip reader used to steer training would not punish, and might reward, the softness a person objects to.",
+      "evidence": "Section 6 concludes that, used as a reward, a reader would not penalise, and might reward, the softening a person objects to.",
+      "id": "260f55fe3b3bcbbed94e",
+      "source": "https://arxiv.org/html/2612.05183v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:09.348000Z",
+      "claim": "The twitch came from LatentSync locating the face afresh in every frame, so the redrawn area jumped about two pixels per frame; smoothing removed most of it.",
+      "evidence": "Per-frame alignment was the main cause: the alignment points jerked by 1.9 to 2.5 pixels per frame, and temporal smoothing cut this to about 0.2 pixels.",
+      "id": "0765553e6edda7936016",
+      "source": "https://arxiv.org/html/2612.05183v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:09.348000Z",
+      "claim": "Other changes reduced a stutter and visible joins between segments and made the blurred mouth clearer, partly by lighting the character so its teeth show.",
+      "evidence": "The abstract says seams, stutter and the mouth interior were fixed with temporal co-denoising, native-rate rendering and a reconstruction term on renders lit to show the teeth.",
+      "id": "5f8072b48c3a8e70e358",
+      "source": "https://arxiv.org/abs/2612.05183",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:09.348000Z",
+      "claim": "The mouth stayed softer than the engine's render, and the upper teeth remained faint in some examples.",
+      "evidence": "Every neural system keeps only 0.42 to 0.55 of the render's detail, so the mouth stays softer, and the Figure 4 caption says the upper teeth are faint in two of four rows.",
+      "id": "8dddd543b262b246ff21",
+      "source": "https://arxiv.org/html/2612.05183v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:09.348000Z",
+      "claim": "The study covers one character, one synthetic voice and one viewer who knew what was shown, with no formal human study; one is proposed in an appendix.",
+      "evidence": "The abstract states one character, one voice and one non-blind viewer with no human study, and Appendix B proposes a human study.",
+      "id": "7c2e3ce0f90c3ef0da8c",
+      "source": "https://arxiv.org/abs/2612.05183",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:09.348000Z",
+      "claim": "The paper reports $73.34 of rented GPU time in total.",
+      "evidence": "The contributions and compute section give $73.34 of rented GPU time in total.",
+      "id": "2b963fac899bb413a935",
+      "source": "https://arxiv.org/html/2612.05183v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:09.348000Z",
+      "claim": "The acknowledgments state that most of the engineering, experiments and drafting were done by Claude, an AI coding agent, under the author's direction.",
+      "evidence": "The acknowledgments say most of the engineering, the experiments and analyses, and the drafting were done by Claude (Anthropic) under the author's direction.",
+      "id": "fa7679e234dd6dfa3dc3",
+      "source": "https://arxiv.org/html/2612.05183v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:09.348000Z",
+      "claim": "The paper is a preprint.",
+      "evidence": "It is an arXiv v1 posting with no journal or conference publication listed.",
+      "id": "7e2402cec8c3ec83a8ba",
+      "source": "https://arxiv.org/abs/2612.05183",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:09.348000Z",
+      "claim": "Chart values: plain render 74.8%, stock LatentSync 53.9%, fine-tune without lip reader 67.8%, fine-tune with lip reader 20.9%, final system 22.1% (auto_avsr, 60 Harvard sentences).",
+      "evidence": "All five values match the auto_avsr column for test set 5 in Table 3 (plain render under presentation light, stock, S0, S1, E2), and the bar lengths are proportional to them.",
+      "id": "6b839ed857eac2f9b38c",
+      "source": "https://arxiv.org/html/2612.05183v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:09.348000Z",
+      "claim": "Chart by uncanny.news using data from Chernev (2026), arXiv:2612.05183, Table 3",
+      "evidence": "The chart is a simple bar chart drawn from Table 3 of this arXiv paper, and its footer names the same source.",
+      "id": "542b3e3baee99ba52c6b",
+      "source": "https://arxiv.org/abs/2612.05183",
+      "verdict": "supported"
     }
   ],
   "checker": "Claude Opus 5.5",
@@ -853,7 +1141,8 @@
     "events/lip-reader-trained-digital-human-mouth-blind-critics/0007-rewrite.json",
     "events/lip-reader-trained-digital-human-mouth-blind-critics/0008-review.json",
     "events/lip-reader-trained-digital-human-mouth-blind-critics/0009-amendment-live.json",
-    "events/lip-reader-trained-digital-human-mouth-blind-critics/0010-rewrite.json"
+    "events/lip-reader-trained-digital-human-mouth-blind-critics/0010-rewrite.json",
+    "events/lip-reader-trained-digital-human-mouth-blind-critics/0011-review.json"
   ],
   "findings": {
     "5f8072b48c3a8e70e358": {

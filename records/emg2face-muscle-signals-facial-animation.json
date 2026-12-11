@@ -583,9 +583,241 @@
       "id": "ac162f202bcb69fd19b0",
       "source": "https://uncanny.news/legal/ai-disclosure/",
       "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:47:07.075000Z",
+      "claim": "emg2face animates a detailed 3D face from facial muscle signals instead of video",
+      "evidence": "The paper predicts the expression weights of the high-resolution GNM head model from surface EMG alone, with video used only to build training targets.",
+      "id": "ed7ff5f86537c2fbd037",
+      "source": "https://arxiv.org/pdf/2610.09304v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:47:07.075000Z",
+      "claim": "UBC and Google researchers drove a high-resolution face model from 64 skin electrodes in 25 people, with a median vertex error of 0.43 mm.",
+      "evidence": "The author list gives University of British Columbia and Google affiliations, and the paper reports 64 channels, 25 participants and a median vertex error of 0.43 mm.",
+      "id": "522f8324402def6ac8f6",
+      "source": "https://arxiv.org/pdf/2610.09304v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:47:07.075000Z",
+      "claim": "The Berlin publication date is 28 November 2026.",
+      "evidence": "The story page gives 28 November 2026 as its publication date, and its revision history records the first public verification on 28 November 2026 at 18:11 UTC, the same day in Berlin.",
+      "id": "dad0ecc8bfc7d1ec811d",
+      "source": "https://uncanny.news/stories/emg2face-muscle-signals-facial-animation/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:47:07.075000Z",
+      "claim": "The original date is 8 October 2026, when the preprint appeared in arXiv's Graphics new submissions.",
+      "evidence": "The arXiv Graphics catchup for Thursday 8 October 2026 lists emg2face as a new submission.",
+      "id": "93582effb35632594982",
+      "source": "https://arxiv.org/catchup/cs.GR/2026-10-08",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:47:07.075000Z",
+      "claim": "Researchers from the University of British Columbia and Google report that muscle signals picked up by fabric electrode grids can drive a detailed 3D face model without a camera on the face.",
+      "evidence": "The affiliations include UBC and Google, and the paper records textile electrode grids whose signals alone drive the GNM head model.",
+      "id": "d45550195849608a3f5b",
+      "source": "https://arxiv.org/pdf/2610.09304v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:47:07.075000Z",
+      "claim": "The preprint emg2face: Expressive Facial Animation with High-Density Surface EMG was submitted on 7 October 2026 by Ganidhu Abey, Wendy Greening, Ashika Kamboj, Leonhard Helminger, Abhijeet Ghosh, Karel Petranek, Sergio Orts Escolano and Dinesh K. Pai.",
+      "evidence": "The arXiv record shows this title, these eight authors and a submission date of 7 October 2026.",
+      "id": "16e07178b10614ce5a1b",
+      "source": "https://arxiv.org/abs/2610.09304v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:47:07.075000Z",
+      "claim": "It is an arXiv preprint with no journal reference.",
+      "evidence": "The arXiv record carries no journal reference field.",
+      "id": "d6ecd5cf6d0c2cd5d36b",
+      "source": "https://arxiv.org/abs/2610.09304v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:47:07.075000Z",
+      "claim": "Headsets cover the upper face, cameras in or on headsets see only oblique and incomplete views, and cameras pointed at the face raise privacy concerns.",
+      "evidence": "The introduction states each of these points.",
+      "id": "9f942cce94f0aeddd124",
+      "source": "https://arxiv.org/pdf/2610.09304v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:47:07.075000Z",
+      "claim": "Video sees only the result of muscle activity, not the activity itself.",
+      "evidence": "The introduction uses nearly these words.",
+      "id": "750d800e02063c23a916",
+      "source": "https://arxiv.org/pdf/2610.09304v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:47:07.075000Z",
+      "claim": "Two textile grids with 32 electrodes each sat on the forehead, where a headset would sit, and on the side of the face; 64 channels were recorded at 2,048 Hz while a camera filmed the face.",
+      "evidence": "The abstract and Section 3.1 describe 32 forehead and 32 cheek electrodes, digitized at 2048 Hz, with a front camera recording the face.",
+      "id": "ddc25b004d01b0aedef6",
+      "source": "https://arxiv.org/pdf/2610.09304v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:47:07.075000Z",
+      "claim": "A staged fit matched the GNM head model, with 383 expression blendshapes, to 478 MediaPipe landmarks tracked from the video.",
+      "evidence": "Section 3.3 describes a three-stage fit of GNM, which has 383 expression blendshapes, to 478 MediaPipe landmarks.",
+      "id": "3100bdd30c49cd5912c9",
+      "source": "https://arxiv.org/pdf/2610.09304v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:47:07.075000Z",
+      "claim": "A neural network learned to predict all 383 expression weights from muscle signals alone, 100 times per second.",
+      "evidence": "The abstract and conclusion say the network predicts all 383 GNM expression weights from HD-sEMG at 100 Hz.",
+      "id": "dc2fb8225f3d04115a45",
+      "source": "https://arxiv.org/pdf/2610.09304v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:47:07.075000Z",
+      "claim": "An audio-tone synchronisation method aligns the two devices within 0.2 milliseconds, the authors report.",
+      "evidence": "Section 3.2 reports matched tone onsets agreeing to 0.15 ms RMS, and the conclusion states they agree to within 0.2 ms.",
+      "id": "9ea7eb77ce847afad65b",
+      "source": "https://arxiv.org/pdf/2610.09304v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:47:07.075000Z",
+      "claim": "Twenty-five participants aged 19 to 70 performed eight cued expressions, mostly of the upper face, plus smiling and counting from one to five.",
+      "evidence": "Section 3.1 gives 25 participants aged 19 to 70, and Section 4 lists 8 expressions mostly of the upper face, plus smile and reciting numbers 1 to 5.",
+      "id": "4a94a6fb2d7016be24bd",
+      "source": "https://arxiv.org/pdf/2610.09304v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:47:07.075000Z",
+      "claim": "On held-out repetitions the median correlation was 0.76, ranging from 0.48 to 0.92 across people.",
+      "evidence": "Section 4.1 reports r = 0.76 with a range of 0.48 to 0.92 over the 25 participants.",
+      "id": "f6a2cd4673e5b1efcb10",
+      "source": "https://arxiv.org/pdf/2610.09304v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:47:07.075000Z",
+      "claim": "Predictions explained a median 64 percent of the variance in facial motion.",
+      "evidence": "Section 4.1 reports a median of 64 percent explained variance.",
+      "id": "98e5e4201dec8ec4b21f",
+      "source": "https://arxiv.org/pdf/2610.09304v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:47:07.075000Z",
+      "claim": "The median vertex error was 0.43 mm, about half the 0.87 mm error of a face holding each person's average expression.",
+      "evidence": "Section 4.1 gives both numbers and the comparison with each participant's mean expression.",
+      "id": "6384cb4495b1ef0a410b",
+      "source": "https://arxiv.org/pdf/2610.09304v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:47:07.075000Z",
+      "claim": "The eye region, which a headset hides, was predicted as well as the rest of the face.",
+      "evidence": "Section 4.1 and the contribution list state this, with a median error ratio of 0.50 in both regions.",
+      "id": "d1a82bb4a0fdd1428fed",
+      "source": "https://arxiv.org/pdf/2610.09304v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:47:07.075000Z",
+      "claim": "The 25-person evaluation used uncovered faces; the paper shows a headset only as an illustration and tested occlusion with a sleep mask on one person.",
+      "evidence": "Figure 1 marks the headset as drawn for illustration, and Section 4.2 tests a sleep mask on one additional participant.",
+      "id": "08dfc8b2be1ab97a0cf4",
+      "source": "https://arxiv.org/pdf/2610.09304v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:47:07.075000Z",
+      "claim": "With the forehead grid alone, the median correlation dropped to 0.72 and explained variance to 57 percent.",
+      "evidence": "Section 4.3 reports both values.",
+      "id": "7cdf165979cf6d3a1cc4",
+      "source": "https://arxiv.org/pdf/2610.09304v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:47:07.075000Z",
+      "claim": "Seven participants with signs of poor electrode contact scored lower and missed most blinks.",
+      "evidence": "Section 4.1 says seven recordings with elevated rest EMG scored lower and missed most blinks, consistent with poor electrode contact.",
+      "id": "9aa8d7787e2f973a3302",
+      "source": "https://arxiv.org/pdf/2610.09304v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:47:07.075000Z",
+      "claim": "The paper shows expressions transferred to other human faces and to non-human characters, including a squirrel.",
+      "evidence": "Figures 13 and 14 show transfer to eight other GNM identities and to a squirrel and a stylized character.",
+      "id": "32fc861196f734de0c35",
+      "source": "https://arxiv.org/pdf/2610.09304v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:47:07.075000Z",
+      "claim": "Processing is not causal, so a prediction arrives about 1.3 seconds after the movement, which the authors say is too slow for real-time animation.",
+      "evidence": "The limitations paragraph states this directly.",
+      "id": "9f651d115a0b78bfff5a",
+      "source": "https://arxiv.org/pdf/2610.09304v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:47:07.075000Z",
+      "claim": "The setup used bulky lab amplifiers.",
+      "evidence": "The limitations mention a laboratory setup with bulky amplifiers and computing.",
+      "id": "e40f1f34ce02f4165b4c",
+      "source": "https://arxiv.org/pdf/2610.09304v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:47:07.075000Z",
+      "claim": "Each network is trained for one person from a session with synchronised video, and it does not yet generalise to free conversation.",
+      "evidence": "The limitations state both points.",
+      "id": "8912d9492f8fc2bedb2b",
+      "source": "https://arxiv.org/pdf/2610.09304v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:47:07.075000Z",
+      "claim": "Ground truth came from one camera and MediaPipe, which the authors call \"a major limitation\" because it captures depth poorly and has few forehead landmarks.",
+      "evidence": "The limitations use the quoted words and give these reasons.",
+      "id": "0bf63851feffd813d925",
+      "source": "https://arxiv.org/pdf/2610.09304v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:47:07.075000Z",
+      "claim": "The paper opens by noting that facial movements carry information \"critical for human social communication\".",
+      "evidence": "The first sentence of the abstract contains the quoted phrase.",
+      "id": "2a9880731096c23ac3b4",
+      "source": "https://arxiv.org/pdf/2610.09304v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:47:07.075000Z",
+      "claim": "The lead image is a blue 3D head from a 2024 Sensors study, not from emg2face, with red and yellow spots on both cheeks marking muscle activity for joy.",
+      "evidence": "Figure 3a of the Sensors article shows the distribution of EMG signal power while expressing joy on a blue head model, with hot spots on both cheeks, matching the image.",
+      "id": "1541f880a9a655076f28",
+      "source": "https://www.mdpi.com/1424-8220/24/15/4785",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:47:07.075000Z",
+      "claim": "Kołodziej, Majkowski and Jurczak, Sensors 24 (2024), 4785, Fig. 3a, cropped, CC BY 4.0.",
+      "evidence": "The MDPI page lists these three authors, Sensors 2024, 24(15), 4785, and a CC BY 4.0 licence.",
+      "id": "8ed413602ee72d33f082",
+      "source": "https://www.mdpi.com/1424-8220/24/15/4785",
+      "verdict": "supported"
     }
   ],
-  "checker": "GPT-6.2 Astra",
+  "checker": "Claude Opus 5.5",
   "checkerEffort": "high",
   "events": [
     "events/emg2face-muscle-signals-facial-animation/0001-draft.json",
@@ -598,7 +830,8 @@
     "events/emg2face-muscle-signals-facial-animation/0008-review.json",
     "events/emg2face-muscle-signals-facial-animation/0009-publication.json",
     "events/emg2face-muscle-signals-facial-animation/0010-live-check.json",
-    "events/emg2face-muscle-signals-facial-animation/0011-rewrite.json"
+    "events/emg2face-muscle-signals-facial-animation/0011-rewrite.json",
+    "events/emg2face-muscle-signals-facial-animation/0012-review.json"
   ],
   "findings": {
     "107f862de18e7f9bddd4": {

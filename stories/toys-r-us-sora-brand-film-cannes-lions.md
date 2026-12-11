@@ -30,4 +30,4 @@ Here a brand used a video generator to portray a real, named person: its own fou
 
 - [Toys"R"Us via PR Newswire: Toys"R"Us Studios and Native Foreign Use OpenAI's Sora to Narrate the Origin Story of Beloved Toy"R"Us Brand](https://www.prnewswire.com/news-releases/toysrus-studios-and-native-foreign-use-openais-sora-to-narrate-the-origin-story-of-beloved-toyrus-brand-302180332.html), 24 June 2024
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

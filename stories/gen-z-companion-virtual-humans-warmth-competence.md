@@ -30,4 +30,4 @@ The study adds to research on how people weigh synthetic personalities. Consumer
 
 *Correction, 28 November 2026. An earlier version omitted that the chart shows effects through hedonic benefits and shortened Clutch's wording.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

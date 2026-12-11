@@ -36,4 +36,4 @@ This study suggests the effect is real but fragile: it shows up reliably with so
 
 *Correction, 28 November 2026. An earlier headline implied morphs never produce the effect.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

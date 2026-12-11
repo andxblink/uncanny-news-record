@@ -28,4 +28,4 @@ For readers judging real and synthetic people today, the case is a reminder that
 
 - [TIME: The 25 Most Influential People on the Internet](https://time.com/5324130/most-influential-internet/), 28 June 2018
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

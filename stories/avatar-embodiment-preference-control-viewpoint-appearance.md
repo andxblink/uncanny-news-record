@@ -31,4 +31,4 @@ This account relies on the abstract and citation data. It does not include effec
 - [IEEE Transactions on Visualization and Computer Graphics: Fribourg R, Argelaguet F, Lecuyer A, Hoyet L., ranking appearance, control and viewpoint for avatar embodiment](https://doi.org/10.1109/tvcg.2020.2973077), 2020-02-13
 - [PubMed: record for the same study](https://pubmed.ncbi.nlm.nih.gov/32070975/)
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

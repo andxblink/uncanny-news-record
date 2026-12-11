@@ -26,4 +26,4 @@ The team said it would share the technology with developers: a Digital Human 2.0
 
 *Correction, 28 November 2026. An obsolete note about an image was removed.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

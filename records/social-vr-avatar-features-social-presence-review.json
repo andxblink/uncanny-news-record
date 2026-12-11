@@ -211,10 +211,18 @@
         "https://uncanny.news/rss.xml"
       ],
       "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T09:28:08.161000Z",
+      "claim": "The closing line now reads: Our rule is to check each claim against the linked sources.",
+      "evidence": "The released file, with its one old closing line swapped for the new line, equals the amended file byte for byte, and the diff shows no other change. The disclosure page states the same thing as a rule: each factual claim is to be checked against its source before publication, with the sources linked in the post.",
+      "id": "e0c537a9938a0269c4f3",
+      "source": "https://uncanny.news/legal/ai-disclosure/",
+      "verdict": "supported"
     }
   ],
   "checkTiming": "Exact revision checked before first publication",
-  "checker": "GPT-6.2 Astra",
+  "checker": "Claude Opus 5.5",
   "checkerEffort": "high",
   "events": [
     {
@@ -265,7 +273,8 @@
       ],
       "verdict": "Public copy verified"
     },
-    "events/social-vr-avatar-features-social-presence-review/0001-amendment.json"
+    "events/social-vr-avatar-features-social-presence-review/0001-amendment.json",
+    "events/social-vr-avatar-features-social-presence-review/0002-review.json"
   ],
   "findings": [],
   "firstDraftAt": "2026-11-28T03:07:20Z",

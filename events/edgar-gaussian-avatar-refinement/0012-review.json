@@ -1,0 +1,218 @@
+{
+  "at": "2026-12-10T08:39:43.414000Z",
+  "capturedAt": "2026-12-10T08:40:01.695095Z",
+  "claims": [
+    {
+      "claim": "EDGAR trains a repair model for 3D head avatars on deliberately broken renderings",
+      "evidence": "The paper trains a diffusion refinement model on EDGAR-SET, which pairs deliberately degraded Gaussian head-avatar renderings with ground-truth and reference images.",
+      "id": "e068d3fae64af2d3440e",
+      "source": "https://arxiv.org/pdf/2611.07909v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "KAIST researchers report a diffusion model that learns from simulated avatar failures to remove blur and stretching from 3D head avatars.",
+      "evidence": "All four authors are at KAIST's Visual Media Lab, and the abstract describes a conditional diffusion framework trained on simulated failure cases to correct artifacts such as blurring and stretching.",
+      "id": "e8f1480d8892798d7837",
+      "source": "https://arxiv.org/pdf/2611.07909v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The Berlin publication date is 28 November 2026.",
+      "evidence": "The story page lists 28 November 2026 as its publication date, and its revision history shows the first edition activated on 28 November 2026 at 18:10 UTC, the same day in Berlin.",
+      "id": "5469fa7b01ca74333d61",
+      "source": "https://uncanny.news/stories/edgar-gaussian-avatar-refinement/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The paper appeared among new submissions in arXiv's Graphics listing on 6 November 2026.",
+      "evidence": "The arXiv catchup page for Graphics on Friday 6 November 2026 lists arXiv:2611.07909 among its new submissions.",
+      "id": "0bb3884a2c8774e7932e",
+      "source": "https://arxiv.org/catchup/cs.GR/2026-11-06",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The paper was submitted to arXiv on 5 November 2026.",
+      "evidence": "The arXiv submission history shows version 1 submitted on 5 November 2026 at 12:25 UTC.",
+      "id": "826bc48bc0acaa1e82c6",
+      "source": "https://arxiv.org/abs/2611.07909v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The researchers are at KAIST's Visual Media Lab.",
+      "evidence": "The title page lists every author at KAIST, Visual Media Lab, Daejeon.",
+      "id": "0acdcc52da8eb859832b",
+      "source": "https://arxiv.org/pdf/2611.07909v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The paper, EDGAR: Efficient Diffusion-Driven Gaussian Avatar Refinement via Synthetic Failure, is by Kwan Yun, Minhyeok Bang, Colette Suhjung Koo and Junyong Noh.",
+      "evidence": "The arXiv record gives this title and these four authors.",
+      "id": "cf2928cffdb4884debcd",
+      "source": "https://arxiv.org/abs/2611.07909v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "ACM Transactions on Graphics published it online on 25 November 2026.",
+      "evidence": "Crossref lists this ACM Transactions on Graphics article with a published-online date of 25 November 2026.",
+      "id": "bea41ce5dae68924714e",
+      "source": "https://api.crossref.org/works/10.1145/3864021",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The method targets avatars built from a single video or a few images.",
+      "evidence": "The abstract addresses monocular video-based or image-based avatars, and the related work groups these as monocular video and few-image methods.",
+      "id": "6e32327a3d4435daa775",
+      "source": "https://arxiv.org/pdf/2611.07909v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Gaussian splatting builds a face from many small 3D blobs and can look photorealistic.",
+      "evidence": "The introduction describes Gaussian splats as anisotropic blobs and says Gaussian methods retain photorealism.",
+      "id": "8d35c561daa28334786f",
+      "source": "https://arxiv.org/pdf/2611.07909v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Such avatars still suffer from \"blurring, stretching, and temporal instability\" because the input does not pin down full shape and texture.",
+      "evidence": "The abstract uses these words and attributes them to under-constrained geometry and texture.",
+      "id": "4cf84d1724e14088d534",
+      "source": "https://arxiv.org/pdf/2611.07909v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "EDGAR-SET pairs degraded renderings with the correct image and a reference image of the same person.",
+      "evidence": "The paper describes EDGAR-SET as triplets of degraded renderings, ground-truth images and reference identity images.",
+      "id": "6ffb1562b933004f42f7",
+      "source": "https://arxiv.org/pdf/2611.07909v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "It combines a real-capture part of 99 identities built from NeRSemble and a synthetic part of 1,500 identities.",
+      "evidence": "Implementation details give 99 identities for the NeRSemble-based real split and 1,500 for the CAFCA-based synthetic split.",
+      "id": "fa5f39a327ccc399843d",
+      "source": "https://arxiv.org/pdf/2611.07909v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The paper describes the whole set as 400,000 high-resolution images.",
+      "evidence": "Section 3 says the final EDGAR-SET consists of 400K high-resolution images.",
+      "id": "60587d09a02309bc2112",
+      "source": "https://arxiv.org/pdf/2611.07909v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A one-step diffusion model guided by Sapiens identity features turns broken frames into clean ones.",
+      "evidence": "The abstract says identity features from the self-supervised Sapiens model are injected into a one-step diffusion backbone.",
+      "id": "99517bff358e3c7ff4d4",
+      "source": "https://arxiv.org/pdf/2611.07909v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Repaired views retrain one avatar, so the diffusion model is not needed at render time, and the refined avatar keeps approximately the original rendering rate.",
+      "evidence": "The abstract says refined renderings optimize a single avatar so EDGAR need not run on every frame, and the conclusion says it retains approximately the base rendering rate.",
+      "id": "420bbb09200c2cb8219c",
+      "source": "https://arxiv.org/pdf/2611.07909v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "On one RTX 3090 the refined avatars ran at 49.4 vs 50.3 fps for CAP4D, 826.3 vs 813.8 for RGBAvatar and 156.1 vs 153.4 for GaussianAvatars.",
+      "evidence": "Table 8 lists exactly these base and EDGAR output frame rates on an RTX 3090.",
+      "id": "4760d51b26aec92a9d31",
+      "source": "https://arxiv.org/pdf/2611.07909v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "EDGAR was tested on avatars from CAP4D, RGBAvatar and GaussianAvatars.",
+      "evidence": "The experiments and conclusion name these three reconstruction methods.",
+      "id": "47ab0b5f402e40a39454",
+      "source": "https://arxiv.org/pdf/2611.07909v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Gains in perceptual and reconstruction measures over raw avatars and an SDEdit-style baseline depend on the starting avatar and metric.",
+      "evidence": "The abstract reports improvements over raw outputs and an SDEdit-style baseline, and the conclusion says gains depend on the starting avatar and evaluation metric.",
+      "id": "faa27870cc827f2b667f",
+      "source": "https://arxiv.org/pdf/2611.07909v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Refinement took 5.04, 7.96 and 16.60 minutes on average on one RTX 3090, a one-time cost per avatar.",
+      "evidence": "Section 4 and Table 8 give these mean refinement times and call EDGAR a one-time refinement cost.",
+      "id": "668d21272ba7abd70369",
+      "source": "https://arxiv.org/pdf/2611.07909v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "In a web-based study, 15 participants compared 20 pairs of animated avatars.",
+      "evidence": "Section 4.7 describes a web-based user study with 15 participants, each shown 20 randomized pairs of video renderings.",
+      "id": "d0af36b76b44fa874355",
+      "source": "https://arxiv.org/pdf/2611.07909v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Against CAP4D, EDGAR was chosen 87.33, 91.33 and 96.67 percent of the time for animation, identity and overall preference.",
+      "evidence": "Table 11 and the text give these three rates against CAP4D.",
+      "id": "eed6580f84324c05db5c",
+      "source": "https://arxiv.org/pdf/2611.07909v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Against CAP4D with SDEdit, the shares were 94.67, 98.0 and 98.0 percent.",
+      "evidence": "Table 11 gives these rates against CAP4D+SDEdit.",
+      "id": "4eed6850361d285c9b59",
+      "source": "https://arxiv.org/pdf/2611.07909v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Severe structural errors and unseen areas can survive, mouth interiors and translucency remain hard, and temporal stability improved for two methods but worsened for GaussianAvatars.",
+      "evidence": "The limitations paragraph states each point, including that mean temporal warping error decreased for CAP4D and RGBAvatar but increased for GaussianAvatars.",
+      "id": "b77137f18fb43e16342d",
+      "source": "https://arxiv.org/pdf/2611.07909v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The user study measured preference and identity preservation, not whether viewers could tell refined avatars from real footage.",
+      "evidence": "Participants rated animation quality, identity preservation and overall preference between avatar pairs; no real-versus-synthetic discrimination task is reported.",
+      "id": "e1dfd7c8087a33760a43",
+      "source": "https://arxiv.org/pdf/2611.07909v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The limitations section covers technical failures and offers no analysis of consent or misuse.",
+      "evidence": "The limitations paragraph discusses only technical shortcomings, and the paper contains no consent, misuse or ethics discussion.",
+      "id": "5dc6f8af6776e6cc1e31",
+      "source": "https://arxiv.org/pdf/2611.07909v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Blur, stretched features and flicker are among visible signs that a face is a reconstruction, and the model targets those artifacts.",
+      "evidence": "The paper describes blurring, texture stretching and temporal instability as the characteristic artifacts of monocular Gaussian avatars, which EDGAR is built to correct.",
+      "id": "5995c442f69648eb0ad5",
+      "source": "https://arxiv.org/pdf/2611.07909v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The lead image is a rendering from the earlier HQ3DAvatar paper, not EDGAR, of a head baring its teeth in a snarl with a blue box marking the mouth.",
+      "evidence": "Figure 16 of HQ3DAvatar shows this subject snarling with boxed mouth close-ups, and the lead image is a crop of that figure with the box over the mouth.",
+      "id": "b520578a215e4fe4c6fe",
+      "source": "https://doi.org/10.1145/3649889",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The image is credited to HQ3DAvatar, Teotia et al. (2024), Fig. 16, detail, CC BY 4.0, cropped.",
+      "evidence": "The ACM page lists Teotia and six co-authors, publication on 9 April 2024 and a Creative Commons Attribution 4.0 licence, and its Figure 16 is the source of the cropped detail.",
+      "id": "d60cf4192053a426d5fb",
+      "source": "https://doi.org/10.1145/3649889",
+      "verdict": "supported"
+    }
+  ],
+  "decision": "PASS",
+  "effort": "high",
+  "kind": "review",
+  "model": "Claude Opus 5.5",
+  "publicMarkdownSHA256": "5c0fa8db9bf28129a8030c82d0ee2d1cbf955bf673c80bacb1671240e9d4ba37",
+  "retractions": {},
+  "role": "Checker",
+  "story": "edgar-gaussian-avatar-refinement",
+  "terms": "CC BY 4.0 for original editorial text and data. Third-party quotations retain their original rights."
+}

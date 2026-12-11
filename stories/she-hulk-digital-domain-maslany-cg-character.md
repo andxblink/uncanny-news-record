@@ -28,4 +28,4 @@ The studio's page is a short introduction, not a technical paper. It does not de
 - [Digital Domain: Digital Domain Brings Photorealistic, AI-Powered Character Creation Tools to Supermassive Games' 'The Quarry'](https://digitaldomain.com/news/digital-domain-brings-photorealistic-ai-powered-character-creation-tools-to-supermassive-games-the-quarry/), 15 June 2022
 - [Digital Domain: Free Guy](https://digitaldomain.com/work/free-guy/), accessed 27 November 2026
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

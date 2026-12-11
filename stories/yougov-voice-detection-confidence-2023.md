@@ -26,4 +26,4 @@ What it does record is a public divided on its own judgment: a confident minorit
 
 - [YouGov daily question on telling a human voice from an AI-generated one](https://yougov.com/en-us/daily-results/20230420-39657-3), 20 April 2023
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

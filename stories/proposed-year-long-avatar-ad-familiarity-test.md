@@ -35,4 +35,4 @@ If run, the study could describe how reactions to one ad change over six forced 
 - [International Journal of Research in Marketing: Kronrod and Huber, Ad wearout wearout (PDF)](https://people.duke.edu/~jch8/bio/Papers/Kronrod%20Huber%20Ad%20wearout%20IJRM%202019.pdf), 2019
 - [Statistical Science: Deng, Hillygus, Reiter, Si and Zheng, Handling Attrition in Longitudinal Studies: The Case for Refreshment Samples (PDF)](https://sites.duke.edu/hillygus/files/2014/05/StatisticalScience.pdf), 2013
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

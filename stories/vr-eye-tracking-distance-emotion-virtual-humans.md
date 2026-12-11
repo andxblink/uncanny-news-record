@@ -29,4 +29,4 @@ Faces remain central at close range. A separate study found that a [still upper 
 - [Psychological Research: Visual attention towards virtual humans as a function of spatial distance and emotional expression: an eye-tracking study (DOI)](https://doi.org/10.1007/s00426-026-02291-9), 2026
 - [PubMed: Visual attention towards virtual humans as a function of spatial distance and emotional expression](https://pubmed.ncbi.nlm.nih.gov/42113208/), 2026
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

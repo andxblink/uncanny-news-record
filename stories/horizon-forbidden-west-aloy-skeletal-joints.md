@@ -28,4 +28,4 @@ The post is a pre-release preview written by the studio and published on Sony's 
 
 *Correction, 28 November 2026. An unsupported claim about how digital humans are usually discussed was removed.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

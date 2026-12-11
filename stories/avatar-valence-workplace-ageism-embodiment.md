@@ -31,4 +31,4 @@ The study suggests that an avatar's social meaning, not only its age, may shape 
 - [Frontiers in Psychology: Can avatar affective valence determine whether virtual reality embodiment reduces implicit workplace ageism?](https://doi.org/10.3389/fpsyg.2026.1868756), 30 June 2026
 - [Elyoseph, Bodner, Friedman: full article (PDF)](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1868756/pdf), Front. Psychol. 17:1868756
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

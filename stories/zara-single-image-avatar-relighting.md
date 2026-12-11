@@ -27,4 +27,4 @@ Lighting that does not match the scene can give away a digital human even when i
 - [arXiv: ZARA: Zero-shot Animatable and Relightable 3D Avatar reconstruction from a single image](https://arxiv.org/abs/2611.10562v1), 7 November 2026
 - [Chen et al.: ZARA (PDF)](https://arxiv.org/pdf/2611.10562v1), 7 November 2026
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

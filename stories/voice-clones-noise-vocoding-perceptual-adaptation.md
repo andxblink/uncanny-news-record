@@ -24,7 +24,7 @@ This study, which tested adaptation to noise-vocoded speech, suggests that a syn
 
 ## Limits
 
-This summary relies on the abstract, the citation record and the paper's Table 1. The study used ten voices and one vocoding setting. The abstract does not give the number of listeners or the cloning system, so neither is reported here; the accuracy levels above come from Table 1. The assistive listening application is the authors' outlook, not a tested outcome.
+This story relies on the abstract, the citation record and the paper's Table 1. The study used ten voices and one vocoding setting. The abstract does not give the number of listeners or the cloning system, so neither is reported here; the accuracy levels above come from Table 1. The assistive listening application is the authors' outlook, not a tested outcome.
 
 ## Sources
 
@@ -33,4 +33,6 @@ This summary relies on the abstract, the citation record and the paper's Table 1
 
 *Correction, 28 November 2026. An earlier version said listeners were 13.2% more accurate on clones, as the abstract puts it. The paper's table gives a gap of 13.0 percentage points, 77.5% against 64.5%.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*Correction, 10 December 2026: the limits paragraph now calls this post a story, not a summary, because our summaries are separate pages. Details in the [revision history](#revision-history).*
+
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

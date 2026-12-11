@@ -329,10 +329,18 @@
         "https://uncanny.news/rss.xml"
       ],
       "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T09:28:09.028000Z",
+      "claim": "The closing line now reads: Our rule is to check each claim against the linked sources.",
+      "evidence": "The disclosure page's section on what is checked says the site's rule is to check each factual claim against its source before publication and to link the sources in the post, which the new closing line restates as a rule rather than as a completed check. Replacing the single old closing line in the released text with the new line reproduces the amended story byte for byte, with no other change.",
+      "id": "371d865dee5d363d200c",
+      "source": "https://uncanny.news/legal/ai-disclosure/",
+      "verdict": "supported"
     }
   ],
   "checkTiming": "Independent public-copy audit; first-publication check timing unconfirmed",
-  "checker": "GPT-6.2 Astra",
+  "checker": "Claude Opus 5.5",
   "checkerEffort": "high",
   "events": [
     {
@@ -421,7 +429,8 @@
       ],
       "verdict": "Public copy verified"
     },
-    "events/equity-pact-deal-digital-replica-consent/0001-amendment.json"
+    "events/equity-pact-deal-digital-replica-consent/0001-amendment.json",
+    "events/equity-pact-deal-digital-replica-consent/0002-review.json"
   ],
   "findings": [
     {

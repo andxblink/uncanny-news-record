@@ -24,4 +24,4 @@ The post is a technical description from Roblox, not an independent evaluation. 
 
 - [Roblox Newsroom: inside the tech behind avatar facial expressions](https://about.roblox.com/newsroom/2023/12/inside-tech-solving-avatar-facial-expressions), 29 December 2023
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

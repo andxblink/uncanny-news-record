@@ -1079,6 +1079,294 @@
       "id": "faf4f9d48fb878fff24f",
       "source": "https://arxiv.org/pdf/2610.03436v1",
       "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:04.493000Z",
+      "claim": "Speech-driven 3D faces hit the right mouth shapes but flatten the path between them",
+      "evidence": "The paper says speech-driven 3D animation can reproduce recognizable mouth poses but simplify the motion between them. All four tested methods trace flatter lip trajectories than captured speech.",
+      "id": "7aea30b0b1daa9b5b0a3",
+      "source": "https://arxiv.org/pdf/2610.03436v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:04.493000Z",
+      "claim": "An NJIT preprint finds four talking-face programs trace flatter lip paths than real speech, and viewers preferred real motion in 237 of 323 sentence trials.",
+      "evidence": "Both authors are at the New Jersey Institute of Technology, all four methods trace flatter lip paths, and real motion was preferred in 237 of 323 sentence trials.",
+      "id": "6d5e77abdcde7953f205",
+      "source": "https://arxiv.org/pdf/2610.03436v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:04.493000Z",
+      "claim": "The Berlin publication date is 10 December 2026.",
+      "evidence": "The revision history shows edition main-105 activated with this story on 10 December 2026 at 06:02 UTC, the morning of 10 December in Berlin.",
+      "id": "d86ff8df0d8688edc107",
+      "source": "https://uncanny.news/stories/shape-of-speech-coarticulation-facial-animation/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:04.493000Z",
+      "claim": "The preprint was submitted to arXiv on 2 October 2026 (original date October 2026).",
+      "evidence": "The arXiv submission history lists version 1 on Friday 2 October 2026 at 15:16 UTC.",
+      "id": "20b19483a9b1dbecc498",
+      "source": "https://arxiv.org/abs/2610.03436v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:04.493000Z",
+      "claim": "Danzel Serrano and Przemyslaw Musialski of the New Jersey Institute of Technology propose a way to measure the in-between motion.",
+      "evidence": "The listing names both authors, and the paper gives the New Jersey Institute of Technology as their affiliation and introduces the measure.",
+      "id": "40f81114db9e10bf3374",
+      "source": "https://arxiv.org/abs/2610.03436v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:04.493000Z",
+      "claim": "The paper was under review when submitted, according to its arXiv listing.",
+      "evidence": "The arXiv comments field reads: 11 pages, 9 figures, 3 tables, under review.",
+      "id": "efc5e471dd5a20bb937f",
+      "source": "https://arxiv.org/abs/2610.03436v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:04.493000Z",
+      "claim": "All four animation programs tested moved the lips along flatter paths than real people do.",
+      "evidence": "The abstract states that all four methods trace flatter lip trajectories than captured speech.",
+      "id": "3e36f97086212cfca0b8",
+      "source": "https://arxiv.org/pdf/2610.03436v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:04.493000Z",
+      "claim": "When people talk, the lips start preparing for the next sound while still finishing the current one; speech scientists call this coarticulation.",
+      "evidence": "The background section explains that lips begin preparing an upcoming sound while completing the current one and that this context dependence is called coarticulation.",
+      "id": "54a202cbc5495dba2c35",
+      "source": "https://arxiv.org/pdf/2610.03436v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:04.493000Z",
+      "claim": "In \"too\", the lips already narrow for the \"oo\" while the \"t\" is being formed.",
+      "evidence": "Figure 2 and the text state that in too the lips are already narrowing for the oo while the t is still being formed.",
+      "id": "15b59e4d5ce738d3b137",
+      "source": "https://arxiv.org/pdf/2610.03436v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:04.493000Z",
+      "claim": "The path between two sounds carries part of the speech.",
+      "evidence": "The introduction says the paths between mouth shapes carry part of the articulation.",
+      "id": "6569ddca70ab2e114c5d",
+      "source": "https://arxiv.org/pdf/2610.03436v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:04.493000Z",
+      "claim": "The usual checks measure distance from a recorded real face or timing against the audio; neither is designed to look at the shape of the path.",
+      "evidence": "Lip vertex error measures closeness to a reference and lip-sync measures timing against audio. The authors say neither is designed to isolate the shape of the path between speech targets.",
+      "id": "0c5466a82f53886df7ea",
+      "source": "https://arxiv.org/pdf/2610.03436v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:04.493000Z",
+      "claim": "The measure takes a vowel, consonant and vowel in a row and compares lip path length with the shortest route through those three mouth positions.",
+      "evidence": "The ratio divides lip path length by the shortest route through the lip positions at the vowel, consonant and vowel centres of a token.",
+      "id": "1ed59b3a4f0bbb33df7e",
+      "source": "https://arxiv.org/pdf/2610.03436v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:04.493000Z",
+      "claim": "Because it is a ratio, simply making the mouth move more does not raise the score.",
+      "evidence": "The paper says the ratio discounts uniform motion gain, so increased amplitude alone cannot improve it.",
+      "id": "e63335102555d809e7d2",
+      "source": "https://arxiv.org/pdf/2610.03436v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:04.493000Z",
+      "claim": "It needs only a forced alignment, which marks when each sound starts and ends, so it works without a recording of a real face.",
+      "evidence": "The measure needs only a forced alignment, here phone boundaries from the Montreal Forced Aligner, so it applies where no ground truth exists.",
+      "id": "b976957f9c893fbaa207",
+      "source": "https://arxiv.org/pdf/2610.03436v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:04.493000Z",
+      "claim": "The researchers tested CodeTalker, FaceFormer, DiffPoseTalk and ARTalk, four published programs that turn audio into 3D face motion.",
+      "evidence": "The evaluation covers these four published speech-driven 3D facial animation methods, each cited to its own publication.",
+      "id": "8169766acc9824ce8467",
+      "source": "https://arxiv.org/pdf/2610.03436v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:04.493000Z",
+      "claim": "They were compared with captured motion of real speakers reading English.",
+      "evidence": "Ground truth comes from VOCASET, which the limitations describe as controlled captures of read English.",
+      "id": "9b230d56dd05f6d59c04",
+      "source": "https://arxiv.org/pdf/2610.03436v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:04.493000Z",
+      "claim": "For three methods the gap was clear; for CodeTalker it was marginal on the main measure and clear on a second one.",
+      "evidence": "The paper reports clear deficits for DiffPoseTalk, ARTalk and FaceFormer and says CodeTalker is marginal on the primary measure and clear on a companion measure.",
+      "id": "5e62594bb61a722ba4c8",
+      "source": "https://arxiv.org/pdf/2610.03436v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:04.493000Z",
+      "claim": "The authors smoothed real recordings to remove fast lip movement, and the three clear gaps equal removing 15 to 60 percent of it.",
+      "evidence": "Temporal smoothing splits real motion into a slow carrier and a fast residual. The abstract says the three clear deficits equal removing 15 to 60% of the fast component (beta-equivalents 0.85, 0.56 and 0.41).",
+      "id": "26a68ffda58e16480929",
+      "source": "https://arxiv.org/pdf/2610.03436v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:04.493000Z",
+      "claim": "A study, its questions and analysis fixed before data collection, tested whether viewers notice.",
+      "evidence": "The study was pre-registered: hypotheses, models, exclusions and sample sizes were fixed before collection.",
+      "id": "c2108697a35bdaa92093",
+      "source": "https://arxiv.org/pdf/2610.03436v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:04.493000Z",
+      "claim": "Paid volunteers recruited through Prolific took part on desktop computers.",
+      "evidence": "The paper states Prolific participants used desktop devices and were paid per session.",
+      "id": "cb5b891adf80180c4953",
+      "source": "https://arxiv.org/pdf/2610.03436v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:04.493000Z",
+      "claim": "After excluding sessions that failed an obvious control comparison, 97 sessions with 3,523 judgments remained.",
+      "evidence": "Sessions below the gold-pair threshold were excluded, leaving 97 usable sessions and 3,523 comparison judgments.",
+      "id": "e0be1185acca61cfce35",
+      "source": "https://arxiv.org/pdf/2610.03436v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:04.493000Z",
+      "claim": "Each trial showed two clips of the same generic, non-photorealistic 3D face, cropped to the whole lower face including jaw and chin, playing the same audio; only the motion differed.",
+      "evidence": "Both sides show the same generic face with the same audio, and the authors say neither face is photorealistic. Clips were cropped to the lower face, and Figure 6 shows the crop includes the jaw and chin.",
+      "id": "c58549057ea2f0dc5f31",
+      "source": "https://arxiv.org/pdf/2610.03436v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:04.493000Z",
+      "claim": "Viewers rated on a seven-point scale which clip matched the voice better.",
+      "evidence": "Participants rated which animation better matched the audio on a bipolar seven-point scale.",
+      "id": "c82b54805f1c1f84ee28",
+      "source": "https://arxiv.org/pdf/2610.03436v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:04.493000Z",
+      "claim": "When the fast movement was removed entirely, the real version won 74.1 percent of trials.",
+      "evidence": "Against beta = 0, real motion was preferred in 192 of 259 trials, 74.1%.",
+      "id": "3ffcd101f234ecab91f5",
+      "source": "https://arxiv.org/pdf/2610.03436v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:04.493000Z",
+      "claim": "Exaggerated motion showed no detected penalty over the range tested.",
+      "evidence": "Preferences against beta = 1.5 and beta = 2 did not differ detectably from neutrality.",
+      "id": "fca5f5b50e5dda2b1718",
+      "source": "https://arxiv.org/pdf/2610.03436v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:04.493000Z",
+      "claim": "In full sentences, viewers preferred real motion in 237 of 323 trials, or 73.4 percent.",
+      "evidence": "Real motion was preferred in 237 of 323 sentence trials, 73.4%.",
+      "id": "8a8f075fd9bb2ee14d71",
+      "source": "https://arxiv.org/pdf/2610.03436v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:04.493000Z",
+      "claim": "For single words, clips under a second long, real motion was preferred in 53.9 percent of trials and the two were rated equal in 17.0 percent.",
+      "evidence": "Word clips last under a second, and the word-level shares were 53.9% real motion and 17.0% equal.",
+      "id": "3db6ced09e94d31b32f7",
+      "source": "https://arxiv.org/pdf/2610.03436v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:04.493000Z",
+      "claim": "Two of the study's three planned tests were not supported.",
+      "evidence": "H1 and H2 were not supported, while H3 on sentence-level preference was supported.",
+      "id": "2a15a5be9d39db5a01b2",
+      "source": "https://arxiv.org/pdf/2610.03436v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:04.493000Z",
+      "claim": "The score did not predict which individual word clip viewers would prefer.",
+      "evidence": "The pooled word-level coefficient was -0.033 with a 95% interval crossing zero, so H1 was not supported.",
+      "id": "f6447c038c8ba21b0968",
+      "source": "https://arxiv.org/pdf/2610.03436v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:04.493000Z",
+      "claim": "Viewers did not prefer real motion over both weakened and exaggerated versions, only over weakened ones.",
+      "evidence": "H2 required preference for real motion against all four rungs. Preference exceeded neutrality only for the damped rungs, so H2 was not supported.",
+      "id": "834269da9679188ae1e3",
+      "source": "https://arxiv.org/pdf/2610.03436v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:04.493000Z",
+      "claim": "The authors write that their results \"do not support using the score as a proxy for individual viewer judgments\".",
+      "evidence": "The results state that the findings do not support using the score as a proxy for individual viewer judgments during method development.",
+      "id": "c227d12358a367f1d76e",
+      "source": "https://arxiv.org/pdf/2610.03436v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:04.493000Z",
+      "claim": "Matching the real score exactly moves the lips by only about 8 percent of the distance between an animation and the real motion.",
+      "evidence": "The limitations say matching the score exactly moves the lips by roughly 8% of the distance between a method and ground truth.",
+      "id": "c0491cb387eb26479756",
+      "source": "https://arxiv.org/pdf/2610.03436v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:04.493000Z",
+      "claim": "The findings cover read English recorded with one capture setup.",
+      "evidence": "The paper states its numbers describe read English on this setup and must be validated across corpora and capture setups.",
+      "id": "a50ba45945b9347ad613",
+      "source": "https://arxiv.org/pdf/2610.03436v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:04.493000Z",
+      "claim": "The paper names a specific shortfall that common lip-sync checks are not designed to isolate and links it to what viewers preferred in whole sentences.",
+      "evidence": "The authors say existing lip-sync and vertex measures are not designed to isolate path shape. They report that sentence-level preferences for real speech are consistent with the geometric deficit.",
+      "id": "f3d0b2296d8d1f513038",
+      "source": "https://arxiv.org/pdf/2610.03436v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:04.493000Z",
+      "claim": "Lead chart: share of sentence trials preferring real lip motion: CodeTalker 65.4% of 104, DiffPoseTalk 64.1% of 117, ARTalk 92.2% of 102, all three 73.4% of 323.",
+      "evidence": "Appendix Table 3 gives 68 of 104, 75 of 117, 94 of 102 and 237 of 323 real-preferred trials. These recompute to 65.4%, 64.1%, 92.2% and 73.4%, matching the chart and alt text.",
+      "id": "d064fb61e5a1e7bcdc41",
+      "source": "https://arxiv.org/pdf/2610.03436v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:04.493000Z",
+      "claim": "Chart by uncanny.news using data from Serrano and Musialski, The Shape of Speech (arXiv).",
+      "evidence": "The chart's values come from this paper's Table 3, and the credit names its authors and title correctly.",
+      "id": "9f5805cbd096f4985d29",
+      "source": "https://arxiv.org/pdf/2610.03436v1",
+      "verdict": "supported"
     }
   ],
   "checker": "Claude Opus 5.5",
@@ -1096,7 +1384,8 @@
     "events/shape-of-speech-coarticulation-facial-animation/0010-review.json",
     "events/shape-of-speech-coarticulation-facial-animation/0011-publication.json",
     "events/shape-of-speech-coarticulation-facial-animation/0012-live-check.json",
-    "events/shape-of-speech-coarticulation-facial-animation/0013-rewrite.json"
+    "events/shape-of-speech-coarticulation-facial-animation/0013-rewrite.json",
+    "events/shape-of-speech-coarticulation-facial-animation/0014-review.json"
   ],
   "findings": {
     "20b19483a9b1dbecc498": {

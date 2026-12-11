@@ -32,4 +32,4 @@ Ratings of how a conversation with an avatar felt are one way to compare synthet
 
 *Correction, 28 November 2026. An earlier version gave 16 October 2026 in the source list without saying it is the measurement date. Anam's page gives no publication date.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

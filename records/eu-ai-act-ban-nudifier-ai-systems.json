@@ -294,7 +294,8 @@
   "events": [
     "events/eu-ai-act-ban-nudifier-ai-systems/0001-draft.json",
     "events/eu-ai-act-ban-nudifier-ai-systems/0002-review.json",
-    "events/eu-ai-act-ban-nudifier-ai-systems/0003-rewrite.json"
+    "events/eu-ai-act-ban-nudifier-ai-systems/0003-rewrite.json",
+    "events/eu-ai-act-ban-nudifier-ai-systems/0004-rewrite.json"
   ],
   "findings": {
     "3958c04a95c5c1db9d78": {
@@ -302,6 +303,8 @@
       "evidence": "New Article 5(1a)(b) applies the use ban to a 'deployer' who uses the system for that purpose. Under the AI Act, a deployer excludes use in a personal non-professional activity (Article 3(4)) and Article 2(10) excludes such natural persons' obligations, so 'users' overstates the scope and the story omits this gap.",
       "flaggedAt": "2026-12-10T16:26:44.695000Z",
       "id": "3958c04a95c5c1db9d78",
+      "rewrite": "events/eu-ai-act-ban-nudifier-ai-systems/0004-rewrite.json",
+      "rewrittenAt": "2026-12-10T16:50:07.276000Z",
       "source": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng",
       "verdict": "partly"
     },

@@ -18,7 +18,7 @@ Once fitted, the model offers animation controls, transfers performances between
 
 ## Limits
 
-The model does not attempt to simulate the inside of the mouth, partly because the training data does not track it well. The authors write that "there is no guarantee that the learned actuations are biologically accurate", especially for faces far from those in training. Because it favours generality, actor-specific detail may be lost, and it can struggle with non-human characters.
+The paper notes that the team does not attempt to accurately model the inside of the mouth, partly because the training data does not track it well. The authors write that "there is no guarantee that the learned actuations are biologically accurate", especially for faces far from those in training. Because it favours generality, actor-specific detail may be lost, and it can struggle with non-human characters.
 
 ## Why it matters
 
@@ -30,5 +30,7 @@ A simulated face behaves like flesh over bone instead of a surface pushed into s
 - [Yang et al.: paper (PDF)](https://studios.disneyresearch.com/app/uploads/2024/07/Learning-a-Generalized-Physical-Face-Model-From-Data-Paper.pdf), July 2024
 - [Crossref: ACM Transactions on Graphics record](https://api.crossref.org/works/10.1145/3658189), 19 July 2024
 - [arXiv: Learning a Generalized Physical Face Model From Data](https://arxiv.org/abs/2402.19477v1), submitted 29 February 2024
+
+*Correction, 10 December 2026. An earlier version showed a wax model of an opened heart, not the face muscles its image description named, and said the model does not attempt to simulate the inside of the mouth. The authors write that they do not attempt to model it accurately.*
 
 *This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

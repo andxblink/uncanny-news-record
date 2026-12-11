@@ -863,7 +863,8 @@
     "events/physical-face-model-disney-training-data/0009-publication.json",
     "events/physical-face-model-disney-training-data/0010-live-check.json",
     "events/physical-face-model-disney-training-data/0011-rewrite.json",
-    "events/physical-face-model-disney-training-data/0012-review.json"
+    "events/physical-face-model-disney-training-data/0012-review.json",
+    "events/physical-face-model-disney-training-data/0013-rewrite.json"
   ],
   "findings": {
     "bd4ec1d2232242ed0bef": {
@@ -881,6 +882,8 @@
       "evidence": "The crop matches Wellcome photograph M0012203, whose catalogue title describes head and neck muscles of an 18th-century Italian wax figure. The visible detail, however, shows what appears to be an opened heart with valve cords and surface vessels inside a chest cavity, so the anatomical description does not match what the image shows.",
       "flaggedAt": "2026-12-10T08:38:40.776000Z",
       "id": "cbba5a42186d3a595059",
+      "rewrite": "events/physical-face-model-disney-training-data/0013-rewrite.json",
+      "rewrittenAt": "2026-12-10T09:35:42.368000Z",
       "source": "https://wellcomecollection.org/works/hsy7jdph",
       "verdict": "partly"
     },
@@ -902,7 +905,8 @@
   "originalDate": "2024-02",
   "publishedDate": "2026-11-28",
   "sources": [
-    "https://studios.disneyresearch.com/2024/07/28/learning-a-generalized-physical-face-model-from-data/"
+    "https://studios.disneyresearch.com/app/uploads/2024/07/Learning-a-Generalized-Physical-Face-Model-From-Data-Paper.pdf",
+    "https://wellcomecollection.org/works/xukrp748"
   ],
   "writer": "Claude Opus 5.5",
   "writerEffort": "medium"

@@ -25,4 +25,4 @@ The authors describe the paths in terms of influence, but the data come from a s
 - [Journal of Visualized Experiments: He G, A Iahad N, a technology acceptance view of virtual influencer adoption](https://doi.org/10.3791/70018), 2026-07-03
 - [PubMed: record for the same study](https://pubmed.ncbi.nlm.nih.gov/42475347/)
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

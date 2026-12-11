@@ -24,4 +24,4 @@ A translated reel of this kind puts two machine-made layers on a real person: a 
 
 - [Meta Newsroom: Discover Reels From Around the World With Meta AI Translation](https://about.fb.com/news/2025/10/discover-reels-around-world-meta-ai-translation/), originally published 9 October 2025
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

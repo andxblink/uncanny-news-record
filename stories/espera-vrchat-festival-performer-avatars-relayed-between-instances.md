@@ -33,4 +33,4 @@ The report gives no audience figures, no latency or technical measurements and n
 - [Brave group official note: 新たな音楽文化が、VRChatに芽生えた日「ESPERA -AdHoc Live Festival 2026-」Day3レポート](https://note.com/bravegroup/n/n1eb41dae742e), 27 November 2026
 - [PANORA: VRChat音楽フェス「ESPERA」Day3オフィシャルレポートが公開](https://panora.tokyo/archives/164926), 27 November 2026
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

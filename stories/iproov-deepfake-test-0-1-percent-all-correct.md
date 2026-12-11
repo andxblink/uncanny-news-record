@@ -34,4 +34,4 @@ Whether viewers can tell real from synthetic is a recurring question for uncanny
 
 *Correction, 28 November 2026. An earlier version said every participant knew some items were synthetic and called the study vendor-sponsored. iProov says only that participants were primed to look for deepfakes, and the release does not state funding.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

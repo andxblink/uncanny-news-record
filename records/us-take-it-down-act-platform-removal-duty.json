@@ -1,7 +1,283 @@
 {
-  "assessments": [],
+  "assessments": [
+    {
+      "checkedAt": "2026-12-10T16:25:14.714000Z",
+      "claim": "US Take It Down Act: platforms must remove reported intimate images within 48 hours",
+      "evidence": "Section 3(a)(3) of Public Law 119-12 requires covered platforms to remove an intimate visual depiction no later than 48 hours after a valid removal request. The title is factual and not salacious.",
+      "id": "e2bb3c9ac36ebef9e1b2",
+      "source": "https://www.govinfo.gov/content/pkg/PLAW-119publ12/html/PLAW-119publ12.htm",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:25:14.714000Z",
+      "claim": "A US federal law makes publishing non-consensual intimate images, including AI fakes, a crime, and the FTC enforces a 48-hour removal duty.",
+      "evidence": "Section 2 creates federal offences for knowingly publishing authentic intimate depictions and digital forgeries without consent, and Section 3(b) gives enforcement of the 48-hour notice and removal duty to the FTC.",
+      "id": "6f06d27945ae9a109c7c",
+      "source": "https://www.govinfo.gov/content/pkg/PLAW-119publ12/html/PLAW-119publ12.htm",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:25:14.714000Z",
+      "claim": "The prospective Berlin publication date is 10 December 2026.",
+      "evidence": "The story frontmatter sets the publication date to 10 December 2026, which matches the planned Berlin publication day for this review.",
+      "id": "24612f04ca9a4542d960",
+      "source": "https://uncanny.news/process/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:25:14.714000Z",
+      "claim": "The original date, 19 May 2026, is the day the FTC began enforcing the removal duty.",
+      "evidence": "The FTC press release is dated 19 May 2026 and says the agency began enforcing the Act that day, at the deadline for covered platforms.",
+      "id": "ec257ef230e15e9383d4",
+      "source": "https://www.ftc.gov/news-events/news/press-releases/2026/05/ftc-begins-enforcing-take-it-down-act",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:25:14.714000Z",
+      "claim": "Since 19 May 2026, covered platforms must remove an intimate image within 48 hours of a valid request, along with known identical copies.",
+      "evidence": "The FTC's business guidance says covered platforms must remove the content and known identical copies within 48 hours of a valid request, effective 19 May 2026. The statute phrases the copies duty as reasonable efforts to identify and remove known identical copies within the same 48 hours.",
+      "id": "06973992786491454a79",
+      "source": "https://www.ftc.gov/business-guidance/resources/complying-take-it-down-act",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:25:14.714000Z",
+      "claim": "The duty comes from the TAKE IT DOWN Act, Public Law 119-12.",
+      "evidence": "The official text is Public Law 119-12, with the short title TAKE IT DOWN Act, and its Section 3 sets the notice and removal duty.",
+      "id": "e07bdf077419cce031a9",
+      "source": "https://www.govinfo.gov/content/pkg/PLAW-119publ12/html/PLAW-119publ12.htm",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:25:14.714000Z",
+      "claim": "According to the FTC's business guidance, the duty covers real images as well as AI-made fakes.",
+      "evidence": "The guidance says the Act covers digital forgeries, such as images created or altered with software, an app or artificial intelligence, as well as authentic images.",
+      "id": "1d4fe9ffbe5e8d326a31",
+      "source": "https://www.ftc.gov/business-guidance/resources/complying-take-it-down-act",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:25:14.714000Z",
+      "claim": "The FTC began enforcing the Act on 19 May 2026 and opened the complaint site TakeItDown.ftc.gov.",
+      "evidence": "The press release of 19 May 2026 says the FTC began enforcing that day and points victims to TakeItDown.ftc.gov to file complaints about platforms; the site itself is titled as a place to report platform violations.",
+      "id": "c522ad21142505b3027b",
+      "source": "https://www.ftc.gov/news-events/news/press-releases/2026/05/ftc-begins-enforcing-take-it-down-act",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:25:14.714000Z",
+      "claim": "S. 146 was introduced in the Senate on 16 January 2025.",
+      "evidence": "The official bill status record gives 16 January 2025 as the introduction date in the Senate, with referral to the Commerce Committee.",
+      "id": "60d7b9cf2e34478c8fb0",
+      "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s146.xml",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:25:14.714000Z",
+      "claim": "The Senate passed it by unanimous consent on 13 February 2025.",
+      "evidence": "The bill status record shows the Senate passed S. 146 without amendment by unanimous consent on 13 February 2025.",
+      "id": "da526bd39636972b0281",
+      "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s146.xml",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:25:14.714000Z",
+      "claim": "The House passed it 409 to 2 on 28 April 2025.",
+      "evidence": "The bill status record shows the House passed the bill under suspension of the rules on 28 April 2025 by 409 to 2, roll call 104.",
+      "id": "bdffe1e9e4e93fa6182a",
+      "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s146.xml",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:25:14.714000Z",
+      "claim": "It was signed on 19 May 2025.",
+      "evidence": "The bill status record shows the President signed the bill on 19 May 2025, when it became Public Law 119-12; the enacted text also says approved 19 May 2025.",
+      "id": "470fdc2f76da5fb6de8a",
+      "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s146.xml",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:25:14.714000Z",
+      "claim": "Platforms had not later than 1 year after the date of enactment to set up their process, making 19 May 2026 the deadline.",
+      "evidence": "Section 3(a)(1)(A) uses the quoted wording; one year after enactment on 19 May 2025 is 19 May 2026, which the FTC also names as the deadline.",
+      "id": "0a2044587cf1c1f9e9e6",
+      "source": "https://www.govinfo.gov/content/pkg/PLAW-119publ12/html/PLAW-119publ12.htm",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:25:14.714000Z",
+      "claim": "The Act adds offences to the Communications Act of 1934 for knowingly publishing, through an online service, an intimate image of an identifiable person without consent.",
+      "evidence": "Section 2 inserts a new subsection (h) into section 223 of the Communications Act of 1934 that makes it unlawful to use an interactive computer service to knowingly publish such depictions under set conditions.",
+      "id": "562341d1e2023ed9ca6d",
+      "source": "https://www.govinfo.gov/content/pkg/PLAW-119publ12/html/PLAW-119publ12.htm",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:25:14.714000Z",
+      "claim": "A digital forgery is an intimate image of an identifiable person made with software, machine learning, artificial intelligence or other technological means that a reasonable person would find indistinguishable from an authentic depiction.",
+      "evidence": "The definition in new section 223(h)(1)(B) matches both quoted phrases word for word.",
+      "id": "adc2da3ff0a2fc57e8f2",
+      "source": "https://www.govinfo.gov/content/pkg/PLAW-119publ12/html/PLAW-119publ12.htm",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:25:14.714000Z",
+      "claim": "For adults, publication must also be intended to cause harm or actually cause psychological, financial or reputational harm.",
+      "evidence": "Paragraphs (2)(A)(iv) and (3)(A)(iv) require that publication is intended to cause harm or causes harm, including psychological, financial or reputational harm; the quoted phrase matches the text.",
+      "id": "28644ba8747be4853412",
+      "source": "https://www.govinfo.gov/content/pkg/PLAW-119publ12/html/PLAW-119publ12.htm",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:25:14.714000Z",
+      "claim": "The penalty for an adult victim is a fine, up to 2 years in prison, or both.",
+      "evidence": "Paragraph (4)(A) sets a fine under title 18, imprisonment of not more than 2 years, or both.",
+      "id": "826d54768ab86f57901d",
+      "source": "https://www.govinfo.gov/content/pkg/PLAW-119publ12/html/PLAW-119publ12.htm",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:25:14.714000Z",
+      "claim": "Where the person shown is under 18, the maximum is 3 years.",
+      "evidence": "The Act defines a minor as under 18, and paragraph (4)(B) sets imprisonment of not more than 3 years for offences involving minors.",
+      "id": "e13817f3db441a956fe6",
+      "source": "https://www.govinfo.gov/content/pkg/PLAW-119publ12/html/PLAW-119publ12.htm",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:25:14.714000Z",
+      "claim": "Threatening to publish a digital forgery carries up to 18 months for an adult victim and 30 months for a minor.",
+      "evidence": "Paragraph (6)(B) sets not more than 18 months for threats involving adults and not more than 30 months for threats involving minors.",
+      "id": "603d4bd7af528ebf09de",
+      "source": "https://www.govinfo.gov/content/pkg/PLAW-119publ12/html/PLAW-119publ12.htm",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:25:14.714000Z",
+      "claim": "Courts must order restitution to the victim and forfeiture of the material and property used.",
+      "evidence": "Paragraph (8) says the court shall order restitution, and paragraph (7) says the court shall order forfeiture of the distributed material, proceeds and property used to commit the offence.",
+      "id": "98ed5aab601c7389ac58",
+      "source": "https://www.govinfo.gov/content/pkg/PLAW-119publ12/html/PLAW-119publ12.htm",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:25:14.714000Z",
+      "claim": "Consent to making an image, or sharing it privately with someone, does not count as consent to publish it.",
+      "evidence": "The rules of construction in paragraph (5) say that consent to creation, or disclosure to another individual, does not establish consent to publication.",
+      "id": "532ec0480688e0dab96c",
+      "source": "https://www.govinfo.gov/content/pkg/PLAW-119publ12/html/PLAW-119publ12.htm",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:25:14.714000Z",
+      "claim": "The Act lists exceptions including law enforcement work, court filings, medical and educational uses, and disclosures meant to help the person shown.",
+      "evidence": "The exceptions in paragraphs (2)(C) and (3)(C) cover lawful law enforcement and intelligence activity, legal proceeding filings, medical, scientific or educational purposes, and disclosures reasonably intended to assist the individual.",
+      "id": "e82b29c1e7a14bc24dfa",
+      "source": "https://www.govinfo.gov/content/pkg/PLAW-119publ12/html/PLAW-119publ12.htm",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:25:14.714000Z",
+      "claim": "A removal request must be in writing and include a signature, enough detail to find the image, a brief good-faith statement that it was published without consent, and contact details; the person or an authorised representative can file it.",
+      "evidence": "Section 3(a)(1)(B) lists exactly these four written elements, and Section 3(a)(1)(A) lets the identifiable individual or an authorized person acting for them submit the request.",
+      "id": "62b38da4df1b3772a531",
+      "source": "https://www.govinfo.gov/content/pkg/PLAW-119publ12/html/PLAW-119publ12.htm",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:25:14.714000Z",
+      "claim": "Platforms must explain the process in a clear and conspicuous notice in plain language.",
+      "evidence": "Section 3(a)(2) requires a clear and conspicuous notice of the process that is easy to read and in plain language.",
+      "id": "88ccf061de4b870b6983",
+      "source": "https://www.govinfo.gov/content/pkg/PLAW-119publ12/html/PLAW-119publ12.htm",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:25:14.714000Z",
+      "claim": "People can report a platform to the FTC if it misses the 48 hours or has no working process, and should report the sharer to local police and the FBI.",
+      "evidence": "The FTC consumer alert tells people to report platforms that miss the 48-hour deadline or lack a working removal process at TakeItDown.ftc.gov, and to report the person who shared the image to local law enforcement and the FBI.",
+      "id": "bf580f2254b5e510ea67",
+      "source": "https://consumer.ftc.gov/consumer-alerts/2026/05/what-will-ftcs-enforcement-take-it-down-act-mean-you",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:25:14.714000Z",
+      "claim": "A failure to comply counts as a violation of an FTC rule.",
+      "evidence": "Section 3(b)(1) treats a failure to reasonably comply with the notice and takedown obligations as a violation of a rule on unfair or deceptive practices under the FTC Act; the FTC business guidance says the same.",
+      "id": "a20ea350e6c0237d1ea6",
+      "source": "https://www.govinfo.gov/content/pkg/PLAW-119publ12/html/PLAW-119publ12.htm",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:25:14.714000Z",
+      "claim": "The FTC business guidance puts the possible civil penalty at $53,088 per violation.",
+      "evidence": "The guidance states that violators may face civil penalties of $53,088 per violation.",
+      "id": "8f7b4596b7cf151078c1",
+      "source": "https://www.ftc.gov/business-guidance/resources/complying-take-it-down-act",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:25:14.714000Z",
+      "claim": "The duty covers public sites and apps that mainly host user content or regularly host non-consensual intimate images; email, broadband providers and sites made mostly of operator-selected content are excluded.",
+      "evidence": "Section 4(3) defines covered platforms in these terms and excludes broadband internet access providers, electronic mail, and services consisting primarily of preselected content where interactivity is incidental.",
+      "id": "02566c8b4cfcb8e5132e",
+      "source": "https://www.govinfo.gov/content/pkg/PLAW-119publ12/html/PLAW-119publ12.htm",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:25:14.714000Z",
+      "claim": "The crimes cover publishing; the text does not make creating such an image on its own an offence.",
+      "evidence": "The offences in section 223(h) apply to knowingly publishing depictions or forgeries and to threats to do so; no provision makes creation alone an offence.",
+      "id": "ea7d13dc98e57903b82f",
+      "source": "https://www.govinfo.gov/content/pkg/PLAW-119publ12/html/PLAW-119publ12.htm",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:25:14.714000Z",
+      "claim": "The person shown gets no right to sue a platform under the Act; the FTC enforces the removal duty.",
+      "evidence": null,
+      "id": "9f38b29a3bd458db0479",
+      "source": "https://www.govinfo.gov/content/pkg/PLAW-119publ12/html/PLAW-119publ12.htm",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:25:14.714000Z",
+      "claim": "Platforms that remove material in good faith are protected from claims over that removal, and the text sets no penalty for a false request.",
+      "evidence": "Section 3(a)(4) shields platforms from claims based on good-faith removal whether or not the material is ultimately found unlawful, and the Act sets no sanction for false or bad-faith requests.",
+      "id": "194e1d9d1e71cb9b3c02",
+      "source": "https://www.govinfo.gov/content/pkg/PLAW-119publ12/html/PLAW-119publ12.htm",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:25:14.714000Z",
+      "claim": "The lead image shows the curved, columned corner of the FTC's Apex Building in Washington, D.C., under a blue sky, with autumn trees along the street.",
+      "evidence": "The Commons file describes the image as the Apex Building, headquarters of the Federal Trade Commission, and the published crop shows its rounded, columned corner, a blue sky and trees in autumn colours. The image is an abstract building shot with no people.",
+      "id": "f191e291428ba830c1e1",
+      "source": "https://commons.wikimedia.org/wiki/File:ApexBuildingHighsmith.jpg",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:25:14.714000Z",
+      "claim": "Photo by Carol M. Highsmith, Library of Congress, public domain, via Wikimedia Commons (cropped).",
+      "evidence": "Commons names Carol M. Highsmith as the photographer, gives a Library of Congress Highsmith collection reproduction number and marks the file public domain; the published image is a crop of the original.",
+      "id": "385116f48218950d24ce",
+      "source": "https://commons.wikimedia.org/wiki/File:ApexBuildingHighsmith.jpg",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:25:14.714000Z",
+      "claim": "The story contains no explicit description, names no victim, makes no claim about which groups are affected, and covers what the law does, whom it protects, penalties, takedown and redress, and gaps.",
+      "evidence": "The story stays at the level of the statute and FTC guidance, with no sexualised wording or affected-group framing; its account of protections, penalties, takedown, restitution and gaps matches the enacted text.",
+      "id": "8a6810f648d1bdeba0f8",
+      "source": "https://www.govinfo.gov/content/pkg/PLAW-119publ12/html/PLAW-119publ12.htm",
+      "verdict": "supported"
+    }
+  ],
+  "checker": "Claude Opus 5.5",
+  "checkerEffort": "high",
   "events": [
-    "events/us-take-it-down-act-platform-removal-duty/0001-draft.json"
+    "events/us-take-it-down-act-platform-removal-duty/0001-draft.json",
+    "events/us-take-it-down-act-platform-removal-duty/0002-review.json"
   ],
   "findings": {},
   "originalDate": "2026-05-19",

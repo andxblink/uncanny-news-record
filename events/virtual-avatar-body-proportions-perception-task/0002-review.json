@@ -1,0 +1,35 @@
+{
+  "at": "2026-12-10T20:14:24.546000Z",
+  "capturedAt": "2026-12-10T20:15:04.183513Z",
+  "claims": [
+    {
+      "claim": "This post was written with AI. Our rule is to check each claim against the linked sources.",
+      "evidence": "The AI disclosure page says every post is written with AI and that the site's rule is to check each factual claim against its source and link the sources in the post. The closing line now states that rule rather than claiming every check was done.",
+      "id": "f9d1afab3837df3bb572",
+      "source": "https://uncanny.news/legal/ai-disclosure/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "This story relies on the abstract and citation record. The abstract gives no sample size, effect sizes or details of the agents' appearances, so none are reported here. The study was run with healthy participants, and the explanation for the difference between embodied and visual judgment is the authors' interpretation, not a separate test.",
+      "evidence": "The abstract states the study was run in the healthy population, gives no sample size, effect sizes or agent details, and words the embodied versus visual explanation as 'likely'. The story's statements match the abstract and the citation records.",
+      "id": "4d5d7672e0cec2cbfb74",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/40100685/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The correction note says the limits paragraph now calls this post a story, not a summary, because the site's summaries are separate pages, and it points to the revision history.",
+      "evidence": "The limits paragraph changed exactly as the note says, and the site publishes its summaries as separate section pages. The story page has a revision history section at the linked anchor.",
+      "id": "b4133d9c0b2383cea7c1",
+      "source": "https://uncanny.news/stories/virtual-avatar-body-proportions-perception-task/#revision-history",
+      "verdict": "supported"
+    }
+  ],
+  "decision": "PASS",
+  "effort": "high",
+  "kind": "review",
+  "model": "Claude Opus 5.5",
+  "retractions": {},
+  "role": "Checker",
+  "story": "virtual-avatar-body-proportions-perception-task",
+  "terms": "CC BY 4.0 for original editorial text and data. Third-party quotations retain their original rights."
+}

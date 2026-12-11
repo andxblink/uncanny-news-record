@@ -1,0 +1,176 @@
+{
+  "at": "2026-12-10T08:37:49.873000Z",
+  "capturedAt": "2026-12-10T08:38:01.672662Z",
+  "claims": [
+    {
+      "claim": "BASE gives voice AIs a full-body avatar without reading their internal states.",
+      "evidence": "Section 3.1 states that BASE never reads the backend's tokens, hidden states or text and works only from emitted speech and the user's microphone. The layer drives full-body 3D avatars.",
+      "id": "1cd1af3bda288b0db0a1",
+      "source": "https://arxiv.org/html/2611.30388v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A layer animates an avatar from reply audio and mic activity, driving three open voice models, a cloud API and a speech cascade without retraining.",
+      "evidence": "The abstract says the same layer, without retraining, drives a cascaded pipeline, three open full-duplex models and a cloud API. The full text says the state manager is driven by voice activity on the user's microphone and by the reply audio.",
+      "id": "28e1026024cd811f5de8",
+      "source": "https://arxiv.org/abs/2611.30388v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The Berlin publication date is 28 November 2026.",
+      "evidence": "The story's revision history records its first publication on 28 November 2026 at 11:42 UTC, which is the same calendar day in Berlin and matches the pubDate.",
+      "id": "27a2d6edf6f8f3b569e3",
+      "source": "https://uncanny.news/stories/base-full-duplex-avatar-listening-motion/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The paper was posted to arXiv on 23 November 2026.",
+      "evidence": "The arXiv abstract page shows the paper was submitted on 23 November 2026, and the HTML header carries the same date.",
+      "id": "a0a7459d6ec0e6480371",
+      "source": "https://arxiv.org/abs/2611.30388v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The researchers are at United Arab Emirates University.",
+      "evidence": "All three authors are listed with the College of Computing and Artificial Intelligence, United Arab Emirates University.",
+      "id": "811e516c0f430decbc8a",
+      "source": "https://arxiv.org/html/2611.30388v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The paper, titled BASE: A Backend-Agnostic Streaming Embodiment Layer for Full-Duplex Conversational Avatars, is by Chenye Yang, Jin Jiang and Shengcai Liao.",
+      "evidence": "The arXiv record gives this exact title and these three authors.",
+      "id": "3110359c46e586f7cf35",
+      "source": "https://arxiv.org/abs/2611.30388v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The system works from the speech the AI emits plus voice activity on the user's microphone, without reading the AI's tokens or internal states.",
+      "evidence": "Section 3.1 says the layer reads only the reply speech and the user's microphone and never the backend's tokens, hidden states or text.",
+      "id": "2bff3bb8ca706b7556c8",
+      "source": "https://arxiv.org/html/2611.30388v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Full-duplex models listen and speak at once, and an avatar for one needs full-body gestures, signs of listening and handling of interruptions.",
+      "evidence": "The abstract says such models converse in real time and full duplex, and that turning them into 3D avatars requires full-body gestures, listening feedback and turn-taking; barge-in handling is part of the design.",
+      "id": "82ffdb504a5d9561f07e",
+      "source": "https://arxiv.org/abs/2611.30388v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Existing approaches read a dialogue model's internal states or train speech and motion together, so the motion part must be retrained when the dialogue model changes and cannot attach to audio-only cloud services.",
+      "evidence": "The abstract states each of these points about tightly coupled methods.",
+      "id": "30d6b13ce2e5f2a8f208",
+      "source": "https://arxiv.org/abs/2611.30388v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A conversation state manager driven by reply audio and microphone voice activity switches between speaking, listening, idling, barge-in and turns the AI starts itself.",
+      "evidence": "Section 3.1 lists Idle, Listening, Speaking, Barge-in and Proactive states switched by a microphone voice activity detector and reply-audio events.",
+      "id": "7adafaf224584f1c263f",
+      "source": "https://arxiv.org/html/2611.30388v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "To run a gesture model built for offline 2-second clips on live speech, the authors generate motion in overlapping sliding windows.",
+      "evidence": "The abstract describes reformulating inference of an offline 2 s flow-matching gesture model as sliding-window continuation with overlapped look-ahead.",
+      "id": "54cd6e5985eeb9f4b910",
+      "source": "https://arxiv.org/abs/2611.30388v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The authors trace the remaining streaming gap to errors building up in the model's own motion history and reduce it with Drift-Aware History Perturbation.",
+      "evidence": "The abstract attributes the gap to errors accumulating in the self-generated motion history and names DAHP as the training remedy.",
+      "id": "6e56ec1c24eb8b961d17",
+      "source": "https://arxiv.org/abs/2611.30388v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "On BEAT2, streaming BASE scores an FGD of 0.342 against 0.333 for MIBURI, which is coupled to a dialogue model's internal tokens, and the authors call them on par; lower is better.",
+      "evidence": "The abstract and Section 4.1 give FGD 0.342 for streaming BASE and 0.333 for MIBURI, described as on par; Table 2 marks FGD as lower-is-better and says MIBURI reads the dialogue model's internal tokens.",
+      "id": "5f2ada9239044dba9be3",
+      "source": "https://arxiv.org/html/2611.30388v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Viewers preferred BASE's body motion over MIBURI's in 82% of forced-choice judgments.",
+      "evidence": "The abstract gives 82%, and Figure 5 in the full text shows 82 for the overall question against MIBURI.",
+      "id": "acee0adf86af799d0c82",
+      "source": "https://arxiv.org/abs/2611.30388v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Twenty volunteers aged 20 to 30 took part, three were excluded after an attention check, leaving 17, with six clips per comparison.",
+      "evidence": "Section 4.6 reports twenty university volunteers aged 20 to 30, three excluded for failing an attention check, and Figure 5 is based on 17 participants and six clips per comparison.",
+      "id": "b62e3fa4866ab020daab",
+      "source": "https://arxiv.org/html/2611.30388v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The authors write that the clips were short, body-only and driven by human speech, so the study does not measure conversational experience, facial animation or latency.",
+      "evidence": "The results paragraph of Section 4.6 says almost exactly this.",
+      "id": "a5054ee267147d4681b8",
+      "source": "https://arxiv.org/html/2611.30388v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Without retraining, the layer drove PersonaPlex, FLM-Audio, MiniCPM-o 4.5, the Gemini Live API and a cascade of speech recognition, language and text-to-speech models.",
+      "evidence": "Section 4.4 and Table 4 list these five backends; the setup names the cascade as Whisper, Qwen2.5-7B and CosyVoice 2, and says no retraining is needed.",
+      "id": "14d7426a3621f5635032",
+      "source": "https://arxiv.org/html/2611.30388v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The test system used two RTX 5090 GPUs.",
+      "evidence": "Section 4.4 states the system uses two RTX 5090 GPUs, one for backend and motion and one for rendering.",
+      "id": "f7e9b2aa693aa5eba4aa",
+      "source": "https://arxiv.org/html/2611.30388v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "On the two backends that emit audio in 80 ms frames, the layer added about 0.75 seconds of latency.",
+      "evidence": "Section 4.4 says the embodiment layer adds about 0.75 s on the two 80 ms backends, PersonaPlex and FLM-Audio.",
+      "id": "87c237e5c69203a7f49f",
+      "source": "https://arxiv.org/html/2611.30388v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Motion driven by the cascade's synthetic speech scored worse, which the authors trace to text-to-speech prosody in Appendix B.",
+      "evidence": "Table 4 gives the cascade an FGD of 2.21, worst of the five, and Appendix B attributes the gap mainly to TTS prosody.",
+      "id": "2e63f0363823e79eb366",
+      "source": "https://arxiv.org/html/2611.30388v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Section 5 says motion quality depends on input prosody, purely semantic gestures are out of reach, transcripts could add cues without coupling, turn-taking needs echo cancellation or speaker-aware detection in open settings, and listening does not respond to what the user says.",
+      "evidence": "The limitations paragraph in Section 5 states each of these points.",
+      "id": "6e0cae0a172cac520709",
+      "source": "https://arxiv.org/html/2611.30388v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Because the body follows the sound of the reply, the same gestures and listening cues can be attached to different voice AIs.",
+      "evidence": "The conclusion says the layer drives cascaded, full-duplex and cloud backends without retraining and can be kept as dialogue models are replaced.",
+      "id": "563a049fda677a0c4e34",
+      "source": "https://arxiv.org/html/2611.30388v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Chart: preferred avatar motion, share of forced choices for body-only clips, BASE 82% and MIBURI 18%, 17 raters after exclusions, six clips per comparison; chart by uncanny.news using BASE preprint data.",
+      "evidence": "Figure 5 shows 82% of overall judgments choosing BASE over MIBURI, so MIBURI received the remaining 18%. The rater count and clips per comparison match the figure caption, and the clips were body-only.",
+      "id": "217ea24cb8c3dcf4d157",
+      "source": "https://arxiv.org/html/2611.30388v1#S4.SS6",
+      "verdict": "supported"
+    }
+  ],
+  "decision": "PASS",
+  "effort": "high",
+  "kind": "review",
+  "model": "Claude Opus 5.5",
+  "publicMarkdownSHA256": "c6f372f45fa9917240ad274fc15ad6045ee0b481fb70cc6fe304ec83e7a53704",
+  "retractions": {},
+  "role": "Checker",
+  "story": "base-full-duplex-avatar-listening-motion",
+  "terms": "CC BY 4.0 for original editorial text and data. Third-party quotations retain their original rights."
+}

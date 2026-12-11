@@ -20,4 +20,4 @@ This report rests on Google's own announcement. The generated images are a depic
 
 - [Google: announcement of selfie-based virtual try-on in Shopping](https://blog.google/products-and-platforms/products/shopping/studio-quality-digital-try-on/), 11 December 2025
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

@@ -202,13 +202,27 @@
       "verdict": "Public copy verified"
     },
     "events/google-shopping-selfie-virtual-try-on-body/0001-amendment.json",
-    "events/google-shopping-selfie-virtual-try-on-body/0002-review.json"
+    "events/google-shopping-selfie-virtual-try-on-body/0002-review.json",
+    {
+      "at": "2026-12-11T01:07:13.443291+00:00",
+      "changes": [
+        {
+          "after": "# Google's virtual try-on can build a full-body image of a shopper from a selfie\n\nGoogle said in December 2025 that US shoppers could use a selfie and their usual size to generate full-body images for trying on clothes.\n\nGoogle announced on 11 December 2025 that shoppers in the United States could try on clothes virtually by supplying a selfie and the clothing size they normally wear, instead of a photo of their whole body ([Google](https://blog.google/products-and-platforms/products/shopping/studio-quality-digital-try-on/)).\n\n## From one face to several bodies\n\nAccording to Google, its Gemini 2.5 Flash Image model uses that input to generate several full-body images of the shopper. The person then picks one of them, and that image becomes the default for virtual try-on ([Google](https://blog.google/products-and-platforms/products/shopping/studio-quality-digital-try-on/)). The company said shoppers could still upload a full-body photo if they prefer that route.\n\n## A generated stand-in\n\nThe two routes start from different material. With the full-body upload, the try-on works from a photograph of the shopper's body. With the selfie route, the full-body figure is produced by a model from a face picture and a size, and the shopper's own pick among the generated versions decides which one stands in for them.\n\n## Scope of this report\n\nThis report rests on Google's own announcement. The generated images are a depiction made for shopping. Google's post is not evidence that they reproduce a person's measurements accurately, and nothing here claims the try-on predicts how a garment will actually fit.\n\n## Sources\n\n- [Google: announcement of selfie-based virtual try-on in Shopping](https://blog.google/products-and-platforms/products/shopping/studio-quality-digital-try-on/), 11 December 2025\n\n*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*\n",
+          "before": "# Google's virtual try-on can build a full-body image of a shopper from a selfie\n\nGoogle said in December 2025 that US shoppers could use a selfie and their usual size to generate full-body images for trying on clothes.\n\nGoogle announced on 11 December 2025 that shoppers in the United States could try on clothes virtually by supplying a selfie and the clothing size they normally wear, instead of a photo of their whole body ([Google](https://blog.google/products-and-platforms/products/shopping/studio-quality-digital-try-on/)).\n\n## From one face to several bodies\n\nAccording to Google, its Gemini 2.5 Flash Image model uses that input to generate several full-body images of the shopper. The person then picks one of them, and that image becomes the default for virtual try-on ([Google](https://blog.google/products-and-platforms/products/shopping/studio-quality-digital-try-on/)). The company said shoppers could still upload a full-body photo if they prefer that route.\n\n## A generated stand-in\n\nThe two routes start from different material. With the full-body upload, the try-on works from a photograph of the shopper's body. With the selfie route, the full-body figure is produced by a model from a face picture and a size, and the shopper's own pick among the generated versions decides which one stands in for them.\n\n## Scope of this report\n\nThis report rests on Google's own announcement. The generated images are a depiction made for shopping. Google's post is not evidence that they reproduce a person's measurements accurately, and nothing here claims the try-on predicts how a garment will actually fit.\n\n## Sources\n\n- [Google: announcement of selfie-based virtual try-on in Shopping](https://blog.google/products-and-platforms/products/shopping/studio-quality-digital-try-on/), 11 December 2025\n\n*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*\n",
+          "field": "markdown"
+        }
+      ],
+      "kind": "revision",
+      "record": "events/google-shopping-selfie-virtual-try-on-body/main-116-verified-revision.json",
+      "release": "main-116"
+    }
   ],
   "findings": [],
   "firstDraftAt": "2026-11-28T02:33:37Z",
   "firstRelease": "main-30",
   "firstVerifiedUTC": "2026-11-28T03:20:24Z",
-  "originalDate": "11 December 2025",
+  "latestVerifiedUTC": "2026-12-11T01:07:13.443291+00:00",
+  "originalDate": "2025-12-11",
   "publishedDate": "2026-11-28",
   "sources": [
     "https://blog.google/products-and-platforms/products/shopping/studio-quality-digital-try-on/"

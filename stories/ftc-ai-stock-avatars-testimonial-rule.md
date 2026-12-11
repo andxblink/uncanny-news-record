@@ -35,4 +35,4 @@ For audiences trying to judge whether the people in ads are real, the FTC's fram
 
 *Correction, 28 November 2026. An earlier version left out services, causing dissemination, and the exceptions in paragraph (d) from its summary of paragraph (b).*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

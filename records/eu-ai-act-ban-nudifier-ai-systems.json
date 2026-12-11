@@ -771,7 +771,8 @@
     "events/eu-ai-act-ban-nudifier-ai-systems/0005-review.json",
     "events/eu-ai-act-ban-nudifier-ai-systems/0006-rewrite.json",
     "events/eu-ai-act-ban-nudifier-ai-systems/0007-review.json",
-    "events/eu-ai-act-ban-nudifier-ai-systems/0008-publication.json"
+    "events/eu-ai-act-ban-nudifier-ai-systems/0008-publication.json",
+    "events/eu-ai-act-ban-nudifier-ai-systems/0009-live-check.json"
   ],
   "findings": {
     "3958c04a95c5c1db9d78": {
@@ -795,6 +796,10 @@
       "verdict": "not supported"
     }
   },
+  "firstRelease": "main-116",
+  "firstVerifiedUTC": "2026-12-11T01:07:13.443291Z",
+  "latestRelease": "main-116",
+  "latestVerifiedUTC": "2026-12-11T01:07:13.443291Z",
   "originalDate": "2026-12-02",
   "publishedDate": "2026-12-11",
   "sources": [

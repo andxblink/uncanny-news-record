@@ -357,7 +357,20 @@
       "verdict": "Public copy verified"
     },
     "events/irishman-ilm-flux-facial-capture/0001-amendment.json",
-    "events/irishman-ilm-flux-facial-capture/0002-review.json"
+    "events/irishman-ilm-flux-facial-capture/0002-review.json",
+    {
+      "at": "2026-12-11T01:07:13.443291+00:00",
+      "changes": [
+        {
+          "after": "# ILM's FLUX: facial capture for The Irishman without a head-mounted camera\n\nILM says it pioneered FLUX for The Irishman to capture actors' facial data on set without helmet cameras. It offers two other capture systems.\n\nIndustrial Light & Magic says it pioneered a facial capture system called FLUX for Martin Scorsese's film *The Irishman*, so that actors' facial data could be captured on set without a traditional head-mounted camera. The studio describes the system on its [facial capture page](https://www.ilm.com/facial-capture/).\n\n## Keeping the hardware off the actor\n\nA head-mounted camera is a rig worn by the performer to film their face. FLUX, as ILM describes it, removed the need for one on set. According to the page, ILM and its Technoprops division developed both the FLUX capture hardware and the proprietary post-production pipeline behind it.\n\nThe page describes the capture system. It does not say that FLUX alone produced the final on-screen faces or the age changes in the film.\n\n## Two other ways ILM captures faces\n\nThe same page lists two other facial capture options. They are distinct services, and the page does not say they were used on *The Irishman*.\n\nMEDUSA is a mobile, specialized video array for markerless recording of an actor's expressions. Markerless means the actor does not wear tracking dots on the face.\n\nAnyma is described as an unconstrained capture system, meaning the actor is not held in a fixed rig. It builds a model of the actor from a set of MEDUSA reconstructions.\n\nThe page is undated and does not say when each of these systems came into use. The list shows what the studio offers, not what was used on a given production.\n\n## Why it matters\n\nOn ILM's own descriptions, the three systems differ in setup and in how freely actors can move. MEDUSA records expressions with a specialized array. Anyma loosens the constraints but relies on a model built from MEDUSA data. FLUX was built so that actors on a film set did not have to wear capture hardware on their heads at all.\n\nFor digital faces of real actors, the method of capture shapes what performers can do in a scene, as well as what the artists receive afterwards.\n\n## Sources\n\n- [Industrial Light & Magic: Facial Capture](https://www.ilm.com/facial-capture/), undated services page\n\n*Correction, 28 November 2026. An earlier version said the systems trade detail for freedom of movement.*\n\n*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*\n",
+          "before": "# ILM's FLUX: facial capture for The Irishman without a head-mounted camera\n\nILM says it pioneered FLUX for The Irishman to capture actors' facial data on set without helmet cameras. It offers two other capture systems.\n\nIndustrial Light & Magic says it pioneered a facial capture system called FLUX for Martin Scorsese's film *The Irishman*, so that actors' facial data could be captured on set without a traditional head-mounted camera. The studio describes the system on its [facial capture page](https://www.ilm.com/facial-capture/).\n\n## Keeping the hardware off the actor\n\nA head-mounted camera is a rig worn by the performer to film their face. FLUX, as ILM describes it, removed the need for one on set. According to the page, ILM and its Technoprops division developed both the FLUX capture hardware and the proprietary post-production pipeline behind it.\n\nThe page describes the capture system. It does not say that FLUX alone produced the final on-screen faces or the age changes in the film.\n\n## Two other ways ILM captures faces\n\nThe same page lists two other facial capture options. They are distinct services, and the page does not say they were used on *The Irishman*.\n\nMEDUSA is a mobile, specialized video array for markerless recording of an actor's expressions. Markerless means the actor does not wear tracking dots on the face.\n\nAnyma is described as an unconstrained capture system, meaning the actor is not held in a fixed rig. It builds a model of the actor from a set of MEDUSA reconstructions.\n\nThe page is undated and does not say when each of these systems came into use. The list shows what the studio offers, not what was used on a given production.\n\n## Why it matters\n\nOn ILM's own descriptions, the three systems differ in setup and in how freely actors can move. MEDUSA records expressions with a specialized array. Anyma loosens the constraints but relies on a model built from MEDUSA data. FLUX was built so that actors on a film set did not have to wear capture hardware on their heads at all.\n\nFor digital faces of real actors, the method of capture shapes what performers can do in a scene, as well as what the artists receive afterwards.\n\n## Sources\n\n- [Industrial Light & Magic: Facial Capture](https://www.ilm.com/facial-capture/), undated services page\n\n*Correction, 28 November 2026. An earlier version said the systems trade detail for freedom of movement.*\n\n*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*\n",
+          "field": "markdown"
+        }
+      ],
+      "kind": "revision",
+      "record": "events/irishman-ilm-flux-facial-capture/main-116-verified-revision.json",
+      "release": "main-116"
+    }
   ],
   "findings": [
     {
@@ -438,7 +451,8 @@
   "firstDraftAt": "2026-11-27T22:26:32Z",
   "firstRelease": "main-15",
   "firstVerifiedUTC": "2026-11-27T22:53:45Z",
-  "originalDate": "1 November 2019 (New York theatrical release)",
+  "latestVerifiedUTC": "2026-12-11T01:07:13.443291+00:00",
+  "originalDate": "2019-11-01",
   "publishedDate": "2026-11-27",
   "sources": [
     "https://www.ilm.com/facial-capture/"

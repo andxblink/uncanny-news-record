@@ -22,7 +22,7 @@ The study is an early case of a synthesised face standing in for a live person i
 
 ## Limits
 
-This summary is based on the abstract and citation data. The abstract gives no participant numbers or effect sizes, and it does not describe how participants were asked whether they noticed the avatar, so those details are not reported. The setting was videoconference conversation with a reconstructed face, not a fully synthetic character.
+This story is based on the abstract and citation data. The abstract gives no participant numbers or effect sizes, and it does not describe how participants were asked whether they noticed the avatar, so those details are not reported. The setting was videoconference conversation with a reconstructed face, not a fully synthetic character.
 
 ## Sources
 
@@ -30,4 +30,6 @@ This summary is based on the abstract and citation data. The abstract gives no p
 - [Penn State: research record with journal issue date](https://pure.psu.edu/en/publications/effects-of-damping-head-movement-and-facial-expression-in-dyadic-/)
 - [PubMed: record for the same study](https://pubmed.ncbi.nlm.nih.gov/19884143/)
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*Correction, 10 December 2026: the limits paragraph now calls this post a story, not a summary, because our summaries are separate pages. Details in the [revision history](#revision-history).*
+
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

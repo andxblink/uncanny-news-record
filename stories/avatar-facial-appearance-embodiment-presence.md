@@ -29,4 +29,4 @@ The authors note that some social VR platforms already generate avatars from a w
 - [Electronics: Influence of Avatar Facial Appearance on Users' Perceived Embodiment and Presence in Immersive Virtual Reality](https://doi.org/10.3390/electronics12030583), 24 January 2023
 - [Suk, Laine: full article (archived copy of the MDPI page)](https://web.archive.org/web/20261111124417/https://www.mdpi.com/2079-9292/12/3/583), Electronics 12(3):583
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

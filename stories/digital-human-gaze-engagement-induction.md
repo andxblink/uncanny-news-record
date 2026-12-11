@@ -29,4 +29,4 @@ For designers of realistic digital humans, the study puts eye behaviour among th
 
 *Correction, 28 November 2026. An earlier version gave 45 as the study's sample. Eleven of the 45 were excluded from the eye-tracking analysis.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

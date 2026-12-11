@@ -30,4 +30,4 @@ The account is the studio's own description of its work. It explains what the sy
 
 *Correction, 28 November 2026. An earlier version described the actors' consent, which the source does not document, and made a frequency claim.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

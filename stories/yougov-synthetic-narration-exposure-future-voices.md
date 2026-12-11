@@ -27,4 +27,4 @@ As a snapshot, the survey records where opinion stood on one day in December 202
 - [YouGov daily question on whether synthetic voices will soon be indistinguishable from human ones](https://yougov.com/en-us/daily-results/20221201-6cff8-2), 1 December 2022
 - [YouGov daily question on hearing synthetic narration](https://yougov.com/en-us/daily-results/20221201-6cff8-1), 1 December 2022
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

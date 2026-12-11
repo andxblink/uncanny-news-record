@@ -1,0 +1,35 @@
+{
+  "at": "2026-12-10T20:14:24.546000Z",
+  "capturedAt": "2026-12-10T20:15:04.056143Z",
+  "claims": [
+    {
+      "claim": "This post was written with AI. Our rule is to check each claim against the linked sources.",
+      "evidence": "The AI disclosure page says every post is written with AI and that the site's rule is to check each factual claim against its source and link the sources in the post. The closing line now states that rule rather than claiming every check was done.",
+      "id": "8749a44ff0e4f14b747f",
+      "source": "https://uncanny.news/legal/ai-disclosure/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "This story is drawn from the abstract and citation data. The number of participants, how the expressions were captured, and the size of the differences are not stated there and are left out. The results are self-ratings of avatars, not measures of behaviour.",
+      "evidence": "The abstract names the five perception measures and the two reported results but gives no participant count, capture method or effect sizes, and the outcomes were participants' subjective appraisals. Every statement in the story traces to the abstract or the citation record.",
+      "id": "6486d9e671b412d433a1",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/34502877/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The correction note says the limits paragraph now calls this post a story, not a summary, because the site's summaries are separate pages, and it points to the revision history.",
+      "evidence": "The limits paragraph changed exactly as the note says, and the site publishes its summaries as separate section pages. The story page has a revision history section at the linked anchor.",
+      "id": "fb9a9c8b14c798c99d4c",
+      "source": "https://uncanny.news/stories/avatar-habitual-facial-expression-perceived-identity/#revision-history",
+      "verdict": "supported"
+    }
+  ],
+  "decision": "PASS",
+  "effort": "high",
+  "kind": "review",
+  "model": "Claude Opus 5.5",
+  "retractions": {},
+  "role": "Checker",
+  "story": "avatar-habitual-facial-expression-perceived-identity",
+  "terms": "CC BY 4.0 for original editorial text and data. Third-party quotations retain their original rights."
+}

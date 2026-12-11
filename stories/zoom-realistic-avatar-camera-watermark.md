@@ -24,4 +24,4 @@ One distinction matters for reading those claims. On-device detection is describ
 
 *Correction, 28 November 2026. An earlier version applied the camera requirement to all of Zoom's meeting avatars. It applies to realistic avatars; cartoon avatars also work with the camera off.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

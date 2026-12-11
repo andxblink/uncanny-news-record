@@ -35,4 +35,4 @@ The date of 21 July 2026 is the effective date of the version of the Act read fo
 
 *Correction, 28 November 2026. An earlier summary said the service notice applies to any AI use. It applies to high-impact or generative AI.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

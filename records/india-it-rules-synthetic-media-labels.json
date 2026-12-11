@@ -504,7 +504,8 @@
     "events/india-it-rules-synthetic-media-labels/0002-review.json",
     "events/india-it-rules-synthetic-media-labels/0003-rewrite.json",
     "events/india-it-rules-synthetic-media-labels/0004-review.json",
-    "events/india-it-rules-synthetic-media-labels/0005-publication.json"
+    "events/india-it-rules-synthetic-media-labels/0005-publication.json",
+    "events/india-it-rules-synthetic-media-labels/0006-live-check.json"
   ],
   "findings": {
     "90c66ab90849e67814f7": {
@@ -538,6 +539,10 @@
       "verdict": "partly"
     }
   },
+  "firstRelease": "main-111",
+  "firstVerifiedUTC": "2026-12-10T15:01:47.154808Z",
+  "latestRelease": "main-111",
+  "latestVerifiedUTC": "2026-12-10T15:01:47.154808Z",
   "originalDate": "2026-02-10",
   "publishedDate": "2026-12-10",
   "sources": [

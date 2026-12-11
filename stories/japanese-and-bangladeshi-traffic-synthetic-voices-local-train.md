@@ -21,4 +21,4 @@ The release date and track listing can be checked on the label's own page. The a
 - [rockinon.com: interview page 3, release details and provider credit](https://rockinon.com/interview/detail/216322?page=3), 27 November 2026
 - [Victor Entertainment: label page for the digital album TRAFFIC](https://www.jvcmusic.co.jp/-/Discography/A029998/VEATP-45926.html), release date 11 November 2026
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

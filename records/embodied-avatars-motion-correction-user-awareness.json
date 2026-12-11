@@ -299,10 +299,34 @@
         "https://uncanny.news/rss.xml"
       ],
       "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T20:14:24.546000Z",
+      "claim": "This post was written with AI. Our rule is to check each claim against the linked sources.",
+      "evidence": "The AI disclosure page says every post is written with AI and that the site's rule is to check each factual claim against its source and link the sources in the post. The closing line now states that rule rather than claiming every check was done.",
+      "id": "65953decfb92fc469853",
+      "source": "https://uncanny.news/legal/ai-disclosure/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T20:14:24.546000Z",
+      "claim": "This story relies on the abstract, the citation record and the paper's results. The abstract does not give the number of participants or the odds ratios, so none are reported here. The task involved one kind of rapid finger game, where right and wrong answers were unambiguous.",
+      "evidence": "The paper's results give the confidence medians the story reports, 7 for corrected swaps against 10 for introduced errors on a 0 to 10 scale, so naming the results as a source is accurate. The abstract gives neither the participant count nor odds ratios, the story reports neither, and the task was a fast finger game with clear right and wrong answers.",
+      "id": "1931de696956c3106d05",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9858437/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T20:14:24.546000Z",
+      "claim": "The correction note says the limits paragraph now calls this post a story, not a summary, because the site's summaries are separate pages, and that it now names the paper's results as a source, and it points to the revision history.",
+      "evidence": "The limits paragraph changed exactly as the note says, including the added results source, and the site publishes its summaries as separate section pages. The story page has a revision history section at the linked anchor.",
+      "id": "ece870cf70c083a72049",
+      "source": "https://uncanny.news/stories/embodied-avatars-motion-correction-user-awareness/#revision-history",
+      "verdict": "supported"
     }
   ],
   "checkTiming": "Independent public-copy audit; first-publication check timing unconfirmed",
-  "checker": "GPT-6.2 Astra",
+  "checker": "Claude Opus 5.5",
   "checkerEffort": "high",
   "events": [
     {
@@ -361,7 +385,8 @@
       ],
       "verdict": "Public copy verified"
     },
-    "events/embodied-avatars-motion-correction-user-awareness/0001-amendment.json"
+    "events/embodied-avatars-motion-correction-user-awareness/0001-amendment.json",
+    "events/embodied-avatars-motion-correction-user-awareness/0002-review.json"
   ],
   "findings": [
     {

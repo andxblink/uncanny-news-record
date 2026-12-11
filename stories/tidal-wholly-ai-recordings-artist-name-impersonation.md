@@ -25,4 +25,4 @@ The policy draws its line at the whole recording: fully generated tracks go, whi
 - [Tidal Magazine: Tidal's announcement on banning fully AI-generated music](https://tidal.com/magazine/article/ai-music-is-banned/1-99745), 25 November 2026
 - [Tidal Support: AI policy](https://support.tidal.com/hc/en-us/articles/48031883413521-AI-Policy), updated 24 November 2026
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

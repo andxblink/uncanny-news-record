@@ -234,10 +234,18 @@
         "https://uncanny.news/rss.xml"
       ],
       "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T09:27:58.055000Z",
+      "claim": "The closing line now reads: Our rule is to check each claim against the linked sources.",
+      "evidence": "The released text with only the old closing line swapped for the new one matches the amended story byte for byte, and the diff is that single line. The disclosure page states checking each factual claim against its source as the site's rule, which the new line repeats.",
+      "id": "dc7c831642230fb31a8a",
+      "source": "https://uncanny.news/legal/ai-disclosure/",
+      "verdict": "supported"
     }
   ],
   "checkTiming": "Independent public-copy audit; first-publication check timing unconfirmed",
-  "checker": "GPT-6.2 Astra",
+  "checker": "Claude Opus 5.5",
   "checkerEffort": "high",
   "events": [
     {
@@ -301,7 +309,8 @@
       ],
       "verdict": "Public copy verified"
     },
-    "events/older-adults-uncanny-valley-robots/0001-amendment.json"
+    "events/older-adults-uncanny-valley-robots/0001-amendment.json",
+    "events/older-adults-uncanny-valley-robots/0002-review.json"
   ],
   "findings": [
     {

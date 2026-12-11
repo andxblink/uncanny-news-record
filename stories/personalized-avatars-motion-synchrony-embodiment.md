@@ -29,4 +29,4 @@ The study is small, with 24 participants in a laboratory VR setup, and the abstr
 
 *Correction, 28 November 2026. An earlier version said both motion and appearance had to match, gave every avatar a scanned face and described agency over unmade movements without noting that ratings stayed below neutral. It also said emotion depended on motion alone and that appearance did not change the other measures.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

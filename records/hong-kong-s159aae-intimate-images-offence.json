@@ -253,7 +253,8 @@
   "checkerEffort": "high",
   "events": [
     "events/hong-kong-s159aae-intimate-images-offence/0001-draft.json",
-    "events/hong-kong-s159aae-intimate-images-offence/0002-review.json"
+    "events/hong-kong-s159aae-intimate-images-offence/0002-review.json",
+    "events/hong-kong-s159aae-intimate-images-offence/0003-rewrite.json"
   ],
   "findings": {
     "14b7d822df7c0afee05c": {
@@ -261,6 +262,8 @@
       "evidence": "The photo shows the Legislative Council chamber with curved rows of wooden desks facing the president's chair and no meeting under way. It is not empty, though: one person stands among the members' desks and three people sit at the table below the chair, so 'largely empty' would be accurate. The visual itself is abstract and complies with the house rule for intimate-image stories.",
       "flaggedAt": "2026-12-10T16:49:35.241000Z",
       "id": "14b7d822df7c0afee05c",
+      "rewrite": "events/hong-kong-s159aae-intimate-images-offence/0003-rewrite.json",
+      "rewrittenAt": "2026-12-10T16:51:58.555000Z",
       "source": "https://commons.wikimedia.org/wiki/File:Legislative_Council_Complex_2011_Chamber.JPG",
       "verdict": "partly"
     }

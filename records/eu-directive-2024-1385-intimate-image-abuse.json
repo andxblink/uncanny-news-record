@@ -1,9 +1,350 @@
 {
-  "assessments": [],
-  "events": [
-    "events/eu-directive-2024-1385-intimate-image-abuse/0001-draft.json"
+  "assessments": [
+    {
+      "checkedAt": "2026-12-10T16:48:28.572000Z",
+      "claim": "EU directive requires every member state to criminalise sexual deepfakes by June 2027",
+      "evidence": "The directive's own recitals state that, under Protocol No 22, Denmark is not taking part in its adoption and is not bound by it or subject to its application, so it does not bind every member state. The deadline of 14 June 2027 is correct, and the deepfake offence is limited to material made accessible to the public where serious harm is likely.",
+      "id": "bc45b88caf90b898faf1",
+      "source": "https://publications.europa.eu/resource/cellar/51d63356-1968-11ef-a251-01aa75ed71a1.0006.03/DOC_1",
+      "verdict": "not supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:48:28.572000Z",
+      "claim": "Article 5 of Directive (EU) 2024/1385 requires criminal penalties for sharing intimate images or sexual deepfakes without consent. National laws are due by 14 June 2027.",
+      "evidence": "Article 5(1)(a) and (b) require member states to make non-consensual public sharing of intimate material and of manipulated sexual material criminal offences, and Article 49 sets 14 June 2027 for national measures. The body spells out the serious-harm and public-access limits.",
+      "id": "492371d7055323bccca1",
+      "source": "https://publications.europa.eu/resource/cellar/51d63356-1968-11ef-a251-01aa75ed71a1.0006.03/DOC_1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:48:28.572000Z",
+      "claim": "The prospective Berlin publication date is 10 December 2026.",
+      "evidence": "The story's publication date is 10 December 2026, matching the planned Berlin publication day for this review.",
+      "id": "f38b5f9a9f6f3a238f1e",
+      "source": "https://uncanny.news/process/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:48:28.572000Z",
+      "claim": "The directive was published in the Official Journal on 24 May 2024.",
+      "evidence": "The Official Journal L series header for Directive 2024/1385 is dated 24.5.2024.",
+      "id": "a4ecf074921fadc56226",
+      "source": "https://publications.europa.eu/resource/cellar/51d63356-1968-11ef-a251-01aa75ed71a1.0006.03/DOC_1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:48:28.572000Z",
+      "claim": "Every EU member state has to make it a crime to share intimate images without consent and to make and share fake sexual images or videos of a real person.",
+      "evidence": "Recital text in the directive says Denmark is not bound by it or subject to its application, so the obligation does not extend to every EU member state. Ireland opted in, so the duty applies to 26 of the 27 member states.",
+      "id": "6604bb2c00ec14a92b66",
+      "source": "https://publications.europa.eu/resource/cellar/51d63356-1968-11ef-a251-01aa75ed71a1.0006.03/DOC_1",
+      "verdict": "not supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:48:28.572000Z",
+      "claim": "The rule is Article 5 of Directive (EU) 2024/1385 on combating violence against women and domestic violence.",
+      "evidence": "Article 5 of the directive is titled 'Non-consensual sharing of intimate or manipulated material', and the directive's full title concerns combating violence against women and domestic violence.",
+      "id": "ca61ec078f3ca4ac1625",
+      "source": "https://publications.europa.eu/resource/cellar/51d63356-1968-11ef-a251-01aa75ed71a1.0006.03/DOC_1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:48:28.572000Z",
+      "claim": "Member states must have the national laws in force by 14 June 2027.",
+      "evidence": "Article 49(1) requires member states to bring the necessary laws, regulations and administrative provisions into force by 14 June 2027.",
+      "id": "2611a938d1f74ec42971",
+      "source": "https://publications.europa.eu/resource/cellar/51d63356-1968-11ef-a251-01aa75ed71a1.0006.03/DOC_1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:48:28.572000Z",
+      "claim": "The Official Journal text records the European Parliament's position of 24 April 2024 and the Council's decision of 7 May 2024.",
+      "evidence": "Footnote 2 of the directive refers to the Parliament's position of 24 April 2024 and the Council's decision of 7 May 2024.",
+      "id": "2d36d45a062efbd03637",
+      "source": "https://publications.europa.eu/resource/cellar/51d63356-1968-11ef-a251-01aa75ed71a1.0006.03/DOC_1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:48:28.572000Z",
+      "claim": "The directive was signed on 14 May 2024.",
+      "evidence": "The directive is dated 14 May 2024 and closes with 'Done at Brussels, 14 May 2024', signed for Parliament and Council.",
+      "id": "a2b51e1ea949b1478c69",
+      "source": "https://publications.europa.eu/resource/cellar/51d63356-1968-11ef-a251-01aa75ed71a1.0006.03/DOC_1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:48:28.572000Z",
+      "claim": "Under Article 50 it entered into force on the twentieth day after publication, which was 13 June 2024.",
+      "evidence": "Article 50 sets entry into force on the twentieth day following publication; counting twenty days from publication on 24 May 2024 gives 13 June 2024.",
+      "id": "aa5abe62d3daecc94422",
+      "source": "https://publications.europa.eu/resource/cellar/51d63356-1968-11ef-a251-01aa75ed71a1.0006.03/DOC_1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:48:28.572000Z",
+      "claim": "A directive is addressed to the member states (Article 51), which must pass their own laws by the Article 49 deadline and send their texts to the Commission.",
+      "evidence": "Article 51 addresses the directive to the member states in accordance with the Treaties, recital 15 notes a directive binds member states as to the result, and Article 49(2) requires them to communicate national measures to the Commission.",
+      "id": "bb3f3055a90c96e61117",
+      "source": "https://publications.europa.eu/resource/cellar/51d63356-1968-11ef-a251-01aa75ed71a1.0006.03/DOC_1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:48:28.572000Z",
+      "claim": "Article 5 is titled 'Non-consensual sharing of intimate or manipulated material' and lists three intentional acts that must be criminal offences.",
+      "evidence": "Article 5(1) requires that the listed intentional conduct, in points (a), (b) and (c), is punishable as a criminal offence.",
+      "id": "42e7f34bd9d5533a9c92",
+      "source": "https://publications.europa.eu/resource/cellar/51d63356-1968-11ef-a251-01aa75ed71a1.0006.03/DOC_1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:48:28.572000Z",
+      "claim": "Making images, videos or similar material showing sexually explicit activities or a person's intimate parts accessible to the public through ICT without consent.",
+      "evidence": "Article 5(1)(a) covers making such material accessible to the public by means of ICT without the person's consent.",
+      "id": "91c1f00ac910f5c7dfc5",
+      "source": "https://publications.europa.eu/resource/cellar/51d63356-1968-11ef-a251-01aa75ed71a1.0006.03/DOC_1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:48:28.572000Z",
+      "claim": "'Producing, manipulating or altering and subsequently making accessible to the public' material that makes it appear a person is engaged in sexually explicit activities, without consent.",
+      "evidence": "The quoted words match Article 5(1)(b), which covers material making it appear as though a person is engaged in sexually explicit activities, made public without consent.",
+      "id": "f1b1c248aa903c0e943d",
+      "source": "https://publications.europa.eu/resource/cellar/51d63356-1968-11ef-a251-01aa75ed71a1.0006.03/DOC_1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:48:28.572000Z",
+      "claim": "Threatening either act to force a person to do, accept or refrain from something.",
+      "evidence": "Article 5(1)(c) covers threatening the conduct in points (a) or (b) to coerce a person to do, acquiesce to or refrain from a certain act.",
+      "id": "80ebc64ae9fed02ca166",
+      "source": "https://publications.europa.eu/resource/cellar/51d63356-1968-11ef-a251-01aa75ed71a1.0006.03/DOC_1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:48:28.572000Z",
+      "claim": "The first two offences apply only where the conduct 'is likely to cause serious harm' to the person.",
+      "evidence": "Both Article 5(1)(a) and (b) end with the condition that the conduct is likely to cause serious harm to that person.",
+      "id": "cafac81a56ac0f50b49e",
+      "source": "https://publications.europa.eu/resource/cellar/51d63356-1968-11ef-a251-01aa75ed71a1.0006.03/DOC_1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:48:28.572000Z",
+      "claim": "Recital 19 says the second offence covers editing 'including by means of artificial intelligence' and the making of deepfakes that 'appreciably resemble an existing person' and 'would falsely appear to other persons to be authentic or truthful'.",
+      "evidence": "Recital 19 covers image editing including by means of artificial intelligence and the fabrication of deepfakes where the material appreciably resembles an existing person and would falsely appear authentic or truthful.",
+      "id": "96d91df7068e1c6eb17e",
+      "source": "https://publications.europa.eu/resource/cellar/51d63356-1968-11ef-a251-01aa75ed71a1.0006.03/DOC_1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:48:28.572000Z",
+      "claim": "Recital 19 says sharing is covered whether or not the person agreed to the material being made or had sent it to someone.",
+      "evidence": "Recital 19 says the offence applies irrespective of whether the victim consented to the generation of the material or might have transmitted it to a particular person.",
+      "id": "4f29f1db2be6a42e6548",
+      "source": "https://publications.europa.eu/resource/cellar/51d63356-1968-11ef-a251-01aa75ed71a1.0006.03/DOC_1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:48:28.572000Z",
+      "claim": "Under Article 10 these offences must be punishable by a maximum prison term of at least one year.",
+      "evidence": "Article 10(4) requires the Article 5 offences to be punishable by a maximum term of imprisonment of at least one year.",
+      "id": "84dbe30fb27a385449f3",
+      "source": "https://publications.europa.eu/resource/cellar/51d63356-1968-11ef-a251-01aa75ed71a1.0006.03/DOC_1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:48:28.572000Z",
+      "claim": "Article 23 requires such material online to be 'promptly removed' or access disabled, including through binding orders authorities can send to hosting services.",
+      "evidence": "Article 23(1) and (2) require prompt removal or disabling of access, including binding legal orders from competent authorities addressed to hosting service providers.",
+      "id": "f613693ae0fa3aa83817",
+      "source": "https://publications.europa.eu/resource/cellar/51d63356-1968-11ef-a251-01aa75ed71a1.0006.03/DOC_1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:48:28.572000Z",
+      "claim": null,
+      "evidence": null,
+      "id": "4c42e998095c765e0c3f",
+      "source": "https://publications.europa.eu/resource/cellar/51d63356-1968-11ef-a251-01aa75ed71a1.0006.03/DOC_1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:48:28.572000Z",
+      "claim": "Under Article 14 victims must be able to report these offences online and submit evidence that way.",
+      "evidence": "Article 14(1) requires online or other secure ICT reporting at least for the Article 5 to 8 cybercrimes, including the possibility to submit evidence that way.",
+      "id": "856fa356cb941ef0c801",
+      "source": "https://publications.europa.eu/resource/cellar/51d63356-1968-11ef-a251-01aa75ed71a1.0006.03/DOC_1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:48:28.572000Z",
+      "claim": "Article 24 gives victims the right to claim full compensation from offenders.",
+      "evidence": "Article 24(1) gives victims the right to claim, in accordance with national law, full compensation from offenders.",
+      "id": "82482e9c9bb0e6a3284f",
+      "source": "https://publications.europa.eu/resource/cellar/51d63356-1968-11ef-a251-01aa75ed71a1.0006.03/DOC_1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:48:28.572000Z",
+      "claim": "Article 25 requires specialist support, including help on documenting the offence and on remedies for having content removed.",
+      "evidence": "Article 25(1)(d) requires support for victims of the Article 5 to 8 cybercrimes, including on how to document the crime and on remedies to remove online content.",
+      "id": "e1724e38074dc0087dc9",
+      "source": "https://publications.europa.eu/resource/cellar/51d63356-1968-11ef-a251-01aa75ed71a1.0006.03/DOC_1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:48:28.572000Z",
+      "claim": "The directive defines a victim as 'any person, regardless of their gender' (Article 2).",
+      "evidence": "Article 2(c) defines a victim as any person, regardless of their gender, who has suffered harm directly caused by violence against women or domestic violence.",
+      "id": "6d41e06cdddae767a1c6",
+      "source": "https://publications.europa.eu/resource/cellar/51d63356-1968-11ef-a251-01aa75ed71a1.0006.03/DOC_1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:48:28.572000Z",
+      "claim": "Recital 12 states that women and girls are 'disproportionately affected' by the forms of violence the directive covers, 'as confirmed by data and studies'.",
+      "evidence": "Recital 12 says women and girls are disproportionately affected, as confirmed by data and studies, and that other persons also fall victim and benefit from the same measures; the claim comes from the law's own text.",
+      "id": "40e08a513c72a4956f04",
+      "source": "https://publications.europa.eu/resource/cellar/51d63356-1968-11ef-a251-01aa75ed71a1.0006.03/DOC_1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:48:28.572000Z",
+      "claim": "The deepfake offence covers making a sexual deepfake only if it is then made accessible to the public, which recital 18 describes as 'potentially reaching a number of persons'.",
+      "evidence": "Article 5(1)(b) requires subsequent public access, and recital 18 says accessible to the public refers to potentially reaching a number of persons.",
+      "id": "e25ea79967f021bbfe74",
+      "source": "https://publications.europa.eu/resource/cellar/51d63356-1968-11ef-a251-01aa75ed71a1.0006.03/DOC_1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:48:28.572000Z",
+      "claim": "Article 5(2) says the offences are without prejudice to freedom of expression and of the arts and sciences.",
+      "evidence": "Article 5(2) says points (a) and (b) apply without prejudice to principles of freedom of expression and information and the freedom of the arts and sciences.",
+      "id": "e9d4d76265a2b4569144",
+      "source": "https://publications.europa.eu/resource/cellar/51d63356-1968-11ef-a251-01aa75ed71a1.0006.03/DOC_1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:48:28.572000Z",
+      "claim": "Recital 18 says member states may adopt stricter criminal rules.",
+      "evidence": "Recital 18 says the directive is a minimum framework and member states are free to adopt or maintain more stringent criminal rules.",
+      "id": "9672595c89b510969c0a",
+      "source": "https://publications.europa.eu/resource/cellar/51d63356-1968-11ef-a251-01aa75ed71a1.0006.03/DOC_1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:48:28.572000Z",
+      "claim": "National laws are still being drafted.",
+      "evidence": "The linked source shows only Germany's position, where a draft was out for consultation; the story links no source on the state of transposition in other member states.",
+      "id": "86b4c218d0d1d43d553a",
+      "source": "https://dserver.bundestag.de/btd/21/073/2107330.pdf",
+      "verdict": "partly"
+    },
+    {
+      "checkedAt": "2026-12-10T16:48:28.572000Z",
+      "claim": "The German federal government's answer to a parliamentary question was published on 24 July 2026.",
+      "evidence": "Bundestag printed paper 21/7330, the government's answer to minor interpellation 21/7054, is dated 24.07.2026; it was sent by the justice ministry on 23 July 2026.",
+      "id": "7843f135a9963ab88500",
+      "source": "https://dserver.bundestag.de/btd/21/073/2107330.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:48:28.572000Z",
+      "claim": "The answer lists a draft law 'zur Stärkung des zivilrechtlichen und strafrechtlichen Schutzes vor digitaler Gewalt' among its transposition bills.",
+      "evidence": "In its answer to question 2 the government lists this draft among the legislative projects initiated where current law does not yet meet the directive.",
+      "id": "531d46b21f41419aa7cd",
+      "source": "https://dserver.bundestag.de/btd/21/073/2107330.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:48:28.572000Z",
+      "claim": "The draft went to ministries, the federal states and associations in April and the justice ministry is reviewing their comments.",
+      "evidence": "The answer to question 4 says the draft was sent in April to the ministries, the Länder and associations and that the justice ministry is evaluating the comments received.",
+      "id": "2c6b4cb59371f8a173ac",
+      "source": "https://dserver.bundestag.de/btd/21/073/2107330.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:48:28.572000Z",
+      "claim": "Asked whether passage before 14 June 2027 was assured, the government replied that the timetable is for the Bundestag to decide.",
+      "evidence": "Question 1 asked about the timetable and whether adoption before 14 June 2027 was assured; the answer says the course and timing of the parliamentary procedure are for the Bundestag.",
+      "id": "e387fbc656803e3c4d31",
+      "source": "https://dserver.bundestag.de/btd/21/073/2107330.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:48:28.572000Z",
+      "claim": "The EU has a separate labelling duty for deepfakes in Article 50 of the AI Act.",
+      "evidence": "Article 50(4) of Regulation (EU) 2024/1689 requires deployers of AI systems that generate or manipulate deepfake content to disclose that it is artificially generated or manipulated.",
+      "id": "ebc445448dffeffbd451",
+      "source": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:48:28.572000Z",
+      "claim": "The UK, outside the EU, is gathering evidence on image-based abuse that current law does not cover.",
+      "evidence": "The Ministry of Justice call for evidence seeks to identify online misogynistic image-based abuse not already covered by criminal law and closes on 31 January 2027.",
+      "id": "9504cd92f7e8314b236b",
+      "source": "https://www.gov.uk/government/calls-for-evidence/online-misogynistic-image-based-abuse",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:48:28.572000Z",
+      "claim": "The lead image shows the empty plenary chamber of the European Parliament in Strasbourg, seats curving towards the podium, in an edge-filter treatment with light outlines on black.",
+      "evidence": "The Commons file shows the European Parliament chamber in Strasbourg, and the lead image matches the alt text: empty curved rows of seats and the podium in light outlines on black. It shows no people and nothing sexualised.",
+      "id": "11694fb7708dbf33bcfd",
+      "source": "https://commons.wikimedia.org/wiki/File:European_Parliament_empty_plenary_Strasbourg_neon.jpg",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:48:28.572000Z",
+      "claim": "Photo by Alfredovic, CC BY-SA 3.0, via Wikimedia Commons, cropped.",
+      "evidence": "The Commons page names Alfredovic as author of this own work and licenses it under CC BY-SA 3.0; the lead image is a crop of the wider original.",
+      "id": "b3461acb874904449a88",
+      "source": "https://commons.wikimedia.org/wiki/File:European_Parliament_empty_plenary_Strasbourg_neon.jpg",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:48:28.572000Z",
+      "claim": "The sources list names Directive (EU) 2024/1385 on EUR-Lex and the Publications Office, 24 May 2024, and Bundestag Drucksache 21/7330, 24 July 2026.",
+      "evidence": "The Publications Office text carries the ELI identifier that the EUR-Lex link resolves to, and it is dated 24 May 2024; EUR-Lex itself refused automated fetching, so the same official text was read there. The Bundestag paper is dated 24 July 2026.",
+      "id": "3653b49fcdeeae550657",
+      "source": "https://publications.europa.eu/resource/cellar/51d63356-1968-11ef-a251-01aa75ed71a1.0006.03/DOC_1",
+      "verdict": "supported"
+    }
   ],
-  "findings": {},
+  "checker": "Claude Opus 5.5",
+  "checkerEffort": "high",
+  "events": [
+    "events/eu-directive-2024-1385-intimate-image-abuse/0001-draft.json",
+    "events/eu-directive-2024-1385-intimate-image-abuse/0002-review.json"
+  ],
+  "findings": {
+    "6604bb2c00ec14a92b66": {
+      "claim": "Every EU member state has to make it a crime to share intimate images without consent and to make and share fake sexual images or videos of a real person.",
+      "evidence": "Recital text in the directive says Denmark is not bound by it or subject to its application, so the obligation does not extend to every EU member state. Ireland opted in, so the duty applies to 26 of the 27 member states.",
+      "flaggedAt": "2026-12-10T16:48:28.572000Z",
+      "id": "6604bb2c00ec14a92b66",
+      "source": "https://publications.europa.eu/resource/cellar/51d63356-1968-11ef-a251-01aa75ed71a1.0006.03/DOC_1",
+      "verdict": "not supported"
+    },
+    "86b4c218d0d1d43d553a": {
+      "claim": "National laws are still being drafted.",
+      "evidence": "The linked source shows only Germany's position, where a draft was out for consultation; the story links no source on the state of transposition in other member states.",
+      "flaggedAt": "2026-12-10T16:48:28.572000Z",
+      "id": "86b4c218d0d1d43d553a",
+      "source": "https://dserver.bundestag.de/btd/21/073/2107330.pdf",
+      "verdict": "partly"
+    },
+    "bc45b88caf90b898faf1": {
+      "claim": "EU directive requires every member state to criminalise sexual deepfakes by June 2027",
+      "evidence": "The directive's own recitals state that, under Protocol No 22, Denmark is not taking part in its adoption and is not bound by it or subject to its application, so it does not bind every member state. The deadline of 14 June 2027 is correct, and the deepfake offence is limited to material made accessible to the public where serious harm is likely.",
+      "flaggedAt": "2026-12-10T16:48:28.572000Z",
+      "id": "bc45b88caf90b898faf1",
+      "source": "https://publications.europa.eu/resource/cellar/51d63356-1968-11ef-a251-01aa75ed71a1.0006.03/DOC_1",
+      "verdict": "not supported"
+    }
+  },
   "originalDate": "2024-05-24",
   "publishedDate": "2026-12-10",
   "sources": [

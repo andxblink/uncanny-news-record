@@ -26,4 +26,4 @@ The case shows how a deepfake technique can enter a prestige drama as ordinary c
 
 - [Framestore: The Crown Season 4](https://framestore.com/work/crown-season-4), project page, undated
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

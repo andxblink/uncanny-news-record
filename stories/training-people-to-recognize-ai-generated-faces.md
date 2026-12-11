@@ -31,4 +31,4 @@ The main sample was small, at 45 people, and the abstract does not say which gen
 - [PNAS: Training humans to detect AI-generated faces](https://doi.org/10.1073/pnas.2602122123), 29 June 2026
 - [PubMed: abstract record of the same article](https://pubmed.ncbi.nlm.nih.gov/42372163/), 29 June 2026
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

@@ -36,4 +36,4 @@ This study points to two concrete, measurable features linked to how well faces 
 
 *Correction, 28 November 2026. An earlier version said both features caused better memory in both experiments. The virtual-face result is an association, and in the edited photos only removing eye reflections had a significant effect. An unsupported claim was also removed.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

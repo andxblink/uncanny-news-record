@@ -35,4 +35,4 @@ After watching each signer produce a short phrase, participants rated their own 
 
 *Correction, 28 November 2026. An earlier version overstated the age-of-acquisition findings, repeated the abstract's summary without the table's mixed results and said the stimuli were single signs only.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

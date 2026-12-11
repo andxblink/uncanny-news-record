@@ -28,4 +28,4 @@ The 2024 study also differs in design from the Reuters Institute's later generat
 
 - [Reuters Institute: Public attitudes towards the use of AI in journalism, Digital News Report 2024](https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2024/public-attitudes-towards-use-ai-and-journalism), 17 June 2024
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

@@ -33,4 +33,4 @@ For anyone judging whether a synthetic person feels right, the point is that rea
 
 *Correction, 28 November 2026. An earlier version listed cloned voices among the kinds of voice the study's framework covers. The study tested recorded human and synthetic speech.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

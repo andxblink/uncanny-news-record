@@ -1031,6 +1031,318 @@
       "id": "d0f2323dfaa34b067de0",
       "source": "https://arxiv.org/pdf/2611.05638v1",
       "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:40.776000Z",
+      "claim": "VIPBench: listeners often hear a voice clone as a different person",
+      "evidence": "Table 10 shows 40.7% of responses to a real recording paired with a clone of the same speaker contradicted the same-speaker label, the highest share of any pair type.",
+      "id": "e7620c914fdb355a64ea",
+      "source": "https://arxiv.org/pdf/2611.05638v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:40.776000Z",
+      "claim": "A Northwestern benchmark of 124,876 listener judgments finds that voice clones split listeners and that speaker models only partly match human hearing.",
+      "evidence": "Both authors are at Northwestern University, the abstract gives 124,876 judgments, and it reports that no model reaches the noise ceiling, with the best at 61% of the explainable variance.",
+      "id": "2c41bcb2d1e4a584abe1",
+      "source": "https://arxiv.org/pdf/2611.05638v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:40.776000Z",
+      "claim": "The Berlin publication date is 6 December 2026.",
+      "evidence": "The revision history records the first public verification on 6 December 2026 at 06:13 UTC, which is 07:13 on 6 December in Berlin. The page shows the same published date.",
+      "id": "dd282e4a7ca0862c8b23",
+      "source": "https://uncanny.news/stories/vipbench-perceived-voice-identity/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:40.776000Z",
+      "claim": "The original date is 6 May 2026, the dataset's first release.",
+      "evidence": "The changelog dates the initial release v1.0 to 6 May 2026. The dataset's public commit history on Hugging Face shows the v1.0 files uploaded on 5 and 6 May 2026.",
+      "id": "b7c92f7554a97208f563",
+      "source": "https://huggingface.co/datasets/sendfuze/vipbench/blob/main/CHANGELOG.md",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:40.776000Z",
+      "claim": "Chart: share of listener answers contradicting who spoke is 9.5% for same recording two parts, 30.9% same person two recordings, 40.7% real person and their clone, 25.8% two different people, 27.4% real person and another's clone.",
+      "evidence": "Table 10's responses-against-label column gives exactly 9.5%, 30.9%, 40.7%, 25.8% and 27.4% for types 1 to 5. The drawn bar lengths are proportional to these values.",
+      "id": "9e1a247da0cfffd5da56",
+      "source": "https://arxiv.org/pdf/2611.05638v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:40.776000Z",
+      "claim": "Chart note: 43,390 answers on these pair types; voice blends left out.",
+      "evidence": "Table 2 lists 3,676, 15,988, 4,024, 15,675 and 4,027 judgments for types 1 to 5, which sum to 43,390. Morphs (type 6) have no metadata label and are excluded from Table 10's shares.",
+      "id": "2b2b1c53bf294d77c344",
+      "source": "https://arxiv.org/pdf/2611.05638v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:40.776000Z",
+      "claim": "Image alt describes the chart title, the five shares by pair type and the 43,390-answer note.",
+      "evidence": "The alt text repeats the chart's title, subtitle, all five labels and values, and its footnote exactly as drawn.",
+      "id": "9180c700d617414e1f24",
+      "source": "https://uncanny.news/stories/vipbench-perceived-voice-identity/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:40.776000Z",
+      "claim": "Chart by uncanny.news using data from Tang and Groh, VIPBench (arXiv), linked to the paper PDF.",
+      "evidence": "The chart's figures come from Table 10 of the linked paper by Xudong Tang and Matthew Groh, and the chart footer names that table.",
+      "id": "d0f2323dfaa34b067de0",
+      "source": "https://arxiv.org/pdf/2611.05638v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:40.776000Z",
+      "claim": "Listeners said a real recording and a clone of the same person were different people in 41 percent of answers.",
+      "evidence": "The abstract says that in 41% of responses listeners judged a clone and a real recording of the same speaker to be different people.",
+      "id": "96bd22b147be013e73ba",
+      "source": "https://arxiv.org/pdf/2611.05638v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:40.776000Z",
+      "claim": "VIPBench was built by Xudong Tang and Matthew Groh of Northwestern University.",
+      "evidence": "The title page lists Xudong Tang, Department of Computer Science, and Matthew Groh, Kellogg School of Management, both at Northwestern University.",
+      "id": "7daa40a442112f12290d",
+      "source": "https://arxiv.org/pdf/2611.05638v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:40.776000Z",
+      "claim": "The paper was posted to arXiv on 3 November 2026 for the NeurIPS 2026 conference.",
+      "evidence": "The arXiv submission history lists version 1 on 3 November 2026, and the comments say it was accepted at NeurIPS 2026, Track on Evaluations and Datasets.",
+      "id": "e8bd05f4cddbf210c8f0",
+      "source": "https://arxiv.org/abs/2611.05638v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:40.776000Z",
+      "claim": "The data was first released on 6 May 2026 and expanded on 30 September, according to its changelog.",
+      "evidence": "The changelog dates v1.0 to 6 May 2026 and v1.1, which adds a CosyVoice 2 extension subset and new embeddings, to 30 September 2026.",
+      "id": "cf407aaad4afc8c5639f",
+      "source": "https://huggingface.co/datasets/sendfuze/vipbench/blob/main/CHANGELOG.md",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:40.776000Z",
+      "claim": "The team recruited 1,290 English-speaking listeners through Centaur AI, a platform that recruits and pays participants.",
+      "evidence": "Section 3.2 says 1,290 English-speaking listeners were recruited through the Centaur AI platform, which administers recruitment, screening and performance-based compensation.",
+      "id": "8575917c57e702198fe1",
+      "source": "https://arxiv.org/pdf/2611.05638v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:40.776000Z",
+      "claim": "Of the 1,258 who filled in a questionnaire, two thirds were women and most were 18 to 34.",
+      "evidence": "Section 3.2 says 1,258 listeners answered the questionnaire, 67% are female and 68% are 18 to 34 years old.",
+      "id": "aaee68c344d1e31975a1",
+      "source": "https://arxiv.org/pdf/2611.05638v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:40.776000Z",
+      "claim": "In each trial a listener heard one recording, a short beep, then a second recording, and answered whether the same person spoke.",
+      "evidence": "The protocol plays the reference recording, silence, a half-second beep, silence and the comparison recording, then asks whether both came from the same speaker.",
+      "id": "5bd7b26d25d31cd1168e",
+      "source": "https://arxiv.org/pdf/2611.05638v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:40.776000Z",
+      "claim": "They gave 124,876 answers on 9,800 pairs.",
+      "evidence": "The abstract gives 124,876 same-or-different judgments on 9,800 recording pairs.",
+      "id": "94f4c5163008b58b7a7c",
+      "source": "https://arxiv.org/pdf/2611.05638v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:40.776000Z",
+      "claim": "The voices belong to 100 public figures speaking American English, balanced across gender, two age brackets and five dialect groups such as Southern American and New York City English.",
+      "evidence": "Section 3.1 stratifies 100 celebrity speakers by five sociophonetic groups including New York City and Southern American English, two genders and two age brackets, and the limitations call them public figures who speak American English.",
+      "id": "a34b687dc2e192b72b01",
+      "source": "https://arxiv.org/pdf/2611.05638v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:40.776000Z",
+      "claim": "Real recordings came from interviews and podcasts on YouTube.",
+      "evidence": "Section 3.1 says the real recordings are excerpts from publicly available interviews and podcasts on YouTube.",
+      "id": "5bed498908dc4106b993",
+      "source": "https://arxiv.org/pdf/2611.05638v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:40.776000Z",
+      "claim": "Clones and voice blends mixing two people's voices were made with Cartesia Sonic 3, commercial text-to-speech software.",
+      "evidence": "Section 3.1 says clones were generated with Cartesia Sonic 3, a commercial TTS system, and morphs with its voice-mixing feature blending two speakers.",
+      "id": "df4d9347e8d6cfce95d0",
+      "source": "https://arxiv.org/pdf/2611.05638v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:40.776000Z",
+      "claim": "Cloning public figures' voices was approved by an institutional review board, and listeners gave consent.",
+      "evidence": "Section 3.1 cites an IRB protocol approving the use of public figures' voices for cloning, and Section 9.3 says listeners gave consent on the Centaur platform.",
+      "id": "85731ce87b762e60a444",
+      "source": "https://arxiv.org/pdf/2611.05638v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:40.776000Z",
+      "claim": "Given two different real recordings of the same person, listeners answered different 31 percent of the time.",
+      "evidence": "Table 10 gives 30.9% of responses against the label for type 2, same speaker with a different real recording.",
+      "id": "d5f97fe42821fdf6d9e5",
+      "source": "https://arxiv.org/pdf/2611.05638v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:40.776000Z",
+      "claim": "For a real recording and a clone of that person, the figure was 41 percent.",
+      "evidence": "Table 10 gives 40.7% for type 3, same speaker with an AI voice clone.",
+      "id": "e365372329f78aea2092",
+      "source": "https://arxiv.org/pdf/2611.05638v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:40.776000Z",
+      "claim": "By pair, the majority judged the clone to be someone else on 26 percent of the 400 clone pairs, with a tie on another 16 percent.",
+      "evidence": "Section 3.3 and Table 10 report the majority answering different on 26% of the 400 same-speaker clone pairs and a tied vote on another 15.8%.",
+      "id": "898bc56ef63ca2ff6ee2",
+      "source": "https://arxiv.org/pdf/2611.05638v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:40.776000Z",
+      "claim": "The authors write that a bank system trained only on who produced each recording would likely accept clones as the customer.",
+      "evidence": "The introduction says a bank's voice authentication system trained on metadata alone would likely accept clones as the customer.",
+      "id": "eb1939df583ce65db88b",
+      "source": "https://arxiv.org/pdf/2611.05638v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:40.776000Z",
+      "claim": "The study measured listener answers and model scores, not login decisions.",
+      "evidence": "The four tasks compare model cosine similarities with listener judgments, and no authentication system is tested.",
+      "id": "6d7a50cad9412f42cb1f",
+      "source": "https://arxiv.org/pdf/2611.05638v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:40.776000Z",
+      "claim": "The team tested eleven public speech models on how well similarity scores predicted the share of listeners answering same.",
+      "evidence": "The paper evaluates eleven publicly available models, and Task 1 measures how well cosine similarity predicts P(same), the share of same responses.",
+      "id": "08bbc7ab2a16693e73ee",
+      "source": "https://arxiv.org/pdf/2611.05638v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:40.776000Z",
+      "claim": "Because listeners disagree, no model can predict them perfectly; the authors estimate this limit as the noise ceiling, and no model reached it.",
+      "evidence": "Section 3.4 defines the noise ceiling from split-half listener reliability, and the abstract says no model reaches it.",
+      "id": "3531a50de628715d37fe",
+      "source": "https://arxiv.org/pdf/2611.05638v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:40.776000Z",
+      "claim": "The best model, resemblyzer, distributed as a Python package, got 61 percent of the way.",
+      "evidence": "Table 4 gives resemblyzer the highest r and R squared at 0.609 of the ceiling, and Table 14 lists its source as resemblyzer (pip).",
+      "id": "a9b735809c2202a5f3ea",
+      "source": "https://arxiv.org/pdf/2611.05638v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:40.776000Z",
+      "claim": "Resemblyzer agreed with the listener majority more often than 72 percent of the 806 listeners who judged at least 10 pairs.",
+      "evidence": "Section 7 computes agreement for the 806 listeners with at least 10 trials and says resemblyzer's 0.79 agreement exceeds what 72% of them reach.",
+      "id": "edbdf246595f18a4401a",
+      "source": "https://arxiv.org/pdf/2611.05638v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:40.776000Z",
+      "claim": "Models trained on speaker labels matched listeners better than models that learned from unlabelled speech.",
+      "evidence": "Table 4 shows every supervised model above every self-supervised model in Task 1, and the abstract states this finding.",
+      "id": "1be959cfb6b723c593c6",
+      "source": "https://arxiv.org/pdf/2611.05638v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:40.776000Z",
+      "claim": "Within the labelled group, speaker-naming accuracy did not decide which model best matched listeners.",
+      "evidence": "The abstract says a model with a 12% error rate on speaker labels aligns with listeners as well as models with error rates below 2%.",
+      "id": "537a207446bf554f03d0",
+      "source": "https://arxiv.org/pdf/2611.05638v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:40.776000Z",
+      "claim": "On pairs of real recordings resemblyzer got about 12 percent wrong at its balanced setting, four other models below 2 percent, and none of those matched listeners better than resemblyzer.",
+      "evidence": "Table 15 gives equal error rates on the 800 real-recording pairs of 12.0% for resemblyzer and 1.5% to 1.9% for WeSpeaker, TitaNet, ECAPA-TDNN and RawNet3. Table 4 shows all four with lower Task 1 correlation than resemblyzer.",
+      "id": "3c40b315c1eeb90d22ca",
+      "source": "https://arxiv.org/pdf/2611.05638v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:40.776000Z",
+      "claim": null,
+      "evidence": null,
+      "id": "960933d8c0ab3367f5d1",
+      "source": "https://arxiv.org/pdf/2611.05638v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:40.776000Z",
+      "claim": "Every clone and blend in the main set came from one commercial system, and a smaller check with a second system was too small to settle whether a key result depends on it.",
+      "evidence": "Section 9.2 says all clones and morphs come from a single commercial system, so the Task 4 slope ratio may be system-specific, and the CosyVoice 2 subset is too small to resolve this.",
+      "id": "b33606df27afd7f3cfa8",
+      "source": "https://arxiv.org/pdf/2611.05638v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:40.776000Z",
+      "claim": "The authors note knowing which clones listeners accept could help fraudulent calls, and they publish no guidance on making clones more convincing.",
+      "evidence": "Section 9.3 states the fraud risk and says the authors do not release guidance for making voice clones that listeners accept more often.",
+      "id": "b66b0b88c6e707f301b8",
+      "source": "https://arxiv.org/pdf/2611.05638v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:40.776000Z",
+      "claim": "The paper acknowledges funding and support from VeryAI and states no competing interests.",
+      "evidence": "The acknowledgments thank VeryAI for funding and support and declare no competing interests.",
+      "id": "c51cb6588a916d9258b4",
+      "source": "https://arxiv.org/pdf/2611.05638v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:40.776000Z",
+      "claim": "Source list: arXiv record, 3 November 2026.",
+      "evidence": "The linked arXiv record shows version 1 submitted on 3 November 2026.",
+      "id": "dc677d6aa678a5446d80",
+      "source": "https://arxiv.org/abs/2611.05638v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:40.776000Z",
+      "claim": "Source list: Tang, Groh PDF, 3 November 2026.",
+      "evidence": "The linked PDF is version 1 of the paper, stamped 3 Nov 2026.",
+      "id": "bcd2bc755b64da8c83ff",
+      "source": "https://arxiv.org/pdf/2611.05638v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:40.776000Z",
+      "claim": "Source list: Hugging Face changelog with v1.0 on 6 May 2026 and v1.2 on 3 November 2026.",
+      "evidence": "The changelog lists v1.0 dated 2026-05-06 and v1.2 dated 2026-11-03.",
+      "id": "6469fc0e0886685400fd",
+      "source": "https://huggingface.co/datasets/sendfuze/vipbench/blob/main/CHANGELOG.md",
+      "verdict": "supported"
     }
   ],
   "checker": "Claude Opus 5.5",
@@ -1046,7 +1358,8 @@
     "events/vipbench-perceived-voice-identity/0008-review.json",
     "events/vipbench-perceived-voice-identity/0009-publication.json",
     "events/vipbench-perceived-voice-identity/0010-live-check.json",
-    "events/vipbench-perceived-voice-identity/0011-rewrite.json"
+    "events/vipbench-perceived-voice-identity/0011-rewrite.json",
+    "events/vipbench-perceived-voice-identity/0012-review.json"
   ],
   "findings": {
     "08bbc7ab2a16693e73ee": {

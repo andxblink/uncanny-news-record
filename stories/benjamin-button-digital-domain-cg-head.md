@@ -32,4 +32,4 @@ The photo of Pitt above was taken at an unrelated 2019 premiere.
 
 *Correction, 28 November 2026. An unsupported claim about later debates was replaced.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

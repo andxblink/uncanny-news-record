@@ -33,4 +33,4 @@ For anyone weighing whether a synthetic character will look real enough, the fin
 
 *Correction, 28 November 2026. An earlier version contrasted acceptability with eeriness, which the study did not rate, and attributed Mori's prediction to a common assumption.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

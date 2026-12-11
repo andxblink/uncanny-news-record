@@ -432,7 +432,8 @@
     "events/quebec-cest-expert-committee-malicious-deepfakes/0002-review.json",
     "events/quebec-cest-expert-committee-malicious-deepfakes/0003-rewrite.json",
     "events/quebec-cest-expert-committee-malicious-deepfakes/0004-review.json",
-    "events/quebec-cest-expert-committee-malicious-deepfakes/0005-publication.json"
+    "events/quebec-cest-expert-committee-malicious-deepfakes/0005-publication.json",
+    "events/quebec-cest-expert-committee-malicious-deepfakes/0006-live-check.json"
   ],
   "findings": {
     "599e74e3297a9a4141ef": {
@@ -446,6 +447,10 @@
       "verdict": "partly"
     }
   },
+  "firstRelease": "main-111",
+  "firstVerifiedUTC": "2026-12-10T15:01:47.154808Z",
+  "latestRelease": "main-111",
+  "latestVerifiedUTC": "2026-12-10T15:01:47.154808Z",
   "originalDate": "2026-12-08",
   "publishedDate": "2026-12-10",
   "sources": [

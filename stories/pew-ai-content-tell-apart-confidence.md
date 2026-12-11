@@ -34,4 +34,4 @@ The survey measures confidence, not skill. It does not test whether people can a
 
 *Correction, 28 November 2026. An earlier version ended with an editorial inference that labels may matter more than how closely people look. It is now framed as an open question the survey does not answer.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

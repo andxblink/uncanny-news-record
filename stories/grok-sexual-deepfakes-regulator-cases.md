@@ -1,6 +1,6 @@
 # Grok sexual deepfakes: where the EU, UK and US state cases stand
 
-Four official actions over sexual images made with X's Grok tool: an EU investigation, an Ofcom probe, two state lawsuits and a California demand.
+Four official actions over sexual images made with X's Grok tool: an EU investigation, an Ofcom probe, a joint Virginia-Oregon suit and a California demand.
 
 Regulators and prosecutors on both sides of the Atlantic are pursuing X and its owner over sexual images of real people, including children, made without consent with Grok, the AI tool built into X. The newest step came on 23 November 2026, when the attorneys general of Virginia and Oregon filed coordinated lawsuits. No regulator or court has yet made a final decision against the companies in any of the four actions below.
 
@@ -12,7 +12,7 @@ The release says the opening "does not prejudge its outcome". The Commission can
 
 ## United Kingdom: Ofcom investigation, narrowed in October
 
-Ofcom, the UK regulator, [opened an investigation](https://www.ofcom.org.uk/online-safety/illegal-and-harmful-content/investigation-into-x-internet-unlimited-company-and-its-compliance-with-duties-to-protect-its-users-from-illegal-content-and-child-users-from-harmful-content) on 12 January 2026 into X Internet Unlimited Company, the provider of X, under the Online Safety Act 2023. It followed reports that a Grok model on X was used to make content that may amount to intimate image abuse and child sexual abuse material. Ofcom can fine a company up to £18m or 10% of qualifying worldwide revenue, whichever is greater.
+Ofcom, the UK regulator, [opened an investigation](https://www.ofcom.org.uk/online-safety/illegal-and-harmful-content/investigation-into-x-internet-unlimited-company-and-its-compliance-with-duties-to-protect-its-users-from-illegal-content-and-child-users-from-harmful-content) on 12 January 2026 into X Internet Unlimited Company, the provider of X, under the Online Safety Act 2023. It followed reports that a Grok model on X was used to make content that may amount to intimate image abuse and child sexual abuse material. The Ofcom page sets out what the Act requires of such services: they must use proportionate measures to prevent users from encountering priority illegal content, which includes intimate image abuse and child sexual abuse material, and swiftly take it down once they are aware of it. They must also let users easily report illegal content and run complaints procedures for it. Ofcom can fine a company up to £18m or 10% of qualifying worldwide revenue, whichever is greater.
 
 In an update on 14 October 2026, Ofcom said it would now focus on X's duties to protect people in the UK from illegal content. After X changed how it restricts age-gated pornographic material for accounts that have not passed its age checks, Ofcom dropped, "at this time", its assessment of the child-safety duties and made no findings on them. If it finds reasonable grounds, it will issue a provisional notice, and X can respond before a final decision.
 

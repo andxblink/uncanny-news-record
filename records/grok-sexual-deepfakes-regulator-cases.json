@@ -261,7 +261,8 @@
   "checkerEffort": "high",
   "events": [
     "events/grok-sexual-deepfakes-regulator-cases/0001-draft.json",
-    "events/grok-sexual-deepfakes-regulator-cases/0002-review.json"
+    "events/grok-sexual-deepfakes-regulator-cases/0002-review.json",
+    "events/grok-sexual-deepfakes-regulator-cases/0003-rewrite.json"
   ],
   "findings": {
     "a74a809bb8e5bdf50d61": {
@@ -269,6 +270,8 @@
       "evidence": "The EU, US state and California sections give complaint, redress or penalty routes, and the UK section gives the fine ceiling. The UK section does not say what the Online Safety Act requires, although the linked Ofcom page states that providers must swiftly take down priority illegal content, including intimate image abuse, once aware of it and must let users report it and complain.",
       "flaggedAt": "2026-12-10T16:46:46.922000Z",
       "id": "a74a809bb8e5bdf50d61",
+      "rewrite": "events/grok-sexual-deepfakes-regulator-cases/0003-rewrite.json",
+      "rewrittenAt": "2026-12-10T16:49:48.055000Z",
       "source": "https://web.archive.org/web/20261130012548/https://www.ofcom.org.uk/online-safety/illegal-and-harmful-content/investigation-into-x-internet-unlimited-company-and-its-compliance-with-duties-to-protect-its-users-from-illegal-content-and-child-users-from-harmful-content",
       "verdict": "partly"
     },
@@ -277,6 +280,8 @@
       "evidence": "Each listed action is confirmed by its official page, but the list names five items (EU, Ofcom, two state lawsuits, California) after announcing four. The body treats the coordinated Virginia and Oregon suits as one of four sections, so the description should say five actions or group the two lawsuits as one coordinated action.",
       "flaggedAt": "2026-12-10T16:46:46.922000Z",
       "id": "d69e26e0ad3de5ebdb2a",
+      "rewrite": "events/grok-sexual-deepfakes-regulator-cases/0003-rewrite.json",
+      "rewrittenAt": "2026-12-10T16:49:48.055000Z",
       "source": "https://www.doj.state.or.us/media-home/news-media-releases/ag-rayfield-takes-legal-action-against-grok-for-failing-to-block-child-exploitation/",
       "verdict": "partly"
     }

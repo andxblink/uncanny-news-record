@@ -309,10 +309,34 @@
         "https://uncanny.news/rss.xml"
       ],
       "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T20:14:24.546000Z",
+      "claim": "This post was written with AI. Our rule is to check each claim against the linked sources.",
+      "evidence": "The AI disclosure page says every post is written with AI and that the site's rule is to check each factual claim against its source and link the sources in the post. The closing line now states that rule rather than claiming every check was done.",
+      "id": "6e5c4f4295e5554127d0",
+      "source": "https://uncanny.news/legal/ai-disclosure/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T20:14:24.546000Z",
+      "claim": "This story relies on the abstract and citation record. The abstract does not name the three rendering styles or give effect sizes, so none are reported here. The outcomes are self-reports from a questionnaire, and the study varied hands only, not whole bodies.",
+      "evidence": "The abstract reports a 3 x 3 remote experiment with 117 people analysed from questionnaire data, varying hand and environment rendering, without naming the styles or giving effect sizes. The story's statements match the abstract and the citation records.",
+      "id": "3a070a3d0919c5ff3666",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/42013274/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T20:14:24.546000Z",
+      "claim": "The correction note says the limits paragraph now calls this post a story, not a summary, because the site's summaries are separate pages, and it points to the revision history.",
+      "evidence": "The limits paragraph changed exactly as the note says, and the site publishes its summaries as separate section pages. The story page has a revision history section at the linked anchor.",
+      "id": "034df63baea8f746a481",
+      "source": "https://uncanny.news/stories/virtual-hands-environment-consistency-body-ownership/#revision-history",
+      "verdict": "supported"
     }
   ],
   "checkTiming": "Independent public-copy audit; first-publication check timing unconfirmed",
-  "checker": "GPT-6.2 Astra",
+  "checker": "Claude Opus 5.5",
   "checkerEffort": "high",
   "events": [
     {
@@ -374,7 +398,8 @@
       ],
       "verdict": "Public copy verified"
     },
-    "events/virtual-hands-environment-consistency-body-ownership/0001-amendment.json"
+    "events/virtual-hands-environment-consistency-body-ownership/0001-amendment.json",
+    "events/virtual-hands-environment-consistency-body-ownership/0002-review.json"
   ],
   "findings": [
     {

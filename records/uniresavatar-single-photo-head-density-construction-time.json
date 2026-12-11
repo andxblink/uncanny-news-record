@@ -181,10 +181,18 @@
       "id": "assessment-26",
       "sources": [],
       "verdict": "PASS"
+    },
+    {
+      "checkedAt": "2026-12-10T09:27:52.393000Z",
+      "claim": "The closing line now reads: Our rule is to check each claim against the linked sources.",
+      "evidence": "The disclosure page states the rule as checking each factual claim against its source before publication and linking the sources in the post. The amended line states that rule rather than claiming every check was done, and replacing the old line once in the released text reproduces the new text byte for byte.",
+      "id": "ea0739038655618905be",
+      "source": "https://uncanny.news/legal/ai-disclosure/",
+      "verdict": "supported"
     }
   ],
   "checkTiming": "Exact revision checked before first publication",
-  "checker": "GPT-6.2 Astra",
+  "checker": "Claude Opus 5.5",
   "checkerEffort": "high",
   "events": [
     {
@@ -217,7 +225,8 @@
       ],
       "verdict": null
     },
-    "events/uniresavatar-single-photo-head-density-construction-time/0001-amendment.json"
+    "events/uniresavatar-single-photo-head-density-construction-time/0001-amendment.json",
+    "events/uniresavatar-single-photo-head-density-construction-time/0002-review.json"
   ],
   "findings": [],
   "firstDraftAt": "2026-11-28T03:54:52Z",

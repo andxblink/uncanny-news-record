@@ -303,7 +303,8 @@
     "events/ai-news-anchor-humanness-premium/0001-draft.json",
     "events/ai-news-anchor-humanness-premium/0002-review.json",
     "events/ai-news-anchor-humanness-premium/0003-publication.json",
-    "events/ai-news-anchor-humanness-premium/0004-live-check.json"
+    "events/ai-news-anchor-humanness-premium/0004-live-check.json",
+    "events/ai-news-anchor-humanness-premium/0005-rewrite.json"
   ],
   "findings": {},
   "firstRelease": "main-103",
@@ -313,8 +314,7 @@
   "originalDate": "2026-12-06",
   "publishedDate": "2026-12-09",
   "sources": [
-    "https://arxiv.org/abs/2612.10045",
-    "https://arxiv.org/pdf/2612.10045v1"
+    "https://arxiv.org/abs/2612.10045"
   ],
   "writer": "Claude Opus 5.5",
   "writerEffort": "medium"

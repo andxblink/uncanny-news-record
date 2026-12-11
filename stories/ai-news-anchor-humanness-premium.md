@@ -27,4 +27,4 @@ The paper is a preprint and has not been peer reviewed. Each combination was a s
 - [arXiv: The Humanness Premium: How Anthropomorphism and Information Accuracy Shape Trust, Credibility and Visual Attention Towards an AI-Generated News Anchor](https://arxiv.org/abs/2612.10045), 6 December 2026
 - [Salpa et al.: The Humanness Premium (PDF)](https://arxiv.org/pdf/2612.10045v1), 6 December 2026
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

@@ -1,0 +1,190 @@
+{
+  "at": "2026-12-10T08:39:43.414000Z",
+  "capturedAt": "2026-12-10T08:40:01.735955Z",
+  "claims": [
+    {
+      "claim": "ZARA preprint builds a relightable, animatable 3D avatar from one photo",
+      "evidence": "The abstract presents a feed-forward framework that reconstructs an animatable 3D Gaussian avatar with intrinsic material attributes from a single image, enabling relighting.",
+      "id": "f90ec91df4630020b5c5",
+      "source": "https://arxiv.org/pdf/2611.10562v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A preprint reports a feed-forward model that turns a single image into a 3D avatar with material maps, so it can be posed and lit anew in about 21 seconds.",
+      "evidence": "The abstract describes a zero-shot feed-forward single-image model predicting material attributes for animation and relighting, and Table III gives a runtime of 21.05 seconds per sample.",
+      "id": "a835c524b8057a39742c",
+      "source": "https://arxiv.org/pdf/2611.10562v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The Berlin publication date is 28 November 2026.",
+      "evidence": "The story page lists 28 November 2026 as its publication date, and its revision history shows the first edition activated on 28 November 2026 at 17:48 UTC, the same day in Berlin.",
+      "id": "b097efc80aa241ef8c44",
+      "source": "https://uncanny.news/stories/zara-single-image-avatar-relighting/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The preprint dates from November 2026, submitted to arXiv on 7 November 2026.",
+      "evidence": "The arXiv submission history shows version 1 submitted on 7 November 2026 at 08:05 UTC.",
+      "id": "612f873089e7a13fd02b",
+      "source": "https://arxiv.org/abs/2611.10562v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The paper is by Yixiao Chen, Dongdong Weng, Chengfeng Zhao, Tao Gong, Zhihe Zhao, Zhe Zhu, Yue Liu and Yuan Liu.",
+      "evidence": "The arXiv record lists these eight authors in this order.",
+      "id": "5b1fe00b5a1bb0f59f3f",
+      "source": "https://arxiv.org/abs/2611.10562v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The paper is titled ZARA: Zero-shot Animatable and Relightable 3D Avatar reconstruction from a single image.",
+      "evidence": "The arXiv record gives exactly this title.",
+      "id": "c90c0251aacdfe89ccd2",
+      "source": "https://arxiv.org/abs/2611.10562v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "It is an arXiv preprint with no journal reference.",
+      "evidence": "The arXiv abstract page shows no journal reference and no comment about acceptance.",
+      "id": "abb2c604006f78bd5151",
+      "source": "https://arxiv.org/abs/2611.10562v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Existing fast single-image avatar models keep appearance \"entangled with the illumination\" of the source photo.",
+      "evidence": "The abstract says the appearance of such models remains entangled with the illumination and cannot be relighted.",
+      "id": "4def62e14c6c2e776fac",
+      "source": "https://arxiv.org/pdf/2611.10562v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Methods that recover relightable materials typically need video of one person and hours of per-person optimisation.",
+      "evidence": "The introduction says existing relightable methods are person-specific and need at least monocular video, and Table III gives 2.3 and 6.6 hours for the two person-specific methods.",
+      "id": "ba6cd33b59cef0159c7c",
+      "source": "https://arxiv.org/pdf/2611.10562v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "ZARA predicts per-Gaussian physically based attributes such as albedo, roughness and surface normals.",
+      "evidence": "The method section equips each Gaussian with albedo, roughness and normal parameters for physically based rendering.",
+      "id": "faf6a1386ec77e9bddbd",
+      "source": "https://arxiv.org/pdf/2611.10562v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Because few human datasets have ground-truth material maps, the authors trained on estimated pseudo-material labels.",
+      "evidence": "The abstract says most human-avatar datasets lack ground-truth material maps, so pseudo-material labels serve as conditioning and supervision.",
+      "id": "b1ebade718602e95d9f0",
+      "source": "https://arxiv.org/pdf/2611.10562v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "MatFace regularisation was added because the estimated labels were unreliable around the face.",
+      "evidence": "The abstract introduces MatFace regularization to preserve facial structure and color under unreliable facial pseudo-material supervision.",
+      "id": "9298d5c68f6f31d2cc77",
+      "source": "https://arxiv.org/pdf/2611.10562v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Training used about 1.8 million frames from scanned and multi-view datasets and online videos collected for an earlier project.",
+      "evidence": "Section V.A lists Human4DiT-3D scans, DNA-Rendering and YouTube and BiliBili videos collected by Human4DiT, totalling about 1.8 million frames.",
+      "id": "0476e367e6527aa695f2",
+      "source": "https://arxiv.org/pdf/2611.10562v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Training took about seven days on eight NVIDIA H200 GPUs.",
+      "evidence": "The implementation details say training ran on 8 NVIDIA H200 GPUs for approximately 7 days.",
+      "id": "92df14911f96c62d554b",
+      "source": "https://arxiv.org/pdf/2611.10562v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "On a single H200 ZARA took 21.05 seconds per sample against 101.70 and 97.23 seconds for two baselines combining single-image avatar models with a video relighting model.",
+      "evidence": "Table III lists 21.05 s for ZARA and 101.70 s and 97.23 s for LHM and IDOL each combined with UniRelight, and the text says all ran on one H200.",
+      "id": "57f440231345b8cf9b3a",
+      "source": "https://arxiv.org/pdf/2611.10562v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The two person-specific reference methods needed 2.3 and 6.6 hours.",
+      "evidence": "Table III gives 2.3 h for IntrinsicAvatar and 6.6 h for DNF-Avatar.",
+      "id": "cb41f8170f01d2079c4d",
+      "source": "https://arxiv.org/pdf/2611.10562v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The paper states that ZARA beat the two single-image baselines on every reported metric.",
+      "evidence": "Section V.D says ZARA achieves better performance than the zero-shot baselines across all reported metrics.",
+      "id": "af393779e450ca269c81",
+      "source": "https://arxiv.org/pdf/2611.10562v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Against the person-specific methods it reports comparable results on the synthetic set and better results on three image-quality measures on the scanned set.",
+      "evidence": "The paper reports comparable results on the synthetic RANA set and higher PSNR, SSIM and LPIPS scores on Human4DiT-3D.",
+      "id": "f39aeeeac08dbbbe2315",
+      "source": "https://arxiv.org/pdf/2611.10562v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Both person-specific methods had better normals on the synthetic set; on the scanned set one did, at 9.521 degrees against 13.703 for ZARA, while the other trailed at 17.785.",
+      "evidence": "Table II gives RANA normal errors of 10.781 and 10.508 against 14.965 for ZARA, and Human4DiT-3D errors of 9.521 and 17.785 against 13.703.",
+      "id": "12e56fdb27c65059126b",
+      "source": "https://arxiv.org/pdf/2611.10562v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Errors in estimated material labels carry through and show more under new lighting, and the model does not simulate subsurface scattering, important for skin's soft translucent look.",
+      "evidence": "The limitations section states both points in these terms.",
+      "id": "c10f02188cb7e092cf4c",
+      "source": "https://arxiv.org/pdf/2611.10562v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The paper shows direct editing of recovered materials, such as changing garment colours.",
+      "evidence": "Figure 8 shows albedo editing that adds a logo and changes garment colors, with relit results.",
+      "id": "1a27aaaa868b49ae7496",
+      "source": "https://arxiv.org/pdf/2611.10562v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "It trains and tests on real human imagery, including online videos, but offers no discussion of consent.",
+      "evidence": "The data section lists YouTube and BiliBili videos and 50 more BiliBili videos for testing, and the paper contains no consent, privacy or ethics discussion.",
+      "id": "545c779164ddae39fc48",
+      "source": "https://arxiv.org/pdf/2611.10562v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The paper does not test whether viewers find such copies convincing.",
+      "evidence": "The evaluation uses image metrics, normal error and qualitative figures; no perceptual user study is reported.",
+      "id": "5a74c189b5790adc882a",
+      "source": "https://arxiv.org/pdf/2611.10562v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The lead image shows a full-length dancer between a side lamp and a print of the same pose in blue pixels.",
+      "evidence": "The image is a blue pixel illustration with a full-length central figure, a lamp-like shape on the left and a smaller figure in a similar pose on a patterned panel on the right.",
+      "id": "f1e3594be8a8c30d4196",
+      "source": "https://uncanny.news/stories/zara-single-image-avatar-relighting/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The image is an AI-generated illustration by uncanny.news.",
+      "evidence": "The story page credits the image as an AI-generated illustration by uncanny.news and links the site's AI disclosure.",
+      "id": "9c23076314fceeffa409",
+      "source": "https://uncanny.news/stories/zara-single-image-avatar-relighting/",
+      "verdict": "supported"
+    }
+  ],
+  "decision": "PASS",
+  "effort": "high",
+  "kind": "review",
+  "model": "Claude Opus 5.5",
+  "publicMarkdownSHA256": "c6f39a19893c541b827f3f56a4240b0c4db61d628e11a80e31a2ce4a0ad433d3",
+  "retractions": {},
+  "role": "Checker",
+  "story": "zara-single-image-avatar-relighting",
+  "terms": "CC BY 4.0 for original editorial text and data. Third-party quotations retain their original rights."
+}

@@ -28,4 +28,4 @@ The choice between voice only, a side-by-side avatar and full screen also matter
 
 *Correction, 28 November 2026. An earlier version ranked an avatar's listening cues as among the strongest attention signals, described the display modes as setting how human-like the assistant appears and said Meta had published no data anywhere. The claim now covers this announcement.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

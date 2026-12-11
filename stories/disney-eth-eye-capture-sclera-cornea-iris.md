@@ -32,4 +32,4 @@ Even so, the paper makes a point that matters for anyone judging synthetic faces
 
 *Correction, 28 November 2026. An earlier version said a camera sees through the cornea rather than its surface. The system uses reflections on the corneal surface as well as refraction.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

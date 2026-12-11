@@ -26,4 +26,4 @@ For anyone judging a digital human on screen, the account is a reminder that, in
 
 *Correction, 28 November 2026. An earlier version said the system tracked about 60,000 vertices and kept two levels of detail. Insomniac said it could animate them and described one extreme-quality model per character.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

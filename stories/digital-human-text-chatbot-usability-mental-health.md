@@ -29,4 +29,4 @@ The scope is narrow. The sample was 45 healthy volunteers, split unevenly betwee
 
 *Correction, 28 November 2026. An earlier version said EEG measures did not differ, as the abstract states. The paper's Results and Table 2 report a significant difference in alpha-band activity. It also attributed the usability gap to the face, although the digital human version also used voice, and gave only the abstract's usability score for the text-only group where Table 2 gives a different figure.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

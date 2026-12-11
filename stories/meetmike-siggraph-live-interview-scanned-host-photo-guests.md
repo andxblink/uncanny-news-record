@@ -26,4 +26,4 @@ MeetMike put a tracked digital face into a live exchange with other people, in f
 
 - [fxguide: Mike Seymour's account of the real-time MeetMike project](https://www.fxguide.com/fxfeatured/real-time-mike/), Mike Seymour, 2017-07-31
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

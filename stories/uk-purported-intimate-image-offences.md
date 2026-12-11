@@ -1,4 +1,4 @@
-# England and Wales make it a crime to create, request or supply fake intimate images
+# England and Wales outlaw creating or requesting fake intimate images and supplying tools
 
 Two new offences cover making or asking for a fake intimate image of an adult without consent, and a third covers the tools that generate them.
 

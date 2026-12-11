@@ -31,4 +31,4 @@ For signing avatars, realism is less about skin and lighting and more about whet
 
 *Correction, 28 November 2026. An earlier version described two views of the same body, made a claim about most discussion of digital humans and overstated what the planned brain study would test. It also presented SAIL only as a planned design. A 2024 university report describes a completed pilot and first participant testing.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

@@ -36,4 +36,4 @@ The complaints fit the pattern the robotics researcher Masahiro Mori described i
 
 *Correction, 28 November 2026. An earlier version called the film all motion capture, said every human character came from recorded performances, spoke of 2004 critics in general and presented Clinton's finding as matching Mori's point. CNN says the eyes and mouth interiors were computer generated, and Clinton found stillness, not movement, unsettling.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

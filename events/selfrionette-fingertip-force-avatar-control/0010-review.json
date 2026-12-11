@@ -1,0 +1,218 @@
+{
+  "at": "2026-12-10T08:41:38.650000Z",
+  "capturedAt": "2026-12-10T08:42:01.562766Z",
+  "claims": [
+    {
+      "claim": "Selfrionette lets VR users steer a whole avatar by pressing with their fingertips.",
+      "evidence": "The paper presents Selfrionette as a controller that uses fingertip force input to drive full-body avatar movements in VR.",
+      "id": "8687702a79b25bf296b4",
+      "source": "https://arxiv.org/pdf/2611.03052v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A UIST 2024 paper, now on arXiv, tested a fingertip force controller against body and finger tracking in two small user studies.",
+      "evidence": "The arXiv record calls this the author-prepared version of the UIST 2024 paper, and the paper compares Selfrionette with body and finger tracking in studies of 18 and 8 participants.",
+      "id": "b37fa7a56661e29b1e3a",
+      "source": "https://arxiv.org/abs/2611.03052v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The Berlin publication date is 28 November 2026.",
+      "evidence": "The story's revision history records the first draft and first public verification on 28 November 2026 UTC, the same day in Berlin, matching the pubDate.",
+      "id": "22bc2c4822fa6404d61b",
+      "source": "https://uncanny.news/stories/selfrionette-fingertip-force-avatar-control/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The device was first shown publicly at Maker Faire Kyoto on 27 April 2024.",
+      "evidence": "The NAIST exhibition report says Selfrionette was exhibited at Maker Faire Kyoto 2024, held on 27 and 28 April 2024.",
+      "id": "de38f8de9e5f918ffa6e",
+      "source": "https://www.naist.jp/sankan/content/topics/topics2024/topics_report_240430_MFK202424.html",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The designers are Takeru Hashimoto of the University of Tokyo and Yutaro Hirao of the Nara Institute of Science and Technology.",
+      "evidence": "Crossref lists Takeru Hashimoto, The University of Tokyo, and Yutaro Hirao, Nara Institute of Science and Technology.",
+      "id": "5b756aed625fc9bc9f4d",
+      "source": "https://api.crossref.org/works/10.1145/3654777.3676409",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Touch sensations were rated about as realistic as full body tracking, though it felt less like one's own body in a reaching task.",
+      "evidence": "Study 2 found haptic realism comparable to body tracking, while Study 1 found body tracking scored significantly higher on embodiment in reaching.",
+      "id": "51c44aacf8cf9876893c",
+      "source": "https://arxiv.org/pdf/2611.03052v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The paper appeared in the ACM UIST '24 proceedings with an online date of 11 October 2024.",
+      "evidence": "Crossref records the paper in the UIST '24 proceedings with a published-online date of 11 October 2024.",
+      "id": "76ee9e7990a3005873e6",
+      "source": "https://api.crossref.org/works/10.1145/3654777.3676409",
+      "verdict": "supported"
+    },
+    {
+      "claim": "It was shown at Maker Faire Kyoto on 27 and 28 April 2024, per a NAIST report.",
+      "evidence": "The NAIST report, dated 2 May 2024, lists Selfrionette as the exhibit by Yutaro Hirao at Maker Faire Kyoto 2024 on 27 and 28 April.",
+      "id": "e957486ea90436460469",
+      "source": "https://www.naist.jp/sankan/content/topics/topics2024/topics_report_240430_MFK202424.html",
+      "verdict": "supported"
+    },
+    {
+      "claim": "An author-prepared version was submitted to arXiv on 2 November 2026.",
+      "evidence": "The arXiv record shows submission on 2 November 2026 and the comment 'Author-prepared version of the UIST 2024 paper'.",
+      "id": "5cea76fab0415dd69c8e",
+      "source": "https://arxiv.org/abs/2611.03052v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The device holds the fingers against load cells measuring five degrees of freedom per hand: three for the index finger and one each for thumb and middle finger.",
+      "evidence": "The paper describes five load cells per hand giving five degrees of freedom: three for the index finger and one each for the thumb and middle finger, with the fingers fixed.",
+      "id": "aeb4412909e1014c481b",
+      "source": "https://arxiv.org/pdf/2611.03052v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Index-finger force moves the hands, the thumbs move the legs, and the middle finger closes the hand.",
+      "evidence": "The paper maps index-finger force to hand motion, alternating thumb inputs to walking, and middle-finger force to grip.",
+      "id": "e2f5516b971af75d57df",
+      "source": "https://arxiv.org/pdf/2611.03052v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Because the fingers are fixed, users feel a counterforce matching what they press.",
+      "evidence": "The abstract says fixing the fingers gives users counterforces equivalent to the applied force.",
+      "id": "9f931b090efd504f56ab",
+      "source": "https://arxiv.org/pdf/2611.03052v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Changing force needed can make a grasped object feel heavier or walking underwater harder.",
+      "evidence": "The paper's figure explains the force needed to move the arm varies with the grasped object's weight and walking force varies in conditions such as underwater.",
+      "id": "f89850be0bf97504e1ae",
+      "source": "https://arxiv.org/pdf/2611.03052v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The authors frame this as embodiment without the space or mobility full body tracking needs.",
+      "evidence": "The paper says motion tracking needs adequate space and may not suit users with spatial limitations or physical disabilities, and positions Selfrionette as overcoming those constraints.",
+      "id": "058ddfa09a3e98593710",
+      "source": "https://arxiv.org/pdf/2611.03052v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The first study had 18 participants, nine men and nine women, in three conditions.",
+      "evidence": "User Study 1 had 18 participants, 9 male and 9 female, comparing Selfrionette, body tracking and finger tracking.",
+      "id": "519b2ecdbe070b82531a",
+      "source": "https://arxiv.org/pdf/2611.03052v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Body tracking scored highest on ownership, agency and self-location, and Selfrionette and finger tracking did not differ significantly.",
+      "evidence": "The results show significant differences between body and the other two conditions on all three subscales and none between Selfrionette and finger.",
+      "id": "6fc934c3d5dd23c2c892",
+      "source": "https://arxiv.org/pdf/2611.03052v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Finger tracking was rated more tiring than Selfrionette, and usability scores differed significantly across all three conditions.",
+      "evidence": "Fatigue differed significantly between finger and Selfrionette with higher fatigue for finger, and SUS scores differed significantly for every pair.",
+      "id": "0dd8c9ca225f73fada0c",
+      "source": "https://arxiv.org/pdf/2611.03052v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The second study had eight participants judging weight, friction and compliance.",
+      "evidence": "User Study 2 had 8 participants and covered weight, friction and compliance.",
+      "id": "9bf4f82c285a9e421aa4",
+      "source": "https://arxiv.org/pdf/2611.03052v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "No significant difference in embodiment between Selfrionette and body tracking in Study 2.",
+      "evidence": "The discussion states no significant difference in embodiment was observed between Selfrionette and body tracking.",
+      "id": "9e3b2d1fe97759220037",
+      "source": "https://arxiv.org/pdf/2611.03052v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Haptic realism was significantly higher for Selfrionette than finger tracking and comparable to body tracking.",
+      "evidence": "Post hoc tests showed Selfrionette's realism significantly above finger tracking, and the abstract calls it comparable to body tracking.",
+      "id": "07168f2d92a2b1f1fea2",
+      "source": "https://arxiv.org/pdf/2611.03052v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "NASA-TLX workload was significantly lower with body tracking than with either alternative.",
+      "evidence": "Body tracking's NASA-TLX score was significantly lower than finger and Selfrionette.",
+      "id": "2295e87dc736a2975e9c",
+      "source": "https://arxiv.org/pdf/2611.03052v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Each condition had ten 30-second reaching trials, about five minutes, alternating with a self-localization task in a session of about 45 minutes.",
+      "evidence": "The procedure repeats a 30-second reaching task and a self-localization task ten times per condition, the paper refers to about five minutes of experience, and the procedure lasted about 45 minutes.",
+      "id": "d5a5dbfe3002f92343f7",
+      "source": "https://arxiv.org/pdf/2611.03052v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The authors write that 'longer usage duration is needed to instill a sense of embodiment'.",
+      "evidence": "The limitations section contains this phrase.",
+      "id": "e3f88214bde1bed642e0",
+      "source": "https://arxiv.org/pdf/2611.03052v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Some participants still struggled after ten repetitions.",
+      "evidence": "The paper states some participants struggled even after 10 repetitions.",
+      "id": "53001188b32d72044740",
+      "source": "https://arxiv.org/pdf/2611.03052v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "One author, after more practice, averaged 1.50 seconds against 1.24 seconds with body tracking.",
+      "evidence": "An experienced user, one of the authors, reached 1.50 seconds with Selfrionette against 1.24 seconds with body tracking.",
+      "id": "3ea5a825ebf2043fdebb",
+      "source": "https://arxiv.org/pdf/2611.03052v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The authors say larger samples are needed.",
+      "evidence": "The discussion says further validation with an increased number of participants is necessary.",
+      "id": "db6a0678aa861e2c08de",
+      "source": "https://arxiv.org/pdf/2611.03052v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The early answer is mixed: haptic realism held up while reaching embodiment stayed below body tracking after about five minutes per condition.",
+      "evidence": "This summary matches Study 2's realism result and Study 1's embodiment result after about five minutes of experience.",
+      "id": "9ff2cffa1eb47b9940cc",
+      "source": "https://arxiv.org/pdf/2611.03052v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Image alt: three fingertips press separate pads while a small avatar lifts an arm in blue pixels.",
+      "evidence": "The lead image is a blue pixel illustration of a hand pressing down on pads beside a small figure with a raised arm, consistent with the alt text.",
+      "id": "7d7a6cb0ae25bba2a40b",
+      "source": "https://uncanny.news/stories/selfrionette-fingertip-force-avatar-control/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The image is an AI-generated illustration by uncanny.news.",
+      "evidence": "The image is a stylised pixel illustration, not a figure from the paper, and the credit links to the site's public AI disclosure page.",
+      "id": "a41d96588c0978786f10",
+      "source": "https://uncanny.news/legal/ai-disclosure/",
+      "verdict": "supported"
+    }
+  ],
+  "decision": "PASS",
+  "effort": "high",
+  "kind": "review",
+  "model": "Claude Opus 5.5",
+  "publicMarkdownSHA256": "4979277efe00a07feea097711c8593e2fdee11968d9898b2504f58d354b6a528",
+  "retractions": {},
+  "role": "Checker",
+  "story": "selfrionette-fingertip-force-avatar-control",
+  "terms": "CC BY 4.0 for original editorial text and data. Third-party quotations retain their original rights."
+}

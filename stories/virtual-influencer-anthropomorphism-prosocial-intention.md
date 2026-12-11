@@ -37,4 +37,4 @@ The authors present the work as taking virtual influencer research beyond sellin
 - [Frontiers in Psychology: From anthropomorphism to prosocial intention: a PLS-SEM and fsQCA study of virtual influencers](https://doi.org/10.3389/fpsyg.2026.1899105), 28 July 2026
 - [Crossref: article record](https://api.crossref.org/works/10.3389/fpsyg.2026.1899105), 28 July 2026
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

@@ -32,4 +32,4 @@ The 2024 rollout shifted part of the question of whether a person on screen is r
 
 *Correction, 28 November 2026. An earlier version credited a figure to a version of the C2PA guidance that does not contain it, and claimed labels became cheaper and harder to dispute.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

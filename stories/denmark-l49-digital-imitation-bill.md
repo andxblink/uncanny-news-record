@@ -31,4 +31,4 @@ The Danish approach ties protection to a person's own features, face and voice, 
 
 *Correction, 28 November 2026. An earlier version applied "serious" to the danger to life or property; the ministry requires a concrete danger there. It also gave a 27 November check date for the bill's status, which now rests on the record's 25 November update, and it made a comparison with other rules that the sources do not support.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

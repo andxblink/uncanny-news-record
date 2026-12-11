@@ -599,9 +599,281 @@
       "id": "4a8859fa4cbca094f623",
       "source": "https://arxiv.org/pdf/2411.09066v3",
       "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:09.348000Z",
+      "claim": "Viewers judged talking-head videos. Common lip-sync scores often disagreed",
+      "evidence": "Viewers made pairwise judgments, and two of the three SyncNet lip-sync measures scored 0.28 and 0.23 on the 2AFC agreement scale; the paper says SyncNet-based metrics may not align well with human judgments.",
+      "id": "2c9de7c71e2ec834ba24",
+      "source": "https://arxiv.org/pdf/2403.06421",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:09.348000Z",
+      "claim": "In a lab study, 15 viewers compared AI talking-head videos for image quality, lip sync and head motion. Several widely used scores matched them poorly.",
+      "evidence": "Fifteen participants compared generated videos in a lab on visual quality, lip-audio synchronisation and head movement naturalness, and PSNR, SSIM, LSE-D and LSE-C all scored below 0.5.",
+      "id": "5ce2e4fb1582620909ca",
+      "source": "https://arxiv.org/pdf/2403.06421",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:09.348000Z",
+      "claim": "The Berlin publication date is 28 November 2026.",
+      "evidence": "The revision history records the first publication in edition main-55 on 28 November 2026 at 11:00 UTC, which is 28 November in Berlin.",
+      "id": "2f5f8b9971f0dd21b618",
+      "source": "https://uncanny.news/stories/talking-head-video-quality-metrics-viewer-judgments/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:09.348000Z",
+      "claim": "The experiment was posted on arXiv on 11 March 2024.",
+      "evidence": "The arXiv submission history shows v1 on Monday, 11 March 2024.",
+      "id": "5d16c3fda0e94db2781b",
+      "source": "https://arxiv.org/abs/2403.06421",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:09.348000Z",
+      "claim": "The paper is by Weixia Zhang and colleagues.",
+      "evidence": "Weixia Zhang is first of six authors on the arXiv listing.",
+      "id": "9bf91901d10b2f65b020",
+      "source": "https://arxiv.org/abs/2403.06421",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:09.348000Z",
+      "claim": "Two standard image measures and two of three SyncNet-based lip-sync measures scored below 0.5 on the 0 to 1 agreement scale.",
+      "evidence": "PSNR and SSIM score 0.38 to 0.44 in Table 2, and LSE-D and LSE-C score 0.2815 and 0.2333 in Table 3, while LSE-O scores 0.5815.",
+      "id": "4d58528b8c7dff0cc429",
+      "source": "https://arxiv.org/pdf/2403.06421",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:09.348000Z",
+      "claim": "Videos came from Wav2Lip, MakeItTalk, AD-NeRF and DFA-NeRF.",
+      "evidence": "Section 2.2 names these four generation methods.",
+      "id": "796c70be21312883dd6a",
+      "source": "https://arxiv.org/pdf/2403.06421",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:09.348000Z",
+      "claim": "Each method animated the same real speakers from the same audio, at 256 by 256 pixels and 25 frames per second.",
+      "evidence": "Ten real videos were processed to 256 by 256 pixels at 25 fps, and pairs compared methods for the same audio and identity.",
+      "id": "47b0c94bab443bf1f6a1",
+      "source": "https://arxiv.org/pdf/2403.06421",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:09.348000Z",
+      "claim": "Fifteen participants compared pairs in a lab on a 24-inch monitor under standard office lighting.",
+      "evidence": "The experiment used fifteen participants and a 24-inch LCD monitor in an office setting with standard lighting of about 200 lux.",
+      "id": "131a0e2531613b6e20cd",
+      "source": "https://arxiv.org/pdf/2403.06421",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:09.348000Z",
+      "claim": "For each pair they chose the better video on one criterion at a time: visual quality, lip sync or head movement naturalness.",
+      "evidence": "Participants chose the preferred video of each pair based on one of the three criteria in three separate experiments.",
+      "id": "fd517237688d2a8ef556",
+      "source": "https://arxiv.org/pdf/2403.06421",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:09.348000Z",
+      "claim": "The study collected 2,700 judgments.",
+      "evidence": "The paper reports a total of 2,700 human annotations.",
+      "id": "b711dc5eeb9d0080d4d6",
+      "source": "https://arxiv.org/pdf/2403.06421",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:09.348000Z",
+      "claim": "Wav2Lip, trained with a lip-sync discriminator, did well on synchronisation but less well on the rest of the face.",
+      "evidence": "The analysis says Wav2Lip, with SyncNet as a discriminator, excels in lip-audio synchronisation but falls short in animating other facial areas.",
+      "id": "e9d1be385e5c4942400d",
+      "source": "https://arxiv.org/pdf/2403.06421",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:09.348000Z",
+      "claim": "The two NeRF methods produced more natural head movement, while AD-NeRF showed visible gaps between head and torso.",
+      "evidence": "The paper says AD-NeRF and DFA-NeRF display more natural head movements and AD-NeRF produces annoying head-torso gaps.",
+      "id": "2c36ae07257bf54499ae",
+      "source": "https://arxiv.org/pdf/2403.06421",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:09.348000Z",
+      "claim": "Participants agreed less on lip sync than on the other two criteria.",
+      "evidence": "The paper says participants agreed more in the visual quality and head movement sessions than in lip-audio synchronisation.",
+      "id": "dfaec4778a759b04cab7",
+      "source": "https://arxiv.org/pdf/2403.06421",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:09.348000Z",
+      "claim": "A measure earns the share of viewers who chose the video it picked: 80% backing earns 0.8, the opposite pick 0.2.",
+      "evidence": "The 2AFC score is p times q plus (1 minus p) times (1 minus q) with binary q, so a pick matching 80% of votes scores 0.8 and the opposite 0.2.",
+      "id": "55bad416dd350c7963fe",
+      "source": "https://arxiv.org/pdf/2403.06421",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:09.348000Z",
+      "claim": "Only pairs where at least 75% of votes went one way were used.",
+      "evidence": "Metrics were evaluated on pairs with a clear preference where one side had a vote rate of at least 0.75.",
+      "id": "aaf784b0f6a8e1508750",
+      "source": "https://arxiv.org/pdf/2403.06421",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:09.348000Z",
+      "claim": "PSNR and SSIM, the de facto standard measures, scored between 0.38 and 0.44 depending on how frames were combined.",
+      "evidence": "The paper calls them the de facto standard metrics, and Table 2 gives 0.3771 to 0.4438 across mean, percentile and hysteresis pooling.",
+      "id": "0b127562c1bb6f9de0c0",
+      "source": "https://arxiv.org/pdf/2403.06421",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:09.348000Z",
+      "claim": "They compare each frame with the original and penalise frames that look fine but are slightly misaligned.",
+      "evidence": "The paper says PSNR and SSIM excessively penalise generated frames that viewers find of reasonable quality but that lack precise spatial alignment with the reference.",
+      "id": "a5fb9bb202fcc50e4d61",
+      "source": "https://arxiv.org/pdf/2403.06421",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:09.348000Z",
+      "claim": "Newer image and video quality models did better.",
+      "evidence": "The first take-home message says modern image and video quality models align better with human judgments than PSNR and SSIM.",
+      "id": "d82214978e75202ce6d7",
+      "source": "https://arxiv.org/pdf/2403.06421",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:09.348000Z",
+      "claim": "The best result, 0.78, came from UNIQUE with the worst frames given most weight, suggesting short bursts of artefacts dominate judgments.",
+      "evidence": "UNIQUE with percentile pooling scores 0.7848, the highest in Table 2, and the paper says prominent artefacts in short segments strongly affect overall quality.",
+      "id": "218fecd77187065e3562",
+      "source": "https://arxiv.org/pdf/2403.06421",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:09.348000Z",
+      "claim": "LSE-D and LSE-C scored 0.28 and 0.23, and LSE-O 0.58.",
+      "evidence": "Table 3 gives 0.2815, 0.2333 and 0.5815.",
+      "id": "9f8609a92929315102dc",
+      "source": "https://arxiv.org/pdf/2403.06421",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:09.348000Z",
+      "claim": "A landmark distance around the mouth reached 0.76 but needs the original video.",
+      "evidence": "LMD on mouth landmarks scores 0.7556 in Table 3, and the paper notes it requires access to the reference video.",
+      "id": "23207bfdc0fc55e229b8",
+      "source": "https://arxiv.org/pdf/2403.06421",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:09.348000Z",
+      "claim": "Without a reference, SparseSync reached 0.68.",
+      "evidence": "SparseSync scores 0.6778 and the paper calls it an appropriate substitute when no reference is available.",
+      "id": "e5ca1770e70256620118",
+      "source": "https://arxiv.org/pdf/2403.06421",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:09.348000Z",
+      "claim": "For head movement, ViSiL scored 0.85 against 0.64 for a face-contour landmark distance.",
+      "evidence": "Table 4 gives ViSiL 0.8492 and LMDh 0.6365, where LMDh uses the face contour.",
+      "id": "ed5769a7b840c9677df1",
+      "source": "https://arxiv.org/pdf/2403.06421",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:09.348000Z",
+      "claim": "Fifteen viewers and four methods published between 2020 and 2022; low-resolution videos; preferences between pairs, not ratings of realism or comfort.",
+      "evidence": "The study used 15 participants and 256 by 256 videos with pairwise choices, and its references date Wav2Lip and MakeItTalk to 2020, AD-NeRF to 2021 and DFA-NeRF to 2022.",
+      "id": "8296ac268ab85e2ce9d3",
+      "source": "https://arxiv.org/pdf/2403.06421",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:09.348000Z",
+      "claim": "The paper later appeared in the ICIP 2024 proceedings, held in Abu Dhabi from 27 to 30 October 2024, pages 1218 to 1224.",
+      "evidence": "Crossref lists the same title and six authors in the 2024 IEEE ICIP proceedings, pages 1218-1224, with the event in Abu Dhabi from 27 to 30 October 2024.",
+      "id": "2cdca45e449768ae1ee1",
+      "source": "https://api.crossref.org/works/10.1109/ICIP51287.2024.10647543",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:09.348000Z",
+      "claim": "Ross Cutler and colleagues' preprint was first posted on 13 November 2024; v3 is dated 5 April 2025.",
+      "evidence": "The arXiv submission history lists v1 on 13 November 2024 and v3 on 5 April 2025, with Ross Cutler as first author.",
+      "id": "5bc9d55c75207a163bab",
+      "source": "https://arxiv.org/abs/2411.09066v3",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:09.348000Z",
+      "claim": "Crowdsourced raters scored avatars on ten qualities, including realism, trust and creepiness.",
+      "evidence": "The abstract describes a crowdsourced test of ten dimensions including realism, trust and creepiness.",
+      "id": "246da06e5453272aaecd",
+      "source": "https://arxiv.org/abs/2411.09066v3",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:09.348000Z",
+      "claim": "The authors compared eight avatar models over 31 clips, with PSNR, SSIM, LPIPS, FID and FVD computed on the head and torso.",
+      "evidence": "Section 5.4 uses eight models with available original video, 31 clips overall, and Table 12 reports metrics on the head and torso area.",
+      "id": "c91570c691f3d0c448e2",
+      "source": "https://arxiv.org/pdf/2411.09066v3",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:09.348000Z",
+      "claim": "They report weak correlations between those measures and the qualities rated on the avatar alone.",
+      "evidence": "The paper reports weak correlation between the objective metrics and the Template A scores, which rate the avatar itself.",
+      "id": "de53c156afc80148dc1f",
+      "source": "https://arxiv.org/pdf/2411.09066v3",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:09.348000Z",
+      "claim": "Emotion accuracy, rated against the original video, correlated moderately with PSNR, SSIM and LPIPS.",
+      "evidence": "Template B compares the avatar with the original video, and the paper reports moderate correlation with its scores for PSNR, SSIM and LPIPS; the abstract names emotion accuracy as the moderate one.",
+      "id": "46d13aa12e96e4531511",
+      "source": "https://arxiv.org/pdf/2411.09066v3",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:09.348000Z",
+      "claim": "Computed on the face only, FID correlated moderately to well across all dimensions.",
+      "evidence": "The paper says that for the face-only region FID provides moderate to good correlation across all dimensions.",
+      "id": "f96fc77c400d84e129ec",
+      "source": "https://arxiv.org/pdf/2411.09066v3",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:09.348000Z",
+      "claim": "Chart values: LSE-D 0.28, LSE-C 0.23, LSE-O 0.58, SparseSync 0.68; 15 viewers; confident pairs only.",
+      "evidence": "Rounding Table 3 (0.2815, 0.2333, 0.5815, 0.6778) gives the plotted values, the bars are proportional on a 0 to 1 scale, and the footnote matches the 15 participants and the 75% vote threshold.",
+      "id": "2971ba235707cffd5702",
+      "source": "https://arxiv.org/pdf/2403.06421",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:09.348000Z",
+      "claim": "Chart by uncanny.news using data from Zhang et al., arXiv",
+      "evidence": "The values come from Table 3 of Zhang et al.'s arXiv paper, whose HTML version the credit links.",
+      "id": "be92d67e991eb96d3be8",
+      "source": "https://arxiv.org/html/2403.06421",
+      "verdict": "supported"
     }
   ],
-  "checker": "GPT-6.2 Astra",
+  "checker": "Claude Opus 5.5",
   "checkerEffort": "high",
   "events": [
     "events/talking-head-video-quality-metrics-viewer-judgments/0001-draft.json",
@@ -610,7 +882,8 @@
     "events/talking-head-video-quality-metrics-viewer-judgments/0004-review.json",
     "events/talking-head-video-quality-metrics-viewer-judgments/0005-publication.json",
     "events/talking-head-video-quality-metrics-viewer-judgments/0006-live-check.json",
-    "events/talking-head-video-quality-metrics-viewer-judgments/0007-rewrite.json"
+    "events/talking-head-video-quality-metrics-viewer-judgments/0007-rewrite.json",
+    "events/talking-head-video-quality-metrics-viewer-judgments/0008-review.json"
   ],
   "findings": {
     "32014387c808d8f162ae": {

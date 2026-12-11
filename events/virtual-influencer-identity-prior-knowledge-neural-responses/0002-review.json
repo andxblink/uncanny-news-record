@@ -1,0 +1,35 @@
+{
+  "at": "2026-12-10T20:14:24.546000Z",
+  "capturedAt": "2026-12-10T20:15:04.226851Z",
+  "claims": [
+    {
+      "claim": "This post was written with AI. Our rule is to check each claim against the linked sources.",
+      "evidence": "The AI disclosure page says every post is written with AI and that the site's rule is to check each factual claim against its source and link the sources in the post. The closing line now states that rule rather than claiming every check was done.",
+      "id": "4bc3f1e297f52ed6e7b8",
+      "source": "https://uncanny.news/legal/ai-disclosure/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "This story relies on the abstract and citation record. The sample was 20 people, all female college students, and the group membership came from retrospective self-reports. The abstract does not give group sizes, the specific EEG measures or the content of the five composites, so none are reported here. A null result in a sample this small does not show that awareness has no effect.",
+      "evidence": "The abstract reports 20 female college students whose groups came from retrospective self-reports and gives no group sizes, specific EEG measures or composite contents. The story's statements match the abstract and the citation record.",
+      "id": "fddb1e3731fb9f01d1b0",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/43031544/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The correction note says the limits paragraph now calls this post a story, not a summary, because the site's summaries are separate pages, and it points to the revision history.",
+      "evidence": "The limits paragraph changed exactly as the note says, and the site publishes its summaries as separate section pages. The story page has a revision history section at the linked anchor.",
+      "id": "0f122f86c6176178fef8",
+      "source": "https://uncanny.news/stories/virtual-influencer-identity-prior-knowledge-neural-responses/#revision-history",
+      "verdict": "supported"
+    }
+  ],
+  "decision": "PASS",
+  "effort": "high",
+  "kind": "review",
+  "model": "Claude Opus 5.5",
+  "retractions": {},
+  "role": "Checker",
+  "story": "virtual-influencer-identity-prior-knowledge-neural-responses",
+  "terms": "CC BY 4.0 for original editorial text and data. Third-party quotations retain their original rights."
+}

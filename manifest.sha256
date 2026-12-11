@@ -1770,6 +1770,8 @@ cafed914b4642644282a8ea1eafa6263fc06d860389aa30ac074a6abc4245a05  events/meta-ai
 e7e6ff709b1a36f72a916a887e91840c41e5eea5f4d37eb29035a611600d4976  events/meta-ai-studio-stops-new-characters/0001-amendment.sha256
 fa6d077f6f98a96589ed0214b80a2419c6fc15a7c4d841c6001e72e98af835f9  events/meta-ai-studio-stops-new-characters/0002-review.json
 203f84f5c9dafdecadf1c29c49f0a58f82382bea82c0e3f681bbc7638858767c  events/meta-ai-studio-stops-new-characters/0002-review.sha256
+d46c6dcff03cc3eabe88b7fd3b37399e555d6e5bede2888349292bc919f330c4  events/meta-ai-studio-stops-new-characters/main-116-verified-revision.json
+7bd68828506592c35975dd4c498e7fcb14233a9141f79f47694e6e2381d7d62d  events/meta-ai-studio-stops-new-characters/main-116-verified-revision.sha256
 94040f40490eb4f93ece088daf93fbf46e8ebfab3cf1199af17883dc4d28e209  events/meta-ava-256-dome-and-headset-capture/0001-amendment.json
 9f4e90d2b439d7a3cdbb4094be4291f560e5cc000b227c9b07938ae494d04821  events/meta-ava-256-dome-and-headset-capture/0001-amendment.sha256
 c9a70810362347d5952dcb3a239e74754038ff5d60bbc8cb3305961107b0ab5d  events/meta-ava-256-dome-and-headset-capture/0002-review.json
@@ -3275,7 +3277,7 @@ aeaf3efa193176c801821fc17aec0a6433d4d578d46adfb60784ded15f7617c5  records/meitua
 99c0ca215b87c8c899b15c803220635007227ab55bf795659a944aee7539ae81  records/meltwater-yougov-ai-content-acceptance-by-context.json
 596ccd0ec5cc23077c32cb436fa0bec0be1974843270a2456521841175dccb86  records/meta-2023-ai-characters-played-by-celebrities.json
 cc4780ad80433cc408abd1b8f7b3036b797aadf200aa527e776676c4a77969ce  records/meta-ai-info-label-moved-to-menu.json
-86654d499917837c14ba03aa09438e03413db6d2eb449e1060fc52b79475636b  records/meta-ai-studio-stops-new-characters.json
+64e731f11f3ded5275befcd03abafc03fea314df91825f4fbf91c75f21330a2f  records/meta-ai-studio-stops-new-characters.json
 88700d889c2ae53ac00c481057a4b324f4370e28f597e8b9e90b2b6a60018795  records/meta-ava-256-dome-and-headset-capture.json
 db6ccb430319392871b1b2259e83d676d981a3fc111fc27a04eb565398dd5950  records/meta-muse-voice-expressive-avatars.json
 f82f0a84c436715cfa9e1559bb4f992805a3b650cd9b72cd478b64a4a5cfe460  records/meta-quest-pro-inward-sensors-avatar-eyebrows.json
@@ -3622,7 +3624,7 @@ ba093710bc63aa629fd5efd0b2c848dcc443bf2ad1a03191778d0fd2699079e0  releases/main-
 ba4f9ddec215a94fb41b44b4841386782498597f716d3cc8eb62d9747b293e34  releases/main-97.json
 8503f5aa7f2513db5fdebb100da76fd1843b7414134798fe09fa3cd2343fccbf  releases/main-98.json
 95914a39c5b85f3e15b897a84435cbdfeae13d38a4bb1e6387a872908e1c56d1  releases/main-99.json
-25412e2912608275fa27c44e04b2c4a8da94f5a159ec341174ee3a04fd73ae17  rights.json
+0969dc808289899076b1cae28c6961bb4d869da9d6bf0c94feee1a641d3090e7  rights.json
 e4facf0034ca1a131bceef388bde4f5a03a593a41cfe8baef4c37bb06a971859  skills/uncanny-news/SKILL.md
 07009c5e69835720bbc44246ca04e619cfd11cb3041fb152d570c074c5e7bce2  stories/abba-voyage-ilm-lasers-reflect-digital-costumes.md
 1b3a743b041dc22b21222c46a6e528115e5fcedbeaf620ae2d9c4597ea03a7bc  stories/adobe-project-morpheus-ai-frame-level-face-editing.md
@@ -3808,7 +3810,7 @@ ed166409a7e4be1a48ae8f8c8fb87d89c5665a6aa45b58629b60f992de5b7a3c  stories/mango-
 739a01d5ed6a9ad86b9611aed45c4be02dcbcc7b9692b08ef63133e3e52c35a8  stories/meltwater-yougov-ai-content-acceptance-by-context.md
 36b6b9fd28d2fc69cf6e276c42fcaf1f4e277c1a30a542cdebefbca0071a003b  stories/meta-2023-ai-characters-played-by-celebrities.md
 8cb766d5ddec9c83e5fba4317820babca71762979f43749a69e1882ee91585e9  stories/meta-ai-info-label-moved-to-menu.md
-d8ae7cd8de35191c0ae8dbef6da6776d148b2ea8a4b6cd1d275219615043dd14  stories/meta-ai-studio-stops-new-characters.md
+d9630b7391c6472b654a63add7fa6b7421509b9fe07ad4d571e62e56b509470d  stories/meta-ai-studio-stops-new-characters.md
 7dc15f51b93d0525831c1a5cbb5c1ed04610cf03f7d97160b48a2558f9655693  stories/meta-ava-256-dome-and-headset-capture.md
 118481755c6388e9b6085b6a95e68b38dee2faa47df88c5a77fc8ef7600b3a92  stories/meta-muse-voice-expressive-avatars.md
 216a484d9c0c805e40b03843518f338d26801b40cf2c93c895e45c57db4c0936  stories/meta-quest-pro-inward-sensors-avatar-eyebrows.md

@@ -28,4 +28,4 @@ When AI Studio launched, Meta presented it as a first step toward letting anyone
 
 *Correction, 28 November 2026. An earlier version cut a quotation from Meta's update before its closing words, "as part of AI Studio."*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

@@ -27,4 +27,4 @@ For anyone thinking about how audiences read synthetic people, the case shows a 
 - [Aww Inc.: IKEA Harajuku with imma, 72 Hours of Life Inside the Storefront](https://aww.tokyo/en/client/ikea-harajuku-2020-en/), production studio case page, accessed 27 November 2026
 - [Wieden+Kennedy: IKEA Harajuku with imma](https://www.wk.com/work/ikea-imma-harajuku/), agency case page dated September 2020
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

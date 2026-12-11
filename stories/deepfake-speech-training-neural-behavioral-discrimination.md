@@ -24,7 +24,7 @@ In this study, a little practice barely improved people's answers, even though t
 
 ## Limits
 
-This summary relies on the abstract, the citation record and the paper's methods. The analysis used data from 30 of 35 participants, after five were excluded for equipment problems, and training lasted about 12 minutes. The abstract does not give accuracy figures, the speech system used or how many voices were tested, so none are reported here. Neural differentiation is not the same as conscious detection, and the study does not show that longer training would close the gap.
+This story relies on the abstract, the citation record and the paper's methods. The analysis used data from 30 of 35 participants, after five were excluded for equipment problems, and training lasted about 12 minutes. The abstract does not give accuracy figures, the speech system used or how many voices were tested, so none are reported here. Neural differentiation is not the same as conscious detection, and the study does not show that longer training would close the gap.
 
 ## Sources
 
@@ -33,4 +33,6 @@ This summary relies on the abstract, the citation record and the paper's methods
 
 *Correction, 28 November 2026. An earlier version said the sample was 30 people without noting that 35 took part, and made an unsupported claim about common advice.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*Correction, 10 December 2026: the limits paragraph now calls this post a story, not a summary, because our summaries are separate pages. Details in the [revision history](#revision-history).*
+
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

@@ -33,4 +33,4 @@ The essay was a hypothesis drawn as a graph, not the result of an experiment. Mo
 
 *Correction, 28 November 2026. An earlier version said the translation first appeared in the June 2012 magazine, where IEEE says a version did, and summarised a six-study replication too simply.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

@@ -34,4 +34,4 @@ What the rule did establish was a working definition: realism is the test. A syn
 
 *Correction, 28 November 2026. An earlier version said the rule told viewers nothing about undisclosed videos. YouTube said it may add labels itself in some cases.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

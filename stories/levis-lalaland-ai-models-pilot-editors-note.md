@@ -28,4 +28,4 @@ The episode shows how the description of a synthetic model can shift in a few da
 
 - [Levi Strauss & Co.: LS&Co. Partners with Lalaland.ai](https://www.levistrauss.com/2023/03/22/lsco-partners-with-lalaland-ai/), 22 March 2023, editor's note 28 March 2023
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

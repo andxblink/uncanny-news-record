@@ -35,4 +35,4 @@ The paper names a specific way animated faces fall short of human speech, one th
 - [arXiv: The Shape of Speech: A Geometric Measure of Coarticulation for Speech-Driven 3D Facial Animation](https://arxiv.org/abs/2610.03436v1), submitted 2 October 2026
 - [Serrano, Musialski: paper (PDF)](https://arxiv.org/pdf/2610.03436v1), submitted 2 October 2026
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

@@ -22,4 +22,4 @@ This account rests on Spotify's own announcement. At launch the badge covered se
 
 - [Spotify Newsroom: announcement of verification badges for podcast shows](https://newsroom.spotify.com/2026-05-19/podcast-verification-trust-creators-listeners/), 19 May 2026
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

@@ -22,4 +22,4 @@ These are the maker's release notes. They do not compare the accuracy of single-
 
 *Correction, 28 November 2026. An earlier version said capture was limited to one camera. Epic says it can work from a single camera.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

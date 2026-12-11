@@ -267,7 +267,20 @@
       "verdict": "Public copy verified"
     },
     "events/epic-metahuman-5-8-markerless-single-camera-performance/0001-amendment.json",
-    "events/epic-metahuman-5-8-markerless-single-camera-performance/0002-review.json"
+    "events/epic-metahuman-5-8-markerless-single-camera-performance/0002-review.json",
+    {
+      "at": "2026-12-11T01:07:13.443291+00:00",
+      "changes": [
+        {
+          "after": "# MetaHuman 5.8 lets one camera capture a performer's body as well as the face\n\nEpic's MetaHuman 5.8 release notes describe capture without markers from a single camera, covering face, body or both.\n\nEpic Games has extended MetaHuman Animator beyond facial animation to the whole body. Its [MetaHuman 5.8 release announcement](https://forums.unrealengine.com/t/metahuman-5-8-released/2729288), posted on 17 June 2026, describes performance capture that needs no markers on the performer and works from a single camera.\n\n## Face, body or both\n\nThe release notes list three capture choices for a digital character: the face alone, the body alone, or the two together ([Epic](https://forums.unrealengine.com/t/metahuman-5-8-released/2729288)). The capture is markerless and can work from a single camera.\n\n## A separate tool for shapes\n\nThe same release describes Mesh to MetaHuman, which is a different job. It converts existing 3D meshes of people into rigged MetaHuman characters: a head, a body, or both. Rigging gives a model the internal controls that let it be animated. This is not motion capture. It prepares a character, while Animator records how a performer moves.\n\n## What the notes do not establish\n\nThese are the maker's release notes. They do not compare the accuracy of single-camera capture with marker-based systems, and they make no claim about its use in films. This story makes no claim about the quality of the captured motion or how fast it runs.\n\n## Sources\n\n- [Epic Games, Unreal Engine forums: MetaHuman 5.8 release notes](https://forums.unrealengine.com/t/metahuman-5-8-released/2729288), 2026-06-17\n\n*Correction, 28 November 2026. An earlier version said capture was limited to one camera. Epic says it can work from a single camera.*\n\n*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*\n",
+          "before": "# MetaHuman 5.8 lets one camera capture a performer's body as well as the face\n\nEpic's MetaHuman 5.8 release notes describe capture without markers from a single camera, covering face, body or both.\n\nEpic Games has extended MetaHuman Animator beyond facial animation to the whole body. Its [MetaHuman 5.8 release announcement](https://forums.unrealengine.com/t/metahuman-5-8-released/2729288), posted on 17 June 2026, describes performance capture that needs no markers on the performer and works from a single camera.\n\n## Face, body or both\n\nThe release notes list three capture choices for a digital character: the face alone, the body alone, or the two together ([Epic](https://forums.unrealengine.com/t/metahuman-5-8-released/2729288)). The capture is markerless and can work from a single camera.\n\n## A separate tool for shapes\n\nThe same release describes Mesh to MetaHuman, which is a different job. It converts existing 3D meshes of people into rigged MetaHuman characters: a head, a body, or both. Rigging gives a model the internal controls that let it be animated. This is not motion capture. It prepares a character, while Animator records how a performer moves.\n\n## What the notes do not establish\n\nThese are the maker's release notes. They do not compare the accuracy of single-camera capture with marker-based systems, and they make no claim about its use in films. This story makes no claim about the quality of the captured motion or how fast it runs.\n\n## Sources\n\n- [Epic Games, Unreal Engine forums: MetaHuman 5.8 release notes](https://forums.unrealengine.com/t/metahuman-5-8-released/2729288), 2026-06-17\n\n*Correction, 28 November 2026. An earlier version said capture was limited to one camera. Epic says it can work from a single camera.*\n\n*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*\n",
+          "field": "markdown"
+        }
+      ],
+      "kind": "revision",
+      "record": "events/epic-metahuman-5-8-markerless-single-camera-performance/main-116-verified-revision.json",
+      "release": "main-116"
+    }
   ],
   "findings": [
     {
@@ -304,7 +317,8 @@
   "firstDraftAt": "2026-11-28T02:33:26Z",
   "firstRelease": "main-30",
   "firstVerifiedUTC": "2026-11-28T03:20:24Z",
-  "originalDate": "17 June 2026",
+  "latestVerifiedUTC": "2026-12-11T01:07:13.443291+00:00",
+  "originalDate": "2026-06-17",
   "publishedDate": "2026-11-28",
   "sources": [
     "https://forums.unrealengine.com/t/metahuman-5-8-released/2729288"

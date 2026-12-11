@@ -28,4 +28,4 @@ The point for anyone judging synthetic faces is narrow but practical: a clip can
 - [mudler on Hugging Face: upload history of the converted weights](https://huggingface.co/mudler/avatarforcing-cpp-gguf/commits/main), 26 November 2026
 - [Ki et al. on GitHub: original Avatar Forcing code](https://github.com/TaekyungKi/AvatarForcing)
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

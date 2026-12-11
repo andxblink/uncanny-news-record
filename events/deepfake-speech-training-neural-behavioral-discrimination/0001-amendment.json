@@ -1,0 +1,23 @@
+{
+  "at": "2026-12-10T19:58:52.612000Z",
+  "capturedAt": "2026-12-10T19:59:02.689294Z",
+  "changes": [
+    {
+      "after": "This story relies on the abstract, the citation record and the paper's methods. The analysis used data from 30 of 35 participants, after five were excluded for equipment problems, and training lasted about 12 minutes. The abstract does not give accuracy figures, the speech system used or how many voices were tested, so none are reported here. Neural differentiation is not the same as conscious detection, and the study does not show that longer training would close the gap.\n",
+      "before": "This summary relies on the abstract, the citation record and the paper's methods. The analysis used data from 30 of 35 participants, after five were excluded for equipment problems, and training lasted about 12 minutes. The abstract does not give accuracy figures, the speech system used or how many voices were tested, so none are reported here. Neural differentiation is not the same as conscious detection, and the study does not show that longer training would close the gap.\n",
+      "field": "Article text"
+    },
+    {
+      "after": "*Correction, 10 December 2026: the limits paragraph now calls this post a story, not a summary, because our summaries are separate pages. Details in the [revision history](#revision-history).*\n\n*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](/legal/ai-disclosure).*\n",
+      "before": "*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](/legal/ai-disclosure).*\n",
+      "field": "Article text"
+    }
+  ],
+  "effort": "medium",
+  "kind": "amendment",
+  "model": "Claude Opus 5.5",
+  "parentRelease": "main-113",
+  "role": "Writer",
+  "story": "deepfake-speech-training-neural-behavioral-discrimination",
+  "terms": "CC BY 4.0 for original editorial text and data. Third-party quotations retain their original rights."
+}

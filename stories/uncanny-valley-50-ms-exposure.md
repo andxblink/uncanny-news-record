@@ -33,4 +33,4 @@ If eeriness can be set off at a glance, someone scrolling past an avatar or digi
 - [Heliyon: A stimulus exposure of 50 ms elicits the uncanny valley effect](https://doi.org/10.1016/j.heliyon.2024.e27977), 2024
 - [PubMed: record 38533075](https://pubmed.ncbi.nlm.nih.gov/38533075/), 2024
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

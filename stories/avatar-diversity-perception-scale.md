@@ -35,4 +35,4 @@ When avatars stand in for people, choices about how they look raise questions ab
 - [Frontiers in Psychology: Avatar diversity perception scale (ADPS): a new multidimensional measure for perceived human avatar diversity](https://doi.org/10.3389/fpsyg.2025.1705591), November 2025
 - [PubMed: record 41307022](https://pubmed.ncbi.nlm.nih.gov/41307022/), 2025
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

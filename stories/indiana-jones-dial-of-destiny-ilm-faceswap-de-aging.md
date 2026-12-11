@@ -31,4 +31,4 @@ The account shows how a convincing digital face is assembled: a real actor's tim
 
 *Correction, 28 November 2026. An earlier version stated as fact where viewers' attention settles. That is Weaver's observation.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

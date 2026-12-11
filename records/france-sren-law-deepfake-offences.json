@@ -270,7 +270,8 @@
   "events": [
     "events/france-sren-law-deepfake-offences/0001-draft.json",
     "events/france-sren-law-deepfake-offences/0002-review.json",
-    "events/france-sren-law-deepfake-offences/0003-rewrite.json"
+    "events/france-sren-law-deepfake-offences/0003-rewrite.json",
+    "events/france-sren-law-deepfake-offences/0004-rewrite.json"
   ],
   "findings": {
     "40d35f32572b583f3916": {
@@ -285,10 +286,11 @@
     }
   },
   "originalDate": "2024-05-21",
-  "publishedDate": "2026-12-10",
+  "publishedDate": "2026-12-11",
   "sources": [
-    "https://www.senat.fr/rap/l22-777/l22-777_mono.html",
-    "https://www.assemblee-nationale.fr/dyn/16/textes/l16t0286_texte-adopte-seance"
+    "https://www.assemblee-nationale.fr/dyn/16/textes/l16t0286_texte-adopte-seance",
+    "https://www.senat.fr/dossier-legislatif/pjl22-593.html",
+    "https://www.assemblee-nationale.fr/dyn/opendata/PRJLANR5L16BTA0286.html"
   ],
   "writer": "Claude Opus 5.5",
   "writerEffort": "medium"

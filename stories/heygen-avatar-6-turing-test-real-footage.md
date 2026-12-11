@@ -38,4 +38,4 @@ HeyGen's numbers show how close a generated face and voice can come to the real 
 
 *Correction, 28 November 2026. An earlier version described the Turing test figures as shares of clips. They are shares of rater answers, and 65.1% applies to avatar clips with the person's own voice. It also gave one median clip length for all conditions and made an unsupported claim about an industry trend.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

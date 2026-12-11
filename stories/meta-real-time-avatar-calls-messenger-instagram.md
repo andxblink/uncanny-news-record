@@ -33,4 +33,4 @@ What the feature offers is a choice at the moment of a call: be seen as yourself
 - [Meta: Real-Time Avatar Calls for When You're Not Camera-Ready and More](https://about.fb.com/news/2023/07/meta-avatar-calls/), 11 July 2023
 - [Guiding Tech: How to Use Your Avatar During Video Calls on Instagram and Facebook Messenger](https://www.guidingtech.com/how-to-use-avatar-in-instagram-messenger-video-calls/), updated 1 August 2024
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

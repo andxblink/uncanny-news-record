@@ -22,11 +22,13 @@ The study separates two things that a personal avatar can copy: how a face looks
 
 ## Limits
 
-This summary is drawn from the abstract and citation data. The number of participants, how the expressions were captured, and the size of the differences are not stated there and are left out. The results are self-ratings of avatars, not measures of behaviour.
+This story is drawn from the abstract and citation data. The number of participants, how the expressions were captured, and the size of the differences are not stated there and are left out. The results are self-ratings of avatars, not measures of behaviour.
 
 ## Sources
 
 - [Sensors: Park S, Kim SP, Whang M., social perception of avatars built from a user's own expressions and face](https://doi.org/10.3390/s21175986), 2021-09-06
 - [PubMed: record for the same study](https://pubmed.ncbi.nlm.nih.gov/34502877/)
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*Correction, 10 December 2026: the limits paragraph now calls this post a story, not a summary, because our summaries are separate pages. Details in the [revision history](#revision-history).*
+
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

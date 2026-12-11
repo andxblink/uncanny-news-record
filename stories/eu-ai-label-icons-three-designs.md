@@ -37,4 +37,4 @@ The icons are freely available, and the Commission says they can be used without
 
 *Correction, 29 November 2026. An earlier version gave 10 June 2026 as the original date without saying that it is when the code of practice containing the icons was released. On 28 November we clarified the date and added the Commission’s announcement to the sources.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

@@ -27,4 +27,4 @@ A pledge is a statement of intent, and the sources do not show how it is checked
 - [Aerie: 100% Aerie Real](https://www.ae.com/us/en/content/aerie/aerie-real), accessed 27 November 2026
 - [American Eagle Outfitters: Vogue Business: Aerie Takes a Stand Against AI Marketing With Pamela Anderson](https://www.aeo-inc.com/2026/03/26/vogue-business-aerie-takes-a-stand-against-ai-marketing-with-pamela-anderson/), 26 March 2026
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

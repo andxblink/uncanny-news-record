@@ -22,7 +22,7 @@ The authors recommend that firms using virtual influencers for upcycled foods pa
 
 ## Limits
 
-This summary uses the abstract and citation record. The findings are associations in questionnaire answers about intention, not observed purchases, and the design does not establish cause and effect. The abstract does not name the virtual influencers involved, the country of the sample, how respondents were recruited, or effect sizes, so none of these are reported here.
+This story uses the abstract and citation record. The findings are associations in questionnaire answers about intention, not observed purchases, and the design does not establish cause and effect. The abstract does not name the virtual influencers involved, the country of the sample, how respondents were recruited, or effect sizes, so none of these are reported here.
 
 ## Sources
 
@@ -31,4 +31,6 @@ This summary uses the abstract and citation record. The findings are association
 
 *Correction, 28 November 2026. An earlier headline described survey associations as effects.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*Correction, 10 December 2026: the limits paragraph now calls this post a story, not a summary, because our summaries are separate pages. Details in the [revision history](#revision-history).*
+
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

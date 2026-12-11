@@ -33,4 +33,4 @@ For anyone thinking about how people will judge humanlike machines in daily life
 
 *Correction, 28 November 2026. An earlier version said the robot became less eerie whatever its body, claimed most studies use single impressions, said familiarity was separated from behaviour and omitted that negative behaviour also raised eeriness and that there were three interactions.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

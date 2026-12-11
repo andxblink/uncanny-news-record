@@ -433,7 +433,8 @@
     "events/disney-markerless-jaw-tracking-performers/0003-publication.json",
     "events/disney-markerless-jaw-tracking-performers/0004-live-check.json",
     "events/disney-markerless-jaw-tracking-performers/0005-rewrite.json",
-    "events/disney-markerless-jaw-tracking-performers/0006-review.json"
+    "events/disney-markerless-jaw-tracking-performers/0006-review.json",
+    "events/disney-markerless-jaw-tracking-performers/0007-rewrite.json"
   ],
   "findings": {
     "30cac268c95f453cd71d": {
@@ -441,6 +442,8 @@
       "evidence": "The lead image is a two-colour blue pixel illustration on a 64 by 48 grid. It shows a rounded, head-like dithered form with a dark vertical band, and neither a jaw model nor a camera can be made out in it.",
       "flaggedAt": "2026-12-10T08:38:40.776000Z",
       "id": "30cac268c95f453cd71d",
+      "rewrite": "events/disney-markerless-jaw-tracking-performers/0007-rewrite.json",
+      "rewrittenAt": "2026-12-10T08:49:29.409000Z",
       "source": "https://uncanny.news/stories/disney-markerless-jaw-tracking-performers/",
       "verdict": "partly"
     }
@@ -452,7 +455,7 @@
   "originalDate": "2019-07-12",
   "publishedDate": "2026-11-28",
   "sources": [
-    "https://studios.disneyresearch.com/2019/07/12/accurate-markerless-jaw-tracking-for-facial-performance-capture/"
+    "https://uncanny.news/legal/ai-disclosure/"
   ],
   "writer": "Claude Opus 5.5",
   "writerEffort": "medium"

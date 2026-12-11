@@ -25,4 +25,4 @@ The author writes that the findings do not speak to how audiences were affected 
 - [Digital Social Sciences: Tang's case study of illness disclosure and advocacy through the Ironmouse avatar](https://digitalsocialsciences.com/DSS/article/view/70), Lucas K. Tang, 27 November 2026
 - [Digital Social Sciences: full text of the same article (PDF)](https://digitalsocialsciences.com/DSS/article/download/70/72), DOI [10.69971/dss.3.2.2026.70](https://doi.org/10.69971/dss.3.2.2026.70), 27 November 2026
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

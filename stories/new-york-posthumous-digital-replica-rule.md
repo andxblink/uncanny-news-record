@@ -36,4 +36,4 @@ The rule does not settle every question about synthetic humans. It applies to de
 
 *Correction, 28 November 2026. An earlier version named domicile as the only condition for a deceased performer and described it as where the person lived. The statute also requires commercial value and regular work as a performer for gain or livelihood, and its test is domicile. It also described a camera position that the image record does not give.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

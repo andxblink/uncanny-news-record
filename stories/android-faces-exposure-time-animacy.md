@@ -29,4 +29,4 @@ For people judging whether a face is real or synthetic, the finding is a reminde
 - [Perception: The Uncanny Valley Phenomenon and the Temporal Dynamics of Face Animacy Perception](https://doi.org/10.1177/0301006620952611), 2020
 - [PubMed record 32903162](https://pubmed.ncbi.nlm.nih.gov/32903162/)
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

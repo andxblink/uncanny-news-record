@@ -34,4 +34,4 @@ Shared or partly controlled avatars raise a concern the authors name directly: h
 - [Hapuarachchi, Kitazaki: full article (PDF)](https://www.nature.com/articles/s41598-022-15932-x.pdf), Sci Rep 12:11453
 - [Crossref: record for doi:10.1038/s41598-022-15932-x](https://api.crossref.org/works/10.1038/s41598-022-15932-x), published online 26 July 2022
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

@@ -316,13 +316,27 @@
       "verdict": "Public copy verified"
     },
     "events/openai-voice-engine-15-second-preview/0001-amendment.json",
-    "events/openai-voice-engine-15-second-preview/0002-review.json"
+    "events/openai-voice-engine-15-second-preview/0002-review.json",
+    {
+      "at": "2026-12-11T01:07:13.443291+00:00",
+      "changes": [
+        {
+          "after": "# OpenAI showed a voice model that worked from one 15-second recording\n\nIn March 2024 OpenAI described Voice Engine, which turned text into speech in a recorded speaker's voice, and kept it to a small preview.\n\nIn March 2024 OpenAI described Voice Engine, a model that produced speech from written text in the voice of a person heard in one short recording. According to the [company's post on synthetic voices](https://openai.com/index/navigating-the-challenges-and-opportunities-of-synthetic-voices/), the model needed only two inputs: the text to be spoken and a single audio sample of 15 seconds.\n\n## What the model was meant to do\n\nThe goal, as OpenAI presented it, was output that sounded like the speaker in the sample. That likeness is the company's own description. The post does not report tests in which outside listeners judged the voices, so how convincing the results were cannot be established from it.\n\n## A limited release\n\nOpenAI did not open the model to the public. It said it was running a small preview under its own control and gave the risks of a broader release as the reason ([OpenAI](https://openai.com/index/navigating-the-challenges-and-opportunities-of-synthetic-voices/)). This article covers that announcement only. It makes no claim about whether or when Voice Engine became more widely available.\n\n## What the record shows\n\nThe post sets out three things: the inputs, the intended resemblance to the recorded speaker, and a deliberately narrow preview. This report sticks to those points and gives no figures for how often listeners were fooled or how accurate the copies were.\n\n## Sources\n\n- [OpenAI: Challenges and opportunities of synthetic voices](https://openai.com/index/navigating-the-challenges-and-opportunities-of-synthetic-voices/), 2024-03-29\n\n*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*\n",
+          "before": "# OpenAI showed a voice model that worked from one 15-second recording\n\nIn March 2024 OpenAI described Voice Engine, which turned text into speech in a recorded speaker's voice, and kept it to a small preview.\n\nIn March 2024 OpenAI described Voice Engine, a model that produced speech from written text in the voice of a person heard in one short recording. According to the [company's post on synthetic voices](https://openai.com/index/navigating-the-challenges-and-opportunities-of-synthetic-voices/), the model needed only two inputs: the text to be spoken and a single audio sample of 15 seconds.\n\n## What the model was meant to do\n\nThe goal, as OpenAI presented it, was output that sounded like the speaker in the sample. That likeness is the company's own description. The post does not report tests in which outside listeners judged the voices, so how convincing the results were cannot be established from it.\n\n## A limited release\n\nOpenAI did not open the model to the public. It said it was running a small preview under its own control and gave the risks of a broader release as the reason ([OpenAI](https://openai.com/index/navigating-the-challenges-and-opportunities-of-synthetic-voices/)). This article covers that announcement only. It makes no claim about whether or when Voice Engine became more widely available.\n\n## What the record shows\n\nThe post sets out three things: the inputs, the intended resemblance to the recorded speaker, and a deliberately narrow preview. This report sticks to those points and gives no figures for how often listeners were fooled or how accurate the copies were.\n\n## Sources\n\n- [OpenAI: Challenges and opportunities of synthetic voices](https://openai.com/index/navigating-the-challenges-and-opportunities-of-synthetic-voices/), 2024-03-29\n\n*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*\n",
+          "field": "markdown"
+        }
+      ],
+      "kind": "revision",
+      "record": "events/openai-voice-engine-15-second-preview/main-116-verified-revision.json",
+      "release": "main-116"
+    }
   ],
   "findings": [],
   "firstDraftAt": "2026-11-28T02:32:20Z",
   "firstRelease": "main-31",
   "firstVerifiedUTC": "2026-11-28T03:21:56Z",
-  "originalDate": "29 March 2024",
+  "latestVerifiedUTC": "2026-12-11T01:07:13.443291+00:00",
+  "originalDate": "2024-03-29",
   "publishedDate": "2026-11-28",
   "sources": [
     "https://openai.com/index/navigating-the-challenges-and-opportunities-of-synthetic-voices/"

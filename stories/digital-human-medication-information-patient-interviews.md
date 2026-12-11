@@ -35,4 +35,4 @@ This is a qualitative study of 22 patients with one prototype in one country. It
 - [Journal of Medical Internet Research: full article with participant table](https://www.jmir.org/2025/1/e57697/), 13 March 2025
 - [PubMed: abstract record of the same article](https://pubmed.ncbi.nlm.nih.gov/40080817/), 13 March 2025
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

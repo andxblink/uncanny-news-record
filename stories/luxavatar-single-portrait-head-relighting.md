@@ -27,4 +27,4 @@ The comparison is the authors' own technical evaluation in a preprint. The abstr
 - [arXiv: Sun and colleagues on real-time relightable head avatars from one portrait](https://arxiv.org/abs/2611.34940v1), 25 November 2026
 - [Project page: LuxAvatar](https://sypj-98.github.io/luxavatar/)
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

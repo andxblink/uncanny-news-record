@@ -1,0 +1,183 @@
+{
+  "at": "2026-12-10T08:37:49.873000Z",
+  "capturedAt": "2026-12-10T08:38:01.741201Z",
+  "claims": [
+    {
+      "claim": "Disney Research method moves an actor's performance to a new face from 20 shapes.",
+      "evidence": "The paper describes a DisneyResearch|Studios retargeting method and says all its results use 20 or fewer input shapes per character.",
+      "id": "b24b8954e4573a7d9ff4",
+      "source": "https://studios.disneyresearch.com/app/uploads/2022/07/Local-Anatomically-Constrained-Facial-Performance-Retargeting-1.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A SIGGRAPH 2022 paper transfers facial performances under anatomical limits, and viewers ranked it best in 9 of 10 animations, ties included.",
+      "evidence": "The method uses anatomical constraints, the Disney page lists it at ACM SIGGRAPH 2022, and Table 1 gives 9 of 10 animations as best retarget, with ties counted twice.",
+      "id": "4d01f2056770481f3242",
+      "source": "https://studios.disneyresearch.com/app/uploads/2022/07/Local-Anatomically-Constrained-Facial-Performance-Retargeting-1.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The Berlin publication date is 28 November 2026.",
+      "evidence": "The revision history records the story's first publication on 28 November 2026 at 18:05 UTC, the same day in Berlin.",
+      "id": "e4d3b4a83cf58b32a2c0",
+      "source": "https://uncanny.news/stories/disney-local-anatomy-facial-performance-retargeting/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The paper was published online in ACM Transactions on Graphics on 22 July 2022, in the July issue.",
+      "evidence": "The Crossref record gives an online publication date of 22 July 2022 and a print date of July 2022 for volume 41, issue 4.",
+      "id": "90fd8f3da0f4e58cd3d0",
+      "source": "https://api.crossref.org/works/10.1145/3528223.3530114",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Facial motion for digital characters is often captured from a real actor and transferred to the character's face, a step called performance retargeting.",
+      "evidence": "The introduction describes capturing a real actor with motion capture and transferring it to a 3D character, commonly called performance retargeting.",
+      "id": "758ee8c1fc07948ef966",
+      "source": "https://studios.disneyresearch.com/app/uploads/2022/07/Local-Anatomically-Constrained-Facial-Performance-Retargeting-1.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The paper comes from DisneyResearch|Studios and ETH Zurich.",
+      "evidence": "The author affiliations list DisneyResearch|Studios and ETH Zurich.",
+      "id": "9b9e75b742e4ff3f8989",
+      "source": "https://studios.disneyresearch.com/app/uploads/2022/07/Local-Anatomically-Constrained-Facial-Performance-Retargeting-1.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The paper is by Prashanth Chandran, Loïc Ciccone, Markus Gross and Derek Bradley.",
+      "evidence": "The Disney Research page and the Crossref record list these four authors.",
+      "id": "c13efd4639ad92e11d43",
+      "source": "https://studios.disneyresearch.com/2022/07/24/local-anatomically-constrained-facial-performance-retargeting/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "It is a SIGGRAPH 2022 paper.",
+      "evidence": "The Disney Research project page labels the work ACM SIGGRAPH 2022.",
+      "id": "76a4de18a1ae19386c70",
+      "source": "https://studios.disneyresearch.com/2022/07/24/local-anatomically-constrained-facial-performance-retargeting/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Retargeting is \"the primary method of generating facial animation for high-end visual effects\".",
+      "evidence": "The introduction uses this phrase.",
+      "id": "d399ac458d64d37d39d4",
+      "source": "https://studios.disneyresearch.com/app/uploads/2022/07/Local-Anatomically-Constrained-Facial-Performance-Retargeting-1.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The two methods common in studios are both nearly two decades old.",
+      "evidence": "The introduction says the two common studio methods are both nearly two decades old.",
+      "id": "7f22f8337890ff23dbb5",
+      "source": "https://studios.disneyresearch.com/app/uploads/2022/07/Local-Anatomically-Constrained-Facial-Performance-Retargeting-1.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Blendshape retargeting copies weights between matching rigs but needs very many shapes.",
+      "evidence": "The introduction says blendshape retargeting copies blendweights from source to target rig and requires very many facial shapes in parity.",
+      "id": "b8a055e498bd3d436b95",
+      "source": "https://studios.disneyresearch.com/app/uploads/2022/07/Local-Anatomically-Constrained-Facial-Performance-Retargeting-1.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Deformation transfer works on individual geometric elements and is prone to artifacts.",
+      "evidence": "The abstract describes deformation transfer algorithms as operating on individual geometric elements and being prone to artifacts.",
+      "id": "fdf35042363ac7d0b19a",
+      "source": "https://studios.disneyresearch.com/app/uploads/2022/07/Local-Anatomically-Constrained-Facial-Performance-Retargeting-1.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The quality bar in human-to-human retargeting is \"extremely high in order to avoid the uncanny valley\".",
+      "evidence": "The abstract contains this phrase.",
+      "id": "3d8614e828f4e4e03178",
+      "source": "https://studios.disneyresearch.com/app/uploads/2022/07/Local-Anatomically-Constrained-Facial-Performance-Retargeting-1.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The method first transfers local detail patch by patch, then predicts the whole face surface under anatomical constraints, and gives artists blendshape-style controls.",
+      "evidence": "The abstract describes the two steps and the familiar blendshape controls; the method section works on local patches.",
+      "id": "d04c8c1f7fc1341e917b",
+      "source": "https://studios.disneyresearch.com/app/uploads/2022/07/Local-Anatomically-Constrained-Facial-Performance-Retargeting-1.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "All results in the paper use 20 or fewer input shapes per character.",
+      "evidence": "The model setup section says all results are generated with N = 20 or fewer input shapes per character.",
+      "id": "366fe9e62fa4fd56da0c",
+      "source": "https://studios.disneyresearch.com/app/uploads/2022/07/Local-Anatomically-Constrained-Facial-Performance-Retargeting-1.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Compared with a 20-shape blendshape model, deformation transfer and delta transfer, the others produced unrealistic eye and mouth shapes, copied wrinkles, or lost the intended expression.",
+      "evidence": "Section 4.3 reports exactly these failure modes for the three baselines.",
+      "id": "5f2261c2690bced8bf6a",
+      "source": "https://studios.disneyresearch.com/app/uploads/2022/07/Local-Anatomically-Constrained-Facial-Performance-Retargeting-1.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Results were comparable to a public 236-shape production-style rig.",
+      "evidence": "The paper compares with a publicly available 236-shape model and calls its results comparable to the production rig results.",
+      "id": "eae03d9fe80502c558ae",
+      "source": "https://studios.disneyresearch.com/app/uploads/2022/07/Local-Anatomically-Constrained-Facial-Performance-Retargeting-1.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "45 participants from novices to people familiar with retargeting judged 10 static expressions and 10 animated performances.",
+      "evidence": "The study had 45 participants: 45% unfamiliar with graphics, 44% experienced in graphics, 11% familiar with retargeting, with 10 examples each for expressions and animations.",
+      "id": "9b3503d237d96308f9dc",
+      "source": "https://studios.disneyresearch.com/app/uploads/2022/07/Local-Anatomically-Constrained-Facial-Performance-Retargeting-1.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The method was picked best in 7 of 10 expressions and 9 of 10 animations, and most realistic in 8 of 10 animations; ties were counted twice.",
+      "evidence": "Table 1 lists 7, 9 and 8 for the method and notes that ties are counted twice.",
+      "id": "f5d9c71371dd3a1c8f87",
+      "source": "https://studios.disneyresearch.com/app/uploads/2022/07/Local-Anatomically-Constrained-Facial-Performance-Retargeting-1.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Retargeting took about one minute per frame on a desktop CPU.",
+      "evidence": "The run time analysis gives 1 minute per frame on a standard desktop CPU.",
+      "id": "39b656ec024f8ae88c52",
+      "source": "https://studios.disneyresearch.com/app/uploads/2022/07/Local-Anatomically-Constrained-Facial-Performance-Retargeting-1.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The input shapes must be in semantic correspondence and creating them \"requires time and effort from artists\".",
+      "evidence": "The limitations section says this.",
+      "id": "5898ac1ce4768a845875",
+      "source": "https://studios.disneyresearch.com/app/uploads/2022/07/Local-Anatomically-Constrained-Facial-Performance-Retargeting-1.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The paper notes that \"even the slightest inaccuracies can make the result look uncanny\".",
+      "evidence": "The introduction contains this phrase.",
+      "id": "3965e2d62678ac9f92f5",
+      "source": "https://studios.disneyresearch.com/app/uploads/2022/07/Local-Anatomically-Constrained-Facial-Performance-Retargeting-1.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The user study compared retargeting methods and did not measure uncanny reactions.",
+      "evidence": "The study asked which retarget was best and which looked most realistic; it did not measure uncanny responses.",
+      "id": "4ac53f5d27fb49b82ee5",
+      "source": "https://studios.disneyresearch.com/app/uploads/2022/07/Local-Anatomically-Constrained-Facial-Performance-Retargeting-1.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Image: two fictional face shapes side by side in scattered blue pixels, the second filled more densely, AI-generated illustration by uncanny.news.",
+      "evidence": "The image shows two head-like pixel shapes side by side, the right one much denser. The credit marks it as AI-generated by the publication, in line with its AI disclosure page.",
+      "id": "18bbbddc10e9e1470ff5",
+      "source": "https://uncanny.news/legal/ai-disclosure/",
+      "verdict": "supported"
+    }
+  ],
+  "decision": "PASS",
+  "effort": "high",
+  "kind": "review",
+  "model": "Claude Opus 5.5",
+  "publicMarkdownSHA256": "911ecc15f8b22c0c6970db64227286d04e460d4754b3c59fe0c6a76aa2c4496b",
+  "retractions": {},
+  "role": "Checker",
+  "story": "disney-local-anatomy-facial-performance-retargeting",
+  "terms": "CC BY 4.0 for original editorial text and data. Third-party quotations retain their original rights."
+}

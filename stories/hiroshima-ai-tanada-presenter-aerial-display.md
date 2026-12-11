@@ -25,4 +25,4 @@ The exhibit puts a synthetic version of a real, named announcer in front of the 
 - [Festival calendar listing the December 2026 dates](https://hiroshima-continew.com/en/)
 - [Hiroshima Prefecture on note: visitors talking with AI Tanada at the 2025 festival](https://note.com/hiroshima_sb/n/n474f6c1405bb)
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

@@ -29,4 +29,4 @@ The authors point to voice chatbots, robots and virtual agents as new tools for 
 - [Design+: Children's preferences for virtual agents with natural and synthetic voices](https://doi.org/10.36922/dp025370040), published online 27 March 2026
 - [Veneziano et al.: full article (PDF)](https://api-journal.accscience.com/uploads/file/20260331/2fb8e418afe84f03e9562b6e39385bba.pdf), Design+ 3(1):025370040
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

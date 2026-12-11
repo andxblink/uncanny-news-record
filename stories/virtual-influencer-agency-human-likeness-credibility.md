@@ -20,11 +20,13 @@ The study separates two questions people may ask about a synthetic persona: how 
 
 ## Limits
 
-This summary uses the abstract and citation record only. The abstract does not report the number or makeup of participants, how the conditions were presented, effect sizes, or the direction of the human likeness effect, so none of these are stated here. The paper is from 2023 and is covered as background research.
+This story uses the abstract and citation record only. The abstract does not report the number or makeup of participants, how the conditions were presented, effect sizes, or the direction of the human likeness effect, so none of these are stated here. The paper is from 2023 and is covered as background research.
 
 ## Sources
 
 - [Cyberpsychology, Behavior, and Social Networking: Park S, Sung Y, human likeness, agency and virtual influencer credibility](https://doi.org/10.1089/cyber.2023.0060), 2023-09-26
 - [PubMed: record for the same study](https://pubmed.ncbi.nlm.nih.gov/37751593/)
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*Correction, 10 December 2026: the limits paragraph now calls this post a story, not a summary, because our summaries are separate pages. Details in the [revision history](#revision-history).*
+
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

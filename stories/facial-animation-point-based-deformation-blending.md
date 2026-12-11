@@ -31,4 +31,4 @@ Retargeting is the step that puts a captured performance onto a different face, 
 - [arXiv: PDB: Point-Based Deformation Blending for Facial Animation Retargeting](https://arxiv.org/abs/2610.08672v1), submitted 6 October 2026
 - [Cha, Shin, Yu, Noh: PDB (PDF)](https://arxiv.org/pdf/2610.08672v1), submitted 6 October 2026
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

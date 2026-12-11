@@ -34,4 +34,4 @@ A digital replica could, for example, put an actor on screen in a scene the acto
 
 *Correction, 28 November 2026. An earlier version said almost 8,000 members were voting; Equity says that many are eligible. It also presented an example as established and made an unsupported comparison.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

@@ -34,4 +34,4 @@ The result also sits alongside earlier infant research. A 2012 study in [Develop
 
 *Correction, 28 November 2026. An earlier version said nobody had tested the uncanny valley in children; the abstract describes it as unexplored in children's ratings of robots. It also said children older than 9 showed the effect, described the design as one robot per child and said more attributed mind always meant more unease. The effect appeared from about age 9; each of the 240 children saw one of two views of one robot, and 234 of them also saw a baseline robot; and younger children who attributed more mind felt less unease.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

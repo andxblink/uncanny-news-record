@@ -30,4 +30,4 @@ The authors list the gaps themselves. Instant clones have no live check, so only
 - [Saygili, Kaplaner, Ozgul, Koktas: Alania-2 (PDF)](https://arxiv.org/pdf/2611.13845v1), 10 November 2026
 - [PatientDesk AI: Alania-2: our new Turkish voice, built from scratch](https://speech.patientdesk.ai/en/blog/alania-2), 5 October 2026
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

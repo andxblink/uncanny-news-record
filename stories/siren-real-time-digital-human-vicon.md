@@ -30,4 +30,4 @@ The demonstration presented production technology. Vicon's account does not desc
 
 *Correction, 28 November 2026. An earlier version applied the recording statement to the whole keynote and made an unsupported claim about current discussions.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

@@ -40,4 +40,4 @@ This study looks at a quieter cue: head movement. In this experiment, how the pa
 
 *Correction, 28 November 2026. An earlier version made an unsupported claim about what discussion of synthetic people centres on.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

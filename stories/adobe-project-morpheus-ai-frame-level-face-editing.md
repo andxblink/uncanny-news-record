@@ -24,4 +24,4 @@ Both of Adobe's examples are small edits to a real person's face, carried consis
 
 - [Adobe Blog: Adobe MAX 2021 sneaks: A peek into what's next](https://blog.adobe.com/en/publish/2021/10/27/adobe-max-2021-technology-sneak-peeks), 27 October 2021
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

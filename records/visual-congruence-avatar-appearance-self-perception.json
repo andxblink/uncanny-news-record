@@ -339,10 +339,34 @@
         "https://uncanny.news/rss.xml"
       ],
       "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T20:14:24.546000Z",
+      "claim": "This post was written with AI. Our rule is to check each claim against the linked sources.",
+      "evidence": "The AI disclosure page says every post is written with AI and that the site's rule is to check each factual claim against its source and link the sources in the post. The closing line now states that rule rather than claiming every check was done.",
+      "id": "3679bd9a41f2c14a1f43",
+      "source": "https://uncanny.news/legal/ai-disclosure/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T20:14:24.546000Z",
+      "claim": "This story uses the abstract and citation data only. Participant numbers, effect sizes and the details of the movement metric are not given there and are not reported here. The finding on gender cues applies to gender-neutral tasks.",
+      "evidence": "The abstract gives no participant numbers, effect sizes or detail on the movement metric, and it limits the gender cue finding to gender-neutral tasks. The story's statements match the abstract and the citation records.",
+      "id": "5561af1c357627b16a37",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/41921165/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T20:14:24.546000Z",
+      "claim": "The correction note says the limits paragraph now calls this post a story, not a summary, because the site's summaries are separate pages, and it points to the revision history.",
+      "evidence": "The limits paragraph changed exactly as the note says, and the site publishes its summaries as separate section pages. The story page has a revision history section at the linked anchor.",
+      "id": "fc5577019cffa821dfc2",
+      "source": "https://uncanny.news/stories/visual-congruence-avatar-appearance-self-perception/#revision-history",
+      "verdict": "supported"
     }
   ],
   "checkTiming": "Independent public-copy audit; first-publication check timing unconfirmed",
-  "checker": "GPT-6.2 Astra",
+  "checker": "Claude Opus 5.5",
   "checkerEffort": "high",
   "events": [
     {
@@ -377,7 +401,8 @@
       ],
       "verdict": "Public copy verified"
     },
-    "events/visual-congruence-avatar-appearance-self-perception/0001-amendment.json"
+    "events/visual-congruence-avatar-appearance-self-perception/0001-amendment.json",
+    "events/visual-congruence-avatar-appearance-self-perception/0002-review.json"
   ],
   "findings": [],
   "firstDraftAt": null,

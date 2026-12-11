@@ -20,7 +20,7 @@ The study puts the physical self and its digital copies on one scale. Its result
 
 ## Limits
 
-This summary uses the abstract and citation data only. Participant numbers, effect sizes and the details of the movement metric are not given there and are not reported here. The finding on gender cues applies to gender-neutral tasks.
+This story uses the abstract and citation data only. Participant numbers, effect sizes and the details of the movement metric are not given there and are not reported here. The finding on gender cues applies to gender-neutral tasks.
 
 ## Sources
 
@@ -28,4 +28,6 @@ This summary uses the abstract and citation data only. Participant numbers, effe
 - [IEEE Xplore: publisher record with first journal publication date](https://ieeexplore.ieee.org/abstract/document/11460309)
 - [PubMed: record for the same study](https://pubmed.ncbi.nlm.nih.gov/41921165/)
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*Correction, 10 December 2026: the limits paragraph now calls this post a story, not a summary, because our summaries are separate pages. Details in the [revision history](#revision-history).*
+
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

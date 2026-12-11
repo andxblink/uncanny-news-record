@@ -1,0 +1,232 @@
+{
+  "at": "2026-12-10T09:38:10.368000Z",
+  "capturedAt": "2026-12-10T09:39:03.079567Z",
+  "claims": [
+    {
+      "claim": "How Disney Research learned one physics-based face model from 336 people",
+      "evidence": "The paper's training data section uses a dataset of 336 identities, and the authors from DisneyResearch|Studios and partners learn one generalized physical face model from it.",
+      "id": "de85dfa81565677bf1a2",
+      "source": "https://studios.disneyresearch.com/app/uploads/2024/07/Learning-a-Generalized-Physical-Face-Model-From-Data-Paper.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A SIGGRAPH 2024 paper trained a generalized physical face model on 13,000 scans so new faces can be simulated from one scan or photo without manual setup.",
+      "evidence": "The paper appears in ACM Transactions on Graphics 43(4) for SIGGRAPH 2024, trains on 13000 face scans, and fits unseen identities from a single 3D scan or image. Its conclusion says this works without any manual model setup.",
+      "id": "1703be2eb9717d6c1ead",
+      "source": "https://studios.disneyresearch.com/app/uploads/2024/07/Learning-a-Generalized-Physical-Face-Model-From-Data-Paper.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The Berlin publication date is 28 November 2026.",
+      "evidence": "The story's revision history records the first draft and first public verification on 28 November 2026, at 11:27 and 18:11 UTC, both on 28 November in Berlin. The page shows the same publication date.",
+      "id": "c239817f0b7bb3de608e",
+      "source": "https://uncanny.news/stories/physical-face-model-disney-training-data/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The original date is February 2024, when the paper was submitted to arXiv.",
+      "evidence": "arXiv lists version 1 of the paper as submitted on 29 February 2024, with the same title and seven authors.",
+      "id": "f728c3a7f0ef4e42a210",
+      "source": "https://arxiv.org/abs/2402.19477v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Physics-based facial animation simulates skin, soft tissue and bone, so a face can respond to gravity, avoid collisions or show the effect of a changed jaw.",
+      "evidence": "The paper simulates soft tissue between bones and skin and demonstrates collision handling, gravity on different head orientations, and an osteotomy-like edit where the jaw is scaled down.",
+      "id": "2f4274d9ee87698cc9d2",
+      "source": "https://studios.disneyresearch.com/app/uploads/2024/07/Learning-a-Generalized-Physical-Face-Model-From-Data-Paper.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Physical face simulation has usually been reserved for a few lead characters because each face needs its own setup.",
+      "evidence": "The introduction says the approach is only tractable for a few hero characters in a production, because each character needs a dedicated setup procedure.",
+      "id": "32767643be8637ab428a",
+      "source": "https://studios.disneyresearch.com/app/uploads/2024/07/Learning-a-Generalized-Physical-Face-Model-From-Data-Paper.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The paper comes from DisneyResearch|Studios, ETH Zurich and the University of Wisconsin Madison.",
+      "evidence": "The project page lists authors from ETH Zurich, DisneyResearch|Studios and the University of Wisconsin Madison.",
+      "id": "5d5297658b60ea8f1033",
+      "source": "https://studios.disneyresearch.com/2024/07/28/learning-a-generalized-physical-face-model-from-data/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The model can be fitted to a new face from a single 3D scan or even a single image.",
+      "evidence": "The abstract states that fitting is as easy as providing a single 3D face scan, or even a single face image.",
+      "id": "56393cc4720caa46eb2e",
+      "source": "https://studios.disneyresearch.com/2024/07/28/learning-a-generalized-physical-face-model-from-data/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The paper is by Lingchen Yang, Gaspard Zoss, Prashanth Chandran, Markus Gross, Barbara Solenthaler, Eftychios Sifakis and Derek Bradley.",
+      "evidence": "The project page and the paper's title block list exactly these seven authors in this order.",
+      "id": "8d38d3e1272e670a0623",
+      "source": "https://studios.disneyresearch.com/2024/07/28/learning-a-generalized-physical-face-model-from-data/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The paper appeared in ACM Transactions on Graphics for SIGGRAPH 2024, with an online date of 19 July 2024 in Crossref.",
+      "evidence": "Crossref lists the paper in ACM Transactions on Graphics volume 43 issue 4 with an online date of 19 July 2024. The project page labels it SIGGRAPH 2024.",
+      "id": "8a15de297e4bdc668c4e",
+      "source": "https://api.crossref.org/works/10.1145/3658189",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The same paper by the same seven authors was submitted to arXiv on 29 February 2024.",
+      "evidence": "The arXiv record shows the same title, the same seven authors, and a version 1 submission date of 29 February 2024.",
+      "id": "3b4958ad6b22aac10bd1",
+      "source": "https://arxiv.org/abs/2402.19477v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Current data-driven methods infer muscle-like actuation from captured skin.",
+      "evidence": "The abstract says today's methods are data-driven and infer the actuations for finite elements from captured skin geometry; the introduction describes networks trained to predict muscle actuation.",
+      "id": "230576698097756ee43d",
+      "source": "https://studios.disneyresearch.com/app/uploads/2024/07/Learning-a-Generalized-Physical-Face-Model-From-Data-Paper.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The paper says these methods are \"only tractable for a few hero characters in a production\".",
+      "evidence": "The introduction says the shape targeting approach is currently only tractable for a few hero characters in a production, matching the quoted words.",
+      "id": "bcc2f52a9b47ede34aa3",
+      "source": "https://studios.disneyresearch.com/app/uploads/2024/07/Learning-a-Generalized-Physical-Face-Model-From-Data-Paper.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Each character needs scanned and tracked skin, a skeleton, the soft tissue between them, and a dedicated network trained with slow finite-element simulation in the loop.",
+      "evidence": "The introduction lists scanning and tracking facial skin, capturing the skeleton to define the soft tissue material space, a dedicated actuation network per character, and a time-consuming FEM simulation in the training loop.",
+      "id": "00461eb7da7569a1bece",
+      "source": "https://studios.disneyresearch.com/app/uploads/2024/07/Learning-a-Generalized-Physical-Face-Model-From-Data-Paper.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "That made it impractical to learn one model across many people.",
+      "evidence": "The introduction states it would be infeasible to learn a universal model from many identities within reasonable time and resources with existing architectures.",
+      "id": "15293d0fa68b70c674d1",
+      "source": "https://studios.disneyresearch.com/app/uploads/2024/07/Learning-a-Generalized-Physical-Face-Model-From-Data-Paper.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The networks produce deformations compatible with physical simulation without running simulation in training, which is fast and memory efficient.",
+      "evidence": "The paper proposes training without FEM simulation in the loop, describes this as fast and memory efficient, and says outputs remain compatible with a physics simulator.",
+      "id": "0a4f680b0023c223ea45",
+      "source": "https://studios.disneyresearch.com/app/uploads/2024/07/Learning-a-Generalized-Physical-Face-Model-From-Data-Paper.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A second method predicts each person's skin, bones and soft-tissue volume automatically.",
+      "evidence": "The conclusion describes a material space morphing method that predicts actor-specific skin, bones and soft-tissue volumes automatically.",
+      "id": "96c49a1cb16253343e77",
+      "source": "https://studios.disneyresearch.com/app/uploads/2024/07/Learning-a-Generalized-Physical-Face-Model-From-Data-Paper.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Training used an existing dataset of 336 identities and 13,000 face scans.",
+      "evidence": "The implementation section uses the dataset of Chandran et al. 2020 with 336 identities and 13000 face scans.",
+      "id": "f2c02bfe3df0bfec9e9b",
+      "source": "https://studios.disneyresearch.com/app/uploads/2024/07/Learning-a-Generalized-Physical-Face-Model-From-Data-Paper.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Because the dataset held only skin, bones were pre-fitted with a parametric skeletal model called SCULPTOR.",
+      "evidence": "The paper says the dataset contains only skin geometry, so bones were pre-fit with the parametric skeletal model SCULPTOR.",
+      "id": "b238e16d6103fff43e1c",
+      "source": "https://studios.disneyresearch.com/app/uploads/2024/07/Learning-a-Generalized-Physical-Face-Model-From-Data-Paper.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Tests covered 28 unseen identities with 529 scans and five unseen performance sequences of about 10 seconds each.",
+      "evidence": "The test set section describes 28 unseen identities totalling 529 scans, and 5 unseen performance sequences of seen identities, each lasting around 10 seconds.",
+      "id": "526f1484297d2df3e9f5",
+      "source": "https://studios.disneyresearch.com/app/uploads/2024/07/Learning-a-Generalized-Physical-Face-Model-From-Data-Paper.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Once fitted, the model offers animation controls, retargets performances between characters and supports physical effects including collision avoidance, gravity, paralysis and bone reshaping.",
+      "evidence": "The project page abstract lists intuitive animation controls, retargeting across characters, and physical effects such as collision avoidance, gravity, paralysis and bone reshaping.",
+      "id": "4068342221fce86ed6e5",
+      "source": "https://studios.disneyresearch.com/2024/07/28/learning-a-generalized-physical-face-model-from-data/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Per frame, fitting took about 7 seconds and simulation about 2.6 seconds on a system with one RTX A6000 GPU and a 16-core CPU.",
+      "evidence": "Table 1 and the timing paragraph give 6.98 seconds for latent space optimization and 2.58 seconds for simulation per frame, on a system with a single RTX A6000 GPU and a 16-core CPU.",
+      "id": "047dbc4453165d8df13b",
+      "source": "https://studios.disneyresearch.com/app/uploads/2024/07/Learning-a-Generalized-Physical-Face-Model-From-Data-Paper.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The paper does not say which processor ran each step.",
+      "evidence": "The timing paragraph and Table 1 name only the system's GPU and CPU together and do not assign individual steps to either.",
+      "id": "68c6d4befd51d5f24a0d",
+      "source": "https://studios.disneyresearch.com/app/uploads/2024/07/Learning-a-Generalized-Physical-Face-Model-From-Data-Paper.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The team does not attempt to accurately model the inside of the mouth, partly because the training data does not track it well.",
+      "evidence": "The limitations paragraph says the authors do not attempt to accurately model the inside of the mouth, in part because the dataset does not accurately track that region.",
+      "id": "b55331f922f26ab89de8",
+      "source": "https://studios.disneyresearch.com/app/uploads/2024/07/Learning-a-Generalized-Physical-Face-Model-From-Data-Paper.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The authors write that \"there is no guarantee that the learned actuations are biologically accurate\", especially for faces far from those in training.",
+      "evidence": "The limitations paragraph contains this exact phrase and adds that it applies especially to unseen identities far from those seen in training.",
+      "id": "f83b935111223cb12525",
+      "source": "https://studios.disneyresearch.com/app/uploads/2024/07/Learning-a-Generalized-Physical-Face-Model-From-Data-Paper.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Because it favours generality, actor-specific detail may be lost, and it can struggle with non-human characters.",
+      "evidence": "The paper says the model focuses on generality over specificity so actor-specific details may not be captured, and Fig. 17 shows a failure case on a non-human character.",
+      "id": "ad2ebfbca9c9fbaaf00c",
+      "source": "https://studios.disneyresearch.com/app/uploads/2024/07/Learning-a-Generalized-Physical-Face-Model-From-Data-Paper.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The project page describes the old route as one that \"often requires a skilled artist followed by lengthy network training\".",
+      "evidence": "The project page abstract uses these exact words for setting up each character with existing methods.",
+      "id": "47a4a05409f9c63f2202",
+      "source": "https://studios.disneyresearch.com/2024/07/28/learning-a-generalized-physical-face-model-from-data/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The sources list the project page as 28 July 2024, the PDF as July 2024, Crossref as 19 July 2024 and arXiv as submitted 29 February 2024.",
+      "evidence": "The project page is dated 28 July 2024 and the PDF carries a July 2024 publication date. Crossref gives 19 July 2024 online and arXiv shows submission on 29 February 2024.",
+      "id": "281efaf49e4189758903",
+      "source": "https://studios.disneyresearch.com/2024/07/28/learning-a-generalized-physical-face-model-from-data/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "An earlier version showed a wax model of an opened heart, not the face muscles its image description named, and said the model does not attempt to simulate the inside of the mouth; the authors write that they do not attempt to model it accurately.",
+      "evidence": "The first published version used a crop of an opened wax heart while its alt text named head and neck muscles, and its limits section said the model does not attempt to simulate the inside of the mouth. The paper's wording is that the authors do not attempt to accurately model it.",
+      "id": "eb032e36ce6e65da4d78",
+      "source": "https://uncanny.news/stories/physical-face-model-disney-training-data/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Black and white side view of a wax anatomical head with a bare scalp, an exposed cheekbone and jaw, and muscle fibres around the mouth.",
+      "evidence": "The lead image is a black and white crop of the catalogued photograph showing a wax head in profile with a bare scalp, exposed cheekbone arch and jaw, and muscle fibres around the mouth.",
+      "id": "cbba5a42186d3a595059",
+      "source": "https://wellcomecollection.org/works/xukrp748",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Wellcome Collection, M0012209, Italian anatomical figure in wax, lateral view of head and neck muscles, 18th century, detail cropped, CC BY 4.0.",
+      "evidence": "Wellcome Collection catalogues M0012209 as an Italian anatomical figure in wax showing a lateral view of head and neck muscles, 18th century, under CC BY 4.0. The lead image is a cropped detail of that photograph.",
+      "id": "860146dccaf64a938b3f",
+      "source": "https://wellcomecollection.org/works/xukrp748",
+      "verdict": "supported"
+    }
+  ],
+  "decision": "PASS",
+  "effort": "high",
+  "kind": "review",
+  "model": "Claude Opus 5.5",
+  "publicMarkdownSHA256": "b762b70f7efe2b5a4d7d58edbc52c9a53784585aaf33d625fccc9e3230eb6a89",
+  "retractions": {},
+  "role": "Checker",
+  "story": "physical-face-model-disney-training-data",
+  "terms": "CC BY 4.0 for original editorial text and data. Third-party quotations retain their original rights."
+}

@@ -31,4 +31,4 @@ That has practical weight when avatars and digital humans are labelled as AI-dri
 
 *Correction, 28 November 2026. An unsupported claim that avatars are routinely labelled was removed.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

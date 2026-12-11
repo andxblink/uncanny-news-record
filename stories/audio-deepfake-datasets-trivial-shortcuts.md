@@ -33,4 +33,4 @@ The authors recommend that each dataset's description list its single-property e
 - [arXiv: Right for the Wrong Reasons: Trivial Shortcuts in Audio Deepfake Datasets](https://arxiv.org/abs/2612.07089), 4 December 2026
 - [Müller et al.: Right for the Wrong Reasons (PDF)](https://arxiv.org/pdf/2612.07089v1), 4 December 2026
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

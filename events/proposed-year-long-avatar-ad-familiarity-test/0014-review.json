@@ -1,0 +1,169 @@
+{
+  "at": "2026-12-10T08:38:45.055000Z",
+  "capturedAt": "2026-12-10T08:39:01.827234Z",
+  "claims": [
+    {
+      "claim": "Proposed: a year-long test of familiarity and fatigue with repeated avatar ads.",
+      "evidence": "The story presents a study design that has not been run, with six viewings over 52 weeks and separate familiarity and fatigue measures, as the title says.",
+      "id": "fa606c145dc90c35fad7",
+      "source": "https://uncanny.news/stories/proposed-year-long-avatar-ad-familiarity-test/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A proposed study design, not yet run: the same people see the same ad six times over a year, fronted by one of four avatars or a human presenter.",
+      "evidence": "The design shows a panel the same ad at weeks 0, 1, 4, 12, 26 and 52, and assigns five versions: four avatar variants and a human presenter.",
+      "id": "794856dd33b5638a0955",
+      "source": "https://uncanny.news/stories/proposed-year-long-avatar-ad-familiarity-test/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The Berlin publication date is 28 November 2026.",
+      "evidence": "The story page shows a published date of 28 November 2026, and its revision history records the first public verification on 28 November 2026 at 18:22 UTC, which is 19:22 the same day in Berlin.",
+      "id": "02d71b5fb63442f4ca96",
+      "source": "https://uncanny.news/stories/proposed-year-long-avatar-ad-familiarity-test/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The proposed design is dated 28 November 2026.",
+      "evidence": "The story's original date and its opening sentence both give 28 November 2026 for the design, the same day as its first publication.",
+      "id": "ccd94a5891f83b95bd82",
+      "source": "https://uncanny.news/stories/proposed-year-long-avatar-ad-familiarity-test/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "No one has run the study or been recruited for it.",
+      "evidence": "The story frames itself throughout as a proposal and reports no data, participants or results.",
+      "id": "2a85d4f9660e71a12392",
+      "source": "https://uncanny.news/stories/proposed-year-long-avatar-ad-familiarity-test/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The previous piece in the series left open whether repeated exposure to the same avatar ad brings familiarity, fatigue or both.",
+      "evidence": "The second piece concludes that, in the studies it checked, the response to the same synthetic presenter in an unchanged ad after weeks of repetition remains untested, and says the third piece proposes a design to test it.",
+      "id": "77f0f5324627e5abf05f",
+      "source": "https://uncanny.news/stories/repeated-avatar-ad-exposure-what-studies-follow/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The poll results in the first piece report opinions at one point in time, not change from a first viewing.",
+      "evidence": "The first piece reports one Gallup survey fielded 4 to 11 May 2026 and one YouGov survey fielded 6 and 7 July 2026, each asking for current opinions once, with no repeated measurement of the same viewers.",
+      "id": "4c2a4ed9381ffcfe120f",
+      "source": "https://uncanny.news/stories/us-uk-ai-ad-surveys-people-voices-actors/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Among the studies described in the second piece, none tested an unchanged avatar ad over months.",
+      "evidence": "The second piece states that none of the studies it describes showed the same viewers an unchanged avatar ad and measured reactions over weeks or months.",
+      "id": "888dc0e2fb8856cfa4b8",
+      "source": "https://uncanny.news/stories/repeated-avatar-ad-exposure-what-studies-follow/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The panel watches the same ad at weeks 0, 1, 4, 12, 26 and 52, randomly assigned to photoreal, stylised, uncanny, older photoreal avatar or human presenter versions, with script, voice, length and product fixed and half of each avatar group labelled as AI-generated.",
+      "evidence": "These are the design's own specifications as set out in the proposal, and they are stated consistently across the story.",
+      "id": "fff8440e7f3fe8629f80",
+      "source": "https://uncanny.news/stories/proposed-year-long-avatar-ad-familiarity-test/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Versions differing in several features cannot show which mattered; the crossed design narrows the age and label contrasts, while stylised and uncanny avatars still differ in many features.",
+      "evidence": "This is the proposal's own reasoning about its design and matches the conditions it defines: the two photoreal avatars differ only in apparent age and labelling is crossed within each avatar.",
+      "id": "ff21833e0b495a0feadb",
+      "source": "https://uncanny.news/stories/proposed-year-long-avatar-ad-familiarity-test/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "At each wave fresh first-time viewers see their assigned version once and answer the same questions, and the main comparison is the change in the panel versus first-viewer gap across waves.",
+      "evidence": "The proposal sets out this refreshment design and states the limits of what the gap can show, including that shifts would be associated with returning to the panel rather than proven to be caused by repetition.",
+      "id": "a8eb5bba932ca6dcd0c1",
+      "source": "https://uncanny.news/stories/proposed-year-long-avatar-ad-familiarity-test/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A second panel sees an unrelated ad without a presenter; its drift mixes panel conditioning, repeat viewing, time and dropouts, cannot isolate repeated questioning, and brand recall is compared with fresh samples instead.",
+      "evidence": "These are the proposal's own design choices and caveats and are internally consistent with the rest of the design.",
+      "id": "da07c78ff609ebd60f40",
+      "source": "https://uncanny.news/stories/proposed-year-long-avatar-ad-familiarity-test/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Panel conditioning is a process in which taking part changes attitudes.",
+      "evidence": "The review describes panel conditioning effects as respondents changing their attitudes and behaviour as a result of participation in the panel.",
+      "id": "0efecbfb102d662ab311",
+      "source": "https://sites.duke.edu/hillygus/files/2014/05/StatisticalScience.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A review by Deng, Hillygus and colleagues in Statistical Science describes how refreshment samples help diagnose attrition bias under stated assumptions, and notes that whether attrition causes bias cannot be known from the observed panel data alone.",
+      "evidence": "The abstract says it is impossible to know whether attrition causes bias from the observed panel data alone and that refreshment samples offer information to diagnose and adjust for attrition bias. The paper stresses that this requires identification assumptions.",
+      "id": "dc47d9b57523100990d0",
+      "source": "https://sites.duke.edu/hillygus/files/2014/05/StatisticalScience.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The proposal would compare earlier answers of leavers and stayers, since people who keep returning may differ.",
+      "evidence": "This is a stated element of the proposal's analysis plan.",
+      "id": "4862e933af39d1d7f8ee",
+      "source": "https://uncanny.news/stories/proposed-year-long-avatar-ad-familiarity-test/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Familiarity and fatigue are measured on separate scales alongside trust, eeriness, brand and message recall and brand choice.",
+      "evidence": "These are the proposal's own measures as listed in the story.",
+      "id": "29c8882b4675454df23a",
+      "source": "https://uncanny.news/stories/proposed-year-long-avatar-ad-familiarity-test/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Kronrod and Huber found that annoyance with a repeated ad faded faster than brand memory, in an online experiment with delays of one day to four weeks.",
+      "evidence": "Study 2 recontacted online MTurk participants after one day, one week, two weeks or four weeks and found that annoyance with the frequently repeated ad decayed strongly while brand memory stayed relatively stable.",
+      "id": "7b95051cf0f91efe0790",
+      "source": "https://people.duke.edu/~jch8/bio/Papers/Kronrod%20Huber%20Ad%20wearout%20IJRM%202019.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "If run, the study could describe change over six forced viewings in a year by presenter and label, but not heavy campaigns, scrolled-past ads or other avatars, products and audiences, and with a fixed voice it concerns the visual presenter.",
+      "evidence": "These limits follow directly from the design's fixed conditions as specified in the proposal.",
+      "id": "eeb824df45de0cd6082a",
+      "source": "https://uncanny.news/stories/proposed-year-long-avatar-ad-familiarity-test/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Kronrod and Huber, Ad wearout wearout, appeared in the International Journal of Research in Marketing in 2019.",
+      "evidence": "The PDF is the article Ad wearout wearout by Ann Kronrod and Joel Huber in International Journal of Research in Marketing volume 36, 2019.",
+      "id": "28b3241f26bde8bdd988",
+      "source": "https://people.duke.edu/~jch8/bio/Papers/Kronrod%20Huber%20Ad%20wearout%20IJRM%202019.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Deng, Hillygus, Reiter, Si and Zheng, Handling Attrition in Longitudinal Studies: The Case for Refreshment Samples, appeared in Statistical Science in 2013.",
+      "evidence": "The PDF is that article by those five authors in Statistical Science 2013, volume 28, issue 2.",
+      "id": "4c50770875a59757d143",
+      "source": "https://sites.duke.edu/hillygus/files/2014/05/StatisticalScience.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The lead image shows a participant turning a desk calendar beside three prints of the same fictional spokesperson, in blue pixels.",
+      "evidence": "The 64 by 48 blue dithered illustration shows a figure at left, a small grid-patterned calendar shape at lower centre and three repeated identical panels at right, and the story's image history records the same description.",
+      "id": "a6709d347db70a83e84e",
+      "source": "https://uncanny.news/stories/proposed-year-long-avatar-ad-familiarity-test/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The lead image is an AI-generated illustration by uncanny.news.",
+      "evidence": "The disclosure page says the site uses FLUX.1 schnell for some illustrations, pixelates them in blue on a light background and credits them as AI-generated, and the image history records a FLUX composition dithered on a 64 by 48 grid.",
+      "id": "bc5d5f19bc00ecf75beb",
+      "source": "https://uncanny.news/legal/ai-disclosure/",
+      "verdict": "supported"
+    }
+  ],
+  "decision": "PASS",
+  "effort": "high",
+  "kind": "review",
+  "model": "Claude Opus 5.5",
+  "publicMarkdownSHA256": "812fb5421a67dc237bbb60703d32a3eb09356c2f8204868b7867bd3d89afd243",
+  "retractions": {},
+  "role": "Checker",
+  "story": "proposed-year-long-avatar-ad-familiarity-test",
+  "terms": "CC BY 4.0 for original editorial text and data. Third-party quotations retain their original rights."
+}

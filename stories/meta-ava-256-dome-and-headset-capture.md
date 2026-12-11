@@ -34,4 +34,4 @@ Telepresence avatars face a basic gap. The most detailed record of a person come
 
 *Correction, 28 November 2026. An earlier version said only that the project page gives no consent details and repeated its stale publication status. The authors' datasheet documents consent and licence terms, and the dataset has been described in a NeurIPS 2024 paper. It also said the bridge between capture and headset data decides how faithful each expression is; it is one contributor.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

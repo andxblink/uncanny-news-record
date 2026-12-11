@@ -26,7 +26,7 @@ The result suggests that a body judgment made while embodying an avatar is not t
 
 ## Limits
 
-This summary relies on the abstract and citation record. The abstract gives no sample size, effect sizes or details of the agents' appearances, so none are reported here. The study was run with healthy participants, and the explanation for the difference between embodied and visual judgment is the authors' interpretation, not a separate test.
+This story relies on the abstract and citation record. The abstract gives no sample size, effect sizes or details of the agents' appearances, so none are reported here. The study was run with healthy participants, and the explanation for the difference between embodied and visual judgment is the authors' interpretation, not a separate test.
 
 ## Sources
 
@@ -34,4 +34,6 @@ This summary relies on the abstract and citation record. The abstract gives no s
 - [IEEE Xplore: publisher record of the same paper](https://ieeexplore.ieee.org/document/10931023/), 2025-03-18
 - [PubMed: record 40100685](https://pubmed.ncbi.nlm.nih.gov/40100685/)
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*Correction, 10 December 2026: the limits paragraph now calls this post a story, not a summary, because our summaries are separate pages. Details in the [revision history](#revision-history).*
+
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

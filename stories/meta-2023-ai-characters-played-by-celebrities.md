@@ -33,4 +33,4 @@ In the same post, Meta promised a future option for creators: AIs that would car
 
 *Correction, 28 November 2026. An earlier version said celebrities played all 28 characters. Meta said some were played by cultural icons and influencers. It also said every performer was paired with a role, though three were announced as future additions, and counted the assistant Meta AI among the characters' exceptions.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

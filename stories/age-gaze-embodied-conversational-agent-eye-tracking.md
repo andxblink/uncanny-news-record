@@ -29,4 +29,4 @@ The study uses a virtual conversation partner to observe, during a live exchange
 - [Quarterly Journal of Experimental Psychology: Pavic K, Oker A, Chetouani M, Chaby L, age and gaze while talking with an embodied agent](https://doi.org/10.1177/1747021820982165), 2021-01-10
 - [PubMed record for the same study](https://pubmed.ncbi.nlm.nih.gov/33283649/)
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

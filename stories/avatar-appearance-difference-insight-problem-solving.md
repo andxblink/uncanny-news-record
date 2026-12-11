@@ -29,4 +29,4 @@ This account is based on the abstract and citation data. The abstract does not s
 - [Scientific Reports: Lo SY, Hsu LJ., dissimilar avatars and insight problem solving](https://doi.org/10.1038/s41598-025-31146-3), 2025-12-08
 - [PubMed: record for the same study](https://pubmed.ncbi.nlm.nih.gov/41360905/)
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

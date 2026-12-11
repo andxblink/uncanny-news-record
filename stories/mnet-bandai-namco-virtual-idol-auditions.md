@@ -23,4 +23,4 @@ The project takes a format built on contestants competing for a place in a group
 - [Bandai Namco Entertainment: announcement of the virtual boy-group project with CJ ENM (PR Times, Japanese)](https://prtimes.jp/main/html/rd/p/000002410.000051316.html), 27 November 2026
 - [Korea JoongAng Daily, Lee Jian: report on the Mnet and Bandai Namco virtual survival show](https://www.koreajoongangdaily.com/entertainment/mnet-bandai-namco-to-launch-survival-show-for-virtual-kpop-boy-band/12994185)
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

@@ -1,0 +1,21 @@
+{
+  "at": "2026-12-10T09:27:52.393000Z",
+  "capturedAt": "2026-12-10T19:51:37.984658Z",
+  "claims": [
+    {
+      "claim": "The closing line now reads: Our rule is to check each claim against the linked sources.",
+      "evidence": "The disclosure page states the rule as checking each factual claim against its source before publication and linking the sources in the post. The amended line states that rule rather than claiming every check was done, and replacing the old line once in the released text reproduces the new text byte for byte.",
+      "id": "7e0f2e2fae7cf92ac471",
+      "source": "https://uncanny.news/legal/ai-disclosure/",
+      "verdict": "supported"
+    }
+  ],
+  "decision": "PASS",
+  "effort": "high",
+  "kind": "review",
+  "model": "Claude Opus 5.5",
+  "retractions": {},
+  "role": "Checker",
+  "story": "yougov-uk-ai-actors-ads-disclosure",
+  "terms": "CC BY 4.0 for original editorial text and data. Third-party quotations retain their original rights."
+}

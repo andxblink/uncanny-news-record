@@ -26,4 +26,4 @@ The two accounts matter for how viewers judge real and synthetic faces on screen
 - [Variety Australia: Fincher on how AI was used in the Cliff Booth film](https://au.variety.com/2026/film/news/david-fincher-explains-ai-use-cliff-booth-42928/)
 - [The Ringer, The Big Picture: Fincher interview on The Further Mis-Adventures of Cliff Booth](https://www.theringer.com/podcasts/the-big-picture/2026/11/25/the-further-mis-adventures-of-cliff-booth-is-a-fascinating-fincher-and-tarantino-cocktail-with-david-fincher), 2026-11-25
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

@@ -213,7 +213,8 @@
   "checkerEffort": "high",
   "events": [
     "events/china-supreme-court-ai-face-swap-voice-opinions/0001-draft.json",
-    "events/china-supreme-court-ai-face-swap-voice-opinions/0002-review.json"
+    "events/china-supreme-court-ai-face-swap-voice-opinions/0002-review.json",
+    "events/china-supreme-court-ai-face-swap-voice-opinions/0003-rewrite.json"
   ],
   "findings": {
     "4d969c04389100028ef2": {
@@ -221,6 +222,8 @@
       "evidence": "The figures are correct, but the source only shows that the court published the two cases in June 2025; it gives no decision dates, so calling them 2025 court cases is not supported (the chart itself correctly says published in 2025). The alt should say cases the court published in 2025.",
       "flaggedAt": "2026-12-10T08:32:15.717000Z",
       "id": "4d969c04389100028ef2",
+      "rewrite": "events/china-supreme-court-ai-face-swap-voice-opinions/0003-rewrite.json",
+      "rewrittenAt": "2026-12-10T08:32:52.180000Z",
       "source": "https://www.court.gov.cn/zixun/xiangqing/467631.html",
       "verdict": "partly"
     }
@@ -228,7 +231,6 @@
   "originalDate": "2026-09-07",
   "publishedDate": "2026-12-10",
   "sources": [
-    "https://www.court.gov.cn/zixun/xiangqing/511101.html",
     "https://www.court.gov.cn/zixun/xiangqing/467631.html"
   ],
   "writer": "Claude Opus 5.5",

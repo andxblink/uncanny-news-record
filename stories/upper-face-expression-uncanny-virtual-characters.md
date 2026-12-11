@@ -32,4 +32,4 @@ The study names video games as its starting point: as realism increases, human-l
 
 - [Aalborg University research portal: Facial expression of emotion and perception of the Uncanny Valley in virtual characters](https://vbn.aau.dk/en/publications/facial-expression-of-emotion-and-perception-of-the-uncanny-valley/), listed as published 1 Mar 2010
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

@@ -28,4 +28,4 @@ That makes the campaign a useful reference point. A virtual figure can be openly
 
 *Correction, 28 November 2026. An earlier version said the campaign reached all 1.3 million followers, explained how the agency's impressions were counted, made a claim about most debates on synthetic influencers and said what the audience already knew. W+K gives the follower count of the account and states its parody intent.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

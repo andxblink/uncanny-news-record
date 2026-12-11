@@ -31,4 +31,4 @@ Prada's page offers no figures on how the campaign performed, how many people wa
 
 *Correction, 28 November 2026. An earlier version said the face belongs to no person and credited Valentin Herfray with capturing the films. Prada calls Candy a virtual muse, and its release credits Herfray with the print campaign.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

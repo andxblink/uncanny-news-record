@@ -31,4 +31,4 @@ Rules are thin. Reuters names the New York State Fashion Workers Act as an excep
 
 *Correction, 28 November 2026. An earlier version summarised the New York Fashion Workers Act as a single ban on brands. The state sets separate duties for clients and model management companies.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

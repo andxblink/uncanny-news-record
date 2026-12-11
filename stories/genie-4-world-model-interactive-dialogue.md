@@ -28,4 +28,4 @@ A world model with talking characters points to a case beyond single videos or s
 
 *Correction, 28 November 2026. An earlier version altered the capitalization of a DeepMind quotation and made a claim about public debate that the source does not support.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

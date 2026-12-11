@@ -21,4 +21,4 @@ The authors list limits themselves: only the three trained levels were tested, a
 - [Research Square: Zhang Z, Zhang W, Lei W, Liu R, Zhang X., UniResAvatar preprint](https://doi.org/10.21203/rs.3.rs-11744592/v1), 2026-11-27
 - [Research Square: preprint PDF](https://assets-eu.researchsquare.com/files/rs-11744592/v1_covered.pdf)
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

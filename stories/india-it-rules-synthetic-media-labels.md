@@ -24,7 +24,7 @@ The amendment shortens how long platforms have to act. A court order or an autho
 
 ## From draft to final text
 
-MeitY [opened a consultation on 22 October 2025](https://www.meity.gov.in/static/uploads/2025/10/38be31bac9d39bbe22f24fc42442d5d1.pdf), with comments due by 6 November 2025. Its notice described a draft label covering "a minimum 10% visual or initial audio duration coverage". The final text sets no size or duration; it asks for prominence instead.
+MeitY [opened a consultation on 22 October 2025](https://www.meity.gov.in/static/uploads/2025/10/38be31bac9d39bbe22f24fc42442d5d1.pdf), with comments due by 6 November 2025. Its notice described a draft label covering "a minimum 10% visual or initial audio duration coverage". The February 2026 text sets no size or duration; it asks for prominence instead. A later [MeitY notice dated 21 April 2026](https://www.meity.gov.in/static/uploads/2026/04/ec197f1206279efb4964965f0dede6c1.pdf) proposes changing that clause to require "continuous and clearly visible display of label for synthetically generated information throughout the duration of the content in visual display", with comments due by 7 May 2026. That change was put out for consultation as a draft; its status since then is not confirmed.
 
 A [corrigendum, G.S.R. 148(E), dated 26 February 2026](https://egazette.gov.in/WriteReadData/2026/270525.pdf) corrects two references to India's criminal codes in the passages on reporting offences. It does not change the labelling text.
 
@@ -36,6 +36,7 @@ Other labelling rules we have covered include [China's labelling measures](https
 - [Gazette of India: G.S.R. 148(E), corrigenda](https://egazette.gov.in/WriteReadData/2026/270525.pdf), 26 February 2026
 - [MeitY: IT Rules, 2021, consolidated text updated as on 10.02.2026](https://www.meity.gov.in/static/uploads/2026/02/550681ab908f8afb135b0ad42816a1c9.pdf), 10 February 2026
 - [MeitY: Frequently asked questions on the Amendment Rules, 2026](https://www.meity.gov.in/static/uploads/2025/10/065b6deb585441b5ccdf8be42502a49c.pdf), 10 February 2026
+- [MeitY: Notice extending comments on draft amendments, including changes to rule 3(3)(a)(ii)](https://www.meity.gov.in/static/uploads/2026/04/ec197f1206279efb4964965f0dede6c1.pdf), 21 April 2026
 - [MeitY: Notice inviting comments on draft amendments on synthetically generated information](https://www.meity.gov.in/static/uploads/2025/10/38be31bac9d39bbe22f24fc42442d5d1.pdf), 22 October 2025
 
 *This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

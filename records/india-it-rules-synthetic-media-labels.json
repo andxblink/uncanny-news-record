@@ -269,7 +269,8 @@
   "checkerEffort": "high",
   "events": [
     "events/india-it-rules-synthetic-media-labels/0001-draft.json",
-    "events/india-it-rules-synthetic-media-labels/0002-review.json"
+    "events/india-it-rules-synthetic-media-labels/0002-review.json",
+    "events/india-it-rules-synthetic-media-labels/0003-rewrite.json"
   ],
   "findings": {
     "90c66ab90849e67814f7": {
@@ -277,6 +278,8 @@
       "evidence": "The alt text describes the chart faithfully and the first two figures are correct. It repeats the overbroad label for the 36-hour deadline, which applies only to certain removal requests.",
       "flaggedAt": "2026-12-10T08:34:34.372000Z",
       "id": "90c66ab90849e67814f7",
+      "rewrite": "events/india-it-rules-synthetic-media-labels/0003-rewrite.json",
+      "rewrittenAt": "2026-12-10T08:49:15.817000Z",
       "source": "https://www.meity.gov.in/static/uploads/2026/02/550681ab908f8afb135b0ad42816a1c9.pdf",
       "verdict": "partly"
     },
@@ -285,6 +288,8 @@
       "evidence": "This is true of the February 2026 text, which has no percentage or duration. But MeitY has since proposed changing this same clause to require continuous, clearly visible display of the label for the content's whole duration (notice of 21 April 2026, comments by 7 May 2026). The story does not mention that, and I could not confirm from an official source whether the change has been notified since.",
       "flaggedAt": "2026-12-10T08:34:34.372000Z",
       "id": "913600a2e91b0cfef0b6",
+      "rewrite": "events/india-it-rules-synthetic-media-labels/0003-rewrite.json",
+      "rewrittenAt": "2026-12-10T08:49:15.817000Z",
       "source": "https://www.meity.gov.in/static/uploads/2026/04/ec197f1206279efb4964965f0dede6c1.pdf",
       "verdict": "partly"
     },
@@ -293,6 +298,8 @@
       "evidence": "The 72-to-36-hour change in the proviso to rule 3(2)(a)(i) covers only removal requests about content in the rule 3(1)(b) categories, excluding items (i), (iv) and (xi), such as third-party ownership and intellectual property. MeitY's FAQ calls these certain grievances; other complaints now have seven days, previously fifteen. The bar length, 655 of 1310 pixels, is correct.",
       "flaggedAt": "2026-12-10T08:34:34.372000Z",
       "id": "f8d19c0118fbcca80cdf",
+      "rewrite": "events/india-it-rules-synthetic-media-labels/0003-rewrite.json",
+      "rewrittenAt": "2026-12-10T08:49:15.817000Z",
       "source": "https://www.meity.gov.in/static/uploads/2026/02/550681ab908f8afb135b0ad42816a1c9.pdf",
       "verdict": "partly"
     }
@@ -300,11 +307,7 @@
   "originalDate": "2026-02-10",
   "publishedDate": "2026-12-10",
   "sources": [
-    "https://egazette.gov.in/WriteReadData/2026/269993.pdf",
-    "https://egazette.gov.in/WriteReadData/2026/270525.pdf",
-    "https://www.meity.gov.in/static/uploads/2026/02/550681ab908f8afb135b0ad42816a1c9.pdf",
-    "https://www.meity.gov.in/static/uploads/2025/10/065b6deb585441b5ccdf8be42502a49c.pdf",
-    "https://www.meity.gov.in/static/uploads/2025/10/38be31bac9d39bbe22f24fc42442d5d1.pdf"
+    "https://www.meity.gov.in/static/uploads/2026/04/ec197f1206279efb4964965f0dede6c1.pdf"
   ],
   "writer": "Claude Opus 5.5",
   "writerEffort": "medium"

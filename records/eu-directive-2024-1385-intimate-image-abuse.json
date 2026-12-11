@@ -1125,7 +1125,8 @@
     "events/eu-directive-2024-1385-intimate-image-abuse/0007-review.json",
     "events/eu-directive-2024-1385-intimate-image-abuse/0008-rewrite.json",
     "events/eu-directive-2024-1385-intimate-image-abuse/0009-review.json",
-    "events/eu-directive-2024-1385-intimate-image-abuse/0010-publication.json"
+    "events/eu-directive-2024-1385-intimate-image-abuse/0010-publication.json",
+    "events/eu-directive-2024-1385-intimate-image-abuse/0011-live-check.json"
   ],
   "findings": {
     "309f04faa54ac204432f": {
@@ -1169,6 +1170,10 @@
       "verdict": "not supported"
     }
   },
+  "firstRelease": "main-116",
+  "firstVerifiedUTC": "2026-12-11T01:07:13.443291Z",
+  "latestRelease": "main-116",
+  "latestVerifiedUTC": "2026-12-11T01:07:13.443291Z",
   "originalDate": "2024-05-24",
   "publishedDate": "2026-12-11",
   "sources": [

@@ -32,4 +32,4 @@ Conventional voice cloning measures check whether a clone is intelligible and so
 - [Chen et al.: paper (PDF)](https://arxiv.org/pdf/2610.19774v1), submitted 14 October 2026
 - [arXiv: Sound new submissions listing](https://arxiv.org/catchup/cs.SD/2026-10-15?abs=False&page=1), 15 October 2026
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

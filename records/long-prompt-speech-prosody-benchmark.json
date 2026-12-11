@@ -475,7 +475,8 @@
     "events/long-prompt-speech-prosody-benchmark/0005-rewrite.json",
     "events/long-prompt-speech-prosody-benchmark/0006-review.json",
     "events/long-prompt-speech-prosody-benchmark/0007-publication.json",
-    "events/long-prompt-speech-prosody-benchmark/0008-live-check.json"
+    "events/long-prompt-speech-prosody-benchmark/0008-live-check.json",
+    "events/long-prompt-speech-prosody-benchmark/0009-rewrite.json"
   ],
   "findings": {
     "023f3a2712d586b5f0cf": {
@@ -536,8 +537,7 @@
   "originalDate": "2026-10-15",
   "publishedDate": "2026-11-28",
   "sources": [
-    "https://arxiv.org/abs/2610.19774v1",
-    "https://arxiv.org/catchup/cs.SD/2026-10-15?abs=False&page=1"
+    "https://arxiv.org/abs/2610.19774v1"
   ],
   "writer": "Claude Opus 5.5",
   "writerEffort": "medium"

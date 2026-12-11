@@ -27,4 +27,4 @@ The track places speech Motson actually recorded next to speech generated in his
 - [EA: announcement of the John Motson tribute commentary in FC 27](https://www.ea.com/games/ea-sports-fc/fc-27/news/fc-27-john-motson-tribute), 25 November 2026
 - [EA: FC 27 update v1.3.0 patch notes](https://www.ea.com/da/games/ea-sports-fc/fc-27/news/update-v1-3-pitch-notes), November 2026
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

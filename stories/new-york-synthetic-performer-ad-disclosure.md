@@ -34,4 +34,4 @@ The section is narrow. It is not a general requirement to disclose any AI assist
 
 *Correction, 28 November 2026. An earlier version described the translation exception too broadly, presented an assumption about viewers without support and described a camera position that the image record does not give.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

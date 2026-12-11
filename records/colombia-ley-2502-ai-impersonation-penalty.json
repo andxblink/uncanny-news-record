@@ -197,15 +197,14 @@
   "checkerEffort": "high",
   "events": [
     "events/colombia-ley-2502-ai-impersonation-penalty/0001-draft.json",
-    "events/colombia-ley-2502-ai-impersonation-penalty/0002-review.json"
+    "events/colombia-ley-2502-ai-impersonation-penalty/0002-review.json",
+    "events/colombia-ley-2502-ai-impersonation-penalty/0003-rewrite.json"
   ],
   "findings": {},
   "originalDate": "2026-07-15",
-  "publishedDate": "2026-12-10",
+  "publishedDate": "2026-12-11",
   "sources": [
-    "https://normograma.mintic.gov.co/mintic/compilacion/docs/ley_2502_2025.htm",
-    "http://www.secretariasenado.gov.co/senado/basedoc/ley_2502_2025.html",
-    "http://www.secretariasenado.gov.co/senado/basedoc/c-212_2026.html"
+    "https://normograma.mintic.gov.co/mintic/compilacion/docs/ley_2502_2025.htm"
   ],
   "writer": "Claude Opus 5.5",
   "writerEffort": "medium"

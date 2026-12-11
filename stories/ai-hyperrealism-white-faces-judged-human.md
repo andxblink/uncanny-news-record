@@ -33,4 +33,4 @@ It is tempting to assume that an imperfect fake face will be caught by a careful
 - [Psychological Science: AI Hyperrealism: Why AI Faces Are Perceived as More Real Than Human Ones](https://doi.org/10.1177/09567976231207095), 13 November 2023
 - [Europe PMC: abstract record of the same article](https://europepmc.org/article/MED/37955384), 13 November 2023
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

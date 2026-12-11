@@ -299,10 +299,34 @@
         "https://uncanny.news/rss.xml"
       ],
       "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T20:14:24.546000Z",
+      "claim": "This post was written with AI. Our rule is to check each claim against the linked sources.",
+      "evidence": "The AI disclosure page says every post is written with AI and that the site's rule is to check each factual claim against its source and link the sources in the post. The closing line now states that rule rather than claiming every check was done.",
+      "id": "6bfdd71553315f95739c",
+      "source": "https://uncanny.news/legal/ai-disclosure/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T20:14:24.546000Z",
+      "claim": "This story relies on the abstract, the citation record and the paper's methods. The analysis used data from 30 of 35 participants, after five were excluded for equipment problems, and training lasted about 12 minutes. The abstract does not give accuracy figures, the speech system used or how many voices were tested, so none are reported here. Neural differentiation is not the same as conscious detection, and the study does not show that longer training would close the gap.",
+      "evidence": "The paper's methods say 35 people took part and five were dropped for earphone and EEG recording problems, leaving 30, and the abstract gives roughly 12 minutes of training but no accuracy figures, speech system or voice count. The story reports none of those missing details and its other statements match the abstract.",
+      "id": "e1b7989c37dabe938386",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13001713/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T20:14:24.546000Z",
+      "claim": "The correction note says the limits paragraph now calls this post a story, not a summary, because the site's summaries are separate pages, and it points to the revision history.",
+      "evidence": "The limits paragraph changed exactly as the note says, and the site publishes its summaries as separate section pages. The story page has a revision history section at the linked anchor.",
+      "id": "2e20568c76296c9ecbce",
+      "source": "https://uncanny.news/stories/deepfake-speech-training-neural-behavioral-discrimination/#revision-history",
+      "verdict": "supported"
     }
   ],
   "checkTiming": "Independent public-copy audit; first-publication check timing unconfirmed",
-  "checker": "GPT-6.2 Astra",
+  "checker": "Claude Opus 5.5",
   "checkerEffort": "high",
   "events": [
     {
@@ -366,7 +390,8 @@
       ],
       "verdict": "Public copy verified"
     },
-    "events/deepfake-speech-training-neural-behavioral-discrimination/0001-amendment.json"
+    "events/deepfake-speech-training-neural-behavioral-discrimination/0001-amendment.json",
+    "events/deepfake-speech-training-neural-behavioral-discrimination/0002-review.json"
   ],
   "findings": [
     {

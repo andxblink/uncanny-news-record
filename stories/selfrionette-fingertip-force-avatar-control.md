@@ -31,4 +31,4 @@ How strongly someone feels an avatar is theirs depends on how its movements and 
 - [Hashimoto, Hirao: Selfrionette (PDF)](https://arxiv.org/pdf/2611.03052v1), 2 November 2026
 - [NAIST: Maker Faire Kyoto 2024 exhibition report](https://www.naist.jp/sankan/content/topics/topics2024/topics_report_240430_MFK202424.html), 2 May 2024
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

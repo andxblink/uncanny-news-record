@@ -31,4 +31,4 @@ Blur, stretched features and flicker are among the visible signs that a face on 
 - [arXiv: Graphics, new submissions](https://arxiv.org/catchup/cs.GR/2026-11-06), 6 November 2026
 - [Crossref: ACM Transactions on Graphics record](https://api.crossref.org/works/10.1145/3864021), 25 November 2026
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

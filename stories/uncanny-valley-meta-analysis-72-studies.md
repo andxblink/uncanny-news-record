@@ -40,4 +40,4 @@ Single studies on the uncanny valley often disagree, and some, such as a [2013 t
 - [ACM Transactions on Human-Robot Interaction: A Meta-analysis of the Uncanny Valley's Independent and Dependent Variables](https://doi.org/10.1145/3470742), 18 October 2021
 - [Crossref: metadata and abstract for 10.1145/3470742](https://api.crossref.org/works/10.1145/3470742), 2021
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

@@ -33,4 +33,4 @@ The study reports perception in a controlled setting. It measured judgments of r
 
 *Correction, 28 November 2026. An unsupported claim was removed, and the PubMed date now refers to the July 2026 issue.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

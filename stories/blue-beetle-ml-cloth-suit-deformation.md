@@ -28,4 +28,4 @@ The system models how a costume moves over a body. It does not model a face or a
 
 - [Digital Domain: Digital Domain Goes Into Machine Learning Mode For Blue Beetle](https://digitaldomain.com/news/digital-domain-goes-into-machine-learning-mode-for-blue-beetle/), 5 December 2023
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

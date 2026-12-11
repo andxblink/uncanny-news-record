@@ -31,4 +31,4 @@ The method does not remove invention from a single-photo avatar. It gives the av
 - [arXiv: RAGA: Refreshable Animatable Gaussian Avatars from a Single Photo](https://arxiv.org/abs/2611.29026v1), 21 November 2026
 - [arXiv: RAGA full text (HTML)](https://arxiv.org/html/2611.29026v1), 21 November 2026
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

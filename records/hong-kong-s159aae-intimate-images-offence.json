@@ -1,9 +1,270 @@
 {
-  "assessments": [],
-  "events": [
-    "events/hong-kong-s159aae-intimate-images-offence/0001-draft.json"
+  "assessments": [
+    {
+      "checkedAt": "2026-12-10T16:49:35.241000Z",
+      "claim": "Hong Kong's intimate-image law covers altered images; a 2026 bill widens takedowns",
+      "evidence": "Section 159AA of Cap. 200 includes altered images in the definition of an intimate image. Clause 63 of the 2026 bill adds the voyeurism and unlawful recording offences to the offences for which a disposal order can be made, so the takedown power is widened.",
+      "id": "4217fcb47c4d247c3112",
+      "source": "https://www.legco.gov.hk/yr2026/english/bills/b202611132.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:49:35.241000Z",
+      "claim": "Since 2021, sharing or threatening to share an intimate image without consent in Hong Kong, altered images included, can bring up to five years in prison.",
+      "evidence": "Section 159AAE makes publication and threatened publication without consent an offence carrying up to 5 years on indictment, with an operation date of 8 October 2021, and the section 159AA definition covers altered images. The description leaves out the intent or recklessness element, but the word 'can' keeps it accurate.",
+      "id": "5f98d8dec3129fd8406c",
+      "source": "https://www.elegislation.gov.hk/hk/cap200!en",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:49:35.241000Z",
+      "claim": "The prospective Berlin publication date is 10 December 2026.",
+      "evidence": "The story's pubDate is 2026-12-10, the planned Berlin publication day given for this review.",
+      "id": "fd10717136c04a592dbc",
+      "source": "https://uncanny.news/process/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:49:35.241000Z",
+      "claim": "The original date of the news is 13 November 2026, when the Sexual Offences Legislation (Amendment) Bill 2026 was gazetted.",
+      "evidence": "The LegCo bill record gives a gazette date of 13/11/2026 for the bill. The government press release of 11 November also announced gazettal on Friday 13 November.",
+      "id": "f2ccb624f24f4829a59b",
+      "source": "https://www.legco.gov.hk/en/legco-business/council/bills.html?bill_key=10026&session=2026",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:49:35.241000Z",
+      "claim": "Publishing or threatening to publish an intimate image without consent is a crime under section 159AAE of Cap. 200, in force since 8 October 2021, with up to five years in prison, and altered images count.",
+      "evidence": "Section 159AAE(1) and (2) set out the publication and threat offences, and subsection (5) sets 5 years' imprisonment on indictment. An editorial note gives the operation date as 8 October 2021, and section 159AA(1) brings altered images into the definition.",
+      "id": "30cdc5210ae7091d98b0",
+      "source": "https://www.elegislation.gov.hk/hk/cap200!en",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:49:35.241000Z",
+      "claim": "On 13 November 2026 the government gazetted the Sexual Offences Legislation (Amendment) Bill 2026, which would extend the court orders used to get such images removed.",
+      "evidence": "The bill is dated and gazetted 13 November 2026 according to the LegCo record. Clause 63 amends the definition of specified offence in section 159AAK so that disposal orders also cover sections 159AAB and 159AAC.",
+      "id": "6c6551e011832da5b2b2",
+      "source": "https://www.legco.gov.hk/yr2026/english/bills/b202611132.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:49:35.241000Z",
+      "claim": "An intimate image is an image showing intimate parts or a person doing an intimate act, such as a sexual act not ordinarily done in public. It includes images altered to appear to show this, regardless of whether the intimate part is the person's, and excludes images so altered that no reasonable person would believe they show the person.",
+      "evidence": "Section 159AA(1) defines the term with paragraphs (a) to (c) in the quoted wording, including the altered-image and reasonable-person limbs. Section 159AA(2)(b) defines an intimate act to include a sexual act not of a kind ordinarily done in public.",
+      "id": "bd87bd70b4c1a42d5c73",
+      "source": "https://www.elegislation.gov.hk/hk/cap200!en",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:49:35.241000Z",
+      "claim": "Publishing is an offence when there is no consent and the publisher intends humiliation, alarm or distress, or knows or is reckless about it; the same applies to a threat, even if the person could not actually publish.",
+      "evidence": "Section 159AAE(1)(b) and (2)(b) set out the intent, knowledge and recklessness elements in those words. Section 159AAE(4) makes it immaterial whether the person making the threat is capable of publishing.",
+      "id": "a3cfcb0b948d32da500b",
+      "source": "https://www.elegislation.gov.hk/hk/cap200!en",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:49:35.241000Z",
+      "claim": "It does not matter whether the image was made in Hong Kong or elsewhere, or whether the person shown made it or sent it themselves.",
+      "evidence": "Section 159AAE(3) makes it immaterial where the image was created or obtained, whether the subject individual created it, and whether the subject individual provided it to the person.",
+      "id": "424d91fe7193a6659f5c",
+      "source": "https://www.elegislation.gov.hk/hk/cap200!en",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:49:35.241000Z",
+      "claim": "Publishing includes sending, showing and sharing a link to the image.",
+      "evidence": "Section 159AA(4) lists sending and showing the image, and section 159AA(5)(b) adds making available a hyperlink that gives access to the image.",
+      "id": "cab84ac55c32027c232b",
+      "source": "https://www.elegislation.gov.hk/hk/cap200!en",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:49:35.241000Z",
+      "claim": "A defendant can argue lawful authority or reasonable excuse, and people under 16 cannot give a consent that prevents the offence.",
+      "evidence": "Section 159AAJ gives the lawful authority or reasonable excuse defence for Division 2 offences, which include section 159AAE. Section 159AAG says a subject individual under 16 (or mentally incapacitated) cannot give a consent that prevents the offence.",
+      "id": "dd3ba52acbb283bd7356",
+      "source": "https://www.elegislation.gov.hk/hk/cap200!en",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:49:35.241000Z",
+      "claim": "The bill as first introduced in March 2021 defined an intimate image only as an image showing intimate parts or acts.",
+      "evidence": "The draft bill attached to the March 2021 brief defines an intimate image as an image showing an intimate part or showing the individual doing an intimate act, with no altered-image limb. The Bills Committee report says the bill was gazetted on 19 March 2021 and read a first time on 24 March 2021.",
+      "id": "13a7e792e556c81ce4e6",
+      "source": "https://www.legco.gov.hk/yr20-21/english/bills/brief/b202103192_brf.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:49:35.241000Z",
+      "claim": "Members and organisations warned that it is increasingly easy to make high quality altered intimate images, whose harm can be equally devastating.",
+      "evidence": "Paragraph 50 of the Bills Committee report contains both quoted phrases, saying the harms to victims can be equally devastating as those of real intimate images.",
+      "id": "a745c382ecbe8a76c5d6",
+      "source": "https://www.legco.gov.hk/yr20-21/english/hc/papers/hc20210910cb2-1443-e.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:49:35.241000Z",
+      "claim": "The government then proposed the altered-image wording, based on Singapore's Penal Code.",
+      "evidence": "Paragraph 51 says the Administration referred to section 377BE(5) of Singapore's Penal Code and proposed expanding the definition to include altered images, subject to a reasonable-person test.",
+      "id": "382c0010a76876a6485e",
+      "source": "https://www.legco.gov.hk/yr20-21/english/hc/papers/hc20210910cb2-1443-e.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:49:35.241000Z",
+      "claim": "The Bills Committee cleared the bill for debate in the full Council on 29 September 2021, and it passed that month.",
+      "evidence": "Paragraph 66 says the Bills Committee raised no objection to resuming the Second Reading debate at the Council meeting of 29 September 2021. The LegCo research office paper confirms the bill was passed in September 2021.",
+      "id": "dd2587015445233810f9",
+      "source": "https://www.legco.gov.hk/yr20-21/english/hc/papers/hc20210910cb2-1443-e.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:49:35.241000Z",
+      "claim": "The LegCo research office describes the definition as including altered imagery such as deepfakes.",
+      "evidence": "The research office paper says intimate images are defined to include 'altered imagery such as deepfakes'.",
+      "id": "d876b522651e571c43ec",
+      "source": "https://www.legco.gov.hk/research-publications/english/essentials-2026ise04-alternative-redress-system-for-intimate-image-abuse-in-australia-and-canada.htm",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:49:35.241000Z",
+      "claim": "During a prosecution a magistrate can make a disposal order on an application in the name of the Secretary for Justice, requiring a person, whether in Hong Kong or elsewhere, to take reasonable steps to remove, delete or destroy the image; the order stays valid even after acquittal.",
+      "evidence": "Section 159AAL(1) gives the magistrate this power on an application made in the Secretary for Justice's name during criminal proceedings, in the quoted wording. Section 159AAL(8)(a)(i) says an acquittal does not by itself affect the order's validity.",
+      "id": "135cc2a2b616a8d79c00",
+      "source": "https://www.elegislation.gov.hk/hk/cap200!en",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:49:35.241000Z",
+      "claim": "Ignoring a disposal order can bring a fine at level 6 and a year in prison; the research office puts that fine at HK$100,000.",
+      "evidence": "Section 159AAO makes failing to comply with a served disposal order an offence liable to a fine at level 6 and imprisonment for 1 year, with a reasonable excuse defence. The research office paper gives the maximum fine as HK$100,000.",
+      "id": "afdeee29e96bfa1db44e",
+      "source": "https://www.elegislation.gov.hk/hk/cap200!en",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:49:35.241000Z",
+      "claim": "The research office paper on the topic dates from March 2026.",
+      "evidence": "The paper ISE04/2026 is signed off by the Research Office on 30 March 2026.",
+      "id": "e19894876a66b5473881",
+      "source": "https://www.legco.gov.hk/research-publications/english/essentials-2026ise04-alternative-redress-system-for-intimate-image-abuse-in-australia-and-canada.htm",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:49:35.241000Z",
+      "claim": "Security Bureau figures for October 2021 to the end of 2024 show 389 reported cases, 142 arrests, 27 prosecutions and 23 convictions; reports rose from 94 in 2022 to 146 in 2024.",
+      "evidence": "The research office table, sourced to the Security Bureau, lists yearly figures that sum to 389 reports (15+94+134+146), 142 arrests (5+5+61+71), 27 prosecutions (0+2+8+17) and 23 convictions (0+2+7+14). It gives 94 reports for 2022 and 146 for 2024.",
+      "id": "88808eb343f119c3738a",
+      "source": "https://www.legco.gov.hk/research-publications/english/essentials-2026ise04-alternative-redress-system-for-intimate-image-abuse-in-australia-and-canada.htm",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:49:35.241000Z",
+      "claim": "The figures do not say how many cases involved altered images, and police and the courts kept no statistics on disposal orders.",
+      "evidence": "The table has no breakdown by altered images. The paper says the Police and Judiciary did not keep statistical information on disposal orders, so the number of orders issued is unknown.",
+      "id": "210b63b397b76ac28ee5",
+      "source": "https://www.legco.gov.hk/research-publications/english/essentials-2026ise04-alternative-redress-system-for-intimate-image-abuse-in-australia-and-canada.htm",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:49:35.241000Z",
+      "claim": "The 2021 government brief said the offences apply to all genders but that women are generally more likely to be victims of secret photography such as upskirting and of revenge porn.",
+      "evidence": "Paragraph 26 of the brief says the proposed offences are equally applicable to all genders and that 'women are generally more likely to be victims' of clandestine photography (upskirting photos) and revenge porn. The claim is attributed to the government's own brief on this law and is not used as a framing default.",
+      "id": "39381142b83c2a45a1a5",
+      "source": "https://www.legco.gov.hk/yr20-21/english/bills/brief/b202103192_brf.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:49:35.241000Z",
+      "claim": "The 2026 bill would let disposal orders also cover images from voyeurism and secret recording of intimate parts, which are not covered today unless the images are published.",
+      "evidence": "Paragraphs 86 and 87 of the brief say people who obtain or keep such images without publishing or threatening to publish them are not caught by the current disposal order, and propose extending the specified offences to voyeurism and unlawful recording. Clause 63 of the bill makes that change.",
+      "id": "c5cda6271896f955f530",
+      "source": "https://www.legco.gov.hk/yr2026/english/brief/sbcr16283194_20261111-e.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:49:35.241000Z",
+      "claim": "The bill would make self-induced intoxication no defence to these offences.",
+      "evidence": "Clause 62 adds a new section 159AAJA saying self-induced intoxication is not a defence to an offence under Part XIIAA, the part containing the intimate-image offences.",
+      "id": "d601df0afa7b7979e33e",
+      "source": "https://www.legco.gov.hk/yr2026/english/bills/b202611132.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:49:35.241000Z",
+      "claim": "The bill adds an offence of sending images of genitals to someone without consent, known as cyberflashing, which also counts altered images.",
+      "evidence": "New section 146A(2) covers sending or making available an image of genitals or anus to a person without consent, for sexual gratification or to humiliate, alarm or distress, and the brief calls this cyberflashing. Section 146A(6) brings altered images into the offence.",
+      "id": "332ccd7396c5e9a2fdff",
+      "source": "https://www.legco.gov.hk/yr2026/english/bills/b202611132.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:49:35.241000Z",
+      "claim": "The LegCo bill page records first reading on 25 November 2026 and lists Bills Committee consideration on 14 December.",
+      "evidence": "The data behind the LegCo bill page records a first reading date of 25/11/2026 and a Bills Committee consideration date of 14/12/2026 for this bill.",
+      "id": "0789c1c06e1ea7bb1aa4",
+      "source": "https://www.legco.gov.hk/en/legco-business/council/bills.html?bill_key=10026&session=2026",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:49:35.241000Z",
+      "claim": "The government said it aims to pass the bill within the current term.",
+      "evidence": "The 11 November 2026 press release states the target of completing the legislative exercise within the current term of Government.",
+      "id": "1bc2b73fd893c75c04a7",
+      "source": "https://www.info.gov.hk/gia/general/202611/11/P2026111100243p.htm",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:49:35.241000Z",
+      "claim": "The bill adds no offence of making a sexual deepfake, and creating such an image with AI without publishing it is not subject to specific offences.",
+      "evidence": "The brief says the Law Reform Commission's Cybercrime Sub-committee will later consult on the production of deepfake pornographic images and the government will then consider legislation, so the bill contains no such offence. The research office says mere AI generation without publication 'is not subject to specific offences'.",
+      "id": "89bcad8563997e9ecabd",
+      "source": "https://www.legco.gov.hk/yr2026/english/brief/sbcr16283194_20261111-e.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:49:35.241000Z",
+      "claim": "A Law Reform Commission subcommittee will consult on ways to tackle the production of pornographic images that involves the use of deepfake technology, and the government will then consider legislation.",
+      "evidence": "The brief's consultation-response annex says the LRC Cybercrime Sub-committee will seek public views on 'ways to tackle the production of pornographic images that involves the use of deepfake technology'. It adds that the government will consider legislation in line with the LRC's recommendations.",
+      "id": "c22b0e64cd4a706b4cb1",
+      "source": "https://www.legco.gov.hk/yr2026/english/brief/sbcr16283194_20261111-e.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:49:35.241000Z",
+      "claim": "Alt text: The empty council chamber of Hong Kong's Legislative Council, with curved rows of wooden desks facing the president's chair.",
+      "evidence": "The photo shows the Legislative Council chamber with curved rows of wooden desks facing the president's chair and no meeting under way. It is not empty, though: one person stands among the members' desks and three people sit at the table below the chair, so 'largely empty' would be accurate. The visual itself is abstract and complies with the house rule for intimate-image stories.",
+      "id": "14b7d822df7c0afee05c",
+      "source": "https://commons.wikimedia.org/wiki/File:Legislative_Council_Complex_2011_Chamber.JPG",
+      "verdict": "partly"
+    },
+    {
+      "checkedAt": "2026-12-10T16:49:35.241000Z",
+      "claim": "Image credit: Tksteven, CC BY-SA 3.0, via Wikimedia Commons.",
+      "evidence": "The Commons file page names Tksteven as the author of this own-work photo from 21 October 2011 and offers it under CC BY-SA 3.0 among other licences.",
+      "id": "89b64cee0e2bfd5deff7",
+      "source": "https://commons.wikimedia.org/wiki/File:Legislative_Council_Complex_2011_Chamber.JPG",
+      "verdict": "supported"
+    }
   ],
-  "findings": {},
+  "checker": "Claude Opus 5.5",
+  "checkerEffort": "high",
+  "events": [
+    "events/hong-kong-s159aae-intimate-images-offence/0001-draft.json",
+    "events/hong-kong-s159aae-intimate-images-offence/0002-review.json"
+  ],
+  "findings": {
+    "14b7d822df7c0afee05c": {
+      "claim": "Alt text: The empty council chamber of Hong Kong's Legislative Council, with curved rows of wooden desks facing the president's chair.",
+      "evidence": "The photo shows the Legislative Council chamber with curved rows of wooden desks facing the president's chair and no meeting under way. It is not empty, though: one person stands among the members' desks and three people sit at the table below the chair, so 'largely empty' would be accurate. The visual itself is abstract and complies with the house rule for intimate-image stories.",
+      "flaggedAt": "2026-12-10T16:49:35.241000Z",
+      "id": "14b7d822df7c0afee05c",
+      "source": "https://commons.wikimedia.org/wiki/File:Legislative_Council_Complex_2011_Chamber.JPG",
+      "verdict": "partly"
+    }
+  },
   "originalDate": "2026-11-13",
   "publishedDate": "2026-12-10",
   "sources": [

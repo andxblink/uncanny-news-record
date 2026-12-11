@@ -31,4 +31,4 @@ NEO NPC is described as a prototype, with work still needed before it could appe
 - [Ubisoft News: How Ubisoft's New Generative AI Prototype Changes the Narrative for NPCs](https://news.ubisoft.com/es-es/article/5qXdxhshJBXoanFZApdG3L/how-ubisofts-new-generative-ai-prototype-changes-the-narrative-for-npcs), 19 March 2024
 - [WIRED: Is AI the Future of NPCs?](https://www.wired.com/story/artificial-intelligence-ai-non-player-characters-npcs-future/), 26 March 2024
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

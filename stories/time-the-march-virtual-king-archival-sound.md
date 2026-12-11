@@ -25,4 +25,4 @@ This report is based on the December 2019 announcement and the effects company's
 
 *Correction, 28 November 2026. An earlier version presented Viola Davis and Julius Tennon as the full list of executive producers. TIME names them among several.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

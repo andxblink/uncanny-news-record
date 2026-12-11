@@ -33,4 +33,4 @@ The uncanny valley theory takes the curve as its starting point. This study sugg
 
 *Correction, 28 November 2026. An unsupported claim about how the uncanny valley is usually discussed was replaced.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

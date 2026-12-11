@@ -32,4 +32,4 @@ The study's keywords include lip-sync and video games. Within this experiment, t
 
 - [Aalborg University research portal: The Effect of Onset Asynchrony in Audio Visual Speech and the Uncanny Valley in Virtual Characters](https://vbn.aau.dk/en/publications/the-effect-of-onset-asynchrony-in-audio-visual-speech-and-the-unc/), 2015
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

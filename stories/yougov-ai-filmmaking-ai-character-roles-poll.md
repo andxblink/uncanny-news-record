@@ -33,4 +33,4 @@ Still, the pattern is clear in the numbers. Respondents were comfortable with AI
 
 *Correction, 28 November 2026. An earlier version made an unsupported claim about how the debate is usually framed. The chart credit now uses YouGov's required attribution.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

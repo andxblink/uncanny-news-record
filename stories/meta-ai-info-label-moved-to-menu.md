@@ -30,4 +30,4 @@ Moving the edited-content label into a menu makes it less visible on photos wher
 
 *Correction, 28 November 2026. An earlier version gave a tap count for finding the label that Meta did not state.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

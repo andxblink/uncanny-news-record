@@ -318,7 +318,8 @@
   "events": [
     "events/eu-directive-2024-1385-intimate-image-abuse/0001-draft.json",
     "events/eu-directive-2024-1385-intimate-image-abuse/0002-review.json",
-    "events/eu-directive-2024-1385-intimate-image-abuse/0003-rewrite.json"
+    "events/eu-directive-2024-1385-intimate-image-abuse/0003-rewrite.json",
+    "events/eu-directive-2024-1385-intimate-image-abuse/0004-rewrite.json"
   ],
   "findings": {
     "6604bb2c00ec14a92b66": {
@@ -336,6 +337,8 @@
       "evidence": "The linked source shows only Germany's position, where a draft was out for consultation; the story links no source on the state of transposition in other member states.",
       "flaggedAt": "2026-12-10T16:48:28.572000Z",
       "id": "86b4c218d0d1d43d553a",
+      "rewrite": "events/eu-directive-2024-1385-intimate-image-abuse/0004-rewrite.json",
+      "rewrittenAt": "2026-12-10T16:50:19.953000Z",
       "source": "https://dserver.bundestag.de/btd/21/073/2107330.pdf",
       "verdict": "partly"
     },

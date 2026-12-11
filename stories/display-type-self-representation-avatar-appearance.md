@@ -33,4 +33,4 @@ The abstract does not name the platforms studied, the number of participants or 
 
 *Correction, 28 November 2026. An earlier version said the avatars did not resemble users and that the platforms were tested in 2021. The likeness test used avatars of two public figures. The platform survey recruited participants from 23 December 2020 to 4 January 2021, and the display comparison took place in February 2020.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

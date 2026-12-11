@@ -30,4 +30,4 @@ Mango's label sits on top of several photographic and human steps. In its own ac
 
 *Correction, 28 November 2026. An earlier version implied photographed pixels appear in the final images. The garment photos were inputs.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

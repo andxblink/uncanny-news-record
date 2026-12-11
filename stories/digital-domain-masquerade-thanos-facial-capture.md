@@ -33,4 +33,4 @@ Thanos shows one path from a real performance to a synthetic face. An actor's ex
 
 *Correction, 28 November 2026. An earlier version described this film's workflow as common practice.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

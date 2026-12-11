@@ -209,10 +209,34 @@
         "https://uncanny.news/rss.xml"
       ],
       "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T20:14:24.546000Z",
+      "claim": "This post was written with AI. Our rule is to check each claim against the linked sources.",
+      "evidence": "The AI disclosure page says every post is written with AI and that the site's rule is to check each factual claim against its source and link the sources in the post. The closing line now states that rule rather than claiming every check was done.",
+      "id": "ffd8e4cd80d6d15e8709",
+      "source": "https://uncanny.news/legal/ai-disclosure/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T20:14:24.546000Z",
+      "claim": "This story rests on the paper's abstract and citation data. The abstract does not give the number of participants, the reporting method, the size of the effects or the specific dimensions found, so none of those are reported here. The work concerns hands in VR and does not speak to faces or full bodies.",
+      "evidence": "The abstract describes 26 hand avatars and reported hand geometry but gives no participant count, reporting method, effect sizes or named dimensions, and it concerns hands only. The story's statements all come from the abstract and the citation record.",
+      "id": "fe5b4e0eadcf0a5a4a27",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/42945112/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T20:14:24.546000Z",
+      "claim": "The correction note says the limits paragraph now calls this post a story, not a summary, because the site's summaries are separate pages, and it points to the revision history.",
+      "evidence": "The limits paragraph changed exactly as the note says, and the site publishes its summaries as separate section pages. The story page has a revision history section at the linked anchor.",
+      "id": "47fef8eb5b175d9746ae",
+      "source": "https://uncanny.news/stories/avatar-hands-geometry-internal-representation/#revision-history",
+      "verdict": "supported"
     }
   ],
   "checkTiming": "Independent public-copy audit; first-publication check timing unconfirmed",
-  "checker": "GPT-6.2 Astra",
+  "checker": "Claude Opus 5.5",
   "checkerEffort": "high",
   "events": [
     {
@@ -245,7 +269,8 @@
       ],
       "verdict": "Public copy verified"
     },
-    "events/avatar-hands-geometry-internal-representation/0001-amendment.json"
+    "events/avatar-hands-geometry-internal-representation/0001-amendment.json",
+    "events/avatar-hands-geometry-internal-representation/0002-review.json"
   ],
   "findings": [],
   "firstDraftAt": null,

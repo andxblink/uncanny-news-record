@@ -33,4 +33,4 @@ The abstract does not state the number of participants, the size of the effects 
 
 *Correction, 28 November 2026. An earlier version said the extended downward view raised presence. It raised agency and the experienced-realism part of the presence questionnaire, compared with a mirror and the standard view; overall presence showed no significant main effect.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

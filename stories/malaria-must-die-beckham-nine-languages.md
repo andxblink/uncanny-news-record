@@ -28,4 +28,4 @@ This account rests on first-party campaign pages. They describe the film and the
 
 *Correction, 28 November 2026. An earlier version gave 9 April 2019 as the announcement's date. It is the campaign launch date; the announcement is undated.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

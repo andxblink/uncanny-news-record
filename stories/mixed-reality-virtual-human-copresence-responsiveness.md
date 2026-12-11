@@ -31,4 +31,4 @@ Head movement is another cue that shapes how people respond to avatars, as a [st
 
 *Correction, 28 November 2026. An earlier version said interpersonal evaluations were measured after each task and that liking did not rise. Liking and connectedness were measured only after the second task, where the groups did not differ significantly.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

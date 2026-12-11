@@ -29,4 +29,4 @@ The results concern face images judged in a scanner. They do not describe how ev
 
 *Correction, 28 November 2026. An earlier version gave only the 156 people enrolled. The analyses used 147 participants for ratings and 126 for brain data. An unsupported claim was also removed.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

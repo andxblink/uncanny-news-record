@@ -29,4 +29,4 @@ The limits of the evidence matter too. This is the producer's own description of
 - [BBC Maestro: how the Agatha Christie writing course was made](https://www.bbcmaestro.com/blog/the-making-of-agatha-christies-new-writing-course), 2025-04-30
 - [BBC Maestro: notes for the Agatha Christie writing course (PDF)](https://assets.cdn.bbcmaestro.com/agatha-christie-writing-course-notes.pdf)
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

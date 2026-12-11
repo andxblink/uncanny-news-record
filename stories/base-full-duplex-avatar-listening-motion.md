@@ -29,4 +29,4 @@ The design choice matters for how synthetic people come across. Because the body
 - [arXiv: BASE: A Backend-Agnostic Streaming Embodiment Layer for Full-Duplex Conversational Avatars](https://arxiv.org/abs/2611.30388v1), 23 November 2026
 - [arXiv: BASE full text (HTML)](https://arxiv.org/html/2611.30388v1), 23 November 2026
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

@@ -33,4 +33,4 @@ The authors push back on the idea that unease with near-human faces is simply ev
 
 *Correction, 28 November 2026. An earlier version made claims about babies from birth and about the uncanny valley pattern in general. The youngest infants tested were 6 months old, and the 12-month result concerns human versus uncanny avatar faces.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

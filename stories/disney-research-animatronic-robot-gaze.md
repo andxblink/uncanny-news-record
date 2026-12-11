@@ -29,4 +29,4 @@ Its interest for questions of realness lies elsewhere. It treats the sense that 
 - [Disney Research: Realistic and Interactive Robot Gaze](https://la.disneyresearch.com/publication/realistic-and-interactive-robot-gaze/), 23 October 2020
 - [Disney Research: Realistic and Interactive Robot Gaze, full paper (PDF)](https://la.disneyresearch.com/wp-content/uploads/root.pdf), 2020
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

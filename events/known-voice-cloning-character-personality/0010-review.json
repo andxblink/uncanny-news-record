@@ -1,0 +1,225 @@
+{
+  "at": "2026-12-10T08:38:09.348000Z",
+  "capturedAt": "2026-12-10T08:39:01.631637Z",
+  "claims": [
+    {
+      "claim": "A familiar cloned voice did little to pass its owner's personality to a virtual character",
+      "evidence": "The abstract says evidence of personality transfer was limited in both studies and that effects were selective and did not generalise.",
+      "id": "606c5f4a1e14b60ad1bc",
+      "source": "https://arxiv.org/abs/2610.18669v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Two studies from Augsburg, Paris and DFKI found only selective, non-repeating signs that a known cloned voice made a virtual character seem like its owner.",
+      "evidence": "The authors are from Augsburg University, CNRS and Sorbonne Université in Paris, and DFKI, and the abstract says observed effects were selective and did not generalise across traits or study contexts.",
+      "id": "2369c4ed7c894844e395",
+      "source": "https://arxiv.org/abs/2610.18669v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The Berlin publication date is 28 November 2026.",
+      "evidence": "The revision history records the first publication in edition main-80 on 28 November 2026 at 17:58 UTC, which is 28 November in Berlin.",
+      "id": "792b6be779a37d26ff52",
+      "source": "https://uncanny.news/stories/known-voice-cloning-character-personality/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Both studies first appeared in a CHI 2026 extended abstract that ACM published on 13 April 2026.",
+      "evidence": "Crossref lists the CHI EA '26 paper by the same group with published, online and print dates of 13 April 2026, and the preprint says that earlier version already reported both studies.",
+      "id": "83e0c4590055ea9fb527",
+      "source": "https://api.crossref.org/works/10.1145/3772363.3799332",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The paper was submitted to arXiv on 13 October 2026.",
+      "evidence": "The arXiv page shows Submitted on 13 Oct 2026.",
+      "id": "93a3fbab89bd4df590bb",
+      "source": "https://arxiv.org/abs/2610.18669v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Both of its studies had already appeared in an extended abstract for CHI 2026.",
+      "evidence": "The Prior Version note says a previous non-archival version was an extended abstract that already reported both empirical studies, and reference 17 identifies it as CHI EA '26.",
+      "id": "204a882e8eeb7b26bd96",
+      "source": "https://arxiv.org/pdf/2610.18669v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The paper is titled Known-Voice Cloning and the Limits of Personality Transfer for Character Design.",
+      "evidence": "This is the exact arXiv title.",
+      "id": "ae146627bc8090adcbfd",
+      "source": "https://arxiv.org/abs/2610.18669v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The authors are Johanna Magdalena Kuch, Maud van Lier, Daksitha Senel Withanage Don, Patrick Gebhard, Tanja Schneeberger and Elisabeth André.",
+      "evidence": "The arXiv listing names these six authors in this order.",
+      "id": "efa982a2e56eecf8a970",
+      "source": "https://arxiv.org/abs/2610.18669v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "They are from Augsburg University, CNRS and Sorbonne Université in Paris, and DFKI.",
+      "evidence": "The PDF lists Augsburg University, the Institute of Intelligent Systems and Robotics of CNRS and Sorbonne Université in Paris, and DFKI.",
+      "id": "e6d135997642f47e5c12",
+      "source": "https://arxiv.org/pdf/2610.18669v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The preprint states it has been accepted for the Robophilosophy 2026 proceedings in LNCS, with publication expected in December 2026.",
+      "evidence": "The arXiv comment says it is accepted for Connected Futures (Robophilosophy 2026) in LNCS volume 17299, expected publication December 2026.",
+      "id": "b41d88681a983ce69b8c",
+      "source": "https://arxiv.org/abs/2610.18669v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Zero-shot voice cloning can copy a recognisable voice from a short recording.",
+      "evidence": "The abstract opens by saying zero-shot voice cloning can reproduce a recognisable voice from a short recording.",
+      "id": "4a844d675e7409f11ed7",
+      "source": "https://arxiv.org/abs/2610.18669v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The authors tested a concern raised by earlier work: that a familiar voice could carry impressions of its owner over to a robot or character and make it seem a capable social actor.",
+      "evidence": "The abstract says prior work suggests familiar vocal identity can carry personality impressions to robots or virtual characters, and that this raises the concern of manipulating people into treating characters as capable social actors.",
+      "id": "a53a0778a59837e71995",
+      "source": "https://arxiv.org/abs/2610.18669v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Participants rated a known real person from memory, then rated the same character twice, with a clone of that person's voice and with a cloned unfamiliar voice; appearance and words stayed the same.",
+      "evidence": "The method section describes the memory rating first and then the known-voice clone and cloned unknown voice conditions, with appearance and spoken content held constant.",
+      "id": "fae7ce9681af46e59312",
+      "source": "https://arxiv.org/pdf/2610.18669v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Voices were cloned with permission or from authorised material, using OpenVoice in Study 1 and XTTSv2 in Study 2.",
+      "evidence": "The paper says voices were cloned with permission from the owners or from materials explicitly authorised for the study, with OpenVoice in Study 1 and XTTSv2 in Study 2.",
+      "id": "1d70ab7711b0f6bc9f32",
+      "source": "https://arxiv.org/pdf/2610.18669v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Study 1 ran in a university lecture with 17 valid participants, using their own lecturer's voice.",
+      "evidence": "Study 1 was completed during a lecture or tutorial with the lecturer whose course participants attended; one of 18 was excluded, leaving 17.",
+      "id": "4441139028bbac88157f",
+      "source": "https://arxiv.org/pdf/2610.18669v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "In Study 1, ratings came significantly closer to the lecturer's for likability and agreeableness with the cloned voice; competence and other dimensions showed no significant effect.",
+      "evidence": "Wilcoxon tests found smaller distances for likability (p = .010) and agreeableness (p = .038); competence and the other Big Five dimensions were not significant.",
+      "id": "0b30ff2105b70e72a7c9",
+      "source": "https://arxiv.org/pdf/2610.18669v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Study 2 was preregistered and ran online with 65 valid participants, drawn mainly from Reddit communities around two content creators.",
+      "evidence": "Study 2 was preregistered, used two social media content creators, and recruited primarily on Reddit; 65 valid responses remained.",
+      "id": "633ce77d55ed0837b7cc",
+      "source": "https://arxiv.org/pdf/2610.18669v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Of 208 people who started, the rest were excluded under preregistered criteria including incomplete responses, failed attention checks and insufficient recognition.",
+      "evidence": "The paper says 65 of 208 starters remained after preregistered exclusions including incomplete responses, failed attention checks and insufficient creator recognition.",
+      "id": "194f2c16202d0c370926",
+      "source": "https://arxiv.org/pdf/2610.18669v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "In Study 2 only extraversion showed a significant effect in the predicted direction, p = .041 in a directional test; likability, competence and trust were not significant.",
+      "evidence": "Results give extraversion W = 588.0, p = .041 under one-tailed tests, and all other outcomes including likability, competence and trust not significant.",
+      "id": "ad4c37fb89872f0e840c",
+      "source": "https://arxiv.org/pdf/2610.18669v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The first study's likability and agreeableness effects did not repeat.",
+      "evidence": "The paper says the Study 1 effects for likability and agreeableness did not reappear in Study 2.",
+      "id": "8ec8844e6d74d6c55896",
+      "source": "https://arxiv.org/pdf/2610.18669v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Neither study corrected for multiple comparisons.",
+      "evidence": "The analysis section says Study 1 used no correction and Study 2 was also run without correction for multiple comparisons.",
+      "id": "3b34c2f4878b9958d45d",
+      "source": "https://arxiv.org/pdf/2610.18669v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Rigid, artificial facial movement was prominent in both conditions, with 15 mentions for the unfamiliar voice and 13 for the familiar one, and some found it uncanny or unsettling.",
+      "evidence": "Visual rigidity and artificial facial movement was the dominant theme (unknown 15, known 13), and some participants described an uncanny or unsettling impression.",
+      "id": "a7570e5803133a24a665",
+      "source": "https://arxiv.org/pdf/2610.18669v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "With the familiar voice, recognition came up 17 times, though people noted where the clone differed.",
+      "evidence": "Recognition had 17 mentions in the known-voice condition, with participants emphasising deviations from the original voice.",
+      "id": "d787dc211e57df5a331f",
+      "source": "https://arxiv.org/pdf/2610.18669v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Voice and appearance mismatch came up three times with the familiar voice and once with the unfamiliar one.",
+      "evidence": "The qualitative findings give voice-appearance mismatch as 3 versus 1 mention.",
+      "id": "4fecc2d632b78a1b4544",
+      "source": "https://arxiv.org/pdf/2610.18669v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The authors write that their results \"moderate common concerns\" that cloned voices straightforwardly manipulate people.",
+      "evidence": "The abstract ends: Our findings moderate common concerns that cloned voices straightforwardly manipulate people.",
+      "id": "7ab79c24d2317dea5279",
+      "source": "https://arxiv.org/abs/2610.18669v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A known voice activated expectations about its owner but did not rebuild the whole person, and could make mismatches more noticeable.",
+      "evidence": "The abstract says voice cues activated expectations but did not reconstruct the broader person impression, and the ethics section says recognisable voices can make mismatches more salient.",
+      "id": "2764bd2c434ec7162b2e",
+      "source": "https://arxiv.org/pdf/2610.18669v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "They discourage default use of familiar voices in social robots and any use without explicit consent.",
+      "evidence": "Section 5.4 discourages the default use of familiar voices in social robotics, as well as their use without explicit consent.",
+      "id": "61c5aaa976753f755f3c",
+      "source": "https://arxiv.org/pdf/2610.18669v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "They call for consent mechanisms that let voice owners track, update and withdraw permission.",
+      "evidence": "The paper calls for transparent consent mechanisms and the possibility to keep track of, update and retract consent.",
+      "id": "d983bb86088330b38732",
+      "source": "https://arxiv.org/pdf/2610.18669v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The animated male character from the paper's first study, with short dark hair and a dark red collared shirt, faces the camera against a blue background",
+      "evidence": "The lead image is a crop of the left panel of Figure 1, the Study 1 character: a male virtual character with short dark hair in a dark red collared shirt facing the camera on a blue background.",
+      "id": "00ce9db40b59c4782c98",
+      "source": "https://arxiv.org/pdf/2610.18669v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Kuch et al. (2026), Fig. 1, Study 1 character, CC BY 4.0, cropped.",
+      "evidence": "The arXiv page links a CC BY 4.0 licence, Figure 1's left panel is the Study 1 character, and the lead image is a crop of it.",
+      "id": "b278a22aff185f376f53",
+      "source": "https://arxiv.org/abs/2610.18669v1",
+      "verdict": "supported"
+    }
+  ],
+  "decision": "PASS",
+  "effort": "high",
+  "kind": "review",
+  "model": "Claude Opus 5.5",
+  "publicMarkdownSHA256": "111d3627477240af8584a9d71aa557f5a82c8bdd9b962f091ea36e42625e3f45",
+  "retractions": {},
+  "role": "Checker",
+  "story": "known-voice-cloning-character-personality",
+  "terms": "CC BY 4.0 for original editorial text and data. Third-party quotations retain their original rights."
+}

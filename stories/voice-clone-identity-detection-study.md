@@ -33,4 +33,4 @@ The study looks at voice alone and reports two judgments that are easy to blur: 
 - [Scientific Reports, volume 15, article 11004](https://doi.org/10.1038/s41598-025-94170-3), 31 March 2025
 - [arXiv: People are poorly equipped to detect AI-powered voice clones (arXiv:2410.03791)](https://arxiv.org/abs/2410.03791), submitted 3 Oct 2024, revised 25 Jan 2025
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

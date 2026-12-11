@@ -35,4 +35,4 @@ For anyone judging synthetic faces, the result is a reminder that a mouth machin
 - [arXiv: Lip Readers Are Good Teachers but Blind Critics: Lip-Reading-Supervised Latent Diffusion for a Photoreal Digital Human](https://arxiv.org/abs/2612.05183), 3 December 2026
 - [arXiv: full text (HTML, v1)](https://arxiv.org/html/2612.05183v1), 3 December 2026
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

@@ -591,7 +591,8 @@
     "events/california-sb1111-digital-replicas-voice-likeness/0001-draft.json",
     "events/california-sb1111-digital-replicas-voice-likeness/0002-review.json",
     "events/california-sb1111-digital-replicas-voice-likeness/0003-rewrite.json",
-    "events/california-sb1111-digital-replicas-voice-likeness/0004-review.json"
+    "events/california-sb1111-digital-replicas-voice-likeness/0004-review.json",
+    "events/california-sb1111-digital-replicas-voice-likeness/0005-rewrite.json"
   ],
   "findings": {
     "1a8f4900dc791a922587": {
@@ -599,6 +600,8 @@
       "evidence": "The substance matches the new section 3344(f), but the change is not in force on 10 December 2026. Under Article IV, section 8(c)(1) it takes effect on 1 January 2027, as the story itself says earlier, so the word \"now\" overstates the current legal position.",
       "flaggedAt": "2026-12-10T08:58:31.056000Z",
       "id": "1a8f4900dc791a922587",
+      "rewrite": "events/california-sb1111-digital-replicas-voice-likeness/0005-rewrite.json",
+      "rewrittenAt": "2026-12-10T09:10:04.161000Z",
       "source": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CONS&sectionNum=SEC.%208.&article=IV",
       "verdict": "partly"
     },
@@ -616,6 +619,7 @@
   "originalDate": "2026-09-30",
   "publishedDate": "2026-12-10",
   "sources": [
+    "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CONS&sectionNum=SEC.%208.&article=IV",
     "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB1111"
   ],
   "writer": "Claude Opus 5.5",

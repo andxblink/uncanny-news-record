@@ -32,4 +32,4 @@ The method serves two kinds of digital double. One keeps the actor's real facial
 - [Winberg, Zoss, Chandran, Gotardo, Bradley: Facial Hair Tracking for High Fidelity Performance Capture (PDF)](https://studios.disneyresearch.com/app/uploads/2022/07/Facial-Hair-Tracking-for-High-Fidelity-Performance-Capture.pdf), ACM Transactions on Graphics 41(4), July 2022
 - [Crossref: record for doi:10.1145/3528223.3530116](https://api.crossref.org/works/10.1145/3528223.3530116), published online 22 July 2022
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

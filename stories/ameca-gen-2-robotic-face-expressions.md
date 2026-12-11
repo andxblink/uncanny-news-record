@@ -31,4 +31,4 @@ Ameca takes a different route from photoreal digital humans. Rather than trying 
 
 *Correction, 28 November 2026. An earlier version said viewers can tell at once that Ameca is a machine, that onlookers cannot tell who drives its face and dated the brochure by its file path.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

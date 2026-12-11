@@ -43,4 +43,4 @@ Article 50 shifts part of the work of telling real from synthetic away from the 
 
 *Correction, 28 November 2026. An earlier version described the exception for public-interest text as the only one, left out robustness among the marking requirements, stated the editing exemption too broadly and gave a shortened provider definition. The headline now matches the duties the article covers, and the photo credit names the photographer as the licence requires.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

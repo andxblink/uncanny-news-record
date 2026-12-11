@@ -30,4 +30,4 @@ The demo changed where a digital human is judged. Instead of seeing the characte
 
 - [ACM SIGGRAPH Blog: Ninja Theory and Epic Games Talk Hellblade and the Future of Real-Time](https://blog.siggraph.org/2016/10/ninja-theory-epic-games-talk-hellblade-future-real-time.html/), 18 October 2016
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

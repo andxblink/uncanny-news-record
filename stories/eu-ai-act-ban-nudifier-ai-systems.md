@@ -22,7 +22,7 @@ The recitals describe non-consensual intimate material as "sexual violence and a
 
 ## Penalties and redress
 
-Breaking an Article 5 ban can bring fines of up to EUR 35 000 000 or, for a company, up to 7 % of worldwide annual turnover, whichever is higher, under [Article 99(3)](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202401689) of the AI Act. For small and medium-sized companies, including start-ups, the lower of the two applies, and the omnibus extends that to small mid-cap companies. Member States set the penalty rules.
+Breaking an Article 5 ban can bring fines of up to EUR 35 000 000 or, for a company, up to 7 % of worldwide annual turnover, whichever is higher, under [Article 99(3)](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202401689) of the AI Act. For small and medium-sized companies, including start-ups, the lower of the two applies. Member States set the penalty rules.
 
 The AI Act targets the systems, not individual images. Under [Article 85](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202401689), anyone can complain to a national market surveillance authority, the body that enforces the Act. Removal of a specific image falls under other law. The 2024 [EU directive on violence against women](https://eur-lex.europa.eu/eli/dir/2024/1385/oj/eng) requires Member States to make it a crime to make intimate images public without consent, or to produce or manipulate material that falsely shows a person in sexually explicit activities and make it public, where serious harm is likely. It also requires them to ensure such material is promptly removed, including through binding orders to hosting services. Member States must apply that directive by 14 June 2027.
 

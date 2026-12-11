@@ -293,7 +293,8 @@
   "checkerEffort": "high",
   "events": [
     "events/eu-ai-act-ban-nudifier-ai-systems/0001-draft.json",
-    "events/eu-ai-act-ban-nudifier-ai-systems/0002-review.json"
+    "events/eu-ai-act-ban-nudifier-ai-systems/0002-review.json",
+    "events/eu-ai-act-ban-nudifier-ai-systems/0003-rewrite.json"
   ],
   "findings": {
     "3958c04a95c5c1db9d78": {
@@ -309,6 +310,8 @@
       "evidence": "New Article 99(6a) applies the lower-of-the-two rule to small mid-caps only for fines under paragraphs 4 and 5, not paragraph 3, which covers Article 5 breaches. In context, the sentence wrongly implies the lower cap applies to small mid-caps breaching these bans.",
       "flaggedAt": "2026-12-10T16:26:44.695000Z",
       "id": "fb00b841ccffb110a8c5",
+      "rewrite": "events/eu-ai-act-ban-nudifier-ai-systems/0003-rewrite.json",
+      "rewrittenAt": "2026-12-10T16:49:26.661000Z",
       "source": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng",
       "verdict": "not supported"
     }

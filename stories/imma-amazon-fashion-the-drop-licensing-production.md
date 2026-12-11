@@ -30,4 +30,4 @@ The project is separate from imma's [three days in an IKEA shop window](https://
 - [Aww: imma participates in Amazon Fashion "The Drop"](https://aww.tokyo/news/2021/01/281/), 29 January 2021
 - [Aww: Amazon Fashion 'The Drop', imma's First Fashion Collection](https://aww.tokyo/en/client/amazon-fashion-the-drop-2021-en/), dated 29 January 2021, modified 25 November 2026
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

@@ -34,4 +34,4 @@ The dispute turns on whether a synthetic performer counts as a performer at all.
 
 *Correction, 28 November 2026. An earlier version described the union's Bluesky account as verified on the day of the post. The account's current verification was issued later.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

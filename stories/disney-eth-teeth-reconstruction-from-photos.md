@@ -32,4 +32,4 @@ For viewers judging a synthetic face, the paper is a reminder of how much of a c
 
 *Correction, 28 November 2026. An earlier version said teeth show every time a character speaks or smiles.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

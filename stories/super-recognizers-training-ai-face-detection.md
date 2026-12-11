@@ -35,4 +35,4 @@ Taken together, the findings suggest that both natural ability and simple instru
 - [Royal Society Open Science: Training human super-recognizers' detection and discrimination of AI-generated faces](https://doi.org/10.1098/rsos.250921), 12 November 2025
 - [PubMed: abstract record of the same article](https://pubmed.ncbi.nlm.nih.gov/41234800/), 12 November 2025
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

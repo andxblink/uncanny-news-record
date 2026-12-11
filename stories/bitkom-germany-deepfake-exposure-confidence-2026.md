@@ -35,4 +35,4 @@ The [full study report](https://www.bitkom.org/Bitkom/Publikationen/Social-Media
 
 *Correction, 28 November 2026. An earlier version gave the wrong reason the format shares exceed 100% and said the audio figure shows how often people noticed audio fakes.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

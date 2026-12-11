@@ -34,4 +34,4 @@ Length matters too. Meituan says version 1.6 reduces the errors that build up as
 
 *Correction, 28 November 2026. An earlier version said every system rendered all 508 pairs, left out ties and described tie-adjusted scores as shares of wins or votes. The licence point was also qualified.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

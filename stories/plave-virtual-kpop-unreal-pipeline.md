@@ -30,4 +30,4 @@ The spotlight is promotional material for a game engine and reports no audience 
 
 - [Unreal Engine: Introducing PLAVE: the animated Korean boy band powered by Unreal Engine (archived copy)](https://web.archive.org/web/20260410162153/https://www.unrealengine.com/spotlights/introducing-plave-the-unreal-engine-powered-animated-korean-boy-band), 10 January 2025
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

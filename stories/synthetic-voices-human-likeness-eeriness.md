@@ -31,4 +31,4 @@ It is also worth being clear about what the study did not test. The study was no
 
 *Correction, 28 November 2026. An earlier version said the voices were rated as eerie. Listeners rated the speaker's eeriness and the voice's human likeness separately.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

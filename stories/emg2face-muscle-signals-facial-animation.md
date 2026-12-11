@@ -30,4 +30,4 @@ The paper opens by noting that facial movements carry information "critical for 
 - [Abey et al.: emg2face (PDF)](https://arxiv.org/pdf/2610.09304v1), submitted 7 October 2026
 - [arXiv: Graphics, new submissions](https://arxiv.org/catchup/cs.GR/2026-10-08), 8 October 2026
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

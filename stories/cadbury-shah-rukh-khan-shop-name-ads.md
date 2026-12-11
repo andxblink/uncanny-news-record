@@ -25,4 +25,4 @@ The campaign is a mainstream example of a famous person's ad being varied by sof
 - [Ogilvy: Cadbury campaign wins Cannes effectiveness Grand Prix](https://www.ogilvy.com/ideas/ogilvy-wins-creative-effectiveness-grand-prix-cadburys-shah-rukh-khan-my-ad), 22 June 2023
 - [WPP: Ogilvy and Wavemaker case study on the Cadbury shop ads](https://www.wpp.com/en/case-studies/ogilvy-and-wavemaker-notjustacadburyad)
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

@@ -29,4 +29,4 @@ Here a virtual human is a test instrument rather than a companion or a product. 
 - [Trends in Hearing: Cooper JK, Vanthornhout J, van Wieringen A, Francart T, audiovisual benefit in noise measured with virtual human speakers](https://doi.org/10.1177/23312165251333528), 2025-04-13
 - [PubMed record for the same study](https://pubmed.ncbi.nlm.nih.gov/40221967/)
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

@@ -28,4 +28,4 @@ That distinction matters for anyone reusing digital humans. A pipeline can be op
 
 *Correction, 28 November 2026. An earlier version gave an unsupported reason for the separate attachments and described the method as common.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

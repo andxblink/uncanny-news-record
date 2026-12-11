@@ -1,0 +1,21 @@
+{
+  "at": "2026-12-10T09:27:56.537000Z",
+  "capturedAt": "2026-12-10T19:51:38.508922Z",
+  "claims": [
+    {
+      "claim": "The closing line now reads: Our rule is to check each claim against the linked sources.",
+      "evidence": "The disclosure page states the site's rule as checking each factual claim against its source before publication and linking the sources in the post. The amended line states the same rule, and the story is otherwise byte-identical to the released version.",
+      "id": "87b9b8a5ad660277733a",
+      "source": "https://uncanny.news/legal/ai-disclosure/",
+      "verdict": "supported"
+    }
+  ],
+  "decision": "PASS",
+  "effort": "high",
+  "kind": "review",
+  "model": "Claude Opus 5.5",
+  "retractions": {},
+  "role": "Checker",
+  "story": "billion-dollar-boy-creator-digital-twins-trust",
+  "terms": "CC BY 4.0 for original editorial text and data. Third-party quotations retain their original rights."
+}

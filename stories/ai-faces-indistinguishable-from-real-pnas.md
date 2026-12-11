@@ -32,4 +32,4 @@ The study tested still images from one model, StyleGAN2. The anonymized stimuli 
 
 *Correction, 28 November 2026. An earlier version gave the paper's 7.7% without the underlying 0.34-point gap and said looking harder did not help, although the study tested training and feedback.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

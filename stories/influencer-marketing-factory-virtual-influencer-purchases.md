@@ -35,4 +35,4 @@ This is also a different survey from the [Clutch study on AI influencers](https:
 
 *Correction, 28 November 2026. An earlier version dated the survey to the 15 May press release; the agency's report was published on 13 May. It also treated the 15% trust figure as everyone with high trust, which the report gives as the share who rated their trust 7 out of 10.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

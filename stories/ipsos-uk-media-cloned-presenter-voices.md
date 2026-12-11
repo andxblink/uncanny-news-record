@@ -28,4 +28,4 @@ The research suggests the line for synthetic speech in media depends on what the
 - [BBC: Generative AI and Audiences: Revisiting public attitudes to the use of AI in media (PDF)](https://www.bbc.co.uk/aboutthebbc/documents/generative-ai-and-audiences.pdf), February 2026
 - [BBC Media Centre: AI at the BBC: an update](https://www.bbc.co.uk/mediacentre/articles/an-update-on-ai-at-the-bbc), 10 February 2026
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

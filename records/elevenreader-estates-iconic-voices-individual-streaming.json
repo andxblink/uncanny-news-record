@@ -232,13 +232,27 @@
       "verdict": "Public copy verified"
     },
     "events/elevenreader-estates-iconic-voices-individual-streaming/0001-amendment.json",
-    "events/elevenreader-estates-iconic-voices-individual-streaming/0002-review.json"
+    "events/elevenreader-estates-iconic-voices-individual-streaming/0002-review.json",
+    {
+      "at": "2026-12-11T01:07:13.443291+00:00",
+      "changes": [
+        {
+          "after": "# ElevenLabs added estate-approved voices of four late stars to its reader app\n\nIn 2024 ElevenLabs said it worked with the estates of Judy Garland, James Dean, Burt Reynolds and Laurence Olivier on voices for its Reader app.\n\nElevenLabs said on 2 July 2024 that its Reader app would offer recreated voices of Judy Garland, James Dean, Burt Reynolds and Laurence Olivier, made in cooperation with their estates ([ElevenLabs](https://elevenlabs.io/blog/iconic-voices)).\n\n## What the app does\n\nReader turns text a user supplies, such as an article, a PDF, a newsletter or an ebook, into speech ([ElevenLabs](https://elevenlabs.io/blog/iconic-voices)). With the new voices, a user could have that text read in the voice of one of the four actors.\n\nThat playback is generated. Hearing a novel in Garland's voice does not mean a recording of her reading it was found. The app produces new speech in a voice modelled on hers.\n\n## Where the voices can be used\n\nElevenLabs drew a line around the celebrity voices. According to the announcement, they were available only inside the app, for a user's own listening. They were kept out of the company's general voice library, which is used to create output that can be shared ([ElevenLabs](https://elevenlabs.io/blog/iconic-voices)).\n\nThe announcement includes Liza Minnelli speaking for the Garland estate.\n\n## What this covers\n\nThe terms described here are the ones ElevenLabs set out in this July 2024 announcement. They are not a statement of current rights, and an estate's permission for this use inside one app does not extend to other uses of the same voice. The announcement reports no test of how listeners responded to the voices.\n\n## Sources\n\n- [ElevenLabs: estate-backed iconic voices in the Reader app](https://elevenlabs.io/blog/iconic-voices), 2 July 2024\n\n*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*\n",
+          "before": "# ElevenLabs added estate-approved voices of four late stars to its reader app\n\nIn 2024 ElevenLabs said it worked with the estates of Judy Garland, James Dean, Burt Reynolds and Laurence Olivier on voices for its Reader app.\n\nElevenLabs said on 2 July 2024 that its Reader app would offer recreated voices of Judy Garland, James Dean, Burt Reynolds and Laurence Olivier, made in cooperation with their estates ([ElevenLabs](https://elevenlabs.io/blog/iconic-voices)).\n\n## What the app does\n\nReader turns text a user supplies, such as an article, a PDF, a newsletter or an ebook, into speech ([ElevenLabs](https://elevenlabs.io/blog/iconic-voices)). With the new voices, a user could have that text read in the voice of one of the four actors.\n\nThat playback is generated. Hearing a novel in Garland's voice does not mean a recording of her reading it was found. The app produces new speech in a voice modelled on hers.\n\n## Where the voices can be used\n\nElevenLabs drew a line around the celebrity voices. According to the announcement, they were available only inside the app, for a user's own listening. They were kept out of the company's general voice library, which is used to create output that can be shared ([ElevenLabs](https://elevenlabs.io/blog/iconic-voices)).\n\nThe announcement includes Liza Minnelli speaking for the Garland estate.\n\n## What this covers\n\nThe terms described here are the ones ElevenLabs set out in this July 2024 announcement. They are not a statement of current rights, and an estate's permission for this use inside one app does not extend to other uses of the same voice. The announcement reports no test of how listeners responded to the voices.\n\n## Sources\n\n- [ElevenLabs: estate-backed iconic voices in the Reader app](https://elevenlabs.io/blog/iconic-voices), 2 July 2024\n\n*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*\n",
+          "field": "markdown"
+        }
+      ],
+      "kind": "revision",
+      "record": "events/elevenreader-estates-iconic-voices-individual-streaming/main-116-verified-revision.json",
+      "release": "main-116"
+    }
   ],
   "findings": [],
   "firstDraftAt": null,
   "firstRelease": "main-23",
   "firstVerifiedUTC": "2026-11-28T02:36:20Z",
-  "originalDate": "2 July 2024",
+  "latestVerifiedUTC": "2026-12-11T01:07:13.443291+00:00",
+  "originalDate": "2024-07-02",
   "publishedDate": "2026-11-28",
   "sources": [
     "https://elevenlabs.io/blog/iconic-voices"

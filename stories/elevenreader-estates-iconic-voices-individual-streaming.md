@@ -24,4 +24,4 @@ The terms described here are the ones ElevenLabs set out in this July 2024 annou
 
 - [ElevenLabs: estate-backed iconic voices in the Reader app](https://elevenlabs.io/blog/iconic-voices), 2 July 2024
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

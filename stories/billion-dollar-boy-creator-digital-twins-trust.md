@@ -26,4 +26,4 @@ Billion Dollar Boy is an agency that sells social and influencer marketing servi
 
 - [Billion Dollar Boy: New Billion Dollar Boy Research: The Real Impact of AI on the Creator Economy](https://www.billiondollarboy.com/news/new-research-real-impact-ai-creator-economy), 20 November 2025
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

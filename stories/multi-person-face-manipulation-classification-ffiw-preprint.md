@@ -25,4 +25,4 @@ A benchmark score of this kind is a technical measurement on a fixed set of eval
 - [Research Square: Javaid, Zafar, Sajid, Rizvi, Alam and Mohd Su'ud, preprint on a combined spatial and temporal detector evaluated on multi-person FFIW-10K video, version 1](https://www.researchsquare.com/article/rs-11508304/v1), 26 November 2026
 - [DOI record for the same preprint](https://doi.org/10.21203/rs.3.rs-11508304/v1), 26 November 2026
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

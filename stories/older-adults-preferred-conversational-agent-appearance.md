@@ -35,4 +35,4 @@ This study tested a narrow question for one group of users: whether a digital he
 
 *Correction, 28 November 2026. An earlier version said 20 older adults took part and that there were no other differences. Twenty-one started and 20 completed, and authority was the only rating that differed significantly.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

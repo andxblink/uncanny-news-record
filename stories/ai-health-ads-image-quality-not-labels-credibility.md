@@ -37,4 +37,4 @@ The paper is a preprint that has not been peer reviewed. The participants were y
 - [OSF: Image Quality, Not Disclosure Labels, Shapes the Credibility of Artificial Intelligence-Generated Health Advertisements (data and materials)](https://doi.org/10.17605/OSF.IO/MBTPR), accessed 8 December 2026
 - [AI Act Service Desk (European Commission): Article 50, Transparency obligations for providers and deployers of certain AI systems](https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50), accessed 8 December 2026
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

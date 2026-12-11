@@ -30,4 +30,4 @@ The paper notes that "even the slightest inaccuracies can make the result look u
 - [Chandran, Ciccone, Gross, Bradley: paper (PDF)](https://studios.disneyresearch.com/app/uploads/2022/07/Local-Anatomically-Constrained-Facial-Performance-Retargeting-1.pdf), July 2022
 - [Crossref: ACM Transactions on Graphics record](https://api.crossref.org/works/10.1145/3528223.3530114), 22 July 2022
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

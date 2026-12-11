@@ -30,4 +30,4 @@ For people judging whether a synthetic face feels right, the pooled result is li
 
 *Correction, 28 November 2026. An earlier version presented the realism rankings as established differences. Only some were statistically significant, and none of the eeriness differences was.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

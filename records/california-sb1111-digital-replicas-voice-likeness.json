@@ -285,7 +285,8 @@
   "checkerEffort": "high",
   "events": [
     "events/california-sb1111-digital-replicas-voice-likeness/0001-draft.json",
-    "events/california-sb1111-digital-replicas-voice-likeness/0002-review.json"
+    "events/california-sb1111-digital-replicas-voice-likeness/0002-review.json",
+    "events/california-sb1111-digital-replicas-voice-likeness/0003-rewrite.json"
   ],
   "findings": {
     "6b94b46cf6ef1a06d1bf": {
@@ -293,6 +294,8 @@
       "evidence": "The new subdivision (f) reads \"For the purposes of this section, a voice or likeness includes a digital replica, as defined in Section 3344.1.\" The quote is presented as the whole added sentence but drops the closing cross-reference, so it should either quote the full sentence or close the quote before the cut without implying the sentence ends there.",
       "flaggedAt": "2026-12-10T08:51:36.615000Z",
       "id": "6b94b46cf6ef1a06d1bf",
+      "rewrite": "events/california-sb1111-digital-replicas-voice-likeness/0003-rewrite.json",
+      "rewrittenAt": "2026-12-10T08:55:12.703000Z",
       "source": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB1111",
       "verdict": "partly"
     }
@@ -300,14 +303,7 @@
   "originalDate": "2026-09-30",
   "publishedDate": "2026-12-10",
   "sources": [
-    "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB1111",
-    "https://leginfo.legislature.ca.gov/faces/billHistoryClient.xhtml?bill_id=202520260SB1111",
-    "https://leginfo.legislature.ca.gov/faces/billCompareClient.xhtml?bill_id=202520260SB1111",
-    "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=3344.1",
-    "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CONS&sectionNum=SEC.%208.&article=IV",
-    "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB11",
-    "https://leginfo.legislature.ca.gov/faces/billHistoryClient.xhtml?bill_id=202520260SB11",
-    "https://www.gov.ca.gov/2026/09/30/californias-nation-leading-ai-framework-just-got-stronger-governor-newsom-signs-more-first-in-the-nation-worker-protections-and-more/"
+    "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB1111"
   ],
   "writer": "Claude Opus 5.5",
   "writerEffort": "medium"

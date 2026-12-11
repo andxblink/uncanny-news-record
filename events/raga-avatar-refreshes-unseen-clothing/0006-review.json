@@ -1,0 +1,211 @@
+{
+  "at": "2026-12-10T08:38:45.055000Z",
+  "capturedAt": "2026-12-10T08:39:01.874637Z",
+  "claims": [
+    {
+      "claim": "RAGA avatar from one photo can be refreshed as more of a person is seen.",
+      "evidence": "The paper presents RAGA, a full-body avatar created from a single photo that can be refreshed whenever new images of the same person become available.",
+      "id": "d8e4bf5def88278b5a1b",
+      "source": "https://arxiv.org/html/2611.29026v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A research method replaces guessed surfaces of a single-photo avatar, such as the back of a garment, with later images of the same person.",
+      "evidence": "The abstract says regions a single photo never showed, such as the back of a garment, are hallucinated, and that RAGA refreshes the avatar from later images of the same person.",
+      "id": "600289997cf2eed4ccc7",
+      "source": "https://arxiv.org/html/2611.29026v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The Berlin publication date is 28 November 2026.",
+      "evidence": "The story page shows a published date of 28 November 2026, and its revision history records the first public verification on 28 November 2026 at 10:41 UTC, the same day in Berlin.",
+      "id": "c01ecf4c20596f3d087b",
+      "source": "https://uncanny.news/stories/raga-avatar-refreshes-unseen-clothing/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The paper was posted to arXiv on 21 November 2026.",
+      "evidence": "The arXiv record shows version 1 submitted on 21 November 2026.",
+      "id": "f364a9848258f2d66d1b",
+      "source": "https://arxiv.org/abs/2611.29026v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "RAGA: Refreshable Animatable Gaussian Avatars from a Single Photo is by Sadia Mubashshira, John Quarles and Kevin Desai.",
+      "evidence": "The arXiv record lists this title and these three authors.",
+      "id": "05268c0cc404b2fb4a2c",
+      "source": "https://arxiv.org/abs/2611.29026v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Regions a single photo never showed, such as the back of a garment, are hallucinated, and once the avatar is made those guesses are final.",
+      "evidence": "The introduction says single-photo methods infer unseen body and clothing from learned priors and that once the avatar is created those guesses are final.",
+      "id": "c4592c40bdff42ea607e",
+      "source": "https://arxiv.org/html/2611.29026v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The back of a dress or the pattern on a sleeve stays hallucinated no matter how much of the person is seen afterwards.",
+      "evidence": "The introduction uses this wording about the back of a dress and the pattern on a sleeve.",
+      "id": "5fa80fb77d89efde7512",
+      "source": "https://arxiv.org/html/2611.29026v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Part of what appears on screen was observed and part was inferred from priors learned in training, and the two can look equally solid.",
+      "evidence": "The paper says unseen regions are inferred from learned priors and decoded into the same Gaussian avatar as observed regions, and its Figure 1 shows hallucinated garment backs rendered as complete surfaces.",
+      "id": "05bd3ff113240ded17d9",
+      "source": "https://arxiv.org/html/2611.29026v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "RAGA creates a full-body Gaussian avatar from one image in about one second.",
+      "evidence": "The abstract says the avatar is created from a single image in about one second, and the timings give 1.08 s.",
+      "id": "bb7e40e7682f75699866",
+      "source": "https://arxiv.org/html/2611.29026v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "New images arrive, for example as someone turns during a video call.",
+      "evidence": "The introduction notes that during a video call people turn, gesture and move, revealing surfaces the photo missed.",
+      "id": "6923e883f6140dd657a8",
+      "source": "https://arxiv.org/html/2611.29026v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Each new image is projected onto the same body-surface map, accumulated as running sums weighted by visibility and viewing angle, and re-decoded with the same decoder.",
+      "evidence": "RAGA maps each observation into canonical UV space, accumulates visibility- and angle-weighted running sums, and re-decodes the fused map with the decoder used for the photo.",
+      "id": "9fe30e4ba6f13ff31d43",
+      "source": "https://arxiv.org/html/2611.29026v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The refresh needs no retraining or gradient-based optimisation, and earlier images can be discarded because only the sums are stored.",
+      "evidence": "The abstract says refreshing works without retraining or gradient-based optimisation, and the method notes that previous images need not be retained.",
+      "id": "682d0b83350397fa5c34",
+      "source": "https://arxiv.org/html/2611.29026v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "RAGA is built on the GUAVA architecture, extended from the upper body to the full body.",
+      "evidence": "The authors implement RAGA on the GUAVA architecture, extended from the upper body to the full body.",
+      "id": "7ed044e7a1ac8b9d0c3d",
+      "source": "https://arxiv.org/html/2611.29026v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Tests used 163 clips from five datasets, three never used in training.",
+      "evidence": "The paper evaluates on 163 clips from five datasets, three of which are never used in training.",
+      "id": "71342918ec7ef8d1cfdc",
+      "source": "https://arxiv.org/html/2611.29026v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "RAGA from one photo outperforms the full-body feed-forward methods LHM, LHM++ and IDOL.",
+      "evidence": "The paper reports that RAGA created from one photo outperforms LHM, LHM++ and IDOL.",
+      "id": "b60d2caf503d63031ef6",
+      "source": "https://arxiv.org/html/2611.29026v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Refreshing added 0.49 dB PSNR overall and 0.68 dB on views at least 135 degrees from the photo, where SSIM and LPIPS also improved.",
+      "evidence": "The abstract gives a 0.49 dB overall PSNR gain and 0.68 dB on views turned at least 135 degrees from the photo, where SSIM and LPIPS also improve.",
+      "id": "ac48b00156874e1b3fec",
+      "source": "https://arxiv.org/html/2611.29026v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "With the same 16 images on all clips, LHM++ gained 0.15 dB and RAGA 0.48 dB.",
+      "evidence": "With 16 images, LHM++ rises from 20.97 to 21.12 dB (0.15 dB) and RAGA from 23.79 to 24.27 dB (0.48 dB), the same figures the abstract gives.",
+      "id": "9caf2c8e1eec0934eb2e",
+      "source": "https://arxiv.org/html/2611.29026v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "On a laptop RTX 3080 GPU, creation takes 1.08 s and animation 48.1 ms per frame, with body fitting, matting and pose estimation included.",
+      "evidence": "The paper reports these timings on a laptop RTX 3080 GPU, with body fitting and matting included in creation and pose estimation included in animation.",
+      "id": "47a6705e690e5bfacaa6",
+      "source": "https://arxiv.org/html/2611.29026v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The improvements concentrate on surfaces the photo missed.",
+      "evidence": "The results section states that gains concentrate on unseen surfaces.",
+      "id": "0ebb70782771c2b4bee9",
+      "source": "https://arxiv.org/html/2611.29026v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "On views the photo already covered, refreshing slightly worsens LPIPS.",
+      "evidence": "The limitations say refreshing slightly raises LPIPS, where higher is worse, on views the photo already covered.",
+      "id": "1a035605df2f925f7bf4",
+      "source": "https://arxiv.org/html/2611.29026v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "In one diagnosed case, surfaces seen edge-on at the silhouette picked up background colour.",
+      "evidence": "The paper says that in a diagnosed case, texels seen edge-on at the silhouette pick up background colour through the matte boundary.",
+      "id": "41f4cb6cb89280e1af11",
+      "source": "https://arxiv.org/html/2611.29026v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "With estimated body and camera parameters, quality stays well below the supplied-parameter setting, and baselines were not evaluated there.",
+      "evidence": "The limitations state that with estimated body parameters quality remains well below the supplied-parameter setting and that baselines were not evaluated in that setting.",
+      "id": "9fe04f7973e0261e09a0",
+      "source": "https://arxiv.org/html/2611.29026v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Combining refresh with per-subject fine-tuning lowered quality, and the live version's gating rules are not validated.",
+      "evidence": "The paper reports that fusion after fine-tuning lowers PSNR from 25.39 to 24.84 dB and that the live worker's gating heuristics are not validated.",
+      "id": "65373148f37c6da9724a",
+      "source": "https://arxiv.org/html/2611.29026v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The paper says code will be released on GitHub.",
+      "evidence": "The abstract ends by saying code will be released on GitHub.",
+      "id": "60b4af71ec3c139978b6",
+      "source": "https://arxiv.org/html/2611.29026v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The chart shows PSNR gains from the same 16 input images of 0.15 dB for LHM++ and 0.48 dB for RAGA.",
+      "evidence": "Both values match the paper's 16-image comparison. The bars start from zero and their lengths are in the 0.15 to 0.48 ratio.",
+      "id": "2b745445c3983b22ed16",
+      "source": "https://arxiv.org/html/2611.29026v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The alt text gives the chart title, unit, the 16-image condition and both plotted values.",
+      "evidence": "Every label and number in the alt text matches the chart and the paper's 16-image results.",
+      "id": "ed0104be18b7b24fd117",
+      "source": "https://arxiv.org/html/2611.29026v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The chart was drawn by uncanny.news using data from the RAGA preprint.",
+      "evidence": "The plotted values come from the RAGA preprint's full text, which the credit links to.",
+      "id": "ea97f4495353caf1f5e4",
+      "source": "https://arxiv.org/html/2611.29026v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The sources are the arXiv listing and the HTML full text of RAGA, both dated 21 November 2026.",
+      "evidence": "The arXiv listing and its HTML full text are version 1 of the paper, submitted on 21 November 2026.",
+      "id": "9cd7176271fa1c429c92",
+      "source": "https://arxiv.org/abs/2611.29026v1",
+      "verdict": "supported"
+    }
+  ],
+  "decision": "PASS",
+  "effort": "high",
+  "kind": "review",
+  "model": "Claude Opus 5.5",
+  "publicMarkdownSHA256": "e81272ccfc2cb68abf298151e3230bf93144d5412f9486b9210d44b238893ec0",
+  "retractions": {},
+  "role": "Checker",
+  "story": "raga-avatar-refreshes-unseen-clothing",
+  "terms": "CC BY 4.0 for original editorial text and data. Third-party quotations retain their original rights."
+}

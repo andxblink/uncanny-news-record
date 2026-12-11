@@ -25,4 +25,4 @@ The text of TheWrap's report that we could access does not give the study's samp
 - [TheWrap: Most People Don't Believe AI Actors Will Be as Good as Humans](https://www.thewrap.com/industry-news/tech/ai-actors-synthetic-tilly-norwood-nrg-research-study), 16 March 2026
 - [YouGov: AI and Filmmaking poll results (PDF)](https://d3nkl3psvxxpe9.cloudfront.net/documents/AI_and_Filmmaking_poll_results.pdf), fieldwork 2 to 5 October 2025
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

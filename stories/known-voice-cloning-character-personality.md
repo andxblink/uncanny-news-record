@@ -28,4 +28,4 @@ The authors write that their results "moderate common concerns" that cloned voic
 - [Kuch et al.: paper (PDF)](https://arxiv.org/pdf/2610.18669v1), 13 October 2026
 - [Crossref: CHI 2026 extended abstract record](https://api.crossref.org/works/10.1145/3772363.3799332), 13 April 2026
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

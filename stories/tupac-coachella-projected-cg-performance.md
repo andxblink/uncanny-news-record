@@ -30,4 +30,4 @@ The performance gave a late artist a new routine with a living partner, built as
 
 - [Digital Domain: project page for the virtual Tupac performance](https://digitaldomain.com/work/virtual-tupac/), 2012-04-15
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

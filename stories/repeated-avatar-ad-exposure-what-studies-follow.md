@@ -38,4 +38,4 @@ In the studies checked, the response to the same synthetic presenter in an uncha
 - [International Journal of Research in Marketing: Kronrod and Huber, Ad wearout wearout (PDF)](https://people.duke.edu/~jch8/bio/Papers/Kronrod%20Huber%20Ad%20wearout%20IJRM%202019.pdf), 2019
 - [OpenAlex](https://openalex.org/), searched 28 November 2026
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

@@ -38,4 +38,4 @@ Read the authors' way, extra realism in prosthetic design need not carry a penal
 
 *Correction, 28 November 2026. An earlier version said obviously artificial hands were the eeriest and that lifelike prostheses escaped eeriness. The less humanlike prostheses were rated eeriest, and the more humanlike ones less eerie. It also described a display case the image record does not show.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

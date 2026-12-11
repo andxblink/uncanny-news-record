@@ -24,4 +24,4 @@ This piece covers what TikTok announced in June 2024. It does not describe the l
 
 - [TikTok Newsroom: announcement of Symphony avatars and AI dubbing](https://newsroom.tiktok.com/announcing-symphony-avatars?lang=en), 17 June 2024
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

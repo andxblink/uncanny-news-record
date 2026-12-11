@@ -24,4 +24,4 @@ What the interviews do show is how two performers draw the line. For Schoeffler,
 
 - [WRGB CBS 6 Albany, Anthony Krolikowski: voice actors at Saratoga Comic Con on AI](https://cbs6albany.com/news/local/voice-actors-share-ai-concerns-from-saratoga-comic-con), 26 November 2026
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

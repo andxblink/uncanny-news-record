@@ -31,4 +31,4 @@ In the system the paper describes, the character on screen is synthetic, while t
 
 *Correction, 28 November 2026. An earlier version did not say that the study participants were ASL signers and said the record did not show this. The full paper does. It also stated editorial judgments as general findings.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

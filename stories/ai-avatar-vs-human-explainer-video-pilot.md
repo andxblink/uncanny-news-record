@@ -37,4 +37,4 @@ This pilot separates two questions that are easy to blur: whether people learn f
 
 *Correction, 28 November 2026. An earlier version said learning was similar. The pilot found no statistically significant difference.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

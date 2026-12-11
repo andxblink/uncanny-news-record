@@ -28,4 +28,4 @@ That is one open research question about synthetic humans: a physical robot with
 
 *Correction, 28 November 2026. An earlier version said SEMMI first took the form of a robot and presented an open research question as settled. It also said DB weighs appearance and behaviour equally with answer quality, which DB does not state.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

@@ -35,4 +35,4 @@ Country, month, wording, term, answer scale and base all differ at once, and nei
 - [YouGov: Acceptable and unacceptable uses of AI-generated actors in advertising (chart)](https://datawrapper.dwcdn.net/nDDfq/1/), July 2026
 - [YouGov: Trust in brands that use AI-generated actors (chart)](https://datawrapper.dwcdn.net/IKZVn/2/), 9 July 2026
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

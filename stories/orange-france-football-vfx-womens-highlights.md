@@ -26,4 +26,4 @@ The agency's account does not measure that. It reports no figure for how many vi
 
 - [Publicis Groupe France: Orange and Marcel present the French national team in a new way](https://france.publicisgroupe.com/the-france-national-football-team-like-youve-never-seen-it-before-with-orange-and-marcel/?lang=fr), 2023-06-28
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

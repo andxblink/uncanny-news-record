@@ -28,4 +28,4 @@ The page does not say how long the work took or how the work was reviewed with t
 
 *Correction, 28 November 2026. An earlier version described the change as one shot, said the film stated no digital human work and generalised from this film to ordinary practice.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

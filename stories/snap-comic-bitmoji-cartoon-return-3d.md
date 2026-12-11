@@ -23,4 +23,4 @@ This piece is based on Snap's own announcements. It does not suggest that an old
 - [Snap Newsroom: Comic Bitmoji introduced](https://newsroom.snap.com/introducing-comic-bitmoji), 10 November 2025
 - [Snap Newsroom: Bitmoji's 2023 avatar style update](https://newsroom.snap.com/bitmoji-introduces-a-new-avatar-style?lang=en-GB), 2023
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

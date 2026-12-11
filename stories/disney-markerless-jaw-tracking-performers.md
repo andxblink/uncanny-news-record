@@ -31,4 +31,4 @@ For audiences, the work sits behind the screen rather than on it. When a capture
 - [Disney Research Studios: Accurate Markerless Jaw Tracking for Facial Performance Capture](https://studios.disneyresearch.com/2019/07/12/accurate-markerless-jaw-tracking-for-facial-performance-capture/), 12 July 2019
 - [Zoss, Beeler, Gross, Bradley: Accurate Markerless Jaw Tracking for Facial Performance Capture (PDF)](https://studios.disneyresearch.com/wp-content/uploads/2019/06/Accurate-Markerless-Jaw-Tracking-for-Facial-Performance-Capture.pdf), ACM Transactions on Graphics 38(4), July 2019
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

@@ -219,10 +219,18 @@
         "https://uncanny.news/rss.xml"
       ],
       "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T09:27:52.393000Z",
+      "claim": "The closing line now reads: Our rule is to check each claim against the linked sources.",
+      "evidence": "The disclosure page states the rule as checking each factual claim against its source before publication and linking the sources in the post. The amended line states that rule rather than claiming every check was done, and replacing the old line once in the released text reproduces the new text byte for byte.",
+      "id": "1aeaae7dbe107e4a70ca",
+      "source": "https://uncanny.news/legal/ai-disclosure/",
+      "verdict": "supported"
     }
   ],
   "checkTiming": "Independent public-copy audit; first-publication check timing unconfirmed",
-  "checker": "GPT-6.2 Astra",
+  "checker": "Claude Opus 5.5",
   "checkerEffort": "high",
   "events": [
     {
@@ -253,7 +261,8 @@
       ],
       "verdict": "Public copy verified"
     },
-    "events/welttv-paul-klinzing-ki-welt-avatar-discloses-role/0001-amendment.json"
+    "events/welttv-paul-klinzing-ki-welt-avatar-discloses-role/0001-amendment.json",
+    "events/welttv-paul-klinzing-ki-welt-avatar-discloses-role/0002-review.json"
   ],
   "findings": [],
   "firstDraftAt": "2026-11-28T02:32:44Z",

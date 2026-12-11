@@ -551,6 +551,270 @@
       "id": "121649b11cd455bd9d50",
       "source": "https://arxiv.org/pdf/2612.07089v1",
       "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:41:38.650000Z",
+      "claim": "Fake-voice detectors can learn clip length instead of what fake speech sounds like.",
+      "evidence": "The paper shows detectors trained on a corpus with a duration shortcut flag truncated real speech as fake, and says shortcuts let models score well without understanding what synthetic speech sounds like.",
+      "id": "4c6d90b4abf12b49594c",
+      "source": "https://arxiv.org/pdf/2612.07089v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:41:38.650000Z",
+      "claim": "An audit of 20 audio deepfake datasets finds clip length, silence or loudness can sort real from fake, and a commercial detector flags more short real speech.",
+      "evidence": "The paper audits 20 corpora, finds duration, silence, loudness or content separate the classes, and reports a commercial detector's false positives on real speech rise when clips are shortened.",
+      "id": "8652ed7a4f1f0c146a75",
+      "source": "https://arxiv.org/pdf/2612.07089v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:41:38.650000Z",
+      "claim": "The Berlin publication date is 7 December 2026.",
+      "evidence": "The story's revision history records the first draft and first public verification on 7 December 2026 UTC, the same day in Berlin, matching the pubDate.",
+      "id": "7429ca8d2b4b4bf79379",
+      "source": "https://uncanny.news/stories/audio-deepfake-datasets-trivial-shortcuts/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:41:38.650000Z",
+      "claim": "The paper was posted to arXiv on 4 December 2026.",
+      "evidence": "The arXiv record shows version 1 submitted on 4 December 2026.",
+      "id": "82db4467c4786091b181",
+      "source": "https://arxiv.org/abs/2612.07089",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:41:38.650000Z",
+      "claim": "Nicolas M. Müller and seven co-authors from Fraunhofer AISEC, Resemble AI and universities in Poland and Romania wrote the paper.",
+      "evidence": "The paper lists eight authors led by Nicolas M. Müller, with affiliations at Fraunhofer AISEC in Germany, Resemble AI in the USA, Wrocław University of Science and Technology, and two Romanian universities.",
+      "id": "9c4dcae9c4aa3ef5b257",
+      "source": "https://arxiv.org/pdf/2612.07089v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:41:38.650000Z",
+      "claim": "The commercial detector is not named and flagged real speech more often when clips were shortened.",
+      "evidence": "The paper withholds the provider and architecture and reports rising false positives on real speech as clips are truncated.",
+      "id": "0d252db6221a7a74cac4",
+      "source": "https://arxiv.org/pdf/2612.07089v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:41:38.650000Z",
+      "claim": "A detector can score well 'without actually understanding what synthetic speech sounds like.'",
+      "evidence": "The abstract uses this exact phrase about models that learn shortcuts.",
+      "id": "e246bc5a97aca8645fc6",
+      "source": "https://arxiv.org/pdf/2612.07089v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:41:38.650000Z",
+      "claim": "The team measured length, silence and loudness for every clip in 20 collections, 2.9 million files.",
+      "evidence": "The paper computes duration, silence and loudness for every clip of every corpus, 2.9M files across 20 corpora.",
+      "id": "fe6cda7157e7a10af7fe",
+      "source": "https://arxiv.org/pdf/2612.07089v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:41:38.650000Z",
+      "claim": "They transcribed up to 10,000 clips per class per collection, 364,377 clips in all.",
+      "evidence": "The methods state up to 10,000 clips per class and corpus were transcribed, 364,377 clips in total.",
+      "id": "33e52569cad36a5fa089",
+      "source": "https://arxiv.org/pdf/2612.07089v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:41:38.650000Z",
+      "claim": "They fitted the simplest rule, such as calling a clip fake if it lasts between 0.8 and 3.1 seconds.",
+      "evidence": "The paper fits a two-threshold band classifier and gives the FakeOrReal example of labelling clips between 0.8 and 3.1 seconds as fake.",
+      "id": "1a428f820f59ef3d9833",
+      "source": "https://arxiv.org/pdf/2612.07089v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:41:38.650000Z",
+      "claim": "For spoken words they trained a basic word-count model and tested it on unseen clips.",
+      "evidence": "Content features are TF-IDF bag-of-words vectors fed to a logistic regression under 5-fold cross-validation, scored on held-out clips.",
+      "id": "ea1a80c3d3f1d45e6314",
+      "source": "https://arxiv.org/pdf/2612.07089v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:41:38.650000Z",
+      "claim": "Equal error rate is the error where false real-as-fake and fake-as-real rates are equal, and 50 percent is chance.",
+      "evidence": "The paper defines EER as the error at the point where false positives and false negatives are equally frequent, and states 50% means the feature is unexploitable.",
+      "id": "32de6d02f8bd1a3d9e19",
+      "source": "https://arxiv.org/pdf/2612.07089v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:41:38.650000Z",
+      "claim": "In 15 of 20 collections at least one single property reached 35 percent or lower.",
+      "evidence": "The paper states that in 15 of 20 corpora a single shortcut feature reaches 35% EER or lower; Table 1 confirms the count.",
+      "id": "d8aeb7f6ea38df6a6622",
+      "source": "https://arxiv.org/pdf/2612.07089v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:41:38.650000Z",
+      "claim": "Leading silence sorted MLAAD with its paired real recordings at 2.9 percent.",
+      "evidence": "Leading silence alone classifies MLAAD paired with M-AILABS at 2.9% EER.",
+      "id": "3a32caac891260fd99ab",
+      "source": "https://arxiv.org/pdf/2612.07089v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:41:38.650000Z",
+      "claim": "In FakeOrReal, fakes last 2.3 seconds on average and real clips 5.2 seconds, so length alone reached 16.1 percent.",
+      "evidence": "The paper reports fakes at 2.3 seconds and real clips at 5.2 seconds on average, with a duration EER of 16.1%.",
+      "id": "1b9a7abdff0e91018dab",
+      "source": "https://arxiv.org/pdf/2612.07089v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:41:38.650000Z",
+      "claim": "Spoken words alone reached 9.6 percent in FakeOrReal because real and fake clips read different kinds of text.",
+      "evidence": "Table 1 lists a content EER of 9.6% for FakeOrReal, and the paper explains real clips are formal read prose while fakes are conversational test sentences.",
+      "id": "c76370f791e03f1cf89b",
+      "source": "https://arxiv.org/pdf/2612.07089v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:41:38.650000Z",
+      "claim": "Combining the simple properties brought four collections below 10 percent.",
+      "evidence": "The combined classifier brings four corpora to single-digit EER: SONAR, FakeOrReal, DSD-Corpus and MLAAD.",
+      "id": "86f92b560ad4ff0177b3",
+      "source": "https://arxiv.org/pdf/2612.07089v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:41:38.650000Z",
+      "claim": "Three research detectors trained on FakeOrReal were right 98.5 to 99.8 percent of the time on unaltered test clips.",
+      "evidence": "AASIST, TCM-ADD and Nes2Net reach 98.5 to 99.8% in-domain test accuracy.",
+      "id": "01e8f8a6bcae55cd7c00",
+      "source": "https://arxiv.org/pdf/2612.07089v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:41:38.650000Z",
+      "claim": "Cutting real test clips to one second raised false positives from 0.1 to 0.3 percent to between 4.2 and 4.8 percent.",
+      "evidence": "The paper reports in-domain false positives rising from 0.1 to 0.3% to 4.2 to 4.8% when bona fide clips are truncated to 1 second.",
+      "id": "348bccda3972f5a64762",
+      "source": "https://arxiv.org/pdf/2612.07089v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:41:38.650000Z",
+      "claim": "On another collection, one-second real clips raised false positives from 20.6 to 23.8 percent to between 85.5 and 100 percent.",
+      "evidence": "Table 3 shows full-length false positives of 20.6 to 23.8% on ASVspoof19-LA rising to 85.5 to 100% at 1 second.",
+      "id": "a0705e347b38ebb6e4ce",
+      "source": "https://arxiv.org/pdf/2612.07089v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:41:38.650000Z",
+      "claim": "Making all clips the same length before training did not remove the effect.",
+      "evidence": "The paper reports that looping every clip to 6 seconds or cutting to at most 3 seconds did not remove the duration effect and that it cannot simply be preprocessed away.",
+      "id": "b572158de567ba653fdf",
+      "source": "https://arxiv.org/pdf/2612.07089v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:41:38.650000Z",
+      "claim": "The commercial detector was tested on 12 collections the authors say are not in its training data.",
+      "evidence": "The paper probes 12 corpora that are not in the detector's training data.",
+      "id": "a7cd30da8ad39fefabc6",
+      "source": "https://arxiv.org/pdf/2612.07089v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:41:38.650000Z",
+      "claim": "On CommonVoice, false positives on real speech rose from 2.1 percent at 4 seconds to 20.1 percent at 1 second.",
+      "evidence": "The paper reports the false-positive rate on real CommonVoice speech rising from 2.1% at 4 seconds to 20.1% at 1 second, and describes it as crowdsourced consumer-microphone speech.",
+      "id": "328e95d22d5e20f5ecf2",
+      "source": "https://arxiv.org/pdf/2612.07089v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:41:38.650000Z",
+      "claim": "On EchoFake, replayed recordings, they rose from 21.5 to 40.9 percent.",
+      "evidence": "The paper reports EchoFake real clips rising from 21.5% to 40.9% and lists EchoFake among replayed audio corpora.",
+      "id": "aa4610bdbd546f415e3a",
+      "source": "https://arxiv.org/pdf/2612.07089v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:41:38.650000Z",
+      "claim": "Real speech drifted toward fake on all 12 collections, while shortening fake speech barely moved scores.",
+      "evidence": "Real scores move toward fake in all 12 held-out corpora with a mean drift of +8.7 points, while fake speech shows a mean drift of -1.2 points.",
+      "id": "ba1ddde3fd0fe92d974e",
+      "source": "https://arxiv.org/pdf/2612.07089v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:41:38.650000Z",
+      "claim": "The detector's behaviour is described as consistent with a learned short-means-fake rule, not proven.",
+      "evidence": "The paper uses the wording 'consistent with' a learned global short-implies-fake prior and withholds the provider and design.",
+      "id": "1ef9e320a2bbb044a140",
+      "source": "https://arxiv.org/pdf/2612.07089v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:41:38.650000Z",
+      "claim": "Shortening a clip also removes speech a detector can use, which the authors acknowledge.",
+      "evidence": "The methods note that truncation cannot add synthesis artefacts but also reduces phonetic coverage and available evidence.",
+      "id": "3e6bdec81e33ec6949f2",
+      "source": "https://arxiv.org/pdf/2612.07089v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:41:38.650000Z",
+      "claim": "The simple rules are diagnostic tools, not working detectors.",
+      "evidence": "The paper says these trivial classifiers are for diagnostic purposes and are not production-ready detectors.",
+      "id": "e2f77ff7d79a59019183",
+      "source": "https://arxiv.org/pdf/2612.07089v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:41:38.650000Z",
+      "claim": "Speaker gender gave no shortcut in any collection.",
+      "evidence": "The paper reports gender composition is not a shortcut in any of the 20 corpora, with the largest imbalance at 44.2% EER.",
+      "id": "8c1852dac3a4c7efd5c0",
+      "source": "https://arxiv.org/pdf/2612.07089v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:41:38.650000Z",
+      "claim": "The authors recommend listing single-property error rates on dataset descriptions and rebalancing or dropping the most affected collections.",
+      "evidence": "The mitigation section says per-feature EERs belong on the dataset card and that affected corpora need to be rebalanced or discarded.",
+      "id": "997f8e4a525a1a01169b",
+      "source": "https://arxiv.org/pdf/2612.07089v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:41:38.650000Z",
+      "claim": "The chart shows false positives of 2.1, 20.1, 21.5 and 40.9 percent for CommonVoice and EchoFake cut to 4 and 1 seconds.",
+      "evidence": "All four plotted values match the paper, and the bar lengths are proportional to them; the paper states none of the probed corpora are in the detector's training data.",
+      "id": "dd557b13e5eb537ae109",
+      "source": "https://arxiv.org/pdf/2612.07089v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:41:38.650000Z",
+      "claim": "The image alt text lists the four chart values and notes the same real clips were shortened and none were in the detector's training data.",
+      "evidence": "The alt text matches the chart and the paper's reported values and description of the probe.",
+      "id": "72b4c5f64a676eb9c269",
+      "source": "https://arxiv.org/pdf/2612.07089v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:41:38.650000Z",
+      "claim": "The chart is by uncanny.news using data from Müller et al., Right for the Wrong Reasons.",
+      "evidence": "The chart's values come from this paper, whose title and lead author match the credit.",
+      "id": "121649b11cd455bd9d50",
+      "source": "https://arxiv.org/pdf/2612.07089v1",
+      "verdict": "supported"
     }
   ],
   "checker": "Claude Opus 5.5",
@@ -562,7 +826,8 @@
     "events/audio-deepfake-datasets-trivial-shortcuts/0004-review.json",
     "events/audio-deepfake-datasets-trivial-shortcuts/0005-publication.json",
     "events/audio-deepfake-datasets-trivial-shortcuts/0006-live-check.json",
-    "events/audio-deepfake-datasets-trivial-shortcuts/0007-rewrite.json"
+    "events/audio-deepfake-datasets-trivial-shortcuts/0007-rewrite.json",
+    "events/audio-deepfake-datasets-trivial-shortcuts/0008-review.json"
   ],
   "findings": {
     "1a428f820f59ef3d9833": {

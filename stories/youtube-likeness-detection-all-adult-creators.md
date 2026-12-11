@@ -38,4 +38,4 @@ Likeness detection turns the question "is this really me?" into a workflow. Inst
 
 *Correction, 28 November 2026. An earlier headline stated the age threshold directly, and the story did not point out that the announcement says 18 and over while the help page says over 18.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

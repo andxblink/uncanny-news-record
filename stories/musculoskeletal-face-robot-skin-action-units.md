@@ -23,4 +23,4 @@ The test measured whether individual movements could be reproduced. It did not a
 - [arXiv: Kaneko and colleagues on a face robot modelled on human bone, muscle and skin](https://arxiv.org/abs/2611.32413v1), 24 November 2026
 - [Project page: musculoskeletal face robot](https://haraduka.github.io/musculoskeletal-face/)
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

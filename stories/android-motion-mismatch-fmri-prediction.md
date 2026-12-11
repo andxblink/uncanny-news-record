@@ -33,4 +33,4 @@ The prediction error account is the authors' interpretation of an imaging result
 - [Social Cognitive and Affective Neuroscience: The thing that should not be: predictive coding and the uncanny valley in perceiving human and humanoid robot actions](https://doi.org/10.1093/scan/nsr025), 2012
 - [PMC: full text of the study (PMC3324571)](https://pmc.ncbi.nlm.nih.gov/articles/PMC3324571/)
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

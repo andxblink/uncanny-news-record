@@ -27,4 +27,4 @@ Casting a synthetic figure in a lead role, and billing it as an actor, raises th
 - [Lionsgate Play on X: English-language introduction of Yug R.Ai as Eklavya](https://x.com/lionsgateplayIN/status/2125477083841458579), 25 November 2026
 - [The Indian Express: report on the Eklavya series and its AI lead](https://indianexpress.com/article/entertainment/web-series/eklavya-artificial-intelligence-series-ai-actor-yug-rai-lionsgate-play-10977684/)
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

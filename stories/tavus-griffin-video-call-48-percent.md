@@ -30,4 +30,4 @@ This test put an avatar into a live video call where participants expected to ta
 
 *Correction, 28 November 2026. An earlier version drew conclusions about responsiveness and disclosure that the study design does not support.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

@@ -32,4 +32,4 @@ Alongside ratings of how eerie a face looks, this study adds a bodily measure th
 
 *Correction, 28 November 2026. An earlier version said the rise happened during the interaction. The study compared a baseline sample with one taken after the VR session.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

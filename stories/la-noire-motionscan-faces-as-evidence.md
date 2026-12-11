@@ -29,4 +29,4 @@ As Rockstar described it, L.A. Noire put captured human faces at the centre of p
 
 *Correction, 28 November 2026. An unsupported claim about most games was removed.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

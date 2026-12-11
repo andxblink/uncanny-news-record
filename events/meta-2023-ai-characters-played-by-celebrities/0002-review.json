@@ -1,0 +1,21 @@
+{
+  "at": "2026-12-10T09:28:12.267000Z",
+  "capturedAt": "2026-12-10T19:51:41.464291Z",
+  "claims": [
+    {
+      "claim": "The closing line now reads: Our rule is to check each claim against the linked sources.",
+      "evidence": "The disclosure page's checking section states the site's rule as checking each factual claim against its source and linking the sources, without claiming every claim was checked, and the new closing line states that same rule. Apart from that one line, the amended story is byte-identical to the released version, and the old line occurred exactly once.",
+      "id": "b9b459d6d627d771f374",
+      "source": "https://uncanny.news/legal/ai-disclosure/",
+      "verdict": "supported"
+    }
+  ],
+  "decision": "PASS",
+  "effort": "high",
+  "kind": "review",
+  "model": "Claude Opus 5.5",
+  "retractions": {},
+  "role": "Checker",
+  "story": "meta-2023-ai-characters-played-by-celebrities",
+  "terms": "CC BY 4.0 for original editorial text and data. Third-party quotations retain their original rights."
+}

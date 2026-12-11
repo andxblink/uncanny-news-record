@@ -23,4 +23,4 @@ The Nagasaki University Hospital setup is a hybrid: a synthetic face handles rou
 - [AVITA: announcement of the two Nagasaki hospital avatar trials](https://avita.co.jp/news/lYQdNXSb), 25 November 2026
 - [Nagasaki Culture Telecasting (NCC): report on the avatar visitor guidance pilot at Nagasaki University Hospital](https://www.ncctv.co.jp/news/article/17079059), 25 November 2026
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

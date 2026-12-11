@@ -33,4 +33,4 @@ For platforms, the result points at labels. In this study some viewers described
 
 *Correction, 28 November 2026. An earlier version said viewers leaned on platform prompts, that presentation cues made them more cautious and that labels helped them decide whom to believe. The study reports that some used warnings as a cue, and the credibility role of labels is the author's suggestion.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

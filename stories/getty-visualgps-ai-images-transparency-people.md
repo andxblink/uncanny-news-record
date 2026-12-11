@@ -34,4 +34,4 @@ Getty Images also sells imagery, including its own generative AI tool, so it has
 
 *Correction, 28 November 2026. An earlier headline left out real products, and the story treated two separate survey results as describing the same respondents.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

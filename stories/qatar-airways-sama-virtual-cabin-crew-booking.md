@@ -32,4 +32,4 @@ That raises a question for this article: a character styled as crew may suggest 
 
 *Correction, 28 November 2026. An earlier version described Sama's first role as a greeter and presented an editorial judgment about customers as a finding.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

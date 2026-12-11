@@ -295,6 +295,270 @@
       "id": "ff485f3ec038137af8df",
       "source": "https://arxiv.org/pdf/2612.10045v1",
       "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:04.493000Z",
+      "claim": "Lifelike AI news anchor's overstated claim rated above a robotic anchor's accurate one",
+      "evidence": "The overclaimed claim from the high-anthropomorphism anchor was rated more credible than the accurate claim from the low-anthropomorphism anchor. The low version is a humanoid with silicone-like skin and a mechanical voice, which the paper calls machine-like.",
+      "id": "bcc1d0c89318526130ff",
+      "source": "https://arxiv.org/pdf/2612.10045v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:04.493000Z",
+      "claim": "In a study of 92 adults, a lifelike AI anchor's exaggerated claim was rated more credible than an accurate claim from a clearly artificial one.",
+      "evidence": "The analysed sample was 92 adults, and the cell means show 3.21 for the overclaim from the most human-like anchor against 2.63 for the accurate claim from the least human-like one.",
+      "id": "7e8083e9482be57032f2",
+      "source": "https://arxiv.org/pdf/2612.10045v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:04.493000Z",
+      "claim": "The Berlin publication date is 9 December 2026.",
+      "evidence": "The revision history shows edition main-103 activated with this story on 9 December 2026 at 06:02 UTC, the morning of 9 December in Berlin.",
+      "id": "bddb8b2e4b49f616d8ad",
+      "source": "https://uncanny.news/stories/ai-news-anchor-humanness-premium/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:04.493000Z",
+      "claim": "The paper was posted to arXiv on 6 December 2026.",
+      "evidence": "The arXiv submission history lists version 1 on 6 December 2026 at 22:02 UTC, still 6 December in Berlin.",
+      "id": "33da68012f8364a833bb",
+      "source": "https://arxiv.org/abs/2612.10045",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:04.493000Z",
+      "claim": "Aikaterini Salpa and three colleagues, researchers at The American College of Greece and the National and Kapodistrian University of Athens, posted the paper.",
+      "evidence": "The listing names Salpa, Michail, Konsolaki and Kourtesis. All four list The American College of Greece and Kourtesis also lists the National and Kapodistrian University of Athens.",
+      "id": "a2702a9079bf49d0ba3b",
+      "source": "https://arxiv.org/abs/2612.10045",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:04.493000Z",
+      "claim": "Viewers trusted the anchor more the more human it looked.",
+      "evidence": "Trust rose from the low to the medium to the high anthropomorphism level, with all three contrasts significant.",
+      "id": "b7de09f5031b0b5c3dc2",
+      "source": "https://arxiv.org/pdf/2612.10045v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:04.493000Z",
+      "claim": "The team invented an anchor, \"Chloe Jones\", and made three versions with Google's Nano Banana Pro image model.",
+      "evidence": "The method describes a fictional anchor named Chloe Jones created in three versions with the Nano Banana Pro image model (Google).",
+      "id": "4ee943a79e7c6ccf92cc",
+      "source": "https://arxiv.org/pdf/2612.10045v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:04.493000Z",
+      "claim": "The most human version was photorealistic with natural skin, the middle one computer-generated with smoother skin and slightly glassy eyes, and the least human one had silicone-like skin, glossy clothing and no name tag.",
+      "evidence": "The paper describes the three versions in these terms and states the low version had no name tag.",
+      "id": "34490f08a7e798943761",
+      "source": "https://arxiv.org/pdf/2612.10045v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:04.493000Z",
+      "claim": "Google's Veo 3.1 turned each still into 8-second clips with a synthesised voice, from expressive and warm for the most human to mechanical and monotone for the least.",
+      "evidence": "Each still was animated with Veo 3.1, which also synthesised the speech, and each clip lasted 8.0 seconds. Motion and voice instructions ranged from expressive and warm (high) to mechanical and monotone (low).",
+      "id": "5f594b8c8d6f9d879cba",
+      "source": "https://arxiv.org/pdf/2612.10045v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:04.493000Z",
+      "claim": "In each clip the anchor read one of three claims about exercise and mental health.",
+      "evidence": "Every clip delivered one of three two-sentence claims about physical activity and mental health.",
+      "id": "887c2d0d5064325ff0df",
+      "source": "https://arxiv.org/pdf/2612.10045v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:04.493000Z",
+      "claim": "The accurate claim said regular physical activity \"can reduce anxiety and depression symptoms over time\".",
+      "evidence": "The high-accuracy script begins: Regular physical activity can reduce anxiety and depression symptoms over time.",
+      "id": "8443687f5a1421dcfe1c",
+      "source": "https://arxiv.org/pdf/2612.10045v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:04.493000Z",
+      "claim": "A hedged claim said exercise \"may support mood\".",
+      "evidence": "The medium-accuracy script begins: Exercise may support mood and stress management.",
+      "id": "a7261bb4a537d2e16d8e",
+      "source": "https://arxiv.org/pdf/2612.10045v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:04.493000Z",
+      "claim": "The overclaimed claim read: \"A short daily walk prevents anxiety and depression for most adults. The benefits are the same for everyone, regardless of age or stress.\"",
+      "evidence": "The low-accuracy script, which the authors call overclaimed and false, matches this wording exactly.",
+      "id": "9d85fcd77d3de768267a",
+      "source": "https://arxiv.org/pdf/2612.10045v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:04.493000Z",
+      "claim": "Participants were recruited on the college campus, described by the authors as young students, and watched all nine combinations in random order.",
+      "evidence": "Participants were recruited on the campus of The American College of Greece, the limitations call them young students, and all nine clips were shown in random order.",
+      "id": "7812bcfe8361ff15e37e",
+      "source": "https://arxiv.org/pdf/2612.10045v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:04.493000Z",
+      "claim": "After each clip they rated trust in the anchor on a 1 to 7 scale and the report's credibility on a 1 to 5 scale.",
+      "evidence": "Trust used the short Trust in Automation Scale from 1 to 7, and credibility used Information Quality Scale items from 1 to 5, both after each clip.",
+      "id": "2f8427522b284a304727",
+      "source": "https://arxiv.org/pdf/2612.10045v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:04.493000Z",
+      "claim": "They had been told the study was about AI avatars and that some information might be inaccurate.",
+      "evidence": "The consent form described the study as research on interactions with AI avatars and stated that some information might be inaccurate.",
+      "id": "ccd7e93f60d7694483a8",
+      "source": "https://arxiv.org/pdf/2612.10045v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:04.493000Z",
+      "claim": "Trust rose from 2.28 for the least human anchor to 3.02 and then 3.45 for the most human.",
+      "evidence": "The trust estimated marginal means were 2.28, 3.02 and 3.45.",
+      "id": "fc161809c047e2eb3362",
+      "source": "https://arxiv.org/pdf/2612.10045v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:04.493000Z",
+      "claim": "Credibility rose from 2.50 to 3.13 and 3.46.",
+      "evidence": "Credibility rose from 2.50 to 3.13 to 3.46.",
+      "id": "5fa9a362b1d261b4514f",
+      "source": "https://arxiv.org/pdf/2612.10045v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:04.493000Z",
+      "claim": "The step from the middle to the most human version added less than the step before it.",
+      "evidence": "Negative quadratic trends for trust and credibility show the gain from medium to high was smaller than from low to medium.",
+      "id": "f054f22d05a8544da635",
+      "source": "https://arxiv.org/pdf/2612.10045v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:04.493000Z",
+      "claim": "The middle version was not penalised, so the authors found no \"uncanny dip\", the drop in liking some theories predict for almost-human faces.",
+      "evidence": "The discussion states the computer-generated medium anchor was not penalised, so trust and credibility showed no uncanny dip. The introduction defines the uncanny valley as a drop in affinity for agents that look almost but not fully human.",
+      "id": "3f7c8dca2bb99ed13eeb",
+      "source": "https://arxiv.org/pdf/2612.10045v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:04.493000Z",
+      "claim": "The overclaimed claim was rated least credible overall, at 2.73, and below the other two claims at every level of human likeness.",
+      "evidence": "Credibility for the low-accuracy claim was 2.73, and it was rated less credible than the other two claims at every anthropomorphism level (all Holm p of .007 or less).",
+      "id": "6432530a4a7b9fba5a9a",
+      "source": "https://arxiv.org/pdf/2612.10045v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:04.493000Z",
+      "claim": "The accurate claim, at 3.10, scored slightly below the hedged one, at 3.25.",
+      "evidence": "Credibility was 3.25 for the hedged claim and 3.10 for the accurate claim, a difference of 0.15.",
+      "id": "fb6e9db921753bfccdd5",
+      "source": "https://arxiv.org/pdf/2612.10045v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:04.493000Z",
+      "claim": "On credibility, the overclaimed claim from the most lifelike anchor scored 3.21 and the accurate claim from the least lifelike anchor 2.63, a gap of 0.58 points.",
+      "evidence": "The paper gives 3.21 [3.02, 3.39] and 2.63 [2.44, 2.82] for these two cells and a gap of 0.58 scale points.",
+      "id": "83c18e7745f2f4a90a90",
+      "source": "https://arxiv.org/pdf/2612.10045v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:04.493000Z",
+      "claim": "The authors write that a human-like anchor \"added credibility that the content did not warrant\".",
+      "evidence": "Section 4.3 states that a human-like anchor thus added credibility that the content did not warrant.",
+      "id": "aab7aae46dcebbb67ef1",
+      "source": "https://arxiv.org/pdf/2612.10045v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:04.493000Z",
+      "claim": "They conclude: \"Human-like AI anchors therefore need accuracy safeguards.\"",
+      "evidence": "This is the final sentence of the abstract, word for word.",
+      "id": "b74d98c4066567a62bf8",
+      "source": "https://arxiv.org/pdf/2612.10045v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:04.493000Z",
+      "claim": "The paper is a preprint and has not been peer reviewed.",
+      "evidence": "It is an arXiv preprint marked Preprint in the PDF, with no journal reference.",
+      "id": "78313c799c68daccab8b",
+      "source": "https://arxiv.org/abs/2612.10045",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:04.493000Z",
+      "claim": "Each combination was a single clip, so the results may depend on those nine videos.",
+      "evidence": "The first limitation says each cell had one clip, so clip and condition were confounded and inferences are conditional on the nine clips.",
+      "id": "7bce14c205c88d07c0ef",
+      "source": "https://arxiv.org/pdf/2612.10045v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:04.493000Z",
+      "claim": "One middle-version clip, the one with the overclaimed claim, was rated as much less human than its two siblings.",
+      "evidence": "The medium-anthropomorphism anchor with the low-accuracy claim was perceived as much less human (2.05) than the same anchor with the other claims (3.00 and 2.95).",
+      "id": "0117652d0eebec82a91f",
+      "source": "https://arxiv.org/pdf/2612.10045v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:04.493000Z",
+      "claim": "Each accuracy level had one script, and the authors suggest the accurate claim's promise of \"measurable mood benefits within weeks\" may have sounded too definite.",
+      "evidence": "The discussion says each accuracy level had a single script and that the promise of measurable mood benefits within weeks may have sounded too definite.",
+      "id": "55fb924ed4cb1153a9c5",
+      "source": "https://arxiv.org/pdf/2612.10045v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:04.493000Z",
+      "claim": "The participants were young students, the clips were 8 seconds on one health topic, and all measures were self-reported ratings, not behaviour such as sharing.",
+      "evidence": "The limitations name 8-second clips on a single health topic, self-reported trust and credibility, missing behavioural measures such as sharing, and a sample of young students.",
+      "id": "2239e2f9ac1e1363c5b4",
+      "source": "https://arxiv.org/pdf/2612.10045v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:04.493000Z",
+      "claim": "Eeriness was not measured, and even the most human anchor was rated well short of fully human.",
+      "evidence": "The discussion says eeriness was not measured and the photorealistic anchor was rated well short of fully human.",
+      "id": "5f176d5f6b1134776fbf",
+      "source": "https://arxiv.org/pdf/2612.10045v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:04.493000Z",
+      "claim": "Lead chart: credibility 3.21 (3.02 to 3.39) for the most human-like anchor with the overclaim and 2.63 (2.44 to 2.82) for the least human-like anchor with the accurate claim; 92 adults rated each clip.",
+      "evidence": "These two cell means and 95% intervals appear in the results, on the 1 to 5 credibility scale, with all 92 participants rating every clip. The chart and alt text match these values.",
+      "id": "53c9ad6da99314c55030",
+      "source": "https://arxiv.org/pdf/2612.10045v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:38:04.493000Z",
+      "claim": "Chart by uncanny.news using data from Salpa et al., The Humanness Premium (arXiv, CC BY 4.0).",
+      "evidence": "The arXiv listing shows a CC BY 4.0 licence for this paper, and the chart's data come from it.",
+      "id": "6ace338d81db367e8c72",
+      "source": "https://arxiv.org/abs/2612.10045",
+      "verdict": "supported"
     }
   ],
   "checker": "Claude Opus 5.5",
@@ -304,7 +568,8 @@
     "events/ai-news-anchor-humanness-premium/0002-review.json",
     "events/ai-news-anchor-humanness-premium/0003-publication.json",
     "events/ai-news-anchor-humanness-premium/0004-live-check.json",
-    "events/ai-news-anchor-humanness-premium/0005-rewrite.json"
+    "events/ai-news-anchor-humanness-premium/0005-rewrite.json",
+    "events/ai-news-anchor-humanness-premium/0006-review.json"
   ],
   "findings": {},
   "firstRelease": "main-103",

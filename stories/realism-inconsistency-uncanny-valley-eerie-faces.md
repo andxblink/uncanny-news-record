@@ -33,4 +33,4 @@ For anyone judging a digital human, the finding is a reason to look at whether i
 - [Cognition: Reducing consistency in human realism increases the uncanny valley effect; increasing category uncertainty does not (DOI)](https://doi.org/10.1016/j.cognition.2015.09.019), January 2016
 - [PubMed: Reducing consistency in human realism increases the uncanny valley effect; increasing category uncertainty does not](https://pubmed.ncbi.nlm.nih.gov/26435049/), January 2016
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

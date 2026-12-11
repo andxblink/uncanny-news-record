@@ -18,11 +18,13 @@ The result bears on what an avatar does to the person wearing it. According to t
 
 ## Limits
 
-This summary rests on the paper's abstract and citation data. The abstract does not give the number of participants, the reporting method, the size of the effects or the specific dimensions found, so none of those are reported here. The work concerns hands in VR and does not speak to faces or full bodies.
+This story rests on the paper's abstract and citation data. The abstract does not give the number of participants, the reporting method, the size of the effects or the specific dimensions found, so none of those are reported here. The work concerns hands in VR and does not speak to faces or full bodies.
 
 ## Sources
 
 - [IEEE Transactions on Visualization and Computer Graphics: Ogawa M, Yokosaka T., study of hand avatar appearance and felt hand shape](https://doi.org/10.1109/tvcg.2026.3747535), 2026-10-27
 - [PubMed: record for the same study](https://pubmed.ncbi.nlm.nih.gov/42945112/)
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*Correction, 10 December 2026: the limits paragraph now calls this post a story, not a summary, because our summaries are separate pages. Details in the [revision history](#revision-history).*
+
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

@@ -35,4 +35,4 @@ Nadine raises a basic question for any replica of a real person: what it means t
 
 *Correction, 28 November 2026. An earlier version gave only the project's account of the care home placement. The home's own annual report names it Bright Hill Evergreen Home and describes a three-month placement. It also called Nadine unusual among realistic robots, stated an interpretation as fact and did not mention the team's published study of the care home sessions.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

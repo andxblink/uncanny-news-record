@@ -28,4 +28,4 @@ The release describes Renault's plans as of April 2023. This article reports wha
 
 - [Renault Group media: The official Renault avatar, reno, is coming to an app](https://media.renault.com/the-official-renault-avatar-reno-is-coming-to-an-app/?lang=eng), 13 April 2023
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

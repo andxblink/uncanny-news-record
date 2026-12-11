@@ -23,4 +23,4 @@ The plan is announced, not completed: no year of daily posts exists yet. The lau
 - [PR Newswire: HeyGen and Gary Vaynerchuk announce an avatar-led social channel](https://www.prnewswire.com/news-releases/gary-vaynerchuk-partners-with-heygen-to-launch-ai-avatar-powered-social-channel-302948881.html), 24 November 2026
 - [HeyGen: campaign page for Hey GaryVee](https://www.heygen.com/heygaryvee), undated, linked from the 24 November 2026 release
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

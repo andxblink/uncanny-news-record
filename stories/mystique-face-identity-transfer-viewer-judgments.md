@@ -27,4 +27,4 @@ The human judgments were relative. Raters picked which of two results looked mor
 - [arXiv: Cheng and colleagues on few-shot face identity transfer that keeps the performance](https://arxiv.org/abs/2611.32232v1), 24 November 2026
 - [arXiv full text, version 1, with the user study in supplement E](https://arxiv.org/html/2611.32232v1)
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

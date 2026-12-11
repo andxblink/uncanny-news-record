@@ -1,0 +1,21 @@
+{
+  "at": "2026-12-10T09:28:09.028000Z",
+  "capturedAt": "2026-12-10T19:51:40.451145Z",
+  "claims": [
+    {
+      "claim": "The closing line now reads: Our rule is to check each claim against the linked sources.",
+      "evidence": "The disclosure page's section on what is checked says the site's rule is to check each factual claim against its source before publication and to link the sources in the post, which the new closing line restates as a rule rather than as a completed check. Replacing the single old closing line in the released text with the new line reproduces the amended story byte for byte, with no other change.",
+      "id": "e5015aaf6ced8b05064a",
+      "source": "https://uncanny.news/legal/ai-disclosure/",
+      "verdict": "supported"
+    }
+  ],
+  "decision": "PASS",
+  "effort": "high",
+  "kind": "review",
+  "model": "Claude Opus 5.5",
+  "retractions": {},
+  "role": "Checker",
+  "story": "epic-metahuman-5-8-markerless-single-camera-performance",
+  "terms": "CC BY 4.0 for original editorial text and data. Third-party quotations retain their original rights."
+}

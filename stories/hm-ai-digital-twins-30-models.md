@@ -34,4 +34,4 @@ Unlike a fully invented AI model, each H&M twin is based on a real model, and H&
 
 *Correction, 28 November 2026. An earlier version said each twin's model agreed and stated payment as settled. H&M described the models' ownership and possible per-use pay.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

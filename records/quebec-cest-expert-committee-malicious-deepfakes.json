@@ -1,9 +1,254 @@
 {
-  "assessments": [],
-  "events": [
-    "events/quebec-cest-expert-committee-malicious-deepfakes/0001-draft.json"
+  "assessments": [
+    {
+      "checkedAt": "2026-12-10T12:12:20.702000Z",
+      "claim": "Quebec ethics commission sets up expert committee on malicious deepfakes",
+      "evidence": "The CEST announcement says the commission has formed a committee of experts to look at malicious deepfakes (hypertrucages malveillants).",
+      "id": "7d87b6986b8afd9c657a",
+      "source": "https://www.ethique.gouv.qc.ca/actualites/la-cest-annonce-la-formation-dun-comite-dexperts-et-dexpertes-pour-se-pencher-sur-la-question-des-hypertrucages-malveillants/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T12:12:20.702000Z",
+      "claim": "Quebec's science and technology ethics commission has formed a seven-member committee to recommend measures against intimate-image and fraud deepfakes.",
+      "evidence": "The announcement lists a chair plus six external members, seven in total, and says the work focuses on sexual, intimate and abusive deepfakes and deepfake fraud, with recommendations to the Quebec government.",
+      "id": "04d47da0cf3074b088bf",
+      "source": "https://www.ethique.gouv.qc.ca/actualites/la-cest-annonce-la-formation-dun-comite-dexperts-et-dexpertes-pour-se-pencher-sur-la-question-des-hypertrucages-malveillants/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T12:12:20.702000Z",
+      "claim": "The prospective Berlin publication date is 10 December 2026.",
+      "evidence": "The brief sets 10 December 2026 (Berlin) as the planned publication day, and the story's pubDate is 2026-12-10, two days after the announcement.",
+      "id": "0f05b7d25077b7d5ffca",
+      "source": "https://uncanny.news/process/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T12:12:20.702000Z",
+      "claim": "The commission announced the committee on 8 December 2026, the date its news listing gives.",
+      "evidence": "The CEST news listing shows the entry for this announcement dated 8 Décembre 2026; the announcement page itself carries no visible date.",
+      "id": "d5b59954c41ae2790807",
+      "source": "https://www.ethique.gouv.qc.ca/actualites/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T12:12:20.702000Z",
+      "claim": "The Commission de l'éthique en science et en technologie (CEST) is Quebec's commission on ethics in science and technology.",
+      "evidence": "The announcement is issued by the Commission de l'éthique en science et en technologie, which calls itself a government body working in the Quebec context.",
+      "id": "9043242eeab344502960",
+      "source": "https://www.ethique.gouv.qc.ca/actualites/la-cest-annonce-la-formation-dun-comite-dexperts-et-dexpertes-pour-se-pencher-sur-la-question-des-hypertrucages-malveillants/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T12:12:20.702000Z",
+      "claim": "The commission describes the committee's role as analysis and recommendations to the government; the announcement creates no new offence, penalty or takedown route.",
+      "evidence": "The announcement says the committee will analyse the issues and recommend measures the Quebec government could take. It announces a study committee only and sets out no offence, penalty or removal procedure.",
+      "id": "0f6b046a438dfe2eab18",
+      "source": "https://www.ethique.gouv.qc.ca/actualites/la-cest-annonce-la-formation-dun-comite-dexperts-et-dexpertes-pour-se-pencher-sur-la-question-des-hypertrucages-malveillants/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T12:12:20.702000Z",
+      "claim": "Over the coming months the committee will analyse the issues raised by the spread of malicious deepfakes, in particular sexual, intimate and abusive deepfakes and deepfake fraud.",
+      "evidence": "The French quotes match the announcement verbatim: 'Au cours des prochains mois' and 'en particulier les hypertrucages sexuels, intimes et abusifs et la fraude par hypertrucage'.",
+      "id": "9ef4bbf29f42581a1da3",
+      "source": "https://www.ethique.gouv.qc.ca/actualites/la-cest-annonce-la-formation-dun-comite-dexperts-et-dexpertes-pour-se-pencher-sur-la-question-des-hypertrucages-malveillants/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T12:12:20.702000Z",
+      "claim": "The work is to recommend measures to clarify the responsibilities of the parties involved, reduce malicious uses of generative AI and lessen their harmful effects.",
+      "evidence": "All three quoted phrases appear verbatim in the announcement, and the translations are accurate.",
+      "id": "a0f0e7e72821c25fb641",
+      "source": "https://www.ethique.gouv.qc.ca/actualites/la-cest-annonce-la-formation-dun-comite-dexperts-et-dexpertes-pour-se-pencher-sur-la-question-des-hypertrucages-malveillants/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T12:12:20.702000Z",
+      "claim": "The announcement gives no date for the recommendations beyond the coming months.",
+      "evidence": "The announcement names no deadline or report date, only that the work takes place over the coming months.",
+      "id": "3a71ad05a64d87132a92",
+      "source": "https://www.ethique.gouv.qc.ca/actualites/la-cest-annonce-la-formation-dun-comite-dexperts-et-dexpertes-pour-se-pencher-sur-la-question-des-hypertrucages-malveillants/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T12:12:20.702000Z",
+      "claim": "The committee has a chair who is a commission member and six external members, drawing on criminology, law, education, computer science and philosophy.",
+      "evidence": "The announcement says the committee consists of a president who is a CEST member and six external members, with expertise such as criminology, law, education, computer science and philosophy.",
+      "id": "694ac1ccb8ecb801fff1",
+      "source": "https://www.ethique.gouv.qc.ca/actualites/la-cest-annonce-la-formation-dun-comite-dexperts-et-dexpertes-pour-se-pencher-sur-la-question-des-hypertrucages-malveillants/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T12:12:20.702000Z",
+      "claim": "The chair is Sébastien Gambs, a professor in UQAM's computer science department.",
+      "evidence": "Listed as chair: professor, Département d'informatique, UQAM, and member of the CEST.",
+      "id": "c0774e16cac068ff4a77",
+      "source": "https://www.ethique.gouv.qc.ca/actualites/la-cest-annonce-la-formation-dun-comite-dexperts-et-dexpertes-pour-se-pencher-sur-la-question-des-hypertrucages-malveillants/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T12:12:20.702000Z",
+      "claim": "Ryoa Chung is a philosophy professor at the Université de Montréal.",
+      "evidence": "Listed as Professeure, Département de philosophie, Université de Montréal.",
+      "id": "85dfb49761f51719c581",
+      "source": "https://www.ethique.gouv.qc.ca/actualites/la-cest-annonce-la-formation-dun-comite-dexperts-et-dexpertes-pour-se-pencher-sur-la-question-des-hypertrucages-malveillants/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T12:12:20.702000Z",
+      "claim": "Christopher Dietzel is listed as 'professeur associé' in Concordia University's communication studies department and is a postdoctoral researcher at Western University.",
+      "evidence": "Listed as Professeur associé, Département d'études en communication, Université Concordia, and postdoctorant, Western University.",
+      "id": "2187cdfc7befe343bbb7",
+      "source": "https://www.ethique.gouv.qc.ca/actualites/la-cest-annonce-la-formation-dun-comite-dexperts-et-dexpertes-pour-se-pencher-sur-la-question-des-hypertrucages-malveillants/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T12:12:20.702000Z",
+      "claim": "Benoit Dupont is a professor at the Université de Montréal's school of criminology.",
+      "evidence": "Listed as Professeur, École de criminologie, Université de Montréal.",
+      "id": "4752bb98beca3cc45c0c",
+      "source": "https://www.ethique.gouv.qc.ca/actualites/la-cest-annonce-la-formation-dun-comite-dexperts-et-dexpertes-pour-se-pencher-sur-la-question-des-hypertrucages-malveillants/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T12:12:20.702000Z",
+      "claim": "Emma Kondrup is a doctoral student in computer science (machine learning) at McGill University and Mila.",
+      "evidence": "Listed as Doctorante en informatique (apprentissage automatique), Université McGill et Mila.",
+      "id": "2f1a315241ab365a19f7",
+      "source": "https://www.ethique.gouv.qc.ca/actualites/la-cest-annonce-la-formation-dun-comite-dexperts-et-dexpertes-pour-se-pencher-sur-la-question-des-hypertrucages-malveillants/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T12:12:20.702000Z",
+      "claim": "Nadia Naffi is a professor in Université Laval's department of teaching and learning studies.",
+      "evidence": "Listed as Professeure, Département d'études sur l'enseignement et l'apprentissage, Université Laval.",
+      "id": "99d19622b77563a47fbd",
+      "source": "https://www.ethique.gouv.qc.ca/actualites/la-cest-annonce-la-formation-dun-comite-dexperts-et-dexpertes-pour-se-pencher-sur-la-question-des-hypertrucages-malveillants/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T12:12:20.702000Z",
+      "claim": "Nicolas Vermeys is a law professor at the Université de Montréal.",
+      "evidence": "Listed as Professeur, Faculté de droit, Université de Montréal.",
+      "id": "9a906062c06ad4ca09a9",
+      "source": "https://www.ethique.gouv.qc.ca/actualites/la-cest-annonce-la-formation-dun-comite-dexperts-et-dexpertes-pour-se-pencher-sur-la-question-des-hypertrucages-malveillants/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T12:12:20.702000Z",
+      "claim": "The commission's own staff will do the research and writing.",
+      "evidence": "The announcement says research and drafting will be done by the CEST secretariat team.",
+      "id": "aae0198db09dfd2bf1fc",
+      "source": "https://www.ethique.gouv.qc.ca/actualites/la-cest-annonce-la-formation-dun-comite-dexperts-et-dexpertes-pour-se-pencher-sur-la-question-des-hypertrucages-malveillants/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T12:12:20.702000Z",
+      "claim": "The commission describes itself as a government body that has analysed the ethical risks of AI for almost 10 years.",
+      "evidence": "The about section says that for almost 10 years ('depuis bientôt 10 ans') the CEST has analysed the ethical risks of AI systems and calls itself an 'organisme gouvernemental'.",
+      "id": "50606aeeb3c085a40033",
+      "source": "https://www.ethique.gouv.qc.ca/actualites/la-cest-annonce-la-formation-dun-comite-dexperts-et-dexpertes-pour-se-pencher-sur-la-question-des-hypertrucages-malveillants/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T12:12:20.702000Z",
+      "claim": "Luc Bégin, the commission's president, said Quebec, like other places, is seeing a spread of malicious deepfakes meant to harm people directly or deceive them, and that the role of the parties involved in making and spreading such content needs examining.",
+      "evidence": "The quote attributed to Luc Bégin, Président of the CEST, contains the quoted words verbatim and says the role of a variety of actors in creating and spreading such content must be examined.",
+      "id": "95e31a393a94e0070b57",
+      "source": "https://www.ethique.gouv.qc.ca/actualites/la-cest-annonce-la-formation-dun-comite-dexperts-et-dexpertes-pour-se-pencher-sur-la-question-des-hypertrucages-malveillants/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T12:12:20.702000Z",
+      "claim": "The announcement links to a commission project page on a draft opinion about how moral responsibility is spread across many parties in the age of generative AI.",
+      "evidence": "The announcement links to this page, which says the commission is preparing a 'projet d'avis' on the diffusion of moral responsibilities in the age of generative AI, framed as a 'many hands' problem.",
+      "id": "e27af52337e5433e25d5",
+      "source": "https://www.ethique.gouv.qc.ca/projets-en-cours/la-diffusion-des-responsabilites-morales-a-lere-de-lia-generative-une-etude-de-la-proliferation-des-hypertrucages-malveillants/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T12:12:20.702000Z",
+      "claim": "The page defines malicious deepfakes as content that shows a person or reproduces their voice without consent, in order to harm or manipulate them.",
+      "evidence": "The page defines them as content that represents a person or reproduces their voice without consent with the aim of harming or manipulating them.",
+      "id": "8a7344884e585c5f7188",
+      "source": "https://www.ethique.gouv.qc.ca/projets-en-cours/la-diffusion-des-responsabilites-morales-a-lere-de-lia-generative-une-etude-de-la-proliferation-des-hypertrucages-malveillants/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T12:12:20.702000Z",
+      "claim": "The page says the opinion will study intimate and abusive deepfakes, targeting women and children in particular, and deepfake fraud.",
+      "evidence": "The page lists the two study topics with the quoted phrase 'ciblant plus particulièrement des femmes et des enfants' verbatim. The story attributes it to this official Quebec government body and does not use it as framing elsewhere.",
+      "id": "a45508e11ee9064fbb33",
+      "source": "https://www.ethique.gouv.qc.ca/projets-en-cours/la-diffusion-des-responsabilites-morales-a-lere-de-lia-generative-une-etude-de-la-proliferation-des-hypertrucages-malveillants/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T12:12:20.702000Z",
+      "claim": "The page says AI incident databases show such content growing quickly.",
+      "evidence": "The page says AI incident repositories show these contents progressing rapidly ('progression rapide').",
+      "id": "929f87d1fa55a0ca2166",
+      "source": "https://www.ethique.gouv.qc.ca/projets-en-cours/la-diffusion-des-responsabilites-morales-a-lere-de-lia-generative-une-etude-de-la-proliferation-des-hypertrucages-malveillants/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T12:12:20.702000Z",
+      "claim": "The page says several states are adopting rules in response to the quick growth of malicious deepfakes.",
+      "evidence": "The page does say several states are adopting regulatory measures, but it links this to growing harms from certain uses of generative AI models in general, in a separate section before deepfakes are introduced, not to the growth of deepfakes recorded in incident databases. The story's 'in response' ties the two together in a way the page does not.",
+      "id": "599e74e3297a9a4141ef",
+      "source": "https://www.ethique.gouv.qc.ca/projets-en-cours/la-diffusion-des-responsabilites-morales-a-lere-de-lia-generative-une-etude-de-la-proliferation-des-hypertrucages-malveillants/",
+      "verdict": "partly"
+    },
+    {
+      "checkedAt": "2026-12-10T12:12:20.702000Z",
+      "claim": "Denmark passed a law this month against sharing realistic digital imitations of a person without consent.",
+      "evidence": "Folketing open data shows bill L 49 adopted at its third reading on 3 December 2026, and its summary says it protects people against their appearance, voice or other features being used in realistic digitally generated imitations without consent.",
+      "id": "2e0caecc1eac7f8ecc90",
+      "source": "https://oda.ft.dk/api/Sag(106034)?$expand=Sagsstatus,Sagstrin",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T12:12:20.702000Z",
+      "claim": "A Spanish bill on AI copies of a person's image and voice lapsed with parliament.",
+      "evidence": "The bulletin of 4 November 2026 lists the government's organic bill on the rights to honour, privacy and one's own image among initiatives that lapsed because of the dissolution. The bill is broader, but its text makes the use or spread of a technologically created, extremely realistic image or voice of a person an illegitimate intrusion.",
+      "id": "b7fced78d572d9e7ffbc",
+      "source": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-610.PDF",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T12:12:20.702000Z",
+      "claim": "The lead image shows the Parliament Building in Quebec City under a grey sky, with its central clock tower, a lawn and a bronze monument in front.",
+      "evidence": "The image shows the Parliament Building under an overcast sky, with a clock face on the central tower, a lawn and a dark statue monument in front. The Commons description identifies it as the Hôtel du Parlement in Quebec City, and the scene is a building with no people in focus.",
+      "id": "0e2d3568f693f9442425",
+      "source": "https://commons.wikimedia.org/wiki/File:Hotel_Du_Parlement_(2935367206).jpg",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T12:12:20.702000Z",
+      "claim": "Photo by Reading Tom, CC BY 2.0, via Wikimedia Commons.",
+      "evidence": "The Commons file page names Reading Tom as author, with a cc-by-2.0 licence confirmed by the Flickr review bot.",
+      "id": "12652a99687d93e4e010",
+      "source": "https://commons.wikimedia.org/wiki/File:Hotel_Du_Parlement_(2935367206).jpg",
+      "verdict": "supported"
+    }
   ],
-  "findings": {},
+  "checker": "Claude Opus 5.5",
+  "checkerEffort": "high",
+  "events": [
+    "events/quebec-cest-expert-committee-malicious-deepfakes/0001-draft.json",
+    "events/quebec-cest-expert-committee-malicious-deepfakes/0002-review.json"
+  ],
+  "findings": {
+    "599e74e3297a9a4141ef": {
+      "claim": "The page says several states are adopting rules in response to the quick growth of malicious deepfakes.",
+      "evidence": "The page does say several states are adopting regulatory measures, but it links this to growing harms from certain uses of generative AI models in general, in a separate section before deepfakes are introduced, not to the growth of deepfakes recorded in incident databases. The story's 'in response' ties the two together in a way the page does not.",
+      "flaggedAt": "2026-12-10T12:12:20.702000Z",
+      "id": "599e74e3297a9a4141ef",
+      "source": "https://www.ethique.gouv.qc.ca/projets-en-cours/la-diffusion-des-responsabilites-morales-a-lere-de-lia-generative-une-etude-de-la-proliferation-des-hypertrucages-malveillants/",
+      "verdict": "partly"
+    }
+  },
   "originalDate": "2026-12-08",
   "publishedDate": "2026-12-10",
   "sources": [

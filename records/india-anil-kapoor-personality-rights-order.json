@@ -293,7 +293,8 @@
   "checkerEffort": "high",
   "events": [
     "events/india-anil-kapoor-personality-rights-order/0001-draft.json",
-    "events/india-anil-kapoor-personality-rights-order/0002-review.json"
+    "events/india-anil-kapoor-personality-rights-order/0002-review.json",
+    "events/india-anil-kapoor-personality-rights-order/0003-rewrite.json"
   ],
   "findings": {
     "d5b3566a4140e7b98710": {
@@ -301,6 +302,8 @@
       "evidence": "The order does call it an ex parte injunction, granted on a prima facie case. But it also lists counsel for defendants 18 and 19 and the government's counsel as appearing, and records a submission by counsel for defendant 19 that led the court to delete defendant 18. So it is not accurate that only the actor's side was heard; the defendants restrained in paragraph 48 were not heard.",
       "flaggedAt": "2026-12-10T17:01:57.701000Z",
       "id": "d5b3566a4140e7b98710",
+      "rewrite": "events/india-anil-kapoor-personality-rights-order/0003-rewrite.json",
+      "rewrittenAt": "2026-12-10T18:51:43.572000Z",
       "source": "https://delhihighcourt.nic.in/app/downloadOrderbByDate/CS%28COMM%29/652/2023/20-09-2023",
       "verdict": "partly"
     }
@@ -308,15 +311,7 @@
   "originalDate": "2023-09-20",
   "publishedDate": "2026-12-10",
   "sources": [
-    "https://delhihighcourt.nic.in/app/downloadOrderbByDate/CS%28COMM%29/652/2023/20-09-2023",
-    "https://delhihighcourt.nic.in/app/downloadOrderbByDate/CS%28COMM%29/652/2023/30-04-2024",
-    "https://delhihighcourt.nic.in/app/showlogo/100025571715169794685_9259_6522023.pdf/2024",
-    "https://delhihighcourt.nic.in/app/downloadOrderbByDate/CS%28COMM%29/652/2023/13-11-2024",
-    "https://delhihighcourt.nic.in/app/downloadOrderbByDate/CS%28COMM%29/652/2023/11-02-2025",
-    "https://delhihighcourt.nic.in/app/downloadOrderbByDate/CS%28COMM%29/652/2023/15-07-2025",
-    "https://delhihighcourt.nic.in/app/downloadOrderbByDate/CS%28COMM%29/652/2023/30-10-2025",
-    "https://delhihighcourt.nic.in/app/downloadOrderbByDate/CS%28COMM%29/652/2023/17-11-2026",
-    "https://delhihighcourt.nic.in/app/get-case-type-status"
+    "https://delhihighcourt.nic.in/app/downloadOrderbByDate/CS%28COMM%29/652/2023/20-09-2023"
   ],
   "writer": "Claude Opus 5.5",
   "writerEffort": "medium"

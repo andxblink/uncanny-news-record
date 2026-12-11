@@ -2,7 +2,7 @@
 
 A 2023 Delhi High Court order barred AI misuse of actor Anil Kapoor's name, face and voice. Thirteen defendants are now bound by final injunction decrees.
 
-On 20 September 2023 the Delhi High Court ordered a group of websites, sellers and unknown uploaders to stop using the Indian actor Anil Kapoor's "name, likeness, image, voice, personality or any other aspects of his persona", including through "Artificial Intelligence, Machine Learning, deep fakes, face morphing, GIFs". The [order by Justice Prathiba M. Singh](https://delhihighcourt.nic.in/app/downloadOrderbByDate/CS%28COMM%29/652/2023/20-09-2023) in the case Anil Kapoor v. Simply Life India & Ors., CS(COMM) 652/2023, was an interim injunction granted ex parte, meaning only the actor's side was heard before it issued. More than three years later the case is still open, but most defendants are now bound by final decrees.
+On 20 September 2023 the Delhi High Court ordered a group of websites, sellers and unknown uploaders to stop using the Indian actor Anil Kapoor's "name, likeness, image, voice, personality or any other aspects of his persona", including through "Artificial Intelligence, Machine Learning, deep fakes, face morphing, GIFs". The [order by Justice Prathiba M. Singh](https://delhihighcourt.nic.in/app/downloadOrderbByDate/CS%28COMM%29/652/2023/20-09-2023) in the case Anil Kapoor v. Simply Life India & Ors., CS(COMM) 652/2023, was an interim injunction granted ex parte against the defendants it restrained, who were not heard. Lawyers for two domain companies and for the central government did appear at that hearing. More than three years later the case is still open, but most defendants are now bound by final decrees.
 
 ## What the actor complained about
 

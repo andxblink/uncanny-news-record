@@ -31,4 +31,4 @@ Digital Emily rested on a real person at every step: her scanned expressions and
 - [USC Institute for Creative Technologies: The Digital Emily Project: Achieving a Photoreal Digital Actor](https://vgl.ict.usc.edu/Research/DigitalEmily/), SIGGRAPH 2008
 - [USC Institute for Creative Technologies: Digital Ira: Creating a Real-Time Photoreal Digital Actor](https://vgl.ict.usc.edu/Research/DigitalIra/), SIGGRAPH 2013
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

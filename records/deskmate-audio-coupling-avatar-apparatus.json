@@ -647,9 +647,217 @@
       "id": "01eaeeedab6fdaa503fb",
       "source": "https://uncanny.news/legal/ai-disclosure/",
       "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:47:07.075000Z",
+      "claim": "Deskmate gives a commercial voice AI an avatar body for experiments",
+      "evidence": "The paper presents Deskmate as a research instrument that attaches an external avatar to a commercial voice AI so that avatar presentation can be manipulated as an experimental condition.",
+      "id": "e8938f2294e16ecad17b",
+      "source": "https://arxiv.org/html/2611.30552v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:47:07.075000Z",
+      "claim": "A research tool drives an avatar from the audio a voice AI plays, so studies can vary the body without changing the AI. It has not yet been tested on users.",
+      "evidence": "The abstract describes audio-output coupling that leaves the service's interface, voice and responses unchanged, and Section 5 says no user study has yet been conducted.",
+      "id": "897ac92c55cbd1ca86f5",
+      "source": "https://arxiv.org/html/2611.30552v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:47:07.075000Z",
+      "claim": "The Berlin publication date is 28 November 2026.",
+      "evidence": "The story page gives 28 November 2026 as its publication date, and its revision history records the first public verification on 28 November 2026 at 10:55 UTC, the same day in Berlin.",
+      "id": "5c909b07a1e25476375d",
+      "source": "https://uncanny.news/stories/deskmate-audio-coupling-avatar-apparatus/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:47:07.075000Z",
+      "claim": "The original date is 23 November 2026, when the paper was posted to arXiv.",
+      "evidence": "The arXiv record shows a submission date of 23 November 2026.",
+      "id": "340559553d9abe1525ae",
+      "source": "https://arxiv.org/abs/2611.30552v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:47:07.075000Z",
+      "claim": "Two researchers, Hiroshi Hamada and Lin Gu, published the paper An Experimental Apparatus for Embodied Conversational AI on arXiv on 23 November 2026.",
+      "evidence": "The arXiv record lists these two authors, the full title and the 23 November 2026 date.",
+      "id": "ec20e3c28556070f5cb6",
+      "source": "https://arxiv.org/abs/2611.30552v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:47:07.075000Z",
+      "claim": "The paper states plainly that the effect of the avatar on people has not yet been evaluated.",
+      "evidence": "The abstract says the effectiveness of avatar presentation has not yet been evaluated and that the paper reports the design and implementation.",
+      "id": "f910704ae9c19633e2cf",
+      "source": "https://arxiv.org/html/2611.30552v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:47:07.075000Z",
+      "claim": "In the browser version the user shares a tab running a voice mode and Deskmate analyses that tab's audio.",
+      "evidence": "Section 2 says the browser implementation uses the audio of a tab the user selects through screen sharing, such as one running ChatGPT's or Grok's voice mode.",
+      "id": "39527e16e5f2328f682b",
+      "source": "https://arxiv.org/html/2611.30552v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:47:07.075000Z",
+      "claim": "A desktop version embeds the service's page in its own window and captures the audio from there.",
+      "evidence": "Section 2 says the Electron desktop implementation opens the service's page as an embedded frame and captures the audio that frame plays.",
+      "id": "efa8c2da47b3e62716e4",
+      "source": "https://arxiv.org/html/2611.30552v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:47:07.075000Z",
+      "claim": "Because Gemini's voice in Chrome's side panel does not belong to a tab, the browser version also offers whole-screen sharing with system audio, which picks up every sound the computer plays.",
+      "evidence": "Section 2 describes this option and says notification sounds and other applications' audio then enter the avatar's responses.",
+      "id": "ed283677f2aeb5f2d183",
+      "source": "https://arxiv.org/html/2611.30552v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:47:07.075000Z",
+      "claim": "The browser version drove the avatar from ChatGPT's and Grok's voice dialogue in October 2026 with the same code; only operation was confirmed and mouth quality was not compared.",
+      "evidence": "Section 2 states both points in nearly these words.",
+      "id": "c70e88cb72a8132673e7",
+      "source": "https://arxiv.org/html/2611.30552v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:47:07.075000Z",
+      "claim": "The software computes RMS, peak, transients and mean amplitude in a voice band set at 120 to 4200 Hz.",
+      "evidence": "Section 4.2 defines these features and the 120 to 4200 Hz voice band designated in the implementation.",
+      "id": "f8eab3f8aab98453e097",
+      "source": "https://arxiv.org/html/2611.30552v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:47:07.075000Z",
+      "claim": "These features drive a speaking state, mouth shape and expression, and mouth movement follows loudness, not recognised speech sounds.",
+      "evidence": "The abstract lists speech state, mouth shape and expression, and Section 3 says synchronisation is mouth movement based on low-level amplitude features, not phoneme recognition.",
+      "id": "6f02f7259fe9ef47d799",
+      "source": "https://arxiv.org/html/2611.30552v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:47:07.075000Z",
+      "claim": "The same avatar state can be drawn by three interchangeable renderers: 3D VRM, 2D Live2D or plain CSS.",
+      "evidence": "Section 4.1 and Table 3 list the three backends consuming the same avatar state.",
+      "id": "eb1a0d7343de8df981db",
+      "source": "https://arxiv.org/html/2611.30552v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:47:07.075000Z",
+      "claim": "Deskmate uses no microphone, speech recognition or transcription, acquires neither the user's voice nor the conversation's content, and stores no conversation records automatically.",
+      "evidence": "The abstract states each of these points.",
+      "id": "a7dc92f0886a5fe88411",
+      "source": "https://arxiv.org/html/2611.30552v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:47:07.075000Z",
+      "claim": "Conversation records still remain with the voice AI provider.",
+      "evidence": "The abstract says records of the conversation remain with the voice AI provider.",
+      "id": "acf8e3727a462921b6b8",
+      "source": "https://arxiv.org/html/2611.30552v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:47:07.075000Z",
+      "claim": "The server edition collects participant ID, condition, usage time per stage, AI speaking time and utterance count, questionnaire responses, browser type and timestamped events.",
+      "evidence": "Section 4.3 lists exactly these items as what reaches the server, and excludes audio, features and conversation content.",
+      "id": "0257408dd9a9f4c0ef80",
+      "source": "https://arxiv.org/html/2611.30552v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:47:07.075000Z",
+      "claim": "The authors frame the tool around mind attribution, closeness through continued use, and treating AI as a social other rather than a tool.",
+      "evidence": "The introduction poses these three questions.",
+      "id": "7e58bf67ea2908c09127",
+      "source": "https://arxiv.org/html/2611.30552v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:47:07.075000Z",
+      "claim": "Building a research chatbot gives control but differs from services people use, while using a commercial service as it is leaves no way to change only the body.",
+      "evidence": "The introduction and Section 3 make both points.",
+      "id": "f790911c56f609a0a7bd",
+      "source": "https://arxiv.org/html/2611.30552v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:47:07.075000Z",
+      "claim": "Participants could be randomly assigned to a screen with a moving avatar or none, while the same AI answers behind both.",
+      "evidence": "Figure 1 shows random assignment to a treatment screen with an avatar that moves with the AI voice and a control screen with no avatar, with the same AI behind both.",
+      "id": "db158a29a50d9b78a62c",
+      "source": "https://arxiv.org/html/2611.30552v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:47:07.075000Z",
+      "claim": "Because the conversation is not held fixed, results are a total effect; isolating the body would need fixed content such as recorded audio.",
+      "evidence": "Section 3 says the estimand is the total effect and that estimating the direct effect requires fixing content, for example by presenting recorded audio to all participants.",
+      "id": "f0ad351c7d1f854f178d",
+      "source": "https://arxiv.org/html/2611.30552v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:47:07.075000Z",
+      "claim": "Results also depend on the version of the commercial service at the time of a study.",
+      "evidence": "Section 3 says results are tied to the service at the time of the study and the version should be recorded.",
+      "id": "960f73632289d5ea70e1",
+      "source": "https://arxiv.org/html/2611.30552v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:47:07.075000Z",
+      "claim": "No user study has been conducted, and a specific design will be preregistered separately.",
+      "evidence": "Section 5 states both points.",
+      "id": "3e7e4a509d47a097f6df",
+      "source": "https://arxiv.org/html/2611.30552v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:47:07.075000Z",
+      "claim": "The server edition is a prototype without authentication or rate limiting.",
+      "evidence": "Section 5 says the server edition is a prototype with no authentication or rate limiting.",
+      "id": "822e157cd2d639025799",
+      "source": "https://arxiv.org/html/2611.30552v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:47:07.075000Z",
+      "claim": "A beta demo of the browser version is public with a single VRM model, and the full version is available from the author on request for research use only.",
+      "evidence": "The demo page is public and loads one VRM model file, and the paper's demo section says it includes a single VRM model while the full version is available on request for research purposes only.",
+      "id": "6fece34a9e8f08883182",
+      "source": "https://hiroshihamada.github.io/deskmate-web-beta/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:47:07.075000Z",
+      "claim": "The lead image is a tabletop audio interface drawn in blue pixels.",
+      "evidence": "The image is a blue pixel illustration of boxy desk equipment with a grille-like block, consistent with the description; it is a stylised illustration rather than a depiction of Deskmate itself.",
+      "id": "88fe14b405d0ac75041d",
+      "source": "https://uncanny.news/stories/deskmate-audio-coupling-avatar-apparatus/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:47:07.075000Z",
+      "claim": "AI-generated illustration by uncanny.news.",
+      "evidence": "The credit links to the site's AI disclosure page, which covers AI-made illustrations; the image is a simple generated pixel graphic with no third-party source.",
+      "id": "b601221c912831023362",
+      "source": "https://uncanny.news/legal/ai-disclosure/",
+      "verdict": "supported"
     }
   ],
-  "checker": "GPT-6.2 Astra",
+  "checker": "Claude Opus 5.5",
   "checkerEffort": "high",
   "events": [
     "events/deskmate-audio-coupling-avatar-apparatus/0001-draft.json",
@@ -658,7 +866,8 @@
     "events/deskmate-audio-coupling-avatar-apparatus/0004-review.json",
     "events/deskmate-audio-coupling-avatar-apparatus/0005-publication.json",
     "events/deskmate-audio-coupling-avatar-apparatus/0006-live-check.json",
-    "events/deskmate-audio-coupling-avatar-apparatus/0007-rewrite.json"
+    "events/deskmate-audio-coupling-avatar-apparatus/0007-rewrite.json",
+    "events/deskmate-audio-coupling-avatar-apparatus/0008-review.json"
   ],
   "findings": {
     "2a6e4ec5dc93b005f798": {

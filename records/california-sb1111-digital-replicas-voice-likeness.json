@@ -1,9 +1,302 @@
 {
-  "assessments": [],
-  "events": [
-    "events/california-sb1111-digital-replicas-voice-likeness/0001-draft.json"
+  "assessments": [
+    {
+      "checkedAt": "2026-12-10T08:51:36.615000Z",
+      "claim": "California law will treat a digital replica as a person's voice or likeness.",
+      "evidence": "The chaptered text adds to Civil Code section 3344 that, for that section, a voice or likeness includes a digital replica as defined in section 3344.1. The headline accurately reflects that change within the consent rule.",
+      "id": "c18a67c8a5e5c8c33489",
+      "source": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB1111",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:51:36.615000Z",
+      "claim": "California's SB 1111 brings digital replicas under the state's consent rule for commercial use of a voice or likeness and its impersonation crimes, from 2027.",
+      "evidence": "The chaptered text amends the section 3344 consent rule for uses on products and in advertising and adds Penal Code section 540 covering false impersonation by digital replica. With no start date of its own, the statute takes effect on 1 January 2027 under the constitutional 90-day rule.",
+      "id": "e63f0e6fb6d539295de4",
+      "source": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB1111",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:51:36.615000Z",
+      "claim": "The prospective Berlin publication date is 10 December 2026.",
+      "evidence": "The process page says calendar publication dates follow the story byline, and the story's byline date is 10 December 2026, the planned Berlin publication day.",
+      "id": "5c92788948ce7d5a10ef",
+      "source": "https://uncanny.news/process/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:51:36.615000Z",
+      "claim": "The underlying event date is 30 September 2026, when SB 1111 was approved by the Governor and chaptered.",
+      "evidence": "The bill history lists approval by the Governor and chaptering by the Secretary of State as Chapter 862, Statutes of 2026, both on 30 September 2026.",
+      "id": "5774409d5b5f71d96c4a",
+      "source": "https://leginfo.legislature.ca.gov/faces/billHistoryClient.xhtml?bill_id=202520260SB1111",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:51:36.615000Z",
+      "claim": "The lead image shows the California State Senate chamber from the gallery, with red carpet, wooden desks, a crystal chandelier and the presiding officer's raised desk between white columns; credit David Monniaux, CC BY-SA 3.0, via Wikimedia Commons.",
+      "evidence": "The image shows an elevated view of a chamber with red carpet, wooden desks, crystal chandeliers and a raised rostrum framed by white fluted columns under the Senate motto. The Commons file page names it as the California Senate chamber, credits David Monniaux and lists a CC BY-SA 3.0 licence.",
+      "id": "2e24105b616057fbfbf4",
+      "source": "https://commons.wikimedia.org/wiki/File:California_Senate_chamber_p1080899.jpg",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:51:36.615000Z",
+      "claim": "SB 1111, by Senator Angelique Ashby, was approved by the Governor and filed with the Secretary of State on 30 September 2026 as Chapter 862, Statutes of 2026.",
+      "evidence": "The chaptered text names Ashby as author, shows Chapter 862 and states it was approved by the Governor and filed with the Secretary of State on 30 September 2026.",
+      "id": "4f24db8cc656baefb168",
+      "source": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB1111",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:51:36.615000Z",
+      "claim": "It amends section 3344 of the Civil Code and adds a new section 540 to the Penal Code.",
+      "evidence": "The title of the act says it amends Civil Code section 3344 and adds Chapter 9, beginning with section 540, to the Penal Code.",
+      "id": "ff507acf50b3f2463859",
+      "source": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB1111",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:51:36.615000Z",
+      "claim": "The bill was introduced on 17 February 2026.",
+      "evidence": "The history's first entry, dated 17 February 2026, records introduction and first reading.",
+      "id": "109bf5beda331ac5b606",
+      "source": "https://leginfo.legislature.ca.gov/faces/billHistoryClient.xhtml?bill_id=202520260SB1111",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:51:36.615000Z",
+      "claim": "The Senate passed it on 30 April 2026 by 36 votes to 0.",
+      "evidence": "The history records third reading and passage on 30 April 2026 with 36 ayes and 0 noes.",
+      "id": "7055f2a499351ee0adc2",
+      "source": "https://leginfo.legislature.ca.gov/faces/billHistoryClient.xhtml?bill_id=202520260SB1111",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:51:36.615000Z",
+      "claim": "The Assembly passed it on 28 August 2026 by 77 votes to 1.",
+      "evidence": "The history records Assembly passage on 28 August 2026 with 77 ayes and 1 no.",
+      "id": "36471d3a4edb6c8f0c72",
+      "source": "https://leginfo.legislature.ca.gov/faces/billHistoryClient.xhtml?bill_id=202520260SB1111",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:51:36.615000Z",
+      "claim": "It was presented to the Governor on 8 September and approved on 30 September 2026.",
+      "evidence": "The history shows the bill enrolled and presented to the Governor on 8 September 2026 at 4 p.m. and approved on 30 September 2026.",
+      "id": "eb2ee6e27d19aac555dd",
+      "source": "https://leginfo.legislature.ca.gov/faces/billHistoryClient.xhtml?bill_id=202520260SB1111",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:51:36.615000Z",
+      "claim": "The Governor's office listed SB 1111 on 30 September 2026 among the bills he signed.",
+      "evidence": "The release dated 30 September 2026 lists SB 1111 by Senator Angelique Ashby, Digital replicas, among the legislation the Governor signed that day.",
+      "id": "c3d1448a3e93292d7220",
+      "source": "https://www.gov.ca.gov/2026/09/30/californias-nation-leading-ai-framework-just-got-stronger-governor-newsom-signs-more-first-in-the-nation-worker-protections-and-more/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:51:36.615000Z",
+      "claim": "The law sets no start date of its own.",
+      "evidence": "The chaptered text contains no operative date or urgency clause, and the status page lists it as a non-urgency measure.",
+      "id": "b079b5a1175737b95dd9",
+      "source": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB1111",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:51:36.615000Z",
+      "claim": "Under the California Constitution, a statute from a regular session takes effect on the 1 January after a 90-day period from its enactment.",
+      "evidence": "Article IV, section 8(c)(1) says a statute enacted at a regular session goes into effect on January 1 next following a 90-day period from the date of enactment.",
+      "id": "64de210146d8e805bc5f",
+      "source": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CONS&sectionNum=SEC.%208.&article=IV",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:51:36.615000Z",
+      "claim": "Ninety days after 30 September 2026 is 29 December 2026, so the changes apply from 1 January 2027.",
+      "evidence": "Counting 31 days in October, 30 in November and 29 in December gives 90 days ending 29 December 2026, so the next 1 January is 1 January 2027. The 1 January exception in section 8(c)(2) concerns bills held over a joint recess and does not change that date here.",
+      "id": "6a2e1fe30705ad65b718",
+      "source": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CONS&sectionNum=SEC.%208.&article=IV",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:51:36.615000Z",
+      "claim": "Section 3344 lets a person sue anyone who knowingly uses their name, voice, signature, photograph or likeness on products or in advertising or selling without prior consent.",
+      "evidence": "Section 3344(a)(1) makes liable any person who knowingly uses another's name, voice, signature, photograph or likeness on products or for advertising, selling or soliciting purchases without prior consent.",
+      "id": "0ab02eaa4550f7a085ac",
+      "source": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB1111",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:51:36.615000Z",
+      "claim": "Section 3344 sets damages at the greater of $750 or actual damages, plus profits, allows punitive damages and gives the winning side attorney's fees and costs.",
+      "evidence": "Section 3344(a)(1) sets liability at the greater of $750 or actual damages plus attributable profits, allows punitive damages and entitles the prevailing party to attorney's fees and costs.",
+      "id": "9200c2824dc6016c5936",
+      "source": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB1111",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:51:36.615000Z",
+      "claim": "SB 1111 adds one sentence: \"For the purposes of this section, a voice or likeness includes a digital replica.\"",
+      "evidence": "The new subdivision (f) reads \"For the purposes of this section, a voice or likeness includes a digital replica, as defined in Section 3344.1.\" The quote is presented as the whole added sentence but drops the closing cross-reference, so it should either quote the full sentence or close the quote before the cut without implying the sentence ends there.",
+      "id": "6b94b46cf6ef1a06d1bf",
+      "source": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB1111",
+      "verdict": "partly"
+    },
+    {
+      "checkedAt": "2026-12-10T08:51:36.615000Z",
+      "claim": "The term borrows its meaning from section 3344.1, California's rule for people who have died.",
+      "evidence": "Section 3344 now refers to the definition in section 3344.1, and section 3344.1 governs the rights of deceased personalities and defines digital replica in subdivision (a)(2).",
+      "id": "b7c1b58091378c97ac1c",
+      "source": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=3344.1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:51:36.615000Z",
+      "claim": "Section 3344.1 defines a digital replica as \"a computer-generated, highly realistic electronic representation that is readily identifiable as the voice or visual likeness of an individual.\"",
+      "evidence": "Section 3344.1 contains these words verbatim, continuing that the representation is embodied in a sound recording, image, audiovisual work or transmission, which the story describes in the next sentence.",
+      "id": "d1b82f2e73431b37ec41",
+      "source": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=3344.1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:51:36.615000Z",
+      "claim": "It covers a sound recording, image, audiovisual work or transmission in which the person did not perform or appear, or did but the \"fundamental character\" of the performance was \"materially altered.\"",
+      "evidence": "The definition covers works in which the individual did not actually perform or appear, or did but the fundamental character of the performance or appearance has been materially altered; both quoted phrases appear verbatim.",
+      "id": "ca651d517956d9ada0b0",
+      "source": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=3344.1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:51:36.615000Z",
+      "claim": "Sampling, remixing, mastering and remastering authorized by the copyright holder are excluded.",
+      "evidence": "The definition excludes electronic reproduction, use of a sample, remixing, mastering or digital remastering of a sound recording or audiovisual work authorized by the copyright holder.",
+      "id": "975219ce90f9d3200e95",
+      "source": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=3344.1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:51:36.615000Z",
+      "claim": "A convincing AI copy of someone's voice or face in an ad now counts as using that person's voice or likeness.",
+      "evidence": "Because section 3344 now treats a voice or likeness as including a highly realistic computer-generated representation, such a copy used in advertising falls under the consent rule; this is a fair plain-language reading of the text.",
+      "id": "fe75ec4d6b4451a62081",
+      "source": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB1111",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:51:36.615000Z",
+      "claim": "The bill deletes the presumption that not asking an employee who appears only incidentally in the employer's ad was not a knowing use.",
+      "evidence": "The comparison page shows the former subdivision (c), the rebuttable presumption for incidental employee photographs or likenesses, struck out, and the Legislative Counsel's digest says the bill removes it.",
+      "id": "21bfca51f02a96f96016",
+      "source": "https://leginfo.legislature.ca.gov/faces/billCompareClient.xhtml?bill_id=202520260SB1111",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:51:36.615000Z",
+      "claim": "New Penal Code section 540 says that wherever false impersonation is an element of a crime, including sections 528.5, 529 and 530, it \"includes the use of a digital replica with the intent to impersonate another.\"",
+      "evidence": "Section 540(a) applies to any provision in which false impersonation is a required element, including sections 528.5, 529 and 530, and contains the quoted words verbatim.",
+      "id": "0eaf6c15309e2fc59e7d",
+      "source": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB1111",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:51:36.615000Z",
+      "claim": "The Legislative Counsel's summary describes the existing crime as impersonating someone in a personal or official capacity with intent to steal or defraud.",
+      "evidence": "The digest says existing law prohibits the false impersonation of another person in either their personal or official capacity with the intent to steal or defraud.",
+      "id": "d9cb029cd28e60bcf1ac",
+      "source": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB1111",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:51:36.615000Z",
+      "claim": "The law creates no labelling or disclosure duty.",
+      "evidence": "The chaptered text consists only of the section 3344 amendment and the new Penal Code section 540, neither of which imposes a labelling or disclosure requirement.",
+      "id": "1fe992c67885a7084004",
+      "source": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB1111",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:51:36.615000Z",
+      "claim": "The law keeps, with only new lettering, the existing exemption for news, public affairs and sports coverage and political campaigns.",
+      "evidence": "The comparison shows the exemption moved from subdivision (d) to (c) with its wording unchanged.",
+      "id": "c02fc39aa10eac7d304d",
+      "source": "https://leginfo.legislature.ca.gov/faces/billCompareClient.xhtml?bill_id=202520260SB1111",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:51:36.615000Z",
+      "claim": "Earlier Ashby bill SB 11 contained the same two changes.",
+      "evidence": "The SB 11 enrolled text, by Ashby, adds the same digital replica sentence to section 3344, removes the employee presumption and adds a digital replica impersonation rule to the Penal Code.",
+      "id": "309630bd57938f8a6d00",
+      "source": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB11",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:51:36.615000Z",
+      "claim": "SB 11 would also have required companies offering tools that make digital replicas to warn users about liability and asked the Judicial Council to review AI-made evidence in court.",
+      "evidence": "SB 11 would have required a consumer warning about civil or criminal liability from providers of AI technology that creates digital replicas, and required the Judicial Council to review AI's impact on the admissibility of evidence.",
+      "id": "8dac09015b1708522612",
+      "source": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB11",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:51:36.615000Z",
+      "claim": "The Governor vetoed SB 11 on 13 October 2025.",
+      "evidence": "The SB 11 history records a veto by the Governor on 13 October 2025; the veto was later sustained and the bill stricken on 2 March 2026.",
+      "id": "944cabc2a0f5ecb295cc",
+      "source": "https://leginfo.legislature.ca.gov/faces/billHistoryClient.xhtml?bill_id=202520260SB11",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:51:36.615000Z",
+      "claim": "SB 1111 contains neither of those provisions.",
+      "evidence": "The SB 1111 chaptered text has no consumer-warning requirement and no Judicial Council review.",
+      "id": "02d897cfd3960eececcd",
+      "source": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB1111",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:51:36.615000Z",
+      "claim": "New York's rule for deceased performers describes a digital replica in similar terms.",
+      "evidence": "New York Civil Rights Law section 50-f defines a digital replica as a newly created, computer-generated, highly realistic electronic representation readily identifiable as an individual's voice or visual likeness, close to California's wording.",
+      "id": "9a43cf39ec4345439b2f",
+      "source": "https://www.nysenate.gov/legislation/laws/CVR/50-F",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:51:36.615000Z",
+      "claim": "The federal NO FAKES bill describes a digital replica in similar terms.",
+      "evidence": "The reported S. 4591 text defines a digital replica as a newly created, computer-generated, highly realistic electronic representation readily identifiable as an individual's voice or visual likeness, covering non-performance and materially altered performance.",
+      "id": "e255416b1d31133f69c5",
+      "source": "https://www.govinfo.gov/content/pkg/BILLS-119s4591rs/html/BILLS-119s4591rs.htm",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T08:51:36.615000Z",
+      "claim": "From January, California applies that idea to living people in commercial use: an identifiable AI voice or face needs the same consent as a photograph.",
+      "evidence": "Section 3344, which covers living persons as distinct from the deceased-personality rule in section 3344.1, now includes digital replicas in voice or likeness for its consent rule, effective 1 January 2027.",
+      "id": "8f029f9abb3759195518",
+      "source": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB1111",
+      "verdict": "supported"
+    }
   ],
-  "findings": {},
+  "checker": "Claude Opus 5.5",
+  "checkerEffort": "high",
+  "events": [
+    "events/california-sb1111-digital-replicas-voice-likeness/0001-draft.json",
+    "events/california-sb1111-digital-replicas-voice-likeness/0002-review.json"
+  ],
+  "findings": {
+    "6b94b46cf6ef1a06d1bf": {
+      "claim": "SB 1111 adds one sentence: \"For the purposes of this section, a voice or likeness includes a digital replica.\"",
+      "evidence": "The new subdivision (f) reads \"For the purposes of this section, a voice or likeness includes a digital replica, as defined in Section 3344.1.\" The quote is presented as the whole added sentence but drops the closing cross-reference, so it should either quote the full sentence or close the quote before the cut without implying the sentence ends there.",
+      "flaggedAt": "2026-12-10T08:51:36.615000Z",
+      "id": "6b94b46cf6ef1a06d1bf",
+      "source": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB1111",
+      "verdict": "partly"
+    }
+  },
   "originalDate": "2026-09-30",
   "publishedDate": "2026-12-10",
   "sources": [

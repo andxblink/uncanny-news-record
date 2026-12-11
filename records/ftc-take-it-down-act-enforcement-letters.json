@@ -277,7 +277,8 @@
   "checkerEffort": "high",
   "events": [
     "events/ftc-take-it-down-act-enforcement-letters/0001-draft.json",
-    "events/ftc-take-it-down-act-enforcement-letters/0002-review.json"
+    "events/ftc-take-it-down-act-enforcement-letters/0002-review.json",
+    "events/ftc-take-it-down-act-enforcement-letters/0003-rewrite.json"
   ],
   "findings": {
     "6a0e3448e31814be43ac": {
@@ -285,6 +286,8 @@
       "evidence": "Section 3(a)(4) shields good-faith removal only where it is based on facts or circumstances that make the unlawful publication apparent, regardless of the final ruling. The story drops that condition and so states the shield more broadly than the law.",
       "flaggedAt": "2026-12-10T16:41:48.206000Z",
       "id": "6a0e3448e31814be43ac",
+      "rewrite": "events/ftc-take-it-down-act-enforcement-letters/0003-rewrite.json",
+      "rewrittenAt": "2026-12-10T16:49:36.480000Z",
       "source": "https://www.govinfo.gov/content/pkg/PLAW-119publ12/html/PLAW-119publ12.htm",
       "verdict": "partly"
     }

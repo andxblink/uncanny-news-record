@@ -30,4 +30,4 @@ For research on how people judge synthetic partners, the contribution is a metho
 - [arXiv: full text (HTML)](https://arxiv.org/html/2611.30552v1), 23 November 2026
 - [Hiroshi Hamada: Deskmate beta demo](https://hiroshihamada.github.io/deskmate-web-beta/), 2026
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

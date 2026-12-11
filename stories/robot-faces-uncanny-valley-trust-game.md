@@ -29,4 +29,4 @@ The finding still matters for anyone designing robot or avatar faces. A face tha
 
 *Correction, 28 November 2026. An earlier version said participants rated how likable each face was. Each rated an imagined everyday interaction with 15 of the 80 faces.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

@@ -1,7 +1,211 @@
 {
-  "assessments": [],
+  "assessments": [
+    {
+      "checkedAt": "2026-12-10T19:41:41.769000Z",
+      "claim": "France makes influencers label AI-made faces and bodies \"Images virtuelles\".",
+      "evidence": "Article 5 I 2° of the influencer law, in force since 8 November 2024, requires content from paid commercial influencers that includes images produced by an AI process to depict a face or a body to carry the label \"Images virtuelles\".",
+      "id": "0ac51ced31133c6126ca",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000050468897",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T19:41:41.769000Z",
+      "claim": "France's 2023 influencer law requires an \"Images virtuelles\" label on AI-made faces or bodies; a 2024 ordinance loosened the format and limited who it covers.",
+      "evidence": "Ordinance 2024-978 rewrote Article 5 so the label only has to be clear, legible and understandable on any medium, with an equivalent mention allowed, and created Article 5-1, which takes people established elsewhere in the European Economic Area out of Articles 4 and 5.",
+      "id": "f968cf21d403ff32b983",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000050456412",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T19:41:41.769000Z",
+      "claim": "The prospective Berlin publication date is 10 December 2026.",
+      "evidence": "The process page says a story's publication date follows its byline, and the story's byline date is 10 December 2026, matching the planned Berlin publication day.",
+      "id": "78ea71515170cbd19b48",
+      "source": "https://uncanny.news/process/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T19:41:41.769000Z",
+      "claim": "The original date is 6 November 2024, the date of Ordinance No. 2024-978 that set the current wording.",
+      "evidence": "The ordinance is dated 6 November 2024 and was published in the Journal officiel on 7 November 2024; the consolidated data dates the resulting Article 5 version from 8 November 2024.",
+      "id": "99de6ffaea55b248a678",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000050456412",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T19:41:41.769000Z",
+      "claim": "The rule is in Article 5 of Law No. 2023-451 of 9 June 2023 on commercial influence.",
+      "evidence": "Law 2023-451 of 9 June 2023 aims to regulate commercial influence and curb influencer abuses on social networks, and its Article 5 holds both the retouched-image and virtual-image labels.",
+      "id": "c7e3d06f462ca6f653c1",
+      "source": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000047663185",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T19:41:41.769000Z",
+      "claim": "Article 5's current wording dates from Ordinance No. 2024-978 of 6 November 2024 and has applied since 8 November 2024.",
+      "evidence": "The current Article 5 version is marked as amended by Article 1 of Ordinance 2024-978 of 6 November 2024 and is in force from 8 November 2024 with no end date; the earlier version ran from 11 June 2023 until that change.",
+      "id": "241695e0fc42ac52d850",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000050468897",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T19:41:41.769000Z",
+      "claim": "DILA's official consolidated LEGI data, checked through daily updates to 9 December 2026, shows no later change.",
+      "evidence": "The DILA global extract of 8 November 2026 holds the 8 November 2024 version of Article 5 as the one in force, and none of the daily update archives from 8 November to 9 December 2026 contains any entry for Law 2023-451 or its articles.",
+      "id": "7ebfd2e3a6ad7b9ee94e",
+      "source": "https://echanges.dila.gouv.fr/OPENDATA/LEGI/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T19:41:41.769000Z",
+      "claim": "Article 5 covers content from the people defined in Article 1: people or companies who, for payment (\"à titre onéreux\"), use their fame with their audience to promote goods, services or any cause online.",
+      "evidence": "Article 1 defines commercial influence as natural or legal persons who, for consideration, use their notoriety with their audience to communicate content online promoting goods, services or any cause; Article 5 I refers to the persons mentioned in Article 1.",
+      "id": "96dc160a963359f6f7b5",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000050468930",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T19:41:41.769000Z",
+      "claim": "Images edited to make the body look slimmer or larger, or to change how the face looks, must carry \"Images retouchées\".",
+      "evidence": "Article 5 I 1° requires the mention \"Images retouchées\" for images modified by any image-processing method aimed at slimming or thickening the silhouette or changing the appearance of the face; the quoted French phrase is verbatim.",
+      "id": "44b8c5d09c89894ec1ea",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000050468897",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T19:41:41.769000Z",
+      "claim": "Images produced by any AI process to depict a face or a body must carry \"Images virtuelles\".",
+      "evidence": "Article 5 I 2° requires the mention \"Images virtuelles\" for images produced by any artificial intelligence process aimed at representing a face or a silhouette; the quoted French phrase is verbatim.",
+      "id": "ca571b1e4a058309d386",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000050468897",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T19:41:41.769000Z",
+      "claim": "Breaking these rules is punishable by one year in prison and a fine of 4,500 euros.",
+      "evidence": "Article 5 III punishes violation of parts I and II with one year of imprisonment and a fine of 4,500 euros.",
+      "id": "2cb5212107b0d4b87022",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000050468897",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T19:41:41.769000Z",
+      "claim": "The article leaves the details to a decree issued after consulting the Conseil d'État, France's highest administrative court.",
+      "evidence": "Article 5 IV says the detailed rules for applying parts I and II are set by a décret en Conseil d'État, a decree adopted after the Conseil d'État is consulted.",
+      "id": "346e5ab43e97febd0a6f",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000050468897",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T19:41:41.769000Z",
+      "claim": "A decree of 30 March 2026 applies another part of Article 5, on promoting vocational training, and its title does not mention the image labels.",
+      "evidence": "Decree 2026-233 of 30 March 2026 is titled as applying part II of Article 5, which concerns promotion of enrolment in vocational training, and its title says nothing about image labels.",
+      "id": "243eb91293762f7c2c5d",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000053742979",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T19:41:41.769000Z",
+      "claim": "In the 2023 version, the labels had to be clear, legible and identifiable on the image or video, in every format, for the whole time it is viewed.",
+      "evidence": "The version in force from 11 June 2023 required the two image mentions to be clear, legible and identifiable \"sur l'image ou sur la vidéo, sous tous les formats, durant l'intégralité du visionnage\", as quoted.",
+      "id": "f473ac95f6b81efe8e58",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000047665825",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T19:41:41.769000Z",
+      "claim": "The 2024 wording asks for labels that are clear, legible and understandable on any medium used.",
+      "evidence": "The current Article 5 I says the mentions are \"claires, lisibles et compréhensibles, sur tout support utilisé\".",
+      "id": "d55f1344c2e1259f9af5",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000050468897",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T19:41:41.769000Z",
+      "claim": "The 2024 wording allows an equivalent label suited to the influence activity and the format.",
+      "evidence": "Article 5 I now lets the mentions be replaced by an equivalent mention adapted to the characteristics of the influence activity and the format of the communication medium used; the quote is verbatim, ending before the words \"de communication utilisé\".",
+      "id": "50ab509e8cdc5d17a238",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000050468897",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T19:41:41.769000Z",
+      "claim": "The rule that the label stay on the image or video for the whole viewing no longer appears.",
+      "evidence": "The current Article 5 contains no requirement that the mention appear on the image or video for the whole viewing, which the 2023 version did contain.",
+      "id": "840d3315620a3be6cc79",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000050468897",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T19:41:41.769000Z",
+      "claim": "The ordinance added Article 5-1.",
+      "evidence": "Article 5-1 is marked as created by Article 1 of Ordinance 2024-978 and is in force from 8 November 2024.",
+      "id": "ee4b67a31413eaaa6869",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000050457273",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T19:41:41.769000Z",
+      "claim": "Article 5-1 says Articles 4 and 5 do not apply to people established in another state of the European Economic Area.",
+      "evidence": "Article 5-1 II states that, subject to its part I on media service providers under Article 4, Articles 4 and 5 do not apply to persons established in another state party to the European Economic Area.",
+      "id": "7837eb2ca28f21f7d4c4",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000050457273",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T19:41:41.769000Z",
+      "claim": "A French authority can still tell such a person which rules apply, but only when the conditions and procedure of the EU's e-commerce directive are met.",
+      "evidence": "Article 5-1 II lets the administrative authority specify the applicable provisions to the person concerned only when the conditions of Article 3(4) and (5) of Directive 2000/31/EC are met and after its procedure.",
+      "id": "c84f4d0f23500026adae",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000050457273",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T19:41:41.769000Z",
+      "claim": "The ordinance cites the e-commerce directive, the unfair commercial practices directive, the audiovisual media services directive and the EU technical rules notification procedure.",
+      "evidence": "The ordinance's preamble cites Directives 2000/31/EC on electronic commerce, 2005/29/EC on unfair commercial practices, 2010/13/EU on audiovisual media services and (EU) 2015/1535 on the information procedure for technical regulations.",
+      "id": "57c467eeab929e47d55b",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000050456412",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T19:41:41.769000Z",
+      "claim": "The labels apply only to people doing paid influence as Article 1 defines it, not to every social media user.",
+      "evidence": "Article 5 I applies only to content communicated by the persons mentioned in Article 1, who are defined by acting for consideration to promote goods, services or causes.",
+      "id": "55123f946cd7480a9569",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000050468897",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T19:41:41.769000Z",
+      "claim": "The AI label covers images made to depict a face or a body, and the article does not mention voices.",
+      "evidence": "The AI mention in Article 5 I 2° is limited to images produced to represent a face or a silhouette, and no part of the article refers to voice or audio.",
+      "id": "282bc2686dfbef4e34ac",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000050468897",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T19:41:41.769000Z",
+      "claim": "The EU has its own disclosure duty for deep fakes.",
+      "evidence": "Article 50(4) of the EU AI Act, Regulation (EU) 2024/1689, requires deployers of AI systems that generate or manipulate image, audio or video content constituting a deep fake to disclose that it is artificially generated or manipulated.",
+      "id": "8472693d665676e4bf72",
+      "source": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T19:41:41.769000Z",
+      "claim": "Lead image: the empty semicircular debating chamber of France's National Assembly with red seats facing the rostrum; photo by PanierAvide, CC BY-SA 4.0, via Wikimedia Commons.",
+      "evidence": null,
+      "id": "e84bfbddcd4dde7babda",
+      "source": "https://commons.wikimedia.org/wiki/File:Assembl%C3%A9e_nationale_(visite_septembre_2024)_41.jpg",
+      "verdict": "supported"
+    }
+  ],
+  "checker": "Claude Opus 5.5",
+  "checkerEffort": "high",
   "events": [
-    "events/france-influencer-law-images-virtuelles-label/0001-draft.json"
+    "events/france-influencer-law-images-virtuelles-label/0001-draft.json",
+    "events/france-influencer-law-images-virtuelles-label/0002-review.json"
   ],
   "findings": {},
   "originalDate": "2024-11-06",

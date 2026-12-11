@@ -37,4 +37,4 @@ Shudu's early history shows how a synthetic person can be taken for real without
 
 *Correction, 28 November 2026. Unsupported claims about later tool use and every debate about virtual influencers were removed.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

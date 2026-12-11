@@ -317,7 +317,8 @@
   "checkerEffort": "high",
   "events": [
     "events/eu-directive-2024-1385-intimate-image-abuse/0001-draft.json",
-    "events/eu-directive-2024-1385-intimate-image-abuse/0002-review.json"
+    "events/eu-directive-2024-1385-intimate-image-abuse/0002-review.json",
+    "events/eu-directive-2024-1385-intimate-image-abuse/0003-rewrite.json"
   ],
   "findings": {
     "6604bb2c00ec14a92b66": {
@@ -325,6 +326,8 @@
       "evidence": "Recital text in the directive says Denmark is not bound by it or subject to its application, so the obligation does not extend to every EU member state. Ireland opted in, so the duty applies to 26 of the 27 member states.",
       "flaggedAt": "2026-12-10T16:48:28.572000Z",
       "id": "6604bb2c00ec14a92b66",
+      "rewrite": "events/eu-directive-2024-1385-intimate-image-abuse/0003-rewrite.json",
+      "rewrittenAt": "2026-12-10T16:50:05.376000Z",
       "source": "https://publications.europa.eu/resource/cellar/51d63356-1968-11ef-a251-01aa75ed71a1.0006.03/DOC_1",
       "verdict": "not supported"
     },
@@ -341,6 +344,8 @@
       "evidence": "The directive's own recitals state that, under Protocol No 22, Denmark is not taking part in its adoption and is not bound by it or subject to its application, so it does not bind every member state. The deadline of 14 June 2027 is correct, and the deepfake offence is limited to material made accessible to the public where serious harm is likely.",
       "flaggedAt": "2026-12-10T16:48:28.572000Z",
       "id": "bc45b88caf90b898faf1",
+      "rewrite": "events/eu-directive-2024-1385-intimate-image-abuse/0003-rewrite.json",
+      "rewrittenAt": "2026-12-10T16:50:05.376000Z",
       "source": "https://publications.europa.eu/resource/cellar/51d63356-1968-11ef-a251-01aa75ed71a1.0006.03/DOC_1",
       "verdict": "not supported"
     }

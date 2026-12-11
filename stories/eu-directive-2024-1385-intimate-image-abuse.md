@@ -1,14 +1,14 @@
-# EU directive requires every member state to criminalise sexual deepfakes by June 2027
+# EU directive requires member states to criminalise sharing sexual deepfakes by June 2027
 
-Article 5 of Directive (EU) 2024/1385 requires criminal penalties for sharing intimate images or sexual deepfakes without consent. National laws are due by 14 June 2027.
+Article 5 of Directive (EU) 2024/1385 requires criminal penalties for sharing intimate images or sexual deepfakes without consent. Denmark is not bound.
 
-Every EU member state has to make it a crime to share intimate images of a person without consent, and to make and share fake sexual images or videos of a real person. The rule is Article 5 of [Directive (EU) 2024/1385](https://eur-lex.europa.eu/eli/dir/2024/1385/oj) on combating violence against women and domestic violence. The directive was published in the Official Journal on 24 May 2024, and member states must have the national laws in force [by 14 June 2027](https://publications.europa.eu/resource/cellar/51d63356-1968-11ef-a251-01aa75ed71a1.0006.03/DOC_1).
+EU member states bound by a 2024 directive have to make it a crime to share intimate images of a person publicly without consent, and to make and publicly share fake sexual images or videos of a person, where serious harm is likely. Denmark is not bound. The rule is Article 5 of [Directive (EU) 2024/1385](https://eur-lex.europa.eu/eli/dir/2024/1385/oj) on combating violence against women and domestic violence. The directive was published in the Official Journal on 24 May 2024, and member states must have the national laws in force [by 14 June 2027](https://publications.europa.eu/resource/cellar/51d63356-1968-11ef-a251-01aa75ed71a1.0006.03/DOC_1).
 
 ## Where it stands
 
 The [Official Journal text](https://publications.europa.eu/resource/cellar/51d63356-1968-11ef-a251-01aa75ed71a1.0006.03/DOC_1) records the European Parliament's position of 24 April 2024 and the Council's decision of 7 May 2024. The directive was signed on 14 May 2024. Under its Article 50 it entered into force on the twentieth day after publication, which was 13 June 2024.
 
-A directive does not bind people directly. It is addressed to the member states (Article 51), which must pass their own laws by the deadline in Article 49 and send their texts to the European Commission.
+A directive does not bind people directly. It is addressed to the member states (Article 51), which must pass their own laws by the deadline in Article 49 and send their texts to the European Commission. Under recital 94 of the [Official Journal text](https://publications.europa.eu/resource/cellar/51d63356-1968-11ef-a251-01aa75ed71a1.0006.03/DOC_1), Denmark did not take part in adopting the directive "and is not bound by it or subject to its application", under Protocol No 22 to the EU treaties. Recital 93 records that Ireland notified its wish to take part, by letter of 22 June 2022.
 
 ## What Article 5 requires
 

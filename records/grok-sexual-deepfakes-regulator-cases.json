@@ -489,7 +489,8 @@
     "events/grok-sexual-deepfakes-regulator-cases/0003-rewrite.json",
     "events/grok-sexual-deepfakes-regulator-cases/0004-rewrite.json",
     "events/grok-sexual-deepfakes-regulator-cases/0005-review.json",
-    "events/grok-sexual-deepfakes-regulator-cases/0006-publication.json"
+    "events/grok-sexual-deepfakes-regulator-cases/0006-publication.json",
+    "events/grok-sexual-deepfakes-regulator-cases/0007-live-check.json"
   ],
   "findings": {
     "a74a809bb8e5bdf50d61": {
@@ -513,6 +514,10 @@
       "verdict": "partly"
     }
   },
+  "firstRelease": "main-120",
+  "firstVerifiedUTC": "2026-12-11T18:10:21.424534Z",
+  "latestRelease": "main-120",
+  "latestVerifiedUTC": "2026-12-11T18:10:21.424534Z",
   "originalDate": "2026-11-23",
   "publishedDate": "2026-12-11",
   "sources": [

@@ -31,4 +31,4 @@ The setup does show how the company frames the avatar: as a named character the 
 
 *Correction, 28 November 2026. An earlier version compared signing avatars with most synthetic humans and said what determines acceptance by deaf readers. The documentation supports neither.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

@@ -36,4 +36,4 @@ For audiences, the interesting point is where the realism came from. The faces o
 
 *Correction, 28 November 2026. An earlier version said the camera never moves and that every scene was one continuous take without cuts. The camera moves outside in the final shot, and the film has transitions between scenes. It also stated limits on what the software could change, which the sources do not test.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

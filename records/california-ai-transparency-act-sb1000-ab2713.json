@@ -301,7 +301,8 @@
   "checkerEffort": "high",
   "events": [
     "events/california-ai-transparency-act-sb1000-ab2713/0001-draft.json",
-    "events/california-ai-transparency-act-sb1000-ab2713/0002-review.json"
+    "events/california-ai-transparency-act-sb1000-ab2713/0002-review.json",
+    "events/california-ai-transparency-act-sb1000-ab2713/0003-rewrite.json"
   ],
   "findings": {
     "12be9ded5b6ecf5f6592": {
@@ -309,6 +310,8 @@
       "evidence": "Subdivision (c) adds content downloaded from the platform, which AB 853's version did not cover. But the ban applies only to system provenance data and digital signatures, and only to the extent technically feasible, while \"that data\" refers back to any provenance data.",
       "flaggedAt": "2026-12-10T09:19:07.380000Z",
       "id": "12be9ded5b6ecf5f6592",
+      "rewrite": "events/california-ai-transparency-act-sb1000-ab2713/0003-rewrite.json",
+      "rewrittenAt": "2026-12-10T09:20:56.562000Z",
       "source": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB2713",
       "verdict": "partly"
     },
@@ -317,6 +320,8 @@
       "evidence": "Section 22757.2(a) requires upload or URL input, public access subject to reasonable security limits, and no personal information output without express consent. But the tool must output \"system provenance data\", a defined subset that excludes data reasonably associated with a particular user, not any provenance data.",
       "flaggedAt": "2026-12-10T09:19:07.380000Z",
       "id": "1c05443fb3c7b8335cfc",
+      "rewrite": "events/california-ai-transparency-act-sb1000-ab2713/0003-rewrite.json",
+      "rewrittenAt": "2026-12-10T09:20:56.562000Z",
       "source": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB1000",
       "verdict": "partly"
     },
@@ -325,6 +330,8 @@
       "evidence": "Amended Section 22757.5(a) still excludes services providing exclusively non-user-generated videogames. But SB 1000 struck the rest of that exemption, which until now also covered non-user-generated television, streaming, movie and interactive experiences, so \"still\" presents a narrowed exemption as unchanged.",
       "flaggedAt": "2026-12-10T09:19:07.380000Z",
       "id": "989617a5f473b8bb5454",
+      "rewrite": "events/california-ai-transparency-act-sb1000-ab2713/0003-rewrite.json",
+      "rewrittenAt": "2026-12-10T09:20:56.562000Z",
       "source": "https://leginfo.legislature.ca.gov/faces/billCompareClient.xhtml?bill_id=202520260SB1000",
       "verdict": "partly"
     },
@@ -333,6 +340,8 @@
       "evidence": "SB 1000 removes the manifest disclosure option and requires no label on the content itself. But AB 2713 requires large platforms to provide a user interface that indicates whether provenance data identifies content as generated or substantially altered by a GenAI system, which the story's own description calls showing the disclosure, so the flat statement needs that qualification.",
       "flaggedAt": "2026-12-10T09:19:07.380000Z",
       "id": "9cc2e5bd32825e8d432d",
+      "rewrite": "events/california-ai-transparency-act-sb1000-ab2713/0003-rewrite.json",
+      "rewrittenAt": "2026-12-10T09:20:56.562000Z",
       "source": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB2713",
       "verdict": "partly"
     },
@@ -341,6 +350,8 @@
       "evidence": "Both laws were approved on 30 September 2026 and amend the act, and AB 2713 requires large platforms to indicate what provenance data says. But \"every\" overstates SB 1000: the latent disclosure is required only to the extent technically feasible, and GenAI systems designed to primarily function as assistive technology are exempt from the whole chapter until 1 January 2029.",
       "flaggedAt": "2026-12-10T09:19:07.380000Z",
       "id": "f302be254559f7ccf762",
+      "rewrite": "events/california-ai-transparency-act-sb1000-ab2713/0003-rewrite.json",
+      "rewrittenAt": "2026-12-10T09:20:56.562000Z",
       "source": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB1000",
       "verdict": "partly"
     }
@@ -348,12 +359,9 @@
   "originalDate": "2026-09-30",
   "publishedDate": "2026-12-10",
   "sources": [
-    "https://www.gov.ca.gov/2026/09/30/californias-nation-leading-ai-framework-just-got-stronger-governor-newsom-signs-more-first-in-the-nation-worker-protections-and-more/",
     "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB1000",
-    "https://leginfo.legislature.ca.gov/faces/billHistoryClient.xhtml?bill_id=202520260SB1000",
     "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB2713",
-    "https://leginfo.legislature.ca.gov/faces/billHistoryClient.xhtml?bill_id=202520260AB2713",
-    "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB853"
+    "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202320240SB942"
   ],
   "writer": "Claude Opus 5.5",
   "writerEffort": "medium"

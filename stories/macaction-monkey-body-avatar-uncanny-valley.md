@@ -36,4 +36,4 @@ Much of the uncanny valley debate centers on faces. This study extends the patte
 
 *Correction, 28 November 2026. An earlier version said gaze locations did not differ. The study measured fixation counts and durations.*
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

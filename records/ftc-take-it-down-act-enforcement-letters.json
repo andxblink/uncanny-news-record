@@ -1,9 +1,294 @@
 {
-  "assessments": [],
-  "events": [
-    "events/ftc-take-it-down-act-enforcement-letters/0001-draft.json"
+  "assessments": [
+    {
+      "checkedAt": "2026-12-10T16:41:48.206000Z",
+      "claim": "FTC presses platforms on the 48-hour takedown duty in the TAKE IT DOWN Act",
+      "evidence": "The FTC sent compliance reminders to large platforms and warning letters to a dozen sites, both centred on removal within 48 hours of a valid request. The title is neutral and not sensational.",
+      "id": "c3af5c51a51def317249",
+      "source": "https://www.ftc.gov/news-events/news/press-releases/2026/05/ftc-sends-warning-letters-companies-about-compliance-take-it-down-act",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:41:48.206000Z",
+      "claim": "The US Federal Trade Commission reminded large platforms of the law and warned 12 image-altering sites to give victims a way to get images removed.",
+      "evidence": "The 20 May 2026 release says warning letters went to 12 companies offering nudify tools for lacking a removal process, and that the Chairman had reminded major platforms of the law the week before.",
+      "id": "e1159026ed68a51795eb",
+      "source": "https://www.ftc.gov/news-events/news/press-releases/2026/05/ftc-sends-warning-letters-companies-about-compliance-take-it-down-act",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:41:48.206000Z",
+      "claim": "The prospective Berlin publication date is 10 December 2026.",
+      "evidence": "The story frontmatter sets the publication date to 10 December 2026, matching the planned Berlin publication day.",
+      "id": "80ee4a9a4a196add7a1a",
+      "source": "https://uncanny.news/process/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:41:48.206000Z",
+      "claim": "The underlying news event, the FTC warning letters, dates from 20 May 2026.",
+      "evidence": "The FTC press release announcing the warning letters is dated 20 May 2026, and the letter template carries the same date.",
+      "id": "fc710ceda0cd0bd2c184",
+      "source": "https://www.ftc.gov/news-events/news/press-releases/2026/05/ftc-sends-warning-letters-companies-about-compliance-take-it-down-act",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:41:48.206000Z",
+      "claim": "The FTC has begun enforcing the platform rules (Section 3) of the TAKE IT DOWN Act, the federal law requiring websites and apps to remove intimate photos or videos shared without consent.",
+      "evidence": "The FTC says it began enforcing the Act on 19 May 2026 and that the law requires platforms, at victims' request, to remove intimate images shared without consent.",
+      "id": "f4afee3b65ada9b6b446",
+      "source": "https://www.ftc.gov/news-events/news/press-releases/2026/05/ftc-begins-enforcing-take-it-down-act",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:41:48.206000Z",
+      "claim": "On 20 May 2026 the FTC sent warning letters to 12 companies offering nudify tools, which in the FTC's words take a clothed image of a person and remove the clothing to create nonconsensual images.",
+      "evidence": "The release says letters went to 12 companies offering nudify tools and describes them in nearly the same words; the story trims the FTC phrase without changing its meaning.",
+      "id": "fe8a814dea080a6b5318",
+      "source": "https://www.ftc.gov/news-events/news/press-releases/2026/05/ftc-sends-warning-letters-companies-about-compliance-take-it-down-act",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:41:48.206000Z",
+      "claim": "The FTC said the companies appear to break the law because they give victims no way to ask for removal.",
+      "evidence": "The release says the letters note the companies appear to violate the Act by failing to provide a process for victims to request removal.",
+      "id": "b687c178bf36370766cf",
+      "source": "https://www.ftc.gov/news-events/news/press-releases/2026/05/ftc-sends-warning-letters-companies-about-compliance-take-it-down-act",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:41:48.206000Z",
+      "claim": "President Donald Trump signed the Act, Public Law 119-12, on 19 May 2025.",
+      "evidence": "The FTC letter states President Trump signed the Act on 19 May 2025, and the enrolled text is Public Law 119-12, approved 19 May 2025.",
+      "id": "709f0cdb45bda0a0b1fc",
+      "source": "https://www.ftc.gov/system/files/ftc_gov/pdf/TIDA-Stakeholder-Letter.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:41:48.206000Z",
+      "claim": "The Senate passed the Act on 13 February 2025 and the House on 28 April 2025.",
+      "evidence": "The legislative history at the end of the public law lists Senate passage on 13 February and House passage on 28 April 2025.",
+      "id": "c4d0176bb9de563e430d",
+      "source": "https://www.govinfo.gov/content/pkg/PLAW-119publ12/html/PLAW-119publ12.htm",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:41:48.206000Z",
+      "claim": "The Act's full name is the Tools to Address Known Exploitation by Immobilizing Technological Deepfakes on Websites and Networks Act.",
+      "evidence": "Section 1 gives exactly this short title, also citable as the TAKE IT DOWN Act.",
+      "id": "16e291a5aa941814f17d",
+      "source": "https://www.govinfo.gov/content/pkg/PLAW-119publ12/html/PLAW-119publ12.htm",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:41:48.206000Z",
+      "claim": "Section 3, enforced by the FTC, gave covered platforms one year to set up a process for a depicted person, or someone acting for them, to ask for removal.",
+      "evidence": "Section 3(a)(1)(A) requires the process within one year of enactment for the identifiable individual or an authorized person acting for them; the FTC confirms it enforces Section 3.",
+      "id": "edffce6f16b17820ff07",
+      "source": "https://www.govinfo.gov/content/pkg/PLAW-119publ12/html/PLAW-119publ12.htm",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:41:48.206000Z",
+      "claim": "A request must be in writing, carry a physical or electronic signature, say where the image is, state a good-faith belief that it was published without consent, and give contact details.",
+      "evidence": "Section 3(a)(1)(B) lists these four written elements.",
+      "id": "73d742b447d38d81242e",
+      "source": "https://www.govinfo.gov/content/pkg/PLAW-119publ12/html/PLAW-119publ12.htm",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:41:48.206000Z",
+      "claim": "The platform must remove the image as soon as possible, but not later than 48 hours, after a valid request and make reasonable efforts to find and remove known identical copies.",
+      "evidence": "Section 3(a)(3) contains this exact wording and the reasonable-efforts duty for known identical copies.",
+      "id": "58d1020104d40f91ea16",
+      "source": "https://www.govinfo.gov/content/pkg/PLAW-119publ12/html/PLAW-119publ12.htm",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:41:48.206000Z",
+      "claim": "Platforms must post a clear notice, in plain language, explaining how to ask for removal.",
+      "evidence": "Section 3(a)(2) requires a clear and conspicuous notice that is easy to read, in plain language, and describes how to submit a request.",
+      "id": "6b022779f9dce1c3f9da",
+      "source": "https://www.govinfo.gov/content/pkg/PLAW-119publ12/html/PLAW-119publ12.htm",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:41:48.206000Z",
+      "claim": "Covered platforms are public websites, apps and online services that mainly host user content, or whose regular business is publishing such intimate images.",
+      "evidence": "Section 4(3)(A) defines covered platforms as public-facing services that primarily provide a forum for user content or that regularly publish, curate, host or make available nonconsensual intimate depictions.",
+      "id": "2e666d8cf8e8fa67c95f",
+      "source": "https://www.govinfo.gov/content/pkg/PLAW-119publ12/html/PLAW-119publ12.htm",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:41:48.206000Z",
+      "claim": "The law excludes email, broadband internet providers and sites built mainly on content the provider chooses itself.",
+      "evidence": "Section 4(3)(B) excludes broadband access providers, email and services consisting primarily of preselected, non-user content where interactive features are incidental. The story's wording is a fair short summary.",
+      "id": "4ac2cb29f84417c07c1d",
+      "source": "https://www.govinfo.gov/content/pkg/PLAW-119publ12/html/PLAW-119publ12.htm",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:41:48.206000Z",
+      "claim": "A platform that removes material in good faith cannot be held liable for doing so, even if the image turns out to be lawful.",
+      "evidence": "Section 3(a)(4) shields good-faith removal only where it is based on facts or circumstances that make the unlawful publication apparent, regardless of the final ruling. The story drops that condition and so states the shield more broadly than the law.",
+      "id": "6a0e3448e31814be43ac",
+      "source": "https://www.govinfo.gov/content/pkg/PLAW-119publ12/html/PLAW-119publ12.htm",
+      "verdict": "partly"
+    },
+    {
+      "checkedAt": "2026-12-10T16:41:48.206000Z",
+      "claim": "The FTC letter says the law covers real images and digital forgeries, meaning images made or altered with software, an app or artificial intelligence.",
+      "evidence": "The letter says the Act covers real photos and videos as well as digital forgeries created or altered using software, an app or AI.",
+      "id": "dbd052910f0b67dc77ab",
+      "source": "https://www.ftc.gov/system/files/ftc_gov/pdf/TIDA-Stakeholder-Letter.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:41:48.206000Z",
+      "claim": "The FTC letter says people do not need an account to file a request and do not have to report each duplicate themselves.",
+      "evidence": "The letter says protections are not limited to account holders, tells platforms to give non-users an easy way to file, and says requesters need not report duplicates.",
+      "id": "f27e11d5e166af61ef30",
+      "source": "https://www.ftc.gov/system/files/ftc_gov/pdf/TIDA-Stakeholder-Letter.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:41:48.206000Z",
+      "claim": "On 11 May 2026 FTC Chairman Andrew N. Ferguson wrote to more than a dozen technology companies, including Alphabet, Amazon, Apple, Automattic, Bumble, Discord, Match Group, Meta, Microsoft, Pinterest, Reddit, SmugMug, Snapchat, TikTok and X.",
+      "evidence": "The 11 May 2026 release says Ferguson sent letters that day to more than a dozen companies and names these 15.",
+      "id": "afa1dbd7da8bd1cace8c",
+      "source": "https://www.ftc.gov/news-events/news/press-releases/2026/05/ftc-chairman-ferguson-advises-companies-comply-take-it-down-act",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:41:48.206000Z",
+      "claim": "The letter says platforms should give each request an identifying number and tell the requester whether the image came down and, if not, why.",
+      "evidence": "The letter recommends an identifying number per request and a process that tells people the content was removed or, if not, why.",
+      "id": "2b15736895208059a4da",
+      "source": "https://www.ftc.gov/system/files/ftc_gov/pdf/TIDA-Stakeholder-Letter.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:41:48.206000Z",
+      "claim": "The letter suggests hashing to stop removed images from being posted again.",
+      "evidence": "The letter suggests technology such as hashing to prevent removed intimate content from reappearing.",
+      "id": "25f2ebb2b35a66b2a974",
+      "source": "https://www.ftc.gov/system/files/ftc_gov/pdf/TIDA-Stakeholder-Letter.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:41:48.206000Z",
+      "claim": "Enforcement started on 19 May 2026 together with TakeItDown.ftc.gov, where people can report platforms that ignore a valid request or have no removal process.",
+      "evidence": "The 19 May 2026 release announces the start of enforcement and the TakeItDown.ftc.gov complaint site for both situations.",
+      "id": "e79cd841917e1e4b655b",
+      "source": "https://www.ftc.gov/news-events/news/press-releases/2026/05/ftc-begins-enforcing-take-it-down-act",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:41:48.206000Z",
+      "claim": "Ferguson said the law \"provides the FTC with an effective tool to protect minors against this form of abuse\".",
+      "evidence": "The quote appears verbatim in Ferguson's statement in the 19 May 2026 release.",
+      "id": "5be1f4d5401bdadcb596",
+      "source": "https://www.ftc.gov/news-events/news/press-releases/2026/05/ftc-begins-enforcing-take-it-down-act",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:41:48.206000Z",
+      "claim": "The warning letter template, signed by Christopher G. Mufarrige, director of the FTC's consumer protection bureau, asks each company to contact staff within 48 hours with a plan to comply.",
+      "evidence": "The template is signed by Mufarrige as Director, Bureau of Consumer Protection, and asks recipients to make contact within 48 hours about their compliance plan.",
+      "id": "5f38079fc3483736eb71",
+      "source": "https://www.ftc.gov/system/files/ftc_gov/pdf/tida-nudify-warning-letter-template_0.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:41:48.206000Z",
+      "claim": "Platforms that break the law face civil penalties of up to $53,088 per violation.",
+      "evidence": "The template says covered platforms that violate the Act may face civil penalties of up to $53,088 per violation; the press release gives the same figure.",
+      "id": "92e6318262762a03d172",
+      "source": "https://www.ftc.gov/system/files/ftc_gov/pdf/tida-nudify-warning-letter-template_0.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:41:48.206000Z",
+      "claim": "The letter states that it \"does not reflect a formal determination\" that the company broke the law.",
+      "evidence": "The template contains this exact wording.",
+      "id": "fee1192e44fe4feac7df",
+      "source": "https://www.ftc.gov/system/files/ftc_gov/pdf/tida-nudify-warning-letter-template_0.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:41:48.206000Z",
+      "claim": "The FTC published only a template with the recipients' names left out, and its warning letter listing for the Act shows that one item.",
+      "evidence": "The listing linked from the press release shows one item, the Take It Down Act nudify warning letter template dated 20 May 2026, and the template uses placeholders instead of recipient and platform names.",
+      "id": "35f91a6b99c648568c41",
+      "source": "https://www.ftc.gov/legal-library/browse/warning-letters/332223",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:41:48.206000Z",
+      "claim": "In September 2026 the FTC was still asking people to report platforms that fail to remove images within 48 hours.",
+      "evidence": "The consumer alert dated 17 September 2026 asks people to report platforms that do not remove an image within 48 hours at TakeItDown.ftc.gov.",
+      "id": "0825cb3acfef7f22ec05",
+      "source": "https://consumer.ftc.gov/consumer-alerts/2026/09/did-online-platform-fail-quickly-take-down-your-intimate-images-report-it-ftc",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:41:48.206000Z",
+      "claim": "Section 2 makes it a crime to knowingly publish such images online under set conditions, with fines and up to 2 years in prison for adults and up to 3 years for minors.",
+      "evidence": "Section 2 adds offences for knowingly publishing authentic or forged intimate depictions via an interactive computer service, punishable by fine and up to 2 years (adults) or 3 years (minors).",
+      "id": "f524c098fe27869a56f5",
+      "source": "https://www.govinfo.gov/content/pkg/PLAW-119publ12/html/PLAW-119publ12.htm",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:41:48.206000Z",
+      "claim": "The UK Ministry of Justice has asked for evidence on gaps in criminal law on image-based abuse.",
+      "evidence": "The call for evidence seeks to identify online misogynistic image-based abuse not already covered by the criminal law.",
+      "id": "13912971c0f39737b3eb",
+      "source": "https://www.gov.uk/government/calls-for-evidence/online-misogynistic-image-based-abuse",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:41:48.206000Z",
+      "claim": "Quebec's ethics commission has formed an expert committee on malicious deepfakes.",
+      "evidence": "The CEST announced the formation of an expert committee to examine malicious deepfakes, including sexual and fraud deepfakes.",
+      "id": "7cc618b5d3f6e3504a86",
+      "source": "https://www.ethique.gouv.qc.ca/actualites/la-cest-annonce-la-formation-dun-comite-dexperts-et-dexpertes-pour-se-pencher-sur-la-question-des-hypertrucages-malveillants/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:41:48.206000Z",
+      "claim": "Alt text: the curved, columned corner of the Federal Trade Commission building in Washington, DC, under a clear blue sky, with trees and a street crossing in front.",
+      "evidence": "The image shows the rounded, columned corner of the FTC building with blue sky, trees and a street crossing, and the Commons file identifies it as the FTC building. The visual is abstract and shows no person in a sensitive way.",
+      "id": "cefb1f6ce9e0d7920571",
+      "source": "https://commons.wikimedia.org/wiki/File:Federal_Trade_Commission_Building_(53839143157).jpg",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:41:48.206000Z",
+      "claim": "Photo by ajay_suresh, CC BY 2.0, via Wikimedia Commons.",
+      "evidence": "The Commons file page names ajay_suresh as author, sourced from Flickr, under the CC BY 2.0 licence.",
+      "id": "70d5fd038863b14e76fc",
+      "source": "https://commons.wikimedia.org/wiki/File:Federal_Trade_Commission_Building_(53839143157).jpg",
+      "verdict": "supported"
+    }
   ],
-  "findings": {},
+  "checker": "Claude Opus 5.5",
+  "checkerEffort": "high",
+  "events": [
+    "events/ftc-take-it-down-act-enforcement-letters/0001-draft.json",
+    "events/ftc-take-it-down-act-enforcement-letters/0002-review.json"
+  ],
+  "findings": {
+    "6a0e3448e31814be43ac": {
+      "claim": "A platform that removes material in good faith cannot be held liable for doing so, even if the image turns out to be lawful.",
+      "evidence": "Section 3(a)(4) shields good-faith removal only where it is based on facts or circumstances that make the unlawful publication apparent, regardless of the final ruling. The story drops that condition and so states the shield more broadly than the law.",
+      "flaggedAt": "2026-12-10T16:41:48.206000Z",
+      "id": "6a0e3448e31814be43ac",
+      "source": "https://www.govinfo.gov/content/pkg/PLAW-119publ12/html/PLAW-119publ12.htm",
+      "verdict": "partly"
+    }
+  },
   "originalDate": "2026-05-20",
   "publishedDate": "2026-12-10",
   "sources": [

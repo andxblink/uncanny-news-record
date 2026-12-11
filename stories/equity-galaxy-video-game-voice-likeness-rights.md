@@ -32,4 +32,4 @@ For anyone hearing a game character's voice in future, the notice spells out the
 
 - [Equity: Urgent Information on a recent Video Game Casting](https://www.equity.org.uk/news/2026/urgent-information-on-a-recent-video-game-casting), 23 October 2026
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

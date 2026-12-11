@@ -22,4 +22,4 @@ This piece relies on Meta's own announcement. It does not assess how accurately 
 
 - [Meta Newsroom: Quest Pro and social VR at Connect 2022](https://about.fb.com/news/2022/10/meta-quest-pro-social-vr-connect-2022/), 11 October 2022, updated 21 October 2022
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

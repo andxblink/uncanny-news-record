@@ -29,4 +29,4 @@ The brain signals correlated with participants' measured preferences in these ta
 - [The Journal of Neuroscience: Neural Mechanisms for Accepting and Rejecting Artificial Social Partners in the Uncanny Valley](https://doi.org/10.1523/jneurosci.2956-18.2019), 2019
 - [PMC: full text of the study (PMC6697392)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6697392/)
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

@@ -237,7 +237,8 @@
   "checkerEffort": "high",
   "events": [
     "events/david-lisnard-ai-parody-campaign-videos/0001-draft.json",
-    "events/david-lisnard-ai-parody-campaign-videos/0002-review.json"
+    "events/david-lisnard-ai-parody-campaign-videos/0002-review.json",
+    "events/david-lisnard-ai-parody-campaign-videos/0003-rewrite.json"
   ],
   "findings": {
     "a6e81d09afe460630fa5": {
@@ -245,6 +246,8 @@
       "evidence": "No linked source says the videos are posted on his Instagram account, and the account showed no posts without a login. Le Journal du Dimanche links the videos to his gain of Instagram followers, while France 2 says the clips are shared by accounts presenting themselves as his fans as part of a strategy launched by people around him, and ICI Azur says his team does not claim them.",
       "flaggedAt": "2026-12-11T20:31:18.572000Z",
       "id": "a6e81d09afe460630fa5",
+      "rewrite": "events/david-lisnard-ai-parody-campaign-videos/0003-rewrite.json",
+      "rewrittenAt": "2026-12-11T20:34:16.497000Z",
       "source": "https://www.instagram.com/davidlisnard/",
       "verdict": "partly"
     }
@@ -252,11 +255,14 @@
   "originalDate": "2026-10-16",
   "publishedDate": "2026-12-11",
   "sources": [
-    "https://www.instagram.com/davidlisnard/",
     "https://www.sudradio.fr/politique/lours-grogneur-la-peluche-ia-qui-bouscule-la-campagne-presidentielle",
     "https://www.lejdd.fr/politique/presidentielle-2027-ia-reseaux-sociaux-adhesions-les-secrets-de-la-hype-lisnard-189345",
+    "https://www.instagram.com/davidlisnard/",
     "https://www.ici.fr/emissions/l-info-d-ici-ici-azur/presidentielle-david-lisnard-le-maire-de-cannes-qui-pourrait-bousculer-les-favoris-9070806",
     "https://www.franceinfo.fr/replay-jt/france-2/20-heures/presidentielle-2027-les-coulisses-de-l-acceleration-de-la-campagne-de-david-lisnard_8283962.html",
+    "https://www.rts.ch/info/monde/2026/article/presidentielle-francaise-la-percee-surprise-de-david-lisnard-a-11-29429083.html",
+    "https://localisy.com/case-study-lisnard-viralite-pubs-politiques-meta/",
+    "https://www.instagram.com/lisnardmania/reels/",
     "https://www.france24.com/fr/%C3%A9missions/info-ou-intox/20261202-bots-et-ours-lib%C3%A9ral-grogneur-david-lisnard-manipule-t-il-les-r%C3%A9seaux-sociaux",
     "https://actu.orange.fr/politique/presidentielle-2027-david-lisnard-edouard-philippe-le-choc-de-deux-styles-l-express-CNT000002ufNRH.html",
     "https://www.tiktok.com/@david.lisnard",
@@ -264,7 +270,8 @@
     "https://www.franceinfo.fr/internet/reseaux-sociaux/presidentielle-2027-qui-se-cache-derriere-grogneur-l-ours-en-peluche-genere-par-ia-fan-de-david-lisnard-sur-les-reseaux-sociaux_8322327.html",
     "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50",
     "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-3",
-    "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-113"
+    "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-113",
+    "https://commons.wikimedia.org/wiki/File:David_Lisnard_Discours_14_Juillet_2024.jpg"
   ],
   "writer": "Claude Opus 5.5",
   "writerEffort": "medium"

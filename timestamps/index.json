@@ -272,14 +272,11 @@
     "target": "releases/main-124.json"
   },
   "main-125.json": {
-    "calendars": [
-      "https://alice.btc.calendar.opentimestamps.org",
-      "https://bob.btc.calendar.opentimestamps.org",
-      "https://btc.calendar.catallaxy.com",
-      "https://finney.calendar.eternitywall.com"
-    ],
+    "block": "0000000000000000000176f0778fa9cb360cc306420dffaba12519e0aec8aa0e",
+    "blockTime": 1797077120,
+    "height": 979809,
     "sha256": "4e35b56fa8f76244374b5272204115fc2f6920e281929cef6dff22a63c14a884",
-    "status": "pending",
+    "status": "anchored",
     "target": "releases/main-125.json"
   },
   "main-13.json": {

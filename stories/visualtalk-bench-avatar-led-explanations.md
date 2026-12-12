@@ -2,7 +2,7 @@
 
 A new preprint benchmark finds AI avatar presenters can get facts right and look polished while pointing at the wrong part of a chart.
 
-An AI avatar can state a correct number, show an accurate chart and still point at the wrong bar. A preprint posted on 19 November 2026 introduces [VisualTalk-Bench](https://arxiv.org/abs/2611.25444v1), a benchmark built to catch that kind of error in avatar-led explainer videos. Its authors, from the University of Science and Technology of China, Leadde AI and Tsinghua University, report that the systems they tested often failed to point accurately, even when their facts and image quality scored well. The paper has not been peer reviewed.
+An AI avatar can state a correct number, show an accurate chart and still point at the wrong bar. A preprint posted on 19 November 2026 introduces [VisualTalk-Bench](https://arxiv.org/abs/2611.25444v1), a benchmark built to catch that kind of error in avatar-led explainer videos. Its authors, from the University of Science and Technology of China, Leadde AI and Tsinghua University, report that the systems they tested often failed to point accurately, even when their facts and image quality scored well. The paper is posted on arXiv as a preprint.
 
 ## What the benchmark measures
 
@@ -14,9 +14,9 @@ It scores five dimensions: content factuality, speech and visual consistency, vi
 
 The team compared six complete agent setups on the same 100 requests and 140 scenes: their own modular system, Avatar-O Agent, and agents built on MiniMax, Seedance, HeyGen, LiveAct and Vidu models.
 
-Facts were rarely the problem. Speech factual precision ranged from 96.12 to 99.30 on a 0 to 100 scale. Pointing was. The agents built on HeyGen, LiveAct and Vidu produced no assessable directed pointing gestures, and the authors note that these agents do not implement content-aware pointing. The HeyGen-backed agent still had the highest visual quality score, 84.75.
+Factual precision was high. Speech factual precision ranged from 96.12 to 99.30 on a 0 to 100 scale, although the paper notes that this measure does not count information a system left out. Pointing was weaker. The agents built on HeyGen, LiveAct and Vidu produced no assessable directed pointing gestures, and the authors note that these agents do not implement content-aware pointing. The HeyGen-backed agent still had the highest visual quality score, 84.75.
 
-The Seedance-backed agent pointed often, at a rate of 82.74, but its pointing accuracy was 21.15. The MiniMax-backed agent scored 4.63 on accuracy. Avatar-O Agent pointed at 95.39 of assessable references, yet its accuracy was 49.85. The authors describe this as evidence that planned targets do not guarantee accurate execution, and they say small margins between systems are not reliable without uncertainty estimates.
+Pointing rate and pointing accuracy are both scored from 0 to 100. The Seedance-backed agent scored 82.74 on pointing rate but 21.15 on accuracy. The MiniMax-backed agent scored 4.63 on accuracy. Avatar-O Agent scored 95.39 on pointing rate, yet 49.85 on accuracy. The authors describe this as evidence that planned targets do not guarantee accurate execution, and they say small margins between systems are not reliable without uncertainty estimates.
 
 ## What viewers said
 
@@ -26,7 +26,7 @@ The authors flag the limits themselves. The pool was small, 18 of the 26 partici
 
 ## Why it matters
 
-The benchmark separates two judgments a viewer makes at once: whether the content is right, and whether the presenter is actually connected to it. On this evidence, current systems are much better at the first. The authors say they will release the data and code.
+The benchmark separates two judgments a viewer makes at once: whether the content is right, and whether the presenter is actually connected to it. Among the six configurations tested, the systems did much better at the first. The authors say they will release the data and code.
 
 ## Sources
 

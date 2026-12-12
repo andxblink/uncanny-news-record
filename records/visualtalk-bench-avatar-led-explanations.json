@@ -301,7 +301,8 @@
   "checkerEffort": "high",
   "events": [
     "events/visualtalk-bench-avatar-led-explanations/0001-draft.json",
-    "events/visualtalk-bench-avatar-led-explanations/0002-review.json"
+    "events/visualtalk-bench-avatar-led-explanations/0002-review.json",
+    "events/visualtalk-bench-avatar-led-explanations/0003-rewrite.json"
   ],
   "findings": {
     "00c469dd84f76106899c": {
@@ -309,6 +310,8 @@
       "evidence": "Table 3 gives a pointing-rate score of 95.39 on a 0 to 100 scale and an accuracy score of 49.85. The sentence omits the rate unit. Section 3 aggregates scores across requests, so 95.39 is not a count of references.",
       "flaggedAt": "2026-11-28T11:12:48.638000Z",
       "id": "00c469dd84f76106899c",
+      "rewrite": "events/visualtalk-bench-avatar-led-explanations/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T11:46:12.577000Z",
       "source": "https://arxiv.org/pdf/2611.25444v1",
       "verdict": "partly"
     },
@@ -317,6 +320,8 @@
       "evidence": "The v1 record establishes a preprint. It gives no venue or review history from which to verify the categorical statement about peer review.",
       "flaggedAt": "2026-11-28T11:12:48.638000Z",
       "id": "90e586dc5795219eb191",
+      "rewrite": "events/visualtalk-bench-avatar-led-explanations/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T11:46:12.577000Z",
       "source": "https://arxiv.org/abs/2611.25444v1",
       "verdict": "partly"
     },
@@ -325,6 +330,8 @@
       "evidence": "Table 3 supports high precision among assessable claims. Section 3 explicitly excludes omissions from that measure, so it cannot establish that factual content was generally unproblematic.",
       "flaggedAt": "2026-11-28T11:12:48.638000Z",
       "id": "9dad13015cff4c27893c",
+      "rewrite": "events/visualtalk-bench-avatar-led-explanations/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T11:46:12.577000Z",
       "source": "https://arxiv.org/pdf/2611.25444v1",
       "verdict": "partly"
     },
@@ -333,6 +340,8 @@
       "evidence": "The pattern in Table 3 concerns six specified pipelines on fixed requests. Extending it to current systems generally goes beyond the comparison.",
       "flaggedAt": "2026-11-28T11:12:48.638000Z",
       "id": "9f3ecedadc54c3e9dd3e",
+      "rewrite": "events/visualtalk-bench-avatar-led-explanations/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T11:46:12.577000Z",
       "source": "https://arxiv.org/pdf/2611.25444v1",
       "verdict": "partly"
     }
@@ -340,7 +349,6 @@
   "originalDate": "2026-11-19",
   "publishedDate": "2026-11-28",
   "sources": [
-    "https://arxiv.org/abs/2611.25444v1",
     "https://arxiv.org/pdf/2611.25444v1"
   ],
   "writer": "Claude Opus 5.5",

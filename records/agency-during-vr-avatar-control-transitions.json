@@ -1076,7 +1076,8 @@
     "events/agency-during-vr-avatar-control-transitions/0006-review.json",
     "events/agency-during-vr-avatar-control-transitions/0007-rewrite.json",
     "events/agency-during-vr-avatar-control-transitions/0008-review.json",
-    "events/agency-during-vr-avatar-control-transitions/0009-publication.json"
+    "events/agency-during-vr-avatar-control-transitions/0009-publication.json",
+    "events/agency-during-vr-avatar-control-transitions/0010-live-check.json"
   ],
   "findings": {
     "3a5379fcb90d3cab68f5": {
@@ -1150,6 +1151,10 @@
       "verdict": "partly"
     }
   },
+  "firstRelease": "main-124",
+  "firstVerifiedUTC": "2026-12-12T06:29:08.718091Z",
+  "latestRelease": "main-124",
+  "latestVerifiedUTC": "2026-12-12T06:29:08.718091Z",
   "originalDate": "2026-11-10",
   "publishedDate": "2026-12-12",
   "sources": [

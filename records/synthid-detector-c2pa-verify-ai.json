@@ -1,7 +1,235 @@
 {
-  "assessments": [],
+  "assessments": [
+    {
+      "checkedAt": "2026-12-12T06:15:25.517000Z",
+      "claim": "Google's SynthID Detector now reads Content Credentials, and HeyGen joins as a partner.",
+      "evidence": "Google's 10 December post says the Detector now checks uploads for C2PA Content Credentials alongside SynthID watermarks and lists HeyGen as a new partner.",
+      "id": "7470cd7bde57ea3afbb8",
+      "source": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:15:25.517000Z",
+      "claim": "Google's watermark checker now also reads C2PA provenance data, HeyGen is a new SynthID partner, and a Verify AI image API is out on Google Cloud.",
+      "evidence": "The post covers all three points: C2PA checks in the Detector, new partner HeyGen, and Google Cloud making the Verify AI API generally available for images.",
+      "id": "96132ae7229db652dcae",
+      "source": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:15:25.517000Z",
+      "claim": "The prospective Berlin publication date is 12 December 2026.",
+      "evidence": "The process page says calendar publication dates follow the story byline and the site dates its masthead in Berlin time. The story's byline date is 12 December 2026, the planned release day.",
+      "id": "67c7429a114bcc43ffca",
+      "source": "https://uncanny.news/process/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:15:25.517000Z",
+      "claim": "Google announced the change on 10 December 2026.",
+      "evidence": "The post is dated 10 December 2026, and its page metadata gives a publication time of 17:00 UTC that day.",
+      "id": "deb5666b0f5c23e5fbdd",
+      "source": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:15:25.517000Z",
+      "claim": "SynthID Detector, a public web tool for checking Google's hidden AI watermark, now also reads C2PA Content Credentials.",
+      "evidence": "The post says the Detector now checks uploaded files for C2PA Content Credentials alongside SynthID watermarks. The October post confirms the tool is open to everyone.",
+      "id": "d2e58695a254a47d00d6",
+      "source": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:15:25.517000Z",
+      "claim": "Content Credentials are cryptographically signed data in a file that assert its \"origin, signing authority, generating model, and edit history\".",
+      "evidence": "The documentation describes C2PA Content Credentials as verifiable cryptographic metadata that asserts the asset's origin, signing authority, generating model and edit history. The quoted words match.",
+      "id": "38182fdfb7068f786275",
+      "source": "https://docs.cloud.google.com/gemini/platform/models/safety/verify-ai",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:15:25.517000Z",
+      "claim": "The same post said Google Cloud had made a Verify AI API generally available for images.",
+      "evidence": "The post says Google Cloud is making the Verify AI API generally available for images today.",
+      "id": "6188d0041a82504cd3cc",
+      "source": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:15:25.517000Z",
+      "claim": "The Detector checks uploaded images, video and audio for Content Credentials \"alongside imperceptible SynthID watermarks\" from Google and partners OpenAI, NVIDIA, Kakao, Apple and \"new partner HeyGen\".",
+      "evidence": "The post's single paragraph contains this list and both quoted phrases word for word.",
+      "id": "f2de75cd80908df186b8",
+      "source": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:15:25.517000Z",
+      "claim": "Google's screenshot shows a SynthID panel saying the media was made or edited with Google AI, and a Content Credentials panel naming Google LLC and stating that generative AI altered the image.",
+      "evidence": "The full image in the post shows 'SynthID was detected' and 'This media was made or edited with Google AI' on the right, and a Content Credentials panel with company Google LLC and 'GenAI created or altered? Yes, altered'.",
+      "id": "2f9abffa27972c3431d6",
+      "source": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:15:25.517000Z",
+      "claim": "Lead image alt: SynthID Detector showing a dog in a party hat and sunglasses, with a panel reading Content Credentials were detected: company Google LLC, GenAI created or altered, yes, altered.",
+      "evidence": "The lead image shows exactly this: the dog photo with party hat and sunglasses and the Content Credentials panel listing Google LLC and 'Yes, altered'.",
+      "id": "1186d1818d2c75d7bf0a",
+      "source": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:15:25.517000Z",
+      "claim": "Lead image credit: screenshot by Google, from its 10 Dec 2026 SynthID Detector post, cropped by uncanny.news.",
+      "evidence": "The lead image is a crop of the screenshot in Google's 10 December post; the dog photo and Content Credentials panel are identical, with the right-hand panel and partner logos cut.",
+      "id": "e1e26f5c29525417f28b",
+      "source": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:15:25.517000Z",
+      "claim": "Google first showed the Detector in May 2025 as a portal for early testers, with a waitlist for journalists, media professionals and researchers.",
+      "evidence": "The 20 May 2025 post announces SynthID Detector as a verification portal rolling out to early testers, with a waitlist for journalists, media professionals and researchers.",
+      "id": "3e6da9fc1db0cbc172ed",
+      "source": "https://blog.google/innovation-and-ai/products/google-synthid-ai-content-detector/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:15:25.517000Z",
+      "claim": "On 7 October 2026 Google opened the Detector to everyone, globally in English, for images, video and audio.",
+      "evidence": "The post dated 7 October 2026 says access is expanding to everyone, available globally in English, for checking image, video or audio files.",
+      "id": "e38619b99e0a5283742f",
+      "source": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/synth-id-ai-content/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:15:25.517000Z",
+      "claim": "That post, marked as updated on 29 October, now lists Apple among the partners.",
+      "evidence": "The post shows 'Updated October 29, 2026' and lists OpenAI, NVIDIA, Kakao and Apple as partners.",
+      "id": "8132d71a7c78bde4a851",
+      "source": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/synth-id-ai-content/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:15:25.517000Z",
+      "claim": "9to5Google reported on launch day that Google said Apple Intelligence images would carry the watermark \"soon\".",
+      "evidence": "The 9to5Google article of 7 October 2026 says Google notes that images made with Apple Intelligence will carry a SynthID watermark 'soon'.",
+      "id": "af49557b82294f258485",
+      "source": "https://9to5google.com/2026/10/07/google-synthid-ai-image-detector-launches-globally/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:15:25.517000Z",
+      "claim": "At I/O 2026 Google said Content Credentials verification was rolling out in the Gemini app.",
+      "evidence": "Item 99 of the I/O 2026 list says verification for C2PA Content Credentials is rolling out in the Gemini app starting that day.",
+      "id": "d33dfce91673c6ae1fe0",
+      "source": "https://blog.google/innovation-and-ai/technology/ai/google-io-2026-all-our-announcements/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:15:25.517000Z",
+      "claim": "What is new is that the Detector does both checks in one place, and that HeyGen joins the partners.",
+      "evidence": "The post frames the update as giving more context in one place and calls HeyGen a new partner; earlier posts show the media types and Gemini C2PA checks predate it.",
+      "id": "d49e722d9c8ed661aa7c",
+      "source": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:15:25.517000Z",
+      "claim": "Google's post does not say which HeyGen products carry the watermark or from what date, and no separate HeyGen announcement could be found.",
+      "evidence": "The post names HeyGen only as a new partner with no product or date details. A web search found only the Google post and secondary coverage of it, not a HeyGen announcement.",
+      "id": "917c4621327c4c089631",
+      "source": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:15:25.517000Z",
+      "claim": "Verify AI returns two independent signals for an image: a score from very low to very high for generative AI characteristics, and any Content Credentials in the file.",
+      "evidence": "The documentation says images are evaluated against two independent authenticity layers: a likelihood score from VERY_LOW to VERY_HIGH and C2PA Content Credentials.",
+      "id": "00a50b47ec456b989ae9",
+      "source": "https://docs.cloud.google.com/gemini/platform/models/safety/verify-ai",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:15:25.517000Z",
+      "claim": "The score looks at pixel patterns, frequency anomalies and embedded generative signatures, detection models are called probabilistic, and SynthID is not named.",
+      "evidence": "The signal table lists statistical pixel patterns, frequency anomalies and embedded generative signatures, and the limitations section calls detection models probabilistic and statistical. The page never mentions SynthID.",
+      "id": "1f1ce62c25e30a99cffa",
+      "source": "https://docs.cloud.google.com/gemini/platform/models/safety/verify-ai",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:15:25.517000Z",
+      "claim": "Verify AI accepts JPEG, PNG and WebP files.",
+      "evidence": "Supported formats are listed as images in JPEG, PNG and WebP; other types are rejected.",
+      "id": "bfd61b2f391ffc858843",
+      "source": "https://docs.cloud.google.com/gemini/platform/models/safety/verify-ai",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:15:25.517000Z",
+      "claim": "Although the blog post calls it generally available, the documentation says access is by allowlist only, through a request form.",
+      "evidence": "The documentation says Verify AI is available by allowlist only and asks users to complete a form and wait for approval, while the blog post says generally available.",
+      "id": "ef3694f7f395941f0154",
+      "source": "https://docs.cloud.google.com/gemini/platform/models/safety/verify-ai",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:15:25.517000Z",
+      "claim": "Detection models \"can produce false positives (flagging human art or photography as synthetic) and false negatives\".",
+      "evidence": "The limitations section contains this wording verbatim.",
+      "id": "9c84774a6f5ecfba057c",
+      "source": "https://docs.cloud.google.com/gemini/platform/models/safety/verify-ai",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:15:25.517000Z",
+      "claim": "A low score, or no Content Credentials, \"doesn't guarantee that human creators made the content\".",
+      "evidence": "A note says a LOW or VERY_LOW level or a NOT_DETECTED C2PA outcome doesn't guarantee that human creators made the content.",
+      "id": "95a10f2aec31c3717cc3",
+      "source": "https://docs.cloud.google.com/gemini/platform/models/safety/verify-ai",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:15:25.517000Z",
+      "claim": "Credentials are easily lost when a file is re-encoded, screenshotted or uploaded to a platform that strips metadata.",
+      "evidence": "The signal table says C2PA data is easily removed when re-encoding, taking screenshots or uploading to platforms that strip file metadata.",
+      "id": "425c7f99a42b99d564e8",
+      "source": "https://docs.cloud.google.com/gemini/platform/models/safety/verify-ai",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:15:25.517000Z",
+      "claim": "Credentials record who signed a file and what the signer asserted, not whether the scene happened, and Sony, Leica and Nikon sign real photos too.",
+      "evidence": "The documentation says a valid manifest certifies who signed and what they asserted, not the physical reality of the scene, and names Sony, Leica and Nikon as camera makers that sign real photos.",
+      "id": "75593dfd4942b3cd9a79",
+      "source": "https://docs.cloud.google.com/gemini/platform/models/safety/verify-ai",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:15:25.517000Z",
+      "claim": "A watermark check can only find marks a participating tool added; a face or voice from any other generator passes without a flag, so a clean result is not evidence a person is real.",
+      "evidence": "Google says the Detector checks whether a file was made with AI from Google or its named partners, so output from other generators carries no mark to find. Our earlier Gemini story made the same point that a missing mark cannot establish a real person.",
+      "id": "01e4863966cf30525490",
+      "source": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/synth-id-ai-content/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:15:25.517000Z",
+      "claim": "Source list: Verify AI documentation last updated 11 December 2026; I/O 2026 list dated 20 May 2026; May 2025 portal post dated 20 May 2025.",
+      "evidence": "The documentation footer reads last updated 2026-12-11 UTC; the I/O post and the portal post carry publication dates of 20 May 2026 and 20 May 2025.",
+      "id": "8571cadb55ba3ddf6669",
+      "source": "https://docs.cloud.google.com/gemini/platform/models/safety/verify-ai",
+      "verdict": "supported"
+    }
+  ],
+  "checker": "Claude Opus 5.5",
+  "checkerEffort": "high",
   "events": [
-    "events/synthid-detector-c2pa-verify-ai/0001-draft.json"
+    "events/synthid-detector-c2pa-verify-ai/0001-draft.json",
+    "events/synthid-detector-c2pa-verify-ai/0002-review.json"
   ],
   "findings": {},
   "originalDate": "2026-12-10",

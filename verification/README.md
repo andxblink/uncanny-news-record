@@ -18,3 +18,5 @@ ots verify -f releases/main-46.json timestamps/main-46.json.ots
 ```
 
 A pending receipt may need time before independent verification succeeds. The publisher periodically upgrades and verifies these proofs.
+
+From edition main-125 on, page and site manifest digests are keyed: `html_hmac`, `manifest_hmac`, `siteManifestHMAC` and `verifiedStoryHTML[].hmac` are HMAC-SHA256 values under the publisher's private key, named by `digestKeyId`. They cannot be recomputed from public files. Earlier editions keep their plain SHA-256 values. The record's own files, their lists and the timestamp proofs use plain SHA-256 and verify as above.

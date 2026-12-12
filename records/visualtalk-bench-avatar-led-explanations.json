@@ -866,7 +866,8 @@
     "events/visualtalk-bench-avatar-led-explanations/0004-review.json",
     "events/visualtalk-bench-avatar-led-explanations/0005-rewrite.json",
     "events/visualtalk-bench-avatar-led-explanations/0006-review.json",
-    "events/visualtalk-bench-avatar-led-explanations/0007-publication.json"
+    "events/visualtalk-bench-avatar-led-explanations/0007-publication.json",
+    "events/visualtalk-bench-avatar-led-explanations/0008-live-check.json"
   ],
   "findings": {
     "00c469dd84f76106899c": {
@@ -910,6 +911,10 @@
       "verdict": "partly"
     }
   },
+  "firstRelease": "main-124",
+  "firstVerifiedUTC": "2026-12-12T06:29:08.718091Z",
+  "latestRelease": "main-124",
+  "latestVerifiedUTC": "2026-12-12T06:29:08.718091Z",
   "originalDate": "2026-11-19",
   "publishedDate": "2026-12-12",
   "sources": [

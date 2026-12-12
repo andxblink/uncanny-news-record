@@ -599,16 +599,273 @@
       "id": "490c5c61407da951aae5",
       "source": "https://arxiv.org/pdf/2611.25444v1",
       "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:08:20.498000Z",
+      "claim": "VisualTalk-Bench tests whether avatar presenters point at what they talk about.",
+      "evidence": "The paper introduces VisualTalk-Bench and says existing benchmarks rarely assess whether avatars point to the visual content being discussed; Avatar-Content Pointing is one of its five dimensions.",
+      "id": "4abc761643e6e0681016",
+      "source": "https://arxiv.org/abs/2611.25444v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:08:20.498000Z",
+      "claim": "A preprint benchmark finds AI avatar presenters can get facts right and look polished while pointing at the wrong part of a chart.",
+      "evidence": "The abstract states that factual precision and visual quality do not guarantee accurate pointing. Table 3 shows speech factual precision of 96 to 99 for all agents alongside pointing accuracy of 4.63 to 49.85 for those that pointed.",
+      "id": "2ff63313185cb3c508a7",
+      "source": "https://arxiv.org/pdf/2611.25444v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:08:20.498000Z",
+      "claim": "The prospective Berlin publication date is 12 December 2026.",
+      "evidence": "The story frontmatter sets the publication date to 12 December 2026, matching the planned Berlin publication day for this release.",
+      "id": "aeffe57e1ea2800272b0",
+      "source": "https://uncanny.news/process/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:08:20.498000Z",
+      "claim": "The paper was posted on 19 November 2026.",
+      "evidence": "The arXiv listing shows the v1 submission on 19 November 2026, and the PDF header carries the same date.",
+      "id": "972b1e2a3d3ac5ab4355",
+      "source": "https://arxiv.org/abs/2611.25444v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:08:20.498000Z",
+      "claim": "An avatar can state a correct number, show an accurate chart and still point at the wrong bar; the benchmark is built to catch that error.",
+      "evidence": "The introduction gives exactly this example of an avatar stating a correct value with an accurate chart while pointing to the wrong bar, and presents the benchmark as a way to detect such errors.",
+      "id": "b94f06ec7e2c2d2151f4",
+      "source": "https://arxiv.org/pdf/2611.25444v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:08:20.498000Z",
+      "claim": "The authors are from the University of Science and Technology of China, Leadde AI and Tsinghua University.",
+      "evidence": "The title page lists these three affiliations for the six authors.",
+      "id": "4dc165a671c9be1b43c7",
+      "source": "https://arxiv.org/pdf/2611.25444v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:08:20.498000Z",
+      "claim": "Three of the six authors list Leadde AI as their affiliation.",
+      "evidence": "Tujie Xu, Zhiyi Chen and Minglei Li carry the Leadde AI affiliation marker on the title page, three of six authors.",
+      "id": "4b615faf3ecf30a99d83",
+      "source": "https://arxiv.org/pdf/2611.25444v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:08:20.498000Z",
+      "claim": "The authors are Zhang, Xu, Chen, Zhang, Yang and Li.",
+      "evidence": "The arXiv record lists Xin Zhang, Tujie Xu, Zhiyi Chen, Xiaodong Zhang, Sicheng Yang and Minglei Li in that order.",
+      "id": "87e4a8a3c5ba93dcb94d",
+      "source": "https://arxiv.org/abs/2611.25444v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:08:20.498000Z",
+      "claim": "The paper is titled VisualTalk-Bench: Evaluating Question-Driven Avatar-Led Video Explanations.",
+      "evidence": "The arXiv record carries this exact title.",
+      "id": "b51a57e275b3d990aab8",
+      "source": "https://arxiv.org/abs/2611.25444v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:08:20.498000Z",
+      "claim": "The paper is a preprint on arXiv, an archive where research is shared before peer review.",
+      "evidence": "The paper is posted as arXiv v1 in cs.CV with no journal or conference reference, so it is an unreviewed preprint.",
+      "id": "3008b43bc74008260404",
+      "source": "https://arxiv.org/abs/2611.25444v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:08:20.498000Z",
+      "claim": "The tested systems often pointed badly or not at all, even when facts and image quality scored well.",
+      "evidence": "Table 3 shows three agents with no assessable pointing and the others with pointing accuracy of 49.85 or lower, while factual precision stayed above 94 and the top visual quality score belonged to a non-pointing agent.",
+      "id": "2e2622c3b9ddf03f9c2e",
+      "source": "https://arxiv.org/pdf/2611.25444v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:08:20.498000Z",
+      "claim": "Each task asks for a short avatar video answering one question, either about a supplied financial report or a Chinese or English school-style question with no source document.",
+      "evidence": "Section 3.1 defines a single request answered by avatar-led scene videos, with selected report pages for financial questions and no document for educational ones; the benchmark covers finance plus Chinese and English education.",
+      "id": "5ede1119e3e4eb456442",
+      "source": "https://arxiv.org/pdf/2611.25444v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:08:20.498000Z",
+      "claim": "The benchmark includes 800 reference videos screened by two human reviewers and a separate set of 100 test questions.",
+      "evidence": "Section 3.2 says two independent human reviewers had to approve each candidate, yielding 800 reference videos, and Section 3.3 describes 100 evaluation requests disjoint from that corpus.",
+      "id": "c9ff18b799f4a271edab",
+      "source": "https://arxiv.org/pdf/2611.25444v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:08:20.498000Z",
+      "claim": "It scores factuality, speech-visual match, visual quality, motion smoothness and pointing.",
+      "evidence": "Table 2 lists Content Factuality, Speech-Visual Consistency, Avatar-Content Pointing, Visual Quality and Motion Smoothness, reported separately.",
+      "id": "c5df2f90babd21cddac5",
+      "source": "https://arxiv.org/pdf/2611.25444v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:08:20.498000Z",
+      "claim": "For pointing, an evaluator first identifies the on-screen item the narration refers to, then checks where the hand or arm is aimed at that moment.",
+      "evidence": "Section 3.4 says the evaluator first locates the referent of a time-aligned spoken phrase in the final frames before inspecting the avatar's hand or arm.",
+      "id": "efa1a30abc1e8fdae8cf",
+      "source": "https://arxiv.org/pdf/2611.25444v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:08:20.498000Z",
+      "claim": "Six complete agents were compared on the same 100 questions and 140 scenes: Avatar-O Agent and agents built on MiniMax, Seedance, HeyGen, LiveAct and Vidu.",
+      "evidence": "Section 5 names these six agent configurations, and Section 5.2 says they were run on the same 100 requests with 140 scenes per configuration.",
+      "id": "3b6797e5e6c7ac4939f7",
+      "source": "https://arxiv.org/pdf/2611.25444v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:08:20.498000Z",
+      "claim": "The share of checkable spoken claims judged correct ranged from 96.12 to 99.30 on a 0 to 100 scale.",
+      "evidence": "Section 5.2 and Table 3 give speech factual precision from 96.12 to 99.30; uncertain claims are excluded from the denominator.",
+      "id": "61c4162020d98048d241",
+      "source": "https://arxiv.org/pdf/2611.25444v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:08:20.498000Z",
+      "claim": "The factual check was done by an AI language model and does not count omitted information.",
+      "evidence": "Section 3.4 says an LLM-based evaluator checks the claims and that the measure does not capture information a system omitted.",
+      "id": "4b0873d73f9a06635190",
+      "source": "https://arxiv.org/pdf/2611.25444v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:08:20.498000Z",
+      "claim": "The HeyGen, LiveAct and Vidu agents made no scorable pointing gestures and were not set up to point at content.",
+      "evidence": "Section 5.2 reports pointing rate 0.00 and accuracy N/A for these three agents and says they do not implement content-aware pointing.",
+      "id": "21d93bbc0a7fa395c8c0",
+      "source": "https://arxiv.org/pdf/2611.25444v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:08:20.498000Z",
+      "claim": "The HeyGen-backed agent had the highest image quality score, 84.75.",
+      "evidence": "Table 3 lists 84.75 for the HeyGen-backed agent, the highest visual quality value in the table.",
+      "id": "c5fcb1e8106db2df24fd",
+      "source": "https://arxiv.org/pdf/2611.25444v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:08:20.498000Z",
+      "claim": "Pointing rate is how often the avatar gestured when the narration named an item; pointing accuracy is how often those gestures hit the right item, with near misses counted as half.",
+      "evidence": "Section 3.4 defines the rate as directed gestures among assessable references and the accuracy as hits plus half of near hits over all directed gestures.",
+      "id": "1a0ffe5d90ccf4765cb5",
+      "source": "https://arxiv.org/pdf/2611.25444v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:08:20.498000Z",
+      "claim": "The Seedance-backed agent scored 82.74 on pointing rate and 21.15 on accuracy.",
+      "evidence": "Table 3 lists these two values for the Seedance-backed agent.",
+      "id": "e105760160ca427ee268",
+      "source": "https://arxiv.org/pdf/2611.25444v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:08:20.498000Z",
+      "claim": "The MiniMax-backed agent scored 4.63 on pointing accuracy.",
+      "evidence": "Table 3 lists 4.63 pointing accuracy for the MiniMax-backed agent.",
+      "id": "de9d59f1160f71b508f1",
+      "source": "https://arxiv.org/pdf/2611.25444v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:08:20.498000Z",
+      "claim": "Avatar-O Agent scored 95.39 on pointing rate and 49.85 on accuracy.",
+      "evidence": "Table 3 and Section 5.2 give these values for Avatar-O Agent.",
+      "id": "c198df0241c242d1187d",
+      "source": "https://arxiv.org/pdf/2611.25444v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:08:20.498000Z",
+      "claim": "The authors say planning a target does not guarantee the gesture hits it, and small gaps are not reliable without uncertainty measures.",
+      "evidence": "Section 5.2 says planned targets do not guarantee accurate execution and that small margins do not establish reliable advantages without paired uncertainty estimates.",
+      "id": "38442d438cf20f121f04",
+      "source": "https://arxiv.org/pdf/2611.25444v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:08:20.498000Z",
+      "claim": "In a 26-participant study of four agents, Avatar-O Agent had the highest average ratings for visual guidance, perceived pointing accuracy and explanation.",
+      "evidence": "Section 5.3 and Table 4 show Avatar-O Agent with the top means of 3.59, 3.62 and 3.70 among the four rated agents.",
+      "id": "f864661630964d8f4877",
+      "source": "https://arxiv.org/pdf/2611.25444v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:08:20.498000Z",
+      "claim": "Avatar-O Agent was preferred in 76 of 181 usable responses, or 42.0 percent.",
+      "evidence": "Table 4 and Section 5.3 report 76 of 181 judgeable preference responses; 76 divided by 181 is 42.0 percent.",
+      "id": "4ea2cda883b96441a72b",
+      "source": "https://arxiv.org/pdf/2611.25444v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:08:20.498000Z",
+      "claim": "The HeyGen-backed agent came second on explanation despite low ratings for guidance and pointing.",
+      "evidence": "Table 4 gives HeyGen 3.42 on explanation, second to 3.70, with the lowest guidance and pointing ratings of 2.05 and 2.04; the paper notes viewers can find a video explanatory despite little perceived guidance.",
+      "id": "0bcd12c6f85723a8a853",
+      "source": "https://arxiv.org/pdf/2611.25444v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:08:20.498000Z",
+      "claim": "The group was small, 18 of 26 participants answered only part of the questionnaire, no significance tests were run, and no learning effect is shown.",
+      "evidence": "Section 5.3 says eight participants completed all requests and 18 gave partial responses, that no significance tests were conducted, and that the study does not establish learning improvements.",
+      "id": "919e6a2e893223f24a49",
+      "source": "https://arxiv.org/pdf/2611.25444v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:08:20.498000Z",
+      "claim": "The authors say they will release the data and code.",
+      "evidence": "The abstract ends with the statement that the data and code will be released.",
+      "id": "2898a82760e83290d939",
+      "source": "https://arxiv.org/abs/2611.25444v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:08:20.498000Z",
+      "claim": "The lead chart plots pointing accuracy of 49.85 for Avatar-O Agent, 21.15 for Seedance and 4.63 for MiniMax, with HeyGen, LiveAct and Vidu noted as having no pointing to score.",
+      "evidence": "All three values match Table 3, and the bars are drawn in proportion on a 0 to 100 scale. The three non-pointing agents have N/A accuracy in the table, as the chart note says.",
+      "id": "5042ed18ae859bf6324b",
+      "source": "https://arxiv.org/pdf/2611.25444v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:08:20.498000Z",
+      "claim": "The image alt text and credit describe a chart by uncanny.news from Zhang et al., VisualTalk-Bench, Table 3.",
+      "evidence": "The alt text matches the plotted values and the chart's footnote, and Table 3 of the cited paper is the data source for every plotted number.",
+      "id": "241fbce891dee1877c0e",
+      "source": "https://arxiv.org/pdf/2611.25444v1",
+      "verdict": "supported"
     }
   ],
-  "checker": "GPT-6.2 Astra",
+  "checker": "Claude Opus 5.5",
   "checkerEffort": "high",
   "events": [
     "events/visualtalk-bench-avatar-led-explanations/0001-draft.json",
     "events/visualtalk-bench-avatar-led-explanations/0002-review.json",
     "events/visualtalk-bench-avatar-led-explanations/0003-rewrite.json",
     "events/visualtalk-bench-avatar-led-explanations/0004-review.json",
-    "events/visualtalk-bench-avatar-led-explanations/0005-rewrite.json"
+    "events/visualtalk-bench-avatar-led-explanations/0005-rewrite.json",
+    "events/visualtalk-bench-avatar-led-explanations/0006-review.json"
   ],
   "findings": {
     "00c469dd84f76106899c": {

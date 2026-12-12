@@ -1,9 +1,254 @@
 {
-  "assessments": [],
-  "events": [
-    "events/david-lisnard-ai-parody-campaign-videos/0001-draft.json"
+  "assessments": [
+    {
+      "checkedAt": "2026-12-11T20:31:18.572000Z",
+      "claim": "French presidential candidate David Lisnard appears as a superhero in AI parody videos.",
+      "evidence": "Le Journal du Dimanche describes AI-boosted videos showing Lisnard as a superhero, a soldier or at the controls of a rocket, and L'Express calls them AI-boosted parody videos. Sud Radio and other sources confirm he is a 2027 presidential candidate.",
+      "id": "f8218cfcc11c1c39ccc7",
+      "source": "https://www.lejdd.fr/politique/presidentielle-2027-ia-reseaux-sociaux-adhesions-les-secrets-de-la-hype-lisnard-189345",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-11T20:31:18.572000Z",
+      "claim": "AI parody videos show Cannes mayor and 2027 candidate David Lisnard as a superhero or rocket pilot, and an AI teddy bear account backs him on X.",
+      "evidence": "Sud Radio describes Grogneur as an AI-generated teddy bear on X that openly supports Lisnard, mayor of Cannes and 2027 candidate. The superhero and rocket clips are described by Le Journal du Dimanche and France 2.",
+      "id": "5a0fd2e1f08368034ba3",
+      "source": "https://www.sudradio.fr/politique/lours-grogneur-la-peluche-ia-qui-bouscule-la-campagne-presidentielle",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-11T20:31:18.572000Z",
+      "claim": "The prospective Berlin publication date is 11 December 2026.",
+      "evidence": "The process page says calendar publication dates follow the story byline, and the story's byline date is 11 December 2026, the planned Berlin publication day.",
+      "id": "370d3a6f5adbf5e87f4b",
+      "source": "https://uncanny.news/process/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-11T20:31:18.572000Z",
+      "claim": "The earliest dated source is the ICI Azur report of 16 October 2026.",
+      "evidence": "The ICI Azur article is dated Friday 16 October 2026 at 7:32, the earliest of the linked reports.",
+      "id": "fbedd93f2e44fab4043d",
+      "source": "https://www.ici.fr/emissions/l-info-d-ici-ici-azur/presidentielle-david-lisnard-le-maire-de-cannes-qui-pourrait-bousculer-les-favoris-9070806",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-11T20:31:18.572000Z",
+      "claim": "The AI parody videos of Lisnard appear on his Instagram account (@davidlisnard).",
+      "evidence": "No linked source says the videos are posted on his Instagram account, and the account showed no posts without a login. Le Journal du Dimanche links the videos to his gain of Instagram followers, while France 2 says the clips are shared by accounts presenting themselves as his fans as part of a strategy launched by people around him, and ICI Azur says his team does not claim them.",
+      "id": "a6e81d09afe460630fa5",
+      "source": "https://www.instagram.com/davidlisnard/",
+      "verdict": "partly"
+    },
+    {
+      "checkedAt": "2026-12-11T20:31:18.572000Z",
+      "claim": "Lisnard is mayor of Cannes, president of the Nouvelle Énergie party and a candidate in the 2027 presidential election, as Sud Radio reported.",
+      "evidence": "Sud Radio calls him a candidate in the 2027 presidential election and mayor of Cannes and president of Nouvelle Énergie. France 24 refers to Nouvelle Énergie as his party.",
+      "id": "352ecf29936bda9064fc",
+      "source": "https://www.sudradio.fr/politique/lours-grogneur-la-peluche-ia-qui-bouscule-la-campagne-presidentielle",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-11T20:31:18.572000Z",
+      "claim": "French media describe clips showing him as a superhero, a soldier or a rocket pilot.",
+      "evidence": "Le Journal du Dimanche lists superhero, soldier on a battlefield and at the controls of a rocket; ICI Azur and France 2 also describe superhero and rocket clips.",
+      "id": "7234f030ac5612aa4924",
+      "source": "https://www.lejdd.fr/politique/presidentielle-2027-ia-reseaux-sociaux-adhesions-les-secrets-de-la-hype-lisnard-189345",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-11T20:31:18.572000Z",
+      "claim": "On 22 November the weekly Le Journal du Dimanche wrote it was hard to miss \"ces vidéos dopées à l'IA mettant en scène David Lisnard tour à tour en super-héros, en soldat sur un champ de bataille ou aux commandes d'une fusée\", translated as these AI-boosted videos showing him in turn as a superhero, a soldier on a battlefield or at the controls of a rocket.",
+      "evidence": "The article dated 22/11/2026 says it was impossible for social media users to have escaped these videos and contains the quoted French wording verbatim. The English translation is accurate.",
+      "id": "ef55ea32c8ddaae69f06",
+      "source": "https://www.lejdd.fr/politique/presidentielle-2027-ia-reseaux-sociaux-adhesions-les-secrets-de-la-hype-lisnard-189345",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-11T20:31:18.572000Z",
+      "claim": "He gained 483,000 Instagram followers between September and mid-November, according to Le Journal du Dimanche.",
+      "evidence": "The paper writes that he gained 483,000 Instagram followers between September and mid-November.",
+      "id": "0ecdcb2e34a65ab80dcf",
+      "source": "https://www.lejdd.fr/politique/presidentielle-2027-ia-reseaux-sociaux-adhesions-les-secrets-de-la-hype-lisnard-189345",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-11T20:31:18.572000Z",
+      "claim": "In October the regional broadcaster ICI Azur described AI-generated videos showing him as a superhero facing protesting high-school students, and others with Javier Milei in \"montages humoristiques\" (humorous montages).",
+      "evidence": "The 16 October report says AI-generated videos show him as a superhero confronting protesting high-school students and others show him beside Argentine president Javier Milei in humorous montages. The French quote and translation match.",
+      "id": "80ea871f3080fb8d5dcf",
+      "source": "https://www.ici.fr/emissions/l-info-d-ici-ici-azur/presidentielle-david-lisnard-le-maire-de-cannes-qui-pourrait-bousculer-les-favoris-9070806",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-11T20:31:18.572000Z",
+      "claim": "In November the France 2 evening news described AI videos of him as a superhero or flying a rocket \"pour dépasser des concurrents\" (to overtake rivals).",
+      "evidence": "The France 2 20 Heures report of 15 November 2026 says he can be seen as a superhero or at the wheel of a rocket to overtake rivals in AI-generated videos. The quoted words and translation match.",
+      "id": "40770e75c8fffde15b85",
+      "source": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/presidentielle-2027-les-coulisses-de-l-acceleration-de-la-campagne-de-david-lisnard_8283962.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-11T20:31:18.572000Z",
+      "claim": "France 24 reported on 2 December that his team relies on AI \"pour multiplier les contenus créatifs, quitte à détourner des publicités existantes\" (to multiply creative content, even reworking existing adverts).",
+      "evidence": "The France 24 Info ou intox piece dated 2 December 2026 says the team relies on AI, used to multiply creative content, even diverting existing adverts. The quoted wording appears verbatim and the translation is fair.",
+      "id": "8266e53c2bd3c4f6d926",
+      "source": "https://www.france24.com/fr/%C3%A9missions/info-ou-intox/20261202-bots-et-ours-lib%C3%A9ral-grogneur-david-lisnard-manipule-t-il-les-r%C3%A9seaux-sociaux",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-11T20:31:18.572000Z",
+      "claim": "L'Express wrote on 10 December that his public profile was built \"à coups de vidéos parodiques dopées à l'IA\" and that he claims his \"autodérision\" and his \"humour\".",
+      "evidence": "The L'Express article syndicated by Orange, dated 10 December 2026, says his notoriety was built on social networks with AI-boosted parody videos and that he lays claim to his self-mockery and humour. Quotes and translations match.",
+      "id": "6b0c937f4647238c94eb",
+      "source": "https://actu.orange.fr/politique/presidentielle-2027-david-lisnard-edouard-philippe-le-choc-de-deux-styles-l-express-CNT000002ufNRH.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-11T20:31:18.572000Z",
+      "claim": "ICI Azur said his team did not claim the clips, while France 2 said they came from a communication strategy launched by people around him.",
+      "evidence": "France 2 says the videos are in reality a communication strategy launched by the candidate's entourage, while ICI Azur says the videos are not claimed by the mayor's team. Both positions are attributed.",
+      "id": "15dcc362a22a9490632f",
+      "source": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/presidentielle-2027-les-coulisses-de-l-acceleration-de-la-campagne-de-david-lisnard_8283962.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-11T20:31:18.572000Z",
+      "claim": "Instagram did not show the account's posts without a login.",
+      "evidence": "Logged out, the account page returned only the generic Instagram shell and the public profile endpoint returned a not-found page, so no posts were visible.",
+      "id": "46c3bbd98b6c6bdbb499",
+      "source": "https://www.instagram.com/davidlisnard/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-11T20:31:18.572000Z",
+      "claim": "More than 300 TikTok posts since 20 August were read and none of the post texts described such a video; none of the 30 most-viewed preview images showed one.",
+      "evidence": "The account lists 311 posts dated from 20 August 2026 onward, and no description mentions a superhero, soldier, rocket or parody AI clip. The 30 most-viewed preview images show speeches, interviews, selfie videos and one drawn cartoon, none a superhero, soldier or rocket scene.",
+      "id": "4209d14cf881eb14564b",
+      "source": "https://www.tiktok.com/@david.lisnard",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-11T20:31:18.572000Z",
+      "claim": "His recent YouTube Shorts showed no such video.",
+      "evidence": "The titles of the 60 most recent Shorts on the channel contain no reference to superhero, soldier, rocket or AI parody content.",
+      "id": "7c249178c62e8bd6db59",
+      "source": "https://www.youtube.com/@david_lisnard",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-11T20:31:18.572000Z",
+      "claim": "Grogneur is an AI-generated teddy bear that appeared on X on 13 November and inserts itself into TV, radio or parliamentary clips to confront politicians.",
+      "evidence": "Sud Radio says Grogneur appeared on X on 13 November as an AI-generated teddy bear that bursts into television or radio shows or parliamentary sessions to interrupt politicians.",
+      "id": "a630e1aca6eab6e5856c",
+      "source": "https://www.sudradio.fr/politique/lours-grogneur-la-peluche-ia-qui-bouscule-la-campagne-presidentielle",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-11T20:31:18.572000Z",
+      "claim": "Grogneur passed 45,000 followers in ten days, and its video aimed at economist Gabriel Zucman passed 500,000 views.",
+      "evidence": "Sud Radio reports more than 45,000 followers in ten days and that the video targeting economist Gabriel Zucman passed 500,000 views.",
+      "id": "e03b7bf6c3d24d58e94e",
+      "source": "https://www.sudradio.fr/politique/lours-grogneur-la-peluche-ia-qui-bouscule-la-campagne-presidentielle",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-11T20:31:18.572000Z",
+      "claim": "The anonymous creator told France 2 he has not yet met Lisnard and said \"j'ai commencé à parler avec quelques personnes de son équipe\" and \"il n'y a jamais eu aucune demande de leur part, ils n'ont aucune intervention sur mes vidéos\".",
+      "evidence": "In the franceinfo report of 10 December on France 2's L'Oeil du 20 heures, the anonymous creator says he has never yet met Lisnard and both quoted French passages appear verbatim. The English translations are accurate.",
+      "id": "8e93478cc83b3f32b1d8",
+      "source": "https://www.franceinfo.fr/internet/reseaux-sociaux/presidentielle-2027-qui-se-cache-derriere-grogneur-l-ours-en-peluche-genere-par-ia-fan-de-david-lisnard-sur-les-reseaux-sociaux_8322327.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-11T20:31:18.572000Z",
+      "claim": "Sud Radio reported that nothing so far establishes a link between the creator and the mayor's team, which \"dément toute implication, tout en saluant l'efficacité du personnage\".",
+      "evidence": "Sud Radio says no element allows a link to be established at this stage and quotes the team's denial and praise of the character's effectiveness in the same words.",
+      "id": "1072037e3f723fd0eb13",
+      "source": "https://www.sudradio.fr/politique/lours-grogneur-la-peluche-ia-qui-bouscule-la-campagne-presidentielle",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-11T20:31:18.572000Z",
+      "claim": "France 24 wrote that \"rien ne permet d'affirmer un quelconque lien entre les deux\".",
+      "evidence": "The France 24 summary says that for now nothing allows any link between the two to be asserted; the quote and translation match.",
+      "id": "552de2cfebdd4c78ef01",
+      "source": "https://www.france24.com/fr/%C3%A9missions/info-ou-intox/20261202-bots-et-ours-lib%C3%A9ral-grogneur-david-lisnard-manipule-t-il-les-r%C3%A9seaux-sociaux",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-11T20:31:18.572000Z",
+      "claim": "The story states no link between Grogneur and the campaign as fact and does not praise or criticise the candidate in its own voice.",
+      "evidence": "The story says only that the account backs him and attributes every statement on a possible link to Sud Radio, France 24 or the creator. Characterisations of the videos and the campaign are attributed to the named outlets.",
+      "id": "0bfe502a4571c6439e0d",
+      "source": "https://www.sudradio.fr/politique/lours-grogneur-la-peluche-ia-qui-bouscule-la-campagne-presidentielle",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-11T20:31:18.572000Z",
+      "claim": "Article 50(4) requires deployers of an AI system generating deep fakes to disclose that the content is AI-generated or manipulated, with a limited duty for evidently artistic, creative, satirical, fictional or analogous works.",
+      "evidence": "The Service Desk text of Article 50(4) contains both quoted passages word for word; the satirical-work limitation restricts the duty to disclosing the existence of such content in a manner that does not hamper the display or enjoyment of the work.",
+      "id": "cb29466ff46b7420f087",
+      "source": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-11T20:31:18.572000Z",
+      "claim": "Article 3 defines a deep fake as AI content resembling existing persons, objects, places, entities or events that would falsely appear authentic or truthful, and excludes personal non-professional use from the definition of deployer.",
+      "evidence": "Article 3(60) gives the deep fake definition with the quoted wording, and Article 3(4) excludes use in the course of a personal non-professional activity from the definition of deployer.",
+      "id": "ca6727afa5035de7a943",
+      "source": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-3",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-11T20:31:18.572000Z",
+      "claim": "The Regulation applies from 2 August 2026, according to the consolidated text as at 27 July 2026.",
+      "evidence": "Article 113 on the Service Desk says the Regulation shall apply from 2 August 2026, with exceptions that do not cover Article 50, and the page states it is based on the consolidated version as at 27 July 2026.",
+      "id": "b8eb3d2baed464daec27",
+      "source": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-113",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-11T20:31:18.572000Z",
+      "claim": "The lead image shows David Lisnard in a mayor's tricolour sash speaking at a lectern marked Fête nationale in Cannes, with a city bus behind him.",
+      "evidence": "The Commons file shows Lisnard's speech on 14 July 2024; the image shows the tricolour sash, a lectern reading Fête nationale, a Palm Express city bus and a Mairie de Cannes sign.",
+      "id": "7cd93a44cfcab8e4920b",
+      "source": "https://commons.wikimedia.org/wiki/File:David_Lisnard_Discours_14_Juillet_2024.jpg",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-11T20:31:18.572000Z",
+      "claim": "The photo is by 321plq under CC BY 4.0 via Wikimedia Commons, cropped by uncanny.news.",
+      "evidence": "The Commons page names 321plq as author and licenses the file under CC BY 4.0. The original is 1,800 by 2,400 pixels and the lead image is a 1,800 by 1,350 crop.",
+      "id": "ca08b502fb21af122aad",
+      "source": "https://commons.wikimedia.org/wiki/File:David_Lisnard_Discours_14_Juillet_2024.jpg",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-11T20:31:18.572000Z",
+      "claim": "The listed source dates are 16 October, 15 November, 22 November, 2 December and 10 December 2026.",
+      "evidence": "ICI Azur is dated 16 October, the France 2 report 15 November, Le Journal du Dimanche 22 November, France 24 2 December, and franceinfo, Sud Radio and L'Express 10 December 2026.",
+      "id": "2672203e91c97f161a3b",
+      "source": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/presidentielle-2027-les-coulisses-de-l-acceleration-de-la-campagne-de-david-lisnard_8283962.html",
+      "verdict": "supported"
+    }
   ],
-  "findings": {},
+  "checker": "Claude Opus 5.5",
+  "checkerEffort": "high",
+  "events": [
+    "events/david-lisnard-ai-parody-campaign-videos/0001-draft.json",
+    "events/david-lisnard-ai-parody-campaign-videos/0002-review.json"
+  ],
+  "findings": {
+    "a6e81d09afe460630fa5": {
+      "claim": "The AI parody videos of Lisnard appear on his Instagram account (@davidlisnard).",
+      "evidence": "No linked source says the videos are posted on his Instagram account, and the account showed no posts without a login. Le Journal du Dimanche links the videos to his gain of Instagram followers, while France 2 says the clips are shared by accounts presenting themselves as his fans as part of a strategy launched by people around him, and ICI Azur says his team does not claim them.",
+      "flaggedAt": "2026-12-11T20:31:18.572000Z",
+      "id": "a6e81d09afe460630fa5",
+      "source": "https://www.instagram.com/davidlisnard/",
+      "verdict": "partly"
+    }
+  },
   "originalDate": "2026-10-16",
   "publishedDate": "2026-12-11",
   "sources": [

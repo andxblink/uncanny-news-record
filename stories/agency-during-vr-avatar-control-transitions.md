@@ -2,31 +2,36 @@
 
 In a 24-person UCL study, ratings of who controlled a VR character followed how each interview began, even after a hidden switch to or from playback.
 
-When control of a virtual human in VR secretly passed partway through a conversation between a live person and what participants were told was a computer, their average judgements of who was in control showed no detectable update. The judgements followed how each interview had begun: with a disclosure and an opening phase that matched it. The authors say the study cannot tell which of the two mattered more. That is the main finding of [Perceived Agency During Agent-Avatar Control Transitions in Virtual Reality](https://arxiv.org/abs/2611.12529v2), a preprint by Jingyi Zhang, Ruijun Sun, Klara Brandstätter, Nels Numan and Anthony Steed of University College London. It was first posted on 9 November 2026 and revised on 16 November, when the author list was expanded. It is posted on arXiv as a preprint.
+People in a virtual reality (VR) study were told at the start of each conversation whether a computer or a real person was controlling the animated character in front of them. When control then secretly switched partway through, their judgements of who was in control did not detectably change. The judgements followed how each interview had begun: with what participants were told and an opening that matched it. The authors say their design cannot tell which of those two mattered more.
+
+The study is [Perceived Agency During Agent-Avatar Control Transitions in Virtual Reality](https://arxiv.org/abs/2611.12529v2) by Jingyi Zhang, Ruijun Sun, Klara Brandstätter, Nels Numan and Anthony Steed of University College London. It is a preprint, a paper shared publicly before peer review, on arXiv, an open research archive. It was submitted on 9 November 2026 with two authors, appeared among new submissions in arXiv's [Human-Computer Interaction listing](https://arxiv.org/catchup/cs.HC/2026-11-10) on 10 November, and was revised on 16 November with three more authors.
 
 ## How the study worked
 
-Following common terminology, the authors call a human-controlled virtual human an avatar and a computer-controlled one an agent. According to the [paper](https://arxiv.org/pdf/2611.12529v2), 24 participants each took part in four interviews in VR, asking a virtual human five fixed questions. Before each interview they were told whether it was human- or computer-controlled, and the opening phase matched that disclosure. In two of the four conditions, control switched after the second answer, without warning.
+According to the [paper](https://arxiv.org/pdf/2611.12529v2), 24 people recruited through the lab's mailing list, an open day and posters (10 of them male, half aged 25 to 29) each held four short interviews in VR headsets. In each one they asked an animated "virtual human" the same five fixed questions, such as "What's something you're good at?" Before each interview they were told whether a human or a computer controlled it, and the opening matched what they were told. In two of the four interviews, control switched without warning after the second answer.
 
-There is an important caveat in the design. The "computer" was not an AI system. Its answers were pre-recorded performances by the lead experimenter, played back by the experimenter to simulate a computer. In human phases, the same experimenter controlled the virtual human live from another room, following the same scripts. The study therefore compared live and pre-recorded human performance, which the authors acknowledge as a limitation.
+There is an important catch. The "computer" was not an AI system. Its answers were recordings of the lead experimenter's own speech and movements, which she played back to imitate a computer. In the human parts, the same experimenter controlled the character live from another room, following the same scripts. The study therefore compared live and recorded human performance, which the authors list as a limitation.
 
 ## What it found
 
-In post-interaction questionnaires, perceived agency differed significantly across the four conditions. The conditions grouped by how they began: interviews that started under human control were rated as more human than those that started under computer control, whichever way control later went.
+After each interview, participants rated how human or computer-controlled the character's behaviour felt. The ratings split by how the interview began: interviews that started under human control were rated as significantly more human than those that started under computer control, whichever way control later went. Differences within each pair were not statistically significant, meaning they were too small to rule out chance.
 
-After the sessions, participants watched recordings of their interviews and moved a slider between "Computer Program" and "Real Human". Before this step they were told a switch might have happened. Only the always-human condition showed a significant rise in slider values from before to after the switch point. Neither condition with an actual switch did.
+Later, participants were told a switch might have happened and watched recordings of their interviews while moving a slider between "Computer Program" and "Real Human". Only the always-human interview showed a significant move towards "Real Human" after the switch point. Neither interview with a real switch did.
 
-Social judgements behaved differently. Likeability and co-presence were generally higher when human control came later in the interview and covered more of it. The authors conclude that prior beliefs and first impressions, which this design varied together, continued to shape perceived agency, while social evaluations responded more to the virtual human's actual behaviour.
+In follow-up interviews, participants named cues such as eye contact, pauses and movement. Fifteen read a lack of eye contact as a sign of a computer, and 13 read unexplained delays before answers as computer processing. Five said what they had been told could sway their judgement.
+
+Two other ratings behaved differently: how much participants liked the character, and co-presence, the sense of being together with someone. Both were generally higher when live human control came later in the interview and covered more of it. The authors conclude that first beliefs kept shaping who people thought was in control, while those social ratings tracked the character's actual behaviour more closely.
 
 ## Why it matters
 
-The authors point to hybrid systems already being explored, in which control of a virtual human can pass between software and a human operator, and to personalised agents that resemble real people and replicate their voices. If people anchor on how an interaction begins, a disclosure given once at the start may continue to shape what users believe after the real controller has changed.
+The authors point to systems in which control of a virtual human can pass between software and a human operator, and to personalised agents that look like real people and copy their voices. If people anchor on how an interaction begins, one statement at the start may keep shaping what users believe after the real controller has changed.
 
-The sample was small, all the virtual humans were female in appearance to match the experimenter's voice, and the live performances could not be fully standardised. The authors suggest testing a fully generated agent against live human control, where the behavioural difference would be larger.
+The study had 24 participants. All the characters looked female to match the experimenter's voice, and the live performances could not be fully standardised. The authors suggest testing a fully computer-generated character against live human control, where the difference in behaviour would be larger.
 
 ## Sources
 
-- [arXiv: Perceived Agency During Agent-Avatar Control Transitions in Virtual Reality](https://arxiv.org/abs/2611.12529v2), v1 9 November 2026, v2 16 November 2026
+- [arXiv: Perceived Agency During Agent-Avatar Control Transitions in Virtual Reality](https://arxiv.org/abs/2611.12529v2), v1 submitted 9 November 2026, v2 submitted 16 November 2026
+- [arXiv: Human-Computer Interaction, new submissions](https://arxiv.org/catchup/cs.HC/2026-11-10), 10 November 2026
 - [Zhang, Sun, Brandstätter, Numan, Steed: Perceived Agency During Agent-Avatar Control Transitions in Virtual Reality (PDF)](https://arxiv.org/pdf/2611.12529v2), 16 November 2026
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

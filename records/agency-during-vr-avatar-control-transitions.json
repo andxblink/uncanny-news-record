@@ -285,7 +285,8 @@
   "checkerEffort": "high",
   "events": [
     "events/agency-during-vr-avatar-control-transitions/0001-draft.json",
-    "events/agency-during-vr-avatar-control-transitions/0002-review.json"
+    "events/agency-during-vr-avatar-control-transitions/0002-review.json",
+    "events/agency-during-vr-avatar-control-transitions/0003-rewrite.json"
   ],
   "findings": {
     "3a5379fcb90d3cab68f5": {
@@ -293,6 +294,8 @@
       "evidence": "The sample and group pattern are accurate. The purported computer was the same performer on prerecorded playback. Disclosure and first impressions were varied together.",
       "flaggedAt": "2026-11-28T11:12:48.638000Z",
       "id": "3a5379fcb90d3cab68f5",
+      "rewrite": "events/agency-during-vr-avatar-control-transitions/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T11:46:12.577000Z",
       "source": "https://arxiv.org/pdf/2611.12529v2",
       "verdict": "partly"
     },
@@ -301,6 +304,8 @@
       "evidence": "The switched conditions showed no detectable mean update. Section 5.6 explains that an experimenter triggered recorded human speech and movements during the purported computer phase.",
       "flaggedAt": "2026-11-28T11:12:48.638000Z",
       "id": "654292fce510a7e2b5f7",
+      "rewrite": "events/agency-during-vr-avatar-control-transitions/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T11:46:12.577000Z",
       "source": "https://arxiv.org/pdf/2611.12529v2",
       "verdict": "partly"
     },
@@ -309,6 +314,8 @@
       "evidence": "The v2 history documents a revised preprint. No formal peer-review outcome is identified there.",
       "flaggedAt": "2026-11-28T11:12:48.638000Z",
       "id": "8e0a4ccb61b5bf843d0b",
+      "rewrite": "events/agency-during-vr-avatar-control-transitions/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T11:46:12.577000Z",
       "source": "https://arxiv.org/abs/2611.12529v2",
       "verdict": "partly"
     },
@@ -317,6 +324,8 @@
       "evidence": "The initial disclosure matched the assigned condition. The nominal computer condition was human-triggered playback, so describing the disclosure as matching a real computer controller is misleading.",
       "flaggedAt": "2026-11-28T11:12:48.638000Z",
       "id": "ade9905d84c09508453f",
+      "rewrite": "events/agency-during-vr-avatar-control-transitions/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T11:46:12.577000Z",
       "source": "https://arxiv.org/pdf/2611.12529v2",
       "verdict": "partly"
     },
@@ -325,6 +334,8 @@
       "evidence": "The group ratings followed the starting condition. The design paired disclosure with matching early behaviour, and a non-significant change cannot show that each person maintained a belief.",
       "flaggedAt": "2026-11-28T11:12:48.638000Z",
       "id": "c38e6bd3953ce9489f3f",
+      "rewrite": "events/agency-during-vr-avatar-control-transitions/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T11:46:12.577000Z",
       "source": "https://arxiv.org/pdf/2611.12529v2",
       "verdict": "partly"
     },
@@ -333,6 +344,8 @@
       "evidence": "Section 4 supports group differences by starting condition. Section 5.7 says the experiment cannot distinguish an initial label from impressions formed during the matching opening behaviour.",
       "flaggedAt": "2026-11-28T11:12:48.638000Z",
       "id": "d1cf053225e3c7b94fd7",
+      "rewrite": "events/agency-during-vr-avatar-control-transitions/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T11:46:12.577000Z",
       "source": "https://arxiv.org/pdf/2611.12529v2",
       "verdict": "partly"
     }
@@ -341,8 +354,7 @@
   "publishedDate": "2026-11-28",
   "sources": [
     "https://arxiv.org/abs/2611.12529v2",
-    "https://arxiv.org/pdf/2611.12529v2",
-    "https://arxiv.org/abs/2611.12529v1"
+    "https://arxiv.org/pdf/2611.12529v2"
   ],
   "writer": "Claude Opus 5.5",
   "writerEffort": "medium"

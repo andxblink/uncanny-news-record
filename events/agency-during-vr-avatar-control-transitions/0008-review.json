@@ -1,0 +1,239 @@
+{
+  "at": "2026-12-12T06:09:57.753000Z",
+  "capturedAt": "2026-12-12T06:10:01.737280Z",
+  "claims": [
+    {
+      "claim": "In VR, judgements of who controlled a virtual human followed how the interview began.",
+      "evidence": "The abstract reports that perceived agency was strongly influenced by the controller presented at the start of each interaction, with no evidence of updating after the control transitions. The task was an interview in VR, so the headline matches the finding.",
+      "id": "c38e6bd3953ce9489f3f",
+      "source": "https://arxiv.org/abs/2611.12529v2",
+      "verdict": "supported"
+    },
+    {
+      "claim": "In a 24-person UCL study, ratings of who controlled a VR character followed how each interview began, even after a hidden switch to or from playback.",
+      "evidence": "The paper reports 24 participants, all authors at University College London, and control transitions participants were not told about. The computer side was pre-recorded playback, and agency ratings grouped by the starting controller in both transition directions.",
+      "id": "3a5379fcb90d3cab68f5",
+      "source": "https://arxiv.org/pdf/2611.12529v2",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The prospective Berlin publication date is 12 December 2026.",
+      "evidence": "The process page says calendar publication dates follow the story byline, and the story's byline date is 12 December 2026.",
+      "id": "41922c79988d40c8782d",
+      "source": "https://uncanny.news/process/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The study first appeared publicly on 10 November 2026, in arXiv's Human-Computer Interaction new submissions.",
+      "evidence": "The cs.HC catch-up page for 10 November 2026 lists the paper in its new submissions section. The version history shows v1 was submitted on 9 November 2026, so 10 November is its first listing day.",
+      "id": "864a88f0d3587883e486",
+      "source": "https://arxiv.org/catchup/cs.HC/2026-11-10",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Before each interview, participants were told whether a human or a computer controlled the character, and the opening matched what they were told.",
+      "evidence": "The design section says a second experimenter told participants before each interaction whether the virtual human was human- or computer-controlled. The disclosed agency always matched the initial controller.",
+      "id": "e92e4fff0b4dcee02b56",
+      "source": "https://arxiv.org/pdf/2611.12529v2",
+      "verdict": "supported"
+    },
+    {
+      "claim": "After a secret switch partway through, judgements of who was in control did not detectably change; they followed how each interview began.",
+      "evidence": "The abstract states there was no evidence of updating following the control transitions and that the starting controller strongly shaped perceived agency. Participants were unaware of possible transitions during the interactions.",
+      "id": "01cf4707424ebc60b77a",
+      "source": "https://arxiv.org/abs/2611.12529v2",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The authors say their design cannot tell whether the disclosure or the matching opening mattered more.",
+      "evidence": "The discussion attributes the effect to the combined influence of the disclosure and the opening behaviour, and the future-work section says it remains unclear which of the two the belief depends on more. Disclosure and opening always matched in the design.",
+      "id": "18fad9b678dd9b6eceb1",
+      "source": "https://arxiv.org/pdf/2611.12529v2",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The preprint is by Jingyi Zhang, Ruijun Sun, Klara Brandstätter, Nels Numan and Anthony Steed of University College London.",
+      "evidence": "The v2 paper lists these five authors, all with a University College London affiliation, and gives the same title.",
+      "id": "375c0466939815e90a59",
+      "source": "https://arxiv.org/pdf/2611.12529v2",
+      "verdict": "supported"
+    },
+    {
+      "claim": "It was submitted on 9 November 2026 with two authors and revised on 16 November 2026 with three more authors.",
+      "evidence": "The v1 record lists only Jingyi Zhang and Anthony Steed, and the submission history shows v1 on 9 November 2026 and v2 on 16 November 2026. The v2 record lists five authors.",
+      "id": "4e09401be44438b525d6",
+      "source": "https://arxiv.org/abs/2611.12529v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The paper is a preprint on arXiv, shared before peer review.",
+      "evidence": "The record is an arXiv preprint with no journal reference, and the paper does not report peer-reviewed publication.",
+      "id": "3af911e30fdd1e5c8e84",
+      "source": "https://arxiv.org/abs/2611.12529v2",
+      "verdict": "supported"
+    },
+    {
+      "claim": "24 people recruited through the lab's mailing list, an open day and posters took part; 10 were male and half were aged 25 to 29.",
+      "evidence": "The participants section reports 24 participants, 10 male, recruited through the lab mailing list, the lab open day and posters. The modal age band was 25 to 29 with 12 people, which is half.",
+      "id": "a27fe3571753f79253b9",
+      "source": "https://arxiv.org/pdf/2611.12529v2",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Each participant held four interviews in VR headsets, asking the same five fixed questions, including \"What's something you're good at?\"",
+      "evidence": "The within-subject design had four conditions, one interview each, using Meta Quest Pro headsets. Participants could ask only five predefined questions in a fixed order, the second being \"What's something you're good at?\".",
+      "id": "d30d47430d24d9e66bcf",
+      "source": "https://arxiv.org/pdf/2611.12529v2",
+      "verdict": "supported"
+    },
+    {
+      "claim": "In two of the four interviews control switched without warning after the second answer.",
+      "evidence": "Two of the four conditions involved a transition, agent to avatar and avatar to agent. The paper says the transition always came after the virtual human finished its answer to the second question.",
+      "id": "827f9ad08a303c6f2b71",
+      "source": "https://arxiv.org/pdf/2611.12529v2",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The \"computer\" was not an AI system but recordings of the lead experimenter's own speech and movements, played back by her to imitate a computer.",
+      "evidence": "The agent phases used a Wizard-of-Oz method in which the experimenter played pre-recorded answers voiced by the female lead experimenter. The paper describes the playback as replayed speech and movement from a real human performance and names cloning the experimenter's voice and movements as beyond its scope.",
+      "id": "8d6b78290f7bf736c53f",
+      "source": "https://arxiv.org/pdf/2611.12529v2",
+      "verdict": "supported"
+    },
+    {
+      "claim": "In the human parts, the same experimenter controlled the character live from another room, following the same scripts.",
+      "evidence": "The lead experimenter controlled the avatar directly through a headset in a separate room and followed the same scripts as the recordings.",
+      "id": "8c9a3a1b2a868f846b5f",
+      "source": "https://arxiv.org/pdf/2611.12529v2",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The study compared live and recorded human performance, which the authors list as a limitation.",
+      "evidence": "The limitations section states that the study compared real-time and pre-recorded human performances rather than real-time human and fully computer-generated behaviour.",
+      "id": "ba2d63f2bb885a64da69",
+      "source": "https://arxiv.org/pdf/2611.12529v2",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Interviews that started under human control were rated significantly more human than those that started under computer control, whichever way control later went.",
+      "evidence": "Post hoc tests on the perceived agency questionnaire were significant for C1 versus C3, C1 versus C4, C2 versus C3 and C2 versus C4. Each comparison pairs a condition that began computer-controlled with one that began human-controlled.",
+      "id": "bd265e98ff66325e8ddf",
+      "source": "https://arxiv.org/pdf/2611.12529v2",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Differences within each pair were not statistically significant.",
+      "evidence": "The discussion states that neither within-group comparison, always-computer versus computer-to-human or human-to-computer versus always-human, was significant.",
+      "id": "cf0dbdda8d947a0eefe7",
+      "source": "https://arxiv.org/pdf/2611.12529v2",
+      "verdict": "supported"
+    },
+    {
+      "claim": "When later rating recordings with a slider between \"Computer Program\" and \"Real Human\", only the always-human interview moved significantly towards \"Real Human\" after the switch point; neither switched interview did.",
+      "evidence": "In Phase II participants were told a switch might have happened and moved a slider labelled with those two ends. Only C4, split at the third question where switches occurred in the other conditions, rose significantly from before to after; C2 and C3 did not change significantly.",
+      "id": "4080ceace858053d12dd",
+      "source": "https://arxiv.org/pdf/2611.12529v2",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Fifteen participants read a lack of eye contact as a sign of a computer.",
+      "evidence": "The interview results state that a lack of eye contact indicated an agent for 15 participants.",
+      "id": "5bc69530739086837123",
+      "source": "https://arxiv.org/pdf/2611.12529v2",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Thirteen read unexplained delays before answers as computer processing.",
+      "evidence": "The response timing paragraph says empty or unexplained delays before answers were interpreted as computer processing by 13 participants.",
+      "id": "6bcb34c38c12d6e2e838",
+      "source": "https://arxiv.org/pdf/2611.12529v2",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Five participants said what they had been told could sway their judgement.",
+      "evidence": "The prior information paragraph reports that five participants mentioned the earlier disclosure could influence their judgements.",
+      "id": "94bdf86f04b82a85636f",
+      "source": "https://arxiv.org/pdf/2611.12529v2",
+      "verdict": "supported"
+    },
+    {
+      "claim": "In the interviews participants named cues such as eye contact, pauses and movement.",
+      "evidence": "The interview section reports body movement, facial expression, gaze and eye behaviour, and response timing as frequently mentioned cues.",
+      "id": "02fe7d0f23bc767316de",
+      "source": "https://arxiv.org/pdf/2611.12529v2",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Likeability and co-presence were generally higher when live human control came later and covered more of the interview.",
+      "evidence": "The abstract says social evaluations including likeability and co-presence were generally higher where human control occurred later and covered a greater proportion of the interaction.",
+      "id": "51badca956dcc71e56dd",
+      "source": "https://arxiv.org/abs/2611.12529v2",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The authors conclude first beliefs kept shaping perceived control, while the social ratings tracked actual behaviour more closely.",
+      "evidence": "The abstract concludes that prior beliefs and first impressions continued to shape perceived agency, whereas social evaluations were more sensitive to the virtual human's actual behaviour.",
+      "id": "bac049046fa13159b5c4",
+      "source": "https://arxiv.org/abs/2611.12529v2",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The authors point to systems where control passes between software and a human operator, and to personalised agents that look like real people and copy their voices.",
+      "evidence": "The introduction cites a hybrid control system where a human operator can take over virtual humans, and personalised embodied agents that resemble people and replicate their voices for meetings.",
+      "id": "f89c2f3d58e827e6e796",
+      "source": "https://arxiv.org/pdf/2611.12529v2",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The authors leave open whether a human-control claim not backed by the opening would be revised more easily.",
+      "evidence": "The future-work section asks whether a human-control disclosure unsupported by the initial interaction would produce a belief more easily revised by later cues.",
+      "id": "25ce9dab00ae7738ab51",
+      "source": "https://arxiv.org/pdf/2611.12529v2",
+      "verdict": "supported"
+    },
+    {
+      "claim": "All the characters looked female to match the experimenter's voice.",
+      "evidence": "The paper says all four virtual humans were female in appearance because the recordings were voiced by the female lead experimenter.",
+      "id": "9c5ff2318b33e67824df",
+      "source": "https://arxiv.org/pdf/2611.12529v2",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The live performances could not be fully standardised.",
+      "evidence": "The limitations state that human-controlled interactions could not be standardised across participants despite shared scripts.",
+      "id": "87473e01da00aab2a25f",
+      "source": "https://arxiv.org/pdf/2611.12529v2",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The authors suggest testing a fully computer-generated character against live human control, where the behavioural difference would be larger.",
+      "evidence": "The future-work section proposes comparing a fully generated agent with real-time human control to see whether judgements stay anchored when the behavioural difference is larger.",
+      "id": "c34ae23a2310ee304655",
+      "source": "https://arxiv.org/pdf/2611.12529v2",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Image alt: seen from behind, a person wearing a VR headset raises a hand controller in front of a dark screen.",
+      "evidence": "The lead image shows a person from behind wearing a headset strap and raising a controller in front of a dark screen, matching the file's own description.",
+      "id": "f22ffdb019e0949a5f51",
+      "source": "https://commons.wikimedia.org/wiki/File:InclusiveGameLab_Person-Playing-Virtual-Reality_10_CC-BY-SA.jpg",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Image credit: InclusiveGameLab Person-Playing-Virtual-Reality 10 CC-BY-SA.jpg by InclusiveGameLab, CC BY-SA 4.0, resized.",
+      "evidence": "The Commons file page names InclusiveGameLab as author and CC BY-SA 4.0 as licence. The published image has the same framing and aspect ratio at a smaller size, consistent with resizing.",
+      "id": "7c8e59e97ae1d8da6c27",
+      "source": "https://commons.wikimedia.org/wiki/File:InclusiveGameLab_Person-Playing-Virtual-Reality_10_CC-BY-SA.jpg",
+      "verdict": "supported"
+    }
+  ],
+  "decision": "PASS",
+  "effort": "high",
+  "kind": "review",
+  "model": "Claude Opus 5.5",
+  "publicMarkdownSHA256": "3d51c753a491603761fd36f86b4773f9c751ce46939a9e44b0eac1b86af229d6",
+  "retractions": {},
+  "role": "Checker",
+  "story": "agency-during-vr-avatar-control-transitions",
+  "terms": "CC BY 4.0 for original editorial text and data. Third-party quotations retain their original rights."
+}

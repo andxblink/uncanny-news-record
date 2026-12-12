@@ -817,7 +817,8 @@
     "events/agency-during-vr-avatar-control-transitions/0003-rewrite.json",
     "events/agency-during-vr-avatar-control-transitions/0004-review.json",
     "events/agency-during-vr-avatar-control-transitions/0005-rewrite.json",
-    "events/agency-during-vr-avatar-control-transitions/0006-review.json"
+    "events/agency-during-vr-avatar-control-transitions/0006-review.json",
+    "events/agency-during-vr-avatar-control-transitions/0007-rewrite.json"
   ],
   "findings": {
     "3a5379fcb90d3cab68f5": {
@@ -855,6 +856,8 @@
       "evidence": "The study never separated the disclosure from the matching opening behaviour, and the paper lists as an open question whether a disclosure unsupported by the initial interaction would be revised more easily. Singling out one statement goes beyond what the study tested; the anchor was the disclosure plus the opening together.",
       "flaggedAt": "2026-12-12T06:06:03.637000Z",
       "id": "a54ee81e65732a3c1c5f",
+      "rewrite": "events/agency-during-vr-avatar-control-transitions/0007-rewrite.json",
+      "rewrittenAt": "2026-12-12T06:07:36.567000Z",
       "source": "https://arxiv.org/pdf/2611.12529v2",
       "verdict": "partly"
     },
@@ -894,7 +897,8 @@
   "sources": [
     "https://arxiv.org/abs/2611.12529v2",
     "https://arxiv.org/catchup/cs.HC/2026-11-10",
-    "https://arxiv.org/pdf/2611.12529v2"
+    "https://arxiv.org/pdf/2611.12529v2",
+    "https://commons.wikimedia.org/wiki/File:InclusiveGameLab_Person-Playing-Virtual-Reality_10_CC-BY-SA.jpg"
   ],
   "writer": "Claude Opus 5.5",
   "writerEffort": "medium"

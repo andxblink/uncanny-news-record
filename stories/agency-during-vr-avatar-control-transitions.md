@@ -24,7 +24,7 @@ Two other ratings behaved differently: how much participants liked the character
 
 ## Why it matters
 
-The authors point to systems in which control of a virtual human can pass between software and a human operator, and to personalised agents that look like real people and copy their voices. If people anchor on how an interaction begins, one statement at the start may keep shaping what users believe after the real controller has changed.
+The authors point to systems in which control of a virtual human can pass between software and a human operator, and to personalised agents that look like real people and copy their voices. In this study, what people were told at the start always matched how the interaction first behaved, and that pairing kept shaping their judgements after the real controller had changed. The authors leave open whether a claim of human control that the first moments of an interaction do not back up would be revised more easily.
 
 The study had 24 participants. All the characters looked female to match the experimenter's voice, and the live performances could not be fully standardised. The authors suggest testing a fully computer-generated character against live human control, where the difference in behaviour would be larger.
 

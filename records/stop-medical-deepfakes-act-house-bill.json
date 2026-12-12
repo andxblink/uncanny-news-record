@@ -1,7 +1,251 @@
 {
-  "assessments": [],
+  "assessments": [
+    {
+      "checkedAt": "2026-12-12T06:16:29.312000Z",
+      "claim": "Stop Medical Deepfakes Act: US House bill targets AI replicas of real doctors",
+      "evidence": "The posted bill carries the short title Stop Medical Deepfakes Act and bars physician impersonation through AI digital replicas of licensed physicians. The bill status record confirms it is a House bill.",
+      "id": "6322086630970f3ba579",
+      "source": "https://debbiedingell.house.gov/UploadedFiles/12.10_Stop_Medical_Deepfakes_Act.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:16:29.312000Z",
+      "claim": "H.R. 11337 would bar AI replicas of real physicians in health ads and advice without their written consent. It has only been introduced.",
+      "evidence": "The status record lists H.R. 11337 with only introduction and committee referral as actions. The posted text prohibits physician impersonation in medical advertising and health information, with an exception for content authorized in writing by the physician.",
+      "id": "fd4546d834acf58c9c58",
+      "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11337.xml",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:16:29.312000Z",
+      "claim": "The prospective Berlin publication date is 12 December 2026.",
+      "evidence": "The process page carries a Berlin dateline and says calendar publication dates follow the story byline. The story's byline date is 12 December 2026, the planned publication day.",
+      "id": "4c2701a05436b16b50c1",
+      "source": "https://uncanny.news/process/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:16:29.312000Z",
+      "claim": "The underlying event, the bill's introduction and announcement, took place on 10 December 2026.",
+      "evidence": "The status record gives an introduced date of 10 December 2026, and the press release is dated the same day.",
+      "id": "8e0df3a4b3a0d7212510",
+      "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11337.xml",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:16:29.312000Z",
+      "claim": "The bill was introduced in the US House on 10 December 2026.",
+      "evidence": "The record shows origin chamber House and introduced date 2026-12-10, with an 'Introduced in House' action that day.",
+      "id": "2a00a4b4e540e213f4cf",
+      "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11337.xml",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:16:29.312000Z",
+      "claim": "Representative Debbie Dingell, a Democrat from Michigan, announced the Stop Medical Deepfakes Act that day.",
+      "evidence": "The release, dated Washington, D.C., 10 December 2026, says Rep. Debbie Dingell (D-MI-06) introduced the Stop Medical Deepfakes Act.",
+      "id": "c637560ecbd4f9d265a2",
+      "source": "https://debbiedingell.house.gov/news/documentsingle.aspx?DocumentID=7671",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:16:29.312000Z",
+      "claim": "The bill status record lists it as H.R. 11337, with Dingell as sole sponsor and no cosponsors.",
+      "evidence": "The record names bill number 11337, type HR, 119th Congress, with one sponsor, Rep. Dingell, Debbie [D-MI-6], and no cosponsor entries.",
+      "id": "9775413217d935cd8a15",
+      "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11337.xml",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:16:29.312000Z",
+      "claim": "It was referred to the House Committee on Energy and Commerce.",
+      "evidence": "The latest action, dated 10 December 2026, reads 'Referred to the House Committee on Energy and Commerce.'",
+      "id": "073ee2f0d748563965ca",
+      "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11337.xml",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:16:29.312000Z",
+      "claim": "It has only been introduced and is not law.",
+      "evidence": "The only actions recorded are introduction and referral on 10 December 2026; no committee, floor or enactment action appears.",
+      "id": "328700142eee2172bdf1",
+      "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11337.xml",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:16:29.312000Z",
+      "claim": "The bill would make it unlawful to use an AI-made replica of a real doctor's face or voice to sell health products or give health information without the doctor's written consent.",
+      "evidence": "Section 2(a) bars physician impersonation tied to advertising or selling medical products or services, or to providing medical or health-related information. A digital replica is audio, visual or audiovisual content, and section 2(c)(3) exempts content authorized in writing by the physician.",
+      "id": "7c292429f6ef5bde2d2f",
+      "source": "https://debbiedingell.house.gov/UploadedFiles/12.10_Stop_Medical_Deepfakes_Act.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:16:29.312000Z",
+      "claim": "As of 12 December, the official printed text was not yet published on GovInfo.",
+      "evidence": "On 12 December the status record listed no text versions, and the expected GovInfo bulk file for the introduced version returned not found.",
+      "id": "04e74412e5cfd348cb57",
+      "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11337.xml",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:16:29.312000Z",
+      "claim": "Dingell's office posted a copy of the bill text with the release; the bill number is left blank in that copy and its long title matches the official title in the bill status record.",
+      "evidence": "The release links to the bill text. The PDF shows 'H. R.' followed by a blank line, and its long title is word for word the official title as introduced in the status record.",
+      "id": "30e0156c7a11bd6ca3a2",
+      "source": "https://debbiedingell.house.gov/UploadedFiles/12.10_Stop_Medical_Deepfakes_Act.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:16:29.312000Z",
+      "claim": "A 'digital replica' is audio or video 'generated or substantially modified using artificial intelligence to realistically depict an identifiable individual engaging in speech or conduct that did not occur'.",
+      "evidence": "Section 2(g)(3) defines a digital replica as audio, visual or audiovisual content with exactly the quoted wording.",
+      "id": "88b616b0e4a85f6d970a",
+      "source": "https://debbiedingell.house.gov/UploadedFiles/12.10_Stop_Medical_Deepfakes_Act.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:16:29.312000Z",
+      "claim": "'Physician impersonation' means a replica of a real doctor that falsely shows them endorsing a product, service or treatment, giving medical advice or taking part in a clinical or professional communication.",
+      "evidence": "Section 2(g)(5) defines the term as using a digital replica of a covered individual in a way that falsely represents them doing any of those three things.",
+      "id": "04d7dd9f5fab3d6ff0a9",
+      "source": "https://debbiedingell.house.gov/UploadedFiles/12.10_Stop_Medical_Deepfakes_Act.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:16:29.312000Z",
+      "claim": "It would forbid anyone to knowingly, recklessly or negligently create or spread such content in connection with selling medical products or services, or giving medical or health-related information.",
+      "evidence": "Section 2(a) says a person may not knowingly, recklessly or negligently create, distribute or materially contribute to distributing such content in connection with those two uses.",
+      "id": "7e3a0bf3bec083029d6b",
+      "source": "https://debbiedingell.house.gov/UploadedFiles/12.10_Stop_Medical_Deepfakes_Act.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:16:29.312000Z",
+      "claim": "The release speaks of 'doctors, physicians, and other medical professionals'.",
+      "evidence": "The release's first paragraph uses exactly that phrase to describe who would be protected from impersonation.",
+      "id": "fa74c50e79abbf126c08",
+      "source": "https://debbiedingell.house.gov/news/documentsingle.aspx?DocumentID=7671",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:16:29.312000Z",
+      "claim": "The text defines covered people as licensed physicians: doctors of osteopathic or allopathic medicine and those with an equivalent degree, which is narrower than the release suggests.",
+      "evidence": "Section 2(g)(2) defines a covered individual as a licensed physician, including DOs, MDs and people with an equivalent degree eligible for an ACGME-accredited residency. Other medical professionals are not named.",
+      "id": "4479796044b82a7a31c9",
+      "source": "https://debbiedingell.house.gov/UploadedFiles/12.10_Stop_Medical_Deepfakes_Act.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:16:29.312000Z",
+      "claim": "Content authorized in writing by the doctor is allowed, as is clearly labelled satire, parody or fiction no reasonable person would believe is real, and news reporting or academic research disclosed as synthetic.",
+      "evidence": "Section 2(c) lists those three exceptions in the stated terms, covering bona fide news reporting and academic research.",
+      "id": "2c23ea59889eb130b8c4",
+      "source": "https://debbiedingell.house.gov/UploadedFiles/12.10_Stop_Medical_Deepfakes_Act.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:16:29.312000Z",
+      "claim": "Platforms would need a clear AI-generated label and a not-medical-advice statement on doctor replicas, and must remove violating content they know or should have known about.",
+      "evidence": "Section 2(b) requires a clear and conspicuous AI-generated disclosure, a statement that the content is not medical advice unless a covered individual provided it, and removal of apparently violating content the provider actually knew or reasonably should have known about.",
+      "id": "2f71ae6ccefb9c028b2f",
+      "source": "https://debbiedingell.house.gov/UploadedFiles/12.10_Stop_Medical_Deepfakes_Act.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:16:29.312000Z",
+      "claim": "The FTC would treat violations as unfair or deceptive practices under the FTC Act, with that law's penalties.",
+      "evidence": "Section 2(d) treats a violation as breaching an FTC rule on unfair or deceptive acts or practices and subjects violators to the FTC Act's penalties. The release says the same.",
+      "id": "cc4377aa71ac13afd34e",
+      "source": "https://debbiedingell.house.gov/UploadedFiles/12.10_Stop_Medical_Deepfakes_Act.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:16:29.312000Z",
+      "claim": "People who suffer bodily, psychological or financial harm can sue the platform for damages, as can legal representatives of minors, disabled people and people who died.",
+      "evidence": "Section 2(e) lets injured persons, or legal representatives of minors, disabled persons or people who die, sue the interactive computer service provider in federal court for compensatory and punitive damages.",
+      "id": "9852def5b051bb0b867d",
+      "source": "https://debbiedingell.house.gov/UploadedFiles/12.10_Stop_Medical_Deepfakes_Act.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:16:29.312000Z",
+      "claim": "The bill voids pre-dispute arbitration agreements for these disputes.",
+      "evidence": "Section 2(f) makes predispute arbitration agreements and joint-action waivers invalid and unenforceable for disputes under the Act.",
+      "id": "8b58829fa038025b64e3",
+      "source": "https://debbiedingell.house.gov/UploadedFiles/12.10_Stop_Medical_Deepfakes_Act.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:16:29.312000Z",
+      "claim": "According to the release, the American Medical Association endorses the bill, and the release names no other backers.",
+      "evidence": "The release says the legislation is endorsed by the American Medical Association and names no other supporting organization.",
+      "id": "126e15a4d0ad6de30c98",
+      "source": "https://debbiedingell.house.gov/news/documentsingle.aspx?DocumentID=7671",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:16:29.312000Z",
+      "claim": "AMA CEO John Whyte calls for 'protecting physicians' identities against misuse' and says: 'Patients deserve to know that the physician providing health information is who they claim to be, not a fraudulent impersonation.'",
+      "evidence": "The release quotes AMA CEO John Whyte, MD, MPH, with both passages word for word.",
+      "id": "d497db6ac748dcd9856a",
+      "source": "https://debbiedingell.house.gov/news/documentsingle.aspx?DocumentID=7671",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:16:29.312000Z",
+      "claim": "Dingell's release recalls her role in the TAKE IT DOWN Act, the 2025 law against publishing intimate images without consent, including AI fakes.",
+      "evidence": "The public law text, approved 19 May 2025, criminalizes publishing nonconsensual intimate images and digital forgeries. The release says that last year Dingell helped lead the act.",
+      "id": "19e19c59871d1e7f210f",
+      "source": "https://www.govinfo.gov/bulkdata/PLAW/119/public/PLAW-119publ12.xml",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:16:29.312000Z",
+      "claim": "Uncanny covered the TAKE IT DOWN Act on 11 December.",
+      "evidence": "The linked Uncanny story on the TAKE IT DOWN Act carries a publication date of 11 December 2026.",
+      "id": "f75f523de448ed08d7ae",
+      "source": "https://uncanny.news/stories/us-take-it-down-act-platform-removal-duty/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:16:29.312000Z",
+      "claim": "South Korea's Ministry of Food and Drug Safety said on 26 November that from 27 November ads suggesting AI-made fake experts such as doctors recommend foods, medicines or cosmetics are banned, with medical devices following on 10 December.",
+      "evidence": "The ministry's 26 November 2026 press release, attached to the notice, says the ban on ads implying AI fake experts such as doctors endorse products starts 27 November for foods, drugs, quasi-drugs and cosmetics, and 10 December for medical devices.",
+      "id": "9a10c15773557d09b3a0",
+      "source": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50527",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:16:29.312000Z",
+      "claim": "Violations bring suspensions of business, sales or advertising, starting with a 15-day business suspension for a first food offence.",
+      "evidence": "The attached release lists business suspension, sales suspension or advertising suspension as penalties. Under the food labelling and advertising rule, a first offence brings a 15-day business suspension.",
+      "id": "1a4d3d98c6119123af0f",
+      "source": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50527",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:16:29.312000Z",
+      "claim": "Official portrait of Representative Debbie Dingell, with shoulder-length blond hair and a pearl necklace, in front of a blue backdrop.",
+      "evidence": "The lead image is a crop of the Commons file described as Dingell's official portrait. It shows her with blond hair falling to her shoulders and a multi-strand pearl necklace against a blue backdrop.",
+      "id": "716a55646ef83f0d6d99",
+      "source": "https://commons.wikimedia.org/wiki/File:Debbie_Dingell_Official_Headshot.jpg",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:16:29.312000Z",
+      "claim": "U.S. House of Representatives, official portrait, public domain, via Wikimedia Commons (cropped).",
+      "evidence": "The Commons page names the author as the U.S. House of Representatives and tags the image as a public-domain work of the US Congress. The story uses a crop of it.",
+      "id": "38c4fbe677af141c8255",
+      "source": "https://commons.wikimedia.org/wiki/File:Debbie_Dingell_Official_Headshot.jpg",
+      "verdict": "supported"
+    }
+  ],
+  "checker": "Claude Opus 5.5",
+  "checkerEffort": "high",
   "events": [
-    "events/stop-medical-deepfakes-act-house-bill/0001-draft.json"
+    "events/stop-medical-deepfakes-act-house-bill/0001-draft.json",
+    "events/stop-medical-deepfakes-act-house-bill/0002-review.json"
   ],
   "findings": {},
   "originalDate": "2026-12-10",

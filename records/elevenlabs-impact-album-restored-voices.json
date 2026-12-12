@@ -1,7 +1,275 @@
 {
-  "assessments": [],
+  "assessments": [
+    {
+      "checkedAt": "2026-12-12T06:15:45.856000Z",
+      "claim": "ElevenLabs releases an album sung by seven musicians in AI-made voices",
+      "evidence": "The ElevenLabs post announces Impact Album, Volume 1, with seven musicians whose voices were restored or created with the company's technology.",
+      "id": "db2c10e24849f48b36eb",
+      "source": "https://elevenlabs.io/blog/impact-album",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:15:45.856000Z",
+      "claim": "Seven musicians who lost their voices, or never had one, sing on an ElevenLabs album. The account is the company's own.",
+      "evidence": "The post describes the album as made by artists who have lost, or have never had, their voices, and names seven of them. The story correctly sources this account to ElevenLabs.",
+      "id": "1b686eb1855e07445679",
+      "source": "https://elevenlabs.io/blog/impact-album",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:15:45.856000Z",
+      "claim": "The prospective Berlin publication date is 12 December 2026.",
+      "evidence": "The process page says a story's calendar publication date follows its byline, and the story's byline date is 12 December 2026, matching the planned release day.",
+      "id": "cd023880208db5c569cf",
+      "source": "https://uncanny.news/process/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:15:45.856000Z",
+      "claim": "The ElevenLabs announcement was published on 11 December 2026.",
+      "evidence": "The post shows a publication date of 11 December 2026, and its page metadata gives the same date.",
+      "id": "3223bc3dd04abf3f32c6",
+      "source": "https://elevenlabs.io/blog/impact-album",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:15:45.856000Z",
+      "claim": "ElevenLabs released \"Impact Album, Volume 1\" on 11 December 2026, and anyone can listen to it on ElevenMusic.",
+      "evidence": "The post, dated 11 December 2026, says the company is releasing the album today and that it is available for anyone to listen to on ElevenMusic.",
+      "id": "a0d43aefb712ebf59551",
+      "source": "https://elevenlabs.io/blog/impact-album",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:15:45.856000Z",
+      "claim": "Seven musicians sing on the album, all of whom lost their voices to illness or never had one.",
+      "evidence": "The landing page lists seven tracks by seven artists and says they lost their voices to ALS, cancer or cerebral palsy. The post adds that one of them, Abdi Omar, never had a voice of his own.",
+      "id": "c002ab45f39c11cca86e",
+      "source": "https://elevenlabs.io/impact-album",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:15:45.856000Z",
+      "claim": "The ElevenLabs Impact Program, the company says, gives people with permanent voice loss free, lifetime access to voice restoration.",
+      "evidence": "The November post says that through its 1 Million Voices program ElevenLabs provides free, lifetime access to voice restoration for people living with permanent voice loss, applied for through the Impact Program.",
+      "id": "9d62bdde7f30a27415d9",
+      "source": "https://elevenlabs.io/blog/impact-nyc-summit",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:15:45.856000Z",
+      "claim": "Richard Cave, a speech and language therapist and researcher at University College London, leads the program's healthcare work.",
+      "evidence": "The post describes Cave as a speech language therapist and researcher at University College London who runs the healthcare division of the Impact Program.",
+      "id": "edb9358777122d33a743",
+      "source": "https://elevenlabs.io/blog/impact-album",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:15:45.856000Z",
+      "claim": "MIT Technology Review describes Cave as a consultant for ElevenLabs.",
+      "evidence": "The MIT Technology Review article says Cave is also a consultant for ElevenLabs.",
+      "id": "7eaa69df170f3fc99cf2",
+      "source": "https://www.technologyreview.com/2026/02/13/1132913/als-stole-this-musicians-voice-ai-sing/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:15:45.856000Z",
+      "claim": "Patrick Darling sang in the Irish folk group The Ceili House Band and was diagnosed with motor neuron disease at 29; MIT Technology Review names it as ALS.",
+      "evidence": "The ElevenLabs post says Darling sang in The Ceili House Band and was diagnosed with motor neuron disease at 29. MIT Technology Review says he was diagnosed with amyotrophic lateral sclerosis at 29.",
+      "id": "3fd6c002d37a37887683",
+      "source": "https://www.technologyreview.com/2026/02/13/1132913/als-stole-this-musicians-voice-ai-sing/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:15:45.856000Z",
+      "claim": "Abdi Omar, a British-Somali rapper living with cerebral palsy, never had a voice of his own and designed one with the Voice Design tool rather than copying a recording.",
+      "evidence": "The post calls Omar a British-Somali artist with cerebral palsy who has never had a voice and crafted one with ElevenLabs Voice Design, and says he rapped with it at Lincoln Center.",
+      "id": "e745a6c41c7b162651a2",
+      "source": "https://elevenlabs.io/blog/impact-album",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:15:45.856000Z",
+      "claim": "Greg Kellner, a music educator, could no longer sing or play guitar after surgery for a brain tumour in 2019.",
+      "evidence": "The post says Kellner, a music educator, was left unable to sing or play guitar after surgery for a brain tumor in 2019.",
+      "id": "f741452ce04c0a3644a1",
+      "source": "https://elevenlabs.io/blog/impact-album",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:15:45.856000Z",
+      "claim": "Felipe Rodríguez, a retired eye doctor from Bogotá, was diagnosed with ALS in 2021.",
+      "evidence": "The post describes Rodríguez as a retired ophthalmologist from Bogotá, Colombia, diagnosed with ALS in 2021.",
+      "id": "0e072d46fd7394e6884a",
+      "source": "https://elevenlabs.io/blog/impact-album",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:15:45.856000Z",
+      "claim": "Barbara Bergin, a retired surgeon and bluegrass singer-songwriter from Austin, Texas, lost her voice to ALS.",
+      "evidence": "The post describes Bergin as a retired surgeon from Austin, Texas, and a bluegrass singer-songwriter who lost her voice to ALS.",
+      "id": "6c737c0cba2f86d51977",
+      "source": "https://elevenlabs.io/blog/impact-album",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:15:45.856000Z",
+      "claim": "Alexis Nova, a Venezuelan pop singer living in Bogotá, was diagnosed with ALS in 2024.",
+      "evidence": "The post says Nova is a pop singer-songwriter from Venezuela who now lives in Bogotá and was diagnosed with ALS in 2024.",
+      "id": "84e29e58ad8e18919907",
+      "source": "https://elevenlabs.io/blog/impact-album",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:15:45.856000Z",
+      "claim": "Masatane Muto performs as EYE VDJ MASA, lives with ALS and composes with eye-tracking technology.",
+      "evidence": "The post says Muto performs as EYE VDJ MASA, lives with ALS and uses eye-tracking technology to compose music.",
+      "id": "644c716d42781d0212ac",
+      "source": "https://elevenlabs.io/blog/impact-album",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:15:45.856000Z",
+      "claim": "ALS is a form of motor neuron disease in which people eventually lose control of their muscles, including those used to speak.",
+      "evidence": "MIT Technology Review explains that ALS is a type of motor neuron disease and that people with it eventually lose the ability to control their muscles, including those that let them speak.",
+      "id": "080abc7d887a97478438",
+      "source": "https://www.technologyreview.com/2026/02/13/1132913/als-stole-this-musicians-voice-ai-sing/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:15:45.856000Z",
+      "claim": "For most singers the voice is a clone built from a few minutes of their old recordings, as the landing page puts it.",
+      "evidence": "The landing page says each artist created a digital copy of their own speaking and singing voice from just a few minutes of old recordings. The story rightly limits this to most singers, since Omar designed his voice.",
+      "id": "396792682225c5bbce07",
+      "source": "https://elevenlabs.io/impact-album",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:15:45.856000Z",
+      "claim": "ElevenLabs says it rebuilt Muto's singing voice from recordings of him speaking.",
+      "evidence": "The post says ElevenLabs recreated Muto's singing voice from recordings of him speaking.",
+      "id": "b5f373998995e2f099ed",
+      "source": "https://elevenlabs.io/blog/impact-album",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:15:45.856000Z",
+      "claim": "Cave said that \"if their recordings were not perfectly in tune, neither is the singing voice clone.\"",
+      "evidence": "The quote appears word for word in the post, attributed to Cave, in an article written by the company's blog editor.",
+      "id": "1bd1d791f82b85d107fc",
+      "source": "https://elevenlabs.io/blog/impact-album",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:15:45.856000Z",
+      "claim": "ElevenLabs says Darling became the first person to record at London's Abbey Road Studios with a synthetic singing voice.",
+      "evidence": "The post says Darling recently became the first person to record at Abbey Road with a synthetic singing voice. The story correctly presents this as the company's unverified claim.",
+      "id": "63204abcb128f6946898",
+      "source": "https://elevenlabs.io/blog/impact-album",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:15:45.856000Z",
+      "claim": "No independent reporting on the album itself was found.",
+      "evidence": "A search found only coverage that restates the company's account, such as this Japanese news piece attributing its facts to ElevenLabs, plus a partner charity's note and aggregator excerpts. None adds independent reporting on the album.",
+      "id": "677758e14b650f3ce3c3",
+      "source": "https://innovatopia.jp/ai/ai-news/122895/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:15:45.856000Z",
+      "claim": "MIT Technology Review covered Darling's first stage performance with his clone in February.",
+      "evidence": "The article, published 13 February 2026, reports Darling's performance with his voice clone at the ElevenLabs summit in London on 11 February, his first time on stage with his bandmates since losing his voice.",
+      "id": "d1d723aa739f051a8f25",
+      "source": "https://www.technologyreview.com/2026/02/13/1132913/als-stole-this-musicians-voice-ai-sing/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:15:45.856000Z",
+      "claim": "MIT Technology Review reported that his singing voice was built from phone videos \"shot in noisy pubs\" and kitchen recordings.",
+      "evidence": "Darling is quoted saying they used audio from videos on people's phones, shot in noisy pubs, and a couple of recordings of him singing in his kitchen.",
+      "id": "00bda2ec5ce2bb5e8cc0",
+      "source": "https://www.technologyreview.com/2026/02/13/1132913/als-stole-this-musicians-voice-ai-sing/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:15:45.856000Z",
+      "claim": "Darling, speaking through his clone, said it \"just kind of feels like a different version of me.\"",
+      "evidence": "The article quotes Darling, speaking with the voice clone at the event, saying it just kind of feels like a different version of him.",
+      "id": "539f322e4707ad17b130",
+      "source": "https://www.technologyreview.com/2026/02/13/1132913/als-stole-this-musicians-voice-ai-sing/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:15:45.856000Z",
+      "claim": "The album extends the company's push from speech into song.",
+      "evidence": "The November post says 1 Million Voices had focused on speech until then and now extends to song.",
+      "id": "c1b96b7fa4aa7a5f170b",
+      "source": "https://elevenlabs.io/blog/impact-nyc-summit",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:15:45.856000Z",
+      "claim": "In November ElevenLabs announced free access to ElevenMusic for people with permanent voice loss, with Songwriters of North America checking eligibility.",
+      "evidence": "The post dated 12 November 2026 says people with permanent voice loss can now use ElevenMusic for free and that Songwriters of North America will verify eligibility.",
+      "id": "a4952924f9196425733e",
+      "source": "https://elevenlabs.io/blog/impact-nyc-summit",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:15:45.856000Z",
+      "claim": "ElevenLabs said its voice program had helped more than 11,000 people.",
+      "evidence": "The November post says the program has helped more than 11,000 people speak again. The story labels the figure as the company's own.",
+      "id": "4bc3ed7d39abd65c5678",
+      "source": "https://elevenlabs.io/blog/impact-nyc-summit",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:15:45.856000Z",
+      "claim": "Neither the post nor the landing page says who owns or controls the seven voice models, whether musicians can withdraw or delete them, other uses, or who earns money from the album.",
+      "evidence": "The post contains no statement on ownership, withdrawal, other uses or revenue for the voice models or album. The landing page's only commercial-use note concerns ElevenMusic plans in general, not these voices or this album.",
+      "id": "50f27a533210c5386966",
+      "source": "https://elevenlabs.io/blog/impact-album",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:15:45.856000Z",
+      "claim": "Apple's Personal Voice builds a copy of a user's speaking voice for people losing speech, as uncanny.news reported earlier.",
+      "evidence": "The linked earlier story is live and reports that Apple previewed a synthetic copy of a user's own voice for people losing speech.",
+      "id": "306c29f16443cef9e3eb",
+      "source": "https://uncanny.news/stories/apple-personal-voice-live-speech-accessibility-preview/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:15:45.856000Z",
+      "claim": "Image alt: the white front of Abbey Road Studios in London, with cars parked in the forecourt.",
+      "evidence": "The lead image shows a white two-storey building with an Abbey Road sign over the door and cars parked in front. It is a crop of the Commons photo described as Abbey Road Studios exteriors in 2025.",
+      "id": "28e94a04880c599e470f",
+      "source": "https://commons.wikimedia.org/wiki/File:Abbey_Road_Studios_exteriors_2025.jpg",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:15:45.856000Z",
+      "claim": "Image credit: Alvis Jean, CC BY-SA 4.0 (cropped), via Wikimedia Commons.",
+      "evidence": "The Commons file page names Alvis Jean as author and gives the CC BY-SA 4.0 licence. The published image is a 4:3 crop of the 3:2 original, so the cropped note is accurate.",
+      "id": "818bebac81cdac8deb48",
+      "source": "https://commons.wikimedia.org/wiki/File:Abbey_Road_Studios_exteriors_2025.jpg",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-12T06:15:45.856000Z",
+      "claim": "The sources are dated 11 December 2026, 12 November 2026 and 13 February 2026.",
+      "evidence": "Page metadata gives 11 December 2026 for the album post, 12 November 2026 for the summit post and 13 February 2026 for the MIT Technology Review article.",
+      "id": "41454d8b4890f9116974",
+      "source": "https://elevenlabs.io/blog/impact-nyc-summit",
+      "verdict": "supported"
+    }
+  ],
+  "checker": "Claude Opus 5.5",
+  "checkerEffort": "high",
   "events": [
-    "events/elevenlabs-impact-album-restored-voices/0001-draft.json"
+    "events/elevenlabs-impact-album-restored-voices/0001-draft.json",
+    "events/elevenlabs-impact-album-restored-voices/0002-review.json"
   ],
   "findings": {},
   "originalDate": "2026-12-11",

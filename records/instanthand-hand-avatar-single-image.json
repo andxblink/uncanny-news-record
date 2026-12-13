@@ -610,7 +610,8 @@
     "events/instanthand-hand-avatar-single-image/0004-review.json",
     "events/instanthand-hand-avatar-single-image/0005-rewrite.json",
     "events/instanthand-hand-avatar-single-image/0006-review.json",
-    "events/instanthand-hand-avatar-single-image/0007-publication.json"
+    "events/instanthand-hand-avatar-single-image/0007-publication.json",
+    "events/instanthand-hand-avatar-single-image/0008-live-check.json"
   ],
   "findings": {
     "239eccd8457858272177": {
@@ -664,6 +665,10 @@
       "verdict": "partly"
     }
   },
+  "firstRelease": "main-126",
+  "firstVerifiedUTC": "2026-12-13T06:59:10.111171Z",
+  "latestRelease": "main-126",
+  "latestVerifiedUTC": "2026-12-13T06:59:10.111171Z",
   "originalDate": "2026-09-25",
   "publishedDate": "2026-12-13",
   "sources": [

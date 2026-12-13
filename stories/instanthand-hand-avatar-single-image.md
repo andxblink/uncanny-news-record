@@ -1,8 +1,8 @@
-# InstantHand preprint builds an animatable 3D hand avatar from one image in seconds
+# NeurIPS paper InstantHand builds an animatable 3D hand avatar from one image in seconds
 
-UNIST researchers report a feed-forward model that turns one photo of a hand into a posable 3D avatar in 2.84 seconds, without per-person fitting.
+UNIST researchers report a feed-forward model that turns one hand photo into a posable 3D avatar in about 3.3 seconds, without per-person fitting.
 
-Researchers at UNIST in South Korea report a model that turns a single image of a hand into an animatable 3D avatar that can be shown in new poses and from new angles, without fitting the model to each person. The preprint, [InstantHand: Feed-Forward 3D Gaussian Splatting for Animatable Hand Avatar Reconstruction from a Single Image](https://arxiv.org/abs/2611.08330v1), was posted on 5 November 2026 by Chanho Kim, Muhammad Salman Ali, Kyeonghwan Gwak, Muhammad Shaheryar, Incheol Park, Jeongwan On and Seungryul Baek. It has not been peer reviewed.
+Researchers at UNIST in South Korea report a model that turns a single image of a hand into an animatable 3D avatar that can be shown in new poses and from new angles, without fitting the model to each person. The paper, [InstantHand: Feed-Forward 3D Gaussian Splatting for Animatable Hand Avatar Reconstruction from a Single Image](https://arxiv.org/abs/2611.08330v1), is by Chanho Kim, Muhammad Salman Ali, Kyeonghwan Gwak, Muhammad Shaheryar, Incheol Park, Jeongwan On and Seungryul Baek. It is a NeurIPS 2026 paper: the conference's [poster page](https://neurips.cc/virtual/2026/poster/150475) gives a publication date of 25 September 2026 and schedules the poster session for 8 December 2026. The authors submitted it to arXiv on 5 November 2026.
 
 ## Why hands are hard
 
@@ -28,5 +28,6 @@ The paper's ethics section notes that skin texture, vein-like patterns and nail 
 
 - [arXiv: InstantHand: Feed-Forward 3D Gaussian Splatting for Animatable Hand Avatar Reconstruction from a Single Image](https://arxiv.org/abs/2611.08330v1), 5 November 2026
 - [Kim et al.: InstantHand (PDF)](https://arxiv.org/pdf/2611.08330v1), 5 November 2026
+- [NeurIPS 2026: InstantHand poster](https://neurips.cc/virtual/2026/poster/150475), 25 September 2026
 
 *This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

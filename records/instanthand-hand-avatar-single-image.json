@@ -135,6 +135,142 @@
       "id": "2eaa53c97b579438bbc1",
       "source": "https://arxiv.org/pdf/2611.08330v1",
       "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T12:07:36.190000Z",
+      "claim": "NeurIPS paper InstantHand builds an animatable 3D hand avatar from one image in seconds",
+      "evidence": "The NeurIPS poster identifies the paper and its single-image task. The paper’s Appendix C.6 gives seconds for acquisition.",
+      "id": "27d1ba287660aae11406",
+      "source": "https://neurips.cc/virtual/2026/poster/150475",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T12:07:36.190000Z",
+      "claim": "UNIST researchers report a feed-forward model that turns one hand photo into a posable 3D avatar in about 3.3 seconds, without per-person fitting.",
+      "evidence": "Appendix C.6, Table S3, gives 0.46 seconds upstream plus 2.84 seconds in the network, about 3.30 seconds from the raw image. Figure 1 and the abstract describe feed-forward reconstruction without individual optimization.",
+      "id": "bce86e6a2694d1a67982",
+      "source": "https://arxiv.org/pdf/2611.08330v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T12:07:36.190000Z",
+      "claim": "The intended Berlin publication day is 28 November 2026.",
+      "evidence": "The dated draft matches the Berlin calendar day of this review. Actual publication is prospective until activation.",
+      "id": "c5237c4f96edb7a34068",
+      "source": "https://uncanny.news/process/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T12:07:36.190000Z",
+      "claim": "NeurIPS dates the InstantHand poster record to 25 September 2026.",
+      "evidence": "The official record’s datePublished field gives this exact day. The session listing schedules presentation for 8 December 2026 in Sydney.",
+      "id": "239eccd8457858272177",
+      "source": "https://neurips.cc/virtual/2026/poster/150475",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T12:07:36.190000Z",
+      "claim": "The authors submitted arXiv v1 on 5 November 2026.",
+      "evidence": "The v1 submission history specifies 5 November at 17:21 UTC.",
+      "id": "98343e12892fbfa871e4",
+      "source": "https://arxiv.org/abs/2611.08330v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T12:07:36.190000Z",
+      "claim": "Paper title and attribution: Chanho Kim, Muhammad Salman Ali, Kyeonghwan Gwak, Muhammad Shaheryar, Incheol Park, Jeongwan On and Seungryul Baek (UNIST, South Korea).",
+      "evidence": "The manuscript title page gives the title reproduced in the story and lists Chanho Kim, Muhammad Salman Ali, Kyeonghwan Gwak, Muhammad Shaheryar, Incheol Park, Jeongwan On and Seungryul Baek (UNIST, South Korea).",
+      "id": "9fbce931241746be5565",
+      "source": "https://arxiv.org/pdf/2611.08330v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T12:07:36.190000Z",
+      "claim": "Topic: Hand avatars",
+      "evidence": "The centered words on the 1800 by 1350 gradient read “Hand avatars”.",
+      "id": "1875ff757725580ad459",
+      "source": "https://uncanny.news/legal/ai-disclosure",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T12:07:36.190000Z",
+      "claim": null,
+      "evidence": null,
+      "id": "cbad343241659d206d67",
+      "source": "https://www.fontshare.com/fonts/switzer",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T12:07:36.190000Z",
+      "claim": "InstantHand is listed as a NeurIPS 2026 paper.",
+      "evidence": "The conference lists this title and seven authors as a poster. The December session is scheduled.",
+      "id": "b534d10aca52c5dda071",
+      "source": "https://neurips.cc/virtual/2026/poster/150475",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T12:07:36.190000Z",
+      "claim": "Thin, articulated and self-occluding hands challenge reconstruction. Prior approaches use multiple views, video or subject fitting. Fast models can thicken fingers and lose source colours.",
+      "evidence": "The introduction and abstract describe incomplete surface observations, alpha leakage around thin contours, and colour regression toward a learned prior.",
+      "id": "c81f668f286b72f45c90",
+      "source": "https://arxiv.org/pdf/2611.08330v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T12:07:36.190000Z",
+      "claim": "MANO-anchored Gaussians, Soft Alpha Band and visibility-sensitive colour transfer yield an animatable hand.",
+      "evidence": "The method anchors Gaussians to a parametric mesh, concentrates the silhouette loss near boundaries, transfers source colours by rendering contribution and predicts unobserved appearance.",
+      "id": "ac4a60876ce13e170486",
+      "source": "https://arxiv.org/pdf/2611.08330v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T12:07:36.190000Z",
+      "claim": "Network inference is 2.84 seconds on one A100, rendering is 161 fps at 256 by 256, and raw-image preprocessing adds about 0.46 seconds for about 3.30 overall.",
+      "evidence": "Appendix C’s runtime breakdown and Table 2 separate upstream estimation, network inference and rendering. The measured 160.71 fps rounds to 161. The authors disclaim real-time acquisition.",
+      "id": "c50591c840ac1552d058",
+      "source": "https://arxiv.org/pdf/2611.08330v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T12:07:36.190000Z",
+      "claim": "InterHand2.6M PSNR was 26.21 versus 26.11 dB. On previously unseen HanCo it was within 0.14 dB of the best fitted result.",
+      "evidence": "Tables 1–2 compare InterHand2.6M with OHTA and show HanCo at 20.18 versus 20.32 dB. HanCo was evaluated zero-shot.",
+      "id": "8777b768b77ab8b24836",
+      "source": "https://arxiv.org/pdf/2611.08330v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T12:07:36.190000Z",
+      "claim": "Per-subject fitting took 1,380 to 5,579 seconds, giving InstantHand a reported speed advantage over 400-fold.",
+      "evidence": "Table 2 and Appendix C.6 compare 1,380, 3,360 and 5,579 seconds to 2.84 seconds for InstantHand on common inputs. The smallest ratio rounds to 486. The 3.30-second raw-image path includes upstream processing.",
+      "id": "d719c2e4b8b7ab93cd80",
+      "source": "https://arxiv.org/pdf/2611.08330v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T12:07:36.190000Z",
+      "claim": "Hidden skin is inferred, colour boundaries can show seams, baked shading persists, bending does not produce new wrinkles and shadows, and the model stops at the wrist.",
+      "evidence": "The limitations discussion attributes these effects to monocular appearance, static colour, pose-dependent detail and the MANO hand boundary.",
+      "id": "2c93214acde1c0bc912d",
+      "source": "https://arxiv.org/pdf/2611.08330v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T12:07:36.190000Z",
+      "claim": "Personalized hand avatars could represent users’ own hands in VR, gaming and telepresence.",
+      "evidence": "The introduction describes hand-based fine manipulation and these application domains. Representation in a deployed application is a proposed use.",
+      "id": "7bdbc77687e3c600407e",
+      "source": "https://arxiv.org/pdf/2611.08330v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T12:07:36.190000Z",
+      "claim": "Hand texture, vein patterns and nails may identify a person. The authors flag impersonation, recommend consent and call hand avatars biometric-adjacent data.",
+      "evidence": "Appendix G.3 explicitly identifies these features, both misuse scenarios and informed consent. Both quoted fragments match the passage.",
+      "id": "2eaa53c97b579438bbc1",
+      "source": "https://arxiv.org/pdf/2611.08330v1",
+      "verdict": "supported"
     }
   ],
   "checker": "GPT-6.2 Astra",
@@ -142,7 +278,8 @@
   "events": [
     "events/instanthand-hand-avatar-single-image/0001-draft.json",
     "events/instanthand-hand-avatar-single-image/0002-review.json",
-    "events/instanthand-hand-avatar-single-image/0003-rewrite.json"
+    "events/instanthand-hand-avatar-single-image/0003-rewrite.json",
+    "events/instanthand-hand-avatar-single-image/0004-review.json"
   ],
   "findings": {
     "239eccd8457858272177": {

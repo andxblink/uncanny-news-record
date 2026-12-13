@@ -1,0 +1,302 @@
+{
+  "at": "2026-12-12T12:16:10.033000Z",
+  "capturedAt": "2026-12-12T12:17:01.788872Z",
+  "claims": [
+    {
+      "claim": "NeurIPS paper InstantHand builds an animatable 3D hand avatar from one image in seconds.",
+      "evidence": "The poster page lists InstantHand as a NeurIPS 2026 poster, and its abstract says the model builds an animatable 3D Gaussian hand avatar from a single image in 2.84 seconds.",
+      "id": "27d1ba287660aae11406",
+      "source": "https://neurips.cc/virtual/2026/poster/150475",
+      "verdict": "supported"
+    },
+    {
+      "claim": "UNIST researchers report a model that turns one hand photo into a posable 3D hand in about 3.3 seconds, with no fitting to each person.",
+      "evidence": "The authors are affiliated with UNIST, South Korea. The appendix gives about 3.30 seconds from raw image to animatable avatar, and the method works without per-subject optimization.",
+      "id": "bce86e6a2694d1a67982",
+      "source": "https://arxiv.org/pdf/2611.08330v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The prospective Berlin publication date is 13 December 2026.",
+      "evidence": "The story is dated 13 December 2026 for publication, and the process page shows the site dates its editions in Berlin time.",
+      "id": "c5237c4f96edb7a34068",
+      "source": "https://uncanny.news/process/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The original source date is 25 September 2026, the publication date the NeurIPS poster page gives.",
+      "evidence": "The poster page's structured metadata lists a datePublished of 2026-09-25.",
+      "id": "239eccd8457858272177",
+      "source": "https://neurips.cc/virtual/2026/poster/150475",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The researchers are at UNIST, a university in South Korea.",
+      "evidence": "The paper's author block lists UNIST, South Korea, with unist.ac.kr addresses for all seven authors.",
+      "id": "06a96d3c4d0bcfed5cb8",
+      "source": "https://arxiv.org/pdf/2611.08330v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The paper is by Chanho Kim, Muhammad Salman Ali, Kyeonghwan Gwak, Muhammad Shaheryar, Incheol Park, Jeongwan On and Seungryul Baek.",
+      "evidence": "The arXiv listing names exactly these seven authors in this order.",
+      "id": "4edb5cebf1307efda8e0",
+      "source": "https://arxiv.org/abs/2611.08330v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The paper is titled InstantHand: Feed-Forward 3D Gaussian Splatting for Animatable Hand Avatar Reconstruction from a Single Image.",
+      "evidence": "The arXiv listing carries this exact title.",
+      "id": "b0e74a245e7f2f458892",
+      "source": "https://arxiv.org/abs/2611.08330v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The paper was accepted at NeurIPS 2026.",
+      "evidence": "The paper has a NeurIPS 2026 poster page, the arXiv comment reads NeurIPS 2026, and the PDF footer names the 40th NeurIPS conference.",
+      "id": "22eed7dfef0ddd5f50d9",
+      "source": "https://neurips.cc/virtual/2026/poster/150475",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The poster page lists a poster session on 8 December 2026.",
+      "evidence": "The poster page shows a session on Tuesday, 8 December 2026.",
+      "id": "d9e1d2396d590fdbe4f9",
+      "source": "https://neurips.cc/virtual/2026/poster/150475",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The authors submitted the paper to arXiv on 5 November 2026.",
+      "evidence": "The arXiv submission history shows version 1 submitted on 5 November 2026.",
+      "id": "f53c7997b7bc404cccc8",
+      "source": "https://arxiv.org/abs/2611.08330v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The model makes the avatar in a single forward pass without first fitting the model to each person.",
+      "evidence": "The paper describes a feed-forward framework that reconstructs the avatar in a single forward pass without per-subject or test-time optimization.",
+      "id": "4b742576bab1e8fd1a3f",
+      "source": "https://arxiv.org/pdf/2611.08330v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The fitted methods it was compared with took about 23 to 93 minutes.",
+      "evidence": "Table 2 lists fitting times of 1,380, 3,360 and 5,579 seconds for the three fitted baselines, which is about 23 to 93 minutes.",
+      "id": "bcd817b8808ea64ee643",
+      "source": "https://arxiv.org/pdf/2611.08330v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Hands are thin, bend at many joints and often hide parts of themselves.",
+      "evidence": "The introduction says hands are highly articulated, thin and frequently self-occluded, which makes single-image reconstruction ill-posed.",
+      "id": "8632f5403eb5372077e3",
+      "source": "https://arxiv.org/pdf/2611.08330v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Most existing hand avatar methods need several cameras or a video, plus fitting for each individual.",
+      "evidence": "The paper says most methods rely on multi-view capture or monocular video with subject-specific fitting, and that existing methods need dense observations or per-subject optimization.",
+      "id": "03a4c22b6f132b25edb2",
+      "source": "https://arxiv.org/pdf/2611.08330v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The authors name thick fingers and colours drifting toward a learned average as typical faults of fast single-image methods.",
+      "evidence": "The paper says feed-forward avatar methods produce thickness artifacts on thin fingers and regress colours that fall back on learned priors, weakening skin tone and fine texture.",
+      "id": "13c98c5dd79ac9bbaab8",
+      "source": "https://arxiv.org/pdf/2611.08330v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "InstantHand builds the hand from 3D Gaussian splats attached to the MANO hand model.",
+      "evidence": "The method anchors Gaussian primitives to a subdivided MANO surface and animates them with MANO-driven deformation.",
+      "id": "1f2bb653bbe87c3099a3",
+      "source": "https://arxiv.org/pdf/2611.08330v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A training rule called Soft Alpha Band focuses on the hand's outline to keep fingers slim.",
+      "evidence": "The Soft Alpha Band regularizer concentrates alpha supervision on silhouette boundaries to reduce leakage and preserve thin finger structures.",
+      "id": "a663274c420acd90d02c",
+      "source": "https://arxiv.org/pdf/2611.08330v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Another step copies colours from the photo where the hand was visible and fills hidden areas from what the model learned.",
+      "evidence": "Reliability-gated Appearance Transfer transfers source colours according to each Gaussian's observed contribution and completes unobserved regions with the learned prior.",
+      "id": "2490367acdd2faf11399",
+      "source": "https://arxiv.org/pdf/2611.08330v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The main step takes 2.84 seconds on one NVIDIA A100.",
+      "evidence": "Appendix C.6 reports 2.84 seconds of avatar-network inference on a single NVIDIA A100 (80 GB).",
+      "id": "5e637ef953f89346075d",
+      "source": "https://arxiv.org/pdf/2611.08330v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The NVIDIA A100 is a data-centre graphics processor.",
+      "evidence": "NVIDIA presents the A100 as a data center GPU on its product page.",
+      "id": "d74ed8a8a110fabc669d",
+      "source": "https://www.nvidia.com/en-us/data-center/a100/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Finding the hand's outline, pose and camera angle adds about 0.46 seconds, for about 3.30 seconds in total.",
+      "evidence": "Table S3 lists 0.38 seconds for the SAM 3 mask and 0.08 seconds for WiLoR pose and camera estimation, a 0.46-second subtotal and about 3.30 seconds end to end.",
+      "id": "de6d5dec3b190fcca45b",
+      "source": "https://arxiv.org/pdf/2611.08330v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "That cost is paid once per hand.",
+      "evidence": "The appendix says the entire construction cost is incurred once per avatar, and animation afterwards re-runs neither network.",
+      "id": "d94f6a8e98058e964c3b",
+      "source": "https://arxiv.org/pdf/2611.08330v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The finished avatar draws about 161 frames per second at 256 by 256 pixels.",
+      "evidence": "The paper reports novel-pose rendering at 161 FPS (160.71 in Table 2) at 256 by 256 resolution.",
+      "id": "929555cd203465409d2b",
+      "source": "https://arxiv.org/pdf/2611.08330v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The paper says it does not claim real-time creation of the avatar.",
+      "evidence": "The appendix states that construction time is not a per-frame latency and that the authors do not claim real-time acquisition.",
+      "id": "5655d94db94760928467",
+      "source": "https://arxiv.org/pdf/2611.08330v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "PSNR measures how closely a rendered image matches the real one, in decibels, where higher is better.",
+      "evidence": "The tables report PSNR in dB with an upward arrow marking higher as better, which matches the standard definition of the metric.",
+      "id": "15d6cd8731bf06f611e8",
+      "source": "https://arxiv.org/pdf/2611.08330v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "On InterHand2.6M, InstantHand scored 26.21 dB against 26.11 dB for the best fitted method.",
+      "evidence": "Table 1 lists 26.21 dB for InstantHand and 26.11 dB for OHTA, the best per-subject-optimized baseline.",
+      "id": "77cc17cafed3470ab083",
+      "source": "https://arxiv.org/pdf/2611.08330v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "HanCo was not used in training.",
+      "evidence": "The paper says the model is evaluated zero-shot on HanCo without HanCo training, and all HanCo subjects are unseen during training.",
+      "id": "e96a03d44f653b1f101b",
+      "source": "https://arxiv.org/pdf/2611.08330v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "On HanCo, InstantHand stayed within 0.14 dB of the best fitted methods.",
+      "evidence": "Table 2 lists 20.18 dB for InstantHand against 20.32 dB for HandAvatar, the best baseline, a gap of 0.14 dB, as the text also states.",
+      "id": "4835ac12655d1ccd6517",
+      "source": "https://arxiv.org/pdf/2611.08330v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Those methods needed 1,380 to 5,579 seconds per avatar, which the authors describe as an \"over 400×\" lower cost.",
+      "evidence": "Table 2 lists 1,380 to 5,579 seconds for the fitted baselines, and the text says InstantHand achieves this at over 400× lower avatar-acquisition cost.",
+      "id": "7c24d2104b1f6c537847",
+      "source": "https://arxiv.org/pdf/2611.08330v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Hidden surfaces are guessed, and a visible seam can appear where copied and guessed colours meet.",
+      "evidence": "The limitations section says occluded surfaces are completed from the prior rather than observed, and the transition between source-driven and prior colours can appear as a visible seam.",
+      "id": "6b95649f41b2a6b686d4",
+      "source": "https://arxiv.org/pdf/2611.08330v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Shading in the original photo is carried into every new pose.",
+      "evidence": "The paper says shading baked into the source image is transferred as albedo and carried to novel poses.",
+      "id": "5d4ca607c047e1b11fe8",
+      "source": "https://arxiv.org/pdf/2611.08330v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Wrinkles and shadows from strong finger bending are not created, and the avatar ends at the wrist.",
+      "evidence": "The paper says wrinkles and shading that form under strong articulation are not synthesized, and the avatar ends where the MANO template ends, with no forearm.",
+      "id": "0534aaed88e104f0a6be",
+      "source": "https://arxiv.org/pdf/2611.08330v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The authors describe hands as the main tool for fine interaction in virtual reality, telepresence and gaming.",
+      "evidence": "The introduction places the work in AR and VR, telepresence and gaming, and calls hands the primary interface for fine-grained interaction.",
+      "id": "87e1fe7e2e6e31174d8d",
+      "source": "https://arxiv.org/pdf/2611.08330v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A fast route from one photo would let avatars show a person's own hands instead of a generic pair.",
+      "evidence": "The paper frames the goal as personalized, animatable hand avatars that preserve input-specific cues such as skin tone and texture.",
+      "id": "d65ca8533c34345f2074",
+      "source": "https://arxiv.org/pdf/2611.08330v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The ethics section says skin texture, vein-like patterns and nail features \"may be identifying\".",
+      "evidence": "The ethical considerations section uses this wording for skin texture, vein-like patterns and nail features.",
+      "id": "65b2b960cb1a648bc58f",
+      "source": "https://arxiv.org/pdf/2611.08330v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The paper says rebuilt avatars could be misused to impersonate someone or make deceptive fake media.",
+      "evidence": "The ethics section says reconstructed avatars could be misused for identity impersonation or deceptive synthetic media.",
+      "id": "da2d968bf83d7494d0f9",
+      "source": "https://arxiv.org/pdf/2611.08330v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "It recommends informed consent and protecting avatars as \"biometric-adjacent data\".",
+      "evidence": "The ethics section says deployments should obtain informed consent and safeguard reconstructed avatars as biometric-adjacent data.",
+      "id": "5dc7bf27a41a2f911eb9",
+      "source": "https://arxiv.org/pdf/2611.08330v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The chart plots 5,579 s for HandAvatar, 3,360 s for OHTA, 1,380 s for single-hand BIGS and 2.84 s for InstantHand on one A100 on the HanCo test set.",
+      "evidence": "Table 2 (HanCo) lists exactly these times, and the appendix says all were measured on the same A100. The bar lengths are proportional to the values, and BIGS* is the authors' single-hand adaptation.",
+      "id": "30c79e042b32189fc4c9",
+      "source": "https://arxiv.org/pdf/2611.08330v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The chart note says InstantHand takes about 3.30 s with mask, pose and camera estimation.",
+      "evidence": "Table S3 gives about 3.30 seconds from raw image to animatable avatar.",
+      "id": "a3c860f4c61bb9aeacf9",
+      "source": "https://arxiv.org/pdf/2611.08330v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The image alt text describes the chart's four times and the 3.30-second total.",
+      "evidence": "The alt text matches the plotted values, which match Table 2 and Table S3 of the paper.",
+      "id": "1875ff757725580ad459",
+      "source": "https://arxiv.org/pdf/2611.08330v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The chart is credited as drawn by uncanny.news from Kim et al., InstantHand, Table 2 on arXiv.",
+      "evidence": "The plotted timings come from Table 2 of the arXiv paper by Kim and colleagues.",
+      "id": "cbad343241659d206d67",
+      "source": "https://arxiv.org/pdf/2611.08330v1",
+      "verdict": "supported"
+    }
+  ],
+  "decision": "PASS",
+  "effort": "high",
+  "kind": "review",
+  "model": "Claude Opus 5.5",
+  "publicMarkdownSHA256": "8c203087af8ab4223519349f50931328504d7ab29b01f26dde8acfd45466b6c6",
+  "retractions": {},
+  "role": "Checker",
+  "story": "instanthand-hand-avatar-single-image",
+  "terms": "CC BY 4.0 for original editorial text and data. Third-party quotations retain their original rights."
+}

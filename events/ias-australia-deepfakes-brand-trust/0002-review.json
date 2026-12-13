@@ -1,0 +1,218 @@
+{
+  "at": "2026-12-12T18:14:35.693000Z",
+  "capturedAt": "2026-12-12T18:15:01.847347Z",
+  "claims": [
+    {
+      "claim": "IAS survey: Australians rate brands lower when their ads sit beside deepfakes",
+      "evidence": "Page 8 of the IAS report shows 32% favourable views of a brand beside deepfake content against 51% beside AI-generated content, among 502 Australian respondents. The headline's comparison matches that finding.",
+      "id": "aa92c4f96626dfb33c89",
+      "source": "https://go.integralads.com/rs/469-VBI-606/images/AU_AI_Deepfakes_Brand_Trust_IAS.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "In an ad measurement firm's survey of 502 Australians, 32% would view a brand favourably beside deepfake content, against 51% beside AI-generated content.",
+      "evidence": "The report gives n=502 and states 51% favourable beside AI-generated content and 32% beside deepfakes; the release describes IAS as an ad measurement company.",
+      "id": "c8e2b0d282884009465e",
+      "source": "https://go.integralads.com/rs/469-VBI-606/images/AU_AI_Deepfakes_Brand_Trust_IAS.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The prospective Berlin publication date is 13 December 2026.",
+      "evidence": "The process page is reachable and shows the Berlin dateline; the story frontmatter sets 13 December 2026, the planned publication day.",
+      "id": "fd892eae5c1e5f67559e",
+      "source": "https://uncanny.news/process/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "IAS released the Australian findings on 11 December 2026, Australian time.",
+      "evidence": "Mediaweek's article metadata gives 22:49 UTC on 10 December 2026, which is 9:49 am on 11 December in Sydney, and says IAS released the findings that day; iTWire carried the release text on 11 December.",
+      "id": "c9225a7af10ba606ea37",
+      "source": "https://www.mediaweek.com.au/ias-research-deepfakes-hurt-brand-perceptions",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The lead chart plots 51% favourable beside AI content, 32% beside deepfakes, 13% not at all favourable beside AI content and 34% beside deepfakes, for 502 respondents.",
+      "evidence": "Recomputed from the page 8 chart: AI content 12% extremely plus 39% very favourable gives 51%, deepfakes 9% plus 23% gives 32%, and the not-at-all bars read 13% and 34%. The drawn bar lengths are proportional to these values.",
+      "id": "86f86c9b37f8d062cb49",
+      "source": "https://go.integralads.com/rs/469-VBI-606/images/AU_AI_Deepfakes_Brand_Trust_IAS.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The image alt text describes a bar chart of brand views beside AI-generated content and deepfakes with values 51%, 32%, 13% and 34%.",
+      "evidence": "The alt text matches the chart image and the page 8 figures.",
+      "id": "d4d8dbddbd2ec16a03ad",
+      "source": "https://go.integralads.com/rs/469-VBI-606/images/AU_AI_Deepfakes_Brand_Trust_IAS.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The chart credit cites Integral Ad Science, AI, Deepfakes, and Brand Trust, page 8.",
+      "evidence": "The report is titled AI, Deepfakes, and Brand Trust, and the plotted data are on its page 8.",
+      "id": "10fdeb88164d1e965887",
+      "source": "https://go.integralads.com/rs/469-VBI-606/images/AU_AI_Deepfakes_Brand_Trust_IAS.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "51% of 502 Australian respondents would view a brand favourably beside AI-generated content, against 32% beside deepfake content.",
+      "evidence": "Stated in the page 8 text and shown in its chart.",
+      "id": "08f18558a9ee0a856cb8",
+      "source": "https://go.integralads.com/rs/469-VBI-606/images/AU_AI_Deepfakes_Brand_Trust_IAS.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The share who would view the brand not at all favourably was 13% for AI-generated content and 34% for deepfakes.",
+      "evidence": "Page 8 states 13% beside AI-generated content and 34% beside deepfakes.",
+      "id": "6063dabf018a568b9cb6",
+      "source": "https://go.integralads.com/rs/469-VBI-606/images/AU_AI_Deepfakes_Brand_Trust_IAS.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The survey defines deepfakes as videos, audio recordings and images generated using AI and machine learning that look or sound authentic.",
+      "evidence": "The executive summary uses this definition word for word.",
+      "id": "2d4be8ee53d8575a1958",
+      "source": "https://go.integralads.com/rs/469-VBI-606/images/AU_AI_Deepfakes_Brand_Trust_IAS.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Mediaweek reported the findings at 9:49 am Sydney time, 22:49 UTC on 10 December.",
+      "evidence": "The article's published-time metadata is 22:49 UTC on 10 December 2026, which is 9:49 am AEDT on 11 December.",
+      "id": "4568fd73f5b44eda5dd8",
+      "source": "https://www.mediaweek.com.au/ias-research-deepfakes-hurt-brand-perceptions",
+      "verdict": "supported"
+    },
+    {
+      "claim": "IAS's release text ran on iTWire at 2:18 pm on 11 December.",
+      "evidence": "The iTWire byline reads Published 11 December 2026, 2:18 pm AEDT, and the text is the IAS release.",
+      "id": "1f3c73a28adf07051ab0",
+      "source": "https://itwire.com/business-it-news/data/new-ias-research-reveals-an-ai-trust-gap-between-consumer-adoption-and-confidence-in-advertising-environments",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The findings come from what IAS calls its global AI Consumer Report.",
+      "evidence": "The release says IAS released Australian findings from its global AI Consumer Report.",
+      "id": "7ba8a28450d479514fa3",
+      "source": "https://itwire.com/business-it-news/data/new-ias-research-reveals-an-ai-trust-gap-between-consumer-adoption-and-confidence-in-advertising-environments",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The release says 68% would view brands less favourably beside deepfakes and 49% beside AI-generated content.",
+      "evidence": "The release states 49% for AI-generated content and that the figure rises to 68% for deepfakes.",
+      "id": "8127de6c32fbf007d094",
+      "source": "https://itwire.com/business-it-news/data/new-ias-research-reveals-an-ai-trust-gap-between-consumer-adoption-and-confidence-in-advertising-environments",
+      "verdict": "supported"
+    },
+    {
+      "claim": "In the report's chart, not so favourable plus not at all favourable add up to 67% for deepfakes and 48% for AI-generated content.",
+      "evidence": "Page 8 shows 33% plus 34% for deepfakes, which is 67%, and 35% plus 13% for AI content, which is 48%.",
+      "id": "7fddaafc4c04b08a6346",
+      "source": "https://go.integralads.com/rs/469-VBI-606/images/AU_AI_Deepfakes_Brand_Trust_IAS.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The report says its figures are rounded to whole percentages.",
+      "evidence": "The source note on the last page says figures are rounded to whole percentages.",
+      "id": "4ed1b4bdc651b6d120a7",
+      "source": "https://go.integralads.com/rs/469-VBI-606/images/AU_AI_Deepfakes_Brand_Trust_IAS.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "89% say they came across AI-generated content online in the past year and 74% say they came across deepfakes.",
+      "evidence": "Page 6 states 89% and 74%; the charts give 37% plus 52% and 14% plus 60%.",
+      "id": "c97ac5ed51bf40a93d47",
+      "source": "https://go.integralads.com/rs/469-VBI-606/images/AU_AI_Deepfakes_Brand_Trust_IAS.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Social media was the most named place: 72% for AI-generated content and 69% for deepfakes.",
+      "evidence": "Page 7 shows social media first in both charts at 72% and 69%.",
+      "id": "304a4441347fbc09465b",
+      "source": "https://go.integralads.com/rs/469-VBI-606/images/AU_AI_Deepfakes_Brand_Trust_IAS.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "17% were unsure they could identify a deepfake, against 8% for AI-generated content.",
+      "evidence": "Page 6 states 17% for deepfakes and 8% for AI-generated content.",
+      "id": "959dc7de08ecbc4551c5",
+      "source": "https://go.integralads.com/rs/469-VBI-606/images/AU_AI_Deepfakes_Brand_Trust_IAS.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Comfort was lowest at 42% for AI creating realistic virtual people or voices, against 50% for ad copy or images and 51% for answering customer questions.",
+      "evidence": "Page 10 states these figures; the very plus somewhat comfortable shares are 19+23, 20+30 and 22+29, and no other use is below 42%.",
+      "id": "ccfde55ee56fc346cd59",
+      "source": "https://go.integralads.com/rs/469-VBI-606/images/AU_AI_Deepfakes_Brand_Trust_IAS.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "After learning a brand used AI to create or deliver an ad, 62% would be more likely to expect the brand to say so clearly.",
+      "evidence": "Page 11 shows 25% much more likely and 37% somewhat more likely to expect clear disclosure, 62% in total; the release words it the same way.",
+      "id": "70e4d806bf313ecec0a8",
+      "source": "https://go.integralads.com/rs/469-VBI-606/images/AU_AI_Deepfakes_Brand_Trust_IAS.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "In news, 56% said neither AI-generated content nor deepfakes are acceptable.",
+      "evidence": "Page 12 states 56% for news.",
+      "id": "1db72227d4c0dc953702",
+      "source": "https://go.integralads.com/rs/469-VBI-606/images/AU_AI_Deepfakes_Brand_Trust_IAS.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "IAS sells advertising measurement services, and the report ends by inviting brands to contact an IAS representative about understanding the content around their ads and setting suitability priorities that fit their brand.",
+      "evidence": "The last page carries this call to contact an IAS representative in that wording, and the release describes IAS as a media quality and measurement platform.",
+      "id": "923d19f1817c81901e0a",
+      "source": "https://go.integralads.com/rs/469-VBI-606/images/AU_AI_Deepfakes_Brand_Trust_IAS.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Laura Quigley, IAS senior vice president for Asia-Pacific, said independent verification and a deeper understanding of content quality will be critical for advertisers.",
+      "evidence": "The release quotes Laura Quigley, Senior Vice President for APAC, with this phrase.",
+      "id": "099aa5669238eeced178",
+      "source": "https://itwire.com/business-it-news/data/new-ias-research-reveals-an-ai-trust-gap-between-consumer-adoption-and-confidence-in-advertising-environments",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The report gives its source as IAS Australia AI and Deepfake Consumer Research, September 2026, with 502 respondents, aged 18 and over per the release.",
+      "evidence": "The last page names that source with n=502; the iTWire release says the survey covered 502 Australian consumers aged 18 and above.",
+      "id": "69222ceb2b3d7e766e60",
+      "source": "https://go.integralads.com/rs/469-VBI-606/images/AU_AI_Deepfakes_Brand_Trust_IAS.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The report does not publish question wording, recruitment, weighting or a margin of error, and the release gives encounter figures among respondents answering the respective questions without per-question counts.",
+      "evidence": "Neither the 12-page report nor the release gives these details, and the release uses that qualifier without stating how many answered.",
+      "id": "a74c349febf96a7c6bf2",
+      "source": "https://itwire.com/business-it-news/data/new-ias-research-reveals-an-ai-trust-gap-between-consumer-adoption-and-confidence-in-advertising-environments",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The brand questions were hypothetical and the report says the gap is not a measured drop in one person's opinion; it describes no test with real ads.",
+      "evidence": "Page 8 calls them two hypothetical questions and uses that phrase; the report describes no ad exposure test.",
+      "id": "79acb91c3a6d36b734a8",
+      "source": "https://go.integralads.com/rs/469-VBI-606/images/AU_AI_Deepfakes_Brand_Trust_IAS.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Mediaweek's article is headlined Most Australians mark down brands seen near deepfakes, IAS report shows.",
+      "evidence": "The article page shows this headline.",
+      "id": "a33bbc38d20f52143f37",
+      "source": "https://www.mediaweek.com.au/ias-research-deepfakes-hurt-brand-perceptions",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The IAS report is dated December 2026.",
+      "evidence": "The cover page reads December 2026.",
+      "id": "5bb2ebd98abaf3ac143c",
+      "source": "https://go.integralads.com/rs/469-VBI-606/images/AU_AI_Deepfakes_Brand_Trust_IAS.pdf",
+      "verdict": "supported"
+    }
+  ],
+  "decision": "PASS",
+  "effort": "high",
+  "kind": "review",
+  "model": "Claude Opus 5.5",
+  "publicMarkdownSHA256": "b96b967b8619b53b6638d2991423623d39e7af8ca91e34716b09fb07baafaa7c",
+  "retractions": {},
+  "role": "Checker",
+  "story": "ias-australia-deepfakes-brand-trust",
+  "terms": "CC BY 4.0 for original editorial text and data. Third-party quotations retain their original rights."
+}

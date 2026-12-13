@@ -1,0 +1,232 @@
+{
+  "at": "2026-12-12T12:21:51.229000Z",
+  "capturedAt": "2026-12-12T12:22:01.835440Z",
+  "claims": [
+    {
+      "claim": "Czech children liked a near-human robot face less in two studies.",
+      "evidence": "The paper reports two studies with Czech children in which Image 5, the penultimate face in the intended robot-to-human sequence, was rated significantly less likeable than Images 4 and 6. The headline is a fair plain-language summary.",
+      "id": "5755711b130f62121944",
+      "source": "https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2026.1977243/full",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Children aged 6 to 15 rated six robot faces in two studies; both times the second most human face got lower ratings than its neighbours.",
+      "evidence": "Both studies analysed children aged 6 to 15 who rated six faces, and in both the paper reports Image 5, second from the human end of the intended sequence, rated lower than Images 4 and 6.",
+      "id": "1ee4cd36d0d9d094fe1e",
+      "source": "https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2026.1977243/full",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The prospective Berlin publication date is 13 December 2026.",
+      "evidence": "The story's publication date is 13 December 2026, which matches the planned Berlin publication day for this edition under the site's stated process.",
+      "id": "7bba2c0fc5bd96887774",
+      "source": "https://uncanny.news/process/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The paper was published on 26 November 2026.",
+      "evidence": "The article page lists Published 26 November 2026, and the citation metadata gives the same publication date.",
+      "id": "203e148a2a248fcf2583",
+      "source": "https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2026.1977243/full",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The paper was accepted on 12 November 2026.",
+      "evidence": "The article page lists Received 24 August 2026, Revised 3 November 2026 and Accepted 12 November 2026.",
+      "id": "1b2b61baa3bcb982d479",
+      "source": "https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2026.1977243/full",
+      "verdict": "supported"
+    },
+    {
+      "claim": "John Dorsch and Robin Kopecký of the Institute of Philosophy of the Czech Academy of Sciences wrote the paper in Frontiers in Robotics and AI.",
+      "evidence": "The article in Frontiers in Robotics and AI is authored by John Dorsch and Robin Kopecký, both at the Center for Environmental and Technology Ethics in Prague, part of the Institute of Philosophy of the Czech Academy of Sciences.",
+      "id": "9af06df81ca4b8cc6698",
+      "source": "https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2026.1977243/full",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The uncanny valley is the idea that things that look almost but not quite human can feel less pleasant than clearly artificial or fully human ones.",
+      "evidence": "The paper's introduction describes the uncanny valley as near-human entities evoking discomfort or aversion where affect does not rise linearly with human likeness, citing Mori.",
+      "id": "3844fd1bc92ff60c9f0e",
+      "source": "https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2026.1977243/full",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The authors call their work exploratory and describe the result as an \"uncanny-valley-like pattern\".",
+      "evidence": "The abstract opens by calling the work an exploratory study and closes with converging evidence of an uncanny-valley-like pattern in children's likeability judgments; the methods also state the studies were exploratory.",
+      "id": "314c7b63dac14e22265d",
+      "source": "https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2026.1977243/full",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Both studies took place in person at public science and technology events in the Czech Republic.",
+      "evidence": "The methods state that two in-person studies were run in the Czech Republic during public outreach events aimed at engaging children with science and technology.",
+      "id": "4e62f89cbfff2424fc40",
+      "source": "https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2026.1977243/full",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Study 1 ran in July 2018 with 198 children aged 6 to 15 in the analysis; participants aged 16 and over were excluded.",
+      "evidence": "The paper says Study 1 took place in July 2018 and that excluding participants aged 16 and older reduced the sample from 209 to 198. The public data file has 209 rows, 198 of them aged 6 to 15.",
+      "id": "03ab3fbb9e239ce6ed2c",
+      "source": "https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2026.1977243/full",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Study 2 ran in August 2022 with 180 children of the same ages.",
+      "evidence": "The paper says Study 2 was conducted in August 2022 with 205 participants, and that excluding those aged 16 and older left 180. The public data file matches, with 180 rows aged 6 to 15.",
+      "id": "0395b5eeeb31791d9bf2",
+      "source": "https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2026.1977243/full",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Each child saw six printed faces one at a time and pointed to or said a number from 0 (\"you don't like it at all\") to 5 (\"you like it very much\").",
+      "evidence": "The methods give the instruction that 0 means you don't like it at all and 5 means you like it very much, and say children were shown six printed robot faces one at a time and could point, say the number, or both.",
+      "id": "214a82b9148fd45dda65",
+      "source": "https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2026.1977243/full",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Professional designers made each set to move step by step from a clearly robotic head to a human face; Study 1 used mostly female faces, Study 2 mostly male ones.",
+      "evidence": "The paper says the sets were constructed by professional designers as a graded progression from clearly robotic to fully human, with predominantly female faces in Study 1 and predominantly male faces in Study 2.",
+      "id": "ea066af8786d0812a7af",
+      "source": "https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2026.1977243/full",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The researchers did not test whether children or adults actually saw the faces in that intended order.",
+      "evidence": "The methods state that no independent human-likeness ratings were obtained from children or adults to establish the perceived ordering or spacing of the images.",
+      "id": "31f13b04dce593dea403",
+      "source": "https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2026.1977243/full",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The paper reports that in both studies face 5 got significantly lower ratings than faces 4 and 6.",
+      "evidence": "The abstract and results state that in both studies Image 5 received significantly lower likeability ratings than the adjacent Images 4 and 6, in Wilcoxon tests and cumulative link mixed models.",
+      "id": "d7b2cce728a1bf31425a",
+      "source": "https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2026.1977243/full",
+      "verdict": "supported"
+    },
+    {
+      "claim": "In Study 2, face 4 averaged 3.02, face 5 1.77 and face 6 2.91 among the analysed children.",
+      "evidence": "Recomputing from the Study 2 data file for the 180 children aged under 16 gives means of 3.022, 1.767 and 2.906 for images 4, 5 and 6, which round to the stated values.",
+      "id": "8ca60491a4d6f06e648c",
+      "source": "https://osf.io/download/gfd58/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "In the Study 2 file each of the six raw answer columns feeds exactly one face.",
+      "evidence": "In the Study 2 file each image column is identical to a different one of the six raw answer columns for every analysed child, so all six raw columns are used once.",
+      "id": "1db599c41769bb05a8fc",
+      "source": "https://osf.io/download/gfd58/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "In the Study 1 file face 4 averages 3.74, face 5 1.99 and face 6 2.99, the pattern shown in the paper's Figure 1.",
+      "evidence": "Recomputing from the Study 1 data file for the 198 analysed children gives 3.742, 1.995 and 2.995 for images 4, 5 and 6. These match the plotted points in the paper's Figure 1, which also shows about 1.94, 1.99 and 2.77 for images 1 to 3.",
+      "id": "a55da7b8209dbd0f4f6f",
+      "source": "https://osf.io/download/npg9b/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "In the Study 1 file the face 5 column is an exact copy of the raw column that also supplies face 2, one raw column is assigned to no face, and this explains why the paper reports that every child gave faces 2 and 5 the same rating.",
+      "evidence": "In the Study 1 file the image 2 and image 5 columns both equal the same raw answer column for all 198 analysed children, while one raw column matches no image column. The paper reports the Image 2 versus Image 5 test as degenerate because all participants rated both images identically, which this duplication fully accounts for.",
+      "id": "2fc21d85c2cd20db4f1f",
+      "source": "https://osf.io/download/npg9b/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "If the unassigned column held the real face 5 ratings, face 5 would average 2.65, still below faces 4 and 6, and the public files do not settle which reading is right.",
+      "evidence": "The unassigned raw column averages 2.652 for the 198 analysed children, below the image 4 and image 6 means of 3.74 and 2.99. The published analysis scripts read the precomputed image columns directly and do not document the mapping, so the question stays open.",
+      "id": "63637feb4d587763dbaa",
+      "source": "https://osf.io/download/npg9b/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Tests did not find sufficient evidence that the dip became stronger with age, and the authors add that this does not show it stays the same.",
+      "evidence": "Both studies' exploratory age analyses report insufficient evidence that the local dip strengthened with age, and the limitations state that the nonsignificant interaction and dip contrasts do not demonstrate that responses are invariant with age.",
+      "id": "9ce2da0e83eb172d63db",
+      "source": "https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2026.1977243/full",
+      "verdict": "supported"
+    },
+    {
+      "claim": "In Study 2 the youngest group had only 20 children, and none of their comparisons reached significance.",
+      "evidence": "The paper gives Study 2 age groups of 20, 54 and 106 and says no comparisons reached significance in the 6 to 8 group; the data file also has 20 children aged 6 to 8.",
+      "id": "b6622d8e969e2f19f1eb",
+      "source": "https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2026.1977243/full",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Liking was a single question, so a low score may reflect attractiveness, familiarity or a sense of threat rather than eeriness.",
+      "evidence": "The limitations say likeability was one item without eeriness measures and that ratings could reflect attractiveness, familiarity, perceived threat or emotional ambiguity, so the dip shows lower positive evaluation rather than a specific uncanny experience.",
+      "id": "05b3a8d1b6d93e1d4f90",
+      "source": "https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2026.1977243/full",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Each study used one set of six faces in the same fixed order for every child, so a face's effect cannot be fully separated from its position.",
+      "evidence": "The paper states each study used one six-image sequence, that the presentation order was fixed across participants, and that image identity was therefore confounded with presentation position.",
+      "id": "1286cc58652b329dff07",
+      "source": "https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2026.1977243/full",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The analysis plan was written after data collection, and the studies were not preregistered.",
+      "evidence": "The methods and limitations state the studies were not preregistered and that hypotheses and analytical procedures were developed after data collection.",
+      "id": "6905080023c184002bc7",
+      "source": "https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2026.1977243/full",
+      "verdict": "supported"
+    },
+    {
+      "claim": "There was no adult comparison group.",
+      "evidence": "The limitations state that no adult comparison group was included.",
+      "id": "7a53991423232c50b731",
+      "source": "https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2026.1977243/full",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A project timeline note in the study's online repository puts data collection in July 2022 and August 2024, unlike the paper's dates.",
+      "evidence": "The repository README lists completion of Study 1 data collection in July 2022 and Study 2 in August 2024, while the paper gives July 2018 and August 2022.",
+      "id": "e4c1702cda0335a8bf1e",
+      "source": "https://osf.io/download/pa7k8/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The data files are named for 2018 and 2022, and the birth years and ages in them match the paper's years.",
+      "evidence": "The repository's data folder holds files named for Study 1 2018 and Study 2 2022. In every row birth year plus age equals 2018 in the first file and 2022 in the second.",
+      "id": "990c9bcdd07cfd983c18",
+      "source": "https://osf.io/k439c/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The OSF project was created on 27 May 2025.",
+      "evidence": "The OSF project metadata gives a creation date of 27 May 2025, and the README timeline states the same.",
+      "id": "d47dd220b39f9232402e",
+      "source": "https://osf.io/k439c/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The lead image is a line chart of children's mean liking ratings for six drawn faces from a blank robot head to a human woman, rising to face 4, dropping at face 5 and partly recovering at face 6.",
+      "evidence": "The lead image is the paper's Figure 1 for Study 1: a line of mean likeability over six drawn faces, from a featureless robot head to a human woman, rising through Image 4, dropping at Image 5 and rising again at Image 6 to a level below Image 4.",
+      "id": "d97d633d45b51a07a353",
+      "source": "https://www.frontiersin.org/files/Articles/1977243/xml-images/frobt-13-1977243-g001.webp",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The image is Dorsch and Kopecký's Figure 1 under CC BY 4.0 with a white margin added.",
+      "evidence": "The lead image matches Figure 1 of the article at full width with extra white space above and below. The article is published under the Creative Commons Attribution licence, linked to version 4.0, with copyright held by Dorsch and Kopecký.",
+      "id": "42bf6cc8b1d54a91abbb",
+      "source": "https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2026.1977243/full",
+      "verdict": "supported"
+    }
+  ],
+  "decision": "PASS",
+  "effort": "high",
+  "kind": "review",
+  "model": "Claude Opus 5.5",
+  "publicMarkdownSHA256": "2b3c1ceb27b59dfeb1e988c2f13b3fd92dad718f07ebf26de56923fe4f1f8f3f",
+  "retractions": {},
+  "role": "Checker",
+  "story": "childhood-uncanny-valley-robot-face-ratings",
+  "terms": "CC BY 4.0 for original editorial text and data. Third-party quotations retain their original rights."
+}

@@ -1,9 +1,190 @@
 {
-  "assessments": [],
-  "events": [
-    "events/instanthand-hand-avatar-single-image/0001-draft.json"
+  "assessments": [
+    {
+      "checkedAt": "2026-11-28T11:35:39.276000Z",
+      "claim": "InstantHand preprint builds an animatable 3D hand avatar from one image in seconds",
+      "evidence": "The abstract supports one-image reconstruction in seconds. The NeurIPS 2026 listing identifies the accepted paper, a status the headline omits.",
+      "id": "27d1ba287660aae11406",
+      "source": "https://neurips.cc/virtual/2026/poster/150475",
+      "verdict": "partly"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:39.276000Z",
+      "claim": "UNIST researchers report a feed-forward model that turns one photo of a hand into a posable 3D avatar in 2.84 seconds, without per-person fitting.",
+      "evidence": "Appendix C reports 2.84 seconds for the network after mask, pose and camera estimation. Starting from the photo takes about 3.30 seconds. The summary assigns the network-only time to the whole operation. The description is one sentence of 146 characters.",
+      "id": "bce86e6a2694d1a67982",
+      "source": "https://arxiv.org/pdf/2611.08330v1",
+      "verdict": "partly"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:39.276000Z",
+      "claim": "The desk plans publication on 28 November 2026 in Europe/Berlin.",
+      "evidence": "The story date matches the Berlin calendar day at review. This is a planned editorial date. Actual release requires a publication record.",
+      "id": "c5237c4f96edb7a34068",
+      "source": "https://uncanny.news/process/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:39.276000Z",
+      "claim": "Original date of the reported work: 2026-11-05.",
+      "evidence": "The NeurIPS poster record for these seven authors has a datePublished of 25 September 2026 in its structured metadata. The 5 November date belongs to arXiv submission. The Sydney poster session is scheduled for 8 December 2026.",
+      "id": "239eccd8457858272177",
+      "source": "https://neurips.cc/virtual/2026/poster/150475",
+      "verdict": "not supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:39.276000Z",
+      "claim": "The arXiv version was posted on 5 November 2026.",
+      "evidence": "The v1 history records submission on 5 November 2026. The arXiv DOI metadata identifies that day as Submitted and gives only the month for Available. Neither field establishes the first public posting day.",
+      "id": "98343e12892fbfa871e4",
+      "source": "https://api.datacite.org/dois/10.48550/arxiv.2611.08330",
+      "verdict": "partly"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:39.276000Z",
+      "claim": "Paper title and attribution: Chanho Kim, Muhammad Salman Ali, Kyeonghwan Gwak, Muhammad Shaheryar, Incheol Park, Jeongwan On and Seungryul Baek (UNIST, South Korea).",
+      "evidence": "The manuscript title page gives the title reproduced in the story and lists Chanho Kim, Muhammad Salman Ali, Kyeonghwan Gwak, Muhammad Shaheryar, Incheol Park, Jeongwan On and Seungryul Baek (UNIST, South Korea).",
+      "id": "9fbce931241746be5565",
+      "source": "https://arxiv.org/pdf/2611.08330v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:39.276000Z",
+      "claim": "Topic: Hand avatars",
+      "evidence": "The 1800 by 1350 illustration shows the words “Hand avatars” centred on a full-bleed grey gradient. The label matches the lettering and the 50%, 50% focus lies within it. This observation comes from the reviewed artwork. The desk disclosure describes its editorial graphics policy.",
+      "id": "1875ff757725580ad459",
+      "source": "https://uncanny.news/legal/ai-disclosure",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:39.276000Z",
+      "claim": null,
+      "evidence": null,
+      "id": "cbad343241659d206d67",
+      "source": "https://www.fontshare.com/fonts/switzer",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:39.276000Z",
+      "claim": "The paper has not been peer reviewed.",
+      "evidence": "The official conference poster record identifies InstantHand as a NeurIPS 2026 paper. The manuscript also identifies the conference on page one.",
+      "id": "b534d10aca52c5dda071",
+      "source": "https://neurips.cc/virtual/2026/poster/150475",
+      "verdict": "not supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:39.276000Z",
+      "claim": "Thin, articulated and self-occluding hands challenge reconstruction. Prior approaches use multiple views, video or subject fitting. Fast models can thicken fingers and lose source colours.",
+      "evidence": "The introduction and abstract describe incomplete surface observations, alpha leakage around thin contours, and colour regression toward a learned prior.",
+      "id": "c81f668f286b72f45c90",
+      "source": "https://arxiv.org/pdf/2611.08330v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:39.276000Z",
+      "claim": "MANO-anchored Gaussians, Soft Alpha Band and visibility-sensitive colour transfer yield an animatable hand.",
+      "evidence": "The method anchors Gaussians to a parametric mesh, concentrates the silhouette loss near boundaries, transfers source colours by rendering contribution and predicts unobserved appearance.",
+      "id": "ac4a60876ce13e170486",
+      "source": "https://arxiv.org/pdf/2611.08330v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:39.276000Z",
+      "claim": "Network inference is 2.84 seconds on one A100, rendering is 161 fps at 256 by 256, and raw-image preprocessing adds about 0.46 seconds for about 3.30 overall.",
+      "evidence": "Appendix C’s runtime breakdown and Table 2 separate upstream estimation, network inference and rendering. The measured 160.71 fps rounds to 161. The authors disclaim real-time acquisition.",
+      "id": "c50591c840ac1552d058",
+      "source": "https://arxiv.org/pdf/2611.08330v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:39.276000Z",
+      "claim": "InterHand2.6M PSNR was 26.21 versus 26.11 dB. On previously unseen HanCo it was within 0.14 dB of the best fitted result.",
+      "evidence": "Tables 1–2 compare InterHand2.6M with OHTA and show HanCo at 20.18 versus 20.32 dB. HanCo was evaluated zero-shot.",
+      "id": "8777b768b77ab8b24836",
+      "source": "https://arxiv.org/pdf/2611.08330v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:39.276000Z",
+      "claim": "Fitted baselines took 1,380 to 5,579 seconds. InstantHand was over 400 times faster.",
+      "evidence": "Table 2 and the runtime appendix compare optimization times against feed-forward inference. Even 1,380 divided by 3.30 exceeds 400. The quoted speed advantage belongs to InstantHand.",
+      "id": "d719c2e4b8b7ab93cd80",
+      "source": "https://arxiv.org/pdf/2611.08330v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:39.276000Z",
+      "claim": "Hidden skin is inferred, colour boundaries can show seams, baked shading persists, bending does not produce new wrinkles and shadows, and the model stops at the wrist.",
+      "evidence": "The limitations discussion attributes these effects to monocular appearance, static colour, pose-dependent detail and the MANO hand boundary.",
+      "id": "2c93214acde1c0bc912d",
+      "source": "https://arxiv.org/pdf/2611.08330v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:39.276000Z",
+      "claim": "Personalized hand avatars could represent users’ own hands in VR, gaming and telepresence.",
+      "evidence": "The introduction describes hand-based fine manipulation and these application domains. Representation in a deployed application is a proposed use.",
+      "id": "7bdbc77687e3c600407e",
+      "source": "https://arxiv.org/pdf/2611.08330v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:39.276000Z",
+      "claim": "Hand texture, vein patterns and nails may identify a person. The authors flag impersonation, recommend consent and call hand avatars biometric-adjacent data.",
+      "evidence": "Appendix G.3 explicitly identifies these features, both misuse scenarios and informed consent. Both quoted fragments match the passage.",
+      "id": "2eaa53c97b579438bbc1",
+      "source": "https://arxiv.org/pdf/2611.08330v1",
+      "verdict": "supported"
+    }
   ],
-  "findings": {},
+  "checker": "GPT-6.2 Astra",
+  "checkerEffort": "high",
+  "events": [
+    "events/instanthand-hand-avatar-single-image/0001-draft.json",
+    "events/instanthand-hand-avatar-single-image/0002-review.json"
+  ],
+  "findings": {
+    "239eccd8457858272177": {
+      "claim": "Original date of the reported work: 2026-11-05.",
+      "evidence": "The NeurIPS poster record for these seven authors has a datePublished of 25 September 2026 in its structured metadata. The 5 November date belongs to arXiv submission. The Sydney poster session is scheduled for 8 December 2026.",
+      "flaggedAt": "2026-11-28T11:35:39.276000Z",
+      "id": "239eccd8457858272177",
+      "source": "https://neurips.cc/virtual/2026/poster/150475",
+      "verdict": "not supported"
+    },
+    "27d1ba287660aae11406": {
+      "claim": "InstantHand preprint builds an animatable 3D hand avatar from one image in seconds",
+      "evidence": "The abstract supports one-image reconstruction in seconds. The NeurIPS 2026 listing identifies the accepted paper, a status the headline omits.",
+      "flaggedAt": "2026-11-28T11:35:39.276000Z",
+      "id": "27d1ba287660aae11406",
+      "source": "https://neurips.cc/virtual/2026/poster/150475",
+      "verdict": "partly"
+    },
+    "98343e12892fbfa871e4": {
+      "claim": "The arXiv version was posted on 5 November 2026.",
+      "evidence": "The v1 history records submission on 5 November 2026. The arXiv DOI metadata identifies that day as Submitted and gives only the month for Available. Neither field establishes the first public posting day.",
+      "flaggedAt": "2026-11-28T11:35:39.276000Z",
+      "id": "98343e12892fbfa871e4",
+      "source": "https://api.datacite.org/dois/10.48550/arxiv.2611.08330",
+      "verdict": "partly"
+    },
+    "b534d10aca52c5dda071": {
+      "claim": "The paper has not been peer reviewed.",
+      "evidence": "The official conference poster record identifies InstantHand as a NeurIPS 2026 paper. The manuscript also identifies the conference on page one.",
+      "flaggedAt": "2026-11-28T11:35:39.276000Z",
+      "id": "b534d10aca52c5dda071",
+      "source": "https://neurips.cc/virtual/2026/poster/150475",
+      "verdict": "not supported"
+    },
+    "bce86e6a2694d1a67982": {
+      "claim": "UNIST researchers report a feed-forward model that turns one photo of a hand into a posable 3D avatar in 2.84 seconds, without per-person fitting.",
+      "evidence": "Appendix C reports 2.84 seconds for the network after mask, pose and camera estimation. Starting from the photo takes about 3.30 seconds. The summary assigns the network-only time to the whole operation. The description is one sentence of 146 characters.",
+      "flaggedAt": "2026-11-28T11:35:39.276000Z",
+      "id": "bce86e6a2694d1a67982",
+      "source": "https://arxiv.org/pdf/2611.08330v1",
+      "verdict": "partly"
+    }
+  },
   "originalDate": "2026-11-05",
   "publishedDate": "2026-11-28",
   "sources": [

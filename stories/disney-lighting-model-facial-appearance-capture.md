@@ -2,7 +2,7 @@
 
 A Eurographics 2022 paper shows that nearby lights, polarisation and light bouncing across the face skew captured skin maps, and corrects all three.
 
-To render a digital double convincingly, studios first capture how a real person's skin reflects light: its colour, shine and fine surface detail. A 2022 paper from DisneyResearch|Studios and ETH Zurich argues that common shortcuts in that capture step distort the result, and shows how to remove three of them at a small extra cost. [Improved Lighting Models for Facial Appearance Capture](https://studios.disneyresearch.com/2022/04/25/improved-lighting-models-for-facial-appearance-capture/) is by Yingyan Xu, Jérémy Riviere, Gaspard Zoss, Prashanth Chandran, Derek Bradley and Paulo Gotardo. The project page dates it 25 April 2022 and lists it under Eurographics 2022.
+To render a digital double convincingly, studios first capture how a real person's skin reflects light: its colour, shine and fine surface detail. A 2022 paper from DisneyResearch|Studios and ETH Zurich argues that common shortcuts in that capture step distort the result, and shows how to remove three of them at a small extra cost. [Improved Lighting Models for Facial Appearance Capture](https://studios.disneyresearch.com/2022/04/25/improved-lighting-models-for-facial-appearance-capture/) is by Yingyan Xu, Jérémy Riviere, Gaspard Zoss, Prashanth Chandran, Derek Bradley and Paulo Gotardo. The Eurographics digital library made the paper public on 22 April 2022, according to its [repository record](https://diglib.eg.org/server/api/core/items/d1512f3d-4924-46e6-86dd-71cf6d75d2b0). Disney's project page, dated 25 April 2022, lists it under Eurographics 2022.
 
 ## The shortcuts
 
@@ -30,5 +30,6 @@ A digital face is only as believable as the skin data behind it. Errors baked in
 
 - [DisneyResearch|Studios: Improved Lighting Models for Facial Appearance Capture](https://studios.disneyresearch.com/2022/04/25/improved-lighting-models-for-facial-appearance-capture/), 25 April 2022
 - [Xu et al.: paper (PDF)](https://studios.disneyresearch.com/app/uploads/2022/03/Improved-Lighting-Models-for-Facial-Appearance-Capture.pdf), 2022
+- [Eurographics Digital Library: Improved Lighting Models for Facial Appearance Capture](https://diglib.eg.org/server/api/core/items/d1512f3d-4924-46e6-86dd-71cf6d75d2b0), 22 April 2022
 
 *This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

@@ -8,7 +8,7 @@ Students who worked together in virtual reality through realistic full-body avat
 
 According to the paper, 60 undergraduates who did not know each other were put into 30 pairs. Each pair, both wearing VR headsets, had 20 minutes to build a bridge over a virtual river gorge that a cart could cross. Each plank needed both people to lift it. Fifteen pairs saw each other as full-body figures driven by trackers on the waist and feet, so leaning, turning and shifting weight all showed. The other 15 pairs saw only a head and two hands. Neither avatar type had a face.
 
-The researchers measured "social presence", the sense of really being with another person, with a 16-item questionnaire. They asked one question about distraction: how much mental effort went into dealing with the partner's avatar rather than the bridge. They also scored each bridge out of 100, coded what partners said to each other, tracked where both people looked, and interviewed each pair.
+The researchers measured "social presence", the sense of really being with another person, with a 16-item questionnaire. The measure the authors analysed for distraction was one question: how much mental effort went into dealing with the partner's avatar rather than the bridge. They also gave a 15-item questionnaire on mental load in virtual environments, including an item on whether interacting with the partner's avatar was distracting, but the paper reports only its reliability, not its results. They also scored each bridge out of 100, coded what partners said to each other, tracked where both people looked, and interviewed each pair.
 
 ## What it found
 
@@ -18,7 +18,7 @@ The authors say the higher distraction rating fully explained the lower scores i
 
 ## Limits and open questions
 
-The sample is small: 15 pairs per group. The authors say the result applies only to strangers doing a timed construction task. The distraction measure is a single question about effort spent on the partner's avatar, and a head with two hands simply shows less avatar to attend to. The authors also say self-consciousness in front of a realistic body could explain part of the effect, which their design cannot separate.
+The sample is small: 15 pairs per group. The authors say the result applies only to strangers doing a timed construction task. The analysed distraction measure is a single question about effort spent on the partner's avatar, and a head with two hands simply shows less avatar to attend to. The authors also say self-consciousness in front of a realistic body could explain part of the effect, which their design cannot separate.
 
 The paper has internal inconsistencies. It says participants came from "a large European university" without saying how this relates to the authors' institution. It announces three interview themes and then lists four. Its introduction and conclusion address a different journal, Interactive Learning Environments. The caption printed inside its Figure 2, which shows the two avatar types, contains garbled, unreadable words. Peer review may change or correct the paper.
 

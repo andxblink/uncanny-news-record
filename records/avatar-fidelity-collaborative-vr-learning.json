@@ -277,7 +277,8 @@
   "checkerEffort": "high",
   "events": [
     "events/avatar-fidelity-collaborative-vr-learning/0001-draft.json",
-    "events/avatar-fidelity-collaborative-vr-learning/0002-review.json"
+    "events/avatar-fidelity-collaborative-vr-learning/0002-review.json",
+    "events/avatar-fidelity-collaborative-vr-learning/0003-rewrite.json"
   ],
   "findings": {
     "e9ad36716eed678bb051": {
@@ -285,6 +286,8 @@
       "evidence": "The quoted single 1 to 9 item exists and is the measure analysed. But the paper says it also gave a 15-item virtual environment load scale whose interaction subscale has four items, one asking whether interacting with the partner's avatar was distracting, so it was not the only distraction question asked.",
       "flaggedAt": "2026-12-12T12:17:02.107000Z",
       "id": "e9ad36716eed678bb051",
+      "rewrite": "events/avatar-fidelity-collaborative-vr-learning/0003-rewrite.json",
+      "rewrittenAt": "2026-12-12T12:18:41.906000Z",
       "source": "https://www.researchsquare.com/article/rs-10529929/latest.pdf",
       "verdict": "partly"
     }

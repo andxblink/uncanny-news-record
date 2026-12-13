@@ -1,0 +1,197 @@
+{
+  "at": "2026-12-12T12:19:11.060000Z",
+  "capturedAt": "2026-12-12T12:20:01.954915Z",
+  "claims": [
+    {
+      "claim": "MetaHuman 5.9 lets AI agents run Epic's performance capture tool",
+      "evidence": "Epic's post says MetaHuman 5.9 makes MetaHuman Animator fully operable by AI agents and Python scripts. MetaHuman Animator is the tool that processes captured performances into animation, so the headline matches.",
+      "id": "b464e048f96980ee7429",
+      "source": "https://forums.unrealengine.com/t/metahuman-5-9-released/2880278",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Epic says MetaHuman Animator can now be run end to end by AI agents or scripts, and its single-camera body capture fixes leaning performers.",
+      "evidence": "The release notes say every stage of MetaHuman Animator can be run by an agent or Python script. They also say the Markerless Motion Capture plugin, which works from a single camera, gains tilt correction so performers no longer appear to lean.",
+      "id": "39118c532fb5519a95cf",
+      "source": "https://dev.epicgames.com/documentation/unreal-engine/unreal-engine-5-9-release-notes",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The prospective Berlin publication date is 13 December 2026.",
+      "evidence": "The story's planned date is 13 December 2026, and the process page explains that publication is dated by the release that serves the story. It is the date the desk set for this check.",
+      "id": "7af4f852a4660dff0785",
+      "source": "https://uncanny.news/process/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The original Epic announcement and release notes are dated 10 December 2026.",
+      "evidence": "The forum announcement was posted on 10 December 2026 (UTC), and the release notes page carries an update time on the same day.",
+      "id": "79637b9e89b6cef8b56b",
+      "source": "https://forums.unrealengine.com/t/metahuman-5-9-released/2880278",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Epic Games has released MetaHuman 5.9 as the MetaHuman part of Unreal Engine 5.9.",
+      "evidence": "The post is titled MetaHuman 5.9 Released and says Unreal Engine 5.9 is now available with updates across the MetaHuman tools.",
+      "id": "c5cd377597fafc2044e2",
+      "source": "https://forums.unrealengine.com/t/metahuman-5-9-released/2880278",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The announcement says every stage of MetaHuman Animator can be run by an AI agent or a Python script, \"not only by hand in the editor\".",
+      "evidence": "The forum post uses these words, and the quoted phrase appears in it exactly.",
+      "id": "aa0544056d014b571fb3",
+      "source": "https://forums.unrealengine.com/t/metahuman-5-9-released/2880278",
+      "verdict": "supported"
+    },
+    {
+      "claim": "MetaHuman Animator is the tool that processes a recorded performance into animation for a MetaHuman character.",
+      "evidence": "The post describes ingesting footage, processing performances from video, depth or audio, and exporting animation onto a MetaHuman, which matches this short explanation.",
+      "id": "4eece038dd5502b33677",
+      "source": "https://forums.unrealengine.com/t/metahuman-5-9-released/2880278",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The automatable stages are bringing in footage, processing performances from video, depth or audio, calibration, and exporting the animation.",
+      "evidence": "The forum post lists footage ingest, processing from video, depth or audio, calibration and export. The release notes repeat the list without calibration, but the story credits that list to the forum post.",
+      "id": "b98dd0ef1e9f0799a1ce",
+      "source": "https://forums.unrealengine.com/t/metahuman-5-9-released/2880278",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Epic's example is a studio asking an agent to \"process every take from today's shoot onto this MetaHuman\", or scripting the whole pipeline to run in batch.",
+      "evidence": "The post contains this quoted example and says the whole pipeline can be scripted and run in batch.",
+      "id": "f0c2ff8a3713baccb19a",
+      "source": "https://forums.unrealengine.com/t/metahuman-5-9-released/2880278",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The Unreal Engine 5.9 release notes describe the same MetaHuman Animator change.",
+      "evidence": "The release notes have a section headed MetaHuman Animator, Driven By Agents, with the same statement that every stage can be run by an agent or Python script.",
+      "id": "9200de1b425b7a1f6945",
+      "source": "https://dev.epicgames.com/documentation/unreal-engine/unreal-engine-5-9-release-notes",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The release notes name AI integration through the Unreal MCP server as one focus of the wider release, letting connected AI agents use the editor's functions.",
+      "evidence": "The overview says the release focuses on improvements to AI integrations with the Unreal MCP server. The Python scripting section says AI agents connected through Unreal MCP can use the same editor functions.",
+      "id": "fdf41d36e718d137b0b9",
+      "source": "https://dev.epicgames.com/documentation/unreal-engine/unreal-engine-5-9-release-notes",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Users and AI agents can edit MetaHuman characters together, live in the editor through Python, and see each other's changes before they are saved.",
+      "evidence": null,
+      "id": "33ee90362343670abd28",
+      "source": "https://forums.unrealengine.com/t/metahuman-5-9-released/2880278",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Markerless Motion Capture is a free MetaHuman Animator plugin that turns single-camera video into full-body animation without suits or markers.",
+      "evidence": "The release notes call it the free MetaHuman Animator plugin on Fab that turns video from a single camera into full-body animation with no suits or markers.",
+      "id": "6a83a9e1909d94ee7cf6",
+      "source": "https://dev.epicgames.com/documentation/unreal-engine/unreal-engine-5-9-release-notes",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Epic says the animation in 5.9 is more accurate.",
+      "evidence": "The release notes say Epic made improvements in 5.9 so the animation is more accurate.",
+      "id": "b17ba0943fe498ee9ddb",
+      "source": "https://dev.epicgames.com/documentation/unreal-engine/unreal-engine-5-9-release-notes",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A new tilt correction model handles the camera's pitch and roll.",
+      "evidence": "The release notes say a new model corrects the camera pitch and roll estimated from the image. Describing it as working out the camera's tilt is a fair summary, and the plain-language gloss of pitch and roll is standard.",
+      "id": "1d2dbda92fd3927d87b7",
+      "source": "https://dev.epicgames.com/documentation/unreal-engine/unreal-engine-5-9-release-notes",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The release notes say tilt correction stops performers appearing to lean when the background has little texture and camera estimation fails.",
+      "evidence": "The notes state this almost word for word.",
+      "id": "c2670d65d61d1b6e75d0",
+      "source": "https://dev.epicgames.com/documentation/unreal-engine/unreal-engine-5-9-release-notes",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The setting is called Enable Tilt Correction, applies to footage from one camera, and is on by default.",
+      "evidence": "The notes name the Enable Tilt Correction setting on the MetaHuman Performance asset, say it applies to mono footage and that it is on by default.",
+      "id": "4a6bbd72aff60b243031",
+      "source": "https://dev.epicgames.com/documentation/unreal-engine/unreal-engine-5-9-release-notes",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Epic's announcement says the fix makes performers stand upright, \"as they did in real life\".",
+      "evidence": "The forum post says the tilt correction model makes performers stand upright, as they did in real life.",
+      "id": "c0bae8793701ba0d9592",
+      "source": "https://forums.unrealengine.com/t/metahuman-5-9-released/2880278",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The plugin now outputs an SMPL-FN skeleton instead of an SMPL-X body, which stays closer to the captured motion, has better-aligned finger joints and transfers more cleanly onto MetaHumans and other characters.",
+      "evidence": "The notes say the plugin outputs an SMPL-FN skeleton in place of an SMPL-X body, with all three stated benefits.",
+      "id": "f3109919b2e5148b5eea",
+      "source": "https://dev.epicgames.com/documentation/unreal-engine/unreal-engine-5-9-release-notes",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A separate option previews the motion on the Fortnite skeleton without extra setup.",
+      "evidence": "The notes say selecting a UEFN preview visualization object shows the motion on the Fortnite skeleton without a custom retarget.",
+      "id": "cba15d847c9f7c362cb4",
+      "source": "https://dev.epicgames.com/documentation/unreal-engine/unreal-engine-5-9-release-notes",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Markerless Motion Capture is in Beta and supports one performer, a static camera, and Windows only.",
+      "evidence": "The notes state exactly these limits.",
+      "id": "3c835989174c2b3cab7b",
+      "source": "https://dev.epicgames.com/documentation/unreal-engine/unreal-engine-5-9-release-notes",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Epic says the changes leave animation from \"everyday video\" needing less clean-up before it is usable.",
+      "evidence": "Both the release notes and the forum post say the result is animation from everyday video that needs less clean-up before it is usable.",
+      "id": "f80606c2eb5ba208858f",
+      "source": "https://dev.epicgames.com/documentation/unreal-engine/unreal-engine-5-9-release-notes",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Epic's release notes say artists can spend their time \"on the performance, not on the processing\".",
+      "evidence": "The MetaHuman Animator section of the notes ends with the sentence that artists spend their time on the performance, not on the processing.",
+      "id": "344e1ab32590ad61642c",
+      "source": "https://dev.epicgames.com/documentation/unreal-engine/unreal-engine-5-9-release-notes",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The release notes give no accuracy figures, no comparison with marker-based capture and no independent test of the agent tools.",
+      "evidence": "The MetaHuman sections of the notes and the forum post contain no accuracy numbers, no comparison with marker-based capture and no third-party testing.",
+      "id": "dd21fdfa50224abe78a7",
+      "source": "https://dev.epicgames.com/documentation/unreal-engine/unreal-engine-5-9-release-notes",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The lead image shows two performers in dark motion capture suits moving in a green studio while a monitor in front shows their motion as two white figures.",
+      "evidence": "The photo shows two people in dark suits in a green-walled capture room and a monitor in the foreground displaying two white skeleton figures. The Commons description confirms it is a motion capture green room.",
+      "id": "b4e13ad5a1bb912dfdd3",
+      "source": "https://commons.wikimedia.org/wiki/File:Body_Motion_Capture.jpg",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The lead image is by Raíssa Ruschel, licensed CC BY 2.0, via Wikimedia Commons, cropped.",
+      "evidence": "Commons lists Raíssa Ruschel as author and CC BY 2.0 as licence. The original is 3:2 while the story image is 4:3, consistent with the stated crop.",
+      "id": "5fd19497e97bd39c8362",
+      "source": "https://commons.wikimedia.org/wiki/File:Body_Motion_Capture.jpg",
+      "verdict": "supported"
+    }
+  ],
+  "decision": "PASS",
+  "effort": "high",
+  "kind": "review",
+  "model": "Claude Opus 5.5",
+  "publicMarkdownSHA256": "a16fc2d0ae7ccbc72864d82413befbae9a619fca71e0c8130d087e73c12380b7",
+  "retractions": {},
+  "role": "Checker",
+  "story": "metahuman-59-animator-agent-control",
+  "terms": "CC BY 4.0 for original editorial text and data. Third-party quotations retain their original rights."
+}

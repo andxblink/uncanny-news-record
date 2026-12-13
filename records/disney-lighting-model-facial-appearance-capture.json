@@ -1,9 +1,150 @@
 {
-  "assessments": [],
-  "events": [
-    "events/disney-lighting-model-facial-appearance-capture/0001-draft.json"
+  "assessments": [
+    {
+      "checkedAt": "2026-11-28T11:35:18.827000Z",
+      "claim": "Why face capture gets skin wrong, and how Disney Research modelled the light better",
+      "evidence": "Sections 3 to 7 compare baseline and revised lighting models against photographs. The improvements concern recovered skin appearance in this capture system.",
+      "id": "8c37810af7d9d1f4b481",
+      "source": "https://studios.disneyresearch.com/app/uploads/2022/03/Improved-Lighting-Models-for-Facial-Appearance-Capture.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:18.827000Z",
+      "claim": "A Eurographics 2022 paper shows that nearby lights, polarisation and light bouncing across the face skew captured skin maps, and corrects all three.",
+      "evidence": "Figures 2 to 7 isolate near-field lighting, polarized reflection and indirect illumination. Each change reduces a corresponding source of error. The description is one sentence of 148 characters.",
+      "id": "f8e37763b6a9804e55c2",
+      "source": "https://studios.disneyresearch.com/app/uploads/2022/03/Improved-Lighting-Models-for-Facial-Appearance-Capture.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:18.827000Z",
+      "claim": "The work first appeared on 25 April 2022.",
+      "evidence": "The Eurographics repository records public availability on 22 April 2022 at 08:16 UTC for the four-page short paper. Disney’s later project-page date is accurate for that page.",
+      "id": "c3b0b241ffc9f99339b2",
+      "source": "https://diglib.eg.org/server/api/core/items/d1512f3d-4924-46e6-86dd-71cf6d75d2b0",
+      "verdict": "not supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:18.827000Z",
+      "claim": "Disney lists 25 April 2022 and Eurographics 2022.",
+      "evidence": "The project header gives the date and venue above the author list. The Eurographics digital library classifies the work as a conference short paper.",
+      "id": "3cad7bea6f95aadb0bdb",
+      "source": "https://studios.disneyresearch.com/2022/04/25/improved-lighting-models-for-facial-appearance-capture/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:18.827000Z",
+      "claim": "Yingyan Xu, Jérémy Riviere, Gaspard Zoss, Prashanth Chandran, Derek Bradley and Paulo Gotardo wrote the paper, with DisneyResearch|Studios and ETH Zurich represented.",
+      "evidence": "The project author list gives the six names in order. The PDF title page lists both institutions.",
+      "id": "26c0927b2ca6eabc6cce",
+      "source": "https://studios.disneyresearch.com/2022/04/25/improved-lighting-models-for-facial-appearance-capture/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:18.827000Z",
+      "claim": "Face capture estimates skin colour, shine and fine detail by repeatedly rendering a model and comparing it with multi-camera photographs.",
+      "evidence": "The abstract describes fitting reflectance and geometry to images. Section 3 identifies diffuse albedo, specular intensity and detailed normals as outputs.",
+      "id": "77dd210337a5070ae7bd",
+      "source": "https://studios.disneyresearch.com/app/uploads/2022/03/Improved-Lighting-Models-for-Facial-Appearance-Capture.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:18.827000Z",
+      "claim": "The authors say simplifying assumptions “do not hold in reality”. Distant lights ignore varying incidence, direct-only lights miss facial interreflection, and polarization separation depends on viewpoint.",
+      "evidence": "The quoted words occur in the introduction. Its following paragraphs identify all three approximations and explain why a single optimal filter orientation cannot serve every camera.",
+      "id": "c4f4c00793bfe1104da4",
+      "source": "https://studios.disneyresearch.com/app/uploads/2022/03/Improved-Lighting-Models-for-Facial-Appearance-Capture.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:18.827000Z",
+      "claim": "Free parameters “tend to overshoot to account for the missing indirect lighting”, distorting colour around the eyes and nose.",
+      "evidence": "The introduction contains the quoted phrase. Section 7 and Figure 7 locate diffuse-albedo errors near the eyes and sides of the nose.",
+      "id": "fd326812d88953bf6b68",
+      "source": "https://studios.disneyresearch.com/app/uploads/2022/03/Improved-Lighting-Models-for-Facial-Appearance-Capture.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:18.827000Z",
+      "claim": "The existing single-shot rig used twelve cameras and 32 polarized LED bars about one metre away.",
+      "evidence": "Section 3 specifies sixteen pairs of bars at approximately one metre and four camera triplets.",
+      "id": "4ef43979956a58e1aa24",
+      "source": "https://studios.disneyresearch.com/app/uploads/2022/03/Improved-Lighting-Models-for-Facial-Appearance-Capture.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:18.827000Z",
+      "claim": "The team recovered 3D lamp positions from mirror-sphere images, modelled polarized transport and computed interreflection in texture space.",
+      "evidence": "Sections 4 to 6 describe triangulating annotated reflected corners, accounting for residual specular light in crossed views, and sampling neighbouring surface locations.",
+      "id": "1f8deed57953a47d5f49",
+      "source": "https://studios.disneyresearch.com/app/uploads/2022/03/Improved-Lighting-Models-for-Facial-Appearance-Capture.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:18.827000Z",
+      "claim": "Shadow edges, specular maps and concavity estimates improved. The indirect-light calculation cost 15 to 20 percent more.",
+      "evidence": "Section 6 gives the computational overhead. Section 7 compares harsh-light shadows, specular artifacts and fitted albedo with and without the changes.",
+      "id": "18d0ed663784a63226b1",
+      "source": "https://studios.disneyresearch.com/app/uploads/2022/03/Improved-Lighting-Models-for-Facial-Appearance-Capture.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:18.827000Z",
+      "claim": "Light reconstruction required human annotation and had little visible advantage under even lighting. Dark specular regions remained.",
+      "evidence": "Sections 7 and 8 discuss manual corner marking and weak visual differences under smooth lighting. The authors suggest higher viewpoints or fuller spherical illumination for the remaining dark patches.",
+      "id": "7702f9d985b5fa04a301",
+      "source": "https://studios.disneyresearch.com/app/uploads/2022/03/Improved-Lighting-Models-for-Facial-Appearance-Capture.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:18.827000Z",
+      "claim": "Lighting assumptions during capture can introduce errors that persist when a digital face is rendered again.",
+      "evidence": "The introduction connects fitted skin properties to realistic facial rendering. Figures 3 to 7 show discrepancies under other illumination. The evidence concerns image fidelity rather than a viewer study.",
+      "id": "15eb83a8f93588a52014",
+      "source": "https://studios.disneyresearch.com/app/uploads/2022/03/Improved-Lighting-Models-for-Facial-Appearance-Capture.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:18.827000Z",
+      "claim": "Topic: Skin lighting",
+      "evidence": "The centered lettering reads “Skin lighting” on a full-bleed pale gradient. The topic wording identifies the complete visible subject.",
+      "id": "5c800f5cbf96c9563f52",
+      "source": "https://studios.disneyresearch.com/2022/04/25/improved-lighting-models-for-facial-appearance-capture/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:18.827000Z",
+      "claim": null,
+      "evidence": null,
+      "id": "33e1144ccd098767d07d",
+      "source": "https://studios.disneyresearch.com/2022/04/25/improved-lighting-models-for-facial-appearance-capture/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:18.827000Z",
+      "claim": "The planned Berlin publication date is 2026-11-28.",
+      "evidence": "The date entered for this edition matches the Berlin calendar day of review. Actual publication requires a release record.",
+      "id": "584d14a5ecbecf1ff3db",
+      "source": "https://uncanny.news/process/",
+      "verdict": "supported"
+    }
   ],
-  "findings": {},
+  "checker": "GPT-6.2 Astra",
+  "checkerEffort": "high",
+  "events": [
+    "events/disney-lighting-model-facial-appearance-capture/0001-draft.json",
+    "events/disney-lighting-model-facial-appearance-capture/0002-review.json"
+  ],
+  "findings": {
+    "c3b0b241ffc9f99339b2": {
+      "claim": "The work first appeared on 25 April 2022.",
+      "evidence": "The Eurographics repository records public availability on 22 April 2022 at 08:16 UTC for the four-page short paper. Disney’s later project-page date is accurate for that page.",
+      "flaggedAt": "2026-11-28T11:35:18.827000Z",
+      "id": "c3b0b241ffc9f99339b2",
+      "source": "https://diglib.eg.org/server/api/core/items/d1512f3d-4924-46e6-86dd-71cf6d75d2b0",
+      "verdict": "not supported"
+    }
+  },
   "originalDate": "2022-04-25",
   "publishedDate": "2026-11-28",
   "sources": [

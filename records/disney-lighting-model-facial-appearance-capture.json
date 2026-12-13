@@ -482,7 +482,8 @@
     "events/disney-lighting-model-facial-appearance-capture/0004-review.json",
     "events/disney-lighting-model-facial-appearance-capture/0005-rewrite.json",
     "events/disney-lighting-model-facial-appearance-capture/0006-review.json",
-    "events/disney-lighting-model-facial-appearance-capture/0007-publication.json"
+    "events/disney-lighting-model-facial-appearance-capture/0007-publication.json",
+    "events/disney-lighting-model-facial-appearance-capture/0008-live-check.json"
   ],
   "findings": {
     "c3b0b241ffc9f99339b2": {
@@ -496,6 +497,10 @@
       "verdict": "not supported"
     }
   },
+  "firstRelease": "main-126",
+  "firstVerifiedUTC": "2026-12-13T06:59:10.111171Z",
+  "latestRelease": "main-126",
+  "latestVerifiedUTC": "2026-12-13T06:59:10.111171Z",
   "originalDate": "2022-04-22",
   "publishedDate": "2026-12-13",
   "sources": [

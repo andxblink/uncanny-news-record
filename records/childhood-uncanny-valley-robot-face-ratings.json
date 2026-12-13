@@ -221,7 +221,8 @@
   "checkerEffort": "high",
   "events": [
     "events/childhood-uncanny-valley-robot-face-ratings/0001-draft.json",
-    "events/childhood-uncanny-valley-robot-face-ratings/0002-review.json"
+    "events/childhood-uncanny-valley-robot-face-ratings/0002-review.json",
+    "events/childhood-uncanny-valley-robot-face-ratings/0003-rewrite.json"
   ],
   "findings": {
     "2fc21d85c2cd20db4f1f": {
@@ -229,6 +230,8 @@
       "evidence": "The paper does report a degenerate 2 versus 5 test because all participants rated both images identically, and the data file shows the same. The file, however, shows the face 5 column duplicates the raw column used for face 2 while another raw column goes unused, which points to a coding error rather than real behaviour; the story presents it as a notable detail without saying so.",
       "flaggedAt": "2026-12-12T12:17:30.940000Z",
       "id": "2fc21d85c2cd20db4f1f",
+      "rewrite": "events/childhood-uncanny-valley-robot-face-ratings/0003-rewrite.json",
+      "rewrittenAt": "2026-12-12T12:19:10.028000Z",
       "source": "https://osf.io/download/npg9b/",
       "verdict": "partly"
     },
@@ -237,6 +240,8 @@
       "evidence": "Recomputing from the image columns for the 198 children gives 3.742, 1.995 and 2.995, so the arithmetic is right. But in this file the face 5 column is an exact copy of raw response column b, which also supplies face 2, while raw column f (mean 2.65) is mapped to no face; the 1.99 may therefore not be the true face 5 rating, and the story should flag this.",
       "flaggedAt": "2026-12-12T12:17:30.940000Z",
       "id": "a55da7b8209dbd0f4f6f",
+      "rewrite": "events/childhood-uncanny-valley-robot-face-ratings/0003-rewrite.json",
+      "rewrittenAt": "2026-12-12T12:19:10.028000Z",
       "source": "https://osf.io/download/npg9b/",
       "verdict": "partly"
     }

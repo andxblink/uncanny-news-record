@@ -14,11 +14,13 @@ Each child saw six printed faces, one at a time, and pointed to or said a number
 
 ## What they found
 
-In both studies, face 5 got significantly lower ratings than faces 4 and 6. We calculated the averages for the children in the analysis from the study's public data files for [Study 1](https://osf.io/download/npg9b/) and [Study 2](https://osf.io/download/gfd58/). In Study 1, face 4 averaged 3.74, face 5 1.99 and face 6 2.99. In Study 2, the figures were 3.02, 1.77 and 2.91.
+The paper reports that in both studies face 5 got significantly lower ratings than faces 4 and 6. We calculated the averages for the children in the analysis from the study's public data files for [Study 1](https://osf.io/download/npg9b/) and [Study 2](https://osf.io/download/gfd58/). In Study 2, face 4 averaged 3.02, face 5 1.77 and face 6 2.91. In that file, each of the six raw answer columns feeds exactly one face.
+
+Study 1 is less clear. Its file gives face 4 an average of 3.74, face 5 1.99 and face 6 2.99, the pattern shown in the paper's Figure 1 above. But in that file the face 5 column is an exact copy of the raw answer column that also supplies face 2, while one other raw answer column is not assigned to any face. That looks like a possible mix-up in the data file, which the paper does not mention. If the unassigned column holds the real face 5 ratings, face 5 would average 2.65. That is still below faces 4 and 6, but the dip is smaller. We could not confirm which reading is right from the public files.
 
 The study did not show that the dip grows with age. Tests of whether the drop changed across ages 6 to 15 did not find sufficient evidence that it became stronger, and the authors add that this does not show it stays the same. In Study 2 the youngest group had only 20 children, and none of their comparisons reached significance.
 
-One detail in Study 1 stands out. The paper notes that every child gave face 2 and face 5 exactly the same rating, so that comparison could not be tested.
+The copied column also explains a detail in the paper. It reports that in Study 1 every child gave face 2 and face 5 exactly the same rating, so that comparison could not be tested. In the data file, that happens because both faces take their numbers from the same column, not necessarily because the children answered that way.
 
 ## Limits
 

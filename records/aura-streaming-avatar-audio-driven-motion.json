@@ -535,16 +535,241 @@
       "id": "00ef94282a310a3b8d11",
       "source": "https://arxiv.org/pdf/2611.26540v1",
       "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-13T12:15:09.191000Z",
+      "claim": "AURA paper describes a talking-head avatar that streams video as speech arrives",
+      "evidence": "The abstract describes AURA generating talking-head video chunk by chunk from live audio, needing only the current chunk of audio to start.",
+      "id": "3d160dfb19eccc47f85a",
+      "source": "https://arxiv.org/abs/2611.26540v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-13T12:15:09.191000Z",
+      "claim": "A BMVC 2026 paper led by Kyutai researchers reports two models that turn live audio and one image into talking-head video, the smaller in real time.",
+      "evidence": "The arXiv v1, marked BMVC 2026, reports the two models and real time for the 1.3B one, and three of five authors are at Kyutai. The paper published in the BMVC proceedings describes only one 720p model at 9.7 fps, with no 1.3B or real-time model, so the BMVC paper itself does not report two models.",
+      "id": "46b02282617ca9f6fc55",
+      "source": "https://bmvc2026.bmva.org/proceedings/papers/paper_00124/",
+      "verdict": "partly"
+    },
+    {
+      "checkedAt": "2026-12-13T12:15:09.191000Z",
+      "claim": "The prospective Berlin publication date is 14 December 2026.",
+      "evidence": "The frontmatter pubDate is 2026-12-14, matching the planned Berlin edition day. Actual first publication is recorded separately at activation.",
+      "id": "035ac0277bd330072b6b",
+      "source": "https://uncanny.news/process/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-13T12:15:09.191000Z",
+      "claim": "The original date is 2026-09-08.",
+      "evidence": "8 September 2026 is the date of the Gen4AVC workshop where the paper was poster 6. OpenReview shows the same title and five authors posted publicly as a Gen4AVC poster paper on 9 August 2026, so the work was public a month earlier and 8 September is not its original date.",
+      "id": "568e36274bf14f3098d9",
+      "source": "https://openreview.net/forum?id=RhoDP829cX",
+      "verdict": "partly"
+    },
+    {
+      "checkedAt": "2026-12-13T12:15:09.191000Z",
+      "claim": "Chart and alt text: end-to-end frames per second on one H100 are Hallo3 0.22, Wan-S2V 0.08, TalkVerse 0.58, Live Avatar 1.9, AURA 5B 9.7 and AURA 1.3B 20.7; AURA 1.3B plays 16 frames a second, so 20.7 is real time.",
+      "evidence": "All six values match the Total (fps) column of Table 1, which the caption defines as end-to-end throughput on a single H100. Bar lengths are proportional to these values, and the paper gives a 16 Hz playback rate for AURA 1.3B.",
+      "id": "5f9b5eeb9322274589d8",
+      "source": "https://arxiv.org/pdf/2611.26540v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-13T12:15:09.191000Z",
+      "claim": "Chart by uncanny.news using data from Cohen et al., AURA: AUdio-dRiven streaming Avatar, arXiv v1, Table 1.",
+      "evidence": "Nathaniel Cohen is first author of arXiv v1 of this title, and the plotted figures come from its Table 1.",
+      "id": "929eb66d3eb5122fa7e4",
+      "source": "https://arxiv.org/pdf/2611.26540v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-13T12:15:09.191000Z",
+      "claim": "The paper is by Nathaniel Cohen, Nicolas Dufour, Amélie Royer, Alasdair Newson and Patrick Pérez, with affiliations at Kyutai, ISIR at Sorbonne Université and Google DeepMind.",
+      "evidence": "The title page lists these five authors and the three affiliations, with Royer's Google DeepMind work noted as done while at Kyutai.",
+      "id": "d3d9f23a7cd420829300",
+      "source": "https://arxiv.org/pdf/2611.26540v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-13T12:15:09.191000Z",
+      "claim": "The same paper appears in the proceedings of BMVC 2026.",
+      "evidence": "BMVC lists a paper with this title and these authors as paper 124 in its proceedings. That version covers only the 720p model; the arXiv v1 the story cites adds the 1.3B model and its results, so it is not the same paper.",
+      "id": "c85fd372ef3b56aa1872",
+      "source": "https://bmvc2026.bmva.org/proceedings/papers/paper_00124/",
+      "verdict": "partly"
+    },
+    {
+      "checkedAt": "2026-12-13T12:15:09.191000Z",
+      "claim": "BMVC reviewed submissions before its paper decisions.",
+      "evidence": "The dates page sets a review period from 5 June 2026 and paper decisions on 31 July 2026.",
+      "id": "5fd3b577a96cd2b8440d",
+      "source": "https://bmvc2026.bmva.org/dates/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-13T12:15:09.191000Z",
+      "claim": "A paper with the same title and five authors is listed as poster 6 in the programme of the Gen4AVC workshop at ECCV on 8 September 2026.",
+      "evidence": "The workshop page dates the event to 8 September 2026 and lists AURA by the same five authors as poster 6.",
+      "id": "4fc765cb74407109b580",
+      "source": "https://gen4avc.github.io/eccv2026/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-13T12:15:09.191000Z",
+      "claim": "Version 1 on arXiv was posted on 19 November 2026.",
+      "evidence": "The arXiv submission history shows v1 on 19 November 2026.",
+      "id": "f66464260cf7fea18a0a",
+      "source": "https://arxiv.org/abs/2611.26540v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-13T12:15:09.191000Z",
+      "claim": "Models such as TalkVerse and Wan-S2V generate whole multi-second chunks over dozens of denoising steps, taking minutes per chunk on one GPU; live use needs a face generated on the fly from unbounded audio.",
+      "evidence": "The introduction makes these points about TalkVerse and Wan-S2V and about avatars generated as audio arrives from a stream of unbounded duration.",
+      "id": "8d13e435301883e5edac",
+      "source": "https://arxiv.org/pdf/2611.26540v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-13T12:15:09.191000Z",
+      "claim": "AURA needs only the current chunk's audio to start and keeps a rolling memory of earlier chunks.",
+      "evidence": "The abstract describes a rolling KV cache and starting from the audio of the current chunk only.",
+      "id": "e9a0a51bd735518dea22",
+      "source": "https://arxiv.org/pdf/2611.26540v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-13T12:15:09.191000Z",
+      "claim": "Each teacher was distilled into a same-size student using four denoising steps per chunk instead of 50: TalkVerse for the 5B model and a self-trained 1.3B teacher for the smaller one.",
+      "evidence": "The paper uses TalkVerse (5B, 50 steps) and a 1.3B teacher it trained itself, whose trajectories use 50 ODE steps; both students are initialized from their teachers and use 4 steps per chunk.",
+      "id": "484c8bb0af8673c1038b",
+      "source": "https://arxiv.org/pdf/2611.26540v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-13T12:15:09.191000Z",
+      "claim": "AURA 5B produces 720p video at 9.7 fps end to end, about 17 times faster than TalkVerse at 0.58.",
+      "evidence": "Table 1 and the speed section give 9.7 fps against 0.58 fps on a single H100, described as a roughly 17x speedup.",
+      "id": "097e040109ea2cd162d2",
+      "source": "https://arxiv.org/pdf/2611.26540v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-13T12:15:09.191000Z",
+      "claim": "AURA 1.3B runs at 20.7 fps, faster than its 16 Hz playback, which the authors call real time, about 23 times faster than its own teacher.",
+      "evidence": "The paper reports 20.7 fps end to end against 16 Hz playback and a roughly 23x speedup over its teacher at 0.90 fps.",
+      "id": "72fdac4e0adf939a6d6a",
+      "source": "https://arxiv.org/pdf/2611.26540v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-13T12:15:09.191000Z",
+      "claim": "The abstract gives the smaller model's output as 576p, while the main results tables list it as 480p.",
+      "evidence": "The abstract says 576p; Tables 1 and 2 list AURA 1.3B at 480p.",
+      "id": "2490c41b01a5b09cbf02",
+      "source": "https://arxiv.org/pdf/2611.26540v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-13T12:15:09.191000Z",
+      "claim": "AURA 5B matches or improves on its teacher on most automatic metrics.",
+      "evidence": "Against TalkVerse in Tables 1 and 2, AURA 5B is better on most metrics, worse only on warping error on one set and FID on the other.",
+      "id": "89fedf073e0cb6fac459",
+      "source": "https://arxiv.org/pdf/2611.26540v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-13T12:15:09.191000Z",
+      "claim": "Both models beat every other compared system on CSIM; the smaller ranked first with 0.84 against 0.79 for AURA 5B on the Hallo3 test set.",
+      "evidence": "Both AURA rows lead the baselines on CSIM in both tables, with 0.84 and 0.79 on the Hallo3 test set.",
+      "id": "79cbf356b340c53acdca",
+      "source": "https://arxiv.org/pdf/2611.26540v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-13T12:15:09.191000Z",
+      "claim": "In a one-minute test the smaller model's quality and lip sync stayed flat though a few videos drifted in identity; the larger model's identity score fell from 0.76 to 0.69.",
+      "evidence": "The long-form section reports flat FVD and lip sync for AURA 1.3B with a few drifting videos, and CSIM for AURA 5B falling from 0.76 to 0.69.",
+      "id": "aa43d9a1d8eec38bf829",
+      "source": "https://arxiv.org/pdf/2611.26540v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-13T12:15:09.191000Z",
+      "claim": "Hallo3 scored best on several distribution-based metrics while showing exaggerated mouth motion and recurring hand artifacts.",
+      "evidence": "Hallo3 has the best FID and JEDi on both test sets and best FVD on one, and the paper describes its exaggerated mouth motion and recurrent hand artifacts.",
+      "id": "37cdd0179d5ec4d5746b",
+      "source": "https://arxiv.org/pdf/2611.26540v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-13T12:15:09.191000Z",
+      "claim": "A study with 400 pairwise comparisons from 27 raters favoured both AURA models over Hallo3 on all four axes; the smaller model ranked below the larger one and the teacher on visual quality, lip sync and naturalness.",
+      "evidence": "The perceptual quality section and Figure 4 report these counts and rankings.",
+      "id": "833f8455ac7de5199cb3",
+      "source": "https://arxiv.org/pdf/2611.26540v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-13T12:15:09.191000Z",
+      "claim": "The paper frames a real-time talking face as the visual layer for voice assistants, synthetic presenters and game characters.",
+      "evidence": "The introduction names virtual avatars, synthetic presenters and non-player characters in games, and a talking face for a voice assistant.",
+      "id": "8cc4cfc50b5b22dd2050",
+      "source": "https://arxiv.org/pdf/2611.26540v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-13T12:15:09.191000Z",
+      "claim": "A live demo pairs AURA 1.3B with Kyutai's Unmute voice assistant, letting users talk with a synthetic avatar on a single GPU.",
+      "evidence": "The contributions list a live demo coupling AURA 1.3B with Unmute, built on Kyutai's speech models, on a single H100.",
+      "id": "b4145f7b290a7e926df5",
+      "source": "https://arxiv.org/pdf/2611.26540v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-13T12:15:09.191000Z",
+      "claim": "The authors generated 30,000 clips, 38.7 hours, by running TalkVerse on Hallo3 reference images and text-to-speech audio to train the larger model.",
+      "evidence": "The paper reports 30,000 TalkVerse clips totalling 38.7 hours, conditioned on Hallo3 references and synthetic speech, used for AURA 5B's distillation.",
+      "id": "98648502b43670a3f435",
+      "source": "https://arxiv.org/pdf/2611.26540v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-13T12:15:09.191000Z",
+      "claim": "The smaller model's teacher was trained on 31 hours of real Hallo3 video.",
+      "evidence": "The setup section states 31 hours of real Hallo3 video in 23K clips.",
+      "id": "d15cb3d6c9a6875afc94",
+      "source": "https://arxiv.org/pdf/2611.26540v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-13T12:15:09.191000Z",
+      "claim": "The authors say they release the weights of both models and the dataset.",
+      "evidence": "The abstract says the weights of both models and the 30K synthetic video dataset are released.",
+      "id": "64f18207a6efa78e7a4a",
+      "source": "https://arxiv.org/pdf/2611.26540v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-13T12:15:09.191000Z",
+      "claim": "The paper does not discuss safeguards against animating real people without consent.",
+      "evidence": "The full arXiv text, including the supplementary material, contains no section or passage on misuse, consent or safeguards.",
+      "id": "89857573cb98c93c7b7e",
+      "source": "https://arxiv.org/pdf/2611.26540v1",
+      "verdict": "supported"
     }
   ],
-  "checker": "GPT-6.2 Astra",
+  "checker": "Claude Opus 5.5",
   "checkerEffort": "high",
   "events": [
     "events/aura-streaming-avatar-audio-driven-motion/0001-draft.json",
     "events/aura-streaming-avatar-audio-driven-motion/0002-review.json",
     "events/aura-streaming-avatar-audio-driven-motion/0003-rewrite.json",
     "events/aura-streaming-avatar-audio-driven-motion/0004-review.json",
-    "events/aura-streaming-avatar-audio-driven-motion/0005-rewrite.json"
+    "events/aura-streaming-avatar-audio-driven-motion/0005-rewrite.json",
+    "events/aura-streaming-avatar-audio-driven-motion/0006-review.json"
   ],
   "findings": {
     "0c7a5aa42a4c97e53a17": {
@@ -605,6 +830,14 @@
       "rewrite": "events/aura-streaming-avatar-audio-driven-motion/0003-rewrite.json",
       "rewrittenAt": "2026-11-28T11:46:12.577000Z",
       "source": "https://arxiv.org/pdf/2611.26540v1",
+      "verdict": "partly"
+    },
+    "c85fd372ef3b56aa1872": {
+      "claim": "The same paper appears in the proceedings of BMVC 2026.",
+      "evidence": "BMVC lists a paper with this title and these authors as paper 124 in its proceedings. That version covers only the 720p model; the arXiv v1 the story cites adds the 1.3B model and its results, so it is not the same paper.",
+      "flaggedAt": "2026-12-13T12:15:09.191000Z",
+      "id": "c85fd372ef3b56aa1872",
+      "source": "https://bmvc2026.bmva.org/proceedings/papers/paper_00124/",
       "verdict": "partly"
     }
   },

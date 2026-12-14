@@ -1,0 +1,245 @@
+{
+  "at": "2026-11-28T11:12:48.638000Z",
+  "claims": [
+    {
+      "claim": "AURA preprint describes a talking-head avatar that streams video as speech arrives",
+      "evidence": "The title describes the streaming method accurately. BMVC includes the paper in its proceedings, so a headline identifying it solely as a preprint misses its publication status.",
+      "id": "3d160dfb19eccc47f85a",
+      "source": "https://bmvc2026.bmva.org/proceedings/",
+      "verdict": "partly"
+    },
+    {
+      "claim": "A Kyutai-led preprint reports two causal models that turn live audio and one reference image into talking-head video, one of them in real time.",
+      "evidence": "Kyutai is the principal affiliation and only the smaller model keeps pace with playback. The preprint framing omits the conference publication.",
+      "id": "46b02282617ca9f6fc55",
+      "source": "https://arxiv.org/abs/2611.26540v1",
+      "verdict": "partly"
+    },
+    {
+      "claim": "The intended Berlin publication day is 28 November 2026.",
+      "evidence": "The editorial date matches the planned Berlin edition. Actual first publication is established separately at activation.",
+      "id": "035ac0277bd330072b6b",
+      "source": "https://uncanny.news/legal/ai-disclosure/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The original date is 2026-11-19.",
+      "evidence": "The expanded arXiv submission is dated 19 November. OpenReview gives 9 August 2026 as the publication date of the earlier Gen4AVC paper describing the 720p model.",
+      "id": "568e36274bf14f3098d9",
+      "source": "https://openreview.net/forum?id=RhoDP829cX",
+      "verdict": "partly"
+    },
+    {
+      "claim": null,
+      "evidence": null,
+      "id": "929eb66d3eb5122fa7e4",
+      "source": "https://uncanny.news/legal/ai-disclosure/",
+      "verdict": "supported"
+    },
+    {
+      "claim": null,
+      "evidence": null,
+      "id": "7e4b418bea52ca131d01",
+      "source": "https://uncanny.news/legal/ai-disclosure/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The desk assigns this story to News.",
+      "evidence": "The subject is an audio-driven visual avatar generation system.",
+      "id": "6065960afbd2fef6d2e4",
+      "source": "https://arxiv.org/abs/2611.26540v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A preprint posted on 19 November 2026 describes AURA, a pair of models that generate a talking-head video from a single reference image and a stream of speech, chunk by chunk, while the audio is still arriving.",
+      "evidence": "Figure 1 and the v1 abstract show portrait conditioning and incremental generation for both model sizes.",
+      "id": "cd7b11481956f44dc395",
+      "source": "https://arxiv.org/pdf/2611.26540v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The paper, AURA: AUdio-dRiven streaming Avatar, is by Nathaniel Cohen, Nicolas Dufour, Amélie Royer, Alasdair Newson and Patrick Pérez, with affiliations at Kyutai, ISIR at Sorbonne Université and Google DeepMind.",
+      "evidence": "The title page gives these five names and institutions. Pérez’s Google DeepMind affiliation carries a note about work at Kyutai.",
+      "id": "cd41d88d5fa5bb477cf9",
+      "source": "https://arxiv.org/pdf/2611.26540v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "It has not been peer reviewed.",
+      "evidence": "BMVC lists AURA as paper 124 in its 2026 proceedings and in its 24 November poster programme. The unqualified denial of peer review conflicts with its conference status.",
+      "id": "0c7a5aa42a4c97e53a17",
+      "source": "https://bmvc2026.bmva.org/proceedings/",
+      "verdict": "not supported"
+    },
+    {
+      "claim": "The authors argue that current audio-driven video models produce realistic talking heads but are poorly suited to live use.",
+      "evidence": "The introduction identifies future-audio dependence and processing time as obstacles to interactive use.",
+      "id": "0ec2bd6b69cc7c04f64e",
+      "source": "https://arxiv.org/pdf/2611.26540v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "According to the paper, models such as TalkVerse and Wan-S2V generate whole multi-second chunks at once over dozens of denoising steps, which on a single GPU takes minutes per chunk.",
+      "evidence": "The introduction describes multi-second windows processed jointly. Table 1 gives 50 steps for TalkVerse and 40 for Wan-S2V.",
+      "id": "a1658623a61c2682f6a4",
+      "source": "https://arxiv.org/pdf/2611.26540v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A voice assistant or virtual avatar, they write, needs a face generated on the fly from audio of unbounded length.",
+      "evidence": "The introduction specifies online operation without a fixed end to the audio input.",
+      "id": "8f4417a75b5b5b702bd3",
+      "source": "https://arxiv.org/pdf/2611.26540v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "AURA instead needs only the audio of the current chunk to start, and keeps a rolling memory of earlier chunks.",
+      "evidence": "The method uses the current audio window and caches information from preceding video chunks.",
+      "id": "7c3b53c3eff9a346f177",
+      "source": "https://arxiv.org/pdf/2611.26540v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The researchers distilled larger, slower \"teacher\" models into faster students that use four denoising steps per chunk instead of 50.",
+      "evidence": "The students use four steps against 50 for their teachers. The 5B student uses a 5B teacher and the 1.3B student uses a 1.3B teacher. Distillation reduces computation here without reducing parameter count.",
+      "id": "55659a5e34ab777da844",
+      "source": "https://arxiv.org/pdf/2611.26540v1",
+      "verdict": "partly"
+    },
+    {
+      "claim": "The team built two sizes.",
+      "evidence": "Tables 1 and 2 report separate 5B and 1.3B configurations.",
+      "id": "c844448f63f18606ca26",
+      "source": "https://arxiv.org/pdf/2611.26540v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "On one H100 GPU, the paper reports that AURA 5B produces 720p video at 9.7 frames per second end to end, about 17 times faster than its TalkVerse teacher at 0.58.",
+      "evidence": "Table 1 measures whole-pipeline throughput on one H100. The 720p rows give 9.7 and 0.58 frames per second.",
+      "id": "7ce81f806022faebb9cf",
+      "source": "https://arxiv.org/pdf/2611.26540v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "AURA 1.3B runs at 20.7 frames per second, faster than its 16 Hz playback rate, which the authors describe as real time and about 23 times faster than its own teacher.",
+      "evidence": "Section 4.2 measures 20.7 fps at 576 × 576, versus 0.90 for its teacher and 16 required for playback. The rectangular configuration achieves 17.3 fps.",
+      "id": "ba5edb365487469ea785",
+      "source": "https://arxiv.org/pdf/2611.26540v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The abstract gives the smaller model's output as 576p, while the main results tables list it as 480p.",
+      "evidence": "The v1 abstract says 576p. The captions and small-model rows of Tables 1 and 2 say 480p.",
+      "id": "ce1a3a3b72f4516ae3b0",
+      "source": "https://arxiv.org/pdf/2611.26540v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "On automatic benchmarks, the authors report that AURA 5B matches or improves on its teacher on most metrics, and that both models scored highest among the compared systems on CSIM, a measure of how closely generated faces match the reference identity.",
+      "evidence": "Tables 1 and 2 support the comparison with the teacher. Both students beat the other systems on identity similarity, but only the 1.3B model ranks first. Their scores on Hallo3 are 0.84 and 0.79.",
+      "id": "a7efd1c3b2da84ac6f55",
+      "source": "https://arxiv.org/pdf/2611.26540v1",
+      "verdict": "partly"
+    },
+    {
+      "claim": "In a one-minute test, the smaller model's quality and lip sync stayed flat, though a few videos drifted in identity.",
+      "evidence": "The long-form test tracks 100 reference faces in ten-second intervals. FVD and lip-sync scores remain stable for the smaller model while a minority lose identity similarity.",
+      "id": "f9e95920926d6bafe7a5",
+      "source": "https://arxiv.org/pdf/2611.26540v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The larger model's identity score fell from 0.76 to 0.69.",
+      "evidence": "The long-form results give these first and last segment mean CSIM scores for the 5B model.",
+      "id": "04129867c9388d30e7f9",
+      "source": "https://arxiv.org/pdf/2611.26540v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The authors also caution that distribution-based metrics can miss visible flaws.",
+      "evidence": "Section 4.2 distinguishes distribution statistics from local visible defects.",
+      "id": "d33e68c4fd12bb6539c9",
+      "source": "https://arxiv.org/pdf/2611.26540v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "One baseline, Hallo3, scored best on several of them while showing exaggerated mouth motion and recurring hand artifacts.",
+      "evidence": "The perceptual-quality discussion identifies the mouth and hand problems despite strong distribution scores for Hallo3.",
+      "id": "f771b5d85aa957c249b7",
+      "source": "https://arxiv.org/pdf/2611.26540v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A human preference study, with 400 pairwise comparisons from 27 raters, favoured both AURA models over Hallo3 on all four axes tested.",
+      "evidence": "Figure 4 and its methods give 27 raters and 400 paired comparisons. Both students outrank Hallo3 on the four rating dimensions.",
+      "id": "2fef225ae9b126d81770",
+      "source": "https://arxiv.org/pdf/2611.26540v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The smaller model ranked below the larger one and the teacher on visual quality, lip sync and naturalness.",
+      "evidence": "Figure 4 places the smaller student below 5B and TalkVerse on these three dimensions.",
+      "id": "4c976fbbb9808b05e9c7",
+      "source": "https://arxiv.org/pdf/2611.26540v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The paper frames a real-time talking face as the visual layer for voice assistants, synthetic presenters and game characters.",
+      "evidence": "The introduction gives voice interfaces, synthetic presenters and non-player characters as potential uses.",
+      "id": "88e8616ebca5f99b5fab",
+      "source": "https://arxiv.org/pdf/2611.26540v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "It describes a live demo pairing AURA 1.3B with Kyutai's Unmute voice assistant, in which users talk with a synthetic avatar on a single GPU.",
+      "evidence": "The contributions list describes a spoken Unmute demonstration with the smaller avatar on one H100.",
+      "id": "307b7b1295d6aeab6221",
+      "source": "https://arxiv.org/pdf/2611.26540v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Training relied on synthetic material.",
+      "evidence": "The training-data section describes synthetic speech and teacher-generated video used for distillation.",
+      "id": "5e99af2954fba05306e5",
+      "source": "https://arxiv.org/pdf/2611.26540v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The authors generated 30,000 clips, 38.7 hours in total, by running the TalkVerse teacher on reference images from the Hallo3 dataset and text-to-speech audio.",
+      "evidence": "The dataset section gives the clip count, duration, Hallo3 reference frames and TalkVerse generation conditioned on synthesized speech.",
+      "id": "b1f76e29dbc2fcf6dbc2",
+      "source": "https://arxiv.org/pdf/2611.26540v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The paper says the model weights and this dataset are released for research.",
+      "evidence": "The v1 abstract announces both student checkpoints and synthetic training data as research releases.",
+      "id": "1cf56f040a32e244ffaa",
+      "source": "https://arxiv.org/pdf/2611.26540v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The paper does not discuss safeguards against using such models to animate real people without consent.",
+      "evidence": "The paper describes the data and deployment demo without setting out a consent check for animating a real subject.",
+      "id": "9feee1600d762c2ee13a",
+      "source": "https://arxiv.org/pdf/2611.26540v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The cited arXiv record and PDF identify the paper, its authors and the stated submission date or dates.",
+      "evidence": "The title and author order match the cited version. The source dates correspond to the arXiv submission history.",
+      "id": "ab7451b63ce06a9e9fcd",
+      "source": "https://arxiv.org/abs/2611.26540v1",
+      "verdict": "supported"
+    }
+  ],
+  "decision": "HOLD",
+  "effort": "high",
+  "kind": "review",
+  "model": "GPT-6.2 Astra",
+  "publicMarkdownSHA256": "2ee51b03e232410c9e6fd0a8f0239ab38b45a8690057fc3cecff6629e2337bab",
+  "retractions": {},
+  "role": "Checker",
+  "story": "aura-streaming-avatar-audio-driven-motion",
+  "terms": "CC BY 4.0 for original editorial text and data. Third-party quotations retain their original rights."
+}

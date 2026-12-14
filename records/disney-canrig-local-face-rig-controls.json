@@ -1125,7 +1125,8 @@
     "events/disney-canrig-local-face-rig-controls/0007-rewrite.json",
     "events/disney-canrig-local-face-rig-controls/0008-review.json",
     "events/disney-canrig-local-face-rig-controls/0009-rewrite.json",
-    "events/disney-canrig-local-face-rig-controls/0010-review.json"
+    "events/disney-canrig-local-face-rig-controls/0010-review.json",
+    "events/disney-canrig-local-face-rig-controls/0011-rewrite.json"
   ],
   "findings": {
     "1ae9c5403cd10f296bf5": {
@@ -1143,6 +1144,8 @@
       "evidence": "The paper says that many facial rigs used in production today are still largely based on blendshapes, which interpolate static facial expressions. Dropping 'many' turns the authors' qualified statement into a general one.",
       "flaggedAt": "2026-12-13T12:15:42.319000Z",
       "id": "9c36182812029b5a1320",
+      "rewrite": "events/disney-canrig-local-face-rig-controls/0011-rewrite.json",
+      "rewrittenAt": "2026-12-13T12:16:13.736000Z",
       "source": "https://studios.disneyresearch.com/app/uploads/2026/03/CANRIG-Cross-Attention-Neural-Face-Rigging-with-Variable-Local-Control-Paper.pdf",
       "verdict": "partly"
     },
@@ -1151,6 +1154,8 @@
       "evidence": "The affiliations and the per-edit choice of influence region are correct. But the models are trained on hand-crafted animation from production films for the animated characters and on performance capture only for the live-action characters, so 'learned from performance data' describes only half of the training data.",
       "flaggedAt": "2026-12-13T12:15:42.319000Z",
       "id": "b0f56024ed71408f9ea0",
+      "rewrite": "events/disney-canrig-local-face-rig-controls/0011-rewrite.json",
+      "rewrittenAt": "2026-12-13T12:16:13.736000Z",
       "source": "https://studios.disneyresearch.com/app/uploads/2026/03/CANRIG-Cross-Attention-Neural-Face-Rigging-with-Variable-Local-Control-Paper.pdf",
       "verdict": "partly"
     },
@@ -1169,6 +1174,8 @@
       "evidence": "This holds for the live-action subjects, whose rigs are learned from performance capture. The animated characters' rigs are learned from hand-crafted animation, not from an actor's performance.",
       "flaggedAt": "2026-12-13T12:15:42.319000Z",
       "id": "f9b0cc9f6741bf2936ff",
+      "rewrite": "events/disney-canrig-local-face-rig-controls/0011-rewrite.json",
+      "rewrittenAt": "2026-12-13T12:16:13.736000Z",
       "source": "https://studios.disneyresearch.com/app/uploads/2026/03/CANRIG-Cross-Attention-Neural-Face-Rigging-with-Variable-Local-Control-Paper.pdf",
       "verdict": "partly"
     }
@@ -1176,9 +1183,7 @@
   "originalDate": "2026-04-04",
   "publishedDate": "2026-12-14",
   "sources": [
-    "https://studios.disneyresearch.com/2026/04/04/canrig-cross-attention-neural-face-rigging-with-variable-local-control/",
-    "https://studios.disneyresearch.com/app/uploads/2026/03/CANRIG-Cross-Attention-Neural-Face-Rigging-with-Variable-Local-Control-Paper.pdf",
-    "https://doi.org/10.1111/cgf.70426"
+    "https://studios.disneyresearch.com/app/uploads/2026/03/CANRIG-Cross-Attention-Neural-Face-Rigging-with-Variable-Local-Control-Paper.pdf"
   ],
   "writer": "Claude Opus 5.5",
   "writerEffort": "medium"

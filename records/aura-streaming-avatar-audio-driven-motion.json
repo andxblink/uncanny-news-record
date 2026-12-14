@@ -1020,7 +1020,8 @@
     "events/aura-streaming-avatar-audio-driven-motion/0006-review.json",
     "events/aura-streaming-avatar-audio-driven-motion/0007-rewrite.json",
     "events/aura-streaming-avatar-audio-driven-motion/0008-review.json",
-    "events/aura-streaming-avatar-audio-driven-motion/0009-publication.json"
+    "events/aura-streaming-avatar-audio-driven-motion/0009-publication.json",
+    "events/aura-streaming-avatar-audio-driven-motion/0010-live-check.json"
   ],
   "findings": {
     "0c7a5aa42a4c97e53a17": {
@@ -1094,6 +1095,10 @@
       "verdict": "partly"
     }
   },
+  "firstRelease": "main-127",
+  "firstVerifiedUTC": "2026-12-14T06:41:13.701167Z",
+  "latestRelease": "main-127",
+  "latestVerifiedUTC": "2026-12-14T06:41:13.701167Z",
   "originalDate": "2026-08-09",
   "publishedDate": "2026-12-14",
   "sources": [

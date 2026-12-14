@@ -847,9 +847,273 @@
       "id": "b0ae2062eba80b59c6a9",
       "source": "https://uncanny.news/legal/ai-disclosure/",
       "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-13T12:15:42.319000Z",
+      "claim": "CANRig lets animators move one part of a digital face without disturbing the rest",
+      "evidence": "The paper presents CANRig as a rig whose handle edits are confined to a user-defined region, and its figures show edited areas changing while regions outside the mask stay unchanged.",
+      "id": "0380e110ad207f04f417",
+      "source": "https://studios.disneyresearch.com/app/uploads/2026/03/CANRIG-Cross-Attention-Neural-Face-Rigging-with-Variable-Local-Control-Paper.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-13T12:15:42.319000Z",
+      "claim": "A Disney Research and ETH Zurich face rig learned from performance data lets artists choose, edit by edit, how much of a face a control affects.",
+      "evidence": "The affiliations and the per-edit choice of influence region are correct. But the models are trained on hand-crafted animation from production films for the animated characters and on performance capture only for the live-action characters, so 'learned from performance data' describes only half of the training data.",
+      "id": "b0f56024ed71408f9ea0",
+      "source": "https://studios.disneyresearch.com/app/uploads/2026/03/CANRIG-Cross-Attention-Neural-Face-Rigging-with-Variable-Local-Control-Paper.pdf",
+      "verdict": "partly"
+    },
+    {
+      "checkedAt": "2026-12-13T12:15:42.319000Z",
+      "claim": "The prospective Berlin publication date is 14 December 2026.",
+      "evidence": "The story frontmatter sets the publication date to 14 December 2026, matching the planned Berlin publication day.",
+      "id": "f702f4fc6329d5be5151",
+      "source": "https://uncanny.news/process/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-13T12:15:42.319000Z",
+      "claim": "The original date is 4 April 2026, the date Disney Research lists for the paper.",
+      "evidence": "The Disney Research Studios publication page is dated April 4, 2026 and lists the paper under Eurographics (2026).",
+      "id": "a212e56a7960b00fc976",
+      "source": "https://studios.disneyresearch.com/2026/04/04/canrig-cross-attention-neural-face-rigging-with-variable-local-control/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-13T12:15:42.319000Z",
+      "claim": "When an artist edits the lips, the eyebrows should not move, and a face rig learned from data often cannot promise that.",
+      "evidence": "The introduction gives this exact example: an artist editing the lip shape does not expect the eyebrows to move, but such a correlation may exist in the training data that neural rigs learn.",
+      "id": "5e84da208920d4cc717b",
+      "source": "https://studios.disneyresearch.com/app/uploads/2026/03/CANRIG-Cross-Attention-Neural-Face-Rigging-with-Variable-Local-Control-Paper.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-13T12:15:42.319000Z",
+      "claim": "CANRig is a method from Disney Research and ETH Zurich.",
+      "evidence": "The paper lists ETH Zurich and DisneyResearch|Studios as the authors' affiliations.",
+      "id": "e9a682ba21a1dfe4e959",
+      "source": "https://studios.disneyresearch.com/app/uploads/2026/03/CANRIG-Cross-Attention-Neural-Face-Rigging-with-Variable-Local-Control-Paper.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-13T12:15:42.319000Z",
+      "claim": "Disney Research lists the paper under 4 April 2026 and Eurographics 2026.",
+      "evidence": "The Disney Research Studios page shows the date April 4, 2026 and the venue Eurographics (2026).",
+      "id": "3826a0854c7be653f31f",
+      "source": "https://studios.disneyresearch.com/2026/04/04/canrig-cross-attention-neural-face-rigging-with-variable-local-control/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-13T12:15:42.319000Z",
+      "claim": "The authors are Arad Mohammadi, Sebastian Weiss, Jakob Buhmann, Loic Ciccone, Robert W. Sumner, Derek Bradley and Martin Guay.",
+      "evidence": "The paper header lists exactly these seven authors in this order, with Robert W. Sumner given his middle initial.",
+      "id": "1fccdeb1ccb0ce292120",
+      "source": "https://studios.disneyresearch.com/app/uploads/2026/03/CANRIG-Cross-Attention-Neural-Face-Rigging-with-Variable-Local-Control-Paper.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-13T12:15:42.319000Z",
+      "claim": "The paper appears in Computer Graphics Forum, volume 45, number 2.",
+      "evidence": "The paper header reads Computer Graphics Forum, Volume 45 (2026), Number 2, Eurographics 2026.",
+      "id": "83b577c3f0e542e2dca6",
+      "source": "https://studios.disneyresearch.com/app/uploads/2026/03/CANRIG-Cross-Attention-Neural-Face-Rigging-with-Variable-Local-Control-Paper.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-13T12:15:42.319000Z",
+      "claim": "The journal record under doi:10.1111/cgf.70426 gives 30 April 2026 as the online publication date.",
+      "evidence": "The DOI's publisher-deposited registration metadata gives 30 April 2026 as the published-online date for this article in Computer Graphics Forum. The Wiley article page itself sat behind a bot check during this review.",
+      "id": "cd1ec1f9a6d67be6712d",
+      "source": "https://doi.org/10.1111/cgf.70426",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-13T12:15:42.319000Z",
+      "claim": "Traditional rigging takes weeks of expert time, and animators then spend many hours working hundreds of controls.",
+      "evidence": "The abstract says traditional rigging consumes weeks of expert time and forces animators to spend countless hours manipulating hundreds of controls.",
+      "id": "30cd850235b30a4d7713",
+      "source": "https://studios.disneyresearch.com/app/uploads/2026/03/CANRIG-Cross-Attention-Neural-Face-Rigging-with-Variable-Local-Control-Paper.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-13T12:15:42.319000Z",
+      "claim": "The authors write that face rigs in production are still largely based on blendshapes, a library of sculpted expressions mixed together.",
+      "evidence": "The paper says that many facial rigs used in production today are still largely based on blendshapes, which interpolate static facial expressions. Dropping 'many' turns the authors' qualified statement into a general one.",
+      "id": "9c36182812029b5a1320",
+      "source": "https://studios.disneyresearch.com/app/uploads/2026/03/CANRIG-Cross-Attention-Neural-Face-Rigging-with-Variable-Local-Control-Paper.pdf",
+      "verdict": "partly"
+    },
+    {
+      "checkedAt": "2026-12-13T12:15:42.319000Z",
+      "claim": "Neural rigs learn how a face moves from examples but, according to the authors, either give up local control or need face regions marked out by hand in advance.",
+      "evidence": "The abstract says existing neural face models either sacrifice local control or demand extensive manual region setup, and the introduction says neural rigs learn the rig from raw data.",
+      "id": "088154209e9dac04d8ec",
+      "source": "https://studios.disneyresearch.com/app/uploads/2026/03/CANRIG-Cross-Attention-Neural-Face-Rigging-with-Variable-Local-Control-Paper.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-13T12:15:42.319000Z",
+      "claim": "In CANRig the artist places handles on the face and sets the region each edit may affect; the model computes how strongly each handle pulls on each mesh point only inside that region.",
+      "evidence": "The method models deformation as cross-attention between control handles and mesh vertices, constrained by a per-handle influence mask derived from a user-specified radius.",
+      "id": "80512a296e7e3825d5e7",
+      "source": "https://studios.disneyresearch.com/app/uploads/2026/03/CANRIG-Cross-Attention-Neural-Face-Rigging-with-Variable-Local-Control-Paper.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-13T12:15:42.319000Z",
+      "claim": "One tool can move from a precise local nudge to a broad change.",
+      "evidence": "The abstract says the approach enables seamless transitions from precise local adjustments to broad global changes.",
+      "id": "7d00e5d6aa2667d1e7d6",
+      "source": "https://studios.disneyresearch.com/app/uploads/2026/03/CANRIG-Cross-Attention-Neural-Face-Rigging-with-Variable-Local-Control-Paper.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-13T12:15:42.319000Z",
+      "claim": "A shape-preserving mode lets artists stack edits in layers without undoing earlier work.",
+      "evidence": "The paper describes a shape-preserving iterative editing workflow with additive layers that keeps previous edits while controls are reconfigured.",
+      "id": "815e13f4e7ccf0d02fc0",
+      "source": "https://studios.disneyresearch.com/app/uploads/2026/03/CANRIG-Cross-Attention-Neural-Face-Rigging-with-Variable-Local-Control-Paper.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-13T12:15:42.319000Z",
+      "claim": "Each character gets its own model.",
+      "evidence": "The conclusion says the work focused on creating a dedicated neural rig for each character.",
+      "id": "f01b72da24b139cba718",
+      "source": "https://studios.disneyresearch.com/app/uploads/2026/03/CANRIG-Cross-Attention-Neural-Face-Rigging-with-Variable-Local-Control-Paper.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-13T12:15:42.319000Z",
+      "claim": "Models are trained on proprietary facial motion: hand-animated characters from production films and performance-captured motion for live-action characters.",
+      "evidence": "The paper says all models are trained on proprietary subject-specific datasets, with hand-crafted motion for animated characters sourced from production movies and performance-captured motion for live-action characters.",
+      "id": "74ea758444dd8381dec7",
+      "source": "https://studios.disneyresearch.com/app/uploads/2026/03/CANRIG-Cross-Attention-Neural-Face-Rigging-with-Variable-Local-Control-Paper.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-13T12:15:42.319000Z",
+      "claim": "The animated datasets ran from 50,526 to 100,478 shapes, the live-action ones from 679 to 1,010.",
+      "evidence": "Table 2 lists 100,478, 50,526 and 70,034 training shapes for the three animated characters and 1,010, 679 and 773 for the three live-action subjects, so the stated ranges are correct.",
+      "id": "7047d728b9f6c3637d84",
+      "source": "https://studios.disneyresearch.com/app/uploads/2026/03/CANRIG-Cross-Attention-Neural-Face-Rigging-with-Variable-Local-Control-Paper.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-13T12:15:42.319000Z",
+      "claim": "The authors thank Disney/Pixar for the data and note that CANRig was not used in making Pixar films.",
+      "evidence": "The acknowledgments thank Disney/Pixar for providing the data and state that CANRIG was not used in the making of Pixar movies.",
+      "id": "aa91886b8a38c251f834",
+      "source": "https://studios.disneyresearch.com/app/uploads/2026/03/CANRIG-Cross-Attention-Neural-Face-Rigging-with-Variable-Local-Control-Paper.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-13T12:15:42.319000Z",
+      "claim": "Training took about an hour on an NVIDIA RTX 4090 graphics card.",
+      "evidence": "The paper says the networks typically converge after around one hour of training on an NVIDIA RTX 4090 GPU, depending on the character.",
+      "id": "fac1141d3bb51d5c41dd",
+      "source": "https://studios.disneyresearch.com/app/uploads/2026/03/CANRIG-Cross-Attention-Neural-Face-Rigging-with-Variable-Local-Control-Paper.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-13T12:15:42.319000Z",
+      "claim": "Computing a new face shape took 9 milliseconds on lower-resolution animation meshes and 23 milliseconds on high-resolution live-action meshes.",
+      "evidence": "The paper gives an inference time of 9 ms for low-resolution animation data and 23 ms for high-resolution live-action meshes on the RTX 4090.",
+      "id": "94784a3972b3f06896b4",
+      "source": "https://studios.disneyresearch.com/app/uploads/2026/03/CANRIG-Cross-Attention-Neural-Face-Rigging-with-Variable-Local-Control-Paper.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-13T12:15:42.319000Z",
+      "claim": "Shape Transformer is the earlier method closest to CANRig in input type, because it also rebuilds a full face from a sparse set of handles.",
+      "evidence": "Section 6.5 calls Shape Transformer the closest method in terms of input modality and says it also reconstructs a full shape from sparse input handles.",
+      "id": "bf6a1552765f80099da3",
+      "source": "https://studios.disneyresearch.com/app/uploads/2026/03/CANRIG-Cross-Attention-Neural-Face-Rigging-with-Variable-Local-Control-Paper.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-13T12:15:42.319000Z",
+      "claim": "On held-out test faces for three live-action subjects, CANRig's average error was 0.285, 0.326 and 0.163 mm against 0.652, 0.663 and 0.405 mm for Shape Transformer.",
+      "evidence": "Table 5 reports these exact average Euclidean errors on the held-out test set for L1, L2 and L3, using 265 uniformly distributed handles.",
+      "id": "ab84d89365918e5ac281",
+      "source": "https://studios.disneyresearch.com/app/uploads/2026/03/CANRIG-Cross-Attention-Neural-Face-Rigging-with-Variable-Local-Control-Paper.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-13T12:15:42.319000Z",
+      "claim": "The authors call this two to three times lower error, with 1 hour of training against 14.",
+      "evidence": "The paper states a 2 to 3 times lower Euclidean reconstruction error and 14 hours of training for Shape Transformer against 1 hour for CANRig; the table ratios are 2.29, 2.03 and 2.48.",
+      "id": "8fd19a7a70136268aec5",
+      "source": "https://studios.disneyresearch.com/app/uploads/2026/03/CANRIG-Cross-Attention-Neural-Face-Rigging-with-Variable-Local-Control-Paper.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-13T12:15:42.319000Z",
+      "claim": "The paper shows editing a single frame of a captured performance and replacing mouth shapes across a sequence for dubbing.",
+      "evidence": "Section 7.2 demonstrates single-frame editing in a motion-capture sequence, and Figure 11 shows mouth replacement across a sequence, for example for dialogue replacement in dubbing.",
+      "id": "8e097b998052d7e25093",
+      "source": "https://studios.disneyresearch.com/app/uploads/2026/03/CANRIG-Cross-Attention-Neural-Face-Rigging-with-Variable-Local-Control-Paper.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-13T12:15:42.319000Z",
+      "claim": "The authors say CANRig is being tested for production.",
+      "evidence": "Section 7.5 opens by saying CANRig is currently being tested for production.",
+      "id": "e25cca5121a37d063e57",
+      "source": "https://studios.disneyresearch.com/app/uploads/2026/03/CANRIG-Cross-Attention-Neural-Face-Rigging-with-Variable-Local-Control-Paper.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-13T12:15:42.319000Z",
+      "claim": "Artists praise handles that move in ways normal controls cannot offer and deformations 'highly specific to the actor', but note eyelids may need cleanup and the rig is 'a little opaque'.",
+      "evidence": "The artist feedback list contains these points and both quoted phrases verbatim, including the eyelids as an area that may need a small cleanup pass.",
+      "id": "5a85c442252796931f59",
+      "source": "https://studios.disneyresearch.com/app/uploads/2026/03/CANRIG-Cross-Attention-Neural-Face-Rigging-with-Variable-Local-Control-Paper.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-13T12:15:42.319000Z",
+      "claim": "Building complex poses from scratch can still mean managing many handles, and very extreme poses remain difficult.",
+      "evidence": "The limitations section says creating a complex pose from scratch still requires selecting and managing many handles, and that control over very extreme poses is still a challenge.",
+      "id": "95033dc9e753f60cd84d",
+      "source": "https://studios.disneyresearch.com/app/uploads/2026/03/CANRIG-Cross-Attention-Neural-Face-Rigging-with-Variable-Local-Control-Paper.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-13T12:15:42.319000Z",
+      "claim": "The work concerns how much fine control artists keep over a face whose movement is learned from an actor's performance.",
+      "evidence": "This holds for the live-action subjects, whose rigs are learned from performance capture. The animated characters' rigs are learned from hand-crafted animation, not from an actor's performance.",
+      "id": "f9b0cc9f6741bf2936ff",
+      "source": "https://studios.disneyresearch.com/app/uploads/2026/03/CANRIG-Cross-Attention-Neural-Face-Rigging-with-Variable-Local-Control-Paper.pdf",
+      "verdict": "partly"
+    },
+    {
+      "checkedAt": "2026-12-13T12:15:42.319000Z",
+      "claim": "The chart plots average reconstruction error for L1 to L3: Shape Transformer 0.652, 0.663, 0.405 mm and CANRig 0.285, 0.326, 0.163 mm, on test faces with 265 handles.",
+      "evidence": "All six plotted values match Table 5, and the bar lengths are proportional to the values within about one pixel. The 265 uniformly distributed handles and the held-out live-action test set match the table caption.",
+      "id": "86a9f4637ed1132975cd",
+      "source": "https://studios.disneyresearch.com/app/uploads/2026/03/CANRIG-Cross-Attention-Neural-Face-Rigging-with-Variable-Local-Control-Paper.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-13T12:15:42.319000Z",
+      "claim": "The image alt text describes a bar chart of average face reconstruction error in millimetres for three live-action subjects with the six Table 5 values.",
+      "evidence": "The alt text matches the chart and the six values in Table 5 exactly.",
+      "id": "02c9328d0667ecc15765",
+      "source": "https://studios.disneyresearch.com/app/uploads/2026/03/CANRIG-Cross-Attention-Neural-Face-Rigging-with-Variable-Local-Control-Paper.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-13T12:15:42.319000Z",
+      "claim": "Chart by uncanny.news using data from Mohammadi et al., CANRIG, Computer Graphics Forum 2026, Table 5.",
+      "evidence": "The chart's data come from Table 5 of the linked paper, whose first author is Arad Mohammadi and which appears in Computer Graphics Forum 2026.",
+      "id": "78c887f51972ac02349c",
+      "source": "https://studios.disneyresearch.com/app/uploads/2026/03/CANRIG-Cross-Attention-Neural-Face-Rigging-with-Variable-Local-Control-Paper.pdf",
+      "verdict": "supported"
     }
   ],
-  "checker": "GPT-6.2 Astra",
+  "checker": "Claude Opus 5.5",
   "checkerEffort": "high",
   "events": [
     "events/disney-canrig-local-face-rig-controls/0001-draft.json",
@@ -860,7 +1124,8 @@
     "events/disney-canrig-local-face-rig-controls/0006-review.json",
     "events/disney-canrig-local-face-rig-controls/0007-rewrite.json",
     "events/disney-canrig-local-face-rig-controls/0008-review.json",
-    "events/disney-canrig-local-face-rig-controls/0009-rewrite.json"
+    "events/disney-canrig-local-face-rig-controls/0009-rewrite.json",
+    "events/disney-canrig-local-face-rig-controls/0010-review.json"
   ],
   "findings": {
     "1ae9c5403cd10f296bf5": {
@@ -873,6 +1138,22 @@
       "source": "https://studios.disneyresearch.com/app/uploads/2026/03/CANRIG-Cross-Attention-Neural-Face-Rigging-with-Variable-Local-Control-Paper.pdf",
       "verdict": "partly"
     },
+    "9c36182812029b5a1320": {
+      "claim": "The authors write that face rigs in production are still largely based on blendshapes, a library of sculpted expressions mixed together.",
+      "evidence": "The paper says that many facial rigs used in production today are still largely based on blendshapes, which interpolate static facial expressions. Dropping 'many' turns the authors' qualified statement into a general one.",
+      "flaggedAt": "2026-12-13T12:15:42.319000Z",
+      "id": "9c36182812029b5a1320",
+      "source": "https://studios.disneyresearch.com/app/uploads/2026/03/CANRIG-Cross-Attention-Neural-Face-Rigging-with-Variable-Local-Control-Paper.pdf",
+      "verdict": "partly"
+    },
+    "b0f56024ed71408f9ea0": {
+      "claim": "A Disney Research and ETH Zurich face rig learned from performance data lets artists choose, edit by edit, how much of a face a control affects.",
+      "evidence": "The affiliations and the per-edit choice of influence region are correct. But the models are trained on hand-crafted animation from production films for the animated characters and on performance capture only for the live-action characters, so 'learned from performance data' describes only half of the training data.",
+      "flaggedAt": "2026-12-13T12:15:42.319000Z",
+      "id": "b0f56024ed71408f9ea0",
+      "source": "https://studios.disneyresearch.com/app/uploads/2026/03/CANRIG-Cross-Attention-Neural-Face-Rigging-with-Variable-Local-Control-Paper.pdf",
+      "verdict": "partly"
+    },
     "f75084abcf96e49f83ec": {
       "claim": "Shape Transformer was the closest earlier method. The authors report two to three times lower reconstruction error and training times of one versus fourteen hours.",
       "evidence": "Section 2 identifies two closest methods, Shape Transformer and Animatomy. Section 6.5 singles out Shape Transformer specifically for its input modality. Table 5 and section 6.5 support the reported error and training comparison. The story drops the qualification on “closest”.",
@@ -880,6 +1161,14 @@
       "id": "f75084abcf96e49f83ec",
       "rewrite": "events/disney-canrig-local-face-rig-controls/0007-rewrite.json",
       "rewrittenAt": "2026-11-28T18:16:47.394000Z",
+      "source": "https://studios.disneyresearch.com/app/uploads/2026/03/CANRIG-Cross-Attention-Neural-Face-Rigging-with-Variable-Local-Control-Paper.pdf",
+      "verdict": "partly"
+    },
+    "f9b0cc9f6741bf2936ff": {
+      "claim": "The work concerns how much fine control artists keep over a face whose movement is learned from an actor's performance.",
+      "evidence": "This holds for the live-action subjects, whose rigs are learned from performance capture. The animated characters' rigs are learned from hand-crafted animation, not from an actor's performance.",
+      "flaggedAt": "2026-12-13T12:15:42.319000Z",
+      "id": "f9b0cc9f6741bf2936ff",
       "source": "https://studios.disneyresearch.com/app/uploads/2026/03/CANRIG-Cross-Attention-Neural-Face-Rigging-with-Variable-Local-Control-Paper.pdf",
       "verdict": "partly"
     }

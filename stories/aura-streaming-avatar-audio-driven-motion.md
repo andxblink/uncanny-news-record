@@ -2,7 +2,9 @@
 
 A BMVC 2026 paper led by Kyutai researchers reports two models that turn live audio and one image into talking-head video, the smaller in real time.
 
-A paper posted to arXiv on 19 November 2026 describes AURA, a pair of models that generate a talking-head video from a single reference image and a stream of speech, chunk by chunk, while the audio is still arriving. The paper, [AURA: AUdio-dRiven streaming Avatar](https://arxiv.org/abs/2611.26540v1), is by Nathaniel Cohen, Nicolas Dufour, Amélie Royer, Alasdair Newson and Patrick Pérez, with affiliations at Kyutai, ISIR at Sorbonne Université and Google DeepMind. The same paper appears in the [proceedings](https://bmvc2026.bmva.org/proceedings/papers/paper_00124/) of the British Machine Vision Conference (BMVC) 2026, which [reviewed submissions](https://bmvc2026.bmva.org/dates/) before its paper decisions.
+A research paper describes AURA, a pair of models that generate a talking-head video from a single reference image and a stream of speech, chunk by chunk, while the audio is still arriving. The paper, [AURA: AUdio-dRiven streaming Avatar](https://arxiv.org/abs/2611.26540v1), is by Nathaniel Cohen, Nicolas Dufour, Amélie Royer, Alasdair Newson and Patrick Pérez, with affiliations at Kyutai, ISIR at Sorbonne Université and Google DeepMind. The same paper appears in the [proceedings](https://bmvc2026.bmva.org/proceedings/papers/paper_00124/) of the British Machine Vision Conference (BMVC) 2026, which [reviewed submissions](https://bmvc2026.bmva.org/dates/) before its paper decisions.
+
+A paper with the same title and the same five authors is listed as poster 6 in the [programme](https://gen4avc.github.io/eccv2026/) for the Generative AI for Audio-Visual Content Creation (Gen4AVC) workshop at the European Conference on Computer Vision (ECCV) on 8 September 2026. The version this story cites, version 1 on arXiv, was posted later, on 19 November 2026.
 
 ## The problem it addresses
 
@@ -22,7 +24,7 @@ The authors also caution that distribution-based metrics can miss visible flaws.
 
 The paper frames a real-time talking face as the visual layer for voice assistants, synthetic presenters and game characters. It describes a live demo pairing AURA 1.3B with Kyutai's Unmute voice assistant, in which users talk with a synthetic avatar on a single GPU.
 
-Training relied on synthetic material. The authors generated 30,000 clips, 38.7 hours in total, by running the TalkVerse teacher on reference images from the Hallo3 dataset and text-to-speech audio. The paper says the model weights and this dataset are released for research. The paper does not discuss safeguards against using such models to animate real people without consent.
+Training of the larger model relied on synthetic material. The authors generated 30,000 clips, 38.7 hours in total, by running the TalkVerse teacher on reference images from the Hallo3 dataset and text-to-speech audio. The smaller model's own teacher was trained on 31 hours of real Hallo3 video. The authors say they release the weights of both models and this dataset to support further research. The paper does not discuss safeguards against using such models to animate real people without consent.
 
 ## Sources
 
@@ -30,5 +32,6 @@ Training relied on synthetic material. The authors generated 30,000 clips, 38.7 
 - [Cohen, Dufour, Royer, Newson, Pérez: AURA (PDF)](https://arxiv.org/pdf/2611.26540v1), 19 November 2026
 - [BMVC 2026: AURA: AUdio-dRiven streaming Avatar, paper 124](https://bmvc2026.bmva.org/proceedings/papers/paper_00124/), 2026
 - [BMVC 2026: Important dates](https://bmvc2026.bmva.org/dates/), 2026
+- [Gen4AVC Workshop, ECCV 2026: programme and posters](https://gen4avc.github.io/eccv2026/), 8 September 2026
 
-*This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

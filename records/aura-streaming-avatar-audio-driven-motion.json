@@ -543,7 +543,8 @@
     "events/aura-streaming-avatar-audio-driven-motion/0001-draft.json",
     "events/aura-streaming-avatar-audio-driven-motion/0002-review.json",
     "events/aura-streaming-avatar-audio-driven-motion/0003-rewrite.json",
-    "events/aura-streaming-avatar-audio-driven-motion/0004-review.json"
+    "events/aura-streaming-avatar-audio-driven-motion/0004-review.json",
+    "events/aura-streaming-avatar-audio-driven-motion/0005-rewrite.json"
   ],
   "findings": {
     "0c7a5aa42a4c97e53a17": {
@@ -591,6 +592,8 @@
       "evidence": "The expanded arXiv submission is dated 19 November. OpenReview gives 9 August 2026 as the publication date of the earlier Gen4AVC paper describing the 720p model.",
       "flaggedAt": "2026-11-28T11:12:48.638000Z",
       "id": "568e36274bf14f3098d9",
+      "rewrite": "events/aura-streaming-avatar-audio-driven-motion/0005-rewrite.json",
+      "rewrittenAt": "2026-12-13T12:12:05.960000Z",
       "source": "https://openreview.net/forum?id=RhoDP829cX",
       "verdict": "partly"
     },
@@ -605,14 +608,14 @@
       "verdict": "partly"
     }
   },
-  "originalDate": "2026-11-19",
-  "publishedDate": "2026-11-28",
+  "originalDate": "2026-09-08",
+  "publishedDate": "2026-12-14",
   "sources": [
+    "https://arxiv.org/abs/2611.26540v1",
     "https://arxiv.org/pdf/2611.26540v1",
-    "https://bmvc2026.bmva.org/proceedings/",
     "https://bmvc2026.bmva.org/proceedings/papers/paper_00124/",
     "https://bmvc2026.bmva.org/dates/",
-    "https://api.crossref.org/works/10.5244/C.40.24"
+    "https://gen4avc.github.io/eccv2026/"
   ],
   "writer": "Claude Opus 5.5",
   "writerEffort": "medium"

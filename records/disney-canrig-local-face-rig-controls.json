@@ -641,7 +641,8 @@
     "events/disney-canrig-local-face-rig-controls/0003-rewrite.json",
     "events/disney-canrig-local-face-rig-controls/0004-review.json",
     "events/disney-canrig-local-face-rig-controls/0005-rewrite.json",
-    "events/disney-canrig-local-face-rig-controls/0006-review.json"
+    "events/disney-canrig-local-face-rig-controls/0006-review.json",
+    "events/disney-canrig-local-face-rig-controls/0007-rewrite.json"
   ],
   "findings": {
     "1ae9c5403cd10f296bf5": {
@@ -659,6 +660,8 @@
       "evidence": "Section 2 identifies two closest methods, Shape Transformer and Animatomy. Section 6.5 singles out Shape Transformer specifically for its input modality. Table 5 and section 6.5 support the reported error and training comparison. The story drops the qualification on “closest”.",
       "flaggedAt": "2026-11-28T18:13:06.178000Z",
       "id": "f75084abcf96e49f83ec",
+      "rewrite": "events/disney-canrig-local-face-rig-controls/0007-rewrite.json",
+      "rewrittenAt": "2026-11-28T18:16:47.394000Z",
       "source": "https://studios.disneyresearch.com/app/uploads/2026/03/CANRIG-Cross-Attention-Neural-Face-Rigging-with-Variable-Local-Control-Paper.pdf",
       "verdict": "partly"
     }
@@ -666,9 +669,7 @@
   "originalDate": "2026-04-04",
   "publishedDate": "2026-11-28",
   "sources": [
-    "https://studios.disneyresearch.com/2026/04/04/canrig-cross-attention-neural-face-rigging-with-variable-local-control/",
-    "https://studios.disneyresearch.com/app/uploads/2026/03/CANRIG-Cross-Attention-Neural-Face-Rigging-with-Variable-Local-Control-Paper.pdf",
-    "https://uncanny.news/legal/ai-disclosure/"
+    "https://studios.disneyresearch.com/app/uploads/2026/03/CANRIG-Cross-Attention-Neural-Face-Rigging-with-Variable-Local-Control-Paper.pdf"
   ],
   "writer": "Claude Opus 5.5",
   "writerEffort": "medium"

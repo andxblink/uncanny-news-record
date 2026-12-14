@@ -16,7 +16,7 @@ Each character gets its own model, trained on proprietary facial motion: hand-an
 
 ## What the paper reports
 
-Training took about an hour on an RTX 4090 GPU, and inference took 9 milliseconds on lower-resolution animation meshes and 23 milliseconds on high-resolution live-action meshes. Against Shape Transformer, the closest earlier method, the authors report two to three times lower reconstruction error, with 1 hour of training against 14.
+Training took about an hour on an RTX 4090 GPU, and inference took 9 milliseconds on lower-resolution animation meshes and 23 milliseconds on high-resolution live-action meshes. The authors compare CANRig with Shape Transformer, the earlier method closest to it in input type, because it also rebuilds a full face from a sparse set of handles. They report two to three times lower reconstruction error, with 1 hour of training against 14.
 
 The paper shows production-style uses, including editing a single frame of a captured performance and replacing mouth shapes across a sequence for dubbing. The authors say CANRig is being tested for production. Artist feedback they quote praises handles that can be moved in ways normal controls cannot offer and deformations that are "highly specific to the actor", but notes that areas such as the eyelids may need a cleanup pass and that the data-driven rig is "a little opaque". Building complex poses from scratch can still mean managing many handles, and very extreme poses remain difficult.
 

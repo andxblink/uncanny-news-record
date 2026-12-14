@@ -1408,7 +1408,8 @@
     "events/disney-canrig-local-face-rig-controls/0010-review.json",
     "events/disney-canrig-local-face-rig-controls/0011-rewrite.json",
     "events/disney-canrig-local-face-rig-controls/0012-review.json",
-    "events/disney-canrig-local-face-rig-controls/0013-publication.json"
+    "events/disney-canrig-local-face-rig-controls/0013-publication.json",
+    "events/disney-canrig-local-face-rig-controls/0014-live-check.json"
   ],
   "findings": {
     "1ae9c5403cd10f296bf5": {
@@ -1462,6 +1463,10 @@
       "verdict": "partly"
     }
   },
+  "firstRelease": "main-127",
+  "firstVerifiedUTC": "2026-12-14T06:41:13.701167Z",
+  "latestRelease": "main-127",
+  "latestVerifiedUTC": "2026-12-14T06:41:13.701167Z",
   "originalDate": "2026-04-04",
   "publishedDate": "2026-12-14",
   "sources": [

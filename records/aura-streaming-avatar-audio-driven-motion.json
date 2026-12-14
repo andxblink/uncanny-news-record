@@ -269,7 +269,8 @@
   "checkerEffort": "high",
   "events": [
     "events/aura-streaming-avatar-audio-driven-motion/0001-draft.json",
-    "events/aura-streaming-avatar-audio-driven-motion/0002-review.json"
+    "events/aura-streaming-avatar-audio-driven-motion/0002-review.json",
+    "events/aura-streaming-avatar-audio-driven-motion/0003-rewrite.json"
   ],
   "findings": {
     "0c7a5aa42a4c97e53a17": {
@@ -277,6 +278,8 @@
       "evidence": "BMVC lists AURA as paper 124 in its 2026 proceedings and in its 24 November poster programme. The unqualified denial of peer review conflicts with its conference status.",
       "flaggedAt": "2026-11-28T11:12:48.638000Z",
       "id": "0c7a5aa42a4c97e53a17",
+      "rewrite": "events/aura-streaming-avatar-audio-driven-motion/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T11:46:12.577000Z",
       "source": "https://bmvc2026.bmva.org/proceedings/",
       "verdict": "not supported"
     },
@@ -285,6 +288,8 @@
       "evidence": "The title describes the streaming method accurately. BMVC includes the paper in its proceedings, so a headline identifying it solely as a preprint misses its publication status.",
       "flaggedAt": "2026-11-28T11:12:48.638000Z",
       "id": "3d160dfb19eccc47f85a",
+      "rewrite": "events/aura-streaming-avatar-audio-driven-motion/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T11:46:12.577000Z",
       "source": "https://bmvc2026.bmva.org/proceedings/",
       "verdict": "partly"
     },
@@ -293,6 +298,8 @@
       "evidence": "Kyutai is the principal affiliation and only the smaller model keeps pace with playback. The preprint framing omits the conference publication.",
       "flaggedAt": "2026-11-28T11:12:48.638000Z",
       "id": "46b02282617ca9f6fc55",
+      "rewrite": "events/aura-streaming-avatar-audio-driven-motion/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T11:46:12.577000Z",
       "source": "https://arxiv.org/abs/2611.26540v1",
       "verdict": "partly"
     },
@@ -301,6 +308,8 @@
       "evidence": "The students use four steps against 50 for their teachers. The 5B student uses a 5B teacher and the 1.3B student uses a 1.3B teacher. Distillation reduces computation here without reducing parameter count.",
       "flaggedAt": "2026-11-28T11:12:48.638000Z",
       "id": "55659a5e34ab777da844",
+      "rewrite": "events/aura-streaming-avatar-audio-driven-motion/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T11:46:12.577000Z",
       "source": "https://arxiv.org/pdf/2611.26540v1",
       "verdict": "partly"
     },
@@ -317,6 +326,8 @@
       "evidence": "Tables 1 and 2 support the comparison with the teacher. Both students beat the other systems on identity similarity, but only the 1.3B model ranks first. Their scores on Hallo3 are 0.84 and 0.79.",
       "flaggedAt": "2026-11-28T11:12:48.638000Z",
       "id": "a7efd1c3b2da84ac6f55",
+      "rewrite": "events/aura-streaming-avatar-audio-driven-motion/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T11:46:12.577000Z",
       "source": "https://arxiv.org/pdf/2611.26540v1",
       "verdict": "partly"
     }
@@ -324,8 +335,11 @@
   "originalDate": "2026-11-19",
   "publishedDate": "2026-11-28",
   "sources": [
-    "https://arxiv.org/abs/2611.26540v1",
-    "https://arxiv.org/pdf/2611.26540v1"
+    "https://arxiv.org/pdf/2611.26540v1",
+    "https://bmvc2026.bmva.org/proceedings/",
+    "https://bmvc2026.bmva.org/proceedings/papers/paper_00124/",
+    "https://bmvc2026.bmva.org/dates/",
+    "https://api.crossref.org/works/10.5244/C.40.24"
   ],
   "writer": "Claude Opus 5.5",
   "writerEffort": "medium"

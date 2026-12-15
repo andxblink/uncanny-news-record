@@ -756,7 +756,8 @@
     "events/first-person-avatar-customisation-embodiment/0006-review.json",
     "events/first-person-avatar-customisation-embodiment/0007-rewrite.json",
     "events/first-person-avatar-customisation-embodiment/0008-review.json",
-    "events/first-person-avatar-customisation-embodiment/0009-publication.json"
+    "events/first-person-avatar-customisation-embodiment/0009-publication.json",
+    "events/first-person-avatar-customisation-embodiment/0010-live-check.json"
   ],
   "findings": {
     "5b3527921cce82095de1": {
@@ -810,6 +811,10 @@
       "verdict": "partly"
     }
   },
+  "firstRelease": "main-128",
+  "firstVerifiedUTC": "2026-12-15T06:39:30.091186Z",
+  "latestRelease": "main-128",
+  "latestVerifiedUTC": "2026-12-15T06:39:30.091186Z",
   "originalDate": "2024-08-21",
   "publishedDate": "2026-12-15",
   "sources": [

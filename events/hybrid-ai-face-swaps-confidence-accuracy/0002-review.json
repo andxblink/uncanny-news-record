@@ -1,0 +1,204 @@
+{
+  "at": "2026-12-14T18:05:52.427000Z",
+  "capturedAt": "2026-12-14T18:06:01.907823Z",
+  "claims": [
+    {
+      "claim": "Viewers were most confident when wrong about real scenes with one AI-swapped face",
+      "evidence": "For hybrid items (real scenes with one AI-replaced face), mean confidence was 64.77 when wrong and 54.99 when right, the only condition where confidence was higher for wrong answers. The headline compares wrong and right answers within those hybrid items.",
+      "id": "4265de4e852f5951d92d",
+      "source": "https://arxiv.org/pdf/2612.18759v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "In an online test with 554 people, real photos and clips with one AI-replaced face were the hardest to spot, and confidence ran backwards.",
+      "evidence": "The paper reports 554 participants in an online Qualtrics survey; hybrid content had the lowest accuracy (23.93 percent) and was the only category where confidence was inversely related to accuracy.",
+      "id": "fceb64ccbece5773adf9",
+      "source": "https://arxiv.org/pdf/2612.18759v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The prospective Berlin publication date is 15 December 2026.",
+      "evidence": "The story's frontmatter sets the publication date to 15 December 2026, and the process page states that calendar publication dates follow the story byline. The date falls after the source's first public listing on 14 December 2026.",
+      "id": "5fd1a697e949496ba03d",
+      "source": "https://uncanny.news/process/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The source first appeared publicly on 14 December 2026, in arXiv's cs.HC new-submissions listing.",
+      "evidence": "The arXiv catch-up page for Human-Computer Interaction on Monday, 14 December 2026 lists arXiv:2612.18759 among the new submissions, which is its first announcement.",
+      "id": "a638b6ae71873333d5c3",
+      "source": "https://arxiv.org/catchup/cs.HC/2026-12-14",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The preprint was submitted to arXiv on 13 September 2026, according to its submission history.",
+      "evidence": "The arXiv abstract page shows the v1 submission dated Sunday, 13 September 2026, 21:05:42 UTC.",
+      "id": "11bcfe8f0a5e81315617",
+      "source": "https://arxiv.org/abs/2612.18759v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The authors are Omer Eldadi, Gershon Tenenbaum, Nancy J. Cooke and Abraham Loeb, with affiliations at Harvard University, Reichman University and Arizona State University.",
+      "evidence": "The title page lists these four authors with affiliations at Harvard University, Reichman University and Arizona State University.",
+      "id": "9603f0846a6780377eee",
+      "source": "https://arxiv.org/pdf/2612.18759v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The paper is titled Hybrid AI Content Produces a Confidence Accuracy Inversion and is a preprint not yet peer reviewed.",
+      "evidence": "The arXiv listing gives this title (the PDF uses a dash, Confidence–Accuracy). It is an arXiv preprint with no journal reference.",
+      "id": "73fb3cb619f5994129ff",
+      "source": "https://arxiv.org/abs/2612.18759v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Real photos or videos with one face swapped for an AI-made one fooled people more often than fully AI-generated material.",
+      "evidence": "Observed accuracy was 23.93 percent for hybrids against 34.72 percent for AI-generated content, and hybrids were detected at 0.61 times the odds of fully AI-generated content.",
+      "id": "d6a51d197a26f57699b3",
+      "source": "https://arxiv.org/pdf/2612.18759v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "554 people took an online survey between 20 and 30 March 2026.",
+      "evidence": "The Method section says 554 participants were recruited between 20 and 30 March 2026 and the study was administered online via Qualtrics.",
+      "id": "57382411ac556756af5f",
+      "source": "https://arxiv.org/pdf/2612.18759v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Each participant judged 27 items, 18 images and 9 video clips, for 14,958 decisions.",
+      "evidence": "Each participant viewed 27 stimuli (18 images, 9 video clips), and all 554 complete responses gave 14,958 observations.",
+      "id": "eef67899611bb264a6d9",
+      "source": "https://arxiv.org/pdf/2612.18759v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A third of items were real, a third made entirely with Google Flow, and a third hybrid with only the central face replaced and background, body and clothing left untouched.",
+      "evidence": "There were 6 real, 6 AI-generated and 6 hybrid images and 3 clips per condition; fully AI stimuli were made with Google Flow, and hybrids replaced only the central face, keeping the authentic background, body, clothing and environment.",
+      "id": "675ed573ede1ce3c8903",
+      "source": "https://arxiv.org/pdf/2612.18759v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Participants chose Entirely real, A mix of real and AI-generated, or Entirely AI-generated and rated certainty from 0 to 100 percent.",
+      "evidence": "The procedure and verbatim wording table list these three options and a certainty rating from 0 to 100 percent in 10 percent steps.",
+      "id": "f6a387f5bb96f0447d4e",
+      "source": "https://arxiv.org/pdf/2612.18759v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The consent form did not mention AI.",
+      "evidence": "The paper says the consent form described the study as evaluating visual and video content and made no mention of AI-generated material.",
+      "id": "1ddb20c7782e6e6ed10a",
+      "source": "https://arxiv.org/pdf/2612.18759v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Accuracy was 40.23 percent for real, 34.72 percent for fully AI-generated and 23.93 percent for hybrid items, against a chance level of about a third.",
+      "evidence": "These observed accuracies appear in the Results and the confusion matrix, and the figures mark chance at 33.33 percent.",
+      "id": "bdac67400d45864147ae",
+      "source": "https://arxiv.org/pdf/2612.18759v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The odds of a correct answer for hybrids were 0.47 times those for real content in the authors' model.",
+      "evidence": "The Bayesian mixed model gives an odds ratio of 0.47 (95% credible interval 0.44 to 0.51) for hybrid relative to real content.",
+      "id": "efd5ad51eceecf54a7f5",
+      "source": "https://arxiv.org/pdf/2612.18759v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Hybrids were called Entirely real 46.63 percent of the time, more often than genuinely real items were.",
+      "evidence": "Hybrids were judged entirely real in 46.63 percent of cases, against 40.23 percent for genuinely real items.",
+      "id": "8f95fdf4f6af2e808f58",
+      "source": "https://arxiv.org/pdf/2612.18759v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Fully AI-generated items were caught 48.19 percent of the time as video and 27.98 percent as images, which the authors link to visible glitches; hybrids scored 23.47 percent as video and 24.16 percent as images.",
+      "evidence": "The paper reports these four accuracies and calls the AI video advantage consistent with visible temporal artefacts in current AI video.",
+      "id": "ed72d15553712355b6b8",
+      "source": "https://arxiv.org/pdf/2612.18759v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "For real and fully AI-generated items people were more confident when right; for hybrids average confidence was 64.77 when wrong and 54.99 when right.",
+      "evidence": "Mean confidence was 64.02 vs 61.46 (real) and 69.39 vs 60.57 (AI) for correct vs incorrect, and 54.99 correct vs 64.77 incorrect for hybrids.",
+      "id": "c4fbb24b80d49b97bdad",
+      "source": "https://arxiv.org/pdf/2612.18759v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Type-2 AUROC, where 0.5 is chance, was 0.37 for hybrids against 0.54 for real and 0.58 for fully AI-generated items.",
+      "evidence": "The paper reports type-2 AUROC of 0.54 (real), 0.58 (AI-generated) and 0.37 (hybrid), with 0.5 as the chance anchor.",
+      "id": "c475c06f2e6b68ddc838",
+      "source": "https://arxiv.org/pdf/2612.18759v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Because fully AI-generated images were also hard to judge but showed no reversal, the authors argue low accuracy alone does not explain it.",
+      "evidence": "The authors note comparably low image accuracy for AI-generated and hybrid content (27.98 vs 24.16 percent), yet only hybrids inverted metacognition, so low accuracy cannot be the cause.",
+      "id": "6003921503fcebb057ce",
+      "source": "https://arxiv.org/pdf/2612.18759v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The authors call their explanation, that authentic parts of a scene lend credibility to the fake face, an interpretation rather than a demonstrated cause.",
+      "evidence": "The Discussion presents epistemic anchoring, where verified authentic components lend confidence to the whole, and states that anchoring remains an interpretation rather than a demonstrated cause; the quoted words match.",
+      "id": "f3134a3e5588f8faad93",
+      "source": "https://arxiv.org/pdf/2612.18759v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The real, AI-generated and hybrid items did not show the same scenes.",
+      "evidence": "The limitations state the three conditions were not matched on depicted scene.",
+      "id": "74b09e1907d901db1542",
+      "source": "https://arxiv.org/pdf/2612.18759v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Participants were recruited through a Medium blog, YouTube, X and WhatsApp; mean age 60.21, 70.58 percent men, 75.45 percent with at least a bachelor's degree.",
+      "evidence": "The Method lists these recruitment channels and demographics; 42.42 percent graduate plus 33.03 percent bachelor's degrees gives 75.45 percent, as the Results also state.",
+      "id": "948042fc4fd00e363a9f",
+      "source": "https://arxiv.org/pdf/2612.18759v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The study was not preregistered, each condition rests on nine trials per person, and all faces were of strangers.",
+      "evidence": "The paper states no preregistration, nine trials per condition per participant, and stimuli depicting unfamiliar individuals.",
+      "id": "f07f39a8915bb3d48562",
+      "source": "https://arxiv.org/pdf/2612.18759v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "An exploratory side test of three open-source AI-image detectors on the 18 images caught only 22.22 percent of hybrids.",
+      "evidence": "The supplement benchmarks three open-source detectors on the 18 image stimuli, reports 22.22 percent accuracy on hybrids and calls the benchmark exploratory.",
+      "id": "7048a511d5349649bd51",
+      "source": "https://arxiv.org/pdf/2612.18759v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The lead image is the paper's Fig. 4, cropped, showing mean confidence when wrong and right: real 61.46 and 64.02, AI-generated 60.57 and 69.39, hybrid 64.77 and 54.99, marked as an inversion.",
+      "evidence": "The image matches the published Fig. 4 with the caption cropped away; its bar labels equal the values in the Results text, and it carries the label Inversion, p < .001. It is the authors' figure, not a redrawn chart.",
+      "id": "7017fd2e1161ed4a60a1",
+      "source": "https://arxiv.org/pdf/2612.18759v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The figure is credited to Eldadi, Tenenbaum, Cooke and Loeb (2026) under CC BY 4.0.",
+      "evidence": "The arXiv abstract page links the CC BY 4.0 licence for this paper, and the credit names the four authors, the PDF title and Fig. 4 correctly.",
+      "id": "bb06800360adf69bbdb9",
+      "source": "https://arxiv.org/abs/2612.18759v1",
+      "verdict": "supported"
+    }
+  ],
+  "decision": "PASS",
+  "effort": "high",
+  "kind": "review",
+  "model": "Claude Opus 5.5",
+  "publicMarkdownSHA256": "407b03303f6111b3c399eb9bf52f352e6b564622cccd43d6e96411efb110e378",
+  "retractions": {},
+  "role": "Checker",
+  "story": "hybrid-ai-face-swaps-confidence-accuracy",
+  "terms": "CC BY 4.0 for original editorial text and data. Third-party quotations retain their original rights."
+}

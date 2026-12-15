@@ -1,0 +1,211 @@
+{
+  "at": "2026-12-14T18:08:04.892000Z",
+  "capturedAt": "2026-12-14T18:08:08.974306Z",
+  "claims": [
+    {
+      "claim": "Building a larger VR avatar with sliders lowered ownership in a 20-man study",
+      "evidence": "The study had 20 male participants, and in the third-person slider condition ownership ratings for the larger avatar were significantly lower than for the self-avatar (t(10) = 3.65, p = 0.004).",
+      "id": "d15bdde15dc2993d11fe",
+      "source": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2024.1436752/full",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Slider editing of a larger VR avatar lowered body ownership; after mirror editing the dip was not significant, which leaves that case open.",
+      "evidence": "Ownership fell significantly in the slider (third-person) condition, while the first-person mirror condition showed no significant difference (p = 0.127) with only anecdotal Bayes evidence (BF10 = 0.86), so calling that case open is accurate.",
+      "id": "9a321bbf65e6086b91d5",
+      "source": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2024.1436752/full",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The prospective Berlin publication date is 15 December 2026.",
+      "evidence": "The process page shows that uncanny.news dates its editions by the Berlin calendar, and the story is scheduled for 15 December 2026, the day after the current Berlin edition date of 14 December 2026.",
+      "id": "2fb0e9180367070111c5",
+      "source": "https://uncanny.news/process/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The article was published in Frontiers in Virtual Reality on 21 August 2024.",
+      "evidence": "The article page lists it as published 21 August 2024 in Frontiers in Virtual Reality, volume 5, after receipt on 22 May and acceptance on 11 July 2024.",
+      "id": "16f4add419175c6ee89f",
+      "source": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2024.1436752/full",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Men who made a larger avatar by moving sliders on a mannequin reported significantly weaker ownership of it than of an avatar matched to themselves.",
+      "evidence": "In the third-person condition participants used two sliders on a facing mannequin, and a paired t-test showed significantly lower ownership for the larger avatar than the self-avatar (p = 0.004).",
+      "id": "1015fef2d83ab1a53df5",
+      "source": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2024.1436752/full",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Men who reshaped their avatar in a virtual mirror also rated ownership of the larger body lower on average, but the difference was not significant.",
+      "evidence": "The first-person ownership comparison had the same sign as the significant third-person one (t(10) = 1.66, d = 0.63, interval mostly above zero), indicating a lower mean for the larger avatar, with p = 0.127 not significant.",
+      "id": "b2c3f5b4289ebbd8f223",
+      "source": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2024.1436752/full",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The paper is titled The impact of first-person avatar customization on embodiment in immersive virtual reality.",
+      "evidence": "The article page carries exactly this title.",
+      "id": "ada70bda202ef629c5df",
+      "source": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2024.1436752/full",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The authors are Mar Gonzalez-Franco (Microsoft Research), Anthony Steed (Microsoft Research and UCL), Christopher C. Berger (Caltech) and Ana Tajadura-Jiménez (University Carlos III of Madrid and UCL).",
+      "evidence": "The byline and affiliation list on the article page match these four names and institutions.",
+      "id": "64c51a938c7f0779e58a",
+      "source": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2024.1436752/full",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The article is open access under a Creative Commons Attribution (CC BY) licence.",
+      "evidence": "The copyright notice states the article is open access under the CC BY licence, and the page links to the CC BY 4.0 licence.",
+      "id": "9a904c4375fd7b35ad41",
+      "source": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2024.1436752/full",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Twenty healthy men took part, none with a BMI above 30, randomly split into two groups of ten.",
+      "evidence": "The methods report 20 healthy male participants, none with a BMI greater than 30, with half (n = 10) randomly assigned to each customization condition.",
+      "id": "2fa32b9efa410579b387",
+      "source": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2024.1436752/full",
+      "verdict": "supported"
+    },
+    {
+      "claim": "In the first-person group each man faced a virtual mirror and grabbed his own avatar with a hand controller to push or pull its upper and lower body thinner or larger.",
+      "evidence": "The paper describes participants facing a mirror and grabbing their self-avatar with the controller trigger to pull and push it, with grabs below the navel changing the lower-body blend shape and others the upper-body one.",
+      "id": "634b908d41a818795aa2",
+      "source": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2024.1436752/full",
+      "verdict": "supported"
+    },
+    {
+      "claim": "In the third-person group each man moved two sliders that changed the same two settings on a mannequin facing him.",
+      "evidence": "The paper says third-person participants used two 3D sliders mapped directly to the same two blend-shape parameters on a mannequin facing them.",
+      "id": "58871a70740c83152fad",
+      "source": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2024.1436752/full",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Each participant first made an avatar matching his own body, then a much larger one by copying a large model.",
+      "evidence": "The protocol had a self-avatar experience followed by a larger-avatar experience in which participants matched the avatar to a larger model placed to their left.",
+      "id": "3cf48e4f4a68f0bbb5c5",
+      "source": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2024.1436752/full",
+      "verdict": "supported"
+    },
+    {
+      "claim": "After each round the participant embodied his avatar, played a 90-second cylinder-reaching game meant to build embodiment, then completed an embodiment questionnaire.",
+      "evidence": "Participants embodied the avatar they had just made and played a Whack-A-Mole-type game reaching for cylinders for 90 s to generate embodiment, and filled in the embodiment questionnaire after leaving VR.",
+      "id": "4a72cfc16ea821dfe673",
+      "source": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2024.1436752/full",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Embodiment means how far people accept a virtual body as their own, and ownership is one part of it.",
+      "evidence": "The paper uses the questionnaire to assess how far participants accepted the avatar as their own body and names body ownership, agency and self-location as its components.",
+      "id": "101782a84ab60ae775f1",
+      "source": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2024.1436752/full",
+      "verdict": "supported"
+    },
+    {
+      "claim": "In the slider group overall embodiment and ownership were both significantly lower for the larger avatar (ownership p = 0.004).",
+      "evidence": "Third-person embodiment fell significantly (p = 0.023) and ownership fell significantly (p = 0.004) for the larger avatar.",
+      "id": "18f12ae56b3eb7fec161",
+      "source": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2024.1436752/full",
+      "verdict": "supported"
+    },
+    {
+      "claim": "In the mirror group neither difference was significant (ownership p = 0.127, embodiment p = 0.196).",
+      "evidence": "The first-person condition showed ownership p = 0.127 and embodiment p = 0.196, both not significant.",
+      "id": "d520a914820f99afc92e",
+      "source": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2024.1436752/full",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A Bayesian test on the mirror group's ownership gave a Bayes factor of 0.86, which the authors call anecdotal evidence for no change.",
+      "evidence": "The authors report BF10 = .86 in the first-person condition as anecdotal evidence in favour of the null hypothesis.",
+      "id": "04321a4ae37dcc887468",
+      "source": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2024.1436752/full",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Mirror-group men rated themselves as feeling larger in the larger avatar, significant at p = 0.05; in the slider group that change was not significant.",
+      "evidence": "Body-size ratings rose in the first-person condition (t(10) = 2.22, p = 0.05), which the authors call significant, but not in the third-person condition (p = 0.13).",
+      "id": "a527002c10b0b3d04494",
+      "source": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2024.1436752/full",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The study used an Implicit Association Test, a timed sorting task, here linking body size with good or bad words.",
+      "evidence": "Participants quickly sorted fat or thin silhouettes and positive or negative words, and the bias score was computed from reaction-time differences between pairings.",
+      "id": "4cbcac35b1f069b75860",
+      "source": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2024.1436752/full",
+      "verdict": "supported"
+    },
+    {
+      "claim": "IAT scores after either VR round did not differ significantly from scores before VR.",
+      "evidence": "Planned comparisons found no significant difference between post-self-avatar and pre-VR scores (p = 0.125) or between post-larger-avatar and pre-VR scores (p = 0.158).",
+      "id": "c19d35c1a2002da62634",
+      "source": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2024.1436752/full",
+      "verdict": "supported"
+    },
+    {
+      "claim": "In the mirror group, men who felt more strongly that they had grown larger tended to have more positive associations with larger bodies.",
+      "evidence": "In the first-person condition after the larger-avatar experience, body-size ratings significantly predicted IAT scores (p = 0.005, R2 = 0.60), with higher ratings linked to stronger positive associations with larger bodies.",
+      "id": "19747a8dfcfdac655fdd",
+      "source": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2024.1436752/full",
+      "verdict": "supported"
+    },
+    {
+      "claim": "All participants were men, the avatar looked male, and the authors say the study would need re-running with women to generalise.",
+      "evidence": "The discussion names an all-male sample and a male-appearing avatar as a limitation and says the study would need to be re-run with female participants to generalise.",
+      "id": "9f8ce1851e36d9f71fe5",
+      "source": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2024.1436752/full",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The embodiment and ownership results compare each group's larger avatar with its own self-matched avatar, not the two groups directly.",
+      "evidence": "The reported results are planned within-condition comparisons between self- and larger-avatar experiences, alongside ANOVAs that included condition as a factor.",
+      "id": "9534610ddd0f24dbdefd",
+      "source": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2024.1436752/full",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The authors write that the slider condition mimics many VR experiences where users adjust an avatar's properties without changing the body they are in.",
+      "evidence": "The introduction says the third-person mechanism mimics many VR experiences in which users manipulate avatar components or properties without altering their self-embodied avatar.",
+      "id": "f5ef75a53f757fd9f4a4",
+      "source": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2024.1436752/full",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The DOI 10.3389/frvir.2024.1436752 resolves to the same article.",
+      "evidence": "The DOI redirects to the same Frontiers in Virtual Reality article page.",
+      "id": "9d080a21715a484197a2",
+      "source": "https://doi.org/10.3389/frvir.2024.1436752",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The lead image shows two versions of the bald male avatar in black T-shirt and shorts, labelled A (very thin) and B (very large).",
+      "evidence": "The lead image is a crop of Figure 1, whose caption identifies panel A as the thinnest blend shape and panel B as the largest, and it shows the bald avatar in a black T-shirt and shorts.",
+      "id": "4284109c2dc9ca54fe01",
+      "source": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2024.1436752/full",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The image is Figure 1 by Gonzalez-Franco, Steed, Berger and Tajadura-Jiménez, used under CC BY 4.0 as a detail.",
+      "evidence": "The image matches Figure 1 of the article with a slight crop at the right edge, and the article's copyright line names these four authors under a CC BY licence linked to version 4.0.",
+      "id": "aed3cced095d7115dc90",
+      "source": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2024.1436752/full",
+      "verdict": "supported"
+    }
+  ],
+  "decision": "PASS",
+  "effort": "high",
+  "kind": "review",
+  "model": "Claude Opus 5.5",
+  "publicMarkdownSHA256": "1e84374675f430ed8949c15f9690403666b06944ee7619766f972d3c5515aa33",
+  "retractions": {},
+  "role": "Checker",
+  "story": "first-person-avatar-customisation-embodiment",
+  "terms": "CC BY 4.0 for original editorial text and data. Third-party quotations retain their original rights."
+}

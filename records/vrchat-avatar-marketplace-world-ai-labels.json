@@ -1,7 +1,219 @@
 {
-  "assessments": [],
+  "assessments": [
+    {
+      "checkedAt": "2026-12-15T06:14:52.045000Z",
+      "claim": "VRChat rules out AI-made avatars for sale and asks worlds to declare AI use.",
+      "evidence": "The Content Guidelines now bar marketplace avatars created by generative AI. The AI Usage Disclosure page requires world creators to state their AI use before upload.",
+      "id": "a89bdef631f641a9aab4",
+      "source": "https://creators.vrchat.com/economy/guidelines/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T06:14:52.045000Z",
+      "claim": "VRChat's seller rules now say marketplace avatars must not be made with generative AI, and world creators must state any AI use before upload.",
+      "evidence": "The disclosure page says a world cannot be uploaded until the creator tells VRChat whether generative AI was used. The seller guidelines carry the avatar rule.",
+      "id": "5d170e6faad384d076e8",
+      "source": "https://creators.vrchat.com/worlds/ai-usage-disclosure/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T06:14:52.045000Z",
+      "claim": "The prospective Berlin publication date is 15 December 2026.",
+      "evidence": "The story's byline date is 15 December 2026, and the process page says calendar publication dates follow the story byline.",
+      "id": "56647cf335590448f9ab",
+      "source": "https://uncanny.news/process/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T06:14:52.045000Z",
+      "claim": "The avatar rule and the world disclosure page entered the public record on 11 December 2026.",
+      "evidence": "The commit adding the avatar line is timestamped 11 December 2026 at 19:29 UTC, and the commit adding the disclosure page and release notes followed at 21:35 UTC the same day, both still 11 December in Berlin.",
+      "id": "fbe95916e0678e38907c",
+      "source": "https://github.com/vrchat-community/creator-docs/commit/0b148ea74e60884e48370ae766ad81b008179ba3",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T06:14:52.045000Z",
+      "claim": "VRChat sets different generative AI rules for avatars sold on its marketplace and for worlds.",
+      "evidence": "The guidelines' Avatars section bars generative AI, while its Worlds section has no such rule; worlds are instead covered by a disclosure requirement on a separate page.",
+      "id": "d72cad6600f4797914e3",
+      "source": "https://creators.vrchat.com/economy/guidelines/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T06:14:52.045000Z",
+      "claim": "World creators are not barred from using AI but must say whether and how they used it before uploading.",
+      "evidence": "The page offers AI Assets, AI Code and Other AI as permitted choices and requires a selection before upload, with an optional details field.",
+      "id": "3369ec3e88f7e28fb13c",
+      "source": "https://creators.vrchat.com/worlds/ai-usage-disclosure/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T06:14:52.045000Z",
+      "claim": "The Creator Economy lets approved sellers sell avatars, world features and group subscriptions for VRChat Credits.",
+      "evidence": "The overview says creators can monetize worlds, groups and avatars, sell listings that unlock avatars or world features, create group subscriptions, and earn VRChat Credits; joining requires an application.",
+      "id": "b3670753c875e54829f6",
+      "source": "https://creators.vrchat.com/economy/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T06:14:52.045000Z",
+      "claim": "VRChat Credits are the platform's own currency.",
+      "evidence": "The guidelines require prices to be shown in VRChat Credits and note that users buy Credits with different real currencies.",
+      "id": "ab1c9e77fb61b9507f75",
+      "source": "https://creators.vrchat.com/economy/guidelines/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T06:14:52.045000Z",
+      "claim": "Under Avatars, the page says: \"Your avatar must not be created by generative AI.\"",
+      "evidence": "The live Avatars list contains this sentence word for word as item 6.",
+      "id": "09f90707e631a0fd7a4c",
+      "source": "https://creators.vrchat.com/economy/guidelines/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T06:14:52.045000Z",
+      "claim": "The commit record shows the line was added on 11 December 2026 as a new item in the Avatars list.",
+      "evidence": "The diff inserts the sentence as a new item 6 and renumbers the content-guidelines item to 7; the commit is dated 11 December 2026.",
+      "id": "1084efb0d7ec670eb69c",
+      "source": "https://github.com/vrchat-community/creator-docs/commit/0b148ea74e60884e48370ae766ad81b008179ba3",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T06:14:52.045000Z",
+      "claim": "The line sits next to existing requirements such as a 600-credit minimum per avatar and a rule against significant performance issues.",
+      "evidence": "The diff context shows the 600-credit pricing items unchanged above the new line, and the performance rule is item 1 of the same list, untouched by the commit.",
+      "id": "b19de29ec7b42ee83436",
+      "source": "https://github.com/vrchat-community/creator-docs/commit/0b148ea74e60884e48370ae766ad81b008179ba3",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T06:14:52.045000Z",
+      "claim": "The page says it is \"only relevant to sellers with access to VRChat's Creator Economy\".",
+      "evidence": "The guidelines open with this sentence verbatim.",
+      "id": "49bf20c0045c731a0a2e",
+      "source": "https://creators.vrchat.com/economy/guidelines/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T06:14:52.045000Z",
+      "claim": "Sellers join the Creator Economy by application.",
+      "evidence": "The overview tells readers to submit an application if they want to join the Creator Economy.",
+      "id": "d7b5c364a51ef3db46a9",
+      "source": "https://creators.vrchat.com/economy/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T06:14:52.045000Z",
+      "claim": "The guidelines do not say how much AI help counts as created by generative AI, or how VRChat will check.",
+      "evidence": "The full guidelines page contains the one-line rule and no definition, threshold or verification method for it.",
+      "id": "ae64e1c39d75b1ee00dc",
+      "source": "https://creators.vrchat.com/economy/guidelines/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T06:14:52.045000Z",
+      "claim": "The guidelines note VRChat \"may reject some avatars despite fulfilling all the criteria\" and accepts only a limited number.",
+      "evidence": "The info box under Avatars says this verbatim and adds that VRChat currently accepts only a limited number of avatars.",
+      "id": "3712ca0a174e957c10dd",
+      "source": "https://creators.vrchat.com/economy/guidelines/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T06:14:52.045000Z",
+      "claim": "Release notes for SDK version 3.10.7 are dated 4 December 2026 and add an AI Usage section to the world upload panel.",
+      "evidence": "The release page is dated December 4, 2026 and says SDK 3.10.7 adds an AI Usage section under the world's description in the SDK Control Panel.",
+      "id": "e7a8e3a70e23a659b023",
+      "source": "https://creators.vrchat.com/releases/release-3-10-7/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T06:14:52.045000Z",
+      "claim": "The disclosure documentation page entered the public record on 11 December together with the release notes.",
+      "evidence": "This 11 December 2026 commit adds both the AI Usage Disclosure page and the 3.10.7 release notes file.",
+      "id": "23cb05e0d80b6b143f49",
+      "source": "https://github.com/vrchat-community/creator-docs/commit/409be073e9eb0b3450e7b0663cf1e901ce15200f",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T06:14:52.045000Z",
+      "claim": "AI Assets covers visuals or audio made with generative AI, \"such as textures, models, skyboxes, thumbnails, music or voice\".",
+      "evidence": "The options table gives this definition and quoted list verbatim.",
+      "id": "f3a9d16a4e21f0cd0dd0",
+      "source": "https://creators.vrchat.com/worlds/ai-usage-disclosure/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T06:14:52.045000Z",
+      "claim": "AI Code covers scripts or shaders written with AI assistance, Other AI covers uses such as translations or in-world text, and No AI means none was used.",
+      "evidence": "The options table defines all three this way.",
+      "id": "ffff76c84a8b1cd98050",
+      "source": "https://creators.vrchat.com/worlds/ai-usage-disclosure/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T06:14:52.045000Z",
+      "claim": "Creators can add up to 512 characters of detail.",
+      "evidence": "The optional AI Usage Details field takes up to 512 characters.",
+      "id": "1fa1191eb298ffbd50ac",
+      "source": "https://creators.vrchat.com/worlds/ai-usage-disclosure/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T06:14:52.045000Z",
+      "claim": "Visitors see an AI Usage section on the world's page listing the chosen options and any detail written.",
+      "evidence": "The page says the world's page shows an AI Usage section with the chosen options and the details, if any.",
+      "id": "50c40a959a7589c8c550",
+      "source": "https://creators.vrchat.com/worlds/ai-usage-disclosure/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T06:14:52.045000Z",
+      "claim": "Worlds without these tags, such as those uploaded with an older kit version, don't show the section.",
+      "evidence": "The page says worlds without AI usage tags, such as those uploaded with an older SDK, don't show this section.",
+      "id": "a6cdd3699e2bbb720bd1",
+      "source": "https://creators.vrchat.com/worlds/ai-usage-disclosure/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T06:14:52.045000Z",
+      "claim": "Existing worlds cannot be updated from the upload panel until their creator saves a choice.",
+      "evidence": "For existing worlds the creator must choose and select Save Changes before Build & Publish; the Control Panel won't upload until then.",
+      "id": "df6a0b35a78718c5764b",
+      "source": "https://creators.vrchat.com/worlds/ai-usage-disclosure/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T06:14:52.045000Z",
+      "claim": "For scripted uploads a missing choice only logs a warning in 3.10.7, and uploads will fail without one from 3.11.0.",
+      "evidence": "The page says that in SDK 3.10.7 the upload continues and logs a warning, and in 3.11.0 and later it fails.",
+      "id": "fbfcee13c0a3c6b34227",
+      "source": "https://creators.vrchat.com/worlds/ai-usage-disclosure/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T06:14:52.045000Z",
+      "claim": "The lead image shows a close-up of the inside of a virtual reality headset in dim teal light, its two round lenses reflecting pink light.",
+      "evidence": "The lead image, a 4:3 crop of this Commons photo of an Oculus Rift headset, shows the inner face of the headset in teal light with two round lenses showing pink reflections.",
+      "id": "e43cc25d865c9d2f24af",
+      "source": "https://commons.wikimedia.org/wiki/File:Virtual_reality_headset.jpg",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T06:14:52.045000Z",
+      "claim": "The image is by FloppaIngénieur under CC BY 4.0 via Wikimedia Commons, cropped to 4:3.",
+      "evidence": "Commons lists FloppaIngénieur as author (own work) and CC BY 4.0 as the licence; the 1600 by 1066 original was cropped to 1421 by 1066, a 4:3 frame.",
+      "id": "ccc8c97b78db012cdbd2",
+      "source": "https://commons.wikimedia.org/wiki/File:Virtual_reality_headset.jpg",
+      "verdict": "supported"
+    }
+  ],
+  "checker": "Claude Opus 5.5",
+  "checkerEffort": "high",
   "events": [
-    "events/vrchat-avatar-marketplace-world-ai-labels/0001-draft.json"
+    "events/vrchat-avatar-marketplace-world-ai-labels/0001-draft.json",
+    "events/vrchat-avatar-marketplace-world-ai-labels/0002-review.json"
   ],
   "findings": {},
   "originalDate": "2026-12-11",

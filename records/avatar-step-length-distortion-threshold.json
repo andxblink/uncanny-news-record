@@ -594,7 +594,8 @@
     "events/avatar-step-length-distortion-threshold/0004-review.json",
     "events/avatar-step-length-distortion-threshold/0005-rewrite.json",
     "events/avatar-step-length-distortion-threshold/0006-review.json",
-    "events/avatar-step-length-distortion-threshold/0007-publication.json"
+    "events/avatar-step-length-distortion-threshold/0007-publication.json",
+    "events/avatar-step-length-distortion-threshold/0008-live-check.json"
   ],
   "findings": {
     "4987052e59a796d94503": {
@@ -648,6 +649,10 @@
       "verdict": "partly"
     }
   },
+  "firstRelease": "main-128",
+  "firstVerifiedUTC": "2026-12-15T06:39:30.091186Z",
+  "latestRelease": "main-128",
+  "latestVerifiedUTC": "2026-12-15T06:39:30.091186Z",
   "originalDate": "2024-05",
   "publishedDate": "2026-12-15",
   "sources": [

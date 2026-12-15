@@ -294,9 +294,14 @@
   "events": [
     "events/grok-deepfake-lawsuits-arkansas-mdl/0001-draft.json",
     "events/grok-deepfake-lawsuits-arkansas-mdl/0002-review.json",
-    "events/grok-deepfake-lawsuits-arkansas-mdl/0003-publication.json"
+    "events/grok-deepfake-lawsuits-arkansas-mdl/0003-publication.json",
+    "events/grok-deepfake-lawsuits-arkansas-mdl/0004-live-check.json"
   ],
   "findings": {},
+  "firstRelease": "main-128",
+  "firstVerifiedUTC": "2026-12-15T06:39:30.091186Z",
+  "latestRelease": "main-128",
+  "latestVerifiedUTC": "2026-12-15T06:39:30.091186Z",
   "originalDate": "2026-12-14",
   "publishedDate": "2026-12-15",
   "sources": [

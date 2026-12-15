@@ -1,0 +1,211 @@
+{
+  "at": "2026-12-15T06:13:49.697000Z",
+  "capturedAt": "2026-12-15T06:14:01.914540Z",
+  "claims": [
+    {
+      "claim": "ElevenLabs says its Dubbing v2.5 model can translate songs as well as speech.",
+      "evidence": "The launch post presents Dubbing v2.5 as one model for dialogue and music that returns a full mix with localized vocals. The headline attributes the claim to the company.",
+      "id": "f3df70c9156d33f1a288",
+      "source": "https://elevenlabs.io/blog/eleven-dubbing-v2-5",
+      "verdict": "supported"
+    },
+    {
+      "claim": "ElevenLabs launched Dubbing v2.5, which it says keeps a speaker's voice in 90+ languages and can dub sung vocals; its gains are self-reported.",
+      "evidence": "The post says the model keeps the speaker recognizable across more than 90 languages and dubs songs. Its improvement figures come from the company's internal evaluations.",
+      "id": "af6160384acffa6e3325",
+      "source": "https://elevenlabs.io/blog/eleven-dubbing-v2-5",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The prospective Berlin publication date is 15 December 2026.",
+      "evidence": "The process page says calendar publication dates follow the story byline, and the story is dated 15 December 2026, the planned Berlin publication day.",
+      "id": "f04037be4e156d1bb982",
+      "source": "https://uncanny.news/process/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "ElevenLabs launched Eleven Dubbing v2.5 on 15 December 2026.",
+      "evidence": "The blog post is marked as published on 15 December 2026 and opens with 'Today, ElevenLabs is launching Eleven Dubbing v2.5'.",
+      "id": "6d922a027875b363e3e0",
+      "source": "https://elevenlabs.io/blog/eleven-dubbing-v2-5",
+      "verdict": "supported"
+    },
+    {
+      "claim": "ElevenLabs is a company that makes AI voice and audio tools.",
+      "evidence": "The ElevenLabs site lists text to speech, voice cloning, speech to text, music and dubbing products, which fits this short description.",
+      "id": "ce90549c6b530b79d429",
+      "source": "https://elevenlabs.io/blog/eleven-dubbing-v2-5",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The post calls v2.5 'as far as we know, the first dubbing model that can sing' and gives no comparison with other systems.",
+      "evidence": "The quote appears word for word in the opening paragraph. The post offers no benchmark against other vendors' systems, only a comparison with its own Dubbing v2.",
+      "id": "f28e6b17b59e073c958e",
+      "source": "https://elevenlabs.io/blog/eleven-dubbing-v2-5",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The model is meant to keep the original speaker's voice and delivery in translation.",
+      "evidence": "The post says the model keeps the emotion and performance of the original speaker so that dubbed voices stay true to the source.",
+      "id": "d9bf9feba4b34b8a5d83",
+      "source": "https://elevenlabs.io/blog/eleven-dubbing-v2-5",
+      "verdict": "supported"
+    },
+    {
+      "claim": "According to the post, music-led segments were often handled separately or left in the original language.",
+      "evidence": "The post says music-led segments were often handled separately or left in the original language.",
+      "id": "6636517f038211985d4a",
+      "source": "https://elevenlabs.io/blog/eleven-dubbing-v2-5",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A user uploads a full mix and gets back a full mix with translated vocals, with no stem separation needed.",
+      "evidence": "The post says a full-mix audio or video file goes in and a full mix with localized vocals comes out, with no stem separation or vocal isolation required.",
+      "id": "b25cbbf384f496853e88",
+      "source": "https://elevenlabs.io/blog/eleven-dubbing-v2-5",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The company says the model keeps rhythm and pitch across pop, hip hop, rock, country and R&B, and instrumental tracks stay unchanged.",
+      "evidence": "The post names those five genres, says rhythm and pitch are kept so vocals stay aligned with the music, and says instrumental and other tracks remain unchanged.",
+      "id": "68003b7a417bb21f3e6f",
+      "source": "https://elevenlabs.io/blog/eleven-dubbing-v2-5",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Dubbed voices take on the target-language accent; a Spanish dub should sound native while remaining 'unmistakably the original person'.",
+      "evidence": "The post uses the Spanish example and says the voice is still unmistakably the original person while accent, pronunciation and rhythm belong to Spanish.",
+      "id": "1307526db9a5c88adf71",
+      "source": "https://elevenlabs.io/blog/eleven-dubbing-v2-5",
+      "verdict": "supported"
+    },
+    {
+      "claim": "ElevenLabs calls carry-over of the original accent 'source accent leakage'.",
+      "evidence": "The post uses the terms 'accent leakage from the source' and lists 'source accent leakage' as an evaluation measure.",
+      "id": "e32175f9a2697b291208",
+      "source": "https://elevenlabs.io/blog/eleven-dubbing-v2-5",
+      "verdict": "supported"
+    },
+    {
+      "claim": "ElevenLabs compares v2.5 with Dubbing v2 using what it calls 'internal evaluations'.",
+      "evidence": "The post says 'In our internal evaluations, we found' and its chart is labelled internal evals, relative change against Dubbing v2.",
+      "id": "85d8b58753315262dc42",
+      "source": "https://elevenlabs.io/blog/eleven-dubbing-v2-5",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Word error rate falls by 60%, word error rate being a measure of how far dubbed speech departs from the translated script.",
+      "evidence": "The post and its chart give minus 60% for word error rate, explained as dubbed audio following the translated script more closely.",
+      "id": "e2ff56ba7c5af5bc1a86",
+      "source": "https://elevenlabs.io/blog/eleven-dubbing-v2-5",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Undubbed segments fall by 64%, duplicated voiceover by 96% and source accent leakage by 51%.",
+      "evidence": "The text and the evaluation chart list minus 64%, minus 96% and minus 51% for these three measures.",
+      "id": "c7a703c2705d976d616e",
+      "source": "https://elevenlabs.io/blog/eleven-dubbing-v2-5",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The post does not say what material, languages or scoring method were used, and the results are not published for others to check.",
+      "evidence": "Neither the text nor the evaluation chart describes the test set, languages or scoring, and the post links no published evaluation data.",
+      "id": "48c3ca2f923fa85017bd",
+      "source": "https://elevenlabs.io/blog/eleven-dubbing-v2-5",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Vimeo, monday.com and eToro are launch partners that gave feedback during development.",
+      "evidence": "The post names the three as launch partners and says they gave the research team feedback while the model was being designed.",
+      "id": "3b387e426e7dc17d35f0",
+      "source": "https://elevenlabs.io/blog/eleven-dubbing-v2-5",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Alessandro Pedrani, AI lead at Vimeo, says the model 'stays perfectly in tune during songs'.",
+      "evidence": "The post quotes Pedrani, AI lead at Vimeo: 'Dubbing v2.5 stays perfectly in tune during songs'.",
+      "id": "8971822e1e510f08270d",
+      "source": "https://elevenlabs.io/blog/eleven-dubbing-v2-5",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The post says v2.5 keeps the speaker recognizable across more than 90 languages.",
+      "evidence": "The post states the model keeps the speaker recognizable across more than 90 languages.",
+      "id": "defa3339b48668b0d896",
+      "source": "https://elevenlabs.io/blog/eleven-dubbing-v2-5",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Pedrani speaks of 'dubbing with voice cloning' and the post lists a cloning-strength control.",
+      "evidence": "Pedrani's second quote contains 'dubbing with voice cloning', and the getting-started section lists cloning-strength control for enterprise API customers.",
+      "id": "e501fe6197ade5948e5b",
+      "source": "https://elevenlabs.io/blog/eleven-dubbing-v2-5",
+      "verdict": "supported"
+    },
+    {
+      "claim": "On launch day the dubbing documentation still described Dubbing v2.",
+      "evidence": "The documentation page describes Automatic Dubbing as powered by the Dubbing v2 Alpha model and does not mention v2.5.",
+      "id": "dc95b8fb5c3bdda74d6e",
+      "source": "https://elevenlabs.io/docs/overview/capabilities/dubbing",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The documentation explains a cloning strength setting from 0 to 10; higher values sound more like the speaker but can carry over more of the original accent.",
+      "evidence": "The page describes cloning strength on a 0 to 10 scale and says higher values prioritise similarity to the original speaker and can carry over more of the original accent.",
+      "id": "855efcb928114833a8dc",
+      "source": "https://elevenlabs.io/docs/overview/capabilities/dubbing",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The documentation says free-tier Dubbing v2 dubs are watermarked automatically and paid-tier dubs are not.",
+      "evidence": "A note on the page says Dubbing v2 has no watermark toggle, free-tier dubs are watermarked automatically and paid-tier dubs are not.",
+      "id": "b1d0e586e008eeeb0714",
+      "source": "https://elevenlabs.io/docs/overview/capabilities/dubbing",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The launch post does not mention watermarks or consent for v2.5.",
+      "evidence": "The article text contains no mention of watermarking or of consent from the people whose voices are dubbed.",
+      "id": "3748a84f59f0eb33974e",
+      "source": "https://elevenlabs.io/blog/eleven-dubbing-v2-5",
+      "verdict": "supported"
+    },
+    {
+      "claim": "v2.5 is available in ElevenCreative, ElevenAPI and ElevenMusic.",
+      "evidence": "The post says Eleven Dubbing v2.5 is available today in ElevenCreative, ElevenAPI and ElevenMusic.",
+      "id": "14353cb4a16ca1ae9c70",
+      "source": "https://elevenlabs.io/blog/eleven-dubbing-v2-5",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Enterprise API customers get transcript editing, audio regeneration, cloning-strength control and multi-speaker handling.",
+      "evidence": "The post lists exactly these four features for enterprise API customers.",
+      "id": "6f3132561cd1a8099d39",
+      "source": "https://elevenlabs.io/blog/eleven-dubbing-v2-5",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The lead image is by Andres Moreno, CC BY 2.0, via Wikimedia Commons.",
+      "evidence": "The Commons file page names Andres Moreno as author under CC BY 2.0, sourced from Flickr. The story image is the full frame of that photo at the same 4:3 proportions.",
+      "id": "bb7ddb44f91fc2df738e",
+      "source": "https://commons.wikimedia.org/wiki/File:Sala_de_doblaje.jpg",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Alt text: dubbing booth with a studio microphone and pop filter facing a television that shows a film scene, a script stand at the right.",
+      "evidence": "The photo shows a dubbing room with a television at left, a studio microphone with pop filter and a slanted script stand at right. The pop filter faces right toward the script stand, not toward the television, so 'facing a television' misdescribes the scene; 'beside a television' would fit.",
+      "id": "198b1f0275058102de79",
+      "source": "https://commons.wikimedia.org/wiki/File:Sala_de_doblaje.jpg",
+      "verdict": "partly"
+    }
+  ],
+  "decision": "HOLD",
+  "effort": "high",
+  "kind": "review",
+  "model": "Claude Opus 5.5",
+  "publicMarkdownSHA256": "3a265c0e4f457d82ec9efd92b3a27b6137ba2b05ae520e21e25915a23767e374",
+  "retractions": {},
+  "role": "Checker",
+  "story": "elevenlabs-dubbing-v25-singing",
+  "terms": "CC BY 4.0 for original editorial text and data. Third-party quotations retain their original rights."
+}

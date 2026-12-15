@@ -253,7 +253,8 @@
   "checkerEffort": "high",
   "events": [
     "events/poland-school-child-image-consent/0001-draft.json",
-    "events/poland-school-child-image-consent/0002-review.json"
+    "events/poland-school-child-image-consent/0002-review.json",
+    "events/poland-school-child-image-consent/0003-rewrite.json"
   ],
   "findings": {
     "0a82a2369609ff949f2a": {
@@ -261,6 +262,8 @@
       "evidence": "The justification cites the 2025 report Twarz polskiej edukacji, but credits it to A. Rodzewicz, the Instytut Cyfrowego Obywatelstwa and A. Dawidowska. The story leaves out the third named author.",
       "flaggedAt": "2026-12-14T18:06:32.872000Z",
       "id": "0a82a2369609ff949f2a",
+      "rewrite": "events/poland-school-child-image-consent/0003-rewrite.json",
+      "rewrittenAt": "2026-12-14T18:07:01.989000Z",
       "source": "https://legislacja.rcl.gov.pl/docs/2/12417853/13244987/13244988/dokument812855.docx",
       "verdict": "partly"
     },
@@ -269,6 +272,8 @@
       "evidence": "The consultation stage and the kindergarten ban on identifiable images are correct. But the consent is given by parents or adult pupils, not by schools; the phrase 'require consent from schools' reads as if schools give the consent, so it misstates who consents and should say schools would need consent.",
       "flaggedAt": "2026-12-14T18:06:32.872000Z",
       "id": "5a628ab222c9e68a473f",
+      "rewrite": "events/poland-school-child-image-consent/0003-rewrite.json",
+      "rewrittenAt": "2026-12-14T18:07:01.989000Z",
       "source": "https://www.gov.pl/web/edukacja/chronimy-wizerunek-dzieci-w-internecie--projekt-ustawy-skierowany-do-konsultacji-publicznych",
       "verdict": "partly"
     }

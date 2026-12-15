@@ -1,6 +1,6 @@
 # Poland drafts limits on schools posting children's photos online
 
-A Polish draft law, now in public consultation, would bar kindergartens from posting identifiable photos of children and require consent from schools.
+A Polish draft law would bar kindergartens from posting identifiable photos of children and make schools get consent from parents or adult pupils.
 
 Poland's Ministry of National Education has sent a draft law on children's photos to public consultation. It would stop kindergartens from posting pictures or videos in which a child can be identified, even when parents agree, and would let schools publish pupils' images only with specific consent. The ministry [announced the draft](https://www.gov.pl/web/edukacja/chronimy-wizerunek-dzieci-w-internecie--projekt-ustawy-skierowany-do-konsultacji-publicznych) on 11 December 2026. It is a proposal, not a law.
 
@@ -18,7 +18,7 @@ The ministry's announcement describes a maximum period of three years, after whi
 
 ## Why the ministry wants it
 
-The ministry's [justification](https://legislacja.rcl.gov.pl/docs/2/12417853/13244987/13244988/dokument812855.docx) cites a 2025 report, "Twarz polskiej edukacji" ("The face of Polish education"), by A. Rodzewicz and the Instytut Cyfrowego Obywatelstwa, according to which, on 2025 data, about 65% of kindergartens and about 88% of primary schools published images of children or pupils on their websites. It also notes that a ban on public sharing of children's images by nurseries and other care for children up to age three was already adopted in a separate law.
+The ministry's [justification](https://legislacja.rcl.gov.pl/docs/2/12417853/13244987/13244988/dokument812855.docx) cites a 2025 report, "Twarz polskiej edukacji" ("The face of Polish education"), by A. Rodzewicz, the Instytut Cyfrowego Obywatelstwa and A. Dawidowska, according to which, on 2025 data, about 65% of kindergartens and about 88% of primary schools published images of children or pupils on their websites. It also notes that a ban on public sharing of children's images by nurseries and other care for children up to age three was already adopted in a separate law.
 
 ## What happens next
 

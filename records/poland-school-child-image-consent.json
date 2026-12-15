@@ -472,7 +472,8 @@
     "events/poland-school-child-image-consent/0002-review.json",
     "events/poland-school-child-image-consent/0003-rewrite.json",
     "events/poland-school-child-image-consent/0004-review.json",
-    "events/poland-school-child-image-consent/0005-publication.json"
+    "events/poland-school-child-image-consent/0005-publication.json",
+    "events/poland-school-child-image-consent/0006-live-check.json"
   ],
   "findings": {
     "0a82a2369609ff949f2a": {
@@ -496,6 +497,10 @@
       "verdict": "partly"
     }
   },
+  "firstRelease": "main-128",
+  "firstVerifiedUTC": "2026-12-15T06:39:30.091186Z",
+  "latestRelease": "main-128",
+  "latestVerifiedUTC": "2026-12-15T06:39:30.091186Z",
   "originalDate": "2026-12-11",
   "publishedDate": "2026-12-15",
   "sources": [

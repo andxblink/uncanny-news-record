@@ -1,8 +1,8 @@
-# VR walkers noticed a stretched avatar stride only after about 12 percent
+# VR walkers noticed a lengthened avatar step at 12.4 percent on average
 
-A Montreal study found people kept feeling embodied in a VR avatar whose step length was secretly lengthened, even after they noticed the change.
+A Montreal study found people still felt embodied in a VR avatar whose step on one leg grew gradually longer, even after they noticed it.
 
-People walking in virtual reality let their avatar's step on one side grow by about 12 percent on average before they noticed that it no longer matched their own, according to a study published in Frontiers in Virtual Reality on 10 October 2024. Even after noticing, they still reported feeling embodied in the avatar. The article, [Detection threshold of distorted self-avatar step length during gait and the effects on the sense of embodiment](https://doi.org/10.3389/frvir.2024.1339296), is by Iris Willaert, Rachid Aissaoui, Valentin Vallageas, Sylvie Nadeau, Cyril Duclos and David R. Labbe, from the École de technologie supérieure, the CHUM Research Center and Université de Montréal. It is open access under a CC BY 4.0 licence.
+People walking in virtual reality let their avatar's step on one side grow by about 12 percent on average before they noticed that it no longer matched their own, according to a study published in Frontiers in Virtual Reality on 10 October 2024. The team had already reported thresholds of 12 and 9 percent in a [poster abstract](https://cdn.fourwaves.com/static/media/filecontent/a5ce29c2-1bb0-4519-a5ed-fec58035f278/94d9e5dd-b80f-4414-98c0-a52b0f21ef15.pdf) for the [5th Quebec Congress in Adaptation-Rehabilitation Research](https://event.fourwaves.com/157f84d0-b3ad-4001-8426-ae4198e3ad63/pages/8e709019-efcf-4079-9dfa-69aa1b1b98ca), held on 23 and 24 May 2024. Even after noticing, they still reported feeling embodied in the avatar. The article, [Detection threshold of distorted self-avatar step length during gait and the effects on the sense of embodiment](https://doi.org/10.3389/frvir.2024.1339296), is by Iris Willaert, Rachid Aissaoui, Valentin Vallageas, Sylvie Nadeau, Cyril Duclos and David R. Labbe, from the École de technologie supérieure, the CHUM Research Center and Université de Montréal. It is open access under a CC BY 4.0 licence.
 
 ## How the study worked
 
@@ -26,11 +26,13 @@ Participants knew some distortion would occur and were told to watch their avata
 
 ## Why it matters
 
-The authors frame the work for gait rehabilitation that seeks to address asymmetry by manipulating one limb of a patient's avatar. It also shows how loosely people bind a virtual body to their own: a body that moves visibly differently from theirs can still feel like theirs, and changes of around 9 to 12 percent went unnoticed on average.
+The authors frame the work for gait rehabilitation that seeks to address asymmetry by manipulating one limb of a patient's avatar. It also shows how loosely people bind a virtual body to their own: a body that moves visibly differently from theirs can still feel like theirs. When the step grew gradually, lengthenings below about 12 percent on average went unnoticed.
 
 ## Sources
 
 - [Frontiers in Virtual Reality: Detection threshold of distorted self-avatar step length during gait and the effects on the sense of embodiment](https://doi.org/10.3389/frvir.2024.1339296), 10 October 2024
 - [Crossref: article record](https://api.crossref.org/works/10.3389/frvir.2024.1339296), 10 October 2024
+- [Quebec Congress in Adaptation-Rehabilitation Research: poster abstracts (PDF)](https://cdn.fourwaves.com/static/media/filecontent/a5ce29c2-1bb0-4519-a5ed-fec58035f278/94d9e5dd-b80f-4414-98c0-a52b0f21ef15.pdf), May 2024
+- [Quebec Congress in Adaptation-Rehabilitation Research: Posters](https://event.fourwaves.com/157f84d0-b3ad-4001-8426-ae4198e3ad63/pages/8e709019-efcf-4079-9dfa-69aa1b1b98ca), May 2024
 
 *This post was written with AI. Every claim was checked against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

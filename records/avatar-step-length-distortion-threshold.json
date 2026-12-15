@@ -149,7 +149,8 @@
   "checkerEffort": "high",
   "events": [
     "events/avatar-step-length-distortion-threshold/0001-draft.json",
-    "events/avatar-step-length-distortion-threshold/0002-review.json"
+    "events/avatar-step-length-distortion-threshold/0002-review.json",
+    "events/avatar-step-length-distortion-threshold/0003-rewrite.json"
   ],
   "findings": {
     "4987052e59a796d94503": {
@@ -157,6 +158,8 @@
       "evidence": "Section 4.1 describes changes below the direction-specific thresholds as undetected. At the ascending threshold walkers signaled a mismatch. At the descending threshold they signaled a match. The whole interval cannot be treated as undetected in both directions.",
       "flaggedAt": "2026-11-28T11:35:18.827000Z",
       "id": "4987052e59a796d94503",
+      "rewrite": "events/avatar-step-length-distortion-threshold/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T11:59:51.649000Z",
       "source": "https://doi.org/10.3389/frvir.2024.1339296",
       "verdict": "partly"
     },
@@ -165,6 +168,8 @@
       "evidence": "Figure 4 reports a mean of 12.4 percent when lengthening the step of one leg. A stride is a full gait cycle. The experiment measured unilateral step length, and the mean was not a threshold shared by every walker.",
       "flaggedAt": "2026-11-28T11:35:18.827000Z",
       "id": "73dfbea2fe6f959ba9dc",
+      "rewrite": "events/avatar-step-length-distortion-threshold/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T11:59:51.649000Z",
       "source": "https://doi.org/10.3389/frvir.2024.1339296",
       "verdict": "partly"
     },
@@ -173,6 +178,8 @@
       "evidence": "The May 23–24, 2024 congress book, abstract 104, already reports the 30-person protocol, 12 and 9 percent thresholds and preserved embodiment. October is the journal publication date.",
       "flaggedAt": "2026-11-28T11:35:18.827000Z",
       "id": "7913e8fd810f1d1386f3",
+      "rewrite": "events/avatar-step-length-distortion-threshold/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T11:59:51.649000Z",
       "source": "https://cdn.fourwaves.com/static/media/filecontent/a5ce29c2-1bb0-4519-a5ed-fec58035f278/94d9e5dd-b80f-4414-98c0-a52b0f21ef15.pdf",
       "verdict": "not supported"
     },
@@ -181,13 +188,17 @@
       "evidence": "Sections 3 and 4 support continued embodiment after detection in Montreal. Section 4.3 says participants knew a gait distortion would occur and were asked to look for it. Only the nature of the change was withheld. The description is one sentence of 145 characters.",
       "flaggedAt": "2026-11-28T11:35:18.827000Z",
       "id": "9cd932e0ea00c50ae553",
+      "rewrite": "events/avatar-step-length-distortion-threshold/0003-rewrite.json",
+      "rewrittenAt": "2026-11-28T11:59:51.649000Z",
       "source": "https://doi.org/10.3389/frvir.2024.1339296",
       "verdict": "partly"
     }
   },
-  "originalDate": "2024-10-10",
+  "originalDate": "2024-05",
   "publishedDate": "2026-11-28",
   "sources": [
+    "https://cdn.fourwaves.com/static/media/filecontent/a5ce29c2-1bb0-4519-a5ed-fec58035f278/94d9e5dd-b80f-4414-98c0-a52b0f21ef15.pdf",
+    "https://event.fourwaves.com/157f84d0-b3ad-4001-8426-ae4198e3ad63/pages/8e709019-efcf-4079-9dfa-69aa1b1b98ca",
     "https://doi.org/10.3389/frvir.2024.1339296",
     "https://api.crossref.org/works/10.3389/frvir.2024.1339296"
   ],

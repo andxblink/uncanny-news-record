@@ -529,7 +529,8 @@
     "events/first-person-avatar-customisation-embodiment/0003-rewrite.json",
     "events/first-person-avatar-customisation-embodiment/0004-review.json",
     "events/first-person-avatar-customisation-embodiment/0005-rewrite.json",
-    "events/first-person-avatar-customisation-embodiment/0006-review.json"
+    "events/first-person-avatar-customisation-embodiment/0006-review.json",
+    "events/first-person-avatar-customisation-embodiment/0007-rewrite.json"
   ],
   "findings": {
     "5b3527921cce82095de1": {
@@ -537,6 +538,8 @@
       "evidence": "The reported planned comparisons were within each group, but the methods state two-factor ANOVAs with customisation condition as a between-subject factor, so the groups were analysed together. The article reports no direct between-group test or interaction result for the larger avatar, which is the narrower accurate point.",
       "flaggedAt": "2026-12-14T18:05:22.206000Z",
       "id": "5b3527921cce82095de1",
+      "rewrite": "events/first-person-avatar-customisation-embodiment/0007-rewrite.json",
+      "rewrittenAt": "2026-12-14T18:06:25.875000Z",
       "source": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2024.1436752/full",
       "verdict": "partly"
     },

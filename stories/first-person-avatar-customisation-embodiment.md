@@ -22,7 +22,7 @@ The study also used an Implicit Association Test (IAT), a timed sorting task tha
 
 ## Limits
 
-The groups were small, all participants were men and the avatar looked male. The authors say the study would need to be repeated with women before the results can be generalised. Each group was compared only with its own self-matched avatar.
+The groups were small, all participants were men and the avatar looked male. The authors say the study would need to be repeated with women before the results can be generalised. The analysis included both groups, but the embodiment and ownership results above compare each group's larger avatar with its own self-matched one, not the two groups directly.
 
 ## Why it matters
 

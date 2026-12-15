@@ -311,7 +311,8 @@
     "events/first-person-avatar-customisation-embodiment/0001-draft.json",
     "events/first-person-avatar-customisation-embodiment/0002-review.json",
     "events/first-person-avatar-customisation-embodiment/0003-rewrite.json",
-    "events/first-person-avatar-customisation-embodiment/0004-review.json"
+    "events/first-person-avatar-customisation-embodiment/0004-review.json",
+    "events/first-person-avatar-customisation-embodiment/0005-rewrite.json"
   ],
   "findings": {
     "9a321bbf65e6086b91d5": {
@@ -319,8 +320,8 @@
       "evidence": "Sections 3.1 and 3.2 report 20 participants and the byline includes Microsoft Research and UCL. The ownership decrease was relative to the same slider users’ self-matched avatar. The analysis does not isolate an effect of sliders alone. The description is one sentence of 136 characters.",
       "flaggedAt": "2026-11-28T11:35:18.827000Z",
       "id": "9a321bbf65e6086b91d5",
-      "rewrite": "events/first-person-avatar-customisation-embodiment/0003-rewrite.json",
-      "rewrittenAt": "2026-11-28T11:59:51.649000Z",
+      "rewrite": "events/first-person-avatar-customisation-embodiment/0005-rewrite.json",
+      "rewrittenAt": "2026-12-14T18:03:35.423000Z",
       "source": "https://doi.org/10.3389/frvir.2024.1436752",
       "verdict": "partly"
     },
@@ -339,8 +340,8 @@
       "evidence": "The authors discuss perceived embodiment after editing a larger avatar. Sections 3.6 and 4.1 measure ownership and embodiment, not willingness to accept a body. Extending this to other kinds of unlike bodies is a hypothesis.",
       "flaggedAt": "2026-11-28T11:35:18.827000Z",
       "id": "c660a2ff59b854f7ff58",
-      "rewrite": "events/first-person-avatar-customisation-embodiment/0003-rewrite.json",
-      "rewrittenAt": "2026-11-28T11:59:51.649000Z",
+      "rewrite": "events/first-person-avatar-customisation-embodiment/0005-rewrite.json",
+      "rewrittenAt": "2026-12-14T18:03:35.423000Z",
       "source": "https://doi.org/10.3389/frvir.2024.1436752",
       "verdict": "partly"
     },
@@ -349,17 +350,17 @@
       "evidence": "Section 4.1 reports a self-to-larger decline within the slider group and a nonsignificant change within the mirror group. These separate tests do not establish that a larger avatar was easier to accept in one group than in the other.",
       "flaggedAt": "2026-11-28T11:35:18.827000Z",
       "id": "d15bdde15dc2993d11fe",
-      "rewrite": "events/first-person-avatar-customisation-embodiment/0003-rewrite.json",
-      "rewrittenAt": "2026-11-28T11:59:51.649000Z",
+      "rewrite": "events/first-person-avatar-customisation-embodiment/0005-rewrite.json",
+      "rewrittenAt": "2026-12-14T18:03:35.423000Z",
       "source": "https://doi.org/10.3389/frvir.2024.1436752",
       "verdict": "partly"
     }
   },
   "originalDate": "2024-08-21",
-  "publishedDate": "2026-11-28",
+  "publishedDate": "2026-12-15",
   "sources": [
-    "https://doi.org/10.3389/frvir.2024.1436752",
-    "https://api.crossref.org/works/10.3389/frvir.2024.1436752"
+    "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2024.1436752/full",
+    "https://doi.org/10.3389/frvir.2024.1436752"
   ],
   "writer": "Claude Opus 5.5",
   "writerEffort": "medium"

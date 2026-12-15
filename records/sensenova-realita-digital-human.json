@@ -1,7 +1,267 @@
 {
-  "assessments": [],
+  "assessments": [
+    {
+      "checkedAt": "2026-12-14T18:12:32.288000Z",
+      "claim": "SenseNova-Realita releases code for a talking digital human that can imitate a reference voice.",
+      "evidence": "The README describes a digital human generation model whose inference code was made public, and its RefA2VA mode generates new speech conditioned on a reference voice.",
+      "id": "c7478e8281bc342b98ad",
+      "source": "https://github.com/OpenSenseNova/SenseNova-Realita",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-14T18:12:32.288000Z",
+      "claim": "OpenSenseNova published code for a model that streams a speaking character's video and voice from one image, with a voice cloning mode.",
+      "evidence": "The OpenSenseNova repository says the model generates video and audio as a continuous stream from exactly one reference image. One of its three tasks conditions new speech on a reference voice recording.",
+      "id": "549f334a9a01200f01c0",
+      "source": "https://github.com/OpenSenseNova/SenseNova-Realita",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-14T18:12:32.288000Z",
+      "claim": "The prospective Berlin publication date is 15 December 2026.",
+      "evidence": "The story's frontmatter sets the publication date to 15 December 2026, which matches the planned publication day under the site's documented editorial process.",
+      "id": "92b01e553a0be8dd7d25",
+      "source": "https://uncanny.news/process/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-14T18:12:32.288000Z",
+      "claim": "The code was publicly released on 10 December 2026.",
+      "evidence": "The README's news list has a 2026-12-10 entry announcing the public release of the SenseNova-Realita-V1.0 inference codebase, and the model page repeats that date.",
+      "id": "ab3d154719ae040b8ab9",
+      "source": "https://github.com/OpenSenseNova/SenseNova-Realita",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-14T18:12:32.288000Z",
+      "claim": "OpenSenseNova is a GitHub organisation that made the SenseNova-Realita V1.0 code public.",
+      "evidence": "The repository is owned by the GitHub account OpenSenseNova, which GitHub lists as an organisation, and the README cites the release as SenseNova-Realita Version 1.0.0.",
+      "id": "79ec45488ff63a50ef41",
+      "source": "https://github.com/OpenSenseNova/SenseNova-Realita",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-14T18:12:32.288000Z",
+      "claim": "The model generates picture and sound together as a continuous stream from one still image of the character.",
+      "evidence": "The README says the model generates video and audio as a continuous stream, one chunk at a time. Its manifest rules require exactly one reference image per sample.",
+      "id": "968623db85f58b696784",
+      "source": "https://github.com/OpenSenseNova/SenseNova-Realita",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-14T18:12:32.288000Z",
+      "claim": "The model files are on a Hugging Face model page.",
+      "evidence": "The Hugging Face page sensenova/SenseNova-Realita-V1.0 hosts the checkpoint, and the README's download command points to it.",
+      "id": "e8d644c5be22e0bafd24",
+      "source": "https://huggingface.co/sensenova/SenseNova-Realita-V1.0",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-14T18:12:32.288000Z",
+      "claim": "In the first mode the model generates speech and video from text, and the prompt describes the voice.",
+      "evidence": "The model page's mode table says Ref2VA generates speech and video from text and that the prompt describes the voice.",
+      "id": "c409aa08237df9e863de",
+      "source": "https://huggingface.co/sensenova/SenseNova-Realita-V1.0",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-14T18:12:32.288000Z",
+      "claim": "In the second mode a supplied recording sets the words and timing and the model animates the character to match.",
+      "evidence": "The model page says that in RefA2V the supplied recording sets the words and timing and the model animates the character to match.",
+      "id": "90a48b382ee6e45d15c3",
+      "source": "https://huggingface.co/sensenova/SenseNova-Realita-V1.0",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-14T18:12:32.288000Z",
+      "claim": "In the third mode the text sets new lines and a reference recording \"supplies the vocal characteristics\".",
+      "evidence": "The model page's RefA2VA row reads that the text sets the new lines and the reference recording supplies the vocal characteristics, matching the quote.",
+      "id": "8325532f113de5172501",
+      "source": "https://huggingface.co/sensenova/SenseNova-Realita-V1.0",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-14T18:12:32.288000Z",
+      "claim": "The third mode is a form of voice cloning.",
+      "evidence": "The README describes RefA2VA as generating a new utterance from text while a reference audio conditions its vocal characteristics, which is voice imitation from a sample. The characterisation is the story's own and is fair to the source.",
+      "id": "60394afdc952e85a1921",
+      "source": "https://github.com/OpenSenseNova/SenseNova-Realita",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-14T18:12:32.288000Z",
+      "claim": "A global prompt fixes the character and scene, and separate motion prompts set what the character does next.",
+      "evidence": "The README says a persistent global prompt anchors subject and scene while segment-level motion prompts guide the character's actions over time.",
+      "id": "4bab50c2a24d99b33bc3",
+      "source": "https://github.com/OpenSenseNova/SenseNova-Realita",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-14T18:12:32.288000Z",
+      "claim": "Motion prompts can change every 17 frames, about 0.71 seconds at 24 frames per second.",
+      "evidence": "The README says motion prompts can change as often as every 17 frames, about 0.71 s at 24 fps. 17 divided by 24 is 0.708 seconds.",
+      "id": "cf6137705c8db3f7e552",
+      "source": "https://github.com/OpenSenseNova/SenseNova-Realita",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-14T18:12:32.288000Z",
+      "claim": "The project says the character's look stays consistent for up to 24 hours of continuous video and shows clips from hours 0, 8, 16 and 24 of one run.",
+      "evidence": "The README says the model keeps appearance and scene consistent and can generate up to 24 hours of continuous video. Its demo samples clips at 0, 8, 16 and 24 hours of a single RefA2V run.",
+      "id": "1475c7694fc4e09ed956",
+      "source": "https://github.com/OpenSenseNova/SenseNova-Realita",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-14T18:12:32.288000Z",
+      "claim": "The default setup runs on four Nvidia Hopper GPUs on one machine.",
+      "evidence": "The README says the supplied inference configuration uses four NVIDIA Hopper GPUs on a single node with four-way sequence parallelism.",
+      "id": "7e575af0eef0f7d479b0",
+      "source": "https://github.com/OpenSenseNova/SenseNova-Realita",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-14T18:12:32.288000Z",
+      "claim": "LightX2V is a separate tool for faster running.",
+      "evidence": "The README says LightX2V, a separate ModelTC repository, accelerates SenseNova-Realita generation through FP8 quantization, operator fusion and other optimisations.",
+      "id": "13aabdb50d8aa3881cf0",
+      "source": "https://github.com/OpenSenseNova/SenseNova-Realita",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-14T18:12:32.288000Z",
+      "claim": "With LightX2V on RTX 5090 cards the project reports 27.35 and 27.77 fps at 544p with four cards and 24.78 and 25.34 fps at 768p with eight, above the 24 fps needed for live playback.",
+      "evidence": "The README's benchmark table lists exactly these four values for RefA2V and RefA2VA at 544p on four and 768p on eight GeForce RTX 5090 GPUs. It says both tasks exceeded the 24 fps required for real-time playback.",
+      "id": "cdca4e60da917ceae394",
+      "source": "https://github.com/OpenSenseNova/SenseNova-Realita",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-14T18:12:32.288000Z",
+      "claim": "These are the project's own offline benchmarks, not independent tests.",
+      "evidence": "The model page calls them the project's steady-state offline benchmarks, and neither source cites any third-party measurement.",
+      "id": "038e2937df973d8f81ab",
+      "source": "https://huggingface.co/sensenova/SenseNova-Realita-V1.0",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-14T18:12:32.288000Z",
+      "claim": "A note dated 11 December says the two modes that take recorded audio now also run on a single RTX 5090.",
+      "evidence": "The README news entry dated 2026-12-11 says RefA2V and RefA2VA, the two tasks with audio input, can now run on a single RTX 5090 with 32 GB using LightX2V FP8 presets.",
+      "id": "7714639732bd82ff6de8",
+      "source": "https://github.com/OpenSenseNova/SenseNova-Realita",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-14T18:12:32.288000Z",
+      "claim": "Neither the GitHub README nor the model page describes a watermark or a technical consent check.",
+      "evidence": "Neither the README nor the model card mentions watermarking or any technical consent mechanism. Both only state permission requirements for reused material.",
+      "id": "f9d86d527cdbd06a5878",
+      "source": "https://github.com/OpenSenseNova/SenseNova-Realita",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-14T18:12:32.288000Z",
+      "claim": "The README says the code licence does not establish rights to reference images, audio or demo content, \"including permissions for any depicted person's likeness or recorded voice\".",
+      "evidence": "The README licence section says the code license alone does not establish rights to third-party reference images, audio recordings or demo content, including permissions for any depicted person's likeness or recorded voice. The model page says the same in shorter words.",
+      "id": "2bd2ca66d3a84676fa35",
+      "source": "https://github.com/OpenSenseNova/SenseNova-Realita",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-14T18:12:32.288000Z",
+      "claim": "The model is built on MiniMax-H3, and the model page says the weights fall under the MiniMax H3 Community License Agreement.",
+      "evidence": "The model page says SenseNova-Realita V1.0 is based on MiniMax-H3 and that use of MiniMax-H3 components and model derivatives is subject to the MiniMax H3 Community License Agreement.",
+      "id": "7cbf30df0607e0c7864f",
+      "source": "https://huggingface.co/sensenova/SenseNova-Realita-V1.0",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-14T18:12:32.288000Z",
+      "claim": "The acceptable use policy forbids using the model \"to impersonate another person without that person's consent, authorization, or lawful right to do so\".",
+      "evidence": "Item 13 of the licence's Acceptable Use Policy forbids use to impersonate another person without that person's consent, authorization, or lawful right to do so, word for word.",
+      "id": "cbd85d45c5624081df9f",
+      "source": "https://huggingface.co/MiniMaxAI/MiniMax-H3/blob/main/LICENSE",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-14T18:12:32.288000Z",
+      "claim": "The policy forbids publishing output without clearly disclosing that it is machine-generated.",
+      "evidence": "Item 12 of the Acceptable Use Policy forbids disseminating generated content in any public environment without clearly and prominently disclosing that it is machine-generated.",
+      "id": "63e6ef4f6566d49d5cbd",
+      "source": "https://huggingface.co/MiniMaxAI/MiniMax-H3/blob/main/LICENSE",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-14T18:12:32.288000Z",
+      "claim": "Adding an AI-generation identifier to output files is only encouraged.",
+      "evidence": "Section III.3 lists adding an AI-generation identifier to generated files among things licensees are encouraged, not required, to do.",
+      "id": "26303513f5e6955234de",
+      "source": "https://huggingface.co/MiniMaxAI/MiniMax-H3/blob/main/LICENSE",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-14T18:12:32.288000Z",
+      "claim": "The licence excludes the European Union, the United Kingdom, South Korea and the United States from its territory.",
+      "evidence": "The licence defines Excluded Territories as the European Union, the United Kingdom, the Republic of Korea and the United States, and grants rights only outside them.",
+      "id": "0f5c7c22bc671f06e989",
+      "source": "https://huggingface.co/MiniMaxAI/MiniMax-H3/blob/main/LICENSE",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-14T18:12:32.288000Z",
+      "claim": "The acceptable use policy was revised on 2 August 2026.",
+      "evidence": "Exhibit A of the licence states it was last revised on August 2, 2026.",
+      "id": "9a9c92a1cfd18e6ed083",
+      "source": "https://huggingface.co/MiniMaxAI/MiniMax-H3/blob/main/LICENSE",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-14T18:12:32.288000Z",
+      "claim": "A new motion can fail to appear, arrive late, blend with the old pose, or be replaced by a similar pose.",
+      "evidence": "The notes list four failure types: residual, where the old action stays; late; blend; and substitution by a visually similar pose.",
+      "id": "df575b33715cd1ec3478",
+      "source": "https://github.com/OpenSenseNova/SenseNova-Realita/blob/main/docs/prompt_switching.md",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-14T18:12:32.288000Z",
+      "claim": "Arms cropped out of frame or covered by long sleeves make poses harder to produce and to read.",
+      "evidence": "The notes say that when framing crops raised hands or long sleeves and loose garments cover elbows and wrists, poses are both harder to produce and harder to read.",
+      "id": "8440aeaca4863c1fb666",
+      "source": "https://github.com/OpenSenseNova/SenseNova-Realita/blob/main/docs/prompt_switching.md",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-14T18:12:32.288000Z",
+      "claim": "Words like \"as if holding a sword\" often make the model draw the sword.",
+      "evidence": "The notes say phrases like \"as if holding a sword\" often make the model draw the named object.",
+      "id": "13dafc0ed369592a8a97",
+      "source": "https://github.com/OpenSenseNova/SenseNova-Realita/blob/main/docs/prompt_switching.md",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-14T18:12:32.288000Z",
+      "claim": "Lead image alt: close-up of a graphics card with a spinning fan in front of metal cooling fins and a second fan at the right edge.",
+      "evidence": "The lead image shows a motion-blurred fan hub in front of visible heatsink fins, with part of a second fan at the right edge, as the alt text says.",
+      "id": "f843bc49ec928f744090",
+      "source": "https://commons.wikimedia.org/wiki/File:Palit_GeForce_RTX_5090_Gamerock_20250530_HOF3984_RAW-Export.png",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-14T18:12:32.288000Z",
+      "claim": "Image credit: PantheraLeo1359531, CC BY 4.0, via Wikimedia Commons, cropped to 4:3.",
+      "evidence": "Commons lists the photo as own work by PantheraLeo1359531 under CC BY 4.0. The lead file is 1800 by 1350 pixels, a 4:3 crop that matches the original 3:2 photo.",
+      "id": "3c20de04834ddce62f7a",
+      "source": "https://commons.wikimedia.org/wiki/File:Palit_GeForce_RTX_5090_Gamerock_20250530_HOF3984_RAW-Export.png",
+      "verdict": "supported"
+    }
+  ],
+  "checker": "Claude Opus 5.5",
+  "checkerEffort": "high",
   "events": [
-    "events/sensenova-realita-digital-human/0001-draft.json"
+    "events/sensenova-realita-digital-human/0001-draft.json",
+    "events/sensenova-realita-digital-human/0002-review.json"
   ],
   "findings": {},
   "originalDate": "2026-12-10",

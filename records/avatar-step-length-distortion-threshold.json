@@ -319,7 +319,8 @@
     "events/avatar-step-length-distortion-threshold/0001-draft.json",
     "events/avatar-step-length-distortion-threshold/0002-review.json",
     "events/avatar-step-length-distortion-threshold/0003-rewrite.json",
-    "events/avatar-step-length-distortion-threshold/0004-review.json"
+    "events/avatar-step-length-distortion-threshold/0004-review.json",
+    "events/avatar-step-length-distortion-threshold/0005-rewrite.json"
   ],
   "findings": {
     "4987052e59a796d94503": {
@@ -337,6 +338,8 @@
       "evidence": "Section 3.2 supports persistence and the overall trend. Figure 6 marks significant differences between directions at 9% and 12% absolute distortion. Figure 7 compares positions relative to each detection threshold. Qualify the matched-level statement and distinguish these comparisons.",
       "flaggedAt": "2026-11-28T12:06:14.445000Z",
       "id": "69c6b0ffc6efc86a7729",
+      "rewrite": "events/avatar-step-length-distortion-threshold/0005-rewrite.json",
+      "rewrittenAt": "2026-12-14T18:05:40.689000Z",
       "source": "https://doi.org/10.3389/frvir.2024.1339296",
       "verdict": "partly"
     },
@@ -372,12 +375,14 @@
     }
   },
   "originalDate": "2024-05",
-  "publishedDate": "2026-11-28",
+  "publishedDate": "2026-12-15",
   "sources": [
+    "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2024.1339296/full",
     "https://cdn.fourwaves.com/static/media/filecontent/a5ce29c2-1bb0-4519-a5ed-fec58035f278/94d9e5dd-b80f-4414-98c0-a52b0f21ef15.pdf",
     "https://event.fourwaves.com/157f84d0-b3ad-4001-8426-ae4198e3ad63/pages/8e709019-efcf-4079-9dfa-69aa1b1b98ca",
-    "https://doi.org/10.3389/frvir.2024.1339296",
-    "https://api.crossref.org/works/10.3389/frvir.2024.1339296"
+    "https://espace2.etsmtl.ca/id/eprint/29500/",
+    "https://espace2.etsmtl.ca/id/eprint/27684/",
+    "https://espace2.etsmtl.ca/id/eprint/24469/"
   ],
   "writer": "Claude Opus 5.5",
   "writerEffort": "medium"

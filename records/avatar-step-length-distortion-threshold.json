@@ -1,9 +1,190 @@
 {
-  "assessments": [],
-  "events": [
-    "events/avatar-step-length-distortion-threshold/0001-draft.json"
+  "assessments": [
+    {
+      "checkedAt": "2026-11-28T11:35:18.827000Z",
+      "claim": "VR walkers noticed a stretched avatar stride only after about 12 percent",
+      "evidence": "Figure 4 reports a mean of 12.4 percent when lengthening the step of one leg. A stride is a full gait cycle. The experiment measured unilateral step length, and the mean was not a threshold shared by every walker.",
+      "id": "73dfbea2fe6f959ba9dc",
+      "source": "https://doi.org/10.3389/frvir.2024.1339296",
+      "verdict": "partly"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:18.827000Z",
+      "claim": "A Montreal study found people kept feeling embodied in a VR avatar whose step length was secretly lengthened, even after they noticed the change.",
+      "evidence": "Sections 3 and 4 support continued embodiment after detection in Montreal. Section 4.3 says participants knew a gait distortion would occur and were asked to look for it. Only the nature of the change was withheld. The description is one sentence of 145 characters.",
+      "id": "9cd932e0ea00c50ae553",
+      "source": "https://doi.org/10.3389/frvir.2024.1339296",
+      "verdict": "partly"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:18.827000Z",
+      "claim": "10 October 2024 is the original public date for the gait findings.",
+      "evidence": "The May 23–24, 2024 congress book, abstract 104, already reports the 30-person protocol, 12 and 9 percent thresholds and preserved embodiment. October is the journal publication date.",
+      "id": "7913e8fd810f1d1386f3",
+      "source": "https://cdn.fourwaves.com/static/media/filecontent/a5ce29c2-1bb0-4519-a5ed-fec58035f278/94d9e5dd-b80f-4414-98c0-a52b0f21ef15.pdf",
+      "verdict": "not supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:18.827000Z",
+      "claim": "The journal date also follows earlier presentations of the threshold research.",
+      "evidence": "The university lists Willaert and colleagues’ poster 63 on detecting distorted avatar gait at the REPAR-INTER meeting on 9 June 2023. This record gives the topic but does not establish the final numerical estimates.",
+      "id": "2e895e793eebb3a3050f",
+      "source": "https://espace2.etsmtl.ca/id/eprint/29500/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:18.827000Z",
+      "claim": "Iris Willaert, Rachid Aissaoui, Valentin Vallageas, Sylvie Nadeau, Cyril Duclos and David R. Labbe authored the paper in Montreal.",
+      "evidence": "The byline lists all six and maps their affiliations to ÉTS, CHUM Research Center and Université de Montréal.",
+      "id": "56a62194c97ce964de10",
+      "source": "https://doi.org/10.3389/frvir.2024.1339296",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:18.827000Z",
+      "claim": "Walkers on a split-belt treadmill wore a headset, looked down and into a virtual mirror, and saw a height- and weight-scaled avatar.",
+      "evidence": "Sections 2.2 to 2.5 describe the apparatus, individual scaling and instructions to alternate viewing directions.",
+      "id": "d47f3e50f9e92e033c56",
+      "source": "https://doi.org/10.3389/frvir.2024.1339296",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:18.827000Z",
+      "claim": "The real-time manipulation lengthened one avatar step from zero to 30 percent while the participant walked normally.",
+      "evidence": "Section 2 describes the extra displacement applied to the virtual limb during treadmill walking. The distortion percentages refer to the rendered step.",
+      "id": "5928a41449e56cca7b27",
+      "source": "https://doi.org/10.3389/frvir.2024.1339296",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:18.827000Z",
+      "claim": "Ascending trials began with a match and required reporting mismatch. Descending trials reversed the task. Both legs were tested during one three-and-a-half-hour session.",
+      "evidence": "Sections 2.5 and 2.5.2.1 give the session duration, the two directions, the limb-dominance conditions and the two verbal detection instructions.",
+      "id": "b1e8940a5a9c73ab9336",
+      "source": "https://doi.org/10.3389/frvir.2024.1339296",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:18.827000Z",
+      "claim": "Of 35 people, four took part in pilots and one was excluded for technical issues. The final group averaged 26.1 years and included ten women and twenty men.",
+      "evidence": "The participant results list all exclusions and the age and sex distribution. Subtracting four and one from 35 gives the reported 30.",
+      "id": "152be081d311e390cb80",
+      "source": "https://doi.org/10.3389/frvir.2024.1339296",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:18.827000Z",
+      "claim": "The average thresholds were 12.4 percent ascending and 9.2 percent descending. Direction mattered and leg dominance did not have a significant effect.",
+      "evidence": "Figure 4 gives the two means and significant direction difference. Section 3 reports no significant dominance effect.",
+      "id": "3cc92d91f1218bc656f4",
+      "source": "https://doi.org/10.3389/frvir.2024.1339296",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:18.827000Z",
+      "claim": "Embodiment persisted after conscious detection and decreased progressively with larger distortions. At a given distortion it was similar in both directions.",
+      "evidence": "Figures 6 and 7 show the trend and the comparisons around detection. Section 3 reports no significant paired difference between directions at matched distortion levels around detection.",
+      "id": "69c6b0ffc6efc86a7729",
+      "source": "https://doi.org/10.3389/frvir.2024.1339296",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:18.827000Z",
+      "claim": "The authors frame unilateral avatar manipulation as relevant to gait rehabilitation for asymmetry.",
+      "evidence": "The introduction and discussion motivate a clinical application. The threshold experiment itself involved healthy walkers.",
+      "id": "9213c60b35fc3e72aae9",
+      "source": "https://doi.org/10.3389/frvir.2024.1339296",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:18.827000Z",
+      "claim": "Changes of around 9 to 12 percent went unnoticed on average.",
+      "evidence": "Section 4.1 describes changes below the direction-specific thresholds as undetected. At the ascending threshold walkers signaled a mismatch. At the descending threshold they signaled a match. The whole interval cannot be treated as undetected in both directions.",
+      "id": "4987052e59a796d94503",
+      "source": "https://doi.org/10.3389/frvir.2024.1339296",
+      "verdict": "partly"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:18.827000Z",
+      "claim": "Topic: Avatar stride",
+      "evidence": "The centered lettering reads “Avatar stride” on a full-bleed pale gradient. The topic wording identifies the complete visible subject.",
+      "id": "75be61ec2cf80516a414",
+      "source": "https://doi.org/10.3389/frvir.2024.1339296",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:18.827000Z",
+      "claim": null,
+      "evidence": null,
+      "id": "fce5fce53cd4e38e1f25",
+      "source": "https://doi.org/10.3389/frvir.2024.1339296",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:18.827000Z",
+      "claim": "The planned Berlin publication date is 2026-11-28.",
+      "evidence": "The date entered for this edition matches the Berlin calendar day of review. Actual publication requires a release record.",
+      "id": "9d871f4e1fdb25cbdc1c",
+      "source": "https://uncanny.news/process/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:18.827000Z",
+      "claim": "Detection threshold of distorted self-avatar step length during gait and the effects on the sense of embodiment appeared in Frontiers in Virtual Reality on 2024-10-10.",
+      "evidence": "The publisher gives this title and date under Original Research, with an acceptance date and named reviewers. Crossref independently records the online publication date.",
+      "id": "1119120f42573f9ab59f",
+      "source": "https://doi.org/10.3389/frvir.2024.1339296",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-11-28T11:35:18.827000Z",
+      "claim": "The published article is open access under CC BY 4.0.",
+      "evidence": "Crossref’s license entry specifies the version of record and links the Attribution 4.0 International terms with no delay.",
+      "id": "aac80ca9b9e834e7c8ed",
+      "source": "https://api.crossref.org/works/10.3389/frvir.2024.1339296",
+      "verdict": "supported"
+    }
   ],
-  "findings": {},
+  "checker": "GPT-6.2 Astra",
+  "checkerEffort": "high",
+  "events": [
+    "events/avatar-step-length-distortion-threshold/0001-draft.json",
+    "events/avatar-step-length-distortion-threshold/0002-review.json"
+  ],
+  "findings": {
+    "4987052e59a796d94503": {
+      "claim": "Changes of around 9 to 12 percent went unnoticed on average.",
+      "evidence": "Section 4.1 describes changes below the direction-specific thresholds as undetected. At the ascending threshold walkers signaled a mismatch. At the descending threshold they signaled a match. The whole interval cannot be treated as undetected in both directions.",
+      "flaggedAt": "2026-11-28T11:35:18.827000Z",
+      "id": "4987052e59a796d94503",
+      "source": "https://doi.org/10.3389/frvir.2024.1339296",
+      "verdict": "partly"
+    },
+    "73dfbea2fe6f959ba9dc": {
+      "claim": "VR walkers noticed a stretched avatar stride only after about 12 percent",
+      "evidence": "Figure 4 reports a mean of 12.4 percent when lengthening the step of one leg. A stride is a full gait cycle. The experiment measured unilateral step length, and the mean was not a threshold shared by every walker.",
+      "flaggedAt": "2026-11-28T11:35:18.827000Z",
+      "id": "73dfbea2fe6f959ba9dc",
+      "source": "https://doi.org/10.3389/frvir.2024.1339296",
+      "verdict": "partly"
+    },
+    "7913e8fd810f1d1386f3": {
+      "claim": "10 October 2024 is the original public date for the gait findings.",
+      "evidence": "The May 23–24, 2024 congress book, abstract 104, already reports the 30-person protocol, 12 and 9 percent thresholds and preserved embodiment. October is the journal publication date.",
+      "flaggedAt": "2026-11-28T11:35:18.827000Z",
+      "id": "7913e8fd810f1d1386f3",
+      "source": "https://cdn.fourwaves.com/static/media/filecontent/a5ce29c2-1bb0-4519-a5ed-fec58035f278/94d9e5dd-b80f-4414-98c0-a52b0f21ef15.pdf",
+      "verdict": "not supported"
+    },
+    "9cd932e0ea00c50ae553": {
+      "claim": "A Montreal study found people kept feeling embodied in a VR avatar whose step length was secretly lengthened, even after they noticed the change.",
+      "evidence": "Sections 3 and 4 support continued embodiment after detection in Montreal. Section 4.3 says participants knew a gait distortion would occur and were asked to look for it. Only the nature of the change was withheld. The description is one sentence of 145 characters.",
+      "flaggedAt": "2026-11-28T11:35:18.827000Z",
+      "id": "9cd932e0ea00c50ae553",
+      "source": "https://doi.org/10.3389/frvir.2024.1339296",
+      "verdict": "partly"
+    }
+  },
   "originalDate": "2024-10-10",
   "publishedDate": "2026-11-28",
   "sources": [

@@ -229,7 +229,8 @@
   "checkerEffort": "high",
   "events": [
     "events/elevenlabs-dubbing-v25-singing/0001-draft.json",
-    "events/elevenlabs-dubbing-v25-singing/0002-review.json"
+    "events/elevenlabs-dubbing-v25-singing/0002-review.json",
+    "events/elevenlabs-dubbing-v25-singing/0003-rewrite.json"
   ],
   "findings": {
     "198b1f0275058102de79": {
@@ -237,6 +238,8 @@
       "evidence": "The photo shows a dubbing room with a television at left, a studio microphone with pop filter and a slanted script stand at right. The pop filter faces right toward the script stand, not toward the television, so 'facing a television' misdescribes the scene; 'beside a television' would fit.",
       "flaggedAt": "2026-12-15T06:13:49.697000Z",
       "id": "198b1f0275058102de79",
+      "rewrite": "events/elevenlabs-dubbing-v25-singing/0003-rewrite.json",
+      "rewrittenAt": "2026-12-15T06:14:30.578000Z",
       "source": "https://commons.wikimedia.org/wiki/File:Sala_de_doblaje.jpg",
       "verdict": "partly"
     }
@@ -245,7 +248,8 @@
   "publishedDate": "2026-12-15",
   "sources": [
     "https://elevenlabs.io/blog/eleven-dubbing-v2-5",
-    "https://elevenlabs.io/docs/overview/capabilities/dubbing"
+    "https://elevenlabs.io/docs/overview/capabilities/dubbing",
+    "https://commons.wikimedia.org/wiki/File:Sala_de_doblaje.jpg"
   ],
   "writer": "Claude Opus 5.5",
   "writerEffort": "medium"

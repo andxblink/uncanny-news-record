@@ -1,0 +1,218 @@
+{
+  "at": "2026-12-15T12:14:15.550000Z",
+  "capturedAt": "2026-12-15T12:14:43.787633Z",
+  "claims": [
+    {
+      "claim": "Avatar faces from text: models trained on each user's own labels ranked higher",
+      "evidence": "The fully personalized model did rank higher, but a version also trained on each participant's own (unrefined) labels ranked below the GPT-4o baseline (2.92 against 2.65). The authors state that the advantage reflects the refinement step, not merely the use of participants' own labels, so the title credits the wrong cause.",
+      "id": "7bec28027de965713aba",
+      "source": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2026.2033238/full",
+      "verdict": "partly"
+    },
+    {
+      "claim": "Tokyo researchers let 21 people label avatar expressions in their own words. Models trained on those labels made faces they ranked higher.",
+      "evidence": "The 21 University of Tokyo participants and their own-word labels are correct. As in the title, the model trained on their first labels alone did not rank higher than GPT-4o; only the refined datasets produced the top-ranked models, which the paper attributes to the refinement rather than to own labels as such.",
+      "id": "55ca5b47fd3504ea589f",
+      "source": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2026.2033238/full",
+      "verdict": "partly"
+    },
+    {
+      "claim": "The prospective Berlin publication date is 16 December 2026.",
+      "evidence": "The process page is live and shows the Berlin date line used for publication; 16 December 2026 is the planned day for this story and is consistent with the source's 15 December release.",
+      "id": "cebf120cccd9c6f45ef8",
+      "source": "https://uncanny.news/process/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The paper was published on 15 December 2026.",
+      "evidence": "The article record lists Published 15 December 2026, and the page header reads Front. Virtual Real., 15 December 2026.",
+      "id": "ffed3959b7dd44ea22b9",
+      "source": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2026.2033238/full",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A model trained on participants' named and refined groupings produced faces they ranked above an untuned model and a version trained only on their first, unrefined labels.",
+      "evidence": "Full ranked significantly better than w/o Tuning and w/o HitL on alignment, naturalness and attractiveness. The first grouping was made by K-Means, then participants named and refined it; the lead's wording is a fair compression of that.",
+      "id": "5ddd636d3fae7b6bf2e2",
+      "source": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2026.2033238/full",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Atsuya Matsumoto and five colleagues at the University of Tokyo report the result in Frontiers in Virtual Reality.",
+      "evidence": "The byline lists Matsumoto, Nakano, Suzuki, Mizuho, Narumi and Kuzuoka, all at graduate schools of the University of Tokyo, in Frontiers in Virtual Reality volume 7.",
+      "id": "8cde8ae6949d8b559d86",
+      "source": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2026.2033238/full",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The paper was received on 18 October 2026 and accepted on 19 November 2026.",
+      "evidence": "The article record gives Received 18 October 2026 and Accepted 19 November 2026 (revised 18 November 2026).",
+      "id": "78157f3057d73d1a9dcd",
+      "source": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2026.2033238/full",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A headset covers much of the wearer's face, making camera capture of expressions for a cartoon-style avatar hard.",
+      "evidence": "The introduction says head-mounted displays occlude much of the user's face, limiting video-driven facial capture, and that social VR avatars are typically stylized rather than photorealistic.",
+      "id": "4e53cc428905890f3e06",
+      "source": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2026.2033238/full",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The authors propose typed words such as envy, noting that the same emotion word can mean a different face to different people.",
+      "evidence": "The method takes free-form emotional text, Figure 1 uses envy and despair as prompts, and the paper cites work showing the expression linked to the same word varies across people.",
+      "id": "fbc23e721595ab51dc23",
+      "source": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2026.2033238/full",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The team rendered 1,000 faces of one licensed anime-style avatar with random eyebrow and eye settings.",
+      "evidence": "The paper generated 1,000 image-blendshape pairs by randomly activating one blendshape per facial group on the Lapwing avatar, a licensed third-party asset with a Japanese anime aesthetic; the study used its eyebrow and eye groups.",
+      "id": "9a22684e1d1dd1f6ffe3",
+      "source": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2026.2033238/full",
+      "verdict": "supported"
+    },
+    {
+      "claim": "There were 21 participants, 10 women and 11 men, average age 24.6.",
+      "evidence": "Section 4.1 reports 21 participants, 10 female and 11 male, mean age 24.6 years.",
+      "id": "e99915ebdea8f3b307ed",
+      "source": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2026.2033238/full",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Each participant sorted the faces into groups, named each group in their own words and moved borderline faces until a full round brought no changes.",
+      "evidence": "The faces were first grouped automatically by K-Means; participants named those groups, reassigned boundary samples or created new groups, and stopped after a full round of 30 boundary samples with no change. Saying participants sorted the 1,000 faces themselves overstates their role.",
+      "id": "259dc845a9c99075ff23",
+      "source": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2026.2033238/full",
+      "verdict": "partly"
+    },
+    {
+      "claim": "The labeling took 24.61 minutes on average.",
+      "evidence": "Study 1 reports an average task completion time of 24.61 minutes (SD 8.99).",
+      "id": "b6e761d4a68cb8d59225",
+      "source": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2026.2033238/full",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Labels for the same starting groups barely matched, Krippendorff's alpha .067, counting only identical wording.",
+      "evidence": "The paper reports alpha = .067 for labels given to the same eight initial K-Means clusters and notes agreement required identical wording.",
+      "id": "1963267bc29303252dcd",
+      "source": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2026.2033238/full",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Each person's groups and labels were used to fine-tune CLIP and to train a small network that turns a word into eyebrow and eye settings.",
+      "evidence": "CLIP ViT-L/14 was fine-tuned with LoRA on each participant's dataset, and an MLP was trained to map embeddings to blendshape choices for the eyebrow and eye groups.",
+      "id": "ec5d47834ab74fdde039",
+      "source": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2026.2033238/full",
+      "verdict": "supported"
+    },
+    {
+      "claim": "On a later day participants ranked faces from five versions for 28 prompts each (27 for two people), with 1 as best.",
+      "evidence": "Study 2 took place on a subsequent day; participants ranked five conditions from 1st (best) to 5th, with 28 prompts per participant and 27 for two participants, 586 trials in total.",
+      "id": "7f16c195d7b4c1a21da5",
+      "source": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2026.2033238/full",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The mouth was hidden behind a black mask because in VR it usually follows speech.",
+      "evidence": "The study covered only the upper face because the mouth is typically driven by lip-sync, and the mouth was obscured with a black mask during both tasks.",
+      "id": "e95d71a11b6f89db5c8d",
+      "source": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2026.2033238/full",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Mean alignment ranks: full model 2.34, unrefined-label version 2.92, untuned model 3.81, GPT-4o baseline 2.65.",
+      "evidence": "The alignment results give Full 2.34, w/o HitL 2.92, w/o Tuning 3.81 and LLM-based (GPT-4o) 2.65, matching the Figure 6 alignment panel.",
+      "id": "4f71d7a9921976f33094",
+      "source": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2026.2033238/full",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The full model also beat the unrefined-label and untuned versions on naturalness and attractiveness.",
+      "evidence": "Full was ranked significantly higher than w/o HitL and w/o Tuning on naturalness (2.34 against 2.94 and 3.80) and attractiveness (2.41 against 2.97 and 3.73).",
+      "id": "b0f4bc39928c6d12d12f",
+      "source": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2026.2033238/full",
+      "verdict": "supported"
+    },
+    {
+      "claim": "An extra training rule the team added made no significant difference.",
+      "evidence": "Removing the prototype loss made no significant difference on any criterion or prompt category (Full 2.34 against w/o Proto Loss 2.28 on alignment).",
+      "id": "e611e56ef2ed2bb828d7",
+      "source": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2026.2033238/full",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The edge over GPT-4o held for prompts from each participant's own labels but not for basic emotions or new shared words.",
+      "evidence": "By category, Full beat LLM-based on nuanced own-label prompts (mean rank 2.07 against 3.08) but not on the basic or zero-shot prompts.",
+      "id": "1784675425dd5db34c2c",
+      "source": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2026.2033238/full",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Participants gave tied ranks in 379 of 586 trials, and with ties scored another way the overall lead over GPT-4o was no longer significant.",
+      "evidence": "Ties occurred in 379 of 586 trials; under midrank scoring the overall Full versus LLM-based comparison was not significant (Holm-adjusted p = .247 for alignment).",
+      "id": "4a3e06d1fcc663358784",
+      "source": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2026.2033238/full",
+      "verdict": "supported"
+    },
+    {
+      "claim": "In an exploratory per-word analysis GPT-4o did better on rest and success, the personalized model on sad, angry, fear and pain.",
+      "evidence": "The exploratory per-prompt analysis found Full ranked significantly higher than LLM-based for sad, angry, fear and pain, and LLM-based higher for rest and success.",
+      "id": "0582238d44fc7639e409",
+      "source": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2026.2033238/full",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Two participants' full models chose the same eyebrow and eye settings for 5.4 percent of 20 shared prompts on average, against 78 percent for GPT-4o.",
+      "evidence": "Table 2 gives a same-across-users rate of 5.4 percent for Full and 78.0 percent for LLM-based, averaged over 210 participant pairs on the 20 shared prompts.",
+      "id": "a373e1aa4e92bb736491",
+      "source": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2026.2033238/full",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Limits: one avatar, upper face only, still images, 21 participants from one site; each judged only their own model and shared baselines.",
+      "evidence": "The limitations section lists static expressions, upper face only, a single anime-style avatar, 21 participants from a single site, and evaluation of only each participant's own models plus shared baselines.",
+      "id": "591a6c2901bb2f75816c",
+      "source": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2026.2033238/full",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Funded by JST ASPIRE, JST COI-NEXT and Suntory Holdings, which had no role in design, analysis or writing.",
+      "evidence": "The funding statement names JST ASPIRE, JST COI-NEXT and Suntory Holdings Ltd., and the conflict statement says the funder was not involved in design, analysis, interpretation or writing.",
+      "id": "e0c0ed8ca76cc436f1e3",
+      "source": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2026.2033238/full",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The lead image is a detail of Figure 6 (alignment panel) showing mean ranks 2.34, 2.28, 2.92, 3.81 and 2.65.",
+      "evidence": "The image is the alignment panel of the paper's Figure 6, enlarged with a white margin; its five bar labels match the values reported in the results text. Nothing was redrawn, so no plotted value needed recomputing.",
+      "id": "3b1e3c94eb1f5d5c760e",
+      "source": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2026.2033238/full",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Alt: bar chart of mean ranks for five model versions, lower is better; full model 2.34, version without personal tuning 3.81, GPT-4o baseline 2.65.",
+      "evidence": "The panel's axis reads mean rank with 1 as best, and the Full, w/o Tuning and LLM-based (GPT-4o) bars show 2.34, 3.81 and 2.65.",
+      "id": "aca23288210f16da4890",
+      "source": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2026.2033238/full",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Credit: Matsumoto, Nakano, Suzuki, Mizuho, Narumi and Kuzuoka, Figure 6, CC BY 4.0.",
+      "evidence": "The article is published under a CC BY 4.0 licence with those six authors; the image is taken from its Figure 6 and the credit notes the crop and added margin.",
+      "id": "c1ce463d303598da145f",
+      "source": "https://creativecommons.org/licenses/by/4.0/",
+      "verdict": "supported"
+    }
+  ],
+  "decision": "HOLD",
+  "effort": "high",
+  "kind": "review",
+  "model": "Claude Opus 5.5",
+  "publicMarkdownSHA256": "84a1c1ca9b7046f9650df7d02e14b9189a64b43e1ea8935d559dd0916eb19083",
+  "retractions": {},
+  "role": "Checker",
+  "story": "text-to-avatar-facial-expressions",
+  "terms": "CC BY 4.0 for original editorial text and data. Third-party quotations retain their original rights."
+}

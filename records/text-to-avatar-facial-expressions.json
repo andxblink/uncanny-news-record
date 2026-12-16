@@ -237,7 +237,8 @@
   "checkerEffort": "high",
   "events": [
     "events/text-to-avatar-facial-expressions/0001-draft.json",
-    "events/text-to-avatar-facial-expressions/0002-review.json"
+    "events/text-to-avatar-facial-expressions/0002-review.json",
+    "events/text-to-avatar-facial-expressions/0003-rewrite.json"
   ],
   "findings": {
     "259dc845a9c99075ff23": {
@@ -245,6 +246,8 @@
       "evidence": "The faces were first grouped automatically by K-Means; participants named those groups, reassigned boundary samples or created new groups, and stopped after a full round of 30 boundary samples with no change. Saying participants sorted the 1,000 faces themselves overstates their role.",
       "flaggedAt": "2026-12-15T12:14:15.550000Z",
       "id": "259dc845a9c99075ff23",
+      "rewrite": "events/text-to-avatar-facial-expressions/0003-rewrite.json",
+      "rewrittenAt": "2026-12-15T12:15:18.820000Z",
       "source": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2026.2033238/full",
       "verdict": "partly"
     },
@@ -253,6 +256,8 @@
       "evidence": "The 21 University of Tokyo participants and their own-word labels are correct. As in the title, the model trained on their first labels alone did not rank higher than GPT-4o; only the refined datasets produced the top-ranked models, which the paper attributes to the refinement rather than to own labels as such.",
       "flaggedAt": "2026-12-15T12:14:15.550000Z",
       "id": "55ca5b47fd3504ea589f",
+      "rewrite": "events/text-to-avatar-facial-expressions/0003-rewrite.json",
+      "rewrittenAt": "2026-12-15T12:15:18.820000Z",
       "source": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2026.2033238/full",
       "verdict": "partly"
     },
@@ -261,6 +266,8 @@
       "evidence": "The fully personalized model did rank higher, but a version also trained on each participant's own (unrefined) labels ranked below the GPT-4o baseline (2.92 against 2.65). The authors state that the advantage reflects the refinement step, not merely the use of participants' own labels, so the title credits the wrong cause.",
       "flaggedAt": "2026-12-15T12:14:15.550000Z",
       "id": "7bec28027de965713aba",
+      "rewrite": "events/text-to-avatar-facial-expressions/0003-rewrite.json",
+      "rewrittenAt": "2026-12-15T12:15:18.820000Z",
       "source": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2026.2033238/full",
       "verdict": "partly"
     }

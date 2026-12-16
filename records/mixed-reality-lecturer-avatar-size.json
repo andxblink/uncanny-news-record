@@ -277,7 +277,8 @@
   "checkerEffort": "high",
   "events": [
     "events/mixed-reality-lecturer-avatar-size/0001-draft.json",
-    "events/mixed-reality-lecturer-avatar-size/0002-review.json"
+    "events/mixed-reality-lecturer-avatar-size/0002-review.json",
+    "events/mixed-reality-lecturer-avatar-size/0003-rewrite.json"
   ],
   "findings": {
     "073c115469b3598414a2": {
@@ -285,6 +286,8 @@
       "evidence": "The paper says only that the Galaxy XR headset used here gives a video see-through mixed reality view. Stated as a general definition this is too narrow, since mixed reality also includes optical see-through headsets; framing it as how this study's headset worked would fix it.",
       "flaggedAt": "2026-12-15T12:14:20.373000Z",
       "id": "073c115469b3598414a2",
+      "rewrite": "events/mixed-reality-lecturer-avatar-size/0003-rewrite.json",
+      "rewrittenAt": "2026-12-15T12:15:08.912000Z",
       "source": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2026.2018128/full",
       "verdict": "partly"
     }

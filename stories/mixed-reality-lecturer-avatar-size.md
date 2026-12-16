@@ -4,7 +4,7 @@ A Tokyo study found no significant recall difference between a life-size and a d
 
 People who learned foreign words from a virtual lecturer in mixed reality did not recall significantly more or fewer of them when the lecturer stood life-size across the desk than when a 28 centimetre version of it stood on the desk. That is the main result of [a study from the University of Tokyo](https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2026.2018128/full) by Takato Mizuho and four colleagues, published in Frontiers in Virtual Reality on 15 December 2026, open access under a CC BY licence. The authors are explicit that the result is not proof that the two versions work equally well.
 
-Mixed reality means a headset shows the real room on its screens through cameras and adds virtual objects or people to it. Virtual teachers there are usually shown at human size. In an earlier study participants described a miniature virtual assistant as less uncanny than a life-size one. The question was whether that would help or hurt learning.
+In mixed reality, virtual objects or people appear in the user's real surroundings. The headset used in this study did that with video see-through: cameras film the room and its screens show it with the virtual lecturer added. Virtual teachers there are usually shown at human size. In an earlier study participants described a miniature virtual assistant as less uncanny than a life-size one. The question was whether that would help or hurt learning.
 
 ## How the study worked
 

@@ -278,7 +278,8 @@
   "events": [
     "events/avatar-mediated-drawing-physical-traces/0001-draft.json",
     "events/avatar-mediated-drawing-physical-traces/0002-rewrite.json",
-    "events/avatar-mediated-drawing-physical-traces/0003-review.json"
+    "events/avatar-mediated-drawing-physical-traces/0003-review.json",
+    "events/avatar-mediated-drawing-physical-traces/0004-rewrite.json"
   ],
   "findings": {
     "b8dd6b0f959b95da891e": {
@@ -286,6 +287,8 @@
       "evidence": "The paper says the plotter leaves mainly the paper and marker visible and that the mechanism remained mostly hidden; Figure 3 also shows the black front panel and frame. The absolute word only overstates the source and should read mainly.",
       "flaggedAt": "2026-12-15T12:14:17.390000Z",
       "id": "b8dd6b0f959b95da891e",
+      "rewrite": "events/avatar-mediated-drawing-physical-traces/0004-rewrite.json",
+      "rewrittenAt": "2026-12-15T12:15:00.489000Z",
       "source": "https://arxiv.org/pdf/2610.32166v1",
       "verdict": "partly"
     }

@@ -6,7 +6,7 @@ A virtual avatar seen only through a headset can sign a real piece of paper, and
 
 ## How the trick works
 
-The viewer wears a mixed reality headset, which shows a virtual avatar placed into a camera view of the real room. In front of them stands a box measuring 470 by 470 by 220 millimetres, [the paper says](https://arxiv.org/pdf/2610.32166v1). On its front, a sheet of A4 paper sits on a 2 millimetre acrylic plate. Behind the plate, a computer-controlled plotter moves a carriage, and magnets pull a marker mount along the paper from the other side. Rotating a second magnet in the carriage lifts the marker or lowers it onto the sheet. Only the paper and the marker are left in view.
+The viewer wears a mixed reality headset, which shows a virtual avatar placed into a camera view of the real room. In front of them stands a box measuring 470 by 470 by 220 millimetres, [the paper says](https://arxiv.org/pdf/2610.32166v1). On its front, a sheet of A4 paper sits on a 2 millimetre acrylic plate. Behind the plate, a computer-controlled plotter moves a carriage, and magnets pull a marker mount along the paper from the other side. Rotating a second magnet in the carriage lifts the marker or lowers it onto the sheet. The mechanism stays mostly hidden, leaving mainly the paper and the marker in view.
 
 To record a performance, a person wearing the same headset writes on a tablet the size of the drawing area. The headset captures their body movement and the tablet captures the strokes. On playback, the plotter redraws the strokes in ink while the avatar's hand is kept in step with the marker.
 

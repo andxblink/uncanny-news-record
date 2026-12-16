@@ -1,15 +1,16 @@
 {
   "assessments": [],
   "events": [
-    "events/avatar-mediated-drawing-physical-traces/0001-draft.json"
+    "events/avatar-mediated-drawing-physical-traces/0001-draft.json",
+    "events/avatar-mediated-drawing-physical-traces/0002-rewrite.json"
   ],
   "findings": {},
   "originalDate": "2026-10-23",
-  "publishedDate": "2026-11-28",
+  "publishedDate": "2026-12-16",
   "sources": [
     "https://arxiv.org/abs/2610.32166v1",
     "https://arxiv.org/pdf/2610.32166v1",
-    "https://api.crossref.org/works/10.1145/3830398.3830493"
+    "https://doi.org/10.1145/3830398.3830493"
   ],
   "writer": "Claude Opus 5.5",
   "writerEffort": "medium"

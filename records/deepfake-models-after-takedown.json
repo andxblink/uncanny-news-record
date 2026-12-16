@@ -592,7 +592,8 @@
     "events/deepfake-models-after-takedown/0002-review.json",
     "events/deepfake-models-after-takedown/0003-rewrite.json",
     "events/deepfake-models-after-takedown/0004-review.json",
-    "events/deepfake-models-after-takedown/0005-publication.json"
+    "events/deepfake-models-after-takedown/0005-publication.json",
+    "events/deepfake-models-after-takedown/0006-live-check.json"
   ],
   "findings": {
     "09a5e513c609453fd01a": {
@@ -636,6 +637,10 @@
       "verdict": "partly"
     }
   },
+  "firstRelease": "main-129",
+  "firstVerifiedUTC": "2026-12-16T06:36:56.046892Z",
+  "latestRelease": "main-129",
+  "latestVerifiedUTC": "2026-12-16T06:36:56.046892Z",
   "originalDate": "2026-12-14",
   "publishedDate": "2026-12-16",
   "sources": [

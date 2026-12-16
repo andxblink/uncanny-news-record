@@ -229,7 +229,8 @@
   "checkerEffort": "high",
   "events": [
     "events/lawson-avatar-staff-store-expansion/0001-draft.json",
-    "events/lawson-avatar-staff-store-expansion/0002-review.json"
+    "events/lawson-avatar-staff-store-expansion/0002-review.json",
+    "events/lawson-avatar-staff-store-expansion/0003-rewrite.json"
   ],
   "findings": {
     "971953ed989a8b4207c6": {
@@ -237,6 +238,8 @@
       "evidence": "The release text says nothing on either point, but the release includes a captioned photo showing the avatar as an animated figure in a Lawson uniform on a monitor between two self-checkouts. The appearance half of the sentence should say the release shows but does not describe the avatar.",
       "flaggedAt": "2026-12-16T06:16:50.220000Z",
       "id": "971953ed989a8b4207c6",
+      "rewrite": "events/lawson-avatar-staff-store-expansion/0003-rewrite.json",
+      "rewrittenAt": "2026-12-16T06:17:19.575000Z",
       "source": "https://www.lawson.co.jp/company/news/detail/1535576_2504.html",
       "verdict": "partly"
     }

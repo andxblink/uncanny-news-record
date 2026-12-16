@@ -488,7 +488,8 @@
     "events/mixed-reality-lecturer-avatar-size/0002-review.json",
     "events/mixed-reality-lecturer-avatar-size/0003-rewrite.json",
     "events/mixed-reality-lecturer-avatar-size/0004-review.json",
-    "events/mixed-reality-lecturer-avatar-size/0005-publication.json"
+    "events/mixed-reality-lecturer-avatar-size/0005-publication.json",
+    "events/mixed-reality-lecturer-avatar-size/0006-live-check.json"
   ],
   "findings": {
     "073c115469b3598414a2": {
@@ -502,6 +503,10 @@
       "verdict": "partly"
     }
   },
+  "firstRelease": "main-129",
+  "firstVerifiedUTC": "2026-12-16T06:36:56.046892Z",
+  "latestRelease": "main-129",
+  "latestVerifiedUTC": "2026-12-16T06:36:56.046892Z",
   "originalDate": "2026-12-15",
   "publishedDate": "2026-12-16",
   "sources": [

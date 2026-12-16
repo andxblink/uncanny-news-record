@@ -1,7 +1,243 @@
 {
-  "assessments": [],
+  "assessments": [
+    {
+      "checkedAt": "2026-12-16T06:19:29.997000Z",
+      "claim": "ElevenLabs releases Voice Design v4, which builds voices from text descriptions.",
+      "evidence": "The ElevenLabs post introduces Voice Design v4 and says users describe the voice they have in mind and the model turns that description into a voice.",
+      "id": "9483ea255f628a4dd6ab",
+      "source": "https://elevenlabs.io/blog/voice-design-v4",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-16T06:19:29.997000Z",
+      "claim": "ElevenLabs says its new model makes invented voices with more specific accents, and its own listening test does not say who the raters were.",
+      "evidence": "The post says the model captures regional accents with greater nuance and has a section on more specific accents. Its evaluation section and figure describe the comparisons but say nothing about who the raters were.",
+      "id": "57f8041ab88cb7098407",
+      "source": "https://elevenlabs.io/blog/voice-design-v4",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-16T06:19:29.997000Z",
+      "claim": "The prospective Berlin publication date is 16 December 2026.",
+      "evidence": "The process page says calendar publication dates follow the story byline, and the story's byline date is 16 December 2026, the planned Berlin publication day.",
+      "id": "0888c65a890ab74ce3e3",
+      "source": "https://uncanny.news/process/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-16T06:19:29.997000Z",
+      "claim": "ElevenLabs announced Voice Design v4 in a blog post dated 16 December 2026.",
+      "evidence": "The post's byline reads Published Dec 16, 2026, and its page metadata gives a publication time of 12:00 UTC on 16 December 2026, which is 16 December in Berlin too.",
+      "id": "b3d3a042b5dd1c1d1016",
+      "source": "https://elevenlabs.io/blog/voice-design-v4",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-16T06:19:29.997000Z",
+      "claim": "Voice Design v4 turns a written description of a voice, such as a young woman in her 20s with a strong Scouse accent, into a synthetic voice.",
+      "evidence": "The post says the model turns a description into a voice, and one of its audio samples is captioned 'A young woman in her 20s with a strong Scouse accent'.",
+      "id": "0061f85aed2c59330fba",
+      "source": "https://elevenlabs.io/blog/voice-design-v4",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-16T06:19:29.997000Z",
+      "claim": "A designed voice belongs to no recorded speaker.",
+      "evidence": "The documentation presents Voice Design as a way to create a voice from a prompt when no suitable voice exists, and contrasts it with Professional Voice Clones, which are trained on recordings of a real speaker.",
+      "id": "d6f9ca0fc29f81958324",
+      "source": "https://elevenlabs.io/docs/eleven-creative/voices/voice-design",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-16T06:19:29.997000Z",
+      "claim": "ElevenLabs says the voices are built for Eleven v4, its newest text-to-speech model.",
+      "evidence": "The blog post says the description becomes a voice built for Eleven v4, and the Voice Design documentation calls Eleven v4 'our latest model'.",
+      "id": "66bc69244d0cb2394c59",
+      "source": "https://elevenlabs.io/docs/eleven-creative/voices/voice-design",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-16T06:19:29.997000Z",
+      "claim": "Compared with Voice Design v3, the company says the new model sounds more natural and captures regional accents with greater nuance.",
+      "evidence": "The post says that compared with Voice Design v3 the model produces more natural results and captures regional accents 'with greater nuance'.",
+      "id": "8e2034f254c1b7fab1fa",
+      "source": "https://elevenlabs.io/blog/voice-design-v4",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-16T06:19:29.997000Z",
+      "claim": "The company's examples go beyond a broad label such as British to Yorkshire or Scouse accents and to Lebanese and Egyptian Arabic.",
+      "evidence": "The post contrasts broad labels like 'British' with a Yorkshire voice, and its audio samples include a Scouse accent and female voices with Lebanese Arabic and Egyptian Arabic accents.",
+      "id": "56f3b5fb9f5cf38e5f03",
+      "source": "https://elevenlabs.io/blog/voice-design-v4",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-16T06:19:29.997000Z",
+      "claim": "Requested traits such as a quiet whisper, a subtle lisp or a touch of gravel stay the same when the voice reads a new line.",
+      "evidence": "The post names 'a quiet whisper, a subtle lisp, or a touch of gravel' and says that when another line is generated the voice still sounds like the same character.",
+      "id": "c0b14536fe77f14ce7fd",
+      "source": "https://elevenlabs.io/blog/voice-design-v4",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-16T06:19:29.997000Z",
+      "claim": "Users can remix an existing voice, for example changing its accent or age, and a studio quality remix removes background noise.",
+      "evidence": "The remix section suggests a different accent or an older or younger version, and says the 'studio quality' remix removes background noise.",
+      "id": "955aefbfc9a0f1ba3894",
+      "source": "https://elevenlabs.io/blog/voice-design-v4",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-16T06:19:29.997000Z",
+      "claim": "The Voice Design documentation still calls the feature experimental and says Professional Voice Clones offer the highest quality and consistency.",
+      "evidence": "The documentation notes that Voice Design is still experimental and that Professional Voice Clones 'offer the highest quality and consistency'.",
+      "id": "48c06d3c0887fc4cb3a6",
+      "source": "https://elevenlabs.io/docs/eleven-creative/voices/voice-design",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-16T06:19:29.997000Z",
+      "claim": "Voice Design v4 is available now in the Voice Creation tab of ElevenCreative and through the company's API.",
+      "evidence": "The closing section says Voice Design v4 'is available now' in the Voice Creation tab in ElevenCreative and through ElevenAPI, the company's developer API.",
+      "id": "13900a0e5b47ce88ef8a",
+      "source": "https://elevenlabs.io/blog/voice-design-v4",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-16T06:19:29.997000Z",
+      "claim": "The 14 December changelog lists Voice Design v4 as the default model when designing and remixing voices in the app and in Flows.",
+      "evidence": "The changelog dated December 14, 2026 says Voice Design v4 is the default model when designing and remixing voices in the app and in Flows Voice Design nodes.",
+      "id": "1442587dfb7952d5f662",
+      "source": "https://elevenlabs.io/docs/changelog/2026/12/14",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-16T06:19:29.997000Z",
+      "claim": "The API reference for designing a voice, read on 16 December, lists only eleven_multilingual_ttv_v2 and eleven_ttv_v3 and no v4 option.",
+      "evidence": "Read on 16 December 2026, the model_id parameter lists only eleven_multilingual_ttv_v2 and eleven_ttv_v3 as allowed values, with no v4 entry.",
+      "id": "19a89387b72bdba88f14",
+      "source": "https://elevenlabs.io/docs/api-reference/text-to-voice/design",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-16T06:19:29.997000Z",
+      "claim": "The same changelog says the company's voice agents can now check whether a caller's voice is synthetic or human.",
+      "evidence": "The changelog says ElevenAgents guardrails can now detect whether a caller's voice is synthetic or human.",
+      "id": "28cfd8d7edc5a6237788",
+      "source": "https://elevenlabs.io/docs/changelog/2026/12/14",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-16T06:19:29.997000Z",
+      "claim": "ElevenLabs reports a blind test run by its own team in which listeners heard the same passage from v4 and one other model and chose which, if either, was better.",
+      "evidence": "The post says the ElevenLabs team ran a blind listening test, that raters heard the same line from v4 and one other model without knowing which was which, and judged which, if either, was better.",
+      "id": "13754371c1a9d8b0a893",
+      "source": "https://elevenlabs.io/blog/voice-design-v4",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-16T06:19:29.997000Z",
+      "claim": "The rivals were Voice Design v3, an Inworld model and Qwen3-TTS 1.7B; the text calls the Inworld model Inworld Voice Design and the figure calls it Inworld TTS 2.",
+      "evidence": "The post's text names ElevenLabs Voice Design v3, Inworld Voice Design and Qwen3-TTS Voice Design 1.7B, while the results figure labels its panels v3, Inworld TTS 2 and Qwen3-TTS 1.7B.",
+      "id": "bbf8c34d9546d348a78a",
+      "source": "https://elevenlabs.io/blog/voice-design-v4",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-16T06:19:29.997000Z",
+      "claim": "Raters judged fluency and naturalness on every sample, and accent, vocal quality, delivery or role where they applied.",
+      "evidence": "The results figure's note says listeners judged fluency and naturalness on every sample and accent, vocal quality, delivery or role where applicable.",
+      "id": "189dd968713f3a4eee88",
+      "source": "https://elevenlabs.io/blog/voice-design-v4",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-16T06:19:29.997000Z",
+      "claim": "The test covered 2,646 tasks with two ratings each, in seven languages.",
+      "evidence": "The figure subtitle says seven languages, 2,646 tasks and two ratings each.",
+      "id": "9fbbcf4234dfb7f22d16",
+      "source": "https://elevenlabs.io/blog/voice-design-v4",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-16T06:19:29.997000Z",
+      "claim": "Ties, about 15% of ratings, counted as half a win.",
+      "evidence": "The figure note says each percentage counts ties as half a win and that ties accounted for about 15% of ratings.",
+      "id": "f3761f76d6cdc9ef1cf4",
+      "source": "https://elevenlabs.io/blog/voice-design-v4",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-16T06:19:29.997000Z",
+      "claim": "In English, raters preferred v4 in 70.1% of ratings against v3, 60.9% against Inworld and 77.6% against Qwen.",
+      "evidence": "The English rows of the three figure panels read 70.1% against v3, 60.9% against Inworld TTS 2 and 77.6% against Qwen3-TTS 1.7B.",
+      "id": "5e2e813a206fef9732a4",
+      "source": "https://elevenlabs.io/blog/voice-design-v4",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-16T06:19:29.997000Z",
+      "claim": "Against v3, the share ranged from 59.1% in Spanish to 84.3% in Mandarin Chinese.",
+      "evidence": "The v3 panel lists 70.1, 70.3, 59.1, 68.2, 78.4, 78.6 and 84.3 percent; the lowest is Spanish at 59.1% and the highest Mandarin Chinese at 84.3%.",
+      "id": "07bb5ba2355aab93a5ae",
+      "source": "https://elevenlabs.io/blog/voice-design-v4",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-16T06:19:29.997000Z",
+      "claim": "The post's text explains the table with a 77% naturalness score against v3, but the figure shows no separate naturalness scores and no 77% value against v3.",
+      "evidence": "The text gives 'a 77% naturalness score against v3' as its example, but the figure shows one combined share per language and rival, and none of the seven v3 values is 77%.",
+      "id": "48dcb04bf26b35679fee",
+      "source": "https://elevenlabs.io/blog/voice-design-v4",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-16T06:19:29.997000Z",
+      "claim": "The post does not say who the raters were, how many there were, how they were recruited, how many tasks each language had, how the voice descriptions were chosen, or give margins of error.",
+      "evidence": "The evaluation section and figure give only the overall task count, the languages, the criteria and the tie rule; none of the listed details or any margins of error appear.",
+      "id": "634ead7a7d5c0abc700b",
+      "source": "https://elevenlabs.io/blog/voice-design-v4",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-16T06:19:29.997000Z",
+      "claim": "The results show which clip listeners preferred in a company test, not whether listeners could tell the voices from human speech.",
+      "evidence": "Every comparison described in the post pits v4 against another synthetic model; no human recordings were included, so the test cannot show whether the voices pass as human.",
+      "id": "a5c32f1d2e9781366b13",
+      "source": "https://elevenlabs.io/blog/voice-design-v4",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-16T06:19:29.997000Z",
+      "claim": "The chart plots English shares of 70.1% against v3, 60.9% against Inworld TTS 2 and 77.6% against Qwen3-TTS 1.7B on a 0 to 100 scale, noting that ties count as half a win and that raters are not described.",
+      "evidence": "The three plotted values match the English rows of the results figure exactly, and the bar lengths are in proportion to them on a 0 to 100 scale. The note matches the figure's tie rule and the post's silence about raters.",
+      "id": "eaa3018d7d7676402cb7",
+      "source": "https://elevenlabs.io/blog/voice-design-v4",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-16T06:19:29.997000Z",
+      "claim": "The image alt text describes v4 preferred in 70.1% of English ratings against v3, 60.9% against Inworld TTS 2 and 77.6% against Qwen3-TTS 1.7B.",
+      "evidence": "The alt text's three values and model names match the chart and the English rows of the source figure.",
+      "id": "4b7800bdef9c612f2478",
+      "source": "https://elevenlabs.io/blog/voice-design-v4",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-16T06:19:29.997000Z",
+      "claim": "Chart by uncanny.news using data from ElevenLabs, Introducing Voice Design v4, results figure.",
+      "evidence": "The chart was drawn by the publication from the results figure in the post 'Introducing Voice Design v4', which the credit link points to.",
+      "id": "ef160d9992e9c269728c",
+      "source": "https://elevenlabs.io/blog/voice-design-v4",
+      "verdict": "supported"
+    }
+  ],
+  "checker": "Claude Opus 5.5",
+  "checkerEffort": "high",
   "events": [
-    "events/elevenlabs-voice-design-v4/0001-draft.json"
+    "events/elevenlabs-voice-design-v4/0001-draft.json",
+    "events/elevenlabs-voice-design-v4/0002-review.json"
   ],
   "findings": {},
   "originalDate": "2026-12-16",

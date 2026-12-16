@@ -1,9 +1,294 @@
 {
-  "assessments": [],
-  "events": [
-    "events/mixed-reality-lecturer-avatar-size/0001-draft.json"
+  "assessments": [
+    {
+      "checkedAt": "2026-12-15T12:14:20.373000Z",
+      "claim": "A 28 cm mixed reality lecturer did not clearly change word recall",
+      "evidence": "The paper used a 28 cm miniature lecturer and found recall did not differ significantly from the life-size lecturer (p = 0.082), while not ruling out a difference.",
+      "id": "1884240469570fb33a84",
+      "source": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2026.2018128/full",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T12:14:20.373000Z",
+      "claim": "A Tokyo study found no significant recall difference between a life-size and a desk-sized virtual lecturer, and could not show they were equal.",
+      "evidence": "The University of Tokyo authors report a non-significant recall difference between a life-size lecturer beyond the desk and a miniature on the desk. Their limitations section says the data do not show that the two configurations are equivalent.",
+      "id": "0a84099325cd45ed0cb4",
+      "source": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2026.2018128/full",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T12:14:20.373000Z",
+      "claim": "The prospective Berlin publication date is 16 December 2026.",
+      "evidence": "The process page states that calendar publication dates follow the story byline, which here is set to 16 December 2026, the day after the paper appeared.",
+      "id": "f3fa4b241a92a578195e",
+      "source": "https://uncanny.news/process/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T12:14:20.373000Z",
+      "claim": "The study was published in Frontiers in Virtual Reality on 15 December 2026.",
+      "evidence": "The article page lists Frontiers in Virtual Reality, volume 7, with a publication date of 15 December 2026.",
+      "id": "793d679d0bc65ec2fdf4",
+      "source": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2026.2018128/full",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T12:14:20.373000Z",
+      "claim": "Recall did not differ significantly between a life-size lecturer across the desk and a 28 cm lecturer on the desk.",
+      "evidence": "The paired t-test gave t(35) = 1.79, p = 0.082, with no significant difference between the two configurations.",
+      "id": "52febde11b21a06721f2",
+      "source": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2026.2018128/full",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T12:14:20.373000Z",
+      "claim": "The study is from the University of Tokyo, by Takato Mizuho and four colleagues.",
+      "evidence": "The article lists Takato Mizuho plus Mochitaka Kubo, Tomoki Taniguchi, Atsuya Matsumoto and Takuji Narumi, all at University of Tokyo units.",
+      "id": "4e3978788f7fff832192",
+      "source": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2026.2018128/full",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T12:14:20.373000Z",
+      "claim": "The paper is open access under a CC BY licence.",
+      "evidence": "The copyright notice says the article is open access under the Creative Commons Attribution License and links CC BY 4.0.",
+      "id": "d287afa7d60c157b3407",
+      "source": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2026.2018128/full",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T12:14:20.373000Z",
+      "claim": "The authors are explicit that the result is not proof the two versions work equally well.",
+      "evidence": "The authors write that the confidence interval includes the assumed medium effect, so the data do not show the configurations are equivalent.",
+      "id": "08d56e32893c74c01ead",
+      "source": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2026.2018128/full",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T12:14:20.373000Z",
+      "claim": "Mixed reality means a headset shows the real room on its screens through cameras and adds virtual objects or people to it.",
+      "evidence": "The paper says only that the Galaxy XR headset used here gives a video see-through mixed reality view. Stated as a general definition this is too narrow, since mixed reality also includes optical see-through headsets; framing it as how this study's headset worked would fix it.",
+      "id": "073c115469b3598414a2",
+      "source": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2026.2018128/full",
+      "verdict": "partly"
+    },
+    {
+      "checkedAt": "2026-12-15T12:14:20.373000Z",
+      "claim": "Virtual teachers in mixed reality are usually shown at human size.",
+      "evidence": "The authors write that life-size representation is the natural default in VR and MR and that studies of pedagogical agents there have adopted life-size agents as a matter of course.",
+      "id": "e5d0805a72ced1c84e00",
+      "source": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2026.2018128/full",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T12:14:20.373000Z",
+      "claim": "In an earlier study participants described a miniature virtual assistant as less uncanny than a life-size one.",
+      "evidence": "The paper's related work reports that in Wang et al. (2019) participants described the miniature assistant agent in open-ended comments as more approachable and less uncanny.",
+      "id": "a11e6d234c9d0acec8b9",
+      "source": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2026.2018128/full",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T12:14:20.373000Z",
+      "claim": "Thirty-six university students in Japan took part, 18 men and 18 women aged 19 to 24, all native Japanese speakers.",
+      "evidence": "The participants section gives 36 undergraduate and graduate students, 18 males and 18 females aged 19 to 24, all native Japanese speakers.",
+      "id": "c2e85949daaa700a4b58",
+      "source": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2026.2018128/full",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T12:14:20.373000Z",
+      "claim": "Participants wore a Samsung Galaxy XR headset.",
+      "evidence": "The apparatus section names the Samsung Galaxy XR head-mounted display.",
+      "id": "e979bbc0bc1d4c1bad01",
+      "source": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2026.2018128/full",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T12:14:20.373000Z",
+      "claim": "A virtual lecturer spoke ten Tagalog–Japanese word pairs that participants repeated aloud; after a short arithmetic task they gave the Japanese for each Tagalog word.",
+      "evidence": "The procedure describes ten word pairs per trial spoken by the agent and repeated aloud, a 30-second arithmetic distractor, and a cued-recall test with spoken Japanese answers.",
+      "id": "5f5ca447105a3879da0d",
+      "source": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2026.2018128/full",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T12:14:20.373000Z",
+      "claim": "Tagalog is a language of the Philippines.",
+      "evidence": "The paper describes Tagalog as a major language of the Philippines and the basis of Filipino.",
+      "id": "7b3ac5bc13efd9dc42ab",
+      "source": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2026.2018128/full",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T12:14:20.373000Z",
+      "claim": "Everyone did one practice trial with sound only, then one trial with each version of the lecturer.",
+      "evidence": "Each participant completed three trials: a practice trial with audio only and no agent, then one under each experimental condition.",
+      "id": "81ee8d9d8e058f999908",
+      "source": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2026.2018128/full",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T12:14:20.373000Z",
+      "claim": "The lecturer was a 3D scan of a real professor, a man in his 60s, with a synthetic voice and stock movements.",
+      "evidence": "The agent was a photogrammetry model of a real professor, a Japanese man in his 60s, voiced by text-to-speech and animated with default Rocketbox motion clips.",
+      "id": "20c02df6269c650aa409",
+      "source": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2026.2018128/full",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T12:14:20.373000Z",
+      "claim": "Full size was 1.67 m at about 1.2 m beyond the desk; the miniature was 28 cm, about 17 percent of full size, on the desk about 0.3 m away.",
+      "evidence": "The virtual agent section gives 1.67 m, 28 cm (roughly 17% of the life-size model), and distances of about 1.2 m and 0.3 m, with placement beyond and on the desk.",
+      "id": "c14020253c919410dc02",
+      "source": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2026.2018128/full",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T12:14:20.373000Z",
+      "claim": "Distance, viewing angle and visible body also differed, so the study compared the set-ups as a whole.",
+      "evidence": "The authors state the conditions differed in viewing distance, head height, visual angle and visible body portion, and that the comparison concerns the configurations as wholes.",
+      "id": "c9fb2fe79d4296c25028",
+      "source": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2026.2018128/full",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T12:14:20.373000Z",
+      "claim": "Mean recall was 57 percent with the life-size lecturer and 52 percent with the miniature, p = 0.082.",
+      "evidence": "Results give M = 0.57 for Life-size and M = 0.52 for Miniature with p = 0.082; Figure 3 shows the same means.",
+      "id": "bfcdc51ef420e86b392b",
+      "source": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2026.2018128/full",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T12:14:20.373000Z",
+      "claim": "The study was designed to detect a medium-sized effect, larger than the one observed.",
+      "evidence": "The a priori power analysis assumed a medium effect; the sensitivity analysis found a smallest detectable dz of 0.48, above the observed dz of 0.30.",
+      "id": "2788a1a36b448bd318de",
+      "source": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2026.2018128/full",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T12:14:20.373000Z",
+      "claim": "The range of plausible effects runs from none to medium, so a recall difference is not ruled out.",
+      "evidence": "The authors write that the 95% interval leaves open possibilities from no effect to a medium effect and that the non-significant result does not rule out an effect of this size.",
+      "id": "86f6f7106671f462408b",
+      "source": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2026.2018128/full",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T12:14:20.373000Z",
+      "claim": "A further test found the data about 14 times more likely under no difference than under a recall advantage for the miniature.",
+      "evidence": "The directional Bayes factor favored the null over a miniature advantage by a factor of 14.3, which the discussion describes as about 14 times more likely.",
+      "id": "1c16f6e5e9ae6d4814e1",
+      "source": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2026.2018128/full",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T12:14:20.373000Z",
+      "claim": "The authors conclude a miniature set-up is unlikely to substantially improve immediate recall.",
+      "evidence": "The abstract and conclusion say the results indicate a miniature configuration is unlikely to substantially improve immediate recall.",
+      "id": "9a7496f89f876770a21f",
+      "source": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2026.2018128/full",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T12:14:20.373000Z",
+      "claim": "On a 1 to 7 scale the miniature was rated more appealing (3.83 vs 3.33) and less eerie (3.86 vs 4.50); the life-size gave slightly more social presence (3.88 vs 3.60); none was significant.",
+      "evidence": "Results report these exact means on seven-point scales, with p = 0.051 for appeal, 0.074 for eeriness and 0.212 for social presence, all non-significant.",
+      "id": "c49e719aeb6fe35abc0e",
+      "source": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2026.2018128/full",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T12:14:20.373000Z",
+      "claim": "Social presence was low for both versions.",
+      "evidence": "The discussion notes the scores were low for both conditions, means 3.88 and 3.60 on a seven-point scale.",
+      "id": "c96d8b9725985c159486",
+      "source": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2026.2018128/full",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T12:14:20.373000Z",
+      "claim": "Several participants likened the miniature to a supporter rather than a teacher, and many found it too small.",
+      "evidence": "The qualitative feedback section reports that several likened the miniature to a supporter rather than a teacher and many found it too small.",
+      "id": "ea2aa6966a90c3866dc5",
+      "source": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2026.2018128/full",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T12:14:20.373000Z",
+      "claim": "Limits include a single lecturer model, students only, and a test straight after learning rather than days later.",
+      "evidence": "The limitations section names the single agent model, a sample of only students, and immediate recall that cannot speak to long-term retention.",
+      "id": "20a1a589ec258299cffe",
+      "source": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2026.2018128/full",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T12:14:20.373000Z",
+      "claim": "Confirming an effect of the observed size would take roughly 90 participants.",
+      "evidence": "The authors state that confirming an effect of the observed size with 80% power would require roughly 90 participants.",
+      "id": "e1844db4df33d455d489",
+      "source": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2026.2018128/full",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T12:14:20.373000Z",
+      "claim": "One Tagalog word was mistranslated; leaving it out made the t-test significant (p = 0.044) while the mixed model stayed non-significant, and the authors say this does not change their reading.",
+      "evidence": "Kanto was taught as horn instead of corner; excluding it gave p = 0.044 for the t-test and p = 0.085 for the mixed model, and the authors say this does not change their interpretation.",
+      "id": "958eca3c8b0a2aa5d0af",
+      "source": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2026.2018128/full",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T12:14:20.373000Z",
+      "claim": "Shrinking a virtual human has been put forward as a way to make near-human avatars less eerie; here the miniature looked a little less eerie but there was no sign this helped learning.",
+      "evidence": "The paper frames miniaturization as possibly reducing eeriness, reports a numerically lower eeriness rating for the miniature, and says the data give no indication that greater appeal improved recall.",
+      "id": "3e2ab684c2a3b3b1b6d0",
+      "source": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2026.2018128/full",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T12:14:20.373000Z",
+      "claim": "The authors write that the results \"do not yet provide a basis for preferring either configuration\".",
+      "evidence": "The abstract and conclusion contain this wording verbatim.",
+      "id": "61da543ea780f9372bc1",
+      "source": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2026.2018128/full",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T12:14:20.373000Z",
+      "claim": "The lead image is the paper's Figure 3: recall from 0 to 1 for practice, life-size and miniature as dots, box plot and distribution, with a bracket reading p = .082, dz = 0.30.",
+      "evidence": "The lead image matches the publisher's Figure 3 file with white side margins added, and the alt text describes its content correctly. It is the authors' figure, not a chart drawn by uncanny.news, and its mean markers agree with the reported means.",
+      "id": "7447603475028fcd80ed",
+      "source": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2026.2018128/full",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T12:14:20.373000Z",
+      "claim": "Credit: Mizuho, Kubo, Taniguchi, Matsumoto and Narumi, Figure 3, CC BY 4.0, white side margins added.",
+      "evidence": "The five authors hold copyright and the article is published under CC BY 4.0, which permits reuse with credit; the margin change is disclosed.",
+      "id": "5d7b80ff9c767a83e754",
+      "source": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2026.2018128/full",
+      "verdict": "supported"
+    }
   ],
-  "findings": {},
+  "checker": "Claude Opus 5.5",
+  "checkerEffort": "high",
+  "events": [
+    "events/mixed-reality-lecturer-avatar-size/0001-draft.json",
+    "events/mixed-reality-lecturer-avatar-size/0002-review.json"
+  ],
+  "findings": {
+    "073c115469b3598414a2": {
+      "claim": "Mixed reality means a headset shows the real room on its screens through cameras and adds virtual objects or people to it.",
+      "evidence": "The paper says only that the Galaxy XR headset used here gives a video see-through mixed reality view. Stated as a general definition this is too narrow, since mixed reality also includes optical see-through headsets; framing it as how this study's headset worked would fix it.",
+      "flaggedAt": "2026-12-15T12:14:20.373000Z",
+      "id": "073c115469b3598414a2",
+      "source": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2026.2018128/full",
+      "verdict": "partly"
+    }
+  },
   "originalDate": "2026-12-15",
   "publishedDate": "2026-12-16",
   "sources": [

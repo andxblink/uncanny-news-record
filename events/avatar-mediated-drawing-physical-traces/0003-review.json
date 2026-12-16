@@ -1,0 +1,253 @@
+{
+  "at": "2026-12-15T12:14:17.390000Z",
+  "capturedAt": "2026-12-15T12:14:43.804853Z",
+  "claims": [
+    {
+      "claim": "Hidden pen plotter lets a headset avatar leave a real autograph on paper.",
+      "evidence": "The paper describes a customised pen plotter that hides its actuation while a headset-viewed avatar appears to draw, leaving a real autograph trace on paper (Figure 1, Section 4).",
+      "id": "b2c61f20e40fe9355c5f",
+      "source": "https://arxiv.org/pdf/2610.32166v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "In a UIST 2026 paper, eight viewers in mixed reality mostly felt that a virtual avatar, not a machine, drew the autograph on a real sheet.",
+      "evidence": "The paper is in the UIST 2026 proceedings; all eight participants rated the avatar-as-drawer item above the midpoint (Q1, p = 0.008), while one participant said motor noise and constant speed sometimes made it feel machine-drawn, which the word mostly covers.",
+      "id": "0368bf19ee41b0d9f9f9",
+      "source": "https://arxiv.org/pdf/2610.32166v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The prospective Berlin publication date is 16 December 2026.",
+      "evidence": "The story frontmatter sets the publication day to 16 December 2026, matching the planned day in the brief; the process page is reachable.",
+      "id": "190145cc0853138463a0",
+      "source": "https://uncanny.news/process/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The paper was posted to arXiv on 23 October 2026.",
+      "evidence": "The arXiv record shows the first version submitted on 23 October 2026, and the PDF stamp reads 23 Oct 2026.",
+      "id": "10f0f68029a7a9a0deea",
+      "source": "https://arxiv.org/abs/2610.32166v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The system, Present Drawing, comes from Kojiro Tanaka, Takuya Iwamoto and Yuki Okafuji of CyberAgent in Tokyo and The University of Osaka.",
+      "evidence": "The paper lists these three authors, each affiliated with CyberAgent in Shibuya, Tokyo and The University of Osaka.",
+      "id": "564647cd72831c20eec4",
+      "source": "https://arxiv.org/pdf/2610.32166v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The paper was posted under a CC BY 4.0 licence.",
+      "evidence": "The arXiv record links the Creative Commons Attribution 4.0 licence, and the PDF states it is licensed under CC BY 4.0.",
+      "id": "2de8e9881baceb005366",
+      "source": "https://arxiv.org/abs/2610.32166v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The paper was accepted at UIST 2026, the ACM symposium on user interface software and technology, held in Detroit from 2 to 5 November.",
+      "evidence": "The arXiv comment reads Accepted (ACM UIST 2026), and the paper's ACM reference gives the 39th UIST, 2 to 5 November 2026, Detroit, MI, USA.",
+      "id": "cd45e572b0a13c037251",
+      "source": "https://arxiv.org/pdf/2610.32166v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "An ACM proceedings version exists under DOI 10.1145/3830398.3830493, dated November 2026.",
+      "evidence": "The DOI resolves to the ACM Digital Library, and its registry record gives this title, the three authors, the UIST 2026 proceedings and November 2026. The ACM page itself refused automated access.",
+      "id": "d90c18d5d4ce43b6994a",
+      "source": "https://doi.org/10.1145/3830398.3830493",
+      "verdict": "supported"
+    },
+    {
+      "claim": "In a first test with eight viewers, ratings that the avatar itself had drawn the autograph came out clearly above neutral, while the marker was moved by a machine hidden behind the sheet.",
+      "evidence": "Q1 ratings were significantly above the midpoint of 4 (W = 0, p = 0.008) for eight participants; the marker is driven by a CNC device behind the drawing plate through magnetic coupling.",
+      "id": "07e091897adcfaa1b47f",
+      "source": "https://arxiv.org/pdf/2610.32166v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The viewer wears a mixed reality headset showing a virtual avatar placed into a camera view of the real room.",
+      "evidence": "The prototype uses a Meta Quest 3 head-mounted display running in video pass-through, with the avatar rendered in the real-world view.",
+      "id": "4b6910c43699f20191d0",
+      "source": "https://arxiv.org/pdf/2610.32166v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The box measures 470 by 470 by 220 millimetres.",
+      "evidence": "Section 4.1 gives the aluminium-frame enclosure as 470 x 470 x 220 mm.",
+      "id": "ac1125d593d14a300e77",
+      "source": "https://arxiv.org/pdf/2610.32166v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A sheet of A4 paper sits on a 2 millimetre acrylic plate on the front.",
+      "evidence": "The front drawing surface is a black acrylic plate 2 mm thick on which A4 Kent paper was mounted.",
+      "id": "02600ac9721f42cef141",
+      "source": "https://arxiv.org/pdf/2610.32166v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Behind the plate a computer-controlled plotter moves a carriage, and magnets pull a marker mount along the paper from the other side.",
+      "evidence": "A CNC device with two stepper motors moves a head carrying a magnetic carriage, which transfers the motion through the acrylic plate to the magnet on the marker mount.",
+      "id": "42080e505721b1843be7",
+      "source": "https://arxiv.org/pdf/2610.32166v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Rotating a second magnet in the carriage lifts the marker or lowers it onto the sheet.",
+      "evidence": "A magnet-equipped polarity switcher on the carriage, turned by an extra stepper motor, makes like poles repel to lift the marker and opposite poles attract to lower it.",
+      "id": "814578fffb69da26e33b",
+      "source": "https://arxiv.org/pdf/2610.32166v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Only the paper and the marker are left in view.",
+      "evidence": "The paper says the plotter leaves mainly the paper and marker visible and that the mechanism remained mostly hidden; Figure 3 also shows the black front panel and frame. The absolute word only overstates the source and should read mainly.",
+      "id": "b8dd6b0f959b95da891e",
+      "source": "https://arxiv.org/pdf/2610.32166v1",
+      "verdict": "partly"
+    },
+    {
+      "claim": "To record, a person wearing the same headset writes on a tablet the size of the drawing area; the headset captures body movement and the tablet the strokes.",
+      "evidence": "The drawer wears the HMD while drawing on an approximately A4-sized iPad whose size closely matched the CNC working area; body motion comes from the HMD's body tracking and strokes from the tablet app.",
+      "id": "97b7c4cf35c2bad8f598",
+      "source": "https://arxiv.org/pdf/2610.32166v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "On playback, the plotter redraws the strokes in ink while the avatar's hand is kept in step with the marker.",
+      "evidence": "In the performance phase the server sends the stroke path to the plotter and drives the avatar with timestamps estimated from the marker position so the hand stays aligned with the marker.",
+      "id": "d6a459e99b724773f60e",
+      "source": "https://arxiv.org/pdf/2610.32166v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The authors pitch the idea to event organisers.",
+      "evidence": "The paper frames its design space explicitly from the perspective of an event organiser who wants to stage a drawing event.",
+      "id": "2a3a3ad655088ecaa989",
+      "source": "https://arxiv.org/pdf/2610.32166v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A VTuber is an online entertainer who performs as an animated character.",
+      "evidence": "The paper describes VTubers as natively digital talents and cites VTubing work on avatar representation and control; the gloss is a fair plain-language definition.",
+      "id": "27dd3f40dc6456b0f4d9",
+      "source": "https://arxiv.org/pdf/2610.32166v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Examples include a VTuber signing autographs for fans in the physical world, a birthday message replayed later, one illustration performed at several venues at once, a palm-sized mascot, and a character that signs a personalised autograph without a live human operator.",
+      "evidence": "Section 5 lists Live Autograph Session (digital talents such as VTubers in the physical world), Moment Message Capsule (a birthday message), Multi-Site Illustration Performance, Mascot Autograph Greeting (palm-sized witch) and System-Controlled Character Autograph.",
+      "id": "d66ac18346b91e459119",
+      "source": "https://arxiv.org/pdf/2610.32166v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Quote: \"without a live human operator\".",
+      "evidence": "The Figure 6 caption says the personalised autograph is generated and drawn without a live human operator.",
+      "id": "bbb40cffd1e838b5b02b",
+      "source": "https://arxiv.org/pdf/2610.32166v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Eight people from the authors' institution, five women and three men, all native Japanese speakers, took part.",
+      "evidence": "Section 6.1.1 reports 8 participants (5 female, 3 male) recruited from the institution, excluding the authors' laboratory, all native Japanese speakers.",
+      "id": "0348efc3cf8ddcc0c258",
+      "source": "https://arxiv.org/pdf/2610.32166v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Participants stood about a metre from the box and watched the same pre-recorded autograph session by a fictitious VTuber.",
+      "evidence": "Participants stood at a fixed position about 1.0 m from the plotter and saw the same pre-authored, fictitious VTuber autograph event in playback.",
+      "id": "6cc8d592f41e7e0160bb",
+      "source": "https://arxiv.org/pdf/2610.32166v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "They rated five statements on a 1 to 7 scale, each tested against the neutral midpoint of 4.",
+      "evidence": "Table 1 lists five 7-point Likert items, and two-sided exact Wilcoxon signed-rank tests compared each with the midpoint of 4.",
+      "id": "2c8363df46e50687e28f",
+      "source": "https://arxiv.org/pdf/2610.32166v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Ratings that the avatar itself drew the autograph were significantly above neutral (p = 0.008).",
+      "evidence": "Q1: W = 0.000, p = 0.008, significantly above the midpoint.",
+      "id": "4bbdc46522453a29bb47",
+      "source": "https://arxiv.org/pdf/2610.32166v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Ratings that the result felt odd as an autograph were significantly below neutral (p = 0.008).",
+      "evidence": "Q3: W = 0.000, p = 0.008, significantly below the midpoint.",
+      "id": "eaadfe1f91006c9aa916",
+      "source": "https://arxiv.org/pdf/2610.32166v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The sense that the avatar was there in the room was above neutral (p = 0.016).",
+      "evidence": "Q4 (avatar felt present during the experiment): W = 0.000, p = 0.016, significantly above the midpoint.",
+      "id": "ab8458cec700cd85bdb2",
+      "source": "https://arxiv.org/pdf/2610.32166v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Whether the lines appeared in sync with the avatar's hand leaned positive but was not significant (p = 0.063).",
+      "evidence": "Q2 responses tended to the positive side but did not differ significantly from the midpoint (W = 0.000, p = 0.063).",
+      "id": "62443045403eba63df36",
+      "source": "https://arxiv.org/pdf/2610.32166v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Whether the avatar felt more present while drawing was not significant (p = 0.094).",
+      "evidence": "Q5: no significant deviation from the midpoint (W = 1.500, p = 0.094).",
+      "id": "e954516f93f90c562764",
+      "source": "https://arxiv.org/pdf/2610.32166v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Quote: \"The marker moved ahead slightly at times, and I noticed the avatar's hand catching up\".",
+      "evidence": "Participant P2 is quoted with exactly these words in Section 6.2.1.",
+      "id": "1a54819e5e393a47d3fa",
+      "source": "https://arxiv.org/pdf/2610.32166v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Another participant cited the stroke's \"almost constant speed\" and the motor noise as making it feel at moments as if a machine was drawing.",
+      "evidence": "Participant P3, a different person from P2, said strokes at an almost constant speed and motor noise gave moments where a machine seemed to be drawing (Sections 6.4.1 and 6.4.2).",
+      "id": "04a23f064bf2b94593d4",
+      "source": "https://arxiv.org/pdf/2610.32166v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The authors list one avatar, one recorded session, a small Japanese-speaking group and a laboratory room, and did not compare the hidden mechanism with a visible one.",
+      "evidence": "Section 7.1 names a single playback condition with one avatar, a small Japanese-speaking pool, a controlled laboratory setting, and states that no comparison with a visible mechanism was made, so the effect of hiding it was not isolated.",
+      "id": "1c1d78f9d68257f48036",
+      "source": "https://arxiv.org/pdf/2610.32166v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A concealed motor and a matched hand movement were enough for these viewers to tend to credit a drawing to a character that does not physically exist.",
+      "evidence": "The authors conclude that participants tended to feel the avatar drew the autograph in this configuration (Q1), attributing it to coordinated avatar and marker movement with few visible mechanical cues; the story keeps it limited to these viewers.",
+      "id": "408afea7bb1b546c9fee",
+      "source": "https://arxiv.org/pdf/2610.32166v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The lead image is a detail of the paper's Figure 3 showing the front of the plotter box with an autograph on paper, a black marker in a round mount and the labels Paper, Marker Mount and 470 mm, credited to Tanaka, Iwamoto and Okafuji under CC BY 4.0.",
+      "evidence": "The image matches Figure 3 panel (i), the observer-side view, with those labels, a signed sheet and a marker in a round black mount; the authors and CC BY 4.0 licence match the paper. It shows no person or face.",
+      "id": "cc12882c5891d0999e54",
+      "source": "https://arxiv.org/pdf/2610.32166v1",
+      "verdict": "supported"
+    }
+  ],
+  "decision": "HOLD",
+  "effort": "high",
+  "kind": "review",
+  "model": "Claude Opus 5.5",
+  "publicMarkdownSHA256": "dd4284fa53563a4d95b1c050d14fefae69c8e1ea47fb69d0a2777a6e5f4a2b0e",
+  "retractions": {},
+  "role": "Checker",
+  "story": "avatar-mediated-drawing-physical-traces",
+  "terms": "CC BY 4.0 for original editorial text and data. Third-party quotations retain their original rights."
+}

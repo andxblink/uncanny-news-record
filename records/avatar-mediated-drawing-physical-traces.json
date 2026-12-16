@@ -561,7 +561,8 @@
     "events/avatar-mediated-drawing-physical-traces/0003-review.json",
     "events/avatar-mediated-drawing-physical-traces/0004-rewrite.json",
     "events/avatar-mediated-drawing-physical-traces/0005-review.json",
-    "events/avatar-mediated-drawing-physical-traces/0006-publication.json"
+    "events/avatar-mediated-drawing-physical-traces/0006-publication.json",
+    "events/avatar-mediated-drawing-physical-traces/0007-live-check.json"
   ],
   "findings": {
     "b8dd6b0f959b95da891e": {
@@ -575,6 +576,10 @@
       "verdict": "partly"
     }
   },
+  "firstRelease": "main-129",
+  "firstVerifiedUTC": "2026-12-16T06:36:56.046892Z",
+  "latestRelease": "main-129",
+  "latestVerifiedUTC": "2026-12-16T06:36:56.046892Z",
   "originalDate": "2026-10-23",
   "publishedDate": "2026-12-16",
   "sources": [

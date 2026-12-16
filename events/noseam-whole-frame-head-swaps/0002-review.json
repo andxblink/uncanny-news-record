@@ -1,0 +1,225 @@
+{
+  "at": "2026-12-15T12:14:36.480000Z",
+  "capturedAt": "2026-12-15T12:14:43.860652Z",
+  "claims": [
+    {
+      "claim": "Deepfake detectors miss most whole-frame head swaps in the NoSeam preprint",
+      "evidence": "The abstract reports that the four strongest paste-back detectors recall only 21.9% of whole-frame head swaps at 1% false-positive rate, and Table 2 gives the 29-detector panel mean as 7.0%, so most such swaps are missed. The paper is an arXiv preprint named NoSeam.",
+      "id": "54239ac6bccf026223c9",
+      "source": "https://arxiv.org/abs/2612.22751",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Four leading detectors caught 67.2% of pasted-in head swaps but 21.9% of swaps made by regenerating the whole frame, a new benchmark reports.",
+      "evidence": "The abstract states that the four strongest paste-back detectors fall from 67.2% recall to 21.9% on whole-frame head swaps, and the paper presents NoSeam as a new benchmark.",
+      "id": "8b875f9b03ad0f161c0a",
+      "source": "https://arxiv.org/abs/2612.22751",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The prospective Berlin publication date is 16 December 2026.",
+      "evidence": "The story is scheduled for 16 December 2026, two days after the preprint's first version appeared, and the editorial process page that documents the site's checks and release records is reachable.",
+      "id": "dfd0d0c7e673235ea925",
+      "source": "https://uncanny.news/process/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The NoSeam preprint was first posted on arXiv on 14 December 2026.",
+      "evidence": "The arXiv submission history lists version 1 on Monday 14 December 2026 at 17:31 UTC, and the HTML version is labelled v1 of the same date.",
+      "id": "4ecc4136caebaacf94c8",
+      "source": "https://arxiv.org/abs/2612.22751",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The lead image is the paper's Figure 3, a scatter chart of 29 detectors with paste-back AUC on the horizontal axis and whole-frame AUC on the vertical axis, every strong detector below the diagonal, credited to Wang, Wang, Liao, Liu, Shuaib and Liang under CC BY 4.0.",
+      "evidence": "The lead image matches the paper's Figure 3 (same axes, legend, 19 grey weak points, labels and OLS slope 0.548), whose caption says every strong detector lies below y=x. The six author surnames match the arXiv listing, and the paper is released under CC BY 4.0.",
+      "id": "6876f5c4ee2aad693df0",
+      "source": "https://arxiv.org/html/2612.22751v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The plotted points of Figure 3 follow from the paper's per-detector tables.",
+      "evidence": "Recomputing each detector's mean AUC over the 8 paste-back cells of Table S7 and the 7 whole-frame video cells of Table S8 gives 29 points, of which 10 have paste-back AUC of at least 0.70 and all lie below the diagonal, 19 are below 0.70 and 12 lie above the diagonal. The least-squares slope of these points is 0.548, as printed on the chart, and the labelled points (for example GenD-PE 0.974 and 0.848, Effort 0.975 and 0.788, FatFormer 0.900 and 0.752) sit where the chart shows them.",
+      "id": "375bd2a5b37e4844c242",
+      "source": "https://arxiv.org/html/2612.22751v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Detectors that reliably catch a face or head pasted into a real video miss most head swaps made by newer editors that regenerate the entire frame, according to the NoSeam preprint posted on arXiv on 14 December 2026.",
+      "evidence": "The abstract and Table 2 show the top detectors reach about 0.975 AUC and 67.2% recall on paste-back head swaps but only 21.9% recall on whole-frame head swaps, which the paper attributes to recent editors that regenerate the whole frame.",
+      "id": "903af6793695d7a5bafd",
+      "source": "https://arxiv.org/abs/2612.22751",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The four strongest detectors in the test caught 67.2% of pasted-in head swaps but only 21.9% of whole-frame ones.",
+      "evidence": "Table 2 gives Top-4 recall at 1% false-positive rate of 67.2% for paste-back and 21.9% for whole-frame head swaps. The Top-4 are chosen by paste-back AUC and the paper notes they also have the highest whole-frame AUC.",
+      "id": "81761ac094ce25b4ca8c",
+      "source": "https://arxiv.org/html/2612.22751v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The six authors are from the Mohamed bin Zayed University of Artificial Intelligence, United Arab Emirates University and Sun Yat-sen University.",
+      "evidence": "The paper lists six authors and gives the affiliations MBZUAI (including its Institute of Foundation Models), United Arab Emirates University and Sun Yat-sen University.",
+      "id": "3bbfd54fdc2fe4beda5c",
+      "source": "https://arxiv.org/html/2612.22751v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Most face-swap tools generate a new face or head and paste it into the real frame, leaving a seam, which the paper calls paste-back.",
+      "evidence": "The related-work section says most face- and head-swap methods generate a local face or head region and blend it into the source frame, and the introduction names this paste-back and says it leaves a compositing seam.",
+      "id": "d6ab0f81d58e249d1580",
+      "source": "https://arxiv.org/html/2612.22751v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Newer video editors such as VACE and UniVideo generate every pixel of every frame again from the real video and a reference person, so there is no seam.",
+      "evidence": "The abstract says recent editors such as VACE and UniVideo regenerate the whole frame so no seam exists, and the introduction says they condition on a source video and a reference identity and regenerate every frame.",
+      "id": "11ebfb58d49bc0dc0e4e",
+      "source": "https://arxiv.org/abs/2612.22751",
+      "verdict": "supported"
+    },
+    {
+      "claim": "NoSeam has both kinds of editor change the same source videos toward the same reference people.",
+      "evidence": "The paper says paste-back and whole-frame editors edit a common pool of source videos toward common reference identities, and calls this the first benchmark that edits the same sources toward the same references by both pipelines.",
+      "id": "34fbae433ddc5227ba39",
+      "source": "https://arxiv.org/html/2612.22751v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Eight paste-back and eleven whole-frame methods took part, and 29 published detectors were scored against 10,051 real videos.",
+      "evidence": "The introduction states that eight paste-back and eleven whole-frame methods edit the common pool and that all are scored against the same 10,051 real videos; the main set lists 7 whole-frame video and 4 whole-frame image methods. The evaluation section says 29 detectors were run with their official weights.",
+      "id": "ac08761fdbb4105c131b",
+      "source": "https://arxiv.org/html/2612.22751v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Detectors were set so that they wrongly flagged 1% of real videos, and recall is the share of fakes they then caught.",
+      "evidence": "Each detector's threshold is the 99th percentile of its scores on the real videos, i.e. a 1% false-positive rate, and recall is reported at that operating point.",
+      "id": "e70f6014470f9a293faf",
+      "source": "https://arxiv.org/html/2612.22751v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The paper also reports AUC, a score that averages how well a detector separates real from fake across all possible thresholds.",
+      "evidence": "The metrics section reports video-level AUC alongside recall and notes that AUC averages over operating points, which matches the story's plain-language description.",
+      "id": "f1758f540e3a59aa2d7d",
+      "source": "https://arxiv.org/html/2612.22751v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "On face swaps the drop was smaller, from 67.7% to 41.4%.",
+      "evidence": "Table 2 and Section 4.3 give Top-4 recall of 67.7% on paste-back and 41.4% on whole-frame face swaps, described as the same direction with a smaller gap.",
+      "id": "ca99854463735192c48f",
+      "source": "https://arxiv.org/html/2612.22751v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Figure 3 plots each detector's average AUC on whole-frame edits against paste-back edits, and all ten detectors with a paste-back AUC of at least 0.70 sit below the diagonal.",
+      "evidence": "Figure 3's caption and Section 4.1 say every detector with paste-back AUC of at least 0.70, called strong, lies below y=x. Recomputation from Tables S7 and S8 confirms there are exactly ten such detectors and all are below the diagonal.",
+      "id": "44cba4243227d77f36cc",
+      "source": "https://arxiv.org/html/2612.22751v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Twenty-one laypeople without forensic training rated 120 videos and 30 images each on a four-step scale from real to fake.",
+      "evidence": "Section 4.4 says 21 viewers rated 120 test videos and 30 images each on a four-level real-to-fake scale, and Appendix C says the viewers were laypeople without forensic training, after one of 22 was excluded.",
+      "id": "3c57ecfa931d4542f46f",
+      "source": "https://arxiv.org/html/2612.22751v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "On the whole-frame head swaps hardest for detectors, viewers rated 33% as fake and reached an AUC of 0.67, against 0.99 for paste-back head swaps, and rated 7 to 13% of real videos as fake.",
+      "evidence": "Table 3 lists the UniVideo and VACE-distill head-swap group at 0.33 rated fake and human AUC 0.67, against 0.99 for paste-back head swaps, and Section 4.4 says viewers rated 7 to 13% of real videos fake.",
+      "id": "dbf63bd4c2df6f4f7dd0",
+      "source": "https://arxiv.org/html/2612.22751v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Adding a pasting edge or a blurred head to fixed whole-frame outputs made detectors catch them more often, so both side effects of pasting act as cues.",
+      "evidence": "Table 4 shows a hard composite raises Top-4 AUC by 0.14 to 0.18 and head blur by 0.12 to 0.27 on fixed outputs of three editors, and Section 5 reports recall rising under head blur; the paper calls boundary and head blur two cues introduced by pasting.",
+      "id": "675e13971ebe7dad2123",
+      "source": "https://arxiv.org/html/2612.22751v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "One whole-frame editor was detected well without either cue, so the missing seam explains only part of the gap.",
+      "evidence": "Section 5 says DreamID-V, a whole-frame editor without a boundary and with a sharp head, reaches 0.976 AUC, and the paper concludes the missing seam explains only part of the gap.",
+      "id": "72d12c94dc1d48ac7bfe",
+      "source": "https://arxiv.org/html/2612.22751v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Retrained on NoSeam data, Effort raised its recall on seven whole-frame editors it had never seen from 35.8% to 67.0%.",
+      "evidence": "The abstract and Table 5 report that training on NoSeam raises Effort's recall on seven whole-frame editors absent from training from 35.8% to 67.0%.",
+      "id": "d58238597d76deb02ffd",
+      "source": "https://arxiv.org/abs/2612.22751",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Training Effort only on older paste-back fakes, made from the same training identities, lowered that recall to 27.7%.",
+      "evidence": "Table 6 and Section 6.3 report that training on GAN paste-back forgeries (InSwapper and GHOST-2.0) alone, on the same identities and recipe, lowers Effort's recall on the seven unseen whole-frame methods from 35.8% to 27.7%. GAN generation is the older technique relative to the diffusion-based editors compared.",
+      "id": "3385b2c639b638d6c222",
+      "source": "https://arxiv.org/html/2612.22751v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "NoSeam includes no commercial editors, only open-weight ones, so commercial outputs may differ.",
+      "evidence": "Appendix G states that NoSeam includes no commercial editors, that the gap is measured on open-weight editors, and that commercial outputs may differ.",
+      "id": "c33c90e07c4f483beebc",
+      "source": "https://arxiv.org/html/2612.22751v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The clothing and background tests are small, and their recall is unstable.",
+      "evidence": "Appendix G says the clothing and background tracks are small, their 1% threshold rests on about ten real videos, and their recall is unstable.",
+      "id": "92092563797061448146",
+      "source": "https://arxiv.org/html/2612.22751v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Heavy video compression lowered every detector; at the strongest setting tested, the two retrained detectors' average recall on whole-frame edits fell from 64.7% to 13.4%.",
+      "evidence": "Section 6.3 says transcoding real and fake videos alike lowers every detector and that at CRF 38, the strongest level in Figure 5c and Table S23, fine-tuned Effort and GenD-PE fall from 64.7% to 13.4% on whole-frame edits.",
+      "id": "e8366821df30f43d7b27",
+      "source": "https://arxiv.org/html/2612.22751v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The videos show real people from public research datasets, and the benchmark will be released for research use only under a data agreement that forbids redistribution and re-identification and requires deletion on request.",
+      "evidence": "Appendix H states that NoSeam contains edited videos of real people from publicly available research datasets and will be released for research use only under an agreement forbidding redistribution and re-identification and requiring deletion on request.",
+      "id": "548b390dd316137d988d",
+      "source": "https://arxiv.org/html/2612.22751v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The viewer study did not seek ethics board approval because participants only rated videos and images and no personal information was collected, and all participants gave informed consent.",
+      "evidence": "Appendix H says the authors did not seek institutional review board approval because participants only rated benchmark videos and images and no personal or identifying information was collected, and that all gave informed consent.",
+      "id": "076e564f0b7e13da7991",
+      "source": "https://arxiv.org/html/2612.22751v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The authors conclude that detector tests should vary how a fake is made, not only which tool made it, and a high score on pasted-in fakes does not show a detector can judge whole-frame edited videos.",
+      "evidence": "The conclusion says benchmarks should vary the pipeline, not only the method, and that strong paste-back detection does not transfer to whole-frame edits, which supports the story's closing inference.",
+      "id": "46c3ce931f13abb825f4",
+      "source": "https://arxiv.org/html/2612.22751v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Both linked sources are the NoSeam arXiv abstract page and the HTML full text of version 1, dated 14 December 2026.",
+      "evidence": "Both links resolve to the NoSeam preprint, the abstract page and the full HTML text of version 1, both dated 14 December 2026.",
+      "id": "03e5f8c7ffff1f08f40d",
+      "source": "https://arxiv.org/html/2612.22751v1",
+      "verdict": "supported"
+    }
+  ],
+  "decision": "PASS",
+  "effort": "high",
+  "kind": "review",
+  "model": "Claude Opus 5.5",
+  "publicMarkdownSHA256": "c057f4b0358c6e8dff3db0de07a092471de80abd4f5d96fa6952a2d0ca8aa39d",
+  "retractions": {},
+  "role": "Checker",
+  "story": "noseam-whole-frame-head-swaps",
+  "terms": "CC BY 4.0 for original editorial text and data. Third-party quotations retain their original rights."
+}

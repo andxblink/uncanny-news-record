@@ -285,7 +285,8 @@
   "checkerEffort": "high",
   "events": [
     "events/deepfake-models-after-takedown/0001-draft.json",
-    "events/deepfake-models-after-takedown/0002-review.json"
+    "events/deepfake-models-after-takedown/0002-review.json",
+    "events/deepfake-models-after-takedown/0003-rewrite.json"
   ],
   "findings": {
     "09a5e513c609453fd01a": {
@@ -293,6 +294,8 @@
       "evidence": "All plotted values are correct, but the paper says only 99.3% of the 34,439 were removed, so labelling the whole population as removed conflicts with the chart's own first bar. Describing them as models the site hosted before its takedown would match.",
       "flaggedAt": "2026-12-16T06:18:13.276000Z",
       "id": "09a5e513c609453fd01a",
+      "rewrite": "events/deepfake-models-after-takedown/0003-rewrite.json",
+      "rewrittenAt": "2026-12-16T06:19:27.434000Z",
       "source": "https://arxiv.org/abs/2612.23104",
       "verdict": "partly"
     },
@@ -301,6 +304,8 @@
       "evidence": "The Oxford authorship and the 83.5% hash-identical mirror figure are correct. But the 34,439 models are the population of Celeb-tagged models hosted on Civitai before the takedown, and the paper finds only 99.3% of them were removed, so 'a site removed' overstates it. Wording such as 'models a site hosted before its 2025 takedown' would match the source.",
       "flaggedAt": "2026-12-16T06:18:13.276000Z",
       "id": "17990baa20c4d884675d",
+      "rewrite": "events/deepfake-models-after-takedown/0003-rewrite.json",
+      "rewrittenAt": "2026-12-16T06:19:27.434000Z",
       "source": "https://arxiv.org/abs/2612.23104",
       "verdict": "partly"
     },
@@ -309,6 +314,8 @@
       "evidence": "The paper follows 34,439 models tagged Celeb on Civitai before the takedown, and reports that 99.3% of them are no longer on Civitai, with 89.3% of the removed ones recorded as deleted on 23 May 2025. Saying all 34,439 were taken down in May 2025 contradicts the story's own next sentence that the site no longer hosts 99.3% of them.",
       "flaggedAt": "2026-12-16T06:18:13.276000Z",
       "id": "d5c0cbd47a4c0fa7f341",
+      "rewrite": "events/deepfake-models-after-takedown/0003-rewrite.json",
+      "rewrittenAt": "2026-12-16T06:19:27.434000Z",
       "source": "https://arxiv.org/abs/2612.23104",
       "verdict": "partly"
     },
@@ -317,6 +324,8 @@
       "evidence": "Authors, title and link are correct and three bars derive from Table 1, but the 99.3% bar comes from section 4.1, not Table 1, so the credit should name both.",
       "flaggedAt": "2026-12-16T06:18:13.276000Z",
       "id": "e5a3d3de4f757fbd6bc8",
+      "rewrite": "events/deepfake-models-after-takedown/0003-rewrite.json",
+      "rewrittenAt": "2026-12-16T06:19:27.434000Z",
       "source": "https://arxiv.org/abs/2612.23104",
       "verdict": "partly"
     }

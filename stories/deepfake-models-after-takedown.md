@@ -1,14 +1,14 @@
 # Most deepfake models removed in a 2025 takedown are still listed online, study finds
 
-Oxford researchers traced 34,439 deepfake models a site removed in 2025: identical copies of 83.5% were still listed on other hosts.
+Oxford researchers traced 34,439 deepfake models a site hosted before its 2025 takedown: identical copies of 83.5% were still listed on other hosts.
 
-Removing deepfake models from one website did not remove them from the internet, a new audit by researchers at the University of Oxford finds. In [The Deepfake Hydra](https://arxiv.org/abs/2612.23104), posted on 14 December 2026, Will Hawkins, Chris Russell and Brent Mittelstadt followed 34,439 models that the model-sharing site Civitai took down in May 2025. The site no longer hosts 99.3% of them. But 98.9% were still listed somewhere online, and an identical copy of 83.5% was listed on at least one other host.
+Removing deepfake models from one website did not remove them from the internet, a new audit by researchers at the University of Oxford finds. In [The Deepfake Hydra](https://arxiv.org/abs/2612.23104), posted on 14 December 2026, Will Hawkins, Chris Russell and Brent Mittelstadt followed 34,439 models that the model-sharing site Civitai hosted before it took down such models in May 2025. The site no longer hosts 99.3% of them. But 98.9% were still listed somewhere online, and an identical copy of 83.5% was listed on at least one other host.
 
-A deepfake model here is a small add-on file that teaches an image generator to produce pictures of one specific, real person. The authors write that the removed models were designed to generate images of identifiable people, "mostly women". Because such files run on a user's own computer, they can bypass the safety filters of online image services. The authors write that many of the models were used or intended for intimate images made without consent.
+A deepfake model here is a small add-on file that teaches an image generator to produce pictures of one specific, real person. The authors write that the models were designed to generate images of identifiable people, "mostly women". Because such files run on a user's own computer, they can bypass the safety filters of online image services. The authors write that many of the models were used or intended for intimate images made without consent.
 
 ## What the audit found
 
-The researchers did not download any model or view any image these models produced, the paper's ethics statement says. They worked from file fingerprints, called hashes: a short code computed from a file's exact bytes, so two files with the same hash are identical. An independent archive that tracks model files by hash led them to 50,767 copies of the removed models on other hosts. For 61.1% of the models they found a single copy, while two models each had more than 100.
+The researchers did not download any model or view any image these models produced, the paper's ethics statement says. They worked from file fingerprints, called hashes: a short code computed from a file's exact bytes, so two files with the same hash are identical. An independent archive that tracks model files by hash led them to 50,767 copies of the models on other hosts. For 61.1% of the models they found a single copy, while two models each had more than 100.
 
 On the one large hub where every copy could be checked, live copies of 6,429 models remained in October 2026, 18.7% of the total. Copies shared privately are invisible to this method, so the authors call their counts lower bounds.
 

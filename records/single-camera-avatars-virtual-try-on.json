@@ -1,8 +1,252 @@
 {
-  "assessments": [],
+  "assessments": [
+    {
+      "checkedAt": "2026-12-15T12:14:33.243000Z",
+      "claim": "One video or photo becomes a try-on avatar with clothes that move as cloth",
+      "evidence": "The paper reconstructs a disentangled clothed avatar from a monocular video or a single image and drives the garment with a physics-based cloth simulator for try-on and new poses.",
+      "id": "544e0c0dcebba219f38c",
+      "source": "https://arxiv.org/pdf/2610.34223v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T12:14:33.243000Z",
+      "claim": "A TVCG paper rebuilds a person and their clothes as separate layers from one camera, then fills unseen areas with AI-generated video frames.",
+      "evidence": "The paper is accepted at IEEE TVCG, uses a double-layer body and garment representation from single-camera input, and supervises unseen regions with sequences from a human animation generator.",
+      "id": "252af12da9fd87dea525",
+      "source": "https://arxiv.org/pdf/2610.34223v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T12:14:33.243000Z",
+      "claim": "The prospective Berlin publication date is 16 December 2026.",
+      "evidence": "The process page says calendar publication dates follow the story byline, and its Berlin masthead reads Tuesday, 15 December 2026, so a byline of 16 December 2026 is the next day's planned date.",
+      "id": "9f8dd1f0e3e1bcfde60b",
+      "source": "https://uncanny.news/process/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T12:14:33.243000Z",
+      "claim": "The paper was posted to arXiv on 25 October 2026.",
+      "evidence": "The arXiv listing shows version 1 submitted on 25 Oct 2026, and the PDF margin stamp reads arXiv:2610.34223v1, 25 Oct 2026.",
+      "id": "ff220ad30d3e5b10d87a",
+      "source": "https://arxiv.org/abs/2610.34223v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T12:14:33.243000Z",
+      "claim": "A short video or a single photo is enough to build a moving 3D avatar whose clothes can be removed and put on another avatar.",
+      "evidence": "The paper reconstructs avatars from a monocular video or a single image and demonstrates virtual try-on by transferring reconstructed garments between subjects, for example from chh to f3c.",
+      "id": "9e3a94390536fc238ad5",
+      "source": "https://arxiv.org/pdf/2610.34223v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T12:14:33.243000Z",
+      "claim": "The paper is by six researchers at the University of Science and Technology of China.",
+      "evidence": "Six authors are listed, and the affiliation footnote places all of them in schools of the University of Science and Technology of China.",
+      "id": "645d9ce2757b0c0ada12",
+      "source": "https://arxiv.org/pdf/2610.34223v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T12:14:33.243000Z",
+      "claim": "The authors are Honghu Chen, Bo Peng, Jun Xiang, Jingtao Zhou, Xujing Chen and Juyong Zhang.",
+      "evidence": "The arXiv listing and the PDF give these six names in this order.",
+      "id": "c6783b61e8d015b0519d",
+      "source": "https://arxiv.org/abs/2610.34223v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T12:14:33.243000Z",
+      "claim": "The paper is titled Single Camera based Simulation and Try-on Ready Avatar Modeling.",
+      "evidence": "The arXiv listing and the PDF carry this exact title.",
+      "id": "0b9a2b578bfb86cc8922",
+      "source": "https://arxiv.org/abs/2610.34223v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T12:14:33.243000Z",
+      "claim": "The arXiv listing says the paper was accepted by IEEE Transactions on Visualization and Computer Graphics, which lists it under the same title.",
+      "evidence": "The arXiv comments field reads Accepted by IEEE TVCG. The DOI resolves to an IEEE Xplore record whose registered metadata gives the same title, the same six authors and the journal IEEE Transactions on Visualization and Computer Graphics.",
+      "id": "139b8a1b7e14eec31e3b",
+      "source": "https://doi.org/10.1109/tvcg.2026.3747982",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T12:14:33.243000Z",
+      "claim": "The garment is a separate layer moved by a cloth simulator, so a skirt swings with leg movement instead of being dragged along.",
+      "evidence": "The garment mesh is simulated with a pretrained cloth simulator, and the paper contrasts this with skinning-based animation in which a skirt strictly follows the leg bones and stretches unnaturally.",
+      "id": "6646a3e7ea6a8505b94f",
+      "source": "https://arxiv.org/pdf/2610.34223v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T12:14:33.243000Z",
+      "claim": "Parts the camera never saw are filled in with frames from an AI video generator.",
+      "evidence": "The method generates human animation sequences in key poses and generated body data to supply information for invisible or occluded regions.",
+      "id": "7fb82660aacfdaf78e63",
+      "source": "https://arxiv.org/pdf/2610.34223v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T12:14:33.243000Z",
+      "claim": "Most single-camera methods treat body and clothing as one surface, which makes outfits hard to swap and loose clothes like skirts look wrong in unseen poses.",
+      "evidence": "The paper says existing monocular methods typically represent the clothed human as a single layer, causing problems when changing clothing or in unseen poses, and shows skirt artifacts for a skinning-based baseline.",
+      "id": "b16ccda6c8ff463614c3",
+      "source": "https://arxiv.org/pdf/2610.34223v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T12:14:33.243000Z",
+      "claim": "The method builds separate body and garment meshes covered with small flat coloured discs that are rendered into the image.",
+      "evidence": "The method anchors 2D Gaussian splats, which are flat coloured primitives, on the faces of separate body and clothing template meshes and renders them into the final image.",
+      "id": "b1e49a79ebbc651cadae",
+      "source": "https://arxiv.org/pdf/2610.34223v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T12:14:33.243000Z",
+      "claim": "A single camera leaves parts of body and clothes unseen, such as the back, and a generator animating the input person into new poses fills those gaps.",
+      "evidence": "The paper describes large invisible regions for single-image input and occluded regions for video, and generates 360-degree and key-pose sequences of the input person to cover them.",
+      "id": "7d6b4fe05f1307514ef7",
+      "source": "https://arxiv.org/pdf/2610.34223v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T12:14:33.243000Z",
+      "claim": "After comparing several generators, the authors used Viggle, an online AI video tool.",
+      "evidence": "The paper compares Jimeng, Wan2.2-Animate and Viggle and says the relatively robust Viggle was chosen; its reference points to the Viggle AI web platform.",
+      "id": "34d52eb8df153d68ba45",
+      "source": "https://arxiv.org/pdf/2610.34223v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T12:14:33.243000Z",
+      "claim": "Generated frames do not match exactly, so the method handles pose and shape differences separately from colour and lighting differences and corrects each.",
+      "evidence": "The paper splits generated-data inconsistency into geometric parts (shape and pose) and appearance parts (style drift and shading) and adds a correction for each.",
+      "id": "d2af850da250689604ca",
+      "source": "https://arxiv.org/pdf/2610.34223v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T12:14:33.243000Z",
+      "claim": "A pretrained cloth simulator called ContourCraft moves the garment during animation or when dressed in another person's clothes.",
+      "evidence": "The paper uses the pretrained ContourCraft model for physical simulation in novel-pose animation and virtual try-on.",
+      "id": "9ba3676a546d19c469c3",
+      "source": "https://arxiv.org/pdf/2610.34223v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T12:14:33.243000Z",
+      "claim": "The authors write that no public real-world dataset exists for testing virtual try-on from a single camera.",
+      "evidence": "The dataset section states that there are no publicly available real datasets for evaluating virtual try-on quality from monocular videos.",
+      "id": "164fc6caf67d25ab23d1",
+      "source": "https://arxiv.org/pdf/2610.34223v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T12:14:33.243000Z",
+      "claim": "They used five people from three public datasets, two of them wearing skirts.",
+      "evidence": "The experiments use three subjects from People Snapshot and one each from SelfRecon and REC-MV, and the paper says the latter two wear skirts.",
+      "id": "855992f64d5816482f8b",
+      "source": "https://arxiv.org/pdf/2610.34223v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T12:14:33.243000Z",
+      "claim": "Against iHuman and PICA from video, the method scored best on all three image-quality measures.",
+      "evidence": "Rechecking all 15 cells of Table I, the method has the highest PSNR and SSIM and the lowest LPIPS for every subject, and the text says it is best on all metrics.",
+      "id": "fc0b27784c9eeb6538e7",
+      "source": "https://arxiv.org/pdf/2610.34223v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T12:14:33.243000Z",
+      "claim": "From a single photo it beat the two compared methods on all measures.",
+      "evidence": "Rechecking all 15 cells of Table II, the method beats MimicMotion and one-shot ExAvatar on PSNR, SSIM and LPIPS for every subject.",
+      "id": "cdb9a21caac5049d111e",
+      "source": "https://arxiv.org/pdf/2610.34223v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T12:14:33.243000Z",
+      "claim": "The user study had 49 valid questionnaires, with each participant judging seven pairs of new-pose animations from this method and iHuman.",
+      "evidence": "Section IV-F and Table III report 49 valid questionnaires and seven sequence pairs per participant comparing iHuman with the new method.",
+      "id": "a6c8d22227c35c82b0e8",
+      "source": "https://arxiv.org/pdf/2610.34223v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T12:14:33.243000Z",
+      "claim": "The paper does not say who the participants were.",
+      "evidence": "The user-study section gives counts and questions but no description of participant recruitment or background.",
+      "id": "5dc5dedaa6611992919d",
+      "source": "https://arxiv.org/pdf/2610.34223v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T12:14:33.243000Z",
+      "claim": "The method was preferred in 332 of 343 clarity judgments (96.79 percent) and 334 of 341 clothing-motion judgments (97.95 percent).",
+      "evidence": "Table III and the text give 332 of 343 and 334 of 341. Recomputed, the shares are 96.79 and 97.95 percent.",
+      "id": "e878cb1da2c18e5ebcc6",
+      "source": "https://arxiv.org/pdf/2610.34223v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T12:14:33.243000Z",
+      "claim": "Training takes about 10 hours on one RTX 3090 for a standard sequence, plus about an hour of cloth fitting for video input, and animation runs at about 4 frames per second.",
+      "evidence": "The implementation details give about 10 hours on a single RTX 3090 for a standard sequence, an additional 1 hour of physical fitting for video inputs, and about 4 fps for animation with simulation.",
+      "id": "0a1cc63bd6f6e87f1ebc",
+      "source": "https://arxiv.org/pdf/2610.34223v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T12:14:33.243000Z",
+      "claim": "Errors from off-the-shelf pose, segmentation and generation tools can propagate, and the alignment step \"cannot fully correct semantically incorrect hallucinations in completely unseen regions\".",
+      "evidence": "The limitations section names errors in pose estimation, segmentation and generated unseen regions that may propagate, and contains the quoted phrase verbatim.",
+      "id": "e5e20a3d305f91bcebbd",
+      "source": "https://arxiv.org/pdf/2610.34223v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T12:14:33.243000Z",
+      "claim": "Fitted cloth behaviour is not guaranteed to match the real fabric, and multi-layer outfits can show garments passing through each other.",
+      "evidence": "The paper says fidelity of the optimised physical parameters cannot always be guaranteed and that multi-layered apparel can show geometric inter-penetration.",
+      "id": "67bea10c0c012fefd9a3",
+      "source": "https://arxiv.org/pdf/2610.34223v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T12:14:33.243000Z",
+      "claim": "An avatar's back or the body under a garment may be a generated guess rather than recorded, even when it looks consistent.",
+      "evidence": "The method fills unseen regions and the underlying body with generated data and enforces 3D consistency, while the authors concede it cannot fully correct hallucinations in completely unseen regions.",
+      "id": "aef1a6efd788ffcf9424",
+      "source": "https://arxiv.org/pdf/2610.34223v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T12:14:33.243000Z",
+      "claim": "The lead image shows a long grey coat, a bodice over a floral skirt and a tan bodysuit on dress forms beside sewing machines and tall windows in the Metropolitan Opera's costume shop.",
+      "evidence": "The image shows these garments on dress forms with sewing machines and tall windows, and the Commons file is titled Costume shop at the Met, categorised as an interior of the Metropolitan Opera House. No person appears in it.",
+      "id": "e6c294fd8b9ef4c6c494",
+      "source": "https://commons.wikimedia.org/wiki/File:Costume_shop_at_the_Met.jpg",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T12:14:33.243000Z",
+      "claim": "The image is by Kathyasimon under CC BY-SA 4.0 via Wikimedia Commons.",
+      "evidence": "The Commons file page lists the author as Kathyasimon, own work, licensed CC BY-SA 4.0.",
+      "id": "9d8dcebbdcb63eb223c3",
+      "source": "https://commons.wikimedia.org/wiki/File:Costume_shop_at_the_Met.jpg",
+      "verdict": "supported"
+    }
+  ],
+  "checker": "Claude Opus 5.5",
+  "checkerEffort": "high",
   "events": [
     "events/single-camera-avatars-virtual-try-on/0001-draft.json",
-    "events/single-camera-avatars-virtual-try-on/0002-rewrite.json"
+    "events/single-camera-avatars-virtual-try-on/0002-rewrite.json",
+    "events/single-camera-avatars-virtual-try-on/0003-review.json"
   ],
   "findings": {},
   "originalDate": "2026-10-25",

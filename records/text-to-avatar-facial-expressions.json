@@ -488,7 +488,8 @@
     "events/text-to-avatar-facial-expressions/0002-review.json",
     "events/text-to-avatar-facial-expressions/0003-rewrite.json",
     "events/text-to-avatar-facial-expressions/0004-review.json",
-    "events/text-to-avatar-facial-expressions/0005-publication.json"
+    "events/text-to-avatar-facial-expressions/0005-publication.json",
+    "events/text-to-avatar-facial-expressions/0006-live-check.json"
   ],
   "findings": {
     "259dc845a9c99075ff23": {
@@ -522,6 +523,10 @@
       "verdict": "partly"
     }
   },
+  "firstRelease": "main-129",
+  "firstVerifiedUTC": "2026-12-16T06:36:56.046892Z",
+  "latestRelease": "main-129",
+  "latestVerifiedUTC": "2026-12-16T06:36:56.046892Z",
   "originalDate": "2026-12-15",
   "publishedDate": "2026-12-16",
   "sources": [

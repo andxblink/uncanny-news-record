@@ -1,7 +1,251 @@
 {
-  "assessments": [],
+  "assessments": [
+    {
+      "checkedAt": "2026-12-15T18:12:42.088000Z",
+      "claim": "Google's Lyria 4 can turn a person's own voice recording into an original song.",
+      "evidence": "The DeepMind post says users can start from a voice recording to generate an original song in that vocal style, and the Labs post says Flow Music users can upload a recording of themselves singing. The title reports Google's stated capability, which the body attributes to Google.",
+      "id": "66f89cd2a4525518d1c7",
+      "source": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T18:12:42.088000Z",
+      "claim": "Google says its new music model can start a song from an uploaded voice recording, with vocal uploads limited by product and region.",
+      "evidence": "The post lists starting from a voice recording among the ways to begin a track, and its footnote says availability of features including vocal uploads varies by product and region.",
+      "id": "0ea5ba1bcf70563086df",
+      "source": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T18:12:42.088000Z",
+      "claim": "The prospective Berlin publication date is 16 December 2026.",
+      "evidence": "The story byline sets the publication date to 16 December 2026, and the process page says calendar publication dates follow the story byline. This is a prospective date for the planned release.",
+      "id": "4d1e781a1b7f5398b5bb",
+      "source": "https://uncanny.news/process/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T18:12:42.088000Z",
+      "claim": "Both Google posts were published on 15 December 2026.",
+      "evidence": "The DeepMind post is dated Dec 15, 2026 and its page metadata gives a publication date of 2026-12-15; the Labs post carries the same date and metadata.",
+      "id": "a3bcc20e15e75f4b0fc0",
+      "source": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T18:12:42.088000Z",
+      "claim": "Google has released Lyria 4, an AI music model, and says it can generate an original song in the vocal style of a voice recording.",
+      "evidence": "The post introduces Lyria 4 as Google's newest music model, rolling out from that day, and says users can start from a voice recording to generate an original song in that vocal style.",
+      "id": "26822afe182dc051d6bc",
+      "source": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T18:12:42.088000Z",
+      "claim": "The DeepMind post is by Google DeepMind's Lyria Team.",
+      "evidence": "The post's byline is The Lyria Team, and it is filed under Google DeepMind.",
+      "id": "3ade7f1c953d906935f3",
+      "source": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T18:12:42.088000Z",
+      "claim": "The DeepMind post lists starting from a voice recording next to humming a melody or uploading a single vocal take, drum beat or guitar loop.",
+      "evidence": "The section on audio references names uploading a single stem such as a drum beat, guitar loop, synth line or vocal take, using a hummed melody, and starting from a voice recording, with the quoted wording matching.",
+      "id": "56aafa146568c4dad351",
+      "source": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T18:12:42.088000Z",
+      "claim": "A footnote says availability of certain features, including vocal uploads, varies by product and region.",
+      "evidence": "Footnote 3, attached to the voice recording sentence, reads that availability of certain features, including vocal uploads, varies by product and region.",
+      "id": "889abcc5b05ff5d47f9e",
+      "source": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T18:12:42.088000Z",
+      "claim": "The second post is by Myriam Hamed Torres of Google DeepMind and Seth Forsgren of Google Flow Music.",
+      "evidence": "The Labs post is bylined Myriam Hamed Torres, Senior Product Manager at Google DeepMind, and Seth Forsgren, Group Product Manager at Google Flow Music.",
+      "id": "fcf31b6e19f32f7a1696",
+      "source": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T18:12:42.088000Z",
+      "claim": "Flow Music users can now upload a recording of themselves singing or playing an instrument to use as an audio reference.",
+      "evidence": "The Labs post uses this wording verbatim.",
+      "id": "0413d6f590ae7e8c6e22",
+      "source": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T18:12:42.088000Z",
+      "claim": "Google calls Flow Music its home for musicians.",
+      "evidence": "The Labs post opens by calling Google Flow Music its home for musicians.",
+      "id": "56cf0903537b4790532b",
+      "source": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T18:12:42.088000Z",
+      "claim": "The Labs post's footnote says availability of vocal uploads varies by region, and neither post names the regions.",
+      "evidence": "The Labs footnote reads that availability of vocal uploads varies by region. Neither post lists any specific region.",
+      "id": "06ff79880b1f39a9ad15",
+      "source": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T18:12:42.088000Z",
+      "claim": "According to the DeepMind post, Lyria 4 is available today in Flow Music.",
+      "evidence": "The availability list describes Google Flow Music as a studio environment available today.",
+      "id": "b38561ef9d684e0dd9f2",
+      "source": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T18:12:42.088000Z",
+      "claim": "Developers reach Lyria 4 through the Gemini API and the Music Playground in Google AI Studio, where uploads are instrumental only and vocal uploads are coming soon.",
+      "evidence": "The availability list names the Gemini API and the Music Playground in Google AI Studio with instrumental uploads and vocal uploads coming soon. Footnote 1 says uploads with vocals are not permitted on the API.",
+      "id": "a87ce18f5613943f4c93",
+      "source": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T18:12:42.088000Z",
+      "claim": "In the Gemini app, Lyria 4 is rolling out as an early preview for eligible Google AI Ultra subscribers with audio uploads, with editing and broader access in the coming months.",
+      "evidence": "The post says the Gemini app rollout is an early preview for eligible Google AI Ultra subscribers with audio uploads, and that editing capabilities and broader access will follow in the coming months.",
+      "id": "47592cda61ff481f7e13",
+      "source": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T18:12:42.088000Z",
+      "claim": null,
+      "evidence": null,
+      "id": "cb71209ceab7552e8175",
+      "source": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T18:12:42.088000Z",
+      "claim": "On YouTube, Lyria 4 is rolling out in Dream Track for Shorts and soon in Studio.",
+      "evidence": "The post says Lyria 4 in Dream Track is rolling out now in Shorts and soon in Studio.",
+      "id": "fc77760f2a9f596f268e",
+      "source": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T18:12:42.088000Z",
+      "claim": "Lyria 4 can make covers that keep the original vocals while replacing the backing music, and turn a hummed melody or vocal riff into an instrument part.",
+      "evidence": "The post describes covers that preserve the vocals while replacing the backing arrangement, and transforming a hummed melody or vocal riff into an instrument.",
+      "id": "e891f234381f9f278c00",
+      "source": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T18:12:42.088000Z",
+      "claim": "Lyric translation moves a chorus or full song into languages including English, Spanish, French, Italian, Portuguese and Japanese while keeping the singer's vocal timbre, melody and rhythmic cadence intact.",
+      "evidence": "The post names exactly these six languages and the quoted phrase matches its wording.",
+      "id": "bf46dede19c05b6a5f06",
+      "source": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T18:12:42.088000Z",
+      "claim": "Timbre is the tone colour that makes one voice sound different from another.",
+      "evidence": "This is a standard definition: timbre is the perceived quality that distinguishes sounds of the same pitch and loudness, such as different voices.",
+      "id": "662a72a3e835f61fe232",
+      "source": "https://en.wikipedia.org/wiki/Timbre",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T18:12:42.088000Z",
+      "claim": "Tracks can run up to five minutes.",
+      "evidence": "The post says tracks render at lengths up to five minutes.",
+      "id": "194d771b29cb44da9ab2",
+      "source": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T18:12:42.088000Z",
+      "claim": "Google names lyric pronunciation in certain languages as an area that is still improving.",
+      "evidence": "The limitations paragraph lists lyric pronunciation across certain languages among areas that are still improving.",
+      "id": "2618009582e1a7d4189e",
+      "source": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T18:12:42.088000Z",
+      "claim": "Neither post reports an independent test or says how closely generated singing matches the voice on the uploaded recording.",
+      "evidence": "Neither post reports a measured or independent evaluation; the DeepMind post only introduces quotes from musicians who tested the model, and the Labs post describes partner artists' use. Neither gives any measure of how closely output matches an uploaded voice.",
+      "id": "64c88cba48c20681b662",
+      "source": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T18:12:42.088000Z",
+      "claim": "Both posts say every track Lyria 4 generates or edits carries an imperceptible SynthID audio watermark that anyone can check in the Gemini app or at Google's SynthID detection portal.",
+      "evidence": "Both the Labs and DeepMind posts contain the same sentence: every generated or edited track carries an imperceptible SynthID audio watermark, which anyone can check using audio verification in the Gemini app or at the SynthID detection portal.",
+      "id": "b1cbb13b01dc8c36cfb0",
+      "source": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T18:12:42.088000Z",
+      "claim": "Google says the model was trained on materials that YouTube and Google has a right to use under its terms of service, partner agreements and applicable law.",
+      "evidence": "The quoted wording appears verbatim in both posts.",
+      "id": "33b6225ac07d9e463952",
+      "source": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T18:12:42.088000Z",
+      "claim": "If a prompt names an artist, the model takes it as broad inspiration, and on the Gemini API prompts referencing certain artists or songs are blocked.",
+      "evidence": "The DeepMind post says a named artist is taken as broad inspiration, and its footnote 4 says that on the Gemini API prompts referencing certain artists or songs are blocked.",
+      "id": "d8b0d77a49ceeb54bed0",
+      "source": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T18:12:42.088000Z",
+      "claim": "Google filters outputs against existing content, and its terms and prohibited use policies forbid violating others' intellectual property and privacy rights.",
+      "evidence": "The post says Google employs filters to check outputs against existing content and that users must follow the Terms of Service and Gen AI prohibited use policies, which prohibit violating others' intellectual property and privacy rights.",
+      "id": "216f46de245d1989a499",
+      "source": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T18:12:42.088000Z",
+      "claim": "The posts do not describe any check that an uploaded voice belongs to the person uploading it.",
+      "evidence": "Neither post's full text describes consent or identity verification for uploaded voice recordings; the safeguards named are the watermark, artist prompt handling, output filters and usage policies.",
+      "id": "fb0a290042e5611370a0",
+      "source": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T18:12:42.088000Z",
+      "claim": "The lead image shows a studio condenser microphone in a shock mount beside a round pop filter, lit from the side against a black background.",
+      "evidence": "The image shows a side-lit condenser microphone in a shock mount next to a round pop filter on black. The Commons description calls it a modern condenser microphone and popup filter.",
+      "id": "f5b300fc9862e54e82f0",
+      "source": "https://commons.wikimedia.org/wiki/File:Microphone_And_Popup_Filter_(43271978552).jpg",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-15T18:12:42.088000Z",
+      "claim": "The image is by Dejan Krsmanovic, licensed CC BY 2.0, via Wikimedia Commons.",
+      "evidence": "The Commons file page names Dejan Krsmanovic as author and gives the licence as CC BY 2.0.",
+      "id": "51b0fdae11a902b0e988",
+      "source": "https://commons.wikimedia.org/wiki/File:Microphone_And_Popup_Filter_(43271978552).jpg",
+      "verdict": "supported"
+    }
+  ],
+  "checker": "Claude Opus 5.5",
+  "checkerEffort": "high",
   "events": [
-    "events/google-lyria-4-voice-recording-songs/0001-draft.json"
+    "events/google-lyria-4-voice-recording-songs/0001-draft.json",
+    "events/google-lyria-4-voice-recording-songs/0002-review.json"
   ],
   "findings": {},
   "originalDate": "2026-12-15",

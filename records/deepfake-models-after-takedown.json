@@ -1,9 +1,326 @@
 {
-  "assessments": [],
-  "events": [
-    "events/deepfake-models-after-takedown/0001-draft.json"
+  "assessments": [
+    {
+      "checkedAt": "2026-12-16T06:18:13.276000Z",
+      "claim": "Most deepfake models removed in a 2025 takedown are still listed online, study finds",
+      "evidence": "The paper reports that 98.9% of the 34,439 studied models remain indexed online after Civitai's 2025 removal action, so 'most ... still listed online' matches its headline finding.",
+      "id": "487c22df55c2d9c69466",
+      "source": "https://arxiv.org/abs/2612.23104",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-16T06:18:13.276000Z",
+      "claim": "Oxford researchers traced 34,439 deepfake models a site removed in 2025: identical copies of 83.5% were still listed on other hosts.",
+      "evidence": "The Oxford authorship and the 83.5% hash-identical mirror figure are correct. But the 34,439 models are the population of Celeb-tagged models hosted on Civitai before the takedown, and the paper finds only 99.3% of them were removed, so 'a site removed' overstates it. Wording such as 'models a site hosted before its 2025 takedown' would match the source.",
+      "id": "17990baa20c4d884675d",
+      "source": "https://arxiv.org/abs/2612.23104",
+      "verdict": "partly"
+    },
+    {
+      "checkedAt": "2026-12-16T06:18:13.276000Z",
+      "claim": "The prospective Berlin publication date is 16 December 2026.",
+      "evidence": "The story's publication date is set to 16 December 2026, which matches the planned Berlin publication day. The process page describing the release workflow is reachable.",
+      "id": "50218d1a23d28ac62884",
+      "source": "https://uncanny.news/process/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-16T06:18:13.276000Z",
+      "claim": "The paper was posted on arXiv on 14 December 2026.",
+      "evidence": "The arXiv record shows the paper as submitted on 14 December 2026, version 1, matching the original date and the date given in the text.",
+      "id": "767d664e0ad81102604d",
+      "source": "https://arxiv.org/abs/2612.23104",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-16T06:18:13.276000Z",
+      "claim": "The Deepfake Hydra is by Will Hawkins, Chris Russell and Brent Mittelstadt, researchers at the University of Oxford.",
+      "evidence": "The paper lists all three authors with a University of Oxford affiliation, and the title matches.",
+      "id": "39dc24f83937698845e8",
+      "source": "https://arxiv.org/abs/2612.23104",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-16T06:18:13.276000Z",
+      "claim": "The authors followed 34,439 models that Civitai took down in May 2025.",
+      "evidence": "The paper follows 34,439 models tagged Celeb on Civitai before the takedown, and reports that 99.3% of them are no longer on Civitai, with 89.3% of the removed ones recorded as deleted on 23 May 2025. Saying all 34,439 were taken down in May 2025 contradicts the story's own next sentence that the site no longer hosts 99.3% of them.",
+      "id": "d5c0cbd47a4c0fa7f341",
+      "source": "https://arxiv.org/abs/2612.23104",
+      "verdict": "partly"
+    },
+    {
+      "checkedAt": "2026-12-16T06:18:13.276000Z",
+      "claim": "Civitai no longer hosts 99.3% of the models.",
+      "evidence": "Section 4.1 and the abstract state that 99.3% of the 34,439 models are no longer available on Civitai.",
+      "id": "dc89bcae40846d81f284",
+      "source": "https://arxiv.org/abs/2612.23104",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-16T06:18:13.276000Z",
+      "claim": "98.9% of the models were still listed somewhere online.",
+      "evidence": "The abstract states that 98.9% of the deepfake models remain indexed online; Table 1 shows 380 models (1.1%) with no known copy.",
+      "id": "8c9671a715427ba2fdfa",
+      "source": "https://arxiv.org/abs/2612.23104",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-16T06:18:13.276000Z",
+      "claim": "An identical copy of 83.5% of the models was listed on at least one other host.",
+      "evidence": "Section 4.2 reports that a hash-identical mirror could be identified for 83.5% (28,747) of the models, which equals the two top rows of Table 1.",
+      "id": "df794d099f874045e324",
+      "source": "https://arxiv.org/abs/2612.23104",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-16T06:18:13.276000Z",
+      "claim": "A deepfake model here is a small add-on file, such as an adapter, that makes an image generator produce pictures of one specific real person.",
+      "evidence": "The paper defines deepfake models as fine-tuned identity-seeking weights such as LoRA adapters or textual inversion embeddings, trained on depictions of specific individuals and combined with a base model.",
+      "id": "cd8a090e0808e71a3950",
+      "source": "https://arxiv.org/abs/2612.23104",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-16T06:18:13.276000Z",
+      "claim": "The authors write that the removed models were designed to generate images of identifiable people, 'mostly women'.",
+      "evidence": "The abstract says the removed model weights were designed to generate images of specific identifiable people, 'mostly women'; the quotation and its attribution are accurate.",
+      "id": "0c21d41a16df6737e385",
+      "source": "https://arxiv.org/abs/2612.23104",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-16T06:18:13.276000Z",
+      "claim": "Because such files run on a user's own computer, they can bypass the safety filters of online image services.",
+      "evidence": "The introduction says open-weights models can bypass the inference-time controls of hosted AI platforms because the weights run locally on user hardware.",
+      "id": "0b0a3de6651ea9136026",
+      "source": "https://arxiv.org/abs/2612.23104",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-16T06:18:13.276000Z",
+      "claim": "The authors write that many of the models were used or intended for intimate images made without consent.",
+      "evidence": "The ethics statement describes the models as many targeting women and many used or intended for non-consensual intimate imagery.",
+      "id": "65726693e06476ca11fe",
+      "source": "https://arxiv.org/abs/2612.23104",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-16T06:18:13.276000Z",
+      "claim": "The researchers did not download any model or view any image the models produced, per the ethics statement.",
+      "evidence": "The ethics statement says the team did not download any model file or generate or view any image produced by these models, and collected only metadata.",
+      "id": "53af3542fa1bee9174c2",
+      "source": "https://arxiv.org/abs/2612.23104",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-16T06:18:13.276000Z",
+      "claim": "The study worked from file hashes, where matching hashes mean identical files.",
+      "evidence": "The method relies on SHA-256 hashes indexed by CivArchive, and the paper says a copy appears in that index only if the file's bytes are identical.",
+      "id": "388f9ffdc12879a17942",
+      "source": "https://arxiv.org/abs/2612.23104",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-16T06:18:13.276000Z",
+      "claim": "An independent archive that tracks model files by hash led the researchers to 50,767 copies on other hosts.",
+      "evidence": "The paper describes CivArchive as an independent archive that locates copies by SHA-256 hash and reports 50,767 mirrors of the studied models in total.",
+      "id": "f8ef6feed14fc1bd66f5",
+      "source": "https://arxiv.org/abs/2612.23104",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-16T06:18:13.276000Z",
+      "claim": "For 61.1% of the models a single copy was found, and two models each had more than 100.",
+      "evidence": "Section 4.2 and Table 3 report 21,030 models (61.1%) with exactly one mirror and two models with 100 or more mirrors.",
+      "id": "a7492d18f91a9280367f",
+      "source": "https://arxiv.org/abs/2612.23104",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-16T06:18:13.276000Z",
+      "claim": "On Hugging Face, where every copy could be checked, live copies of 6,429 models (18.7%) remained in October 2026.",
+      "evidence": "All 21,379 Hugging Face mirrors were probed; 6,429 models (18.7%) had at least one live verified copy. Data was collected between 10 and 12 October 2026.",
+      "id": "07bed05717a716062cc4",
+      "source": "https://arxiv.org/abs/2612.23104",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-16T06:18:13.276000Z",
+      "claim": "Copies shared privately are invisible to the method, so the authors call their counts lower bounds.",
+      "evidence": "The limitations section says privately shared copies and uncrawled hosts are invisible and that the mirror count should be treated as a lower bound; the 18.7% is also called a lower bound.",
+      "id": "9c560da5b4d0e9ef8f36",
+      "source": "https://arxiv.org/abs/2612.23104",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-16T06:18:13.276000Z",
+      "claim": "On 4 August 2025, 4,440 copies across 34 repositories were recorded as removed, shortly after a news report on such models on Hugging Face.",
+      "evidence": "Sections 4.4 and 5.2 and Appendix D report 4,440 deletion records on a single day, 4 August 2025, across 34 repositories, shortly after a 404 Media report on deepfake models hosted there.",
+      "id": "a081084c2ae5aaff2006",
+      "source": "https://arxiv.org/abs/2612.23104",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-16T06:18:13.276000Z",
+      "claim": "For models with at least one copy removed, 82.8% had no live copy left on Hugging Face.",
+      "evidence": "Section 4.4 states that for models where at least one mirror was removed, 82.8% no longer had a single live copy on Hugging Face.",
+      "id": "1684a3bea08aff2a5a75",
+      "source": "https://arxiv.org/abs/2612.23104",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-16T06:18:13.276000Z",
+      "claim": "Since that sweep, 2,395 further copies were uploaded and 134 more were flagged as removed.",
+      "evidence": "Section 4.4 reports 2,395 mirrors uploaded since the initial sweep and 134 additional mirrors flagged as removed in the same period.",
+      "id": "35f6941c072799f88153",
+      "source": "https://arxiv.org/abs/2612.23104",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-16T06:18:13.276000Z",
+      "claim": "In a sample of 579 models, a name search found a repository holding the model in the first 100 results for 4%.",
+      "evidence": "Section 4.4 and Appendix E report that for a random sample of 579 models, a repository with a live mirror appeared in the first 100 search results in 4.0% of cases.",
+      "id": "717a8a22c50f2154418b",
+      "source": "https://arxiv.org/abs/2612.23104",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-16T06:18:13.276000Z",
+      "claim": "The authors argue this puts the burden on the people depicted, who would have to find and report every copy.",
+      "evidence": "Sections 4.4 and 5.3 say the current approach leaves the burden on depicted individuals, who would have to locate and report every copy across hosts.",
+      "id": "b37dff7c92b30a834f71",
+      "source": "https://arxiv.org/abs/2612.23104",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-16T06:18:13.276000Z",
+      "claim": "The main remedy is a shared cross-platform hash list of known deepfake models, checked at upload and in regular sweeps.",
+      "evidence": "Section 5.3 proposes cross-platform hash lists checked at upload and run periodically against existing repositories.",
+      "id": "b9ae0c1338d3085a7cd8",
+      "source": "https://arxiv.org/abs/2612.23104",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-16T06:18:13.276000Z",
+      "claim": "The paper compares this with hash-sharing against child sexual abuse material, terrorist content and non-consensual intimate images.",
+      "evidence": "The paper cites established hash-matching practice for NCII images, child sexual abuse material and terrorist content, naming NCMEC, GIFCT and StopNCII.",
+      "id": "27c76536f90baa0bc42a",
+      "source": "https://arxiv.org/abs/2612.23104",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-16T06:18:13.276000Z",
+      "claim": "Changing a single byte defeats an exact hash, so the authors call the list 'a floor for action' rather than a complete solution.",
+      "evidence": "Section 5.3 says exact hashes can be evaded by changing a single byte and that hash lists should be understood as 'a floor for action' rather than a complete solution.",
+      "id": "be4551d71ea889ada1a6",
+      "source": "https://arxiv.org/abs/2612.23104",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-16T06:18:13.276000Z",
+      "claim": "The list should be run by an independent body with published criteria, appeals, a self-submission route and transparency reports, and should not be public.",
+      "evidence": "Section 5.3 lists exactly these governance features and says the list itself should not be public.",
+      "id": "8ced7a9cb836f1f88de6",
+      "source": "https://arxiv.org/abs/2612.23104",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-16T06:18:13.276000Z",
+      "claim": "Platforms need not wait for new laws, the authors say.",
+      "evidence": "Section 5.3 opens its platform proposal with the statement that platforms do not need to wait for legislation to arrive.",
+      "id": "fa314c2543c068b0d6e5",
+      "source": "https://arxiv.org/abs/2612.23104",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-16T06:18:13.276000Z",
+      "claim": "Hugging Face's content policy restricts 'Sexual Content used for harassment, bullying, or created without explicit consent', but does not expressly address models built to reproduce a real person's likeness.",
+      "evidence": "The live policy, effective 10 April 2025, contains the quoted line word for word and has no provision on models of a real person's likeness; the paper makes the same observation.",
+      "id": "03a834931b44560b84f6",
+      "source": "https://huggingface.co/content-policy",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-16T06:18:13.276000Z",
+      "claim": "The UK offence of making or supplying a generator of purported intimate images covers programs and electronic information and has been in force since June 2026.",
+      "evidence": "Section 99 inserts an offence of making, adapting or supplying a thing for use as a generator of purported intimate images, where 'thing' includes a program and information in electronic form. The legislation page records it in force from 29 June 2026, matching the paper.",
+      "id": "0dcf13abf712af5e6e34",
+      "source": "https://www.legislation.gov.uk/ukpga/2026/20/section/99",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-16T06:18:13.276000Z",
+      "claim": "The study covers only models tagged as celebrity models on one site in January 2025, so the authors expect the real number to be far higher.",
+      "evidence": "The limitations section says the population is models tagged Celeb on one platform in January 2025 and that the number of deepfake models is likely drastically underestimated.",
+      "id": "c5f5566186bd66e2c39e",
+      "source": "https://arxiv.org/abs/2612.23104",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-16T06:18:13.276000Z",
+      "claim": "The chart plots 99.3% no longer on the original site, 98.9% still listed, 83.5% identical copy on another host and 18.7% confirmed downloadable on one hub.",
+      "evidence": "Recomputed from Table 1: (34,439 - 380) / 34,439 = 98.9%; (6,429 + 22,318) / 34,439 = 83.5%; 6,429 / 34,439 = 18.7%; 99.3% is stated in section 4.1. Bar lengths are proportional, and the note on collection dates and the lower bound matches the paper.",
+      "id": "67664a15cdedbb6ba8a8",
+      "source": "https://arxiv.org/abs/2612.23104",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-16T06:18:13.276000Z",
+      "claim": "The chart subtitle and image alt describe the 34,439 models as removed from one site in 2025.",
+      "evidence": "All plotted values are correct, but the paper says only 99.3% of the 34,439 were removed, so labelling the whole population as removed conflicts with the chart's own first bar. Describing them as models the site hosted before its takedown would match.",
+      "id": "09a5e513c609453fd01a",
+      "source": "https://arxiv.org/abs/2612.23104",
+      "verdict": "partly"
+    },
+    {
+      "checkedAt": "2026-12-16T06:18:13.276000Z",
+      "claim": "The chart credit says it uses data from Hawkins, Russell and Mittelstadt, The Deepfake Hydra, arXiv, Table 1.",
+      "evidence": "Authors, title and link are correct and three bars derive from Table 1, but the 99.3% bar comes from section 4.1, not Table 1, so the credit should name both.",
+      "id": "e5a3d3de4f757fbd6bc8",
+      "source": "https://arxiv.org/abs/2612.23104",
+      "verdict": "partly"
+    }
   ],
-  "findings": {},
+  "checker": "Claude Opus 5.5",
+  "checkerEffort": "high",
+  "events": [
+    "events/deepfake-models-after-takedown/0001-draft.json",
+    "events/deepfake-models-after-takedown/0002-review.json"
+  ],
+  "findings": {
+    "09a5e513c609453fd01a": {
+      "claim": "The chart subtitle and image alt describe the 34,439 models as removed from one site in 2025.",
+      "evidence": "All plotted values are correct, but the paper says only 99.3% of the 34,439 were removed, so labelling the whole population as removed conflicts with the chart's own first bar. Describing them as models the site hosted before its takedown would match.",
+      "flaggedAt": "2026-12-16T06:18:13.276000Z",
+      "id": "09a5e513c609453fd01a",
+      "source": "https://arxiv.org/abs/2612.23104",
+      "verdict": "partly"
+    },
+    "17990baa20c4d884675d": {
+      "claim": "Oxford researchers traced 34,439 deepfake models a site removed in 2025: identical copies of 83.5% were still listed on other hosts.",
+      "evidence": "The Oxford authorship and the 83.5% hash-identical mirror figure are correct. But the 34,439 models are the population of Celeb-tagged models hosted on Civitai before the takedown, and the paper finds only 99.3% of them were removed, so 'a site removed' overstates it. Wording such as 'models a site hosted before its 2025 takedown' would match the source.",
+      "flaggedAt": "2026-12-16T06:18:13.276000Z",
+      "id": "17990baa20c4d884675d",
+      "source": "https://arxiv.org/abs/2612.23104",
+      "verdict": "partly"
+    },
+    "d5c0cbd47a4c0fa7f341": {
+      "claim": "The authors followed 34,439 models that Civitai took down in May 2025.",
+      "evidence": "The paper follows 34,439 models tagged Celeb on Civitai before the takedown, and reports that 99.3% of them are no longer on Civitai, with 89.3% of the removed ones recorded as deleted on 23 May 2025. Saying all 34,439 were taken down in May 2025 contradicts the story's own next sentence that the site no longer hosts 99.3% of them.",
+      "flaggedAt": "2026-12-16T06:18:13.276000Z",
+      "id": "d5c0cbd47a4c0fa7f341",
+      "source": "https://arxiv.org/abs/2612.23104",
+      "verdict": "partly"
+    },
+    "e5a3d3de4f757fbd6bc8": {
+      "claim": "The chart credit says it uses data from Hawkins, Russell and Mittelstadt, The Deepfake Hydra, arXiv, Table 1.",
+      "evidence": "Authors, title and link are correct and three bars derive from Table 1, but the 99.3% bar comes from section 4.1, not Table 1, so the credit should name both.",
+      "flaggedAt": "2026-12-16T06:18:13.276000Z",
+      "id": "e5a3d3de4f757fbd6bc8",
+      "source": "https://arxiv.org/abs/2612.23104",
+      "verdict": "partly"
+    }
+  },
   "originalDate": "2026-12-14",
   "publishedDate": "2026-12-16",
   "sources": [

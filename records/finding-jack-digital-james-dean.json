@@ -1,7 +1,307 @@
 {
-  "assessments": [],
+  "assessments": [
+    {
+      "checkedAt": "2026-12-16T12:19:04.871000Z",
+      "claim": "Digital James Dean film fell apart over COVID and war, its director says.",
+      "evidence": "IndieWire reports, from its interviews with Anton Ernst, that COVID cost Finding Jack its Cyprus location and a co-director, and that the Russian effects team disbanded in early 2022 after the war began, which the article calls the death blow.",
+      "id": "3c15bc20205f26d978b0",
+      "source": "https://www.indiewire.com/news/general-news/ai-james-dean-film-collapsed-finding-jack-investigation-1235235933/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-16T12:19:04.871000Z",
+      "claim": "Anton Ernst tells IndieWire why Finding Jack, the 2019 film that was to star a computer-generated James Dean, was never made.",
+      "evidence": "The IndieWire investigation is built on interviews with Ernst about what happened to the film announced in 2019 with a CGI James Dean, and it states that the movie was never made.",
+      "id": "a17aebf8c95bc957f9e3",
+      "source": "https://www.indiewire.com/news/general-news/ai-james-dean-film-collapsed-finding-jack-investigation-1235235933/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-16T12:19:04.871000Z",
+      "claim": "The prospective Berlin publication date is 17 December 2026.",
+      "evidence": "The story frontmatter sets the publication date to 17 December 2026, which is the planned Berlin publication day for this review; the process page describing the schedule is reachable.",
+      "id": "e085cd3abc974451538a",
+      "source": "https://uncanny.news/process/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-16T12:19:04.871000Z",
+      "claim": "The IndieWire report was published on 15 December 2026.",
+      "evidence": "The IndieWire page carries a publication time of 15 December 2026, 10:00 am US Eastern (15:00 UTC), with Jason Guerrasio as author.",
+      "id": "25dffd6fb980a54a55f9",
+      "source": "https://www.indiewire.com/news/general-news/ai-james-dean-film-collapsed-finding-jack-investigation-1235235933/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-16T12:19:04.871000Z",
+      "claim": "Ernst says Finding Jack, the Vietnam War film that was to star a computer-generated James Dean, was not stopped by the online outrage over its casting.",
+      "evidence": "IndieWire says the common assumption was that the backlash killed the project, but that after the 2019 market the film kept casting, secured a location and kept testing the AI Dean, until COVID and the war ended it.",
+      "id": "797c54d2650203e3cd14",
+      "source": "https://www.indiewire.com/news/general-news/ai-james-dean-film-collapsed-finding-jack-investigation-1235235933/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-16T12:19:04.871000Z",
+      "claim": "Anton Ernst was the film's producer and co-director.",
+      "evidence": "The Hollywood Reporter says the film was directed by Ernst and Tati Golykh and that Ernst also produced it with Golykh for Magic City Films.",
+      "id": "b660109cab46942ea8c6",
+      "source": "https://www.hollywoodreporter.com/movies/movie-news/james-dean-reborn-cgi-vietnam-war-action-drama-1252703/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-16T12:19:04.871000Z",
+      "claim": "IndieWire's report is by Jason Guerrasio.",
+      "evidence": "The IndieWire article is bylined Jason Guerrasio.",
+      "id": "4363e433faefaa84711a",
+      "source": "https://www.indiewire.com/news/general-news/ai-james-dean-film-collapsed-finding-jack-investigation-1235235933/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-16T12:19:04.871000Z",
+      "claim": "Ernst tells IndieWire that the COVID pandemic and then Russia's war against Ukraine ended the project.",
+      "evidence": "IndieWire recounts Ernst's account that COVID cost the Cyprus location and Golykh, and that the war beginning in early 2022 broke up the Russian team building the digital Dean.",
+      "id": "df909a7617cd3160411d",
+      "source": "https://www.indiewire.com/news/general-news/ai-james-dean-film-collapsed-finding-jack-investigation-1235235933/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-16T12:19:04.871000Z",
+      "claim": "After years of saying little, Ernst told IndieWire he was ready to tell his side of the story.",
+      "evidence": "Guerrasio writes that Ernst gave few updates over years of requests, then said he had to tell his side of the story and was finally ready.",
+      "id": "0410d6c38117e7c7fd2b",
+      "source": "https://www.indiewire.com/news/general-news/ai-james-dean-film-collapsed-finding-jack-investigation-1235235933/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-16T12:19:04.871000Z",
+      "claim": "The Hollywood Reporter announced the film on 6 November 2019.",
+      "evidence": "The Hollywood Reporter exclusive is dated 6 November 2019 and first ran in its AFM daily issue of that day.",
+      "id": "331bb6b6c07a75cb96fc",
+      "source": "https://www.hollywoodreporter.com/movies/movie-news/james-dean-reborn-cgi-vietnam-war-action-drama-1252703/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-16T12:19:04.871000Z",
+      "claim": "Ernst and Tati Golykh were to direct it for their company Magic City Films, which had obtained the rights to use Dean's image from his family.",
+      "evidence": "The Hollywood Reporter says the film was directed by Ernst and Golykh and came from their production house Magic City Films, which obtained the rights to Dean's image from his family.",
+      "id": "a2097e8119a13fc3daee",
+      "source": "https://www.hollywoodreporter.com/movies/movie-news/james-dean-reborn-cgi-vietnam-war-action-drama-1252703/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-16T12:19:04.871000Z",
+      "claim": "Dean died in a 1955 car crash at 24.",
+      "evidence": "The Hollywood Reporter states that Dean died in a 1955 car crash at the age of 24.",
+      "id": "31ee994e3913d2e2d8d1",
+      "source": "https://www.hollywoodreporter.com/movies/movie-news/james-dean-reborn-cgi-vietnam-war-action-drama-1252703/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-16T12:19:04.871000Z",
+      "claim": "Dean was to play Rogan, a secondary lead.",
+      "evidence": "The Hollywood Reporter says Dean would play a character called Rogan, considered a secondary lead role.",
+      "id": "e52c39fd6b3e2d2ce344",
+      "source": "https://www.hollywoodreporter.com/movies/movie-news/james-dean-reborn-cgi-vietnam-war-action-drama-1252703/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-16T12:19:04.871000Z",
+      "claim": "The trade paper wrote that his performance would be built as a \"full body\" computer-generated figure from real footage and photos, with another actor providing the voice.",
+      "evidence": "The Hollywood Reporter says Dean's performance would be constructed via full body CGI using actual footage and photos, and that another actor would voice him.",
+      "id": "d43dbd2618752970b531",
+      "source": "https://www.hollywoodreporter.com/movies/movie-news/james-dean-reborn-cgi-vietnam-war-action-drama-1252703/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-16T12:19:04.871000Z",
+      "claim": "Chris Evans wrote \"This is awful\" on Twitter.",
+      "evidence": "IndieWire quotes Evans writing This is awful on his Twitter account about the casting.",
+      "id": "1ee3f3560536750c3fa4",
+      "source": "https://www.indiewire.com/news/general-news/ai-james-dean-film-collapsed-finding-jack-investigation-1235235933/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-16T12:19:04.871000Z",
+      "claim": "Elijah Wood wrote \"NOPE. This shouldn't be a thing.\"",
+      "evidence": "IndieWire quotes Wood writing NOPE. This shouldn't be a thing.",
+      "id": "7f29167fec9fb12a93ad",
+      "source": "https://www.indiewire.com/news/general-news/ai-james-dean-film-collapsed-finding-jack-investigation-1235235933/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-16T12:19:04.871000Z",
+      "claim": "Then the project went quiet.",
+      "evidence": "IndieWire says the news vanished as quickly as it appeared, with no updates and even the IMDb page scrubbed.",
+      "id": "a7a3a2b88b0fef971321",
+      "source": "https://www.indiewire.com/news/general-news/ai-james-dean-film-collapsed-finding-jack-investigation-1235235933/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-16T12:19:04.871000Z",
+      "claim": "\"That was 100% my idea,\" Ernst told IndieWire.",
+      "evidence": "IndieWire quotes Ernst word for word saying the digital Dean was 100% his idea.",
+      "id": "2c0567d2c2b6d89ce4fa",
+      "source": "https://www.indiewire.com/news/general-news/ai-james-dean-film-collapsed-finding-jack-investigation-1235235933/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-16T12:19:04.871000Z",
+      "claim": "With no stars attached, Ernst wanted a name that would make film distributors take notice.",
+      "evidence": "IndieWire says the film had no stars attached to lock pre-sales, and quotes Ernst wanting someone of note to make distributors take notice.",
+      "id": "9139b5c3af760208a902",
+      "source": "https://www.indiewire.com/news/general-news/ai-james-dean-film-collapsed-finding-jack-investigation-1235235933/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-16T12:19:04.871000Z",
+      "claim": "Ernst describes a deal with Mark Roesler, founder of CMG Worldwide, which represented Dean's estate.",
+      "evidence": "IndieWire says Ernst met Roesler, founder of CMG Worldwide, which represented Dean's estate, and a deal was made.",
+      "id": "ed0d57d819c2cdcee389",
+      "source": "https://www.indiewire.com/news/general-news/ai-james-dean-film-collapsed-finding-jack-investigation-1235235933/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-16T12:19:04.871000Z",
+      "claim": "According to both men, the deal was worth tens of thousands for the estate, and no money changed hands because the film was never made.",
+      "evidence": "IndieWire reports, citing both Roesler and Ernst, a deal worth tens of thousands to the Dean estate, and adds that no money changed hands because the movie was never made.",
+      "id": "d312843ef92988c4ba4b",
+      "source": "https://www.indiewire.com/news/general-news/ai-james-dean-film-collapsed-finding-jack-investigation-1235235933/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-16T12:19:04.871000Z",
+      "claim": "Ernst says he and Golykh received death threats on social media.",
+      "evidence": "IndieWire says Ernst reported that he and Golykh started getting death threats on their social media accounts.",
+      "id": "784b677fdf7f1d478df5",
+      "source": "https://www.indiewire.com/news/general-news/ai-james-dean-film-collapsed-finding-jack-investigation-1235235933/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-16T12:19:04.871000Z",
+      "claim": "Producer Donald A. Barton told IndieWire the feedback he got included: \"Why not cast a living actor?\"",
+      "evidence": "IndieWire names Barton as the film's producer and quotes him listing feedback that included Why not cast a living actor?",
+      "id": "59bb10a72025f896a0b7",
+      "source": "https://www.indiewire.com/news/general-news/ai-james-dean-film-collapsed-finding-jack-investigation-1235235933/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-16T12:19:04.871000Z",
+      "claim": "IndieWire reports a budget of around $30 million and a planned location shoot in Cyprus.",
+      "evidence": "IndieWire says the film was budgeted at around 30 million dollars and secured a location shoot in Cyprus after the 2019 market.",
+      "id": "53b6168d8d962a8d2a22",
+      "source": "https://www.indiewire.com/news/general-news/ai-james-dean-film-collapsed-finding-jack-investigation-1235235933/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-16T12:19:04.871000Z",
+      "claim": "COVID cost the production its Cyprus location and, Ernst says, Golykh left the film under the pressure.",
+      "evidence": "IndieWire says that when COVID hit Ernst lost the Cyprus location and his co-director, and that Ernst claims the pressure was too much for Golykh, who left.",
+      "id": "26d296b47c7f6e8bedb3",
+      "source": "https://www.indiewire.com/news/general-news/ai-james-dean-film-collapsed-finding-jack-investigation-1235235933/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-16T12:19:04.871000Z",
+      "claim": "Golykh did not answer IndieWire's multiple requests for comment.",
+      "evidence": "IndieWire notes that Golykh did not respond to multiple requests for comment.",
+      "id": "c049a6e1782ce710c57b",
+      "source": "https://www.indiewire.com/news/general-news/ai-james-dean-film-collapsed-finding-jack-investigation-1235235933/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-16T12:19:04.871000Z",
+      "claim": "In early 2022, after the war began, the staff of the Russia-based company Ernst had hired to create the digital Dean disbanded.",
+      "evidence": "IndieWire reports that in early 2022, as Russia and Ukraine went to war, the staff of the Russian company hired to bring the AI Dean to the screen disbanded.",
+      "id": "44ed5d1d6f9f87765997",
+      "source": "https://www.indiewire.com/news/general-news/ai-james-dean-film-collapsed-finding-jack-investigation-1235235933/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-16T12:19:04.871000Z",
+      "claim": "The 2019 announcement had named two other effects companies, in Canada and South Africa, and IndieWire does not say how that changed.",
+      "evidence": "The Hollywood Reporter named Canadian VFX company Imagine Engine and South African MOI Worldwide; the IndieWire piece mentions only the Russian rendering company and does not address the other two.",
+      "id": "6388bdd61233dbac64b3",
+      "source": "https://www.hollywoodreporter.com/movies/movie-news/james-dean-reborn-cgi-vietnam-war-action-drama-1252703/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-16T12:19:04.871000Z",
+      "claim": "Ernst said \"the amount of money and time that we spent and the money that I still owe, it lingers.\"",
+      "evidence": "IndieWire quotes Ernst with these words, followed by it's still lingering.",
+      "id": "a4a38c61dc93dc497210",
+      "source": "https://www.indiewire.com/news/general-news/ai-james-dean-film-collapsed-finding-jack-investigation-1235235933/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-16T12:19:04.871000Z",
+      "claim": "As Deep as the Grave is an independent film that uses AI to show the late Val Kilmer, who was attached to it while alive, and director Coerte Voorhees says Kilmer's family approved.",
+      "evidence": "IndieWire describes the indie film using an AI Kilmer, notes Kilmer was attached before he died in 2025, and reports Voorhees received the family's approval, which Voorhees also cites.",
+      "id": "7668f683f62a22bd7756",
+      "source": "https://www.indiewire.com/news/general-news/ai-james-dean-film-collapsed-finding-jack-investigation-1235235933/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-16T12:19:04.871000Z",
+      "claim": "\"People want to know if the artist was involved in some way,\" Voorhees told IndieWire.",
+      "evidence": "IndieWire quotes Voorhees with these exact words.",
+      "id": "babb96c7d94abbf43597",
+      "source": "https://www.indiewire.com/news/general-news/ai-james-dean-film-collapsed-finding-jack-investigation-1235235933/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-16T12:19:04.871000Z",
+      "claim": "Roesler said a production company recently pitched him an AI version of another of his late clients, Burt Reynolds, and called it \"a pretty typical inquiry.\"",
+      "evidence": "IndieWire reports Roesler received a recent pitch to cast an AI version of his deceased client Burt Reynolds and quotes him saying This is a pretty typical inquiry.",
+      "id": "8ba443c024d7f024763e",
+      "source": "https://www.indiewire.com/news/general-news/ai-james-dean-film-collapsed-finding-jack-investigation-1235235933/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-16T12:19:04.871000Z",
+      "claim": "Ernst now says \"AI can never replace actors,\" yet still hopes to make Finding Jack with Dean.",
+      "evidence": "IndieWire quotes Ernst saying AI can never replace actors and reports he is still determined to use Dean in the film.",
+      "id": "dd848c7cec62b55cc6eb",
+      "source": "https://www.indiewire.com/news/general-news/ai-james-dean-film-collapsed-finding-jack-investigation-1235235933/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-16T12:19:04.871000Z",
+      "claim": "If he restarts the film, Ernst would make sure Roesler and the Dean estate are paid and their agreement honored, take no fee and give the takings to charity; he has no firm plans to restart it.",
+      "evidence": "IndieWire says Ernst has no firm plans to restart, but if he does he will take no fee, give all grosses to charity, and ensure Roesler and the estate are compensated and their agreement honored.",
+      "id": "c87c07d55aeb5dd10bf7",
+      "source": "https://www.indiewire.com/news/general-news/ai-james-dean-film-collapsed-finding-jack-investigation-1235235933/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-16T12:19:04.871000Z",
+      "claim": "The sources are IndieWire's \"How the James Dean AI Movie Collapsed\" of 15 December 2026 and The Hollywood Reporter's \"James Dean Reborn in CGI for Vietnam War Action-Drama (Exclusive)\" of 6 November 2019.",
+      "evidence": "The IndieWire page title reads How the James Dean AI Movie Collapsed and is dated 15 December 2026; the Hollywood Reporter headline and 6 November 2019 date match the second link.",
+      "id": "535b3cd6ba6310b2bac2",
+      "source": "https://www.indiewire.com/news/general-news/ai-james-dean-film-collapsed-finding-jack-investigation-1235235933/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-16T12:19:04.871000Z",
+      "claim": "The lead image shows James Dean in a cowboy hat leaning back in an open car with his boots up, a tall Victorian house behind him, on the set of Giant in 1955.",
+      "evidence": "The image shows Dean in a cowboy hat reclining in an open car with boots raised and a multi-storey Victorian house behind; Commons describes the clipping as Dean on the set of Giant in Marfa, Texas, in June 1955.",
+      "id": "7a59ab1257039f8e98c7",
+      "source": "https://commons.wikimedia.org/wiki/File:James_Dean_on_set_of_Giant_(1955).jpg",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-16T12:19:04.871000Z",
+      "claim": "The image is from the Fort Worth Star-Telegram of 17 June 1955, public domain, via Wikimedia Commons, cropped.",
+      "evidence": "Commons credits the Fort Worth Star-Telegram of 17 June 1955 and marks the file public domain in the US as pre-1978; the original is 2643 by 1886 pixels while the lead is 1800 by 1350, so it is cropped.",
+      "id": "54e1225ef8683466275d",
+      "source": "https://commons.wikimedia.org/wiki/File:James_Dean_on_set_of_Giant_(1955).jpg",
+      "verdict": "supported"
+    }
+  ],
+  "checker": "Claude Opus 5.5",
+  "checkerEffort": "high",
   "events": [
-    "events/finding-jack-digital-james-dean/0001-draft.json"
+    "events/finding-jack-digital-james-dean/0001-draft.json",
+    "events/finding-jack-digital-james-dean/0002-review.json"
   ],
   "findings": {},
   "originalDate": "2026-12-15",

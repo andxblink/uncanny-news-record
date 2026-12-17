@@ -1,0 +1,204 @@
+{
+  "at": "2026-12-16T12:17:37.230000Z",
+  "capturedAt": "2026-12-16T12:18:02.193972Z",
+  "claims": [
+    {
+      "claim": "Anuttacon will shut down its AI conversation game Whispers from the Star.",
+      "evidence": "The store page lists Anuttacon as developer and publisher of the game, which is built on AI-driven conversation. The 15 December notice from the developer account says the game will permanently shut down.",
+      "id": "36e14084315b5c0500b0",
+      "source": "https://steamcommunity.com/games/3730100/announcements/detail/1851729137132356",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The game, built around talking by voice with an AI-driven astronaut, closes on 24 December in UTC+8, and Steam buyers can apply for a refund until 23 February.",
+      "evidence": "The notice gives the shutdown as 24 December 2026 at 00:00 UTC+8 and the refund deadline as 23 February 2027, 23:59 UTC+8, with proof from Steam purchase history. The store page describes a stranded astronaut helped through voice-controlled AI conversation, with a microphone required.",
+      "id": "291bd2e2d9384bb11708",
+      "source": "https://steamcommunity.com/games/3730100/announcements/detail/1851729137132356",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The prospective Berlin publication date is 17 December 2026.",
+      "evidence": "The story frontmatter sets the publication date to 17 December 2026, matching the planned Berlin publication day. This is a scheduling fact of the publication, not a claim about the sources.",
+      "id": "eb97e9bfc87f2f923848",
+      "source": "https://uncanny.news/process/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The Service Closure and Refund Notice was posted on Steam on 15 December 2026.",
+      "evidence": "Steam's news record for the notice carries a timestamp of 15 December 2026, 08:26 UTC, which is also 15 December in UTC+8 and in Berlin.",
+      "id": "8b91211a0a59d4519984",
+      "source": "https://steamcommunity.com/games/3730100/announcements/detail/1851729137132356",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Whispers from the Star shuts down permanently on 24 December 2026 at 00:00 UTC+8.",
+      "evidence": "The notice says the game will permanently shut down on December 24, 2026, at 00:00 (UTC+8).",
+      "id": "c1e8e53820e640045aef",
+      "source": "https://steamcommunity.com/games/3730100/announcements/detail/1851729137132356",
+      "verdict": "supported"
+    },
+    {
+      "claim": "That moment is 16:00 UTC, or 17:00 in Berlin, on 23 December.",
+      "evidence": "Converting 24 December 2026 00:00 UTC+8 gives 23 December 16:00 UTC; Berlin is on UTC+1 in December, giving 17:00.",
+      "id": "7768414fdc709c16b63f",
+      "source": "https://steamcommunity.com/games/3730100/announcements/detail/1851729137132356",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The notice gives \"a change in company policy\" as the reason and calls 23 December \"our final day of service\".",
+      "evidence": "The notice opens with \"Due to a change in company policy\" and states that December 23, 2026 will be the final day of service, in those words.",
+      "id": "fa0f9d96629b0f3b0cbf",
+      "source": "https://steamcommunity.com/games/3730100/announcements/detail/1851729137132356",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The notice says it updates an earlier statement and asks players to treat it as the current arrangement.",
+      "evidence": "The notice says it updates the earlier statement in Building What Comes Next that the game would remain open and asks readers to treat it as the current arrangement.",
+      "id": "e03cc9584374ebd39ac7",
+      "source": "https://steamcommunity.com/games/3730100/announcements/detail/1851729137132356",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Building What Comes Next was published on Steam in February 2026.",
+      "evidence": "Steam's news record dates the post to 14 February 2026 at 23:25 UTC, which is 15 February in UTC+8 and Berlin; either way February 2026.",
+      "id": "4c825a0b70a339c71ddd",
+      "source": "https://steamcommunity.com/games/3730100/announcements/detail/1824644522842700",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The earlier post said the game \"will remain available and open to both current and future players\" and \"Stella’s world is here to stay.\"",
+      "evidence": "Both phrases appear verbatim in the post, joined in one sentence by a dash. Quoting the second clause as its own sentence does not change its meaning.",
+      "id": "edd7f608212269f77795",
+      "source": "https://steamcommunity.com/games/3730100/announcements/detail/1824644522842700",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The earlier post introduced the next project AnuNeko, described as a cat-shaped AI \"here for real conversation\".",
+      "evidence": "The post introduces AnuNeko as a sentient, cat-shaped AI and says it is here for real conversation.",
+      "id": "9c5eeedf8b747ec9b32c",
+      "source": "https://steamcommunity.com/games/3730100/announcements/detail/1824644522842700",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The store page describes an astronaut stranded on an alien planet, kept alive \"through real-time AI conversations\".",
+      "evidence": "The store's short description reads: save a stranded astronaut on a mysterious alien planet through real-time AI conversations.",
+      "id": "272f19498e14b23565e0",
+      "source": "https://store.steampowered.com/app/3730100/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Players speak to Stella by video call, voice message or text, and the page says a working microphone is required.",
+      "evidence": "In the store text Stella says players can video call, voice message or text her, and the page states that a working microphone is required to fully enjoy the experience.",
+      "id": "568c7aabe1e2640aae7c",
+      "source": "https://store.steampowered.com/app/3730100/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The AI content disclosure says the game \"features fully voiced, AI-powered conversations and performances created in collaboration with an actor\".",
+      "evidence": "The store's AI Generated Content Disclosure contains this phrase verbatim.",
+      "id": "d6e67c963bbc69ec877b",
+      "source": "https://store.steampowered.com/app/3730100/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The notice calls the shutdown permanent and does not say what happens to saved progress or players' conversations.",
+      "evidence": "The notice uses the word permanently. Its full text covers only the shutdown date, refunds and privacy and says nothing about save data or conversation records.",
+      "id": "567fcde0638a89b9a21e",
+      "source": "https://steamcommunity.com/games/3730100/announcements/detail/1851729137132356",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Applying for a refund is \"entirely voluntary\".",
+      "evidence": "The notice states that applying is entirely voluntary.",
+      "id": "2ad9c5d3d16144c95290",
+      "source": "https://steamcommunity.com/games/3730100/announcements/detail/1851729137132356",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Players send proof of purchase and bank details to an address in the notice by 23 February 2027, 23:59 UTC+8.",
+      "evidence": "The notice asks players to send proof of purchase and bank details to a given email address by February 23, 2027, 23:59 (UTC+8).",
+      "id": "fee28b6626798697ac45",
+      "source": "https://steamcommunity.com/games/3730100/announcements/detail/1851729137132356",
+      "verdict": "supported"
+    },
+    {
+      "claim": "That deadline is 15:59 UTC, or 16:59 in Berlin, on the same day.",
+      "evidence": "Converting 23 February 2027 23:59 UTC+8 gives 15:59 UTC on 23 February, and 16:59 in Berlin on UTC+1.",
+      "id": "bd8b4bea28638ad12996",
+      "source": "https://steamcommunity.com/games/3730100/announcements/detail/1851729137132356",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The proof must be the order details or receipt from Steam purchase history with game name, purchase date, amount actually paid and currency legible.",
+      "evidence": "The notice's list of required items says exactly this, adding that an order or transaction number should be included if available.",
+      "id": "3011f4711a219fc29f29",
+      "source": "https://steamcommunity.com/games/3730100/announcements/detail/1851729137132356",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Once verified, the company will refund \"the full amount actually paid for the game on that order\".",
+      "evidence": "The notice contains this phrase verbatim, conditional on the request being verified.",
+      "id": "bbcd86ceab8c080ddd16",
+      "source": "https://steamcommunity.com/games/3730100/announcements/detail/1851729137132356",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A player whose order the platform has already refunded does not need to apply.",
+      "evidence": "The notice says there is no need to apply again if the platform has already refunded the same order.",
+      "id": "241c92ade45dfa74f3c1",
+      "source": "https://steamcommunity.com/games/3730100/announcements/detail/1851729137132356",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The notice warns never to send the Steam password, online banking logins, card security codes or verification codes.",
+      "evidence": "The notice lists exactly these four items as things never to send.",
+      "id": "205f715dcf06de7c65cb",
+      "source": "https://steamcommunity.com/games/3730100/announcements/detail/1851729137132356",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Personal information collected will be used only for the refund and deleted afterwards.",
+      "evidence": "The notice says personal information will be used solely to process the refund request and permanently deleted after the refund is completed.",
+      "id": "31b102abbd931516963a",
+      "source": "https://steamcommunity.com/games/3730100/announcements/detail/1851729137132356",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The refund instructions cover Steam purchases, and the notice does not mention purchases of the iOS version.",
+      "evidence": "The notice refers only to Steam purchase history and a Steam subject line and never mentions iOS. A separate developer post on the same Steam hub from November 2025 announced the iOS release, so the version exists.",
+      "id": "6dcf1e3bb6f0f0a1b66f",
+      "source": "https://steamcommunity.com/games/3730100/announcements/detail/1851729137132356",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The notice ends with the team's goodbye: \"Thank you for picking up Stella's call, and thank you for walking this part of the journey with her.\"",
+      "evidence": "This sentence appears verbatim in the closing paragraph of the notice, before a final line and the team sign-off.",
+      "id": "071451eea989aede591e",
+      "source": "https://steamcommunity.com/games/3730100/announcements/detail/1851729137132356",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The lead image shows a white gaming headset with black fabric ear cushions and a boom microphone, seen from above on a white surface, and is not connected to the game.",
+      "evidence": "The image shows a white headset with black fabric headband and ear cushions and a foam-covered boom microphone, photographed from above on a white background. The Commons file describes an Elecom gaming headset, unrelated to the game.",
+      "id": "e4ed4402d3a9fb9eb43d",
+      "source": "https://commons.wikimedia.org/wiki/File:ELECOM%2D%2D%2DHS-ARMA100WH_03.jpg",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The image is by RuinDig/Yuki Uchida, licensed CC BY 4.0, via Wikimedia Commons.",
+      "evidence": "The Commons file page names RuinDig/Yuki Uchida as author of this own work and gives the licence as CC BY 4.0.",
+      "id": "c15c0cecdc537612e490",
+      "source": "https://commons.wikimedia.org/wiki/File:ELECOM%2D%2D%2DHS-ARMA100WH_03.jpg",
+      "verdict": "supported"
+    }
+  ],
+  "decision": "PASS",
+  "effort": "high",
+  "kind": "review",
+  "model": "Claude Opus 5.5",
+  "publicMarkdownSHA256": "b18d69d6745f5fa5939ac8cf76c638cb8c6e2f173051088351b8f6b980e1cfdd",
+  "retractions": {},
+  "role": "Checker",
+  "story": "whispers-from-the-star-service-closure",
+  "terms": "CC BY 4.0 for original editorial text and data. Third-party quotations retain their original rights."
+}

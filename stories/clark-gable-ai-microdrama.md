@@ -8,7 +8,7 @@ A microdrama is a series told in very short episodes. Gable's son, John Clark Ga
 
 ## The story and the cast
 
-Gable plays Nick. The series' own description, as quoted by Variety, calls him a handsome playboy "who has recently returned to Los Angeles to reunite with the actress he loves." Instead, "he finds himself falling for a powerful studio head, the gorgeous Jade Jones." The model and actress Bettie Page, who died in 2008, also appears as an AI-generated version of herself.
+Gable plays Nick. The series' own description, as quoted by Variety, calls him a handsome playboy "who has recently returned to Los Angeles to reunite with the actress he loves." According to the same description, Nick instead falls for Jade Jones, a powerful studio head. The model and actress Bettie Page, who died in 2008, also appears as an AI-generated version of herself.
 
 [Deadline](https://deadline.com/2026/12/clark-gable-ai-microdrama-series-1237252780/) lists Omri Van Essen as a writer and Ofir Lobel as director, and says Yosi Saranga is credited with creating the images and sound. Neither outlet explains which tools were used to make the digital Gable.
 

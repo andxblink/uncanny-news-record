@@ -189,7 +189,8 @@
   "checkerEffort": "high",
   "events": [
     "events/clark-gable-ai-microdrama/0001-draft.json",
-    "events/clark-gable-ai-microdrama/0002-review.json"
+    "events/clark-gable-ai-microdrama/0002-review.json",
+    "events/clark-gable-ai-microdrama/0003-rewrite.json"
   ],
   "findings": {
     "afd0b3de2caf4918b691": {
@@ -197,6 +198,8 @@
       "evidence": "Variety's quoted text reads 'He instead finds himself falling for a powerful studio head, the gorgeous Jade Jones.' The story drops 'instead' from inside the quotation marks without an ellipsis, so the quoted words do not match the source. The meaning is unchanged, but the quote should be given verbatim.",
       "flaggedAt": "2026-12-17T06:15:28.571000Z",
       "id": "afd0b3de2caf4918b691",
+      "rewrite": "events/clark-gable-ai-microdrama/0003-rewrite.json",
+      "rewrittenAt": "2026-12-17T06:15:57.127000Z",
       "source": "https://variety.com/2026/film/news/clarke-gable-resurrected-ai-microdrama-son-defends-choice-1236977414/",
       "verdict": "partly"
     }

@@ -1,0 +1,232 @@
+{
+  "at": "2026-12-16T18:14:09.946000Z",
+  "capturedAt": "2026-12-16T18:14:19.875689Z",
+  "claims": [
+    {
+      "claim": "US defense bill would make sharing AI-forged intimate images a military crime.",
+      "evidence": "Section 547 of the introduced House NDAA rewrites Article 117a so that its offence covers digitally forged images, including ones made with artificial intelligence. The current article has no such category, and the bill has not been enacted, so 'would' fits.",
+      "id": "bbb02da3cbaaffe4b92c",
+      "source": "https://www.govinfo.gov/content/pkg/BILLS-119hr11244ih/html/BILLS-119hr11244ih.htm",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Section 547 of H.R. 11244 extends Article 117a to digitally forged images, and the House has twice rejected rules to debate it.",
+      "evidence": "The bill text defines a covered image as authentic or digitally forged. The Rules Committee page records that H. Res. 1691 and H. Res. 1699, both rules for H.R. 11244, were not agreed to.",
+      "id": "758968951361ae585a57",
+      "source": "https://rules.house.gov/bill/119/NDAA-FY-27",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The prospective Berlin publication date is 17 December 2026.",
+      "evidence": "The process page carries a Berlin dateline and says calendar publication dates follow the story byline, which gives 17 December 2026.",
+      "id": "bb2afc2c61b4f1d186f6",
+      "source": "https://uncanny.news/process/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "H.R. 11244 was introduced in the House on 8 December 2026.",
+      "evidence": "The GPO text of the introduced bill is dated December 8, 2026 and shows Mr. Rogers of Alabama introducing it.",
+      "id": "079dda48d5a167a9f47e",
+      "source": "https://www.govinfo.gov/content/pkg/BILLS-119hr11244ih/html/BILLS-119hr11244ih.htm",
+      "verdict": "supported"
+    },
+    {
+      "claim": "H.R. 11244 is the Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027 and Section 547 rewrites Article 117a of the UCMJ.",
+      "evidence": "The short title in the bill is the Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027. Section 547 amends section 917a of title 10 (article 117a) to read as new text.",
+      "id": "b532f27cddcff65d1071",
+      "source": "https://www.govinfo.gov/content/pkg/BILLS-119hr11244ih/html/BILLS-119hr11244ih.htm",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The Rules Committee PDF text of H.R. 11244 contains the same Section 547, dated 8 December 2026.",
+      "evidence": "The Rules Committee PDF carries Section 547 with the same Article 117a text, with page stamps of December 8, 2026.",
+      "id": "f1009756c3f889348ea4",
+      "source": "https://rules.house.gov/sites/evo-subsites/republicans-rules.house.gov/files/documents/ndaa27_hr_xml.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The bill is not law and two House votes needed to start debate on it have failed.",
+      "evidence": "The Rules Committee records that both rules providing for consideration of H.R. 11244 were not agreed to, so the House has not debated or passed the bill.",
+      "id": "680328a51dbab9b1c892",
+      "source": "https://rules.house.gov/bill/119/NDAA-FY-27",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The current Article 117a was added in December 2017.",
+      "evidence": "The LII page notes the section was added by Pub. L. 115-91 on 12 December 2017.",
+      "id": "c6eb9bfa321d997aeba8",
+      "source": "https://www.law.cornell.edu/uscode/text/10/917a",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Current Article 117a punishes broadcasting or distributing intimate images of an identifiable adult without consent, only for images made with a reasonable expectation of privacy.",
+      "evidence": "The current text requires the person shown to be at least 18 when the image was made, identifiable and not consenting, and requires that the image was made where that person kept a reasonable expectation of privacy.",
+      "id": "86360791b4dc993b5da6",
+      "source": "https://www.law.cornell.edu/uscode/text/10/917a",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Current Article 117a applies only when conduct had 'a reasonably direct and palpable connection to a military mission or military environment'.",
+      "evidence": "Paragraph (a)(4) of the current text contains that exact wording as an element of the offence.",
+      "id": "03a75a060e997b201c1e",
+      "source": "https://www.law.cornell.edu/uscode/text/10/917a",
+      "verdict": "supported"
+    },
+    {
+      "claim": null,
+      "evidence": null,
+      "id": "8abf1e15b6aac73750ef",
+      "source": "https://www.govinfo.gov/content/pkg/BILLS-119hr11244ih/html/BILLS-119hr11244ih.htm",
+      "verdict": "supported"
+    },
+    {
+      "claim": "'Digitally forged' means an image of an identifiable person made with 'software, machine learning, artificial intelligence, or any other computer-generated or technological means', including by altering a real photo, that a reasonable person would find 'indistinguishable' from a real image.",
+      "evidence": "Definition (b)(4) contains the quoted list, includes adapting or altering an authentic image, and requires that a reasonable person viewing it as a whole find it indistinguishable from an authentic image of the individual.",
+      "id": "4b8c417ec54e956ef9d6",
+      "source": "https://www.govinfo.gov/content/pkg/BILLS-119hr11244ih/html/BILLS-119hr11244ih.htm",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The offence covers anyone subject to the UCMJ who knowingly and wrongfully broadcasts, distributes or publishes such an image of a person who was at least 18 when it was made, is identifiable, did not consent and was not voluntarily exposed in a public or commercial setting.",
+      "evidence": "Subsection (a)(1) lists these elements; identifiability rests on face, likeness, another distinguishing characteristic or personally identifiable information displayed with the image, per definition (b)(6).",
+      "id": "3c81fb87d4f6d07ffece",
+      "source": "https://www.govinfo.gov/content/pkg/BILLS-119hr11244ih/html/BILLS-119hr11244ih.htm",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The sender must know or reasonably should have known that sharing is likely to cause harm, harassment, intimidation, emotional distress or financial loss, or substantial harm to health, safety, career, reputation or relationships.",
+      "evidence": "Subsection (a)(2) sets out this knowledge element with those harms; the story's list is a faithful shortening of the statutory one.",
+      "id": "e4bdd70c55c914ec2b0a",
+      "source": "https://www.govinfo.gov/content/pkg/BILLS-119hr11244ih/html/BILLS-119hr11244ih.htm",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Under Section 547 the privacy requirement applies only to authentic images.",
+      "evidence": "Subsection (a)(3) applies the reasonable-expectation-of-privacy element only 'in a case in which the covered image ... is authentic'.",
+      "id": "6111ce44dcaa21018667",
+      "source": "https://www.govinfo.gov/content/pkg/BILLS-119hr11244ih/html/BILLS-119hr11244ih.htm",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The section adds 'publishes', which includes showing an image directly to another person.",
+      "evidence": "The new offence covers broadcasting, distributing or publishing, and definition (b)(8) says publishing applies whether the image is directly shown to another person or broadcast or distributed.",
+      "id": "7408bbfc391860111594",
+      "source": "https://www.govinfo.gov/content/pkg/BILLS-119hr11244ih/html/BILLS-119hr11244ih.htm",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Section 547 drops the requirement of a link to a military mission or environment.",
+      "evidence": "The rewritten article contains no element tied to a military mission or environment, unlike paragraph (a)(4) of the current text.",
+      "id": "5801c975125eac7934c5",
+      "source": "https://www.govinfo.gov/content/pkg/BILLS-119hr11244ih/html/BILLS-119hr11244ih.htm",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The punishment stays as 'a court-martial may direct'.",
+      "evidence": "Both the current and the rewritten article say the offender shall be punished as a court-martial may direct.",
+      "id": "d9b874f7316766911be9",
+      "source": "https://www.govinfo.gov/content/pkg/BILLS-119hr11244ih/html/BILLS-119hr11244ih.htm",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The 19th reported on 16 December that the change comes from the HONOR Act introduced by Representative Nancy Mace.",
+      "evidence": "The 19th article, published 16 December 2026, says the HONOR Act introduced by Rep. Nancy Mace would extend the military offence to generative-AI images and has been added to the NDAA drafts.",
+      "id": "b3fa7bcc3756edc5a92d",
+      "source": "https://19thnews.org/2026/12/military-court-ai-deepfakes/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The 19th says the original offence followed a 2017 investigation into Facebook groups where service members and veterans shared photographs of women comrades without consent.",
+      "evidence": "The 19th says the offence became punishable under the UCMJ in 2018 and that in the previous year an investigation reported Facebook groups where service members and veterans shared such photographs without consent.",
+      "id": "43d2b4fd53f05a417ebc",
+      "source": "https://19thnews.org/2026/12/military-court-ai-deepfakes/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A 'rule' is a House resolution that, once adopted, makes it in order to consider a bill.",
+      "evidence": "H. Res. 1699 states that upon its adoption it shall be in order to consider H.R. 11244 in the House.",
+      "id": "838308698ca39687cbf0",
+      "source": "https://www.govinfo.gov/content/pkg/BILLS-119hres1699rh/xml/BILLS-119hres1699rh.xml",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The first rule, H. Res. 1691, failed 197 to 224 on 10 December.",
+      "evidence": "The Rules Committee page records H. Res. 1691 as not agreed to by a record vote of 197-224 on Thursday, December 10, 2026.",
+      "id": "a1212715d5954ef46268",
+      "source": "https://rules.house.gov/bill/119/NDAA-FY-27",
+      "verdict": "supported"
+    },
+    {
+      "claim": "H. Res. 1699 failed 212 to 216 on 15 December.",
+      "evidence": "Roll call 359 on H Res 1699, 'On Agreeing to the Resolution', dated 15 December 2026, shows it failed with 212 ayes and 216 noes.",
+      "id": "3d6448a41162b53e9fe8",
+      "source": "https://clerk.house.gov/evs/2026/roll359.xml",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Before that, a separate procedural vote on the previous question on H. Res. 1699 passed 213 to 210.",
+      "evidence": "The Rules Committee page says H. Res. 1699 was not agreed to after the House agreed to the previous question by a record vote of 213-210.",
+      "id": "a77c66d961a98c07773a",
+      "source": "https://rules.house.gov/bill/119/NDAA-FY-27",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Neither vote was a vote on the bill or on Section 547.",
+      "evidence": "Both recorded votes were on resolutions providing for consideration of H.R. 11244, not on passage of the bill or any amendment to Section 547.",
+      "id": "31d06ceab2d6a4b47d8e",
+      "source": "https://rules.house.gov/bill/119/NDAA-FY-27",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Section 547 only defines a crime for people subject to military law and sets up no process for having images removed.",
+      "evidence": "The rewritten article contains a prohibition and definitions applying to persons subject to the UCMJ, with no removal, notice or takedown mechanism.",
+      "id": "a9508a0d0e21ea386a5f",
+      "source": "https://www.govinfo.gov/content/pkg/BILLS-119hr11244ih/html/BILLS-119hr11244ih.htm",
+      "verdict": "supported"
+    },
+    {
+      "claim": "For civilian platforms, the removal duty comes from the TAKE IT DOWN Act.",
+      "evidence": "Public Law 119-12, section 3, requires covered platforms to remove an intimate visual depiction within 48 hours of a valid removal request.",
+      "id": "24607021a4279dda7ab4",
+      "source": "https://www.govinfo.gov/content/pkg/PLAW-119publ12/html/PLAW-119publ12.htm",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The Federal Trade Commission has begun to enforce the TAKE IT DOWN Act.",
+      "evidence": "The FTC press release of 19 May 2026 says the Commission began enforcing the Act that day and launched a complaint website. The FTC site refused automated fetches from our checker, so we read an archived copy of the page from 16 December 2026.",
+      "id": "55d6b6c203b37b047666",
+      "source": "https://www.ftc.gov/news-events/news/press-releases/2026/05/ftc-begins-enforcing-take-it-down-act",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The new Article 117a covers only people who were adults when an image was made and only forgeries realistic enough to pass for real.",
+      "evidence": "Subsection (a)(1)(A) requires the person to be at least 18 when the image was created, and the forgery definition requires that a reasonable person find it indistinguishable from an authentic image.",
+      "id": "8aaed3cbfc321f09a814",
+      "source": "https://www.govinfo.gov/content/pkg/BILLS-119hr11244ih/html/BILLS-119hr11244ih.htm",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The lead image shows an empty military trial courtroom with wooden counsel tables, a lectern, a microphone and rows of seats under ceiling fans.",
+      "evidence": "Commons describes the photo as the 52nd Fighter Wing trial courtroom at Spangdahlem Air Base. The cropped image shows an empty room with wooden tables, a lectern, a desk microphone, rows of seating and ceiling fans; it shows no people.",
+      "id": "5a1cc68c9e846a393bab",
+      "source": "https://commons.wikimedia.org/wiki/File:Courtroom_at_Spangdahlem_Air_Base_(8410867).jpg",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The image is a U.S. Air Force photo by Airman 1st Class Albert Morel, public domain, via Wikimedia Commons.",
+      "evidence": "The Commons page credits U.S. Air Force photo by Airman 1st Class Albert Morel and marks the file public domain as a work of the US federal government.",
+      "id": "e9c21af8892aa15bd5e5",
+      "source": "https://commons.wikimedia.org/wiki/File:Courtroom_at_Spangdahlem_Air_Base_(8410867).jpg",
+      "verdict": "supported"
+    }
+  ],
+  "decision": "PASS",
+  "effort": "high",
+  "kind": "review",
+  "model": "Claude Opus 5.5",
+  "publicMarkdownSHA256": "92d38013efcd9b281a4e6d004c7bbca7f4b88c10c75eb592f3b49a1570259d84",
+  "retractions": {},
+  "role": "Checker",
+  "story": "us-military-code-forged-intimate-images",
+  "terms": "CC BY 4.0 for original editorial text and data. Third-party quotations retain their original rights."
+}

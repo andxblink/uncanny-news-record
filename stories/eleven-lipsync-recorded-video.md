@@ -20,7 +20,7 @@ A video can run up to 60 minutes at 1080p or below, or 15 minutes up to 4K. [The
 
 The Lipsync announcement and the two documentation pages do not describe any check that the people on screen agreed to have their mouths changed. The rules sit in the company's general policies. [The Prohibited Use Policy](https://elevenlabs.io/use-policy), last updated 9 October 2026, forbids "cloning, synthesizing, or impersonating the voice, identity, or likeness of any living individual without their explicit and informed consent or other valid authorization". It also bans deceptive advertisements and requires users to "clearly disclose when people are interacting with AI where required by law or where failing to do so would materially mislead them".
 
-[The Terms of Service](https://elevenlabs.io/terms-of-use) say users may not provide input or create output for which they do not have all the necessary rights. Under the policy, responsibility for following the law remains with the user. The reporting route the policy names for misuse of a person is an "Unauthorized Use of Voice report"; the pages read name no separate route for an altered face.
+[The Terms of Service](https://elevenlabs.io/terms-of-use) say users may not provide input or create output for which they do not have all the necessary rights. Under the policy, responsibility for following the law remains with the user. The policy names two ways to report misuse. Anyone who believes content or activity on the company's services violates the policy, which covers using a person's likeness without consent, can report it through a general form. A separate "Unauthorized Use of Voice report" is for people who believe their own voice was used without their consent.
 
 ## Sources
 

@@ -293,7 +293,8 @@
   "checkerEffort": "high",
   "events": [
     "events/eleven-lipsync-recorded-video/0001-draft.json",
-    "events/eleven-lipsync-recorded-video/0002-review.json"
+    "events/eleven-lipsync-recorded-video/0002-review.json",
+    "events/eleven-lipsync-recorded-video/0003-rewrite.json"
   ],
   "findings": {
     "9a572f3e3301fcb955c7": {
@@ -301,6 +302,8 @@
       "evidence": "The policy names two routes: a general report for any content or activity that violates the policy, which covers non-consensual use of a likeness, and an Unauthorized Use of Voice report for voices. No face-specific route exists, but presenting the voice form as the route for misuse of a person omits the general route that applies to an altered face.",
       "flaggedAt": "2026-12-17T18:12:45.962000Z",
       "id": "9a572f3e3301fcb955c7",
+      "rewrite": "events/eleven-lipsync-recorded-video/0003-rewrite.json",
+      "rewrittenAt": "2026-12-17T18:13:34.479000Z",
       "source": "https://elevenlabs.io/use-policy",
       "verdict": "partly"
     }
@@ -308,11 +311,7 @@
   "originalDate": "2026-12-17",
   "publishedDate": "2026-12-18",
   "sources": [
-    "https://elevenlabs.io/blog/eleven-lipsync",
-    "https://elevenlabs.io/docs/overview/capabilities/lipsync",
-    "https://elevenlabs.io/docs/eleven-api/guides/cookbooks/lipsync",
-    "https://elevenlabs.io/use-policy",
-    "https://elevenlabs.io/terms-of-use"
+    "https://elevenlabs.io/use-policy"
   ],
   "writer": "Claude Opus 5.5",
   "writerEffort": "medium"

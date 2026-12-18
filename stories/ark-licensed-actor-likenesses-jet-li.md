@@ -16,7 +16,7 @@ At the conference, ByteDance showed an AI-generated short in which an AI-made, h
 
 ## How the licences work
 
-Volcano Engine's help page on [making video with copyrighted content](https://ark.volcengine.com/region:cn-beijing/docs/generate-copyright-video) explains the system. Each licensed real person is one authorised actor with a unique ID. An actor offers one or more "looks", each a fixed costume and make-up, such as a swordsman, a university student or an office newcomer, shown in reference images from several angles. Users cannot change a look. On each actor's page, users see the permitted uses, the company that holds the rights and the date the licence ends. The cost of a video is the sum of each licensed IP's unit price multiplied by the video's length in seconds.
+Volcano Engine's help page on [making video with copyrighted content](https://ark.volcengine.com/region:cn-beijing/docs/generate-copyright-video) explains the system. Each licensed real person is one authorised actor with a unique ID. An actor offers one or more "looks", each a fixed costume and make-up, such as a swordsman, a university student or an office newcomer, shown in reference images from several angles. Users cannot change a look. On each actor's page, users see the permitted uses, the company the actor belongs to and the date the licence ends. The cost of a video is the sum of each licensed IP's unit price multiplied by the video's length in seconds.
 
 Further pages explain the rights holder's side. Rights holders [review](https://ark.volcengine.com/region:cn-beijing/docs/review-generated-content) an advertiser's company and product category before approving a project, then check its videos frame by frame and send comments. The [usage rules](https://ark.volcengine.com/region:cn-beijing/docs/copyright-and-portrait-material-usage-rules) bar users from turning a public figure's licensed portrait into an endorsement or a recommendation of their products, or into political speech. Anyone who publishes the results must label them "AI-generated" or with words to the same effect.
 
@@ -32,7 +32,7 @@ Seedance drew criticism earlier this year over a viral AI-generated clip of Tom 
 - [Sina Finance: Volcano Engine Ark copyright commercialisation platform launches (in Chinese)](https://finance.sina.com.cn/jjxw/2026-06-10/doc-iniaxeis2667629.shtml), 10 June 2026
 - [STCN: Volcano Engine Ark copyright commercialisation platform launches, with three Stephen Chow film IPs in the first group (in Chinese)](https://www.stcn.com/article/detail/3953159.html), 10 June 2026
 - [Volcano Engine Ark: Using copyrighted content to generate video (in Chinese)](https://ark.volcengine.com/region:cn-beijing/docs/generate-copyright-video), updated 15 December 2026
-- [Volcano Engine Ark: Reviewing copyright projects and generated videos (in Chinese)](https://ark.volcengine.com/region:cn-beijing/docs/review-generated-content), undated
-- [Volcano Engine Ark: Rules for using copyright and portrait material (in Chinese)](https://ark.volcengine.com/region:cn-beijing/docs/copyright-and-portrait-material-usage-rules), undated
+- [Volcano Engine Ark: Reviewing copyright projects and generated videos (in Chinese)](https://ark.volcengine.com/region:cn-beijing/docs/review-generated-content), updated 13 November 2026
+- [Volcano Engine Ark: Rules for using copyright and portrait material (in Chinese)](https://ark.volcengine.com/region:cn-beijing/docs/copyright-and-portrait-material-usage-rules), updated 13 November 2026
 
 *This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

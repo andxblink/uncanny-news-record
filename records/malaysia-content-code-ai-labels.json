@@ -544,7 +544,8 @@
     "events/malaysia-content-code-ai-labels/0002-review.json",
     "events/malaysia-content-code-ai-labels/0003-rewrite.json",
     "events/malaysia-content-code-ai-labels/0004-review.json",
-    "events/malaysia-content-code-ai-labels/0005-publication.json"
+    "events/malaysia-content-code-ai-labels/0005-publication.json",
+    "events/malaysia-content-code-ai-labels/0006-live-check.json"
   ],
   "findings": {
     "edbe611ab25e49d0ed49": {
@@ -558,6 +559,10 @@
       "verdict": "partly"
     }
   },
+  "firstRelease": "main-131",
+  "firstVerifiedUTC": "2026-12-18T06:14:35.698523Z",
+  "latestRelease": "main-131",
+  "latestVerifiedUTC": "2026-12-18T06:14:35.698523Z",
   "originalDate": "2026-10-29",
   "publishedDate": "2026-12-18",
   "sources": [

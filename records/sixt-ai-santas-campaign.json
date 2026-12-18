@@ -261,7 +261,8 @@
   "checkerEffort": "high",
   "events": [
     "events/sixt-ai-santas-campaign/0001-draft.json",
-    "events/sixt-ai-santas-campaign/0002-review.json"
+    "events/sixt-ai-santas-campaign/0002-review.json",
+    "events/sixt-ai-santas-campaign/0003-rewrite.json"
   ],
   "findings": {
     "3504839e5eb1b71a3380": {
@@ -269,6 +270,8 @@
       "evidence": "The figures and the list match LBB, but there they are LBB's own paraphrase (According to the agency, ... the final 20% - performance nuance, lighting, comic timing and visual consistency - still takes time), not a quotation. The story puts quotation marks around LBB's wording as if the agency said it. The direct quote, from Daubert in Muse, words it differently: performance, comedic timing, lighting and visual consistency. The paragraph also sits under Deschamps of BETC, while LBB places the statement in its paragraph on POP.",
       "flaggedAt": "2026-12-17T18:18:10.341000Z",
       "id": "3504839e5eb1b71a3380",
+      "rewrite": "events/sixt-ai-santas-campaign/0003-rewrite.json",
+      "rewrittenAt": "2026-12-17T18:20:52.124000Z",
       "source": "https://lbbonline.com/news/two-santas-ask-am-i-real-in-sixt-s-ai-christmas-comedy",
       "verdict": "partly"
     },
@@ -277,6 +280,8 @@
       "evidence": "The publication calls itself Muse by Clios (page title, logo text and copyright line: Muse by Clios). The story twice writes Muse by Clio, without the final s. The link and reporting are right; the name is not.",
       "flaggedAt": "2026-12-17T18:18:10.341000Z",
       "id": "9a9cb2c1cd3174d4ef4c",
+      "rewrite": "events/sixt-ai-santas-campaign/0003-rewrite.json",
+      "rewrittenAt": "2026-12-17T18:20:52.124000Z",
       "source": "https://musebyclios.com/advertising/2-santas-in-a-rented-car-get-existential-for-xmas/",
       "verdict": "partly"
     }
@@ -284,9 +289,7 @@
   "originalDate": "2026-12-16",
   "publishedDate": "2026-12-18",
   "sources": [
-    "https://musebyclios.com/advertising/2-santas-in-a-rented-car-get-existential-for-xmas/",
-    "https://lbbonline.com/news/two-santas-ask-am-i-real-in-sixt-s-ai-christmas-comedy",
-    "https://www.youtube.com/watch?v=D_4Hadl5dOg"
+    "https://musebyclios.com/advertising/2-santas-in-a-rented-car-get-existential-for-xmas/"
   ],
   "writer": "Claude Opus 5.5",
   "writerEffort": "medium"

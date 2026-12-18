@@ -1,4 +1,4 @@
-# EU AI Act Article 50: what providers and deployers must disclose about AI interactions and synthetic content
+# EU AI Act Article 50: deepfake labels and AI disclosure duties
 
 Article 50 splits AI transparency duties between providers and deployers, with exceptions for AI use that is obvious from the context and for public-interest text under human review and editorial responsibility.
 

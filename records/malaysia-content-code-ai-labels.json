@@ -261,7 +261,8 @@
   "checkerEffort": "high",
   "events": [
     "events/malaysia-content-code-ai-labels/0001-draft.json",
-    "events/malaysia-content-code-ai-labels/0002-review.json"
+    "events/malaysia-content-code-ai-labels/0002-review.json",
+    "events/malaysia-content-code-ai-labels/0003-rewrite.json"
   ],
   "findings": {
     "edbe611ab25e49d0ed49": {
@@ -269,6 +270,8 @@
       "evidence": "Paragraph 15.7 itself names no consent step, but the code has a separate section 13.0 Consent: 13.1 says Code Subjects should obtain free, prior and informed consent from any individuals featured in their content, 13.2 adds steps for vulnerable communities and 13.3 requires child and parent consent. Read after the likeness sentence, the claim suggests the code has no consent rule at all. Limit it to paragraph 15.7 and mention section 13, or remove it.",
       "flaggedAt": "2026-12-17T12:20:42.278000Z",
       "id": "edbe611ab25e49d0ed49",
+      "rewrite": "events/malaysia-content-code-ai-labels/0003-rewrite.json",
+      "rewrittenAt": "2026-12-17T12:22:26.311000Z",
       "source": "https://contentforum.my/wp-content/uploads/2026/12/Content-Code-4th-Edition.pdf",
       "verdict": "partly"
     }

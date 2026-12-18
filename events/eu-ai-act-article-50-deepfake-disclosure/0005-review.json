@@ -1,0 +1,21 @@
+{
+  "at": "2026-12-11T10:01:57.167000Z",
+  "capturedAt": "2026-12-18T08:10:05.847147Z",
+  "claims": [
+    {
+      "claim": "Article 50 of the EU AI Act requires deep fakes to be disclosed and sets AI disclosure duties.",
+      "evidence": "Article 50(4) requires deployers to disclose that deep fake image, audio or video content is artificially generated or manipulated, and Article 50(1), (2) and (4) set further duties to inform people about AI interactions, mark synthetic output and disclose AI-generated public-interest text.",
+      "id": "69428ccc4cded70373ce",
+      "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202401689",
+      "verdict": "supported"
+    }
+  ],
+  "decision": "PASS",
+  "effort": "high",
+  "kind": "review",
+  "model": "Claude Opus 5.5",
+  "retractions": {},
+  "role": "Checker",
+  "story": "eu-ai-act-article-50-deepfake-disclosure",
+  "terms": "CC BY 4.0 for original editorial text and data. Third-party quotations retain their original rights."
+}

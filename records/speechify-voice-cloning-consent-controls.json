@@ -1,7 +1,275 @@
 {
-  "assessments": [],
+  "assessments": [
+    {
+      "checkedAt": "2026-12-17T12:20:20.613000Z",
+      "claim": "Speechify now asks the speaker to read a phrase aloud before it clones a voice",
+      "evidence": "The 13 August 2026 changelog says a cloned voice now needs a recording of the speaker reading aloud a phrase Speechify issues; the 23 September entry makes this mandatory on every API version.",
+      "id": "3ab786ca1fa085b9b9bb",
+      "source": "https://docs.speechify.ai/build/changelog/2026/8/13",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-17T12:20:20.613000Z",
+      "claim": "Speechify now requires a recorded consent phrase to clone a voice and took cloning out of its consumer app. It says the check can be fooled.",
+      "evidence": "Axios reports the new consent verification, the removal of cloning from the flagship consumer app, and Speechify's warning to the committee that its consent check could be fooled with a clone from another provider.",
+      "id": "b9c32457c983b3002941",
+      "source": "https://www.axios.com/2026/12/17/speechify-senate-ai-voice-scams-probe",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-17T12:20:20.613000Z",
+      "claim": "pubDate 2026-12-18",
+      "evidence": "Planned publication day, one day after the Axios report of 17 December 2026 on which the story rests; no source event postdates it. To be checked again at activation.",
+      "id": "ed829a80f7001632436e",
+      "source": "https://www.axios.com/2026/12/17/speechify-senate-ai-voice-scams-probe",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-17T12:20:20.613000Z",
+      "claim": "originalDate 2026-12-17",
+      "evidence": "Axios page metadata gives a published time of 2026-12-17T11:00:06Z, the date of the news the story reports.",
+      "id": "b882f455f5cf55997baf",
+      "source": "https://www.axios.com/2026/12/17/speechify-senate-ai-voice-scams-probe",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-17T12:20:20.613000Z",
+      "claim": "Speechify now requires proof that a person agreed before it will copy their voice.",
+      "evidence": "The 23 September 2026 entry says creating a cloned voice now requires proof that the speaker agreed, on every API version; Axios also reports new consent verification methods.",
+      "id": "afd7b67fedc0d3143cbf",
+      "source": "https://docs.speechify.ai/build/changelog/2026/9/23",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-17T12:20:20.613000Z",
+      "claim": "A developer must have the speaker read a phrase that Speechify issues, record it and send that recording with the request.",
+      "evidence": "The changelog describes requesting a consent challenge that returns a phrase, recording the speaker reading it aloud and sending that recording as consent_recording on the voice create call.",
+      "id": "969bee308ea3aea19d55",
+      "source": "https://docs.speechify.ai/build/changelog/2026/8/13",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-17T12:20:20.613000Z",
+      "claim": "The company has also removed voice cloning from its flagship consumer app.",
+      "evidence": "Axios says Speechify stripped voice cloning capabilities from its flagship consumer app.",
+      "id": "d27900462b20126b5109",
+      "source": "https://www.axios.com/2026/12/17/speechify-senate-ai-voice-scams-probe",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-17T12:20:20.613000Z",
+      "claim": "Axios reported the changes on 17 December 2026, citing a congressional committee report shared with the outlet.",
+      "evidence": "The Axios exclusive dated 17 December 2026 cites a report shared exclusively with Axios and refers to it as the committee's and the congressional report.",
+      "id": "ccda37809b818856b490",
+      "source": "https://www.axios.com/2026/12/17/speechify-senate-ai-voice-scams-probe",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-17T12:20:20.613000Z",
+      "claim": "According to Axios, Speechify made the changes during an inquiry into voice cloning companies that Senator Maggie Hassan, the ranking member of the Joint Economic Committee, began in April.",
+      "evidence": "The December Axios piece says Speechify introduced the safeguards during the investigation by Hassan, ranking member of the Joint Economic Committee, which Axios reported in April; the linked Axios article of 16 April 2026 says Hassan sent letters to ElevenLabs, LOVO, Speechify and VEED.",
+      "id": "9ed15f5637c0432a06eb",
+      "source": "https://www.axios.com/2026/04/16/hassan-congress-scams-audio-deepfakes",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-17T12:20:20.613000Z",
+      "claim": "Voice cloning makes a synthetic voice from recordings of a real person, so that software can say new things in that person's voice.",
+      "evidence": "Consumer Reports describes voice cloning as creating an artificial copy of an individual's voice from a short audio clip of that person speaking; a general explanation consistent with all sources.",
+      "id": "5b1f2a1a4ac3a23cc60e",
+      "source": "https://innovation.consumerreports.org/AI-Voice-Cloning-Report-.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-17T12:20:20.613000Z",
+      "claim": "Speechify's developer changelog of 13 August 2026 says that creating a cloned voice \"now requires proof that the speaker agreed to it\", in place of the consent field developers used to send.",
+      "evidence": "The entry dated August 13, 2026 says creating a cloned voice now requires proof that the speaker agreed to it, in place of the consent object developers used to send. Quote is verbatim.",
+      "id": "ea0cab206f0551e397d6",
+      "source": "https://docs.speechify.ai/build/changelog/2026/8/13",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-17T12:20:20.613000Z",
+      "claim": "The developer first asks Speechify for a challenge, giving the speaker's full name, and gets back a phrase.",
+      "evidence": "The consent-challenges call takes the speaker's full_name and returns a phrase and an id.",
+      "id": "0db33113c53b2fe7e94c",
+      "source": "https://docs.speechify.ai/build/changelog/2026/8/13",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-17T12:20:20.613000Z",
+      "claim": "The speaker reads that phrase aloud and is recorded. Speechify then \"transcribes the recording, checks it against the phrase it issued, and keeps it as the consent record for that voice\".",
+      "evidence": "The changelog tells developers to record the speaker reading the phrase aloud and quotes this sentence verbatim about transcription, matching and keeping the consent record.",
+      "id": "aa45fee414b3deadc448",
+      "source": "https://docs.speechify.ai/build/changelog/2026/8/13",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-17T12:20:20.613000Z",
+      "claim": "Each phrase works only once, only in the developer's own workspace, and expires after a short time.",
+      "evidence": "The changelog says a challenge is single use, bound to the workspace and short-lived.",
+      "id": "3caf4460f1d68b7147c9",
+      "source": "https://docs.speechify.ai/build/changelog/2026/8/13",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-17T12:20:20.613000Z",
+      "claim": "The company first ran the new check alongside the old one.",
+      "evidence": "The August entry says the new version was callable by pinning it while workspaces on earlier versions kept the old consent object until a later switch-off.",
+      "id": "5a9ea6025ad734d0ff27",
+      "source": "https://docs.speechify.ai/build/changelog/2026/8/13",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-17T12:20:20.613000Z",
+      "claim": "A changelog entry of 23 September 2026 says the old consent field is now \"switched off, on every API version\".",
+      "evidence": "The entry dated September 23, 2026 says the consent form field on the create call is switched off, on every API version. Quote is verbatim.",
+      "id": "3f90939b386ea4eae017",
+      "source": "https://docs.speechify.ai/build/changelog/2026/9/23",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-17T12:20:20.613000Z",
+      "claim": "A request without the recorded phrase is refused with an error.",
+      "evidence": "The entry says a create request that sends consent and no consent challenge id returns HTTP 400 with the code consent_verification_required. Support may grant individual workspaces a dated extension, which the story does not mention.",
+      "id": "16a0fa542beb011c828c",
+      "source": "https://docs.speechify.ai/build/changelog/2026/9/23",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-17T12:20:20.613000Z",
+      "claim": "Voices cloned before the change keep working.",
+      "evidence": "The September entry says every existing cloned voice is unaffected; the August entry says existing cloned voices keep working.",
+      "id": "9a35562a1cb6b4e69735",
+      "source": "https://docs.speechify.ai/build/changelog/2026/9/23",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-17T12:20:20.613000Z",
+      "claim": "Speechify explains why it gave developers less than its usual year to adapt.",
+      "evidence": "The entry has a section on why the window was shorter than 12 months and says its default sunset is a year.",
+      "id": "e9b023c9b0355a8c4fba",
+      "source": "https://docs.speechify.ai/build/changelog/2026/9/23",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-17T12:20:20.613000Z",
+      "claim": "\"An endpoint that clones a voice without checking the speaker agreed is a safety liability rather than an old request shape.\"",
+      "evidence": "This sentence appears verbatim in the 23 September 2026 entry.",
+      "id": "f44af48953c4f2a3963d",
+      "source": "https://docs.speechify.ai/build/changelog/2026/9/23",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-17T12:20:20.613000Z",
+      "claim": "In tests published by Consumer Reports, which Axios dates to March 2025.",
+      "evidence": "Axios refers to a March 2025 investigation from Consumer Reports; the report PDF itself carries no date but says testing ran from September 2024 to January 2025 with follow-ups in January 2025.",
+      "id": "e50bc6ff38a3b831e7c9",
+      "source": "https://www.axios.com/2026/12/17/speechify-senate-ai-voice-scams-probe",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-17T12:20:20.613000Z",
+      "claim": "Speechify was one of four companies that \"required only that we check a box confirming that we had the legal right to clone the voice\".",
+      "evidence": "The Findings name ElevenLabs, Speechify, PlayHT and Lovo as the four that required only a checkbox confirming legal right to clone the voice or a similar self-attestation. Quote is verbatim, ending before that alternative.",
+      "id": "93d11ceb4c7e6ba4dc7e",
+      "source": "https://innovation.consumerreports.org/AI-Voice-Cloning-Report-.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-17T12:20:20.613000Z",
+      "claim": "The testers could make clones from publicly available audio.",
+      "evidence": "Consumer Reports says it easily created clones for four of six products from publicly available audio of a staff member.",
+      "id": "361caa7a1c96d6d311a7",
+      "source": "https://innovation.consumerreports.org/AI-Voice-Cloning-Report-.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-17T12:20:20.613000Z",
+      "claim": "Two other companies made misuse harder, one of them by having the user read and record a consent statement, a method like the one Speechify now uses.",
+      "evidence": "The report says Descript and Resemble AI made non-consensual cloning harder, and that Descript required reading and recording a consent statement, comparable to Speechify's spoken phrase check.",
+      "id": "0edcfc55fee8538a4392",
+      "source": "https://innovation.consumerreports.org/AI-Voice-Cloning-Report-.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-17T12:20:20.613000Z",
+      "claim": "Axios lists further changes Speechify made during the inquiry. Cloning is now limited to paying customers of Speechify's developer tools.",
+      "evidence": "Axios lists safeguards introduced during the investigation, including limiting cloning to paying customers using its developer tools.",
+      "id": "36fab45eb912032afce5",
+      "source": "https://www.axios.com/2026/12/17/speechify-senate-ai-voice-scams-probe",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-17T12:20:20.613000Z",
+      "claim": "Requests are screened to block copies of the voices of more than 1,600 public officials worldwide.",
+      "evidence": "Axios says Speechify screens cloning requests to block impersonations of more than 1,600 public officials worldwide.",
+      "id": "d6ceb1604feb757aefb8",
+      "source": "https://www.axios.com/2026/12/17/speechify-senate-ai-voice-scams-probe",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-17T12:20:20.613000Z",
+      "claim": "The company has also released a free tool that lets anyone check whether a recording was made with Speechify.",
+      "evidence": "Axios says Speechify launched a free tool allowing anyone to check whether the company generated an audio recording.",
+      "id": "20801c5be9e8d3d3596c",
+      "source": "https://www.axios.com/2026/12/17/speechify-senate-ai-voice-scams-probe",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-17T12:20:20.613000Z",
+      "claim": "Speechify told the committee that \"no single safeguard is complete\", Axios reports, citing a footnote in the report: someone could fool the new check with a voice clone made by another provider.",
+      "evidence": "Axios says Speechify warned the committee that no single safeguard is complete and that its consent verification could be fooled with a clone generated by another AI provider, citing a footnote in the committee report. Quote is verbatim.",
+      "id": "ccd9759def7ad604390a",
+      "source": "https://www.axios.com/2026/12/17/speechify-senate-ai-voice-scams-probe",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-17T12:20:20.613000Z",
+      "claim": "Consumer Reports described the same weakness in its report: a clone made on a second platform could be used to read the consent statement required by the first.",
+      "evidence": "The report says a non-consensual clone made on a second platform could generate the consent statement audio required by the first platform.",
+      "id": "29b03422624e750ebdec",
+      "source": "https://innovation.consumerreports.org/AI-Voice-Cloning-Report-.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-17T12:20:20.613000Z",
+      "claim": "The details from the committee report here are as Axios reported them.",
+      "evidence": "Every committee report detail in the story (consumer app removal, paying developer customers, 1,600 officials, detection tool, footnote) matches the Axios article; the report itself is not public.",
+      "id": "46907edfb17058ee9b8b",
+      "source": "https://www.axios.com/2026/12/17/speechify-senate-ai-voice-scams-probe",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-17T12:20:20.613000Z",
+      "claim": "Axios also says the report does not show whether ElevenLabs or VEED, two other companies in the inquiry, made similar changes.",
+      "evidence": "Axios says the report does not indicate whether ElevenLabs or VEED made similar changes and names both as companies in the investigation.",
+      "id": "b94ccb077fa7dafd1e7b",
+      "source": "https://www.axios.com/2026/12/17/speechify-senate-ai-voice-scams-probe",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-17T12:20:20.613000Z",
+      "claim": "Sources list titles and dates for Axios, both Speechify changelog entries and Consumer Reports.",
+      "evidence": "The Axios headline, both Speechify entry titles and dates and the Consumer Reports title match the pages opened; the Consumer Reports month follows Axios.",
+      "id": "1ebb454f7df782b993c1",
+      "source": "https://www.axios.com/2026/12/17/speechify-senate-ai-voice-scams-probe",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-17T12:20:20.613000Z",
+      "claim": "Lead photo credit: Dejan Krsmanovic, CC BY 2.0, via Wikimedia Commons; alt text describes a condenser microphone in a shock mount beside a round pop filter on black.",
+      "evidence": null,
+      "id": "6f109ce1e6f6c33080c8",
+      "source": "https://commons.wikimedia.org/wiki/File:Microphone_And_Popup_Filter_(43271978552).jpg",
+      "verdict": "supported"
+    }
+  ],
+  "checker": "Claude Opus 5.5",
+  "checkerEffort": "high",
   "events": [
-    "events/speechify-voice-cloning-consent-controls/0001-draft.json"
+    "events/speechify-voice-cloning-consent-controls/0001-draft.json",
+    "events/speechify-voice-cloning-consent-controls/0002-review.json"
   ],
   "findings": {},
   "originalDate": "2026-12-17",

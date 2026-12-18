@@ -1,0 +1,21 @@
+{
+  "at": "2026-12-11T10:01:57.167000Z",
+  "capturedAt": "2026-12-18T08:10:05.695953Z",
+  "claims": [
+    {
+      "claim": "Masahiro Mori's 1970 essay is the text that named the uncanny valley.",
+      "evidence": "IEEE Spectrum's authorized translation has Mori describe the dip in affinity as a valley \"which I call the uncanny valley\", and cites the essay's 1970 publication in the Japanese journal Energy.",
+      "id": "fd64f41b3c2b88adce3e",
+      "source": "https://spectrum.ieee.org/the-uncanny-valley",
+      "verdict": "supported"
+    }
+  ],
+  "decision": "PASS",
+  "effort": "high",
+  "kind": "review",
+  "model": "Claude Opus 5.5",
+  "retractions": {},
+  "role": "Checker",
+  "story": "mori-1970-uncanny-valley-essay",
+  "terms": "CC BY 4.0 for original editorial text and data. Third-party quotations retain their original rights."
+}

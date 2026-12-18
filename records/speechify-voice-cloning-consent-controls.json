@@ -270,9 +270,14 @@
   "events": [
     "events/speechify-voice-cloning-consent-controls/0001-draft.json",
     "events/speechify-voice-cloning-consent-controls/0002-review.json",
-    "events/speechify-voice-cloning-consent-controls/0003-publication.json"
+    "events/speechify-voice-cloning-consent-controls/0003-publication.json",
+    "events/speechify-voice-cloning-consent-controls/0004-live-check.json"
   ],
   "findings": {},
+  "firstRelease": "main-131",
+  "firstVerifiedUTC": "2026-12-18T06:14:35.698523Z",
+  "latestRelease": "main-131",
+  "latestVerifiedUTC": "2026-12-18T06:14:35.698523Z",
   "originalDate": "2026-12-17",
   "publishedDate": "2026-12-18",
   "sources": [

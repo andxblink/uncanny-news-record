@@ -1,4 +1,4 @@
-# SAG-AFTRA on 'AI actress' Tilly Norwood: 'not an actor'
+# Tilly Norwood, the AI actor SAG-AFTRA says is 'not an actor'
 
 The actors' union said the AI-generated character Tilly Norwood was trained on performers' work and reminded producers of its contract rules.
 

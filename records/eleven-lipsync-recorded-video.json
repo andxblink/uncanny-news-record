@@ -287,6 +287,302 @@
       "id": "fa75d54b5db97a0f4615",
       "source": "https://commons.wikimedia.org/wiki/File:Mati_Staniszewski_(2022).jpg",
       "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-17T18:15:22.129000Z",
+      "claim": "ElevenLabs launches a model that changes a filmed speaker's mouth to match new audio",
+      "evidence": "Rechecked 17 December 2026: the post introduces Eleven Lipsync as a video-and-audio-to-video model that makes each active speaker in a source video mouth a new audio track, available today.",
+      "id": "8c2aea304e15840f236d",
+      "source": "https://elevenlabs.io/blog/eleven-lipsync",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-17T18:15:22.129000Z",
+      "claim": "Eleven Lipsync re-times the mouths of people in finished video to a new audio track. Its policy bans copying a living person's likeness without consent.",
+      "evidence": "Section 3 of the Prohibited Use Policy bars cloning, synthesizing or impersonating the likeness of any living individual without explicit and informed consent or other valid authorization; the post and docs describe syncing speakers' mouths in existing footage to new audio.",
+      "id": "1a0f64583e3d063af227",
+      "source": "https://elevenlabs.io/use-policy",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-17T18:15:22.129000Z",
+      "claim": "The planned Berlin publication date is 18 December 2026.",
+      "evidence": "The front matter sets pubDate 2026-12-18, the day after the 17 December announcement and not before it; the planned day is checked again at activation.",
+      "id": "c07aa5d4f14c5807da9f",
+      "source": "https://uncanny.news/process/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-17T18:15:22.129000Z",
+      "claim": "ElevenLabs announced Eleven Lipsync on 17 December 2026.",
+      "evidence": "The post byline reads Published Dec 17, 2026 and its structured data gives datePublished 2026-12-17T17:00:00Z, which is 18:00 on 17 December in Berlin.",
+      "id": "5538dc7d7fb8dc2e6ec8",
+      "source": "https://elevenlabs.io/blog/eleven-lipsync",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-17T18:15:22.129000Z",
+      "claim": "ElevenLabs is a voice AI company.",
+      "evidence": "The policy opens by calling ElevenLabs an AI company that builds voice and audio technology.",
+      "id": "9a34873f5a3d21a3d270",
+      "source": "https://elevenlabs.io/use-policy",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-17T18:15:22.129000Z",
+      "claim": "Eleven Lipsync takes an existing video and a new audio track and changes the mouths of the people on screen so they appear to say the new words.",
+      "evidence": "How it works: the model takes the source video and a new audio track and makes each active speaker mouth the new audio, returning a video with lips synced to it.",
+      "id": "d9a622b558ed71dffdfb",
+      "source": "https://elevenlabs.io/blog/eleven-lipsync",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-17T18:15:22.129000Z",
+      "claim": "ElevenLabs announced Eleven Lipsync as its first lip sync model.",
+      "evidence": "Both the post title and its second paragraph call it our first lip sync model.",
+      "id": "438f1e7fe7d3d04a4e45",
+      "source": "https://elevenlabs.io/blog/eleven-lipsync",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-17T18:15:22.129000Z",
+      "claim": "Eleven Lipsync is available in ElevenAPI, ElevenCreative and the company's hosted MCP server.",
+      "evidence": "The post says it is available today in ElevenAPI, ElevenCreative and ElevenLabs hosted MCP.",
+      "id": "84e25af4bd7efaf75a22",
+      "source": "https://elevenlabs.io/blog/eleven-lipsync",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-17T18:15:22.129000Z",
+      "claim": "MCP is a standard way for AI assistants to use outside tools.",
+      "evidence": "The protocol introduction calls MCP an open-source standard for connecting AI applications to external systems, including tools, and names AI assistants among its clients.",
+      "id": "a596cc783e69cd3761b5",
+      "source": "https://modelcontextprotocol.io/docs/getting-started/intro",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-17T18:15:22.129000Z",
+      "claim": "Only the mouth and lower face change; identity, expression and the rest of the frame stay as filmed.",
+      "evidence": "How it works says only the mouth and lower face change and that each person's identity and expression, and the rest of the frame, stay as filmed.",
+      "id": "9a0c22a1b1cbdbefb651",
+      "source": "https://elevenlabs.io/docs/overview/capabilities/lipsync",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-17T18:15:22.129000Z",
+      "claim": "Quote: \"stay as filmed\".",
+      "evidence": "The phrase appears verbatim in the How it works section.",
+      "id": "fc7b3431acf528df5372",
+      "source": "https://elevenlabs.io/docs/overview/capabilities/lipsync",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-17T18:15:22.129000Z",
+      "claim": "The model moves only people speaking on screen, so listeners and people in reaction shots keep their original faces even when the audio contains speech.",
+      "evidence": "The docs say the model syncs only people speaking on screen, so listeners and reaction shots stay as filmed even when the audio contains speech; the post says the same of a listener in a two-shot or a reaction shot.",
+      "id": "efbdd3fcc84fa4a2a08d",
+      "source": "https://elevenlabs.io/docs/overview/capabilities/lipsync",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-17T18:15:22.129000Z",
+      "claim": "ElevenLabs presents the model first as a step after dubbing: a translated voice track is laid over a video, and the speaker's lips are then matched to the new language.",
+      "evidence": "The post opens with the visual gap left by dubbing and pairs Lipsync with Eleven Dubbing v2.5; the docs say Dubbing translates the audio and Lipsync then matches lip movements to the dub.",
+      "id": "7fc7326d59546caaa884",
+      "source": "https://elevenlabs.io/blog/eleven-lipsync",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-17T18:15:22.129000Z",
+      "claim": "Quote: brands delivering \"one spot to every market, with the spokesperson speaking each language on camera\".",
+      "evidence": "The post says brands and agencies can deliver one spot to every market, with the spokesperson speaking each language on camera, verbatim.",
+      "id": "6f54b443d49f0bd498a9",
+      "source": "https://elevenlabs.io/blog/eleven-lipsync",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-17T18:15:22.129000Z",
+      "claim": "The company lists teams localizing training, webinars and executive messages.",
+      "evidence": "The post says enterprise teams can localize training, webinars and executive messages where the presenter is on screen.",
+      "id": "ba5003b77c6bec4622a7",
+      "source": "https://elevenlabs.io/blog/eleven-lipsync",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-17T18:15:22.129000Z",
+      "claim": "Quote: the model can \"re-voice an ad hook or replace a line in finished footage, without needing to reshoot\".",
+      "evidence": "The wording appears verbatim after the post says Eleven Lipsync also works beyond translation.",
+      "id": "13a6cf871846d980aa90",
+      "source": "https://elevenlabs.io/blog/eleven-lipsync",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-17T18:15:22.129000Z",
+      "claim": "Each speaker's new lines must keep the length of the original ones.",
+      "evidence": "The post says any new audio works as long as each speaker's lines keep their original length.",
+      "id": "cdf8bf8829a6137a38b1",
+      "source": "https://elevenlabs.io/blog/eleven-lipsync",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-17T18:15:22.129000Z",
+      "claim": "The documentation adds a new vocal on a performance video as a further use.",
+      "evidence": "The docs list a new vocal on a performance video among uses beyond translation; the post does not name it.",
+      "id": "bc1d86183d3cca55ab2b",
+      "source": "https://elevenlabs.io/docs/overview/capabilities/lipsync",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-17T18:15:22.129000Z",
+      "claim": "The model works only on pre-recorded video and not in real time.",
+      "evidence": "Limitations: pre-recorded video only, realtime lip sync is not available; the FAQ repeats that live video cannot be synced.",
+      "id": "4520a7730b3f76a884f5",
+      "source": "https://elevenlabs.io/docs/overview/capabilities/lipsync",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-17T18:15:22.129000Z",
+      "claim": "It does not make video from a still image and does not animate avatars.",
+      "evidence": "Limitations: the model does not create video from an image, animate avatars or generate new footage.",
+      "id": "22f11d67d0f0f41d8b54",
+      "source": "https://elevenlabs.io/docs/overview/capabilities/lipsync",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-17T18:15:22.129000Z",
+      "claim": "Users cannot choose which person in a group scene is synced.",
+      "evidence": "Limitations: you cannot choose which person in a multi-person scene is synced.",
+      "id": "d7933fbfc64a35f31390",
+      "source": "https://elevenlabs.io/docs/overview/capabilities/lipsync",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-17T18:15:22.129000Z",
+      "claim": "Quality drops with faces in profile, hands or microphones in front of the mouth, fast motion and quick cuts, and scenes where it is unclear who is speaking.",
+      "evidence": "Getting the best results lists exactly these four conditions under Quality drops with.",
+      "id": "9f4ccbe40d99bc8a819e",
+      "source": "https://elevenlabs.io/docs/overview/capabilities/lipsync",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-17T18:15:22.129000Z",
+      "claim": "Quote: \"A perfect result can't be guaranteed on every shot\"; users are told to review the video before publishing.",
+      "evidence": "The docs say a perfect result can't be guaranteed on every shot, so review the lipsynced video before you publish it.",
+      "id": "13b6aef6b7d76934299c",
+      "source": "https://elevenlabs.io/docs/overview/capabilities/lipsync",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-17T18:15:22.129000Z",
+      "claim": "A video can run up to 60 minutes at 1080p or below, or 15 minutes up to 4K.",
+      "evidence": "Key facts: up to 60 minutes at 1080p or below, or 15 minutes at higher resolutions up to 4K; the developer guide gives the same limits.",
+      "id": "ed0e8b134de73346f6f2",
+      "source": "https://elevenlabs.io/docs/overview/capabilities/lipsync",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-17T18:15:22.129000Z",
+      "claim": "Jobs are billed by the length of the source video, with 4K at 1.5 times the standard rate.",
+      "evidence": "The guide's Billing section says Lipsync bills by the duration of the source video, output up to 1080p at the standard rate and 4K output at 1.5 times the standard rate.",
+      "id": "47c2fd28d202efefcfd5",
+      "source": "https://elevenlabs.io/docs/eleven-api/guides/cookbooks/lipsync",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-17T18:15:22.129000Z",
+      "claim": "The pages cite no independent test of the results.",
+      "evidence": "None of the post, the capability page or the developer guide refers to an outside evaluation or benchmark of output quality.",
+      "id": "36a39f7ab786bea14086",
+      "source": "https://elevenlabs.io/docs/overview/capabilities/lipsync",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-17T18:15:22.129000Z",
+      "claim": "The Lipsync announcement and the two documentation pages describe no check that the people on screen agreed to have their mouths changed.",
+      "evidence": "A search of the post, the capability page and the developer guide finds no mention of consent, permission or likeness, and no check on the people shown.",
+      "id": "af9cacae665c44a4a271",
+      "source": "https://elevenlabs.io/docs/overview/capabilities/lipsync",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-17T18:15:22.129000Z",
+      "claim": "The Prohibited Use Policy was last updated 9 October 2026.",
+      "evidence": "The policy page reads Last Updated: 09 October 2026.",
+      "id": "f0c58349e8c88d2f9301",
+      "source": "https://elevenlabs.io/use-policy",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-17T18:15:22.129000Z",
+      "claim": "Quote: the policy forbids \"cloning, synthesizing, or impersonating the voice, identity, or likeness of any living individual without their explicit and informed consent or other valid authorization\".",
+      "evidence": "Section 3 lists this wording verbatim among prohibited uses, followed by a separate clause on deceased individuals.",
+      "id": "9efda84bdabb5ae600bf",
+      "source": "https://elevenlabs.io/use-policy",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-17T18:15:22.129000Z",
+      "claim": "The policy bans deceptive advertisements.",
+      "evidence": "Section 3 also prohibits creating deceptive advertisements.",
+      "id": "9eef7591a375d9206f7d",
+      "source": "https://elevenlabs.io/use-policy",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-17T18:15:22.129000Z",
+      "claim": "Quote: users must \"clearly disclose when people are interacting with AI where required by law or where failing to do so would materially mislead them\".",
+      "evidence": "Section 10, AI Transparency, contains this wording verbatim.",
+      "id": "258cc0a84224756da1eb",
+      "source": "https://elevenlabs.io/use-policy",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-17T18:15:22.129000Z",
+      "claim": "The Terms of Service say users may not provide input or create output for which they lack all the necessary rights.",
+      "evidence": "Clause (g) Necessary Rights says you may not provide Input or create Output for which you do not have all the rights necessary to grant the licence described.",
+      "id": "7a31981bc6afc68000b9",
+      "source": "https://elevenlabs.io/terms-of-use",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-17T18:15:22.129000Z",
+      "claim": "The non-EEA Terms of Service are dated 9 October 2026.",
+      "evidence": "The page is titled ElevenLabs Terms of Service (non-EEA) and reads Last Updated: 09 October 2026.",
+      "id": "2835b92fc5df88d270e0",
+      "source": "https://elevenlabs.io/terms-of-use",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-17T18:15:22.129000Z",
+      "claim": "Under the policy, responsibility for following the law remains with the user.",
+      "evidence": "Section 9 says that while ElevenLabs may review how its Services are used, responsibility for compliance remains with you.",
+      "id": "2c72733e2b37f36af8e2",
+      "source": "https://elevenlabs.io/use-policy",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-17T18:15:22.129000Z",
+      "claim": "The policy names two ways to report misuse: anyone who believes content or activity on the company's services violates the policy, which covers using a person's likeness without consent, can report it through a general form.",
+      "evidence": "The Reporting section says anyone who believes content or activity on the Services violates the Policy can report it; the link opens a help-centre request form, and Section 3 makes non-consensual use of a living person's likeness a violation. This resolves the earlier partial finding.",
+      "id": "9a572f3e3301fcb955c7",
+      "source": "https://elevenlabs.io/use-policy",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-17T18:15:22.129000Z",
+      "claim": "A separate \"Unauthorized Use of Voice report\" is for people who believe their own voice was used without their consent.",
+      "evidence": "The second Reporting line says that if you believe your voice has been used without your consent you can submit an Unauthorized Use of Voice report, which links to a separate help-centre form.",
+      "id": "47212d856f7a3af3f3c7",
+      "source": "https://elevenlabs.io/use-policy",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-17T18:15:22.129000Z",
+      "claim": "The lead photo shows ElevenLabs co-founder Mati Staniszewski, by Rafał Masłow, CC BY-SA 4.0, via Wikimedia Commons, cropped to 4:3.",
+      "evidence": null,
+      "id": "fa75d54b5db97a0f4615",
+      "source": "https://commons.wikimedia.org/wiki/File:Mati_Staniszewski_(2022).jpg",
+      "verdict": "supported"
     }
   ],
   "checker": "Claude Opus 5.5",
@@ -294,7 +590,8 @@
   "events": [
     "events/eleven-lipsync-recorded-video/0001-draft.json",
     "events/eleven-lipsync-recorded-video/0002-review.json",
-    "events/eleven-lipsync-recorded-video/0003-rewrite.json"
+    "events/eleven-lipsync-recorded-video/0003-rewrite.json",
+    "events/eleven-lipsync-recorded-video/0004-review.json"
   ],
   "findings": {
     "9a572f3e3301fcb955c7": {

@@ -552,7 +552,8 @@
     "events/ark-licensed-actor-likenesses-jet-li/0002-review.json",
     "events/ark-licensed-actor-likenesses-jet-li/0003-rewrite.json",
     "events/ark-licensed-actor-likenesses-jet-li/0004-review.json",
-    "events/ark-licensed-actor-likenesses-jet-li/0005-publication.json"
+    "events/ark-licensed-actor-likenesses-jet-li/0005-publication.json",
+    "events/ark-licensed-actor-likenesses-jet-li/0006-live-check.json"
   ],
   "findings": {
     "4a101d0039eabe8ad9eb": {
@@ -576,6 +577,10 @@
       "verdict": "partly"
     }
   },
+  "firstRelease": "main-131",
+  "firstVerifiedUTC": "2026-12-18T06:14:35.698523Z",
+  "latestRelease": "main-131",
+  "latestVerifiedUTC": "2026-12-18T06:14:35.698523Z",
   "originalDate": "2026-12-16",
   "publishedDate": "2026-12-18",
   "sources": [

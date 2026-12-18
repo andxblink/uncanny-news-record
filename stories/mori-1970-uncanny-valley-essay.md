@@ -1,4 +1,4 @@
-# The 1970 essay that named the uncanny valley
+# Uncanny valley: the 1970 Masahiro Mori essay that named it
 
 Masahiro Mori's short 1970 essay drew the curve behind the uncanny valley. Its first authorized English translation appeared in 2012.
 

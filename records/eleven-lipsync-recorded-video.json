@@ -592,7 +592,8 @@
     "events/eleven-lipsync-recorded-video/0002-review.json",
     "events/eleven-lipsync-recorded-video/0003-rewrite.json",
     "events/eleven-lipsync-recorded-video/0004-review.json",
-    "events/eleven-lipsync-recorded-video/0005-publication.json"
+    "events/eleven-lipsync-recorded-video/0005-publication.json",
+    "events/eleven-lipsync-recorded-video/0006-live-check.json"
   ],
   "findings": {
     "9a572f3e3301fcb955c7": {
@@ -606,6 +607,10 @@
       "verdict": "partly"
     }
   },
+  "firstRelease": "main-131",
+  "firstVerifiedUTC": "2026-12-18T06:14:35.698523Z",
+  "latestRelease": "main-131",
+  "latestVerifiedUTC": "2026-12-18T06:14:35.698523Z",
   "originalDate": "2026-12-17",
   "publishedDate": "2026-12-18",
   "sources": [

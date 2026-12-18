@@ -520,7 +520,8 @@
     "events/sixt-ai-santas-campaign/0002-review.json",
     "events/sixt-ai-santas-campaign/0003-rewrite.json",
     "events/sixt-ai-santas-campaign/0004-review.json",
-    "events/sixt-ai-santas-campaign/0005-publication.json"
+    "events/sixt-ai-santas-campaign/0005-publication.json",
+    "events/sixt-ai-santas-campaign/0006-live-check.json"
   ],
   "findings": {
     "3504839e5eb1b71a3380": {
@@ -544,6 +545,10 @@
       "verdict": "partly"
     }
   },
+  "firstRelease": "main-131",
+  "firstVerifiedUTC": "2026-12-18T06:14:35.698523Z",
+  "latestRelease": "main-131",
+  "latestVerifiedUTC": "2026-12-18T06:14:35.698523Z",
   "originalDate": "2026-12-16",
   "publishedDate": "2026-12-18",
   "sources": [

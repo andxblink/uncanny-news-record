@@ -239,6 +239,246 @@
       "id": "1ef4eb1bf11ecc7a27ae",
       "source": "https://commons.wikimedia.org/wiki/File:Treinamento_de_EEG-2.jpeg",
       "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-18T18:22:08.161000Z",
+      "claim": "EEG decoder separates real and AI faces only slightly above chance in new viewers",
+      "evidence": "With participant groups and presentation sequences both held out of training, the reference decoder reached AUC 0.5607 and balanced accuracy 53.96 percent, a modest but significant separation of photographs from StyleGAN2 faces.",
+      "id": "7bd8e135653114028e40",
+      "source": "https://www.mdpi.com/2076-3417/16/24/12566",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-18T18:22:08.161000Z",
+      "claim": "A reanalysis of brain recordings from 26 students found a weak but reliable signal for photo versus AI face. The viewers were never asked which was which.",
+      "evidence": "The paper reanalyses EEG from 26 participants recruited through SONA for course credit and calls the signal modest yet statistically reliable. Participants did an incidental colour-target task; authenticity judgements came from an independent cohort.",
+      "id": "5fb5ddc0c0644be4b0f4",
+      "source": "https://www.mdpi.com/2076-3417/16/24/12566",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-18T18:22:08.161000Z",
+      "claim": "pubDate 2026-12-19",
+      "evidence": "The planned publication day follows the paper's online publication on 18 December 2026. It is checked again at activation.",
+      "id": "735a7e42d0e3b5fa52ad",
+      "source": "https://www.mdpi.com/2076-3417/16/24/12566",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-18T18:22:08.161000Z",
+      "claim": "originalDate 2026-12-18",
+      "evidence": "The article PDF lists Published: 18 December 2026 (received 19 November, accepted 16 December 2026), and the page metadata gives an online date of 2026/12/18.",
+      "id": "ec50f0c77d3344ca5045",
+      "source": "https://www.mdpi.com/2076-3417/16/24/12566",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-18T18:22:08.161000Z",
+      "claim": "A computer program that reads brain recordings could tell whether a person had just seen a real photograph or an AI-generated face only slightly better than a coin flip, but the result held up statistically, for people whose recordings it had never been trained on.",
+      "evidence": "AUC 0.5607 (crossed 95 percent interval 0.5384 to 0.5821, Holm-adjusted permutation p = 0.004) when the test group and sequence were excluded from training.",
+      "id": "f1b4496ea0f997396192",
+      "source": "https://www.mdpi.com/2076-3417/16/24/12566",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-18T18:22:08.161000Z",
+      "claim": "The study was published on 18 December 2026 in Applied Sciences by Elia Mengozzi of the University of Milan and Alice Mado Proverbio of the University of Milano-Bicocca.",
+      "evidence": "Applied Sciences 2026, 16, 12566, published 18 December 2026. Mengozzi is listed at the Master's programme in Human-Centered AI, Department of Philosophy, University of Milan; Proverbio at the Department of Psychology, University of Milano-Bicocca.",
+      "id": "9d8aae69de54bfb03b77",
+      "source": "https://www.mdpi.com/2076-3417/16/24/12566",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-18T18:22:08.161000Z",
+      "claim": "The 26 young adults in the study were never asked whether a face was real or generated. Their task was to press a key whenever a face appeared with a blue tint.",
+      "evidence": "Participants pressed a key for occasional blue-tinted target faces in an incidental colour-target task; the source study calls the targets bluish-tinted faces. Behavioural validation came from an independent cohort.",
+      "id": "f527001031c28482d330",
+      "source": "https://www.mdpi.com/2076-3417/16/24/12566",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-18T18:22:08.161000Z",
+      "claim": "The result says something about patterns in their brain signals, not about whether they could consciously spot the AI faces.",
+      "evidence": "The authors write that decoding would not necessarily indicate neural recognition of artificiality and could not be related to participants' own behavioural discrimination; the conclusion rules out explicit awareness as the reading.",
+      "id": "2387a40cfad0042c399d",
+      "source": "https://www.mdpi.com/2076-3417/16/24/12566",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-18T18:22:08.161000Z",
+      "claim": "The team analysed 9878 single responses recorded by electroencephalography (EEG), which measures the brain's electrical activity through electrodes on the scalp.",
+      "evidence": "Of 11,427 non-target events, 9878 met the eligibility rule and were analysed as single trials.",
+      "id": "7c0efd5c935bf7593ff1",
+      "source": "https://www.mdpi.com/2076-3417/16/24/12566",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-18T18:22:08.161000Z",
+      "claim": "Participants watched 220 real photographs from the Flickr-Faces-HQ collection and 220 portraits made with StyleGAN2, an image generator, each shown for 800 milliseconds.",
+      "evidence": "The stimulus set was 220 FFHQ photographs and 220 StyleGAN2-generated portraits; faces appeared for 800 ms.",
+      "id": "c736bb17cd160bb18242",
+      "source": "https://www.mdpi.com/2076-3417/16/24/12566",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-18T18:22:08.161000Z",
+      "claim": "The faces were of young White adults, chosen to roughly match the participants' age range.",
+      "evidence": "The paper says the faces depicted young White adults selected to approximate the participants' age range.",
+      "id": "a631f87a1c56c4bc22f2",
+      "source": "https://www.mdpi.com/2076-3417/16/24/12566",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-18T18:22:08.161000Z",
+      "claim": "A linear classifier, a fairly simple statistical model, read signals from 32 electrodes.",
+      "evidence": "The reference decoder is regularised diagonal linear discriminant analysis on a fixed 32-electrode montage.",
+      "id": "a6bb6d51ff348c9aedf2",
+      "source": "https://www.mdpi.com/2076-3417/16/24/12566",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-18T18:22:08.161000Z",
+      "claim": "To test it fairly, the researchers trained it on some participants and presentation sequences and tested it on others it had not seen.",
+      "evidence": "Five participant groups were crossed with eight sequences into 40 fits; each test set was one held-out group in one held-out sequence, and training excluded both.",
+      "id": "216829b5abd7a5b9e731",
+      "source": "https://www.mdpi.com/2076-3417/16/24/12566",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-18T18:22:08.161000Z",
+      "claim": "Its area under the curve (AUC), a score where 0.5 means guessing and 1.0 means perfect, was 0.5607, with a 95 percent interval of 0.5384 to 0.5821.",
+      "evidence": "Abstract, Results 3.2 and Table 1 give AUC 0.5607 with a crossed 95 percent fixed-prediction interval of 0.5384 to 0.5821; the figure marks 0.5 as chance.",
+      "id": "1e3768804b7227796177",
+      "source": "https://www.mdpi.com/2076-3417/16/24/12566",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-18T18:22:08.161000Z",
+      "claim": "Its balanced accuracy, which weighs real and generated faces equally, was 53.96 percent, against 50 percent for guessing.",
+      "evidence": "Results and Table 1 give balanced accuracy 53.96 percent; the discussion calls it 3.96 percentage points above chance.",
+      "id": "24004223a8216f441cd8",
+      "source": "https://www.mdpi.com/2076-3417/16/24/12566",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-18T18:22:08.161000Z",
+      "claim": "The signal was strongest 160 to 200 milliseconds after a face appeared, with a second, smaller peak at 280 to 320 milliseconds.",
+      "evidence": "Time-resolved decoding was largest at 160 to 200 ms (AUC 0.5388), followed by a local maximum at 280 to 320 ms (AUC 0.5323).",
+      "id": "c56fcd53c6ab9bcda85c",
+      "source": "https://www.mdpi.com/2076-3417/16/24/12566",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-18T18:22:08.161000Z",
+      "claim": "The data come from the same experiment behind a Scientific Reports paper of 30 June 2026 by Proverbio and Mariia Dosaikina, which recorded 30 participants and reported differences in averaged brain responses.",
+      "evidence": "The Scientific Reports article by Proverbio and Dosaikina, published 30 June 2026, recorded thirty participants and reports ERP differences between real and AI faces; the new paper cites it as its source EEG study.",
+      "id": "8636102a9d51db5e2c43",
+      "source": "https://www.nature.com/articles/s41598-026-59487-7",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-18T18:22:08.161000Z",
+      "claim": "The new paper analysed the 26 kept in that study after four exclusions for recording artefacts or too few usable trials.",
+      "evidence": "Methods: the 26 participants retained in the source study after four exclusions for artefacts or insufficient usable trials. The source study gives the same four exclusions and a final 26.",
+      "id": "04628262bf9a1441da14",
+      "source": "https://www.mdpi.com/2076-3417/16/24/12566",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-18T18:22:08.161000Z",
+      "claim": "What is new is whether single responses carry enough information to sort faces across different people.",
+      "evidence": "The paper frames its question as whether single-trial EEG decodes image origin across unseen observers, beyond the condition-averaged ERP differences of the source study.",
+      "id": "f8506739717ec07e5d0d",
+      "source": "https://www.mdpi.com/2076-3417/16/24/12566",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-18T18:22:08.161000Z",
+      "claim": "The authors note that an earlier study by Moshel and colleagues had decoded real and generated faces from EEG within the same observers (link on 'The authors note').",
+      "evidence": "The link now sits on the authors' note and opens the Applied Sciences paper, which says Moshel and colleagues distinguished real and generated faces from EEG within observers. Its reference list dates that study to 2022 in Vision Research, so it is earlier.",
+      "id": "40429b903f3f7b5d2155",
+      "source": "https://www.mdpi.com/2076-3417/16/24/12566",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-18T18:22:08.161000Z",
+      "claim": "In a separate check reported in the earlier paper, 25 other students sorted the same faces as artificial or real. They called only 33 percent of the AI faces artificial, while they identified 62 percent of the real faces correctly.",
+      "evidence": "The Scientific Reports stimulus validation describes a separate group of 25 university students who classified each face as artificial or real, with hit rates of 33 percent for AI faces and 62 percent for real faces.",
+      "id": "1a02b188d9ffae681960",
+      "source": "https://www.nature.com/articles/s41598-026-59487-7",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-18T18:22:08.161000Z",
+      "claim": "That check used a separate group, so the new study cannot link the brain signal to anyone's own judgement. The authors say so.",
+      "evidence": "Limitations: because behavioural validation came from an independent cohort, the authors could not determine whether decoding was associated with participants' own discrimination accuracy.",
+      "id": "570a94fef143ab15a01e",
+      "source": "https://www.mdpi.com/2076-3417/16/24/12566",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-18T18:22:08.161000Z",
+      "claim": "The authors call external generalisability the main limitation: one recording session, 26 young adults, one task, one photo source and one generator.",
+      "evidence": "The limitations section names external generalisability as the principal limitation: a single acquisition, 26 young adults, one incidental task, one photographic source and one generator.",
+      "id": "957a6a5fb9b9adfd03b5",
+      "source": "https://www.mdpi.com/2076-3417/16/24/12566",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-18T18:22:08.161000Z",
+      "claim": "The AI faces had been rated as more attractive and familiar than the photographs, so the classifier may partly pick up those impressions rather than artificial origin as such.",
+      "evidence": "The authors write that AI faces were rated more attractive and familiar and that classification may partly reflect visual or evaluative attributes correlated with category rather than artificial origin specifically.",
+      "id": "2b33e370705fb1cfbcea",
+      "source": "https://www.mdpi.com/2076-3417/16/24/12566",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-18T18:22:08.161000Z",
+      "claim": "The order in which faces were shown also carried clues. A model given only each face's place in the viewing order, within its sequence and across the whole session, reached an AUC of 0.5449.",
+      "evidence": "A metadata-only decoder using event position within the block, chronological block index and global event index reached AUC 0.5449 (interval 0.4888 to 0.6066); the discussion explains that position in the shared sequences could serve as a clue to category.",
+      "id": "16af038f1f4ac0827656",
+      "source": "https://www.mdpi.com/2076-3417/16/24/12566",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-18T18:22:08.161000Z",
+      "claim": "The brain signal still separated the faces after the researchers adjusted for order, eye movements and the two preceding images, but the gain from adding EEG to the expanded order model was uncertain.",
+      "evidence": "After expanded order, two-preceding-event and EOG adjustment EEG gave AUC 0.5526; adding EEG to the expanded presentation model raised AUC by 0.0115 with an interval including zero, which the authors call uncertain.",
+      "id": "3a283bcd6a61f89dd63b",
+      "source": "https://www.mdpi.com/2076-3417/16/24/12566",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-18T18:22:08.161000Z",
+      "claim": "Average scores for individual participants ranged from 0.4695 to 0.6397, and 24 of 26 were above chance.",
+      "evidence": "Results give participant-mean AUCs from 0.4695 to 0.6397, with 24 of 26 means above 0.5, the chance level.",
+      "id": "30574f81b5d00cd46e84",
+      "source": "https://www.mdpi.com/2076-3417/16/24/12566",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-18T18:22:08.161000Z",
+      "claim": "The authors write that the modest accuracy limits decisions about individual trials.",
+      "evidence": "Limitations: the modest balanced accuracy also limits individual-trial decisions.",
+      "id": "4faf99572c6e7745c471",
+      "source": "https://www.mdpi.com/2076-3417/16/24/12566",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-18T18:22:08.161000Z",
+      "claim": "Sources list: Applied Sciences article (18 December 2026) and Scientific Reports article (30 June 2026) with their titles.",
+      "evidence": "Both titles match the published articles exactly, and the dates match the Applied Sciences publication (18 December 2026) and the Scientific Reports online publication (30 June 2026).",
+      "id": "1ddd45e90c5526fcb2d4",
+      "source": "https://www.nature.com/articles/s41598-026-59487-7",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-18T18:22:08.161000Z",
+      "claim": "Image: an EEG cap with electrodes and black cables on a white foam mannequin head in a lab, credited Thaismay / RIDC NeuroMat, CC BY-SA 4.0, via Wikimedia Commons, cropped to 4:3.",
+      "evidence": null,
+      "id": "1ef4eb1bf11ecc7a27ae",
+      "source": "https://commons.wikimedia.org/wiki/File:Treinamento_de_EEG-2.jpeg",
+      "verdict": "supported"
     }
   ],
   "checker": "Claude Opus 5.5",
@@ -246,7 +486,8 @@
   "events": [
     "events/eeg-real-ai-faces-single-trial/0001-draft.json",
     "events/eeg-real-ai-faces-single-trial/0002-review.json",
-    "events/eeg-real-ai-faces-single-trial/0003-rewrite.json"
+    "events/eeg-real-ai-faces-single-trial/0003-rewrite.json",
+    "events/eeg-real-ai-faces-single-trial/0004-review.json"
   ],
   "findings": {
     "40429b903f3f7b5d2155": {

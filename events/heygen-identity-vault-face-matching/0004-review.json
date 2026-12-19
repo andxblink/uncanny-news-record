@@ -1,0 +1,281 @@
+{
+  "at": "2026-12-18T06:24:24.604000Z",
+  "capturedAt": "2026-12-18T06:24:42.748913Z",
+  "claims": [
+    {
+      "claim": "HeyGen's Identity Vault will check uploaded faces against consenting avatar owners",
+      "evidence": "The page says uploaded faces are checked against Personal Avatars whose owners recorded a verified consent video.",
+      "id": "5bd0774c1b68b92214b1",
+      "source": "https://www.heygen.com/identity-vault",
+      "verdict": "supported"
+    },
+    {
+      "claim": "HeyGen says it will block uploads that match a verified Personal Avatar's face, but its own pages disagree on when that protection starts.",
+      "evidence": "The help article says protection starts in January 2027, while the Identity Vault page says the feature currently protects verified avatars and switches on once consent is verified.",
+      "id": "28de95ae42a9d97fb847",
+      "source": "https://help.heygen.com/en/articles/18991470-identity-vault-how-we-protect-your-identity-on-heygen",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Planned publication date 19 December 2026.",
+      "evidence": "The planned day falls after the 17 December announcement and coverage; it is checked again at activation.",
+      "id": "6e65b10ad47e6fcd7e99",
+      "source": "https://www.youtube.com/watch?v=x8D4-Ky4zig",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Original date 17 December 2026, the day HeyGen presented the feature on YouTube and The Verge reported it.",
+      "evidence": "The Verge piece carries a 17 December 2026 publication time and the HeyGen video was uploaded on 17 December 2026.",
+      "id": "70ad6733a2d5b4ca3e66",
+      "source": "https://www.theverge.com/ai-artificial-intelligence/1058093/heygen-says-it-will-now-block-other-people-from-generating-ai-avatars-with-your-face",
+      "verdict": "supported"
+    },
+    {
+      "claim": "HeyGen has announced Identity Vault, a system that compares faces uploaded to its platform with the faces of people who have a consent-verified avatar there.",
+      "evidence": "The page introduces Identity Vault as checking uploads against consent-verified Personal Avatars.",
+      "id": "46d660c60e16d30d36ad",
+      "source": "https://www.heygen.com/identity-vault",
+      "verdict": "supported"
+    },
+    {
+      "claim": "If an upload matches a protected face and does not come from that person or someone they approved, HeyGen says the upload is blocked and the owner is told by email.",
+      "evidence": "The page FAQ says the upload is blocked and the owner receives an email; the help article adds the exception for the owner or people they consented to.",
+      "id": "f55d79f32a936249bafb",
+      "source": "https://www.heygen.com/identity-vault",
+      "verdict": "supported"
+    },
+    {
+      "claim": "HeyGen presented the feature in a YouTube video on 17 December.",
+      "evidence": "HeyGen's channel uploaded the video introducing Identity Vault on 17 December 2026, Pacific time.",
+      "id": "a92dd75a46cabd370f54",
+      "source": "https://www.youtube.com/watch?v=x8D4-Ky4zig",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The Verge reported it the same day.",
+      "evidence": "The Verge article on Identity Vault was published on 17 December 2026.",
+      "id": "7fcb6b65d85068246613",
+      "source": "https://www.theverge.com/ai-artificial-intelligence/1058093/heygen-says-it-will-now-block-other-people-from-generating-ai-avatars-with-your-face",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A Personal Avatar is HeyGen's AI copy of a real person, made from video footage of them.",
+      "evidence": "The help article describes creating a video avatar from uploaded or recorded footage of the person; the Identity Vault page calls these realistic Personal Avatars.",
+      "id": "c188b2c95d9124126a82",
+      "source": "https://help.heygen.com/en/articles/18991470-identity-vault-how-we-protect-your-identity-on-heygen",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The person shown records a consent video in which they look at the camera and read a short code aloud.",
+      "evidence": "The help article's setup steps say the person looks at the camera and reads a short code aloud in the consent video.",
+      "id": "0bb8afa59d470db4b776",
+      "source": "https://help.heygen.com/en/articles/18991470-identity-vault-how-we-protect-your-identity-on-heygen",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The Identity Vault page says it checks that the person giving consent matches the person in the avatar footage, then stores that verified likeness.",
+      "evidence": "Steps one and two on the page describe the consent match check and storage of the verified likeness in the Vault.",
+      "id": "002a30056c37fedcee64",
+      "source": "https://www.heygen.com/identity-vault",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Every photo or video of a realistic human face uploaded to HeyGen is checked against protected identities.",
+      "evidence": "The page FAQ states this in nearly the same words.",
+      "id": "6fcd3284b5845361e9cb",
+      "source": "https://www.heygen.com/identity-vault",
+      "verdict": "supported"
+    },
+    {
+      "claim": "That covers avatar creation, HeyGen's AI Studio, image and video generation, reference media and its API.",
+      "evidence": "The page FAQ lists avatar creation, AI Studio, image and video generation, reference media and the API.",
+      "id": "5006488f8e225ae745ca",
+      "source": "https://www.heygen.com/identity-vault",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The person whose upload is stopped sees a message that the identity is protected but is never told whose face it is.",
+      "evidence": "The page FAQ says the uploader sees that the identity is protected and is never told whose face it is.",
+      "id": "f5ffaf421416b9b6db8e",
+      "source": "https://www.heygen.com/identity-vault",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The help article adds that the owner is never told who tried.",
+      "evidence": "The help article's privacy section says the owner is never told who tried to use their identity.",
+      "id": "ffb0675f46f232098152",
+      "source": "https://help.heygen.com/en/articles/18991470-identity-vault-how-we-protect-your-identity-on-heygen",
+      "verdict": "supported"
+    },
+    {
+      "claim": "If the same verified face turns up in a second account, that account is asked to record a verification video of about 30 seconds.",
+      "evidence": "The help article says a face used in two accounts triggers a quick video verification of about 30 seconds in the other account.",
+      "id": "9e752018d01df5aeeb7b",
+      "source": "https://help.heygen.com/en/articles/18991470-identity-vault-how-we-protect-your-identity-on-heygen",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A teammate, agency or producer can make an avatar of someone only if that person records a consent video for them.",
+      "evidence": "The page FAQ says a teammate, agency or producer can create the avatar if the person records a consent video for them, and that it has to be the person on camera.",
+      "id": "0a8c08c52f33e5c57040",
+      "source": "https://www.heygen.com/identity-vault",
+      "verdict": "supported"
+    },
+    {
+      "claim": "\"A written note, email, or contract does not count as consent,\" the Identity Vault page says.",
+      "evidence": "The quoted sentence appears word for word in the page FAQ.",
+      "id": "4e7828a7698e8353235e",
+      "source": "https://www.heygen.com/identity-vault",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Identity Vault checks only media uploaded to HeyGen and does not scan the internet or other AI tools.",
+      "evidence": "The page FAQ says it checks media uploaded to HeyGen and does not scan the internet or other AI tools.",
+      "id": "6c40053b8410090cc737",
+      "source": "https://www.heygen.com/identity-vault",
+      "verdict": "supported"
+    },
+    {
+      "claim": "It matches faces, not voices, and cannot match media where no face is clearly visible.",
+      "evidence": "The page FAQ on voice says both points.",
+      "id": "4d99f7dfcec14754239d",
+      "source": "https://www.heygen.com/identity-vault",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Animated, illustrated and stylised avatars are not covered.",
+      "evidence": "The eligibility FAQ says animated, illustrated and stylized avatars are not covered.",
+      "id": "03a7c6c711d4240d82b9",
+      "source": "https://www.heygen.com/identity-vault",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Photo avatars have no consent recording step and are not among the protected avatars, the help article says.",
+      "evidence": "The help FAQ limits protection to video-based avatars with a consent video and says photo avatars have no consent recording step.",
+      "id": "79cbb310716554afa9db",
+      "source": "https://help.heygen.com/en/articles/18991470-identity-vault-how-we-protect-your-identity-on-heygen",
+      "verdict": "supported"
+    },
+    {
+      "claim": "For photo avatars HeyGen tells users to get the person's explicit permission and keep their own record of it, because HeyGen does not collect or store it.",
+      "evidence": "The help FAQ gives this instruction and says HeyGen does not collect or store that permission.",
+      "id": "e464f0c86982c77c0930",
+      "source": "https://help.heygen.com/en/articles/18991470-identity-vault-how-we-protect-your-identity-on-heygen",
+      "verdict": "supported"
+    },
+    {
+      "claim": "HeyGen says it blocks only on a strong match and that mistaken matches are rare.",
+      "evidence": "The page FAQ on mistaken blocks says matches are rare, naming identical twins, because it blocks only on a strong match.",
+      "id": "be35b3177dd7e4371f10",
+      "source": "https://www.heygen.com/identity-vault",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Neither page gives error rates.",
+      "evidence": "Neither the help article nor the Identity Vault page publishes a false match or miss rate.",
+      "id": "788ee426a581444e685d",
+      "source": "https://help.heygen.com/en/articles/18991470-identity-vault-how-we-protect-your-identity-on-heygen",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Someone blocked by mistake can verify with a government ID and a live selfie, which HeyGen says are used only for the dispute and deleted once it closes.",
+      "evidence": "The page FAQ describes the ID and live selfie route and says both are used only for the dispute and deleted once it closes.",
+      "id": "d1ad359c06e3ca4aeed6",
+      "source": "https://www.heygen.com/identity-vault",
+      "verdict": "supported"
+    },
+    {
+      "claim": "HeyGen's sources do not agree on timing.",
+      "evidence": "The help article gives January 2027 as the start, while the Identity Vault page says the feature currently protects verified avatars.",
+      "id": "9f81af8bcdd3556b51a5",
+      "source": "https://help.heygen.com/en/articles/18991470-identity-vault-how-we-protect-your-identity-on-heygen",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The Identity Vault page describes protection in the present tense: it \"turns on automatically once your consent is verified,\" including for avatars made before the feature existed.",
+      "evidence": "The eligibility FAQ contains the quoted words, and another FAQ says avatars made before Identity Vault are protected if they have a verified consent video.",
+      "id": "eec1e29407362db29d03",
+      "source": "https://www.heygen.com/identity-vault",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The Verge wrote that HeyGen \"will now block\" such attempts.",
+      "evidence": "The Verge headline says HeyGen will now block other people from generating avatars with your face.",
+      "id": "f5032a0496e46af8a6af",
+      "source": "https://www.theverge.com/ai-artificial-intelligence/1058093/heygen-says-it-will-now-block-other-people-from-generating-ai-avatars-with-your-face",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The help article was last modified on 15 December.",
+      "evidence": "The article's page data gives a last modified time of 15 December 2026, 21:04 UTC.",
+      "id": "ea31de6b4fa7b4916aff",
+      "source": "https://help.heygen.com/en/articles/18991470-identity-vault-how-we-protect-your-identity-on-heygen",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The help article says verified identities are protected starting \"in January 2027.\"",
+      "evidence": "The article opens by saying that starting in January 2027 verified identities are protected by Identity Vault.",
+      "id": "4bdb63b3c4ab6420fe83",
+      "source": "https://help.heygen.com/en/articles/18991470-identity-vault-how-we-protect-your-identity-on-heygen",
+      "verdict": "supported"
+    },
+    {
+      "claim": "HeyGen links the feature to how lifelike its avatars have become.",
+      "evidence": "The page argues that the most realistic avatars demand the strongest protection, and the help article says protection matters more as avatars get more realistic.",
+      "id": "30166e23b8a110fb1eb0",
+      "source": "https://www.heygen.com/identity-vault",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Its page says that in a Turing test \"84% of people couldn't tell the AI avatar from the real person,\" a company figure we have not checked.",
+      "evidence": "The quoted words appear on the page, which attributes the result to a Turing test of Avatar 6; the story labels it unchecked.",
+      "id": "4b96a7f774379459e61f",
+      "source": "https://www.heygen.com/identity-vault",
+      "verdict": "supported"
+    },
+    {
+      "claim": "HeyGen's published test of its Avatar 6 model was the subject of an earlier story.",
+      "evidence": "The linked earlier story reports HeyGen's own Turing test of Avatar 6.",
+      "id": "22fb26d05dfa6fda2456",
+      "source": "https://uncanny.news/stories/heygen-avatar-6-turing-test-real-footage/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The help article calls Identity Vault \"the first protection of its kind in the avatar industry,\" a claim we have not checked.",
+      "evidence": "The quoted words appear in the help article's section on why HeyGen built it; the story labels the claim unchecked.",
+      "id": "7c1c8af9a2ed03f7026a",
+      "source": "https://help.heygen.com/en/articles/18991470-identity-vault-how-we-protect-your-identity-on-heygen",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Source list: Identity Vault page accessed 18 December 2026, help article updated 15 December 2026, YouTube video and Verge post of 17 December 2026, with their titles.",
+      "evidence": "The listed titles match each source's own title, the help article was last modified on 15 December 2026, and the video and Verge piece are dated 17 December 2026.",
+      "id": "4d52f398a674e5821657",
+      "source": "https://help.heygen.com/en/articles/18991470-identity-vault-how-we-protect-your-identity-on-heygen",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The image shows HeyGen chief executive Joshua Xu in a white sweatshirt and headset microphone on a conference stage in front of orange, yellow and black stripes.",
+      "evidence": "The Commons file identifies Joshua Xu of HeyGen on stage at Collision 2024, and the image shows the described sweatshirt, headset microphone and striped backdrop.",
+      "id": "a368f873262cf689c640",
+      "source": "https://commons.wikimedia.org/wiki/File:Collision_2024_-_PO2_9620_(53800456456).jpg",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Image credit: Piaras Ó Mídheach/Collision via Sportsfile, CC BY 2.0, via Wikimedia Commons.",
+      "evidence": "The Commons file credits the photo to Piaras Ó Mídheach/Collision via Sportsfile and licenses it CC BY 2.0.",
+      "id": "73b5049fac8e1c49cb2f",
+      "source": "https://commons.wikimedia.org/wiki/File:Collision_2024_-_PO2_9620_(53800456456).jpg",
+      "verdict": "supported"
+    }
+  ],
+  "decision": "PASS",
+  "effort": "high",
+  "kind": "review",
+  "model": "Claude Opus 5.5",
+  "publicMarkdownSHA256": "563e10ed6088810b240c522939d003b114687e5c766b8848053fff461b600dc9",
+  "retractions": {},
+  "role": "Checker",
+  "story": "heygen-identity-vault-face-matching",
+  "terms": "CC BY 4.0 for original editorial text and data. Third-party quotations retain their original rights."
+}

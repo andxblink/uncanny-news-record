@@ -1,0 +1,309 @@
+{
+  "at": "2026-12-18T12:44:11.836000Z",
+  "capturedAt": "2026-12-18T12:45:01.877800Z",
+  "claims": [
+    {
+      "claim": "German bill to make sexual deepfakes a crime, labelled or not, has its first reading",
+      "evidence": "The debate page reports the first reading of government bill 21/9650, which would punish making or passing on sexualised deepfakes, with an AI label in principle irrelevant. The headline is factual and not salacious.",
+      "id": "9fe261615331eef387af",
+      "source": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-digitale-gewalt-1244658",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The Bundestag debated a government bill on 17 December that would punish making or sharing sexual deepfakes without consent. It is not yet law.",
+      "evidence": "The page dates the first-reading debate to Thursday 17 December 2026, names unauthorised making or passing on of sexualised deepfakes as a planned offence, and records only referral to committees, so the bill is not law.",
+      "id": "683755aafe7b13d06a52",
+      "source": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-digitale-gewalt-1244658",
+      "verdict": "supported"
+    },
+    {
+      "claim": "pubDate 2026-12-19",
+      "evidence": "The planned Berlin publication day comes after the 17 December debate and the 18 December hib report the story cites. It is a plan and is checked again at activation.",
+      "id": "9ae42d013ea956f6f760",
+      "source": "https://www.bundestag.de/presse/hib/kurzmeldungen-1246302",
+      "verdict": "supported"
+    },
+    {
+      "claim": "originalDate 2026-12-17",
+      "evidence": "The debate page gives Thursday, 17 December 2026 as the day of the first reading, and its date metadata reads 17.12.2026.",
+      "id": "4af13b9bd229c1ddc7c7",
+      "source": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-digitale-gewalt-1244658",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Germany's Bundestag held the first reading of a government bill that would make it a crime to make or share sexual deepfakes of a real person without consent, whether or not the image is labelled as AI-generated.",
+      "evidence": "The page reports the first reading of the government bill, which would punish unauthorised making or passing on of sexualised deepfakes of an identifiable person, a label as AI-generated being in principle irrelevant.",
+      "id": "eac59b08605a3b835f01",
+      "source": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-digitale-gewalt-1244658",
+      "verdict": "supported"
+    },
+    {
+      "claim": "According to the Bundestag's own report, members debated the bill for 20 minutes on Thursday, 17 December 2026, and then referred it to committees, with the legal affairs committee in the lead.",
+      "evidence": "The page reports a 20-minute debate on Thursday 17 December 2026, then referral together with Left motion 21/9888 to the committees, with the Rechtsausschuss in the lead. 17 December 2026 is a Thursday.",
+      "id": "d6bc0241a6e95d7e58d7",
+      "source": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-digitale-gewalt-1244658",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The bill is a proposal, not law, and it can still change in committee.",
+      "evidence": "The page records a first reading followed by referral to committees for further deliberation, so the draft is not adopted and remains open to amendment there.",
+      "id": "12a9df5f668b4f46f45c",
+      "source": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-digitale-gewalt-1244658",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The parliament's news service had listed the debate for Friday, 18 December, going by the agenda at the time.",
+      "evidence": "hib 1035/2026, dated 14 December 2026, says the bill was due for its first debate on Friday, 18 December 2026, according to the agenda.",
+      "id": "cfc160439e3bec54a072",
+      "source": "https://www.bundestag.de/presse/hib/kurzmeldungen-1244984",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Its later report and the debate page both place it on the Thursday.",
+      "evidence": "hib 1067/2026, dated 18 December 2026, says the Left motion was first debated on Thursday evening together with bill 21/9650; the debate page names Thursday 17 December.",
+      "id": "d38c45b771f081c1946c",
+      "source": "https://www.bundestag.de/presse/hib/kurzmeldungen-1246302",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The bill is Drucksache 21/9650, dated 9 December 2026.",
+      "evidence": "The PDF header reads Drucksache 21/9650, 21st electoral term, 09.12.2026, government bill.",
+      "id": "7adcc58cd0a30f67d38d",
+      "source": "https://dserver.bundestag.de/btd/21/096/2109650.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "It rewrites section 184k of the Criminal Code as the main offence for violating a person's intimate privacy through images.",
+      "evidence": "Article 2 number 5 replaces section 184k with a new section headed violation of intimate privacy through image content, and the summary calls it the central provision for that protection.",
+      "id": "670af35462c1e7d50aa3",
+      "source": "https://dserver.bundestag.de/btd/21/096/2109650.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "One part covers image content that, because it was made or altered with a computer program, creates the appearance that sexual acts or the person's unclothed intimate body parts are shown.",
+      "evidence": "Draft section 184k(1) no. 2 covers image content that, as a result of creation or alteration by a computer program, gives the appearance that sexual acts or listed unclothed intimate body parts of a specific other person are depicted.",
+      "id": "77b82c20ae7eda56a398",
+      "source": "https://dserver.bundestag.de/btd/21/096/2109650.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "It must show a specific real person: purely fictional figures are not covered.",
+      "evidence": "The notes say the depicted person must be identifiable, signalled by the word specific, that a deepfake exists only where a real person is shown, and that purely fictional depictions harm no concrete legal interest.",
+      "id": "50311cc37de379591b38",
+      "source": "https://dserver.bundestag.de/btd/21/096/2109650.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Making such content without authorisation, or making it accessible to a third party, would carry up to two years in prison or a fine.",
+      "evidence": "Draft section 184k(1) sets imprisonment of up to two years or a fine for whoever without authorisation makes such content or makes it accessible to a third person.",
+      "id": "4289aad8d1a742bde3f1",
+      "source": "https://dserver.bundestag.de/btd/21/096/2109650.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The offence requires intent or knowledge.",
+      "evidence": "Draft section 184k(1) applies to whoever acts with purpose or knowingly; the notes add that conditional intent is not enough.",
+      "id": "22a6afe6958eec01cb50",
+      "source": "https://dserver.bundestag.de/btd/21/096/2109650.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The explanatory notes say a label such as text or a watermark marking the image as AI-generated is \"grundsätzlich unerheblich\" (in principle irrelevant), because the harm to the person already occurs when the image is made.",
+      "evidence": "The notes use the words grundsätzlich unerheblich for marking by lettering, watermarks or similar as AI-generated, and say the protected interests are violated directly with the making, which a later label cannot undo.",
+      "id": "79ee72b715c8465ea9aa",
+      "source": "https://dserver.bundestag.de/btd/21/096/2109650.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": null,
+      "evidence": "The notes say that with sexualised deepfakes the mere making, even for own use, regularly already interferes with the person's personality right, and the debate page says making for own use is to be punishable.",
+      "id": "8c31482be7ace55e93e7",
+      "source": "https://dserver.bundestag.de/btd/21/096/2109650.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "\"Without authorisation\" turns on consent. Under the notes, a valid consent removes criminal liability for adults. It can be explicit or implied, but merely tolerating the act is usually not enough.",
+      "evidence": "The notes say unauthorised depends on consent, a legal power or another justification, that for persons over 18 valid consent removes liability, and that consent may be express or implied while mere passive tolerance usually does not suffice.",
+      "id": "b465dc0e07702323f7bb",
+      "source": "https://dserver.bundestag.de/btd/21/096/2109650.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The same section would also cover sharing intimate recordings that were originally made with consent, for example after a relationship ends.",
+      "evidence": "The notes say passing on a recording originally made with authorisation is covered, addressing revenge sharing of consensually made recordings, for example at the end of a relationship. The debate page says the same.",
+      "id": "bcbeb70bacebea6c0273",
+      "source": "https://dserver.bundestag.de/btd/21/096/2109650.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Unauthorised recordings of unclothed intimate body parts would be covered even in public places such as saunas, which courts have so far held not punishable.",
+      "evidence": "The notes say no specially shielded room is required, so recordings in publicly accessible areas such as saunas are covered, which case law had so far held not punishable, citing OLG Koblenz.",
+      "id": "9354a6bf2603bbec65eb",
+      "source": "https://dserver.bundestag.de/btd/21/096/2109650.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A further proposed offence, section 201b, covers sharing other computer-made content that falsely appears real and can seriously harm a person's reputation.",
+      "evidence": "Draft section 201b punishes making accessible to a third person computer-made or altered content that gives the appearance of a real event concerning another person and is apt to harm that person's reputation considerably.",
+      "id": "60f34176516c6fe6a225",
+      "source": "https://dserver.bundestag.de/btd/21/096/2109650.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Unlike for sexual deepfakes, a label that rules out the impression of a real event would remove liability there.",
+      "evidence": "The debate page says that, unlike for sexualised deepfakes, liability under section 201b is excluded where a label rules out from the start the impression of a real event.",
+      "id": "dc4fb100771cdb985e74",
+      "source": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-digitale-gewalt-1244658",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A new law against digital violence would let affected people ask a court to order platforms and internet access providers to disclose who is behind an account, where that is needed to bring civil claims.",
+      "evidence": "The page describes a new Gesetz gegen digitale Gewalt with a simplified court information procedure that can oblige service providers and internet access providers to disclose user identity where needed to enforce civil claims.",
+      "id": "53281c5c77689d05f09a",
+      "source": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-digitale-gewalt-1244658",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The listed offences include section 184k.",
+      "evidence": "Section 1(1) no. 2(a) of the proposed GgdG lists section 184k among the Criminal Code offences that count as a rights violation.",
+      "id": "c8bc4b6957562ab4f13f",
+      "source": "https://dserver.bundestag.de/btd/21/096/2109650.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Courts would order the data preserved early.",
+      "evidence": "The page says the court is to order early preservation of the data needed for identification to prevent data loss.",
+      "id": "18e31819130700550d75",
+      "source": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-digitale-gewalt-1244658",
+      "verdict": "supported"
+    },
+    {
+      "claim": "For serious violations of personality rights, a court could order a social network to suspend the user's accounts for a set period, and affected people could have unlawful content removed by court order.",
+      "evidence": "The page says courts may, on the affected person's application, order time-limited suspension of user accounts in social networks for serious personality rights violations, and that affected people should be able to enforce removal of unlawful content in court.",
+      "id": "14d508e8f1fbfab7103e",
+      "source": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-digitale-gewalt-1244658",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Prosecution under section 184k would in general need a complaint from the person affected, unless prosecutors see a special public interest.",
+      "evidence": "Draft section 184k(4) says the offence is prosecuted only on application unless the prosecuting authority considers action of its own motion necessary because of special public interest.",
+      "id": "030202138e33d9977cfb",
+      "source": "https://dserver.bundestag.de/btd/21/096/2109650.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Acts serving overriding legitimate interests, such as art, research or news reporting, would be exempt.",
+      "evidence": "Draft section 184k(5) excludes acts done in pursuit of overriding legitimate interests, namely art, science, research, teaching, reporting on current or historical events, or similar purposes.",
+      "id": "481345043d5d909f71bd",
+      "source": "https://dserver.bundestag.de/btd/21/096/2109650.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The Bundesrat, the chamber of the federal states, asked the government to examine whether the wording really covers clearly labelled deepfakes.",
+      "evidence": "Point 3 of the Bundesrat statement asks for examination of whether the words gives the appearance in section 184k(1) no. 2 ensure liability also where the image is adequately labelled as artificially generated.",
+      "id": "ce00066e0d2a78d1c8a0",
+      "source": "https://dserver.bundestag.de/btd/21/096/2109650.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The government replied that it had already done so and that labelling does not matter.",
+      "evidence": "The government counter-statement says it made that examination while drafting the bill and that, for the protected interest, it does not matter whether the depiction is labelled as AI-made.",
+      "id": "4201bb7fd7e373efbf7f",
+      "source": "https://dserver.bundestag.de/btd/21/096/2109650.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The summary of Drucksache 21/9650, under \"A. Problem und Ziel\", says digital violence affects people of all genders, and that image-based sexualised violence particularly affects women and girls.",
+      "evidence": "Section A, Problem und Ziel, says digital violence affects people of all genders and lists image-based sexualised violence as a form that particularly affects women and girls. The claim is attributed to the bill and linked at the claim, as the brief requires.",
+      "id": "cbec8fd1554ec60bdc68",
+      "source": "https://dserver.bundestag.de/btd/21/096/2109650.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The bill also states that it serves the further implementation of Articles 5 and 6 of EU Directive 2024/1385.",
+      "evidence": "Point 7 of the general part of the explanatory memorandum says the draft also serves the further implementation of Articles 5 and 6 of Directive (EU) 2024/1385.",
+      "id": "34e35e64f6a1613e23b9",
+      "source": "https://dserver.bundestag.de/btd/21/096/2109650.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Two of the offences in Article 5 of that directive, points (a) and (b) of its first paragraph, require the member states bound by it to make the following a crime where it is likely to cause serious harm to the person: making intimate images of a person accessible to the public without consent, and producing or altering material that makes a person appear to engage in sexually explicit activities and then making it accessible to the public without consent.",
+      "evidence": "Article 5(1)(a) covers making accessible to the public, by ICT, material depicting sexually explicit activities or intimate parts without consent, and point (b) producing, manipulating or altering and then making public material making a person appear engaged in sexually explicit activities without consent, both where likely to cause serious harm.",
+      "id": "ee35728dc9b229e32465",
+      "source": "https://publications.europa.eu/resource/cellar/51d63356-1968-11ef-a251-01aa75ed71a1.0006.03/DOC_1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Article 5 also covers other conduct, such as threatening to do either in order to coerce someone.",
+      "evidence": "Article 5(1)(c) covers threatening to engage in the conduct in point (a) or (b) to coerce a person to do, acquiesce to or refrain from an act. It is the only further offence in Article 5.",
+      "id": "45220aaa3fd2477e2aa4",
+      "source": "https://publications.europa.eu/resource/cellar/51d63356-1968-11ef-a251-01aa75ed71a1.0006.03/DOC_1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Denmark is not bound.",
+      "evidence": "Recital 94 says that, under Protocol No 22, Denmark is not taking part in the adoption of the directive and is not bound by it or subject to its application.",
+      "id": "f52b2f2c370472f5240c",
+      "source": "https://publications.europa.eu/resource/cellar/51d63356-1968-11ef-a251-01aa75ed71a1.0006.03/DOC_1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Under Article 49, national laws must be in force by 14 June 2027.",
+      "evidence": "Article 49(1) requires member states to bring into force the laws, regulations and administrative provisions needed to comply by 14 June 2027.",
+      "id": "336fc249a14d7a0b6325",
+      "source": "https://publications.europa.eu/resource/cellar/51d63356-1968-11ef-a251-01aa75ed71a1.0006.03/DOC_1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Point (b) requires a crime for such altered material only once it is made accessible to the public.",
+      "evidence": "Article 5(1)(b) joins producing, manipulating or altering with subsequently making the material accessible to the public; making it without sharing is not within that point.",
+      "id": "14270e0f2e8e69776aaa",
+      "source": "https://publications.europa.eu/resource/cellar/51d63356-1968-11ef-a251-01aa75ed71a1.0006.03/DOC_1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The German draft would also cover making a sexual deepfake that is never shared.",
+      "evidence": "Draft section 184k(1) no. 2 punishes unauthorised making on its own, and the notes say making for own use is covered.",
+      "id": "64e50572a798e31f1f91",
+      "source": "https://dserver.bundestag.de/btd/21/096/2109650.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "If passed, most of the law would take effect on the first day of the quarter after it is published.",
+      "evidence": "Article 17(2) says that, apart from Article 16, the law enters into force on the first day of the quarter following promulgation; Article 16 takes effect the day after.",
+      "id": "652d80e3b6e3e2287b08",
+      "source": "https://dserver.bundestag.de/btd/21/096/2109650.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Internal link to the site's story on EU Directive 2024/1385 at /stories/eu-directive-2024-1385-intimate-image-abuse/.",
+      "evidence": "The linked story file exists in the same commit tree, and the directive text it covers is the Official Journal text cited in the sources list.",
+      "id": "633267908c50a1c71eed",
+      "source": "https://publications.europa.eu/resource/cellar/51d63356-1968-11ef-a251-01aa75ed71a1.0006.03/DOC_1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Source list: debate page 17 December 2026, hib 1035/2026 14 December 2026, hib 1067/2026 18 December 2026, Drucksache 21/9650 9 December 2026, Directive (EU) 2024/1385 24 May 2024, with the titles given.",
+      "evidence": "Each title and date matches its source: debate page metadata 17.12.2026, hib 1035/2026 dated 14.12.2026, hib 1067/2026 dated 18.12.2026, the Drucksache dated 09.12.2026, and the directive headed Official Journal L series 2024/1385 of 24.5.2024.",
+      "id": "d2d29194d85d8d7317f3",
+      "source": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-digitale-gewalt-1244658",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Image: empty blue seats of the Bundestag plenary chamber in the Reichstag building, Ole Neitzel, CC BY-SA 4.0, via Wikimedia Commons, cropped to 4:3.",
+      "evidence": null,
+      "id": "05ce7f1d0939329f4780",
+      "source": "https://commons.wikimedia.org/wiki/File:190930_Plenarsaal_Sitze_Reichstags-blue.jpg",
+      "verdict": "supported"
+    }
+  ],
+  "decision": "PASS",
+  "effort": "high",
+  "kind": "review",
+  "model": "Claude Opus 5.5",
+  "publicMarkdownSHA256": "63fc70216ffaf09e79f53cb7d5eef6936d283825fcecb9f068979349dee9d87c",
+  "retractions": {},
+  "role": "Checker",
+  "story": "germany-digital-violence-bill-first-reading",
+  "terms": "CC BY 4.0 for original editorial text and data. Third-party quotations retain their original rights."
+}

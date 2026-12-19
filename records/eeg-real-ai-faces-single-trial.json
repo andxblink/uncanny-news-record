@@ -245,7 +245,8 @@
   "checkerEffort": "high",
   "events": [
     "events/eeg-real-ai-faces-single-trial/0001-draft.json",
-    "events/eeg-real-ai-faces-single-trial/0002-review.json"
+    "events/eeg-real-ai-faces-single-trial/0002-review.json",
+    "events/eeg-real-ai-faces-single-trial/0003-rewrite.json"
   ],
   "findings": {
     "40429b903f3f7b5d2155": {
@@ -253,6 +254,8 @@
       "evidence": "The wording is correct: the paper says Moshel and colleagues decoded real and generated faces within observers. But the link labelled 'earlier study' points to the new Applied Sciences paper itself, not to Moshel et al. 2022 in Vision Research, so readers are sent to the wrong study. Link the Moshel paper or attach the link to the authors' note instead.",
       "flaggedAt": "2026-12-18T18:18:46.091000Z",
       "id": "40429b903f3f7b5d2155",
+      "rewrite": "events/eeg-real-ai-faces-single-trial/0003-rewrite.json",
+      "rewrittenAt": "2026-12-18T18:19:37.848000Z",
       "source": "https://www.mdpi.com/2076-3417/16/24/12566",
       "verdict": "partly"
     }
@@ -261,8 +264,7 @@
   "publishedDate": "2026-12-19",
   "sources": [
     "https://www.mdpi.com/2076-3417/16/24/12566",
-    "https://www.mdpi.com/2076-3417/16/24/12566/pdf",
-    "https://www.nature.com/articles/s41598-026-59487-7"
+    "https://www.mdpi.com/2076-3417/16/24/12566/pdf"
   ],
   "writer": "Claude Opus 5.5",
   "writerEffort": "medium"

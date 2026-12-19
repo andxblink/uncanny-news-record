@@ -14,7 +14,7 @@ A linear classifier, a fairly simple statistical model, read signals from 32 ele
 
 ## Not a new recording
 
-The data come from the same experiment behind a [Scientific Reports paper of 30 June 2026](https://www.nature.com/articles/s41598-026-59487-7) by Proverbio and Mariia Dosaikina, which recorded 30 participants and reported differences in averaged brain responses. The new paper analysed the 26 kept in that study after four exclusions for recording artefacts or too few usable trials. What is new is whether single responses carry enough information to sort faces across different people. The authors note that an [earlier study](https://www.mdpi.com/2076-3417/16/24/12566) by Moshel and colleagues had decoded real and generated faces from EEG within the same observers.
+The data come from the same experiment behind a [Scientific Reports paper of 30 June 2026](https://www.nature.com/articles/s41598-026-59487-7) by Proverbio and Mariia Dosaikina, which recorded 30 participants and reported differences in averaged brain responses. The new paper analysed the 26 kept in that study after four exclusions for recording artefacts or too few usable trials. What is new is whether single responses carry enough information to sort faces across different people. [The authors note](https://www.mdpi.com/2076-3417/16/24/12566) that an earlier study by Moshel and colleagues had decoded real and generated faces from EEG within the same observers.
 
 In a separate check reported in the earlier paper, 25 other students sorted the same faces as artificial or real. They called only 33 percent of the AI faces artificial, while they identified 62 percent of the real faces correctly. That check used a separate group, so the new study cannot link the brain signal to anyone's own judgement. The authors say so.
 
@@ -22,7 +22,7 @@ In a separate check reported in the earlier paper, 25 other students sorted the 
 
 The authors call external generalisability the main limitation: one recording session, 26 young adults, one task, one photo source and one generator. The AI faces had been rated as more attractive and familiar than the photographs, so the classifier may partly pick up those impressions rather than artificial origin as such.
 
-The order in which faces were shown also carried clues. A model given only each face's position and timing in the session reached an AUC of 0.5449. The brain signal still separated the faces after the researchers adjusted for order, eye movements and the two preceding images, but the gain from adding EEG to the expanded order model was uncertain. Average scores for individual participants ranged from 0.4695 to 0.6397, and 24 of 26 were above chance. The authors write that the modest accuracy limits decisions about individual trials.
+The order in which faces were shown also carried clues. A model given only each face's place in the viewing order, within its sequence and across the whole session, reached an AUC of 0.5449. The brain signal still separated the faces after the researchers adjusted for order, eye movements and the two preceding images, but the gain from adding EEG to the expanded order model was uncertain. Average scores for individual participants ranged from 0.4695 to 0.6397, and 24 of 26 were above chance. The authors write that the modest accuracy limits decisions about individual trials.
 
 ## Sources
 

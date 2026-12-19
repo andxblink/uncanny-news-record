@@ -584,7 +584,8 @@
     "events/nist-forensic-deepfake-detection-request/0002-review.json",
     "events/nist-forensic-deepfake-detection-request/0003-rewrite.json",
     "events/nist-forensic-deepfake-detection-request/0004-review.json",
-    "events/nist-forensic-deepfake-detection-request/0005-publication.json"
+    "events/nist-forensic-deepfake-detection-request/0005-publication.json",
+    "events/nist-forensic-deepfake-detection-request/0006-live-check.json"
   ],
   "findings": {
     "71ee68016938c8dfa18b": {
@@ -598,6 +599,10 @@
       "verdict": "partly"
     }
   },
+  "firstRelease": "main-136",
+  "firstVerifiedUTC": "2026-12-19T06:13:38.718887Z",
+  "latestRelease": "main-136",
+  "latestVerifiedUTC": "2026-12-19T06:13:38.718887Z",
   "originalDate": "2026-12-17",
   "publishedDate": "2026-12-19",
   "sources": [

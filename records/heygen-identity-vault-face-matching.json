@@ -309,7 +309,8 @@
   "checkerEffort": "high",
   "events": [
     "events/heygen-identity-vault-face-matching/0001-draft.json",
-    "events/heygen-identity-vault-face-matching/0002-review.json"
+    "events/heygen-identity-vault-face-matching/0002-review.json",
+    "events/heygen-identity-vault-face-matching/0003-rewrite.json"
   ],
   "findings": {
     "28de95ae42a9d97fb847": {
@@ -317,6 +318,8 @@
       "evidence": "The blocking half is supported. Only the help article gives a start date (January 2027). The Identity Vault page gives no date at all: it says the feature currently protects eligible avatars and turns on once consent is verified. The pages disagree on timing, but they do not give two different dates. Suggested fix: say the pages disagree on when it starts.",
       "flaggedAt": "2026-12-18T06:21:36.290000Z",
       "id": "28de95ae42a9d97fb847",
+      "rewrite": "events/heygen-identity-vault-face-matching/0003-rewrite.json",
+      "rewrittenAt": "2026-12-18T06:22:22.808000Z",
       "source": "https://www.heygen.com/identity-vault",
       "verdict": "partly"
     }
@@ -324,10 +327,8 @@
   "originalDate": "2026-12-17",
   "publishedDate": "2026-12-19",
   "sources": [
-    "https://www.heygen.com/identity-vault",
     "https://help.heygen.com/en/articles/18991470-identity-vault-how-we-protect-your-identity-on-heygen",
-    "https://www.youtube.com/watch?v=x8D4-Ky4zig",
-    "https://www.theverge.com/ai-artificial-intelligence/1058093/heygen-says-it-will-now-block-other-people-from-generating-ai-avatars-with-your-face"
+    "https://www.heygen.com/identity-vault"
   ],
   "writer": "Claude Opus 5.5",
   "writerEffort": "medium"

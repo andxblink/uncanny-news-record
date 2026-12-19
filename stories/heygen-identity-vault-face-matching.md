@@ -1,6 +1,6 @@
 # HeyGen's Identity Vault will check uploaded faces against consenting avatar owners
 
-HeyGen says it will block uploads that match a verified Personal Avatar's face, but its own pages give different start dates.
+HeyGen says it will block uploads that match a verified Personal Avatar's face, but its own pages disagree on when that protection starts.
 
 The AI video company HeyGen has announced Identity Vault, a system that compares faces uploaded to its platform with the faces of people who have a consent-verified avatar there. If an upload matches a protected face and does not come from that person or someone they approved, HeyGen says the upload is blocked and the owner is told by email. HeyGen presented the feature in a [YouTube video on 17 December](https://www.youtube.com/watch?v=x8D4-Ky4zig), and [The Verge reported it](https://www.theverge.com/ai-artificial-intelligence/1058093/heygen-says-it-will-now-block-other-people-from-generating-ai-avatars-with-your-face) the same day.
 

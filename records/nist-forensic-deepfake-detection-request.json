@@ -277,7 +277,8 @@
   "checkerEffort": "high",
   "events": [
     "events/nist-forensic-deepfake-detection-request/0001-draft.json",
-    "events/nist-forensic-deepfake-detection-request/0002-review.json"
+    "events/nist-forensic-deepfake-detection-request/0002-review.json",
+    "events/nist-forensic-deepfake-detection-request/0003-rewrite.json"
   ],
   "findings": {
     "71ee68016938c8dfa18b": {
@@ -285,6 +286,8 @@
       "evidence": "The caption says generative super intelligence was used in the creation of this visual asset, created on 23 October 2026 by Gemini. It refers to the single side-by-side composite, not to one of two visuals. NIST's linked image page says the right-hand image is a Shutterstock photo that Gemini edited to add a second car, so Gemini did not create a visual on its own. Suggested fix: say the caption credits Gemini, which NIST says added a car to one of the photos.",
       "flaggedAt": "2026-12-18T06:23:40.388000Z",
       "id": "71ee68016938c8dfa18b",
+      "rewrite": "events/nist-forensic-deepfake-detection-request/0003-rewrite.json",
+      "rewrittenAt": "2026-12-18T06:29:24.149000Z",
       "source": "https://www.nist.gov/image/security-camera-images-inside-parking-garage",
       "verdict": "partly"
     }
@@ -293,9 +296,7 @@
   "publishedDate": "2026-12-19",
   "sources": [
     "https://www.nist.gov/news-events/news/2026/12/nist-initiates-effort-help-distinguish-deepfakes-real-evidence",
-    "https://www.govinfo.gov/content/pkg/FR-2026-12-17/html/2026-25733.htm",
-    "https://www.nist.gov/programs-projects/guardians-forensic-evidence",
-    "https://www.whitehouse.gov/wp-content/uploads/2025/07/Americas-AI-Action-Plan.pdf"
+    "https://www.nist.gov/image/security-camera-images-inside-parking-garage"
   ],
   "writer": "Claude Opus 5.5",
   "writerEffort": "medium"

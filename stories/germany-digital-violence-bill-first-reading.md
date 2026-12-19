@@ -2,7 +2,7 @@
 
 The Bundestag debated a government bill on 17 December that would punish making or sharing sexual deepfakes without consent. It is not yet law.
 
-Germany's Bundestag held the first reading of a government bill that would make it a crime to make or share sexual deepfakes of a real person without consent, whether or not the image is labelled as AI-generated. According to the [Bundestag's own report](https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-digitale-gewalt-1244658), members debated the bill for 20 minutes on Thursday, 17 December 2026, and then referred it to committees, with the legal affairs committee in the lead. The bill is a proposal, not law. It can still change in committee and needs further readings before any vote.
+Germany's Bundestag held the first reading of a government bill that would make it a crime to make or share sexual deepfakes of a real person without consent, whether or not the image is labelled as AI-generated. According to the [Bundestag's own report](https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-digitale-gewalt-1244658), members debated the bill for 20 minutes on Thursday, 17 December 2026, and then referred it to committees, with the legal affairs committee in the lead. The bill is a proposal, not law, and it can still change in committee.
 
 The parliament's news service had [listed the debate](https://www.bundestag.de/presse/hib/kurzmeldungen-1244984) for Friday, 18 December, going by the agenda at the time. Its [later report](https://www.bundestag.de/presse/hib/kurzmeldungen-1246302) and the debate page both place it on the Thursday.
 
@@ -24,7 +24,7 @@ A new law against digital violence would let affected people ask a court to orde
 
 Prosecution under section 184k would in general need a complaint from the person affected, unless prosecutors see a special public interest. Acts serving overriding legitimate interests, such as art, research or news reporting, would be exempt. The Bundesrat, the chamber of the federal states, asked the government to examine whether the wording really covers clearly labelled deepfakes. The government replied that it had already done so and that labelling does not matter.
 
-The bill's explanatory part says digital violence affects people of all genders, and that image-based sexualised violence particularly affects women and girls. It also states that it helps implement [EU Directive 2024/1385](https://uncanny.news/stories/eu-directive-2024-1385-intimate-image-abuse/), which requires member states to criminalise publicly sharing intimate images and sexual deepfakes without consent by June 2027. If passed, most of the law would take effect on the first day of the quarter after it is published.
+The summary of [Drucksache 21/9650](https://dserver.bundestag.de/btd/21/096/2109650.pdf), under "A. Problem und Ziel", says digital violence affects people of all genders, and that image-based sexualised violence particularly affects women and girls. The bill also states that it serves the further implementation of Articles 5 and 6 of [EU Directive 2024/1385](https://uncanny.news/stories/eu-directive-2024-1385-intimate-image-abuse/). Article 5 of that directive requires the member states bound by it to make two acts a crime where they are likely to cause serious harm to the person: making intimate images of a person accessible to the public without consent, and producing or altering material that makes a person appear to engage in sexually explicit activities and then making it accessible to the public without consent. Denmark is not bound. Under Article 49, national laws must be in force by 14 June 2027. The German draft would go beyond that minimum by also covering making a sexual deepfake that is never shared. If passed, most of the law would take effect on the first day of the quarter after it is published.
 
 ## Sources
 
@@ -32,5 +32,6 @@ The bill's explanatory part says digital violence affects people of all genders,
 - [Deutscher Bundestag, hib 1035/2026: Bundesregierung will Schutz vor digitaler Gewalt stärken](https://www.bundestag.de/presse/hib/kurzmeldungen-1244984), 14 December 2026
 - [Deutscher Bundestag, hib 1067/2026: Linke fordert umfassendes Konzept gegen digitale Gewalt](https://www.bundestag.de/presse/hib/kurzmeldungen-1246302), 18 December 2026
 - [Deutscher Bundestag: Drucksache 21/9650, Gesetzentwurf der Bundesregierung zur Stärkung des zivilrechtlichen und strafrechtlichen Schutzes vor digitaler Gewalt (PDF)](https://dserver.bundestag.de/btd/21/096/2109650.pdf), 9 December 2026
+- [Publications Office of the EU: Directive (EU) 2024/1385, Official Journal L series, English text](https://publications.europa.eu/resource/cellar/51d63356-1968-11ef-a251-01aa75ed71a1.0006.03/DOC_1), 24 May 2024
 
 *This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

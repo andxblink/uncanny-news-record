@@ -285,7 +285,8 @@
   "checkerEffort": "high",
   "events": [
     "events/germany-digital-violence-bill-first-reading/0001-draft.json",
-    "events/germany-digital-violence-bill-first-reading/0002-review.json"
+    "events/germany-digital-violence-bill-first-reading/0002-review.json",
+    "events/germany-digital-violence-bill-first-reading/0003-rewrite.json"
   ],
   "findings": {
     "34e35e64f6a1613e23b9": {
@@ -293,6 +294,8 @@
       "evidence": "The bill says it serves the further implementation of Articles 5 and 6 of Directive (EU) 2024/1385, and Article 49 sets the transposition deadline of 14 June 2027. But Article 5(1)(a) and (b) require criminalisation only where the conduct is likely to cause serious harm, a condition the sentence leaves out.",
       "flaggedAt": "2026-12-18T12:36:05.977000Z",
       "id": "34e35e64f6a1613e23b9",
+      "rewrite": "events/germany-digital-violence-bill-first-reading/0003-rewrite.json",
+      "rewrittenAt": "2026-12-18T12:37:15.403000Z",
       "source": "https://publications.europa.eu/resource/cellar/51d63356-1968-11ef-a251-01aa75ed71a1.0006.03/DOC_1",
       "verdict": "partly"
     },
@@ -301,6 +304,8 @@
       "evidence": "The bill's summary section (A. Problem und Ziel) does say digital violence affects people of all genders and that image-based sexualised violence particularly affects women and girls. But the paragraph carries no link at the claim: the brief requires any statement on who is affected to link its source at the claim. Add the Drucksache link in this sentence. The source is the summary sheet rather than the explanatory notes.",
       "flaggedAt": "2026-12-18T12:36:05.977000Z",
       "id": "cbec8fd1554ec60bdc68",
+      "rewrite": "events/germany-digital-violence-bill-first-reading/0003-rewrite.json",
+      "rewrittenAt": "2026-12-18T12:37:15.403000Z",
       "source": "https://dserver.bundestag.de/btd/21/096/2109650.pdf",
       "verdict": "partly"
     }
@@ -308,10 +313,9 @@
   "originalDate": "2026-12-17",
   "publishedDate": "2026-12-19",
   "sources": [
-    "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-digitale-gewalt-1244658",
-    "https://www.bundestag.de/presse/hib/kurzmeldungen-1244984",
-    "https://www.bundestag.de/presse/hib/kurzmeldungen-1246302",
-    "https://dserver.bundestag.de/btd/21/096/2109650.pdf"
+    "https://dserver.bundestag.de/btd/21/096/2109650.pdf",
+    "https://publications.europa.eu/resource/cellar/51d63356-1968-11ef-a251-01aa75ed71a1.0006.03/DOC_1",
+    "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-digitale-gewalt-1244658"
   ],
   "writer": "Claude Opus 5.5",
   "writerEffort": "medium"

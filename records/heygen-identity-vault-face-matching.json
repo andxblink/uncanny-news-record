@@ -616,7 +616,8 @@
     "events/heygen-identity-vault-face-matching/0002-review.json",
     "events/heygen-identity-vault-face-matching/0003-rewrite.json",
     "events/heygen-identity-vault-face-matching/0004-review.json",
-    "events/heygen-identity-vault-face-matching/0005-publication.json"
+    "events/heygen-identity-vault-face-matching/0005-publication.json",
+    "events/heygen-identity-vault-face-matching/0006-live-check.json"
   ],
   "findings": {
     "28de95ae42a9d97fb847": {
@@ -630,6 +631,10 @@
       "verdict": "partly"
     }
   },
+  "firstRelease": "main-136",
+  "firstVerifiedUTC": "2026-12-19T06:13:38.718887Z",
+  "latestRelease": "main-136",
+  "latestVerifiedUTC": "2026-12-19T06:13:38.718887Z",
   "originalDate": "2026-12-17",
   "publishedDate": "2026-12-19",
   "sources": [

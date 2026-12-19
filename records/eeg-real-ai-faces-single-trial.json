@@ -488,7 +488,8 @@
     "events/eeg-real-ai-faces-single-trial/0002-review.json",
     "events/eeg-real-ai-faces-single-trial/0003-rewrite.json",
     "events/eeg-real-ai-faces-single-trial/0004-review.json",
-    "events/eeg-real-ai-faces-single-trial/0005-publication.json"
+    "events/eeg-real-ai-faces-single-trial/0005-publication.json",
+    "events/eeg-real-ai-faces-single-trial/0006-live-check.json"
   ],
   "findings": {
     "40429b903f3f7b5d2155": {
@@ -502,6 +503,10 @@
       "verdict": "partly"
     }
   },
+  "firstRelease": "main-136",
+  "firstVerifiedUTC": "2026-12-19T06:13:38.718887Z",
+  "latestRelease": "main-136",
+  "latestVerifiedUTC": "2026-12-19T06:13:38.718887Z",
   "originalDate": "2026-12-18",
   "publishedDate": "2026-12-19",
   "sources": [

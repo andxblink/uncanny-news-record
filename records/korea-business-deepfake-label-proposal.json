@@ -1,7 +1,267 @@
 {
-  "assessments": [],
+  "assessments": [
+    {
+      "checkedAt": "2026-12-18T06:30:18.409000Z",
+      "claim": "South Korean expert panel proposes AI labels on deepfakes that businesses post",
+      "evidence": "The Ministry of Science and ICT release says a study group of 49 experts proposed that whoever publishes or posts a deepfake in the course of work or business must state that it is AI-generated. The headline is a fair compression of that duty.",
+      "id": "872e7f133a1bf430e50f",
+      "source": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794479",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-18T06:30:18.409000Z",
+      "claim": "An expert plan presented at a Seoul hearing would make anyone posting a deepfake in the course of business label it as AI-generated. It is not a bill.",
+      "evidence": "The release says the plan was presented at a public hearing at the Post Tower in Seoul and includes a duty for those posting deepfakes in the course of business to mark them as AI-generated. The ministry only plans to consult the National Assembly next year on introducing an amendment, so it is not yet a bill.",
+      "id": "ea14f8531008c27e10b7",
+      "source": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794479",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-18T06:30:18.409000Z",
+      "claim": "pubDate 2026-12-19",
+      "evidence": "The release was distributed on 18 December 2026 with an embargo until 14:00 that day, for the 19 December morning papers. Publishing on 19 December follows the source and the embargo; the planned day is checked again at activation.",
+      "id": "30cca0cf12ad4a0a7e79",
+      "source": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794479",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-18T06:30:18.409000Z",
+      "claim": "originalDate 2026-12-18",
+      "evidence": "The Korea.kr page is dated 18 December 2026 and the release says the hearing was held on Friday 18 December.",
+      "id": "b03a9679a7021794be84",
+      "source": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794479",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-18T06:30:18.409000Z",
+      "claim": "A panel of South Korean experts has proposed that anyone who publishes or posts a deepfake in the course of business should have to label it as AI-generated.",
+      "evidence": "The release says the study group's plan would require anyone who publishes or posts a deepfake in the course of work or business to mark it as AI-generated.",
+      "id": "363769160c536304f0a2",
+      "source": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794479",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-18T06:30:18.409000Z",
+      "claim": "The Ministry of Science and ICT presented the idea on 18 December at a public hearing in Seoul's Post Tower, as part of a wider plan to revise the country's AI Basic Act.",
+      "evidence": "The release says the ministry held a public hearing on the AI Basic Act improvement plan at the Seoul Post Tower on 18 December and disclosed the study group's plan there.",
+      "id": "29a19f0ba2e1a47dde35",
+      "source": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794479",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-18T06:30:18.409000Z",
+      "claim": "It is a proposal from an advisory study group, not a bill before the National Assembly and not law.",
+      "evidence": "The plan comes from a study group the ministry ran. The ministry says it will refine it and consult the National Assembly in the first half of next year on further hearings and on introducing an amendment, so no bill is pending.",
+      "id": "b84c1848e2d4e1789f46",
+      "source": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794479",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-18T06:30:18.409000Z",
+      "claim": "The AI Basic Act is South Korea's general law on artificial intelligence.",
+      "evidence": "The release treats the AI Basic Act as the single law covering AI deployers, developers, service providers, generated-content labels, high-performance AI safety and business support. Calling this basic act the country's general AI law is an accurate plain-language gloss.",
+      "id": "b0049c28977d8ef8a217",
+      "source": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794479",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-18T06:30:18.409000Z",
+      "claim": "According to the ministry, the act took effect in January this year and is in a regulatory grace period.",
+      "evidence": "The release says the AI Basic Act took effect in January this year and refers to the regulatory grace period since then.",
+      "id": "ecac9665f1152f02521f",
+      "source": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794479",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-18T06:30:18.409000Z",
+      "claim": "The ministry says questions sent to its AI Basic Act help desk showed a need to clarify the law.",
+      "evidence": "The release says analysis of questions received by the AI Basic Act support desk, set up when the law took effect, showed a need for changes such as clarifying how the law is interpreted.",
+      "id": "68abbd1910ef63807030",
+      "source": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794479",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-18T06:30:18.409000Z",
+      "claim": "The ministry has run the study group since March to draft changes.",
+      "evidence": "The release says the ministry has run the study group since March this year to prepare improvement proposals.",
+      "id": "c4d52e65fa4adaf9ab65",
+      "source": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794479",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-18T06:30:18.409000Z",
+      "claim": "The group had 49 members from universities, industry and civil society and met 49 times through October.",
+      "evidence": "The release gives 49 experts from academia, industry and civil society and 49 discussions held through October.",
+      "id": "de156b97dd070bca3d70",
+      "source": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794479",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-18T06:30:18.409000Z",
+      "claim": "Its three subgroups, for academic and legal questions, industry and civil society, agreed on a single plan.",
+      "evidence": "The release names three subgroups, academic and legal system, industry, and civil society, and says they reached one improvement plan after consultation.",
+      "id": "ae4fd4495812048ce748",
+      "source": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794479",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-18T06:30:18.409000Z",
+      "claim": "Deepfakes, meaning realistic images, video or audio made with AI.",
+      "evidence": "The release treats deepfakes as AI-generated output that must carry an AI-generated label. Describing them as realistic AI-made images, video or audio is an accurate plain-language gloss of the term.",
+      "id": "2808fa0a4b8f4e43ba77",
+      "source": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794479",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-18T06:30:18.409000Z",
+      "claim": "The ministry describes two gaps: labels on AI-generated content can be removed easily, and people who post such content have no separate duty to label it.",
+      "evidence": "The release's table lists as the current situation that AI-generated content labels can be removed easily and that there is no separate labelling duty for those who post generated content.",
+      "id": "f2e3a4be06924ce2d650",
+      "source": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794479",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-18T06:30:18.409000Z",
+      "claim": "Developers would mark their output in a machine-readable form, and anyone who posts a deepfake in the course of business would have to state that it is AI-generated.",
+      "evidence": "The table's proposal says developers mark output in a machine-readable way and that those posting deepfakes in the course of business mark the fact that it is AI-generated.",
+      "id": "5737828c19141573764f",
+      "source": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794479",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-18T06:30:18.409000Z",
+      "claim": "The ministry says the aim is to let the public recognise deepfakes easily.",
+      "evidence": "The release says the duty is meant to let the public easily identify deepfake content.",
+      "id": "219d5aa39a9e3b7aa6d1",
+      "source": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794479",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-18T06:30:18.409000Z",
+      "claim": "The announcement does not define in the course of business, say what the label must look like, name penalties or list exceptions.",
+      "evidence": "Checked the full release text and its PDF attachment: neither defines in the course of business, specifies the label form, names penalties or lists exceptions.",
+      "id": "d46d3e3c341905264966",
+      "source": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794479",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-18T06:30:18.409000Z",
+      "claim": "The plan may still change.",
+      "evidence": "The ministry says it will supplement the plan using opinions from the hearing and consult the National Assembly.",
+      "id": "e5e6dc7805f1ff7f18ce",
+      "source": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794479",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-18T06:30:18.409000Z",
+      "claim": "The deepfake item is one of five.",
+      "evidence": "The release's summary table lists five items, with strengthening the effectiveness of deepfake labels as item three.",
+      "id": "bfc3b9a6d1bc3d411ff0",
+      "source": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794479",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-18T06:30:18.409000Z",
+      "claim": "The group proposes a new legal status of operator for organisations such as hospitals, banks and employers that use high-impact AI to make decisions about people.",
+      "evidence": "The release says institutions such as hospitals, banks and hiring companies that use high-impact AI to make decisions about people would be defined as operators.",
+      "id": "6cd381d1d45711f7cc3c",
+      "source": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794479",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-18T06:30:18.409000Z",
+      "claim": "The ministry's footnote defines high-impact AI as systems with a serious effect on life, physical safety or basic rights, such as those used in medical care, lending and hiring.",
+      "evidence": "The table footnote defines high-impact AI as AI systems with a significant effect on human life, physical safety and basic rights, citing medical care, lending and hiring.",
+      "id": "4745677765257c6d8736",
+      "source": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794479",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-18T06:30:18.409000Z",
+      "claim": "Operators would have to tell people that AI is being used and keep humans overseeing it.",
+      "evidence": "The release says operators would have to give notice that AI is used and would carry a duty of human management and oversight.",
+      "id": "89f3703b3f7c99f82412",
+      "source": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794479",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-18T06:30:18.409000Z",
+      "claim": "Other items split duties between developers and service providers by their role.",
+      "evidence": "Item two divides the development and service stages so that each company bears only the duties it can meet in its role.",
+      "id": "0947d866102f69a58d2d",
+      "source": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794479",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-18T06:30:18.409000Z",
+      "claim": "Developers of high-performance AI models would have to report serious safety incidents to the government without delay.",
+      "evidence": "Item four names high-performance AI model developers as the duty holders and says serious safety incidents are reported to the government without delay.",
+      "id": "0309e155450d71b93ec8",
+      "source": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794479",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-18T06:30:18.409000Z",
+      "claim": "The plan adds support for smaller companies, including an AI support centre.",
+      "evidence": "Item five answers insufficient support felt by small and medium firms with standard forms, consultation, cost support and setting up an AI support centre.",
+      "id": "f7ec9c6d016161869218",
+      "source": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794479",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-18T06:30:18.409000Z",
+      "claim": "The ministry says it will revise the plan using comments from the hearing.",
+      "evidence": "The release says the ministry will supplement the plan based on opinions presented at the hearing.",
+      "id": "1c0a3d4312aba0e6fd96",
+      "source": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794479",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-18T06:30:18.409000Z",
+      "claim": "It plans to work with the National Assembly in the first half of next year on further hearings and on introducing an amendment.",
+      "evidence": "The release says the ministry will consult the National Assembly in the first half of next year on holding further hearings and introducing an amendment.",
+      "id": "c02e179b0928ff3bda02",
+      "source": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794479",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-18T06:30:18.409000Z",
+      "claim": "The release gives no date for a bill.",
+      "evidence": "The release names only the first half of next year for consultations and gives no date for introducing a bill.",
+      "id": "a4792b12f444217b4866",
+      "source": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794479",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-18T06:30:18.409000Z",
+      "claim": "The change would add a labelling duty for the businesses that put synthetic images, voices and faces in front of the public, on top of the machine-readable marks that developers would add.",
+      "evidence": "The proposal pairs machine-readable marking by developers with an AI-generated label from those posting deepfakes in the course of business; the closing sentence restates that in conditional terms.",
+      "id": "ec240bfcc8ee8d059cb3",
+      "source": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794479",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-18T06:30:18.409000Z",
+      "claim": "Korea.kr: AI Basic Act institutional improvement plan public hearing held (Ministry of Science and ICT press release, in Korean), 18 December 2026",
+      "evidence": "The Korea.kr page carries the ministry's release titled AI Basic Act institutional improvement plan public hearing held, dated 18 December 2026, in Korean.",
+      "id": "59477ac333fc7ec83308",
+      "source": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794479",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-18T06:30:18.409000Z",
+      "claim": "Lead image: entrance of the Post Tower in Seoul with a bronze statue, red post office sign and the words Post Tower; Minseong Kim, CC BY-SA 4.0, via Wikimedia Commons, cropped to 4:3.",
+      "evidence": null,
+      "id": "3feac28bc7f2ec13e23c",
+      "source": "https://commons.wikimedia.org/wiki/File:Korea_Post_Seoul_Post_Tower_Entrance.jpg",
+      "verdict": "supported"
+    }
+  ],
+  "checker": "Claude Opus 5.5",
+  "checkerEffort": "high",
   "events": [
-    "events/korea-business-deepfake-label-proposal/0001-draft.json"
+    "events/korea-business-deepfake-label-proposal/0001-draft.json",
+    "events/korea-business-deepfake-label-proposal/0002-review.json"
   ],
   "findings": {},
   "originalDate": "2026-12-18",

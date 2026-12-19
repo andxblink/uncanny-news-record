@@ -599,7 +599,8 @@
     "events/germany-digital-violence-bill-first-reading/0001-draft.json",
     "events/germany-digital-violence-bill-first-reading/0002-review.json",
     "events/germany-digital-violence-bill-first-reading/0003-rewrite.json",
-    "events/germany-digital-violence-bill-first-reading/0004-review.json"
+    "events/germany-digital-violence-bill-first-reading/0004-review.json",
+    "events/germany-digital-violence-bill-first-reading/0005-rewrite.json"
   ],
   "findings": {
     "34e35e64f6a1613e23b9": {
@@ -627,6 +628,8 @@
       "evidence": "Article 5(1)(a) and (b) match the two acts described, including the serious harm condition. But Article 5(1) lists three offences: point (c) also requires criminalising threats to engage in either conduct to coerce a person. Saying Article 5 requires two acts understates it, and the next sentences treat those two as the directive minimum. Say the article requires among other things these two acts, or add the threat offence.",
       "flaggedAt": "2026-12-18T12:40:31.977000Z",
       "id": "ee35728dc9b229e32465",
+      "rewrite": "events/germany-digital-violence-bill-first-reading/0005-rewrite.json",
+      "rewrittenAt": "2026-12-18T12:41:23.837000Z",
       "source": "https://publications.europa.eu/resource/cellar/51d63356-1968-11ef-a251-01aa75ed71a1.0006.03/DOC_1",
       "verdict": "partly"
     }
@@ -634,9 +637,7 @@
   "originalDate": "2026-12-17",
   "publishedDate": "2026-12-19",
   "sources": [
-    "https://dserver.bundestag.de/btd/21/096/2109650.pdf",
-    "https://publications.europa.eu/resource/cellar/51d63356-1968-11ef-a251-01aa75ed71a1.0006.03/DOC_1",
-    "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-digitale-gewalt-1244658"
+    "https://publications.europa.eu/resource/cellar/51d63356-1968-11ef-a251-01aa75ed71a1.0006.03/DOC_1"
   ],
   "writer": "Claude Opus 5.5",
   "writerEffort": "medium"

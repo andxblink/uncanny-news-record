@@ -12,7 +12,7 @@ Tidy [used a service called OsmO](https://www.bbc.co.uk/news/articles/cm0eve81dl
 
 For the first call, Tidy asked the bot to phone a local barbecue restaurant and ask what vegan options it had. [According to the report](https://www.bbc.co.uk/news/articles/cm0eve81dlxro), the bot asked the staff to confirm that the chicken burger really was vegan, and the bartender answered: "Yeah, it's a plant based substitute."
 
-Tidy then phoned the restaurant back directly to ask what the staff made of the AI call. "I could tell it was AI and it was good, I didn't really mind," the bartender told Tidy. That is the only direct listener comment in the report: the bartender recognised the voice as synthetic and accepted the call anyway.
+Tidy then phoned the restaurant back directly to ask what the staff made of the AI call. "I could tell it was AI and it was good, I didn't really mind," the bartender told Tidy. That is the only direct listener comment in the report: the bartender could tell the caller was AI and did not mind, but did not say what gave it away.
 
 ## The broadband call
 
@@ -20,7 +20,7 @@ The second task was harder. Tidy gave the bot a customer identifier, name and ad
 
 ## Limits
 
-This is one reporter's test of one service, with two calls. The BBC does not name the restaurant or the broadband provider and published no audio. The bartender's reaction comes from a follow-up call by Tidy, and the call handler's reaction comes from the bot's chat log as Tidy describes it, not from the handler's own words. The report does not say whether the handler recognised the voice as AI. Two calls show how two listeners reacted; they do not show how callers or call staff respond in general.
+This is one reporter's test of one service, with two calls. The report does not name the restaurant or the broadband provider and contains no recording of either call. The bartender's reaction comes from a follow-up call by Tidy, and the call handler's reaction comes from the bot's chat log as Tidy describes it, not from the handler's own words. The report does not say whether the handler recognised the voice as AI. Two calls show how two listeners reacted; they do not show how callers or call staff respond in general.
 
 ## Sources
 

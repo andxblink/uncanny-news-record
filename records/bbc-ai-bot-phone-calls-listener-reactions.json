@@ -197,7 +197,8 @@
   "checkerEffort": "high",
   "events": [
     "events/bbc-ai-bot-phone-calls-listener-reactions/0001-draft.json",
-    "events/bbc-ai-bot-phone-calls-listener-reactions/0002-review.json"
+    "events/bbc-ai-bot-phone-calls-listener-reactions/0002-review.json",
+    "events/bbc-ai-bot-phone-calls-listener-reactions/0003-rewrite.json"
   ],
   "findings": {
     "b705390bde327b2ac937": {
@@ -205,6 +206,8 @@
       "evidence": "The article names neither business, blacks out names in its screenshot and contains no recording of the calls. That covers this article only. It does not establish that the BBC published no audio elsewhere, for example on radio.",
       "flaggedAt": "2026-12-20T06:16:45.575000Z",
       "id": "b705390bde327b2ac937",
+      "rewrite": "events/bbc-ai-bot-phone-calls-listener-reactions/0003-rewrite.json",
+      "rewrittenAt": "2026-12-20T06:17:58.494000Z",
       "source": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro",
       "verdict": "partly"
     },
@@ -213,6 +216,8 @@
       "evidence": "The article supports that the bartender could tell the caller was AI and did not really mind, and quotes no other listener's view of the AI calls. It does not say the voice was what gave the AI away. The bartender names no cue, so it could also have been the wording or behaviour.",
       "flaggedAt": "2026-12-20T06:16:45.575000Z",
       "id": "f1c73c0555e9269812f9",
+      "rewrite": "events/bbc-ai-bot-phone-calls-listener-reactions/0003-rewrite.json",
+      "rewrittenAt": "2026-12-20T06:17:58.494000Z",
       "source": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro",
       "verdict": "partly"
     }

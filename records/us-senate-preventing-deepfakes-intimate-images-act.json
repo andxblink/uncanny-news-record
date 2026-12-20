@@ -1,7 +1,275 @@
 {
-  "assessments": [],
+  "assessments": [
+    {
+      "checkedAt": "2026-12-19T12:18:54.926000Z",
+      "claim": "US Senate bill would extend the federal intimate-image lawsuit to deepfakes",
+      "evidence": "S. 5928 amends the existing federal civil action in 15 U.S.C. 6851 so that a person who is the subject of a disclosed intimate digital depiction, a digitally created or altered realistic image, may also sue. The headline is factual, says it is a bill, and is not sexualized or teasing.",
+      "id": "2b42b8df95d89f8be3f6",
+      "source": "https://www.govinfo.gov/content/pkg/BILLS-119s5928is/html/BILLS-119s5928is.htm",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-19T12:18:54.926000Z",
+      "claim": "S. 5928, introduced on 11 December, would let people sue over sexual deepfakes of them shared without consent. Its text went public on 19 December.",
+      "evidence": "The bill text and status record show introduction on 11 December 2026 and a right to sue over disclosure of a digitally made intimate depiction without consent. The GovInfo metadata for the introduced text gives 19 December 2026 as its ingest and record creation date. Wording is plain and nonsexualized.",
+      "id": "c21b7d0a0f7af5a6e31a",
+      "source": "https://www.govinfo.gov/metadata/pkg/BILLS-119s5928is/mods.xml",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-19T12:18:54.926000Z",
+      "claim": "The planned Berlin publication date is 20 December 2026.",
+      "evidence": "The front matter sets 20 December 2026. That is after the text appeared on GovInfo on 19 December 2026 and after every event the story reports. Checked on 19 December 2026 in Berlin; the day is to be confirmed again at activation.",
+      "id": "083895760caef9fd4e78",
+      "source": "https://www.govinfo.gov/metadata/pkg/BILLS-119s5928is/mods.xml",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-19T12:18:54.926000Z",
+      "claim": "The original date is 11 December 2026, when S. 5928 was introduced and referred.",
+      "evidence": "The status record gives an introduced date of 11 December 2026 and a referral to the Senate Judiciary Committee that day; the bill text header gives December 11 (legislative day, December 9), 2026.",
+      "id": "c45355b8ef78202d0941",
+      "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5928.xml",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-19T12:18:54.926000Z",
+      "claim": "The bill would let people sue in federal court when someone shares a sexual deepfake of them without consent.",
+      "evidence": "The amended right of action covers an individual who is the subject of a disclosed intimate digital depiction, brought in an appropriate US district court, where the discloser knew or recklessly disregarded the lack of consent.",
+      "id": "c86a6429ece4952b6b75",
+      "source": "https://www.govinfo.gov/content/pkg/BILLS-119s5928is/html/BILLS-119s5928is.htm",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-19T12:18:54.926000Z",
+      "claim": "S. 5928, the Preventing Deepfakes of Intimate Images Act, was introduced by Senator Maggie Hassan with Senator John Cornyn on 11 December 2026 and referred to the Judiciary Committee.",
+      "evidence": "The short title is the Preventing Deepfakes of Intimate Images Act. The status record lists Sen. Hassan (first name Maggie, D-NH) as sponsor and Sen. Cornyn (R-TX) as original cosponsor on 11 December 2026, read twice and referred to the Committee on the Judiciary.",
+      "id": "45b23aa0722555681c11",
+      "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5928.xml",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-19T12:18:54.926000Z",
+      "claim": "The Government Publishing Office added its text on 19 December.",
+      "evidence": "The GovInfo metadata for BILLS-119s5928is, published by the U.S. Government Publishing Office, records an ingest date and record creation date of 19 December 2026.",
+      "id": "3b560ebf64775477d185",
+      "source": "https://www.govinfo.gov/metadata/pkg/BILLS-119s5928is/mods.xml",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-19T12:18:54.926000Z",
+      "claim": "The official bill record shows no step beyond the referral; it is a proposal, not law.",
+      "evidence": "The status record lists only introduction and referral on 11 December 2026, with the referral as the latest action.",
+      "id": "63d8a57aef553e68d530",
+      "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5928.xml",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-19T12:18:54.926000Z",
+      "claim": "The bill amends an existing federal civil claim, 15 U.S.C. 6851, created in 2022, which lets a person sue someone who discloses an intimate visual depiction of them without consent.",
+      "evidence": "Section 6851 creates a civil action for an individual whose intimate visual depiction is disclosed without consent; its source note cites Pub. L. 117-103, 15 March 2022. S. 5928 section 2 amends this section.",
+      "id": "56b15a07aa30b268319d",
+      "source": "https://www.govinfo.gov/content/pkg/USCODE-2024-title15/html/USCODE-2024-title15-chap94A-sec6851.htm",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-19T12:18:54.926000Z",
+      "claim": "S. 5928 adds an intimate digital depiction: a realistic image of an identifiable person created or altered using digital manipulation that shows that person in intimate or sexually explicit ways.",
+      "evidence": "New paragraph (8) defines an intimate digital depiction as a realistic visual depiction created or altered using digitization or digital manipulation that shows an identifiable individual in listed intimate or sexually explicit ways. The story's summary is accurate and nonexplicit.",
+      "id": "acecc32f3482c1fa89e8",
+      "source": "https://www.govinfo.gov/content/pkg/BILLS-119s5928is/html/BILLS-119s5928is.htm",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-19T12:18:54.926000Z",
+      "claim": "A person counts as identifiable by their face, likeness or another distinguishing feature, or by information shown with the image.",
+      "evidence": "The new depicted-individual definition covers a person identifiable by face, likeness or other distinguishing characteristic, or from information displayed with the depiction.",
+      "id": "9e388f41a77f31e09fb4",
+      "source": "https://www.govinfo.gov/content/pkg/BILLS-119s5928is/html/BILLS-119s5928is.htm",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-19T12:18:54.926000Z",
+      "claim": "A person who wins could recover the defendant's gain from the disclosure, either actual damages including emotional distress or a fixed 150,000 dollars, plus punitive damages and legal costs.",
+      "evidence": "Revised paragraph (3)(A)(i) lists the defendant's monetary gain from the disclosure; either actual damages, including for emotional distress, or liquidated damages of 150,000 dollars; punitive damages; and the cost of the action including attorney fees.",
+      "id": "807e3a681b3c4800c2f5",
+      "source": "https://www.govinfo.gov/content/pkg/BILLS-119s5928is/html/BILLS-119s5928is.htm",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-19T12:18:54.926000Z",
+      "claim": "The current section already offers actual damages or 150,000 dollars, but not the defendant's gain or punitive damages.",
+      "evidence": "Current paragraph (3)(A)(i) allows actual damages or liquidated damages of 150,000 dollars plus costs; it names neither the defendant's gain nor punitive damages.",
+      "id": "e388f96f52fda9a17ea6",
+      "source": "https://www.govinfo.gov/content/pkg/USCODE-2024-title15/html/USCODE-2024-title15-chap94A-sec6851.htm",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-19T12:18:54.926000Z",
+      "claim": "Consent would count only if set out in a plain-language agreement the depicted person signed knowingly and voluntarily and that describes the image.",
+      "evidence": "New paragraph (2)(B) deems consent valid only in a plain-language agreement signed knowingly and voluntarily by the depicted individual that includes a general description of the depiction.",
+      "id": "4ff9124b01c97a6dc894",
+      "source": "https://www.govinfo.gov/content/pkg/BILLS-119s5928is/html/BILLS-119s5928is.htm",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-19T12:18:54.926000Z",
+      "claim": "A disclaimer that the image was unauthorised or that the person took no part in making it would be no defence.",
+      "evidence": "New paragraph (6) says such a disclaimer shall not be a defense to an action under the subsection.",
+      "id": "82de723d4c922b5af64d",
+      "source": "https://www.govinfo.gov/content/pkg/BILLS-119s5928is/html/BILLS-119s5928is.htm",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-19T12:18:54.926000Z",
+      "claim": "Being a public figure would not alone make the image a matter of public interest.",
+      "evidence": "The public-concern exception is narrowed to legitimate public concern or interest and excludes cases where the only reason is that the depicted individual is a public figure.",
+      "id": "93ebb7b8c30e5ae7fe17",
+      "source": "https://www.govinfo.gov/content/pkg/BILLS-119s5928is/html/BILLS-119s5928is.htm",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-19T12:18:54.926000Z",
+      "claim": null,
+      "evidence": "New paragraph (5) lets a court authorize an in camera proceeding under the subsection.",
+      "id": "ba48df5b7bd232d628bb",
+      "source": "https://www.govinfo.gov/content/pkg/BILLS-119s5928is/html/BILLS-119s5928is.htm",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-19T12:18:54.926000Z",
+      "claim": "Communications services, a term that includes online platforms, would not be liable for good-faith steps to restrict access to such images.",
+      "evidence": "New paragraph (7) shields providers of a communications service, defined to include interactive computer services under section 230, from liability for actions voluntarily taken in good faith to restrict access to a covered intimate depiction.",
+      "id": "a024a9bf798f0e064350",
+      "source": "https://www.govinfo.gov/content/pkg/BILLS-119s5928is/html/BILLS-119s5928is.htm",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-19T12:18:54.926000Z",
+      "claim": "Hassan introduced a bill with the same name in May 2024, S. 4409.",
+      "evidence": "The S. 4409 text shows Ms. Hassan introducing it on 23 May 2024 with the short title Preventing Deepfakes of Intimate Images Act.",
+      "id": "3b73c60a26181dbdb8bc",
+      "source": "https://www.govinfo.gov/content/pkg/BILLS-118s4409is/html/BILLS-118s4409is.htm",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-19T12:18:54.926000Z",
+      "claim": "S. 4409 did not leave committee.",
+      "evidence": "The 118th Congress status record lists only introduction and referral to the Judiciary Committee on 23 May 2024 as its actions.",
+      "id": "a8ea05c2b66aa019c5f7",
+      "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/118/s/BILLSTATUS-118s4409.xml",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-19T12:18:54.926000Z",
+      "claim": "The civil section of S. 4409 is almost word for word the same.",
+      "evidence": "A word-level comparison of section 2 in both bills found them nearly identical; the differences are a section 230 cross-reference and punctuation.",
+      "id": "a7539f24952a6d2976a9",
+      "source": "https://www.govinfo.gov/content/pkg/BILLS-118s4409is/html/BILLS-118s4409is.htm",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-19T12:18:54.926000Z",
+      "claim": "S. 4409 also had a criminal section with up to two years in prison, or up to ten where the disclosure could be expected to affect a government proceeding or facilitate violence.",
+      "evidence": "Section 3 of S. 4409 adds a criminal offence with fines and up to 2 years in prison, or up to 10 years where the disclosure or threatened disclosure could reasonably be expected to affect a government proceeding or facilitate violence.",
+      "id": "783ba4df7621f7234d1d",
+      "source": "https://www.govinfo.gov/content/pkg/BILLS-118s4409is/html/BILLS-118s4409is.htm",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-19T12:18:54.926000Z",
+      "claim": "The 2026 bill has no criminal section.",
+      "evidence": "S. 5928 has only section 1 (short title) and section 2 (civil action); it has no criminal provision.",
+      "id": "5fd5153933cda0ebffff",
+      "source": "https://www.govinfo.gov/content/pkg/BILLS-119s5928is/html/BILLS-119s5928is.htm",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-19T12:18:54.926000Z",
+      "claim": "The TAKE IT DOWN Act was signed on 19 May 2025.",
+      "evidence": "Public Law 119-12 is marked Approved May 19, 2025.",
+      "id": "04d648923d009457babf",
+      "source": "https://www.govinfo.gov/content/pkg/PLAW-119publ12/html/PLAW-119publ12.htm",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-19T12:18:54.926000Z",
+      "claim": "It made it a crime, under set conditions, to knowingly publish digital forgeries of a person online without consent.",
+      "evidence": "Section 2 adds 47 U.S.C. 223(h), making it unlawful to use an interactive computer service to knowingly publish a digital forgery of an identifiable individual without consent, subject to further conditions such as harm.",
+      "id": "d91ab13b50d01f1a3345",
+      "source": "https://www.govinfo.gov/content/pkg/PLAW-119publ12/html/PLAW-119publ12.htm",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-19T12:18:54.926000Z",
+      "claim": "It gave covered platforms one year to set up a process for removing such images within 48 hours of a valid request.",
+      "evidence": "Section 3 requires covered platforms, within 1 year of enactment, to set up a notice and removal process and to remove a reported intimate visual depiction no later than 48 hours after a valid request. A digital forgery is defined as an intimate visual depiction, so it is covered.",
+      "id": "113cd99907802a5a06f8",
+      "source": "https://www.govinfo.gov/content/pkg/PLAW-119publ12/html/PLAW-119publ12.htm",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-19T12:18:54.926000Z",
+      "claim": "The TAKE IT DOWN Act did not change the civil claim in section 6851.",
+      "evidence": "The law amends 47 U.S.C. 223 and adds freestanding notice and removal provisions; it cites 15 U.S.C. 6851 only for a definition and makes no amendment to it.",
+      "id": "1c63005f953846f1f61d",
+      "source": "https://www.govinfo.gov/content/pkg/PLAW-119publ12/html/PLAW-119publ12.htm",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-19T12:18:54.926000Z",
+      "claim": "The DEFIANCE Act, an amendment to section 6851, passed the Senate by unanimous consent on 13 January 2026 and is held at the desk in the House.",
+      "evidence": "The S. 1837 engrossed text amends 15 U.S.C. 6851. The status record shows passage without amendment by unanimous consent on 13 January 2026 and receipt in the House, held at the desk, as the latest action.",
+      "id": "9722d1e6951341d391dd",
+      "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1837.xml",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-19T12:18:54.926000Z",
+      "claim": "Its House version has sat in committee since May 2025.",
+      "evidence": "H.R. 3562, the DEFIANCE Act of 2025, is listed as an identical bill to S. 1837; its only action is referral to the House Judiciary Committee on 21 May 2025.",
+      "id": "980a8f88e48f2e95dbf1",
+      "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3562.xml",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-19T12:18:54.926000Z",
+      "claim": "DEFIANCE would allow claims against people who produce, possess with intent to disclose, disclose or knowingly solicit such images.",
+      "evidence": "The engrossed text lets an identifiable individual sue a person who knowingly produced or possessed an intimate digital forgery with intent to disclose it, knowingly disclosed it, or knowingly solicited and received it, and in some cases a person who produced it.",
+      "id": "a867a94e7745c82f0ffe",
+      "source": "https://www.govinfo.gov/content/pkg/BILLS-119s1837es/html/BILLS-119s1837es.htm",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-19T12:18:54.926000Z",
+      "claim": "DEFIANCE sets 150,000 dollars in set damages, or 250,000 dollars where conduct is linked to sexual assault, stalking or harassment, and a 10-year time limit to sue.",
+      "evidence": "Liquidated damages are 150,000 dollars, or 250,000 dollars where the conduct relates to or caused actual or attempted sexual assault, stalking or harassment; claims must be filed within 10 years of discovery or of turning 18, whichever is later.",
+      "id": "64dd72a036d25e94ea73",
+      "source": "https://www.govinfo.gov/content/pkg/BILLS-119s1837es/html/BILLS-119s1837es.htm",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-19T12:18:54.926000Z",
+      "claim": "S. 5928 covers disclosure only.",
+      "evidence": "The amended right of action in S. 5928 applies to disclosure of a covered intimate depiction; it adds no claim for production, possession or solicitation.",
+      "id": "2b8c17d8bf68e1d49938",
+      "source": "https://www.govinfo.gov/content/pkg/BILLS-119s5928is/html/BILLS-119s5928is.htm",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-19T12:18:54.926000Z",
+      "claim": "Lead image: 2012 edition United States Code volumes on a library shelf, by Coolcaesar, CC BY-SA 4.0, cropped to 4:3.",
+      "evidence": "The Commons file record names Coolcaesar as author of this own work under CC BY-SA 4.0. The delivered 1800 by 1350 image shows only bound US Code volumes on a shelf, with no people, and the alt text describes it accurately. This abstract legal visual meets the sexual deepfake visual rule.",
+      "id": "f8fe63a96fa9fa5279ac",
+      "source": "https://commons.wikimedia.org/wiki/File:United_States_Code_2012_Official_Edition.jpg",
+      "verdict": "supported"
+    }
+  ],
+  "checker": "Claude Opus 5.5",
+  "checkerEffort": "high",
   "events": [
-    "events/us-senate-preventing-deepfakes-intimate-images-act/0001-draft.json"
+    "events/us-senate-preventing-deepfakes-intimate-images-act/0001-draft.json",
+    "events/us-senate-preventing-deepfakes-intimate-images-act/0002-review.json"
   ],
   "findings": {},
   "originalDate": "2026-12-11",

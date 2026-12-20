@@ -215,6 +215,222 @@
       "id": "8234a3153e921e2681b8",
       "source": "https://commons.wikimedia.org/wiki/File:2024-12-21,_Amazon_Spheres_(Seattle),_155513-(N).jpg",
       "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-19T12:26:12.826000Z",
+      "claim": "Amazon Ads adds California to its label for AI-made people in ads",
+      "evidence": "The US help page is now titled for New York and California and lists California as a second region, beside New York, where Amazon shows the disclosure for synthetic performers. The headline is plain and not sexualised or teasing.",
+      "id": "b03fd61cbba686cb55ed",
+      "source": "https://advertising.amazon.com/help/GZZX6RJVMWBVBB6W",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-19T12:26:12.826000Z",
+      "claim": "Amazon's help page now lists California from 1 January 2027 beside New York, and its upload option names AI-made voices as well as people.",
+      "evidence": "The page lists California effective January 1, 2027 beside New York, and the option selected in the Assets section when uploading now reads 'Asset includes any AI-generated fictitious person or voice that a customer might think is a real person'. 'Upload option' now matches the page's own word, option.",
+      "id": "3f813337182309d9f737",
+      "source": "https://advertising.amazon.com/help/GZZX6RJVMWBVBB6W",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-19T12:26:12.826000Z",
+      "claim": "pubDate 2026-12-20",
+      "evidence": "Planned publication is three days after the 17 December update; on 19 December the page still shows that update and both state dates. To be checked again at activation.",
+      "id": "8117abc631eb91114162",
+      "source": "https://advertising.amazon.com/help/GZZX6RJVMWBVBB6W",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-19T12:26:12.826000Z",
+      "claim": "originalDate 2026-12-17",
+      "evidence": "The rendered page reads 'Updated on Dec 17, 2026' and its page data gives a last-modified time of 17 December 2026, 15:29 UTC.",
+      "id": "d3c6ef987211cdda4529",
+      "source": "https://advertising.amazon.com/help/GZZX6RJVMWBVBB6W",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-19T12:26:12.826000Z",
+      "claim": "The help page, marked 'Updated on Dec 17, 2026', is now titled 'AI-generated people in ads: New York and California disclosure requirements'.",
+      "evidence": "The rendered date line and the page heading match these words exactly.",
+      "id": "a8a79e2226e8df31dcc7",
+      "source": "https://advertising.amazon.com/help/GZZX6RJVMWBVBB6W",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-19T12:26:12.826000Z",
+      "claim": "It lists two dates: New York, effective 9 June 2026, and California, effective 1 January 2027.",
+      "evidence": "The Overview lists New York, effective June 9, 2026, and California, effective January 1, 2027.",
+      "id": "741fdb96738a07ea3e59",
+      "source": "https://advertising.amazon.com/help/GZZX6RJVMWBVBB6W",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-19T12:26:12.826000Z",
+      "claim": "The page uses the legal term 'synthetic performers', which it explains as 'photorealistic or AI-generated depictions of fictitious people'. In plain words: people in an ad who look real but do not exist.",
+      "evidence": "The Overview gives the quoted words in brackets after 'synthetic performers'. Both state laws define that term, so 'legal term' is fair, and the plain-words gloss matches.",
+      "id": "1cc62462e84864159305",
+      "source": "https://advertising.amazon.com/help/GZZX6RJVMWBVBB6W",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-19T12:26:12.826000Z",
+      "claim": "Amazon says certain US states require 'a conspicuous disclosure' when such ads are served to shoppers or viewers there.",
+      "evidence": "The Overview says certain U.S. states require ads containing synthetic performers to include a conspicuous disclosure when served to shoppers or viewers in those states.",
+      "id": "d97d9e6e8c95809d7d22",
+      "source": "https://advertising.amazon.com/help/GZZX6RJVMWBVBB6W",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-19T12:26:12.826000Z",
+      "claim": "Amazon splits the work by where the ad material was made.",
+      "evidence": "The page says responsibilities vary depending on how ad assets are produced and gives separate rules for assets made with Amazon tools, assets made elsewhere or edited after download, and advertiser-supplied creative.",
+      "id": "1c86cc30398e89b34d67",
+      "source": "https://advertising.amazon.com/help/GZZX6RJVMWBVBB6W",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-19T12:26:12.826000Z",
+      "claim": "If an advertiser makes the ad material with Amazon's own generative AI tools and uses them in campaigns through Amazon's ad console or API, Amazon says it 'automatically identifies when a synthetic performer is present' and shows the required notice in New York and California. The advertiser does nothing.",
+      "evidence": "The page says assets created with Amazon Ads generative AI tools and used within the Ads Console or Amazon API get the disclosure in New York and California, where applicable, and that no additional action is needed. The quote matches, and 'ad material' now fits the page's 'assets'.",
+      "id": "9f5996946380081310fd",
+      "source": "https://advertising.amazon.com/help/GZZX6RJVMWBVBB6W",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-19T12:26:12.826000Z",
+      "claim": "If the material was made outside Amazon, or made with Amazon's tools but downloaded and edited before being uploaded again, the advertiser has to flag it. That happens by selecting an option in the upload step.",
+      "evidence": "Both cases and the duty to indicate synthetic performers match the page, which says the advertiser does this by selecting an option in the Assets section when uploading the creative.",
+      "id": "9c21e107f33851742059",
+      "source": "https://advertising.amazon.com/help/GZZX6RJVMWBVBB6W",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-19T12:26:12.826000Z",
+      "claim": "Amazon then shows the notice in the two states 'where applicable and required'.",
+      "evidence": "After the option is selected, the page says Amazon will display a disclosure in New York and California, where applicable and required.",
+      "id": "333c98e293bd62e53a6c",
+      "source": "https://advertising.amazon.com/help/GZZX6RJVMWBVBB6W",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-19T12:26:12.826000Z",
+      "claim": "For formats where the advertiser supplies the finished ad itself, such as video or display ads served from another company's ad system, the page puts the job on the advertiser, who must include 'a compliant disclosure directly within their creative' when those ads run in New York or California.",
+      "evidence": "The page names third-party ad-served video or display ads as examples and makes advertisers responsible for a compliant disclosure directly within their creative when served in New York or California.",
+      "id": "d86b74b1585748da8a34",
+      "source": "https://advertising.amazon.com/help/GZZX6RJVMWBVBB6W",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-19T12:26:12.826000Z",
+      "claim": "The page does not say what wording Amazon's own notice uses.",
+      "evidence": "The full article text gives no wording, label text or example for the disclosure Amazon displays.",
+      "id": "301dbc3995d40d840a47",
+      "source": "https://advertising.amazon.com/help/GZZX6RJVMWBVBB6W",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-19T12:26:12.826000Z",
+      "claim": "Section heading: An option that names voices. The option on the US page reads 'Asset includes any AI-generated fictitious person or voice that a customer might think is a real person'.",
+      "evidence": "The US page calls the control an option and names exactly this wording, which includes a voice. The earlier checkbox wording is gone from the heading and body.",
+      "id": "03ed7e1c4e536fa408f7",
+      "source": "https://advertising.amazon.com/help/GZZX6RJVMWBVBB6W",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-19T12:26:12.826000Z",
+      "claim": "Amazon's UK advertising site has an older copy of the page under the same article number, dated 6 July 2026. That UK copy covers New York only, and there the option reads 'Contains synthetic performers'.",
+      "evidence": "The UK page under the same article ID GZZX6RJVMWBVBB6W is titled 'AI-generated people in ads: New York State disclosure requirement', renders 'Updated on 6 Jul 2026' (last modified 6 July 2026), covers New York only and names the 'Contains synthetic performers' option. 'Older copy' is fair: same ID, same structure and largely the same sentences, earlier date.",
+      "id": "f10f3dfe64a8d427df56",
+      "source": "https://advertising.amazon.co.uk/help/GZZX6RJVMWBVBB6W",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-19T12:26:12.826000Z",
+      "claim": "On the US page the option reads 'Asset includes any AI-generated fictitious person or voice that a customer might think is a real person'.",
+      "evidence": "The US page names exactly that option in the section on advertiser-provided creative assets.",
+      "id": "e724a10a71bd08054c9a",
+      "source": "https://advertising.amazon.com/help/GZZX6RJVMWBVBB6W",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-19T12:26:12.826000Z",
+      "claim": "California's SB 1050, covered on 10 December, counts an AI-made voice as a synthetic performer.",
+      "evidence": "Section 17610(a)(6) as added by SB 1050 defines a synthetic performer as a digital figure, voice or representation made in whole or in part with generative AI. The linked uncanny.news story is live and carries a publication date of 10 December 2026.",
+      "id": "0ffd0150a8955e15ac12",
+      "source": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB1050",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-19T12:26:12.826000Z",
+      "claim": "New York's rule, covered in November, exempts audio ads.",
+      "evidence": "General Business Law section 396-b, subdivision 7(a), says the section does not apply to audio advertisements. The linked uncanny.news story is live and carries a publication date of 27 November 2026.",
+      "id": "0800c3352b235bbdfe29",
+      "source": "https://www.nysenate.gov/legislation/laws/GBS/396-B",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-19T12:26:12.826000Z",
+      "claim": "The US wording matches a difference between the two laws.",
+      "evidence": "California's definition includes a voice; New York's exempts audio ads. Adding 'or voice' to the option fits the California addition. This is a fair reading, and the story does not claim Amazon gave that reason.",
+      "id": "6cf808c7fcaf4b11f6e2",
+      "source": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB1050",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-19T12:26:12.826000Z",
+      "claim": "The July UK copy does not mention voices at all.",
+      "evidence": "The article text of the 6 July UK page contains no mention of a voice or of audio.",
+      "id": "bbc2f4391a1dab0e9e20",
+      "source": "https://advertising.amazon.co.uk/help/GZZX6RJVMWBVBB6W",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-19T12:26:12.826000Z",
+      "claim": "The US wording also sets a test: whether a customer 'might think' the invented person or voice is real.",
+      "evidence": "The option text reads 'that a customer might think is a real person'.",
+      "id": "b34dae186c795c04abc8",
+      "source": "https://advertising.amazon.com/help/GZZX6RJVMWBVBB6W",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-19T12:26:12.826000Z",
+      "claim": "Laws on AI-made performers reach viewers through the platforms that run the ads. Amazon's page shows how one large ad seller turns two state laws into an option to select and a notice it adds itself.",
+      "evidence": "The page shows advertisers selecting an option for their own uploads and Amazon displaying the disclosure itself for tool-made and flagged assets. 'An option to select' now matches the page.",
+      "id": "a2ceb04945a29cb8e92e",
+      "source": "https://advertising.amazon.com/help/GZZX6RJVMWBVBB6W",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-19T12:26:12.826000Z",
+      "claim": "The page says the rules 'currently apply' in the two listed states, so the list may grow.",
+      "evidence": "The Overview says the requirements currently apply in the listed regions; 'may grow' is a hedged inference from that wording.",
+      "id": "1d5b5890630676a124e8",
+      "source": "https://advertising.amazon.com/help/GZZX6RJVMWBVBB6W",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-19T12:26:12.826000Z",
+      "claim": "Sources: Amazon Ads, AI-generated people in ads: New York and California disclosure requirements, 17 December 2026; Amazon Ads (UK site), AI-generated people in ads: New York State disclosure requirement, 6 July 2026.",
+      "evidence": "Both titles match the page headings, and the dates match the rendered update lines, Dec 17, 2026 and 6 Jul 2026.",
+      "id": "ab2e9c5fcf4b6439134b",
+      "source": "https://advertising.amazon.co.uk/help/GZZX6RJVMWBVBB6W",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-19T12:26:12.826000Z",
+      "claim": "This post was written with AI. Our rule is to check each claim against the linked sources.",
+      "evidence": "The closing line is now the current wording used by the other new stories; it states a rule, not a completed check, so it holds for the two statute claims reached through earlier stories.",
+      "id": "903725aae9c45919b4a2",
+      "source": "https://advertising.amazon.com/help/GZZX6RJVMWBVBB6W",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-19T12:26:12.826000Z",
+      "claim": "Lead image: inside one of the Amazon Spheres in Seattle, a white steel lattice dome with rings of stage lights above a large green plant; Nadine Pavlov, CC BY-SA 4.0, via Wikimedia Commons, cropped to 4:3.",
+      "evidence": "Commons lists Nadine Pavlov as author of her own work under CC BY-SA 4.0, attribution required, no restrictions; the original is 4032 by 3024. The unchanged 1800 by 1350 WebP is a 4:3 crop showing the white lattice dome, rings of lamps and a large plant, as the alt text says, with no people, logos or text. Amazon's own building fits a story about Amazon Ads.",
+      "id": "8234a3153e921e2681b8",
+      "source": "https://commons.wikimedia.org/wiki/File:2024-12-21,_Amazon_Spheres_(Seattle),_155513-(N).jpg",
+      "verdict": "supported"
     }
   ],
   "checker": "Claude Opus 5.5",
@@ -222,7 +438,8 @@
   "events": [
     "events/amazon-ads-california-synthetic-performer-label/0001-draft.json",
     "events/amazon-ads-california-synthetic-performer-label/0002-review.json",
-    "events/amazon-ads-california-synthetic-performer-label/0003-rewrite.json"
+    "events/amazon-ads-california-synthetic-performer-label/0003-rewrite.json",
+    "events/amazon-ads-california-synthetic-performer-label/0004-review.json"
   ],
   "findings": {
     "03ed7e1c4e536fa408f7": {

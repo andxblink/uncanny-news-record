@@ -221,7 +221,8 @@
   "checkerEffort": "high",
   "events": [
     "events/amazon-ads-california-synthetic-performer-label/0001-draft.json",
-    "events/amazon-ads-california-synthetic-performer-label/0002-review.json"
+    "events/amazon-ads-california-synthetic-performer-label/0002-review.json",
+    "events/amazon-ads-california-synthetic-performer-label/0003-rewrite.json"
   ],
   "findings": {
     "03ed7e1c4e536fa408f7": {
@@ -229,6 +230,8 @@
       "evidence": "The option's wording did change between the two pages, but the source calls it an option, not a checkbox, in both versions. Use 'option' in the heading and this sentence.",
       "flaggedAt": "2026-12-19T12:21:22.541000Z",
       "id": "03ed7e1c4e536fa408f7",
+      "rewrite": "events/amazon-ads-california-synthetic-performer-label/0003-rewrite.json",
+      "rewrittenAt": "2026-12-19T12:22:59.969000Z",
       "source": "https://advertising.amazon.com/help/GZZX6RJVMWBVBB6W",
       "verdict": "partly"
     },
@@ -237,6 +240,8 @@
       "evidence": "The page lists California effective 1 January 2027 beside New York, and the upload option now reads 'Asset includes any AI-generated fictitious person or voice that a customer might think is a real person'. The page calls it an option the advertiser selects in the Assets section; it never says checkbox, and neither the UK page nor any Amazon page found describes the Ads Console control as a checkbox. Say 'upload option'.",
       "flaggedAt": "2026-12-19T12:21:22.541000Z",
       "id": "3f813337182309d9f737",
+      "rewrite": "events/amazon-ads-california-synthetic-performer-label/0003-rewrite.json",
+      "rewrittenAt": "2026-12-19T12:22:59.969000Z",
       "source": "https://advertising.amazon.com/help/GZZX6RJVMWBVBB6W",
       "verdict": "partly"
     },
@@ -245,6 +250,8 @@
       "evidence": "The California voice definition and the New York audio exemption were checked against the statutes, which this story links only through two earlier stories. Every other new story since 15 December closes with the current line, 'Our rule is to check each claim against the linked sources.' Use that line.",
       "flaggedAt": "2026-12-19T12:21:22.541000Z",
       "id": "903725aae9c45919b4a2",
+      "rewrite": "events/amazon-ads-california-synthetic-performer-label/0003-rewrite.json",
+      "rewrittenAt": "2026-12-19T12:22:59.969000Z",
       "source": "https://advertising.amazon.com/help/GZZX6RJVMWBVBB6W",
       "verdict": "partly"
     },
@@ -253,6 +260,8 @@
       "evidence": "Both cases and the duty to flag match the page. The page says the advertiser selects an option in the Assets section when uploading the creative; it does not call that control a checkbox. Say 'an option in the upload step'.",
       "flaggedAt": "2026-12-19T12:21:22.541000Z",
       "id": "9c21e107f33851742059",
+      "rewrite": "events/amazon-ads-california-synthetic-performer-label/0003-rewrite.json",
+      "rewrittenAt": "2026-12-19T12:22:59.969000Z",
       "source": "https://advertising.amazon.com/help/GZZX6RJVMWBVBB6W",
       "verdict": "partly"
     },
@@ -261,6 +270,8 @@
       "evidence": "The quote, the console or API condition, the two states and 'No additional action is needed from you' all match. The page speaks of 'assets', not images or video; it does not limit the rule to those formats, and the story's own point is that voices now count. Say 'makes the ad material' or 'makes the assets'.",
       "flaggedAt": "2026-12-19T12:21:22.541000Z",
       "id": "9f5996946380081310fd",
+      "rewrite": "events/amazon-ads-california-synthetic-performer-label/0003-rewrite.json",
+      "rewrittenAt": "2026-12-19T12:22:59.969000Z",
       "source": "https://advertising.amazon.com/help/GZZX6RJVMWBVBB6W",
       "verdict": "partly"
     },
@@ -269,6 +280,8 @@
       "evidence": "The page does show Amazon adding the disclosure itself for its tool assets and for flagged uploads. 'A box to tick' repeats the checkbox description the page does not give; it speaks of selecting an option. Reword, for example 'an option to select'.",
       "flaggedAt": "2026-12-19T12:21:22.541000Z",
       "id": "a2ceb04945a29cb8e92e",
+      "rewrite": "events/amazon-ads-california-synthetic-performer-label/0003-rewrite.json",
+      "rewrittenAt": "2026-12-19T12:22:59.969000Z",
       "source": "https://advertising.amazon.com/help/GZZX6RJVMWBVBB6W",
       "verdict": "partly"
     }

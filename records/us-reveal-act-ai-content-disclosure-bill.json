@@ -269,7 +269,8 @@
   "checkerEffort": "high",
   "events": [
     "events/us-reveal-act-ai-content-disclosure-bill/0001-draft.json",
-    "events/us-reveal-act-ai-content-disclosure-bill/0002-review.json"
+    "events/us-reveal-act-ai-content-disclosure-bill/0002-review.json",
+    "events/us-reveal-act-ai-content-disclosure-bill/0003-rewrite.json"
   ],
   "findings": {
     "1501410f22d7737bb70f": {
@@ -277,6 +278,8 @@
       "evidence": "Section 4(a)(2) bars a platform from knowingly and with intent to deceive a third party substantially altering provenance data, where technically feasible and reasonable. The story drops 'substantially', which widens the ban to any change. Needed fix: say substantially alter.",
       "flaggedAt": "2026-12-19T12:16:41.872000Z",
       "id": "1501410f22d7737bb70f",
+      "rewrite": "events/us-reveal-act-ai-content-disclosure-bill/0003-rewrite.json",
+      "rewrittenAt": "2026-12-19T12:17:38.449000Z",
       "source": "https://troycarter.house.gov/sites/evo-subsites/troycarter.house.gov/files/evo-media-document/cartla_067_xml.pdf",
       "verdict": "partly"
     },
@@ -285,6 +288,8 @@
       "evidence": "The draft defines a covered provider as a person that creates, codes or otherwise produces a publicly accessible generative AI system and makes it available. The story drops the production condition, so it reads as covering anyone who only offers or hosts someone else's system. Needed fix: say the provider produces and makes available the system.",
       "flaggedAt": "2026-12-19T12:16:41.872000Z",
       "id": "9df0dbc248299e8bd4a5",
+      "rewrite": "events/us-reveal-act-ai-content-disclosure-bill/0003-rewrite.json",
+      "rewrittenAt": "2026-12-19T12:17:38.449000Z",
       "source": "https://troycarter.house.gov/sites/evo-subsites/troycarter.house.gov/files/evo-media-document/cartla_067_xml.pdf",
       "verdict": "partly"
     }
@@ -292,9 +297,7 @@
   "originalDate": "2026-12-16",
   "publishedDate": "2026-12-20",
   "sources": [
-    "https://troycarter.house.gov/media/press-releases/representatives-carter-dingell-moylan-introduce-reveal-act-mandate-disclosure",
-    "https://troycarter.house.gov/sites/evo-subsites/troycarter.house.gov/files/evo-media-document/cartla_067_xml.pdf",
-    "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11474.xml"
+    "https://troycarter.house.gov/sites/evo-subsites/troycarter.house.gov/files/evo-media-document/cartla_067_xml.pdf"
   ],
   "writer": "Claude Opus 5.5",
   "writerEffort": "medium"

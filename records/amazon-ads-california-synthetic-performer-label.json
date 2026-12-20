@@ -440,7 +440,8 @@
     "events/amazon-ads-california-synthetic-performer-label/0002-review.json",
     "events/amazon-ads-california-synthetic-performer-label/0003-rewrite.json",
     "events/amazon-ads-california-synthetic-performer-label/0004-review.json",
-    "events/amazon-ads-california-synthetic-performer-label/0005-publication.json"
+    "events/amazon-ads-california-synthetic-performer-label/0005-publication.json",
+    "events/amazon-ads-california-synthetic-performer-label/0006-live-check.json"
   ],
   "findings": {
     "03ed7e1c4e536fa408f7": {
@@ -504,6 +505,10 @@
       "verdict": "partly"
     }
   },
+  "firstRelease": "main-138",
+  "firstVerifiedUTC": "2026-12-20T06:54:09.294258Z",
+  "latestRelease": "main-138",
+  "latestVerifiedUTC": "2026-12-20T06:54:09.294258Z",
   "originalDate": "2026-12-17",
   "publishedDate": "2026-12-20",
   "sources": [

@@ -1,9 +1,286 @@
 {
-  "assessments": [],
-  "events": [
-    "events/new-york-stop-deepfakes-act-signed-chapter-573/0001-draft.json"
+  "assessments": [
+    {
+      "checkedAt": "2026-12-20T06:16:25.681000Z",
+      "claim": "New York governor signs AI provenance bill, with changes still to be written",
+      "evidence": "The signing is confirmed. 'Still to be written' is not: the memo says an agreement with the Legislature to enact the changes has already been reached, and no source read says the wording is undrafted. What can be shown is that no text has been found published and that the changes still have to be enacted. Say, for example, 'with agreed changes still to be enacted' or 'with agreed changes not yet published'.",
+      "id": "3fc28fcb0271c43bdc4c",
+      "source": "https://nysfocus.com/interactives/2026-veto-watch/bills/S6954/",
+      "verdict": "partly"
+    },
+    {
+      "checkedAt": "2026-12-20T06:16:25.681000Z",
+      "claim": "Governor Hochul signed New York's Stop Deepfakes Act as chapter 573 on 19 December, after agreeing changes with the Legislature that are not yet public.",
+      "evidence": "Signing, chapter, date and the agreement match. But the memo text on this page publicly names the five areas to be changed, and the story lists them. Only the wording is unpublished as far as found. Say, for example, 'changes whose wording has not been published'.",
+      "id": "b6c6571feae7199c5d19",
+      "source": "https://nysfocus.com/interactives/2026-veto-watch/bills/S6954/",
+      "verdict": "partly"
+    },
+    {
+      "checkedAt": "2026-12-20T06:16:25.681000Z",
+      "claim": "pubDate 2026-12-20",
+      "evidence": "Checked on 20 December 2026, Berlin date, the day after the signing entry. To be checked again at activation.",
+      "id": "ff7c96028d8b93181608",
+      "source": "https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=S06954&term=2025&Summary=Y&Actions=Y&Memo=Y",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-20T06:16:25.681000Z",
+      "claim": "originalDate 2026-12-19",
+      "evidence": "The actions list gives 12/19/2026 for both the signing and the approval memo.",
+      "id": "1fa30d9658da49ca997f",
+      "source": "https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=S06954&term=2025&Summary=Y&Actions=Y&Memo=Y",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-20T06:16:25.681000Z",
+      "claim": "New York's governor signed the state's 'stop deepfakes act' on 19 December 2026, as the Assembly's status page shows.",
+      "evidence": "The last two actions are dated 12/19/2026 and begin with the signing. Section 1 of the bill gives the short title 'stop deepfakes act'.",
+      "id": "ba7e6d5f3244d2cc1c8f",
+      "source": "https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=S06954&term=2025&Summary=Y&Actions=Y&Memo=Y",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-20T06:16:25.681000Z",
+      "claim": "The bill, Senate number S6954-B, became chapter 573.",
+      "evidence": "The page lists bill 06954B and 'SIGNED CHAP.573'.",
+      "id": "24d5989365d230aca319",
+      "source": "https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=S06954&term=2025&Summary=Y&Actions=Y&Memo=Y",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-20T06:16:25.681000Z",
+      "claim": "The same page lists 'approval memo.100' for that day.",
+      "evidence": "The entry 'APPROVAL MEMO.100' is dated 12/19/2026. The page shows it in capitals; the Senate page shows it in lower case.",
+      "id": "d8d56a7039b48d560dea",
+      "source": "https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=S06954&term=2025&Summary=Y&Actions=Y&Memo=Y",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-20T06:16:25.681000Z",
+      "claim": "The New York Senate's page for S6954-B shows the same two actions and the status 'Signed By Governor'.",
+      "evidence": "The page carries the heading 'Signed By Governor' and lists 'approval memo.100' and 'signed chap.573' for 19 December 2026.",
+      "id": "7242c9cfb408005745ec",
+      "source": "https://www.nysenate.gov/legislation/bills/2025/S6954/amendment/B",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-20T06:16:25.681000Z",
+      "claim": "This replaces the status in the 10 December story, which reported delivery to the governor on 8 December with no action by her since.",
+      "evidence": "The earlier story is dated 10 December, gives delivery on 8 December and says the status page lists no action by the governor since delivery.",
+      "id": "a77980bbea8660eb6f38",
+      "source": "https://uncanny.news/stories/new-york-s6954b-ai-provenance-bill-governor/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-20T06:16:25.681000Z",
+      "claim": "The bill adds a new Article 45-C to the state's general business law.",
+      "evidence": "Section 2 of the bill adds article 45-C, sections 1550 to 1554, to the general business law.",
+      "id": "fa424d788382c7bd68e1",
+      "source": "https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=S06954&term=2025&Summary=Y&Actions=Y&Text=Y",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-20T06:16:25.681000Z",
+      "claim": "It makes companies or individuals who make AI tools for images, video or audio available to New York residents attach provenance data to what those tools create or change.",
+      "evidence": "Sections 1550(5) and 1551(1) cover organisations or individuals whose systems are publicly available to a New York resident and require provenance data on audio or visual content produced or modified. Exceptions for standard editing exist and are covered in the earlier story that this one points to.",
+      "id": "d1f98312b99d009e38fe",
+      "source": "https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=S06954&term=2025&Summary=Y&Actions=Y&Text=Y",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-20T06:16:25.681000Z",
+      "claim": "Provenance data is a record, carried inside the file, of where content came from and how it was altered.",
+      "evidence": "The bill defines it as data recording origin or history, including later edits, bound to the file where the medium permits. The sponsor's memo reproduced here says the data would be embedded within the content itself.",
+      "id": "3ade4635e548518f4e89",
+      "source": "https://nysfocus.com/interactives/2026-veto-watch/bills/S6954/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-20T06:16:25.681000Z",
+      "claim": "Large online platforms may not strip that data from uploads and must show it to users.",
+      "evidence": "Section 1552 bars deleting, separating or degrading the data on uploaded content and requires platforms to surface it, with limited exemptions for closed file-sharing and messaging services.",
+      "id": "14955ea2fabaa69d9ad0",
+      "source": "https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=S06954&term=2025&Summary=Y&Actions=Y&Text=Y",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-20T06:16:25.681000Z",
+      "claim": "State agencies must add it to their own media where practicable.",
+      "evidence": "Section 1553 requires agencies to ensure, to the extent practicable, that audio, images and videos they publish carry the data.",
+      "id": "df56dc8fc0aaf590f1d8",
+      "source": "https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=S06954&term=2025&Summary=Y&Actions=Y&Text=Y",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-20T06:16:25.681000Z",
+      "claim": "The earlier story describes the passed text in detail.",
+      "evidence": "It covers the duties on providers, platforms and agencies, the exceptions, enforcement and penalties in the same S6954-B text.",
+      "id": "a1edd715509438b718d0",
+      "source": "https://uncanny.news/stories/new-york-s6954b-ai-provenance-bill-governor/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-20T06:16:25.681000Z",
+      "claim": "Governor Kathy Hochul signed with an approval memo, which New York Focus reproduces on its bill page.",
+      "evidence": "The page has a section headed 'Hochul's Approval Memo' with the full text and lists the bill as signed with memo 100.",
+      "id": "337cf6851a28babd6b32",
+      "source": "https://nysfocus.com/interactives/2026-veto-watch/bills/S6954/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-20T06:16:25.681000Z",
+      "claim": "We could not open the memo on an official site.",
+      "evidence": "The Assembly page's memo section says 'Memo not available'. The Senate bill page lists the memo number without its text as far as could be read, and the first page of the governor's news list has no item on this bill.",
+      "id": "d111aedd9a5900a0e74d",
+      "source": "https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=S06954&term=2025&Summary=Y&Actions=Y&Memo=Y",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-20T06:16:25.681000Z",
+      "claim": "Hochul writes that she supports 'facilitating digital transparency'.",
+      "evidence": "The memo says she supports the goals of facilitating digital transparency and of tackling the issue at the point of creation or modification.",
+      "id": "11aad09b023545c1378a",
+      "source": "https://nysfocus.com/interactives/2026-veto-watch/bills/S6954/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-20T06:16:25.681000Z",
+      "claim": "The bill 'as drafted, necessitated changes'.",
+      "evidence": "The quoted words appear in this order in the memo, including the comma.",
+      "id": "015cde6a4423817d4888",
+      "source": "https://nysfocus.com/interactives/2026-veto-watch/bills/S6954/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-20T06:16:25.681000Z",
+      "claim": "She lists five areas: provenance standards, exceptions for minor modifications, how large platforms display that provenance data is available, agency duties 'where feasible and practical', and whether enforcement applies to 'nonpublic entities'.",
+      "evidence": "The memo sentence contains exactly these five items, and both quoted phrases match.",
+      "id": "b6c69666232fd2b066ed",
+      "source": "https://nysfocus.com/interactives/2026-veto-watch/bills/S6954/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-20T06:16:25.681000Z",
+      "claim": "'I have reached an agreement with the Legislature to enact these changes. On the basis of this agreement, I am pleased to sign this bill.'",
+      "evidence": "Both sentences match the memo text word for word.",
+      "id": "9af01d0b303ec3638659",
+      "source": "https://nysfocus.com/interactives/2026-veto-watch/bills/S6954/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-20T06:16:25.681000Z",
+      "claim": "The memo does not give the new wording.",
+      "evidence": "The memo names areas for change and contains no amended provisions.",
+      "id": "900a257be7562ba545f4",
+      "source": "https://nysfocus.com/interactives/2026-veto-watch/bills/S6954/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-20T06:16:25.681000Z",
+      "claim": "Neither official bill page names a follow-up bill, and we found no published text of the agreed changes.",
+      "evidence": "No follow-up bill is named on the Assembly page, and none was seen on the Senate page. Separate searches on 20 December 2026 also found no published amendment text.",
+      "id": "8e969495fc0382e145c6",
+      "source": "https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=S06954&term=2025&Summary=Y&Actions=Y&Memo=Y",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-20T06:16:25.681000Z",
+      "claim": "Until that text is passed and published, the final rules cannot be stated.",
+      "evidence": "The memo says changes will be enacted and New York Focus marks the bill 'To be amended'. The sentence is a fair limit drawn from that.",
+      "id": "e7dc8c9e3a1a8a685be0",
+      "source": "https://nysfocus.com/interactives/2026-veto-watch/bills/S6954/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-20T06:16:25.681000Z",
+      "claim": "The current text of S6954-B on the Assembly site still reads as passed.",
+      "evidence": "The page shows print 6954--B, the version amended on 27 May 2026 and passed on 3 and 4 June, with no later version.",
+      "id": "b71aaeea922831fd4817",
+      "source": "https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=S06954&term=2025&Summary=Y&Actions=Y&Text=Y",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-20T06:16:25.681000Z",
+      "claim": "On 16 December City & State, citing two unnamed sources, reported that Hochul wanted a 30-day period to fix violations before the attorney general could act and a duty to comply only 'to the extent technically feasible'.",
+      "evidence": "The article is dated December 16, 2026, attributes both points to two sources familiar with talks, and uses the quoted phrase.",
+      "id": "220491e1dcec00883f23",
+      "source": "https://www.cityandstateny.com/policy/2026/12/hochul-plans-soften-anti-deepfake-bill/417853/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-20T06:16:25.681000Z",
+      "claim": "The memo mentions neither, so it is not known whether either is part of the agreement.",
+      "evidence": "The memo has no cure period and no 'technically feasible' clause for companies. Its phrase 'feasible and practical' concerns state agencies.",
+      "id": "6500e2145eda7e5512a0",
+      "source": "https://nysfocus.com/interactives/2026-veto-watch/bills/S6954/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-20T06:16:25.681000Z",
+      "claim": "The act 'shall take effect on the one hundred eightieth day after it shall have become a law'.",
+      "evidence": "Section 3 of the bill uses these words.",
+      "id": "d86067c8dec3c1e5e213",
+      "source": "https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=S06954&term=2025&Summary=Y&Actions=Y&Text=Y",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-20T06:16:25.681000Z",
+      "claim": "The memo does not say whether the agreed changes alter that timing.",
+      "evidence": "The memo does not mention an effective date.",
+      "id": "bbaadc660ec28993e509",
+      "source": "https://nysfocus.com/interactives/2026-veto-watch/bills/S6954/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-20T06:16:25.681000Z",
+      "claim": "Five sources with titles, links and dates.",
+      "evidence": "All five links opened, and titles match in substance. City & State gives 16 December 2026; the others were read on 20 December 2026.",
+      "id": "fe9363acb220a9a6b7b0",
+      "source": "https://www.cityandstateny.com/policy/2026/12/hochul-plans-soften-anti-deepfake-bill/417853/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-20T06:16:25.681000Z",
+      "claim": "Photo of the south facade of the New York State Capitol by Andre Carrotflower, CC BY-SA 4.0.",
+      "evidence": "The file page names the author, describes the south facade in Albany and gives CC BY-SA 4.0. The image shows a grey stone building with arched windows, pointed towers and a cloudy sky, with no people.",
+      "id": "f71658704a6417402003",
+      "source": "https://commons.wikimedia.org/wiki/File:20220507_-_23_-_Albany,_New_York_-_State_Capitol_south_fa%C3%A7ade.jpg",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-20T06:16:25.681000Z",
+      "claim": "This post was written with AI. Our rule is to check each claim against the linked sources.",
+      "evidence": "This is the current standard closing line named in the site's editorial process.",
+      "id": "a92ad22047f27df97cdd",
+      "source": "https://uncanny.news/legal/ai-disclosure/",
+      "verdict": "supported"
+    }
   ],
-  "findings": {},
+  "checker": "Claude Opus 5.5",
+  "checkerEffort": "high",
+  "events": [
+    "events/new-york-stop-deepfakes-act-signed-chapter-573/0001-draft.json",
+    "events/new-york-stop-deepfakes-act-signed-chapter-573/0002-review.json"
+  ],
+  "findings": {
+    "3fc28fcb0271c43bdc4c": {
+      "claim": "New York governor signs AI provenance bill, with changes still to be written",
+      "evidence": "The signing is confirmed. 'Still to be written' is not: the memo says an agreement with the Legislature to enact the changes has already been reached, and no source read says the wording is undrafted. What can be shown is that no text has been found published and that the changes still have to be enacted. Say, for example, 'with agreed changes still to be enacted' or 'with agreed changes not yet published'.",
+      "flaggedAt": "2026-12-20T06:16:25.681000Z",
+      "id": "3fc28fcb0271c43bdc4c",
+      "source": "https://nysfocus.com/interactives/2026-veto-watch/bills/S6954/",
+      "verdict": "partly"
+    },
+    "b6c6571feae7199c5d19": {
+      "claim": "Governor Hochul signed New York's Stop Deepfakes Act as chapter 573 on 19 December, after agreeing changes with the Legislature that are not yet public.",
+      "evidence": "Signing, chapter, date and the agreement match. But the memo text on this page publicly names the five areas to be changed, and the story lists them. Only the wording is unpublished as far as found. Say, for example, 'changes whose wording has not been published'.",
+      "flaggedAt": "2026-12-20T06:16:25.681000Z",
+      "id": "b6c6571feae7199c5d19",
+      "source": "https://nysfocus.com/interactives/2026-veto-watch/bills/S6954/",
+      "verdict": "partly"
+    }
+  },
   "originalDate": "2026-12-19",
   "publishedDate": "2026-12-20",
   "sources": [

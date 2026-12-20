@@ -536,7 +536,8 @@
     "events/simonai-avatar-conversation-connectedness/0002-review.json",
     "events/simonai-avatar-conversation-connectedness/0003-rewrite.json",
     "events/simonai-avatar-conversation-connectedness/0004-review.json",
-    "events/simonai-avatar-conversation-connectedness/0005-publication.json"
+    "events/simonai-avatar-conversation-connectedness/0005-publication.json",
+    "events/simonai-avatar-conversation-connectedness/0006-live-check.json"
   ],
   "findings": {
     "2958bd73b5f161c1e891": {
@@ -600,6 +601,10 @@
       "verdict": "partly"
     }
   },
+  "firstRelease": "main-138",
+  "firstVerifiedUTC": "2026-12-20T06:54:09.294258Z",
+  "latestRelease": "main-138",
+  "latestVerifiedUTC": "2026-12-20T06:54:09.294258Z",
   "originalDate": "2026-12-19",
   "publishedDate": "2026-12-20",
   "sources": [

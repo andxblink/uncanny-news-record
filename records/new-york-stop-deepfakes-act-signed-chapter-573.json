@@ -261,7 +261,8 @@
   "checkerEffort": "high",
   "events": [
     "events/new-york-stop-deepfakes-act-signed-chapter-573/0001-draft.json",
-    "events/new-york-stop-deepfakes-act-signed-chapter-573/0002-review.json"
+    "events/new-york-stop-deepfakes-act-signed-chapter-573/0002-review.json",
+    "events/new-york-stop-deepfakes-act-signed-chapter-573/0003-rewrite.json"
   ],
   "findings": {
     "3fc28fcb0271c43bdc4c": {
@@ -269,6 +270,8 @@
       "evidence": "The signing is confirmed. 'Still to be written' is not: the memo says an agreement with the Legislature to enact the changes has already been reached, and no source read says the wording is undrafted. What can be shown is that no text has been found published and that the changes still have to be enacted. Say, for example, 'with agreed changes still to be enacted' or 'with agreed changes not yet published'.",
       "flaggedAt": "2026-12-20T06:16:25.681000Z",
       "id": "3fc28fcb0271c43bdc4c",
+      "rewrite": "events/new-york-stop-deepfakes-act-signed-chapter-573/0003-rewrite.json",
+      "rewrittenAt": "2026-12-20T06:17:56.932000Z",
       "source": "https://nysfocus.com/interactives/2026-veto-watch/bills/S6954/",
       "verdict": "partly"
     },
@@ -277,6 +280,8 @@
       "evidence": "Signing, chapter, date and the agreement match. But the memo text on this page publicly names the five areas to be changed, and the story lists them. Only the wording is unpublished as far as found. Say, for example, 'changes whose wording has not been published'.",
       "flaggedAt": "2026-12-20T06:16:25.681000Z",
       "id": "b6c6571feae7199c5d19",
+      "rewrite": "events/new-york-stop-deepfakes-act-signed-chapter-573/0003-rewrite.json",
+      "rewrittenAt": "2026-12-20T06:17:56.932000Z",
       "source": "https://nysfocus.com/interactives/2026-veto-watch/bills/S6954/",
       "verdict": "partly"
     }
@@ -284,11 +289,9 @@
   "originalDate": "2026-12-19",
   "publishedDate": "2026-12-20",
   "sources": [
-    "https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=S06954&term=2025&Summary=Y&Actions=Y&Memo=Y",
-    "https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=S06954&term=2025&Summary=Y&Actions=Y&Text=Y",
-    "https://www.nysenate.gov/legislation/bills/2025/S6954/amendment/B",
     "https://nysfocus.com/interactives/2026-veto-watch/bills/S6954/",
-    "https://www.cityandstateny.com/policy/2026/12/hochul-plans-soften-anti-deepfake-bill/417853/"
+    "https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=S06954&term=2025&Summary=Y&Actions=Y&Memo=Y",
+    "https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=S06954&term=2025&Summary=Y&Actions=Y&Text=Y"
   ],
   "writer": "Claude Opus 5.5",
   "writerEffort": "medium"

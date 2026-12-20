@@ -1,6 +1,6 @@
-# New York governor signs AI provenance bill, with changes still to be written
+# New York governor signs AI provenance bill, with agreed changes still to be enacted
 
-Governor Hochul signed New York's Stop Deepfakes Act as chapter 573 on 19 December, after agreeing changes with the Legislature that are not yet public.
+Governor Hochul signed New York's Stop Deepfakes Act as chapter 573 on 19 December, with agreed changes whose wording we have not found published.
 
 New York's governor signed the state's "stop deepfakes act" on 19 December 2026, the [bill's official status page](https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=S06954&term=2025&Summary=Y&Actions=Y&Memo=Y) on the New York State Assembly site shows. The bill, Senate number S6954-B, became chapter 573. The same page lists "approval memo.100" for that day, and the [New York Senate's page for S6954-B](https://www.nysenate.gov/legislation/bills/2025/S6954/amendment/B) shows the same two actions and the status "Signed By Governor".
 
@@ -8,7 +8,7 @@ This replaces the status in our [10 December story](https://uncanny.news/stories
 
 ## What the bill does
 
-The bill adds a new Article 45-C to the state's general business law. It makes companies or individuals who make AI tools for images, video or audio available to New York residents attach "provenance data" to what those tools create or change. Provenance data is a record, carried inside the file, of where a piece of content came from and how it was altered. Large online platforms may not strip that data from uploads and must show it to users, and state agencies must add it to their own media where practicable. Our earlier story describes the passed text in detail.
+The [bill text on the Assembly site](https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=S06954&term=2025&Summary=Y&Actions=Y&Text=Y) adds a new Article 45-C to the state's general business law. It makes companies or individuals who make AI tools for images, video or audio available to New York residents attach "provenance data" to what those tools create or change. Provenance data is a record, carried inside the file, of where a piece of content came from and how it was altered. Large online platforms may not strip that data from uploads and must show it to users, and state agencies must add it to their own media where practicable. Our earlier story describes the passed text in detail.
 
 ## The governor's conditions
 

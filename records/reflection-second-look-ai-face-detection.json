@@ -1,7 +1,275 @@
 {
-  "assessments": [],
+  "assessments": [
+    {
+      "checkedAt": "2026-12-19T18:17:26.499000Z",
+      "claim": "Preprint: a second, unhurried look helped people spot AI faces, but only just",
+      "evidence": "The preprint reports that sensitivity and accuracy were higher when people reclassified a face without a time limit, and that performance rose only to just above chance (52.93 percent). Recognition of both kinds of AI face rose. The headline names it a preprint and is not teasing.",
+      "id": "d468f302028fe3a48115",
+      "source": "https://www.psyarxiv.org/preprint/wf997/v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-19T18:17:26.499000Z",
+      "claim": "In a preprint with 426 online participants, accuracy rose from 46.85 to 52.93 percent when people could look at a face again without time pressure.",
+      "evidence": "The full text gives 426 analysed responses from Prolific participants and average overall accuracy of 46.85 percent in the timed condition and 52.93 percent in the untimed second look.",
+      "id": "b9e9a3e0c08bf68a4ce9",
+      "source": "https://www.psyarxiv.org/files/90636bb6cbb6e355652c61024281cc125572e93b80317d51978ce70543c8d289/DRP_templateFree.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-19T18:17:26.499000Z",
+      "claim": "pubDate 2026-12-20",
+      "evidence": "Planned publication is two days after the preprint went online on 18 December 2026; on 19 December the preprint page is still live with that date. To be checked again at activation.",
+      "id": "0243c6f659876306eed7",
+      "source": "https://www.psyarxiv.org/preprint/wf997/v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-19T18:17:26.499000Z",
+      "claim": "originalDate 2026-12-18",
+      "evidence": "The PsyArXiv page metadata gives a publication date and an online date of 18 December 2026, and the version 1 DOI resolves to this page.",
+      "id": "2575b8d5dac9fe7a7f6b",
+      "source": "https://www.psyarxiv.org/preprint/wf997/v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-19T18:17:26.499000Z",
+      "claim": "A preprint, shared before peer review, by Matthew Ivory and Sophie J. Nightingale of Lancaster University.",
+      "evidence": "The full text names Matthew Ivory and Sophie J. Nightingale, Lancaster University, Lancaster, United Kingdom; PsyArXiv lists it as a preprint and the paper names no journal or peer review.",
+      "id": "7bc97bbd3b9fbc042de4",
+      "source": "https://www.psyarxiv.org/files/90636bb6cbb6e355652c61024281cc125572e93b80317d51978ce70543c8d289/DRP_templateFree.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-19T18:17:26.499000Z",
+      "claim": "People told real and AI faces apart slightly better on an untimed second look than after a 200 millisecond glimpse, and were right only about half the time even then.",
+      "evidence": "Faces were shown for 200 ms, then shown again until a response; sensitivity improved modestly and overall accuracy on the second look was 52.93 percent, described as only just above chance.",
+      "id": "fb391108754c896cc339",
+      "source": "https://www.psyarxiv.org/files/90636bb6cbb6e355652c61024281cc125572e93b80317d51978ce70543c8d289/DRP_templateFree.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-19T18:17:26.499000Z",
+      "claim": "The paper was posted on PsyArXiv on 18 December 2026.",
+      "evidence": "Page metadata: citation online date and publication date 2026/12/18, publisher PsyArXiv.",
+      "id": "4e65ea4d474290068e60",
+      "source": "https://www.psyarxiv.org/preprint/wf997/v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-19T18:17:26.499000Z",
+      "claim": "Adults were recruited online through Prolific.",
+      "evidence": "Participants were recruited from Prolific and had to be aged 18 or above.",
+      "id": "a37776ae760f8bb308ee",
+      "source": "https://www.psyarxiv.org/files/90636bb6cbb6e355652c61024281cc125572e93b80317d51978ce70543c8d289/DRP_templateFree.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-19T18:17:26.499000Z",
+      "claim": "Of 450 responses collected, 426 were analysed, with a mean age of 32.",
+      "evidence": "450 responses were collected; after 5 inattentive and 19 incomplete responses, 426 remained, with a mean age of 32.00 years.",
+      "id": "073e7d5553004c3cab0c",
+      "source": "https://www.psyarxiv.org/files/90636bb6cbb6e355652c61024281cc125572e93b80317d51978ce70543c8d289/DRP_templateFree.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-19T18:17:26.499000Z",
+      "claim": "Each participant saw 96 faces: 32 real faces from Flickr-Faces-HQ, 32 from StyleGAN2 and 32 from a diffusion model.",
+      "evidence": "Participants saw 96 faces, 32 each of real, diffusion and StyleGAN2; real faces were sampled from the Flickr-Faces-HQ dataset.",
+      "id": "21c86b37a8f15760a4e2",
+      "source": "https://www.psyarxiv.org/files/90636bb6cbb6e355652c61024281cc125572e93b80317d51978ce70543c8d289/DRP_templateFree.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-19T18:17:26.499000Z",
+      "claim": "StyleGAN2 is an older type of image generator and the diffusion model newer.",
+      "evidence": "The StyleGAN2 faces come from a 2022 study by Nightingale and Farid and the diffusion faces from a 2026 study by McGuire and colleagues, so the diffusion set is the newer one. The plain gloss fits these dates.",
+      "id": "77e9c516ee90208bae8a",
+      "source": "https://www.psyarxiv.org/files/90636bb6cbb6e355652c61024281cc125572e93b80317d51978ce70543c8d289/DRP_templateFree.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-19T18:17:26.499000Z",
+      "claim": "Each face appeared for 200 milliseconds, was covered by visual noise and rated on a six-point scale from Definitely Human to Definitely AI.",
+      "evidence": "The stimulus was shown for 200 ms and replaced by a gaussian noise mask; the six response buttons ran from Definitely Human to Definitely AI.",
+      "id": "aef433eb9b0de5b5c919",
+      "source": "https://www.psyarxiv.org/files/90636bb6cbb6e355652c61024281cc125572e93b80317d51978ce70543c8d289/DRP_templateFree.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-19T18:17:26.499000Z",
+      "claim": "The same face came back and stayed on screen until a second answer, without the first answer shown.",
+      "evidence": "In the second condition the stimulus was shown until a response was made, and initial responses were not kept on screen.",
+      "id": "0be887dc5fc161a6a14a",
+      "source": "https://www.psyarxiv.org/files/90636bb6cbb6e355652c61024281cc125572e93b80317d51978ce70543c8d289/DRP_templateFree.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-19T18:17:26.499000Z",
+      "claim": "Overall accuracy rose from 46.85 percent to 52.93 percent.",
+      "evidence": "Average overall accuracy increased from 46.85 percent in the intuitive condition to 52.93 percent in the reflective condition.",
+      "id": "c96af2fb6e325cfe24bd",
+      "source": "https://www.psyarxiv.org/files/90636bb6cbb6e355652c61024281cc125572e93b80317d51978ce70543c8d289/DRP_templateFree.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-19T18:17:26.499000Z",
+      "claim": "The authors write that people leaned toward answering human at first and less so on the second look.",
+      "evidence": "Criterion values show a bias toward responding human under time pressure that became more neutral when people could reflect.",
+      "id": "80d8094e0bf32357efc0",
+      "source": "https://www.psyarxiv.org/files/90636bb6cbb6e355652c61024281cc125572e93b80317d51978ce70543c8d289/DRP_templateFree.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-19T18:17:26.499000Z",
+      "claim": "Real faces were called human in 68.52 percent of first answers and 65.76 percent of second answers.",
+      "evidence": "Real faces were initially classified correctly in 68.52 percent of cases, decreasing to 65.76 percent.",
+      "id": "5f1a704f2f4526a740d0",
+      "source": "https://www.psyarxiv.org/files/90636bb6cbb6e355652c61024281cc125572e93b80317d51978ce70543c8d289/DRP_templateFree.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-19T18:17:26.499000Z",
+      "claim": "Diffusion faces were recognised as AI in 43.75 percent of first answers and 58.05 percent of second answers.",
+      "evidence": "Diffusion faces increased from 43.75 percent to 58.05 percent correct.",
+      "id": "027805c19b6fdf4bded9",
+      "source": "https://www.psyarxiv.org/files/90636bb6cbb6e355652c61024281cc125572e93b80317d51978ce70543c8d289/DRP_templateFree.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-19T18:17:26.499000Z",
+      "claim": "StyleGAN2 faces were recognised as AI in 28.26 percent of first answers and 34.99 percent of second answers.",
+      "evidence": "StyleGAN2 faces increased from 28.26 percent to 34.99 percent correct.",
+      "id": "b901c2dcbf893877ca78",
+      "source": "https://www.psyarxiv.org/files/90636bb6cbb6e355652c61024281cc125572e93b80317d51978ce70543c8d289/DRP_templateFree.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-19T18:17:26.499000Z",
+      "claim": "On d prime, where zero means guessing, StyleGAN2 faces moved from minus 0.13 to 0.01, still at chance.",
+      "evidence": "Table 1 gives d prime of -.13 intuitive and .01 reflective for real and StyleGAN2 faces, and its caption says a value of zero indicates chance performance.",
+      "id": "98a87184b3309e12eab8",
+      "source": "https://www.psyarxiv.org/files/90636bb6cbb6e355652c61024281cc125572e93b80317d51978ce70543c8d289/DRP_templateFree.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-19T18:17:26.499000Z",
+      "claim": "Diffusion faces moved from 0.34 to 0.68 on d prime.",
+      "evidence": "Table 1 gives d prime of .34 intuitive and .68 reflective for real and diffusion faces.",
+      "id": "cd688b4b27b8c379fab9",
+      "source": "https://www.psyarxiv.org/files/90636bb6cbb6e355652c61024281cc125572e93b80317d51978ce70543c8d289/DRP_templateFree.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-19T18:17:26.499000Z",
+      "claim": "Most answers did not change; 13.36 percent of all answers went from wrong to right and 7.27 percent from right to wrong.",
+      "evidence": "Consistent responses were 39.57 percent correct and 39.80 percent incorrect; switches corrected an error in 13.36 percent and introduced one in 7.27 percent. The four shares sum to 100.",
+      "id": "24b4a0dad2516d1e95de",
+      "source": "https://www.psyarxiv.org/files/90636bb6cbb6e355652c61024281cc125572e93b80317d51978ce70543c8d289/DRP_templateFree.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-19T18:17:26.499000Z",
+      "claim": "The team predicted quick and slow judgments would be equally accurate, as earlier research found for impressions such as trustworthiness, and that was not supported.",
+      "evidence": "H1 predicted equivalence, citing research that trustworthiness judgments form within 200 ms and stay stable; equivalence tests were non-significant and performance was higher in the reflective condition.",
+      "id": "93260f15387d14138382",
+      "source": "https://www.psyarxiv.org/files/90636bb6cbb6e355652c61024281cc125572e93b80317d51978ce70543c8d289/DRP_templateFree.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-19T18:17:26.499000Z",
+      "claim": "A second prediction, that people scoring higher on reflective-thinking tests would gain more from the second look, was not supported either.",
+      "evidence": "The preregistration lists this as H2, using cognitive reflection test and rational decision-style scores; the preprint, which numbers it H3, reports no significant interaction and says it was not supported.",
+      "id": "cb06638493725c85b017",
+      "source": "https://osf.io/gfkvb",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-19T18:17:26.499000Z",
+      "claim": "The second-look accuracy was lower than the 58.40 percent McGuire and colleagues reported earlier this year with the same faces.",
+      "evidence": "The reflective result of 52.93 percent was lower than the 58.40 percent previously reported using the same dataset by McGuire et al., cited as Journal of Vision, July 2026.",
+      "id": "8f7295ec8b99ec5bf72e",
+      "source": "https://www.psyarxiv.org/files/90636bb6cbb6e355652c61024281cc125572e93b80317d51978ce70543c8d289/DRP_templateFree.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-19T18:17:26.499000Z",
+      "claim": "The authors suggest people may have anchored on their first answer.",
+      "evidence": "The authors say the second response may reflect updating a decision rather than an independent judgment, unintentionally biased by the original judgment.",
+      "id": "1ba169249fe9918cb8bc",
+      "source": "https://www.psyarxiv.org/files/90636bb6cbb6e355652c61024281cc125572e93b80317d51978ce70543c8d289/DRP_templateFree.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-19T18:17:26.499000Z",
+      "claim": "The authors argue quick answers may be closer to daily life and earlier lab results could overstate detection because participants are told to look for AI.",
+      "evidence": "The discussion says earlier detection rates may be inflated because participants are primed toward the task, and that the timed condition may be a more ecologically valid estimate.",
+      "id": "abecd17d60e600113237",
+      "source": "https://www.psyarxiv.org/files/90636bb6cbb6e355652c61024281cc125572e93b80317d51978ce70543c8d289/DRP_templateFree.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-19T18:17:26.499000Z",
+      "claim": "The study was preregistered on 13 August 2026 with a minimum of 429 participants for the main test.",
+      "evidence": "The public OSF registration was registered on 13 August 2026 and states that a minimum sample of 429 is required for the equivalence test of the main hypothesis.",
+      "id": "34a01088527f8d0082f2",
+      "source": "https://osf.io/gfkvb",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-19T18:17:26.499000Z",
+      "claim": "Five said they had not paid attention and 19 did not finish, so 426 falls three short of the minimum.",
+      "evidence": "Five participants answered no to paying attention and 19 two-response tasks were incomplete, leaving 426, three fewer than the stated minimum of 429.",
+      "id": "1a635167ab71a7d8f8d7",
+      "source": "https://www.psyarxiv.org/files/90636bb6cbb6e355652c61024281cc125572e93b80317d51978ce70543c8d289/DRP_templateFree.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-19T18:17:26.499000Z",
+      "claim": "The preprint reports its second and third hypotheses in the reverse order of the preregistration.",
+      "evidence": "The registration has H2 on reflective-thinking scores and H3 on decision strength; the preprint has H2 on decision strength and H3 on reflective-thinking scores.",
+      "id": "ae9ced3b67ea5c8825e6",
+      "source": "https://osf.io/gfkvb",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-19T18:17:26.499000Z",
+      "claim": "The second look was not an independent judgment, which the authors name as a possible reason for its modest gain.",
+      "evidence": "Discussing the limited reflective improvement, the authors say it is possibly the result of updating a decision rather than making an independent judgment.",
+      "id": "45e77d0e4f7c56506a6f",
+      "source": "https://www.psyarxiv.org/files/90636bb6cbb6e355652c61024281cc125572e93b80317d51978ce70543c8d289/DRP_templateFree.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-19T18:17:26.499000Z",
+      "claim": "Participants used their own computers and knew their task was to find AI faces.",
+      "evidence": "The online study required participants to use a computer meeting screen and refresh-rate minimums, and the authors note participants were told their task was to classify faces as real or synthetic.",
+      "id": "e43ee37c5637a4b2168f",
+      "source": "https://www.psyarxiv.org/files/90636bb6cbb6e355652c61024281cc125572e93b80317d51978ce70543c8d289/DRP_templateFree.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-19T18:17:26.499000Z",
+      "claim": "All faces were centred head-and-shoulder portraits from three image sets, with one diffusion set.",
+      "evidence": "Images were centred head-and-shoulder 1024x1024 portraits from Flickr-Faces-HQ, the Nightingale and Farid StyleGAN2 set and the McGuire diffusion set.",
+      "id": "8533e6a12a393086baae",
+      "source": "https://www.psyarxiv.org/files/90636bb6cbb6e355652c61024281cc125572e93b80317d51978ce70543c8d289/DRP_templateFree.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-19T18:17:26.499000Z",
+      "claim": "The image is Figure 1 of the preprint, a box plot of sensitivity for diffusion and GAN faces in both conditions with a dashed chance line, under CC BY 4.0.",
+      "evidence": "The webp matches Figure 1 of the full text, placed on a white canvas; the PsyArXiv page metadata gives the licence as CC BY 4.0, and the alt text and credit describe it accurately.",
+      "id": "59d42d747207c778b3ab",
+      "source": "https://www.psyarxiv.org/preprint/wf997/v1",
+      "verdict": "supported"
+    }
+  ],
+  "checker": "Claude Opus 5.5",
+  "checkerEffort": "high",
   "events": [
-    "events/reflection-second-look-ai-face-detection/0001-draft.json"
+    "events/reflection-second-look-ai-face-detection/0001-draft.json",
+    "events/reflection-second-look-ai-face-detection/0002-review.json"
   ],
   "findings": {},
   "originalDate": "2026-12-18",

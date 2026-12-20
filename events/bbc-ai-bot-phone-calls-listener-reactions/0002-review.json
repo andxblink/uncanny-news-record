@@ -1,0 +1,183 @@
+{
+  "at": "2026-12-20T06:16:45.575000Z",
+  "capturedAt": "2026-12-20T06:17:36.645804Z",
+  "claims": [
+    {
+      "claim": "BBC reporter lets an AI voice make two calls: one listener didn't mind, one hung up",
+      "evidence": "The article describes two calls placed by a bot with a synthetic voice. The bartender said they did not really mind; the broadband call handler hung up.",
+      "id": "f5c14c9971fed88ad2ce",
+      "source": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A BBC reporter had an AI bot phone a restaurant and a broadband provider. A bartender spotted the AI and didn't mind; a call handler hung up.",
+      "evidence": "Both calls and both outcomes are in the article. The bartender said they could tell it was AI, which supports 'spotted the AI'.",
+      "id": "65b2db78feccf7d8c16d",
+      "source": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro",
+      "verdict": "supported"
+    },
+    {
+      "claim": "pubDate 2026-12-20",
+      "evidence": "The article was published on 20 December 2026 and this check ran the same day, Berlin time. To be checked again at activation.",
+      "id": "e4019e51ba452007dfbb",
+      "source": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro",
+      "verdict": "supported"
+    },
+    {
+      "claim": "originalDate 2026-12-20",
+      "evidence": "The page metadata gives a publication time of 00:40 UTC on 20 December 2026, with no later modification.",
+      "id": "20f1a025803234a0cce3",
+      "source": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Joe Tidy, the BBC World Service's cyber correspondent, described both calls on 20 December 2026.",
+      "evidence": "The byline reads Joe Tidy, Cyber correspondent, World Service. The metadata names the same author and date.",
+      "id": "3e17dc31ca8f598add4d",
+      "source": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The bot made two calls with a synthetic voice on the reporter's behalf; a bartender could tell it was AI and did not mind; a broadband call handler asked for the real customer and hung up.",
+      "evidence": "Each element appears in the article. The handler hung up after asking the bot to get the reporter on the line.",
+      "id": "7e6032a0bcb42477d750",
+      "source": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Tidy used a service called OsmO, which, according to Tidy, works as a plugin through ChatGPT.",
+      "evidence": "The article says the reporter tested one called OsmO which works as a plugin through ChatGPT. The spelling matches.",
+      "id": "c2b9b99097109089dc13",
+      "source": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The user types instructions; the bot dials and holds the conversation itself in a computer-generated voice, deciding how to answer from what the person says.",
+      "evidence": "The article describes this class of bots in these terms, including the synthetic voice and the analysis of what the person says, and then presents OsmO as the one tested.",
+      "id": "edb2a6b7e62f56b98d47",
+      "source": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro",
+      "verdict": "supported"
+    },
+    {
+      "claim": "While a call runs, the user can read a live transcript.",
+      "evidence": "The reporter says they could read the transcribed call in real time. The article's screenshot shows transcript text during a connected call.",
+      "id": "b34a113308f1c3b1267c",
+      "source": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The bot appeared under the name \"Lucy\" with an AI-generated picture and gave a running summary of the call.",
+      "evidence": "The image caption gives the name Lucy, the AI-generated picture and a live summary of the phone call. The screenshot shows the name and portrait.",
+      "id": "5f72c9ec4e9f1728c787",
+      "source": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Tidy asked the bot to phone a local barbecue restaurant and ask what vegan options it had.",
+      "evidence": "The article calls it the reporter's local BBQ restaurant and quotes the instruction to ask about vegan options.",
+      "id": "6a2e9458f2c1c77b974a",
+      "source": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The bot asked staff to confirm that the chicken burger really was vegan; the bartender answered: \"Yeah, it's a plant based substitute.\"",
+      "evidence": "The question and the bartender's answer are in the article, and the quoted words match.",
+      "id": "2216a8cdad001cb60aeb",
+      "source": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Tidy phoned the restaurant back to ask about the AI call. \"I could tell it was AI and it was good, I didn't really mind,\" the bartender said.",
+      "evidence": "The article describes the follow-up call by the reporter and the quoted words match exactly.",
+      "id": "12f5b9f298a2625934bf",
+      "source": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro",
+      "verdict": "supported"
+    },
+    {
+      "claim": "That is the only direct listener comment in the report: the bartender recognised the voice as synthetic and accepted the call anyway.",
+      "evidence": "The article supports that the bartender could tell the caller was AI and did not really mind, and quotes no other listener's view of the AI calls. It does not say the voice was what gave the AI away. The bartender names no cue, so it could also have been the wording or behaviour.",
+      "id": "f1c73c0555e9269812f9",
+      "source": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro",
+      "verdict": "partly"
+    },
+    {
+      "claim": "Tidy gave the bot a customer identifier, name and address and asked how much the monthly broadband bill would rise in the new year.",
+      "evidence": "The article lists the same three details and the same question, and calls this the more complex task.",
+      "id": "6602ff2623969bdbfa7b",
+      "source": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The chat log showed the call handler was not comfortable with that level of delegation, asked the bot to put Tidy on the line, and then hung up.",
+      "evidence": "The article reports this from the chat log, in the same order: the request to get the reporter on the line, then the hang-up.",
+      "id": "ed51382070c58fad9d36",
+      "source": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro",
+      "verdict": "supported"
+    },
+    {
+      "claim": "This is one reporter's test of one service, with two calls.",
+      "evidence": "The article says the reporter experimented with one service and describes two tasks, one call each, plus a follow-up call made by the reporter.",
+      "id": "4f42c91d6e4cc51e76fa",
+      "source": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The BBC does not name the restaurant or the broadband provider and published no audio.",
+      "evidence": "The article names neither business, blacks out names in its screenshot and contains no recording of the calls. That covers this article only. It does not establish that the BBC published no audio elsewhere, for example on radio.",
+      "id": "b705390bde327b2ac937",
+      "source": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro",
+      "verdict": "partly"
+    },
+    {
+      "claim": "The bartender's reaction comes from Tidy's follow-up call; the handler's comes from the bot's chat log as Tidy describes it, not from the handler's own words.",
+      "evidence": "The article attributes the reactions in this way and quotes nothing from the handler.",
+      "id": "3fb04698e2c41999242d",
+      "source": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The report does not say whether the handler recognised the voice as AI.",
+      "evidence": "The article reports discomfort with the delegation and says nothing on whether the handler identified the caller as AI.",
+      "id": "abfaa1a9ef2c92984eae",
+      "source": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Two calls show how two listeners reacted; they do not show how callers or call staff respond in general.",
+      "evidence": "This is a correct limit on an informal test with two calls.",
+      "id": "62556f11ace0f8bc5643",
+      "source": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro",
+      "verdict": "supported"
+    },
+    {
+      "claim": "BBC News: I asked an AI bot to make my phone calls. Here's what happened, 20 December 2026",
+      "evidence": "The headline on the page and the date match. The page's search metadata carries a different, shorter headline.",
+      "id": "5aed906d695c4c741cac",
+      "source": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Chuck Kardous / NIOSH, public domain, via Wikimedia Commons. Cropped to 4:3.",
+      "evidence": "The file page names Chuck Kardous as author, NIOSH as the source and a public domain status. The story image is a 1064 by 798 crop from the right side of the original photograph.",
+      "id": "4ee1cc124b5e1765b518",
+      "source": "https://commons.wikimedia.org/wiki/File:Testing_output_from_call_center_operator_headset.jpg",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A pale mannequin test head wearing a call centre headset with a boom microphone, next to lab equipment and cables",
+      "evidence": "The image shows this. The file page describes the output test of a call center operator headset on a KEMAR artificial head.",
+      "id": "426f3dc4773007ae2cf0",
+      "source": "https://commons.wikimedia.org/wiki/File:Testing_output_from_call_center_operator_headset.jpg",
+      "verdict": "supported"
+    }
+  ],
+  "decision": "HOLD",
+  "effort": "high",
+  "kind": "review",
+  "model": "Claude Opus 5.5",
+  "publicMarkdownSHA256": "42c873c694598d247278c40214f103c9634f99deef93b64095b6694e055a6c10",
+  "retractions": {},
+  "role": "Checker",
+  "story": "bbc-ai-bot-phone-calls-listener-reactions",
+  "terms": "CC BY 4.0 for original editorial text and data. Third-party quotations retain their original rights."
+}

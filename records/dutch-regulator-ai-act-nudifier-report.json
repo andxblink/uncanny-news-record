@@ -440,7 +440,8 @@
     "events/dutch-regulator-ai-act-nudifier-report/0002-review.json",
     "events/dutch-regulator-ai-act-nudifier-report/0003-rewrite.json",
     "events/dutch-regulator-ai-act-nudifier-report/0004-review.json",
-    "events/dutch-regulator-ai-act-nudifier-report/0005-publication.json"
+    "events/dutch-regulator-ai-act-nudifier-report/0005-publication.json",
+    "events/dutch-regulator-ai-act-nudifier-report/0006-live-check.json"
   ],
   "findings": {
     "31f5e5bb7cdc4df75e7a": {
@@ -454,6 +455,10 @@
       "verdict": "partly"
     }
   },
+  "firstRelease": "main-139",
+  "firstVerifiedUTC": "2026-12-21T07:10:19.252144Z",
+  "latestRelease": "main-139",
+  "latestVerifiedUTC": "2026-12-21T07:10:19.252144Z",
   "originalDate": "2026-12-18",
   "publishedDate": "2026-12-21",
   "sources": [

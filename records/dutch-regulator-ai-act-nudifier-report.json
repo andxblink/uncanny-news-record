@@ -221,7 +221,8 @@
   "checkerEffort": "high",
   "events": [
     "events/dutch-regulator-ai-act-nudifier-report/0001-draft.json",
-    "events/dutch-regulator-ai-act-nudifier-report/0002-review.json"
+    "events/dutch-regulator-ai-act-nudifier-report/0002-review.json",
+    "events/dutch-regulator-ai-act-nudifier-report/0003-rewrite.json"
   ],
   "findings": {
     "31f5e5bb7cdc4df75e7a": {
@@ -229,6 +230,8 @@
       "evidence": "The 18 December AP statement does say that women and children are especially affected, so the statement itself is accurate. But the sentence carries no link, and the only link in that paragraph goes to the April 2026 statement, which does not mention women or children. A claim about who is affected must be linked at the claim to the source that shows it.",
       "flaggedAt": "2026-12-21T06:24:35.644000Z",
       "id": "31f5e5bb7cdc4df75e7a",
+      "rewrite": "events/dutch-regulator-ai-act-nudifier-report/0003-rewrite.json",
+      "rewrittenAt": "2026-12-21T06:25:45.645000Z",
       "source": "https://www.autoriteitpersoonsgegevens.nl/actueel/ap-wil-europese-aanpak-van-verboden-ai-uitkleedapps",
       "verdict": "partly"
     }
@@ -236,13 +239,7 @@
   "originalDate": "2026-12-18",
   "publishedDate": "2026-12-21",
   "sources": [
-    "https://www.autoriteitpersoonsgegevens.nl/actueel/ap-wil-europese-aanpak-van-verboden-ai-uitkleedapps",
-    "https://www.autoriteitpersoonsgegevens.nl/en/current/supervisory-authorities-the-police-and-the-public-prosecution-service-are-calling-for-a-european-ban-on-ai-nudify-apps-and-websites",
-    "https://algorithmaudit.eu/",
-    "https://algorithmaudit.eu/events/press_room/",
-    "https://www.technopolis-group.com/news/",
-    "https://nltimes.nl/2026/12/21/dutch-data-authority-probes-ai-undressing-apps-still-available-eu-ban",
-    "https://commons.wikimedia.org/wiki/File:European_Union_Flags_2.jpg"
+    "https://www.autoriteitpersoonsgegevens.nl/actueel/ap-wil-europese-aanpak-van-verboden-ai-uitkleedapps"
   ],
   "writer": "Claude Opus 5.5",
   "writerEffort": "medium"

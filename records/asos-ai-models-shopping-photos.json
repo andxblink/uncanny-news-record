@@ -1,7 +1,243 @@
 {
-  "assessments": [],
+  "assessments": [
+    {
+      "checkedAt": "2026-12-20T12:14:12.617000Z",
+      "claim": "ASOS shows some clothes on AI-generated models, as the Guardian found.",
+      "evidence": "The article reports as its own investigation's finding that ASOS has introduced some AI-generated models on its website, used for items from clothes to jewellery. The company's statement acknowledges using AI-generated models.",
+      "id": "07363aa2063bf912572a",
+      "source": "https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-20T12:14:12.617000Z",
+      "claim": "The Guardian found AI-made models on ASOS without a label for shoppers, and ASOS says it combines human and AI-generated models.",
+      "evidence": "The article says shoppers are not told these models are not real people. The spokesperson says product shoots are combined with both human and AI-generated models.",
+      "id": "b935744d6c8a7d2c528b",
+      "source": "https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-20T12:14:12.617000Z",
+      "claim": "The planned Berlin publication date is 21 December 2026.",
+      "evidence": "The story file sets 21 December 2026, the day after this review. This is the publication's own scheduling fact and is checked again at activation.",
+      "id": "cf07948e5948e04b272b",
+      "source": "https://uncanny.news/process/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-20T12:14:12.617000Z",
+      "claim": "The Guardian article was published on 19 December 2026.",
+      "evidence": "The page shows Saturday 19 December 2026, 15:00 CET, and its metadata gives 14:00 UTC on the same day.",
+      "id": "19eaaf1ad831ff1d2ee9",
+      "source": "https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-20T12:14:12.617000Z",
+      "claim": "Some people modelling clothes on ASOS do not exist, and the retailer has not told shoppers so, according to a Guardian investigation.",
+      "evidence": "The investigation found some AI-generated models on the website and says shoppers are not told they are not real people. The story keeps the word some and attributes the finding.",
+      "id": "0f54ad1c76240866e86e",
+      "source": "https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-20T12:14:12.617000Z",
+      "claim": "ASOS is an online fashion retailer.",
+      "evidence": "The Guardian calls ASOS a fashion retailer and refers to its website. The encyclopedia entry on the company describes it as a British online fast-fashion retailer.",
+      "id": "ef12400ab4951a19fe45",
+      "source": "https://en.wikipedia.org/wiki/ASOS_plc",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-20T12:14:12.617000Z",
+      "claim": "ASOS uses computer-generated models to show items from clothes to jewellery and gives them body and height measurements.",
+      "evidence": "The article states both the range of items and that body and height measurements are given for the computer-generated models.",
+      "id": "8554ab4e4c3c975dc3d6",
+      "source": "https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-20T12:14:12.617000Z",
+      "claim": "The images are presented much like those of the human models ASOS still uses.",
+      "evidence": "The article makes the same comparison and says human models are still in use.",
+      "id": "1ab388badaed732aad6c",
+      "source": "https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-20T12:14:12.617000Z",
+      "claim": "An ASOS spokesperson explained the use of human and AI-generated models in a three-sentence statement.",
+      "evidence": "All three sentences match the published statement word for word, from the personalised shopping experience to the quality control team reviewing every image. Only quotation mark style differs.",
+      "id": "6eaf7be03d4699b34825",
+      "source": "https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-20T12:14:12.617000Z",
+      "claim": "The statement confirms the use of AI-generated models alongside human ones, that each product is still photographed, and that a team checks every image before it appears.",
+      "evidence": "Each of the three points is stated directly by the spokesperson. The story presents them as the content of the company's statement.",
+      "id": "532a8d95c4adb5094859",
+      "source": "https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-20T12:14:12.617000Z",
+      "claim": "The quoted statement does not say how many images are AI-made, which products they show, or whether shoppers will be told.",
+      "evidence": "None of these three points appears in the statement as quoted. The story limits the observation to the quoted statement.",
+      "id": "f8ddf65212c20263f847",
+      "source": "https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-20T12:14:12.617000Z",
+      "claim": "The Guardian ran five ASOS model images, which it had been told were AI, through a Reality Defender tool, and all five were flagged as manipulated.",
+      "evidence": "The article gives the same number, the same prior information about the images, the same tool maker and the same result.",
+      "id": "f9f94608c1a8e04fcf65",
+      "source": "https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-20T12:14:12.617000Z",
+      "claim": "Reality Defender builds software to spot synthetic media.",
+      "evidence": "The company's site offers detection of deepfakes in audio, video and images. The Guardian calls it a synthetic media detection company.",
+      "id": "a24ebaaa6ae1fdafc600",
+      "source": "https://www.realitydefender.com/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-20T12:14:12.617000Z",
+      "claim": "The result covers only the five selected images and does not measure how many of the retailer's photos are AI-made.",
+      "evidence": "The five images were chosen because the paper was told they were AI, so they are not a sample of the site. The stated limit follows from that description.",
+      "id": "5d540691383939a27f24",
+      "source": "https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-20T12:14:12.617000Z",
+      "claim": "Leading modelling agencies say they are increasingly losing bookings because brands choose AI-generated images.",
+      "evidence": "The opening paragraph reports this as the agencies' statement, and the story attributes it to them.",
+      "id": "c44a7771dc478dea9ad0",
+      "source": "https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-20T12:14:12.617000Z",
+      "claim": "The agencies want brands to be forced to declare when the people advertising their clothes do not exist.",
+      "evidence": "The opening paragraph reports the same call for compulsory disclosure.",
+      "id": "c3875e4d6b9f5c0233cf",
+      "source": "https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-20T12:14:12.617000Z",
+      "claim": "Simon Chambers is the owner of Storm Model Management.",
+      "evidence": "The article gives this name, role and agency.",
+      "id": "d1fb9df6154724202c17",
+      "source": "https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-20T12:14:12.617000Z",
+      "claim": "Chambers said the problem is growing and becoming pervasive, leaving models extremely nervous and worried for their futures.",
+      "evidence": "All three quoted fragments match the article and are attributed to Chambers there.",
+      "id": "73af0a2b68f19ccadb28",
+      "source": "https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-20T12:14:12.617000Z",
+      "claim": "Chambers said brands were turning to the technology because of mounting cost pressures.",
+      "evidence": "The article attributes the same reason to Chambers. The story leaves out the further remarks on shoppers' disposable income.",
+      "id": "e35b0124c451f0102786",
+      "source": "https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-20T12:14:12.617000Z",
+      "claim": "Chambers wants AI-generated models clearly labelled and said the public ought to be told when a male model whose height and chest size are given does not exist.",
+      "evidence": "The article reports the wish for clear labels, the height and chest size example and the quoted words exactly as used.",
+      "id": "5786eb08e3a649b3f260",
+      "source": "https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-20T12:14:12.617000Z",
+      "claim": "Chambers said unlabelled images could worsen body image pressures on women and girls by promoting physical perfection that is more than human.",
+      "evidence": "The article reports the same concern with the same quoted phrase and attributes it to Chambers.",
+      "id": "8dac2dde72a250cb3326",
+      "source": "https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-20T12:14:12.617000Z",
+      "claim": "John Horner is the head of the British Fashion Model Agents Association.",
+      "evidence": "The article gives this name and role, and also names Horner as managing director of Models1.",
+      "id": "1f8d5585866dcb786909",
+      "source": "https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-20T12:14:12.617000Z",
+      "claim": "The British Fashion Model Agents Association is a trade body for model agencies.",
+      "evidence": "The association's home page describes it as the trade association of the UK model industry, founded in 1974 to protect and manage the careers of its models. The Guardian names its head among modelling agency bosses.",
+      "id": "f8837f2d9179b5617ef7",
+      "source": "https://bfma.fashion/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-20T12:14:12.617000Z",
+      "claim": "Horner said a wholesale shift to AI would wipe out all our profit.",
+      "evidence": "The quoted words and the condition of a wholesale shift both match the article.",
+      "id": "326b6635bdf471dc1292",
+      "source": "https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-20T12:14:12.617000Z",
+      "claim": "Horner said the effects would reach beyond models, to photographers, hair and makeup, locations and studios.",
+      "evidence": "The two quoted sentences match the article word for word. The article introduces them with the agency bosses' view that the effects would reach far beyond modelling.",
+      "id": "cc10daec181d150f53c7",
+      "source": "https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-20T12:14:12.617000Z",
+      "claim": "A photo with a model's measurements invites shoppers to read it as a real person, and the agencies want a label to close that gap.",
+      "evidence": "The first part is the story's own interpretation, consistent with Chambers's example of measurements given for a person who does not exist. The reported presentation, missing notice and call for disclosure are all in the article.",
+      "id": "a6f356dd2494b965f258",
+      "source": "https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-20T12:14:12.617000Z",
+      "claim": "The source list names the Guardian article, its headline and its date, 19 December 2026.",
+      "evidence": "The headline, address and date match the live page.",
+      "id": "535dea41f518dc934eee",
+      "source": "https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-20T12:14:12.617000Z",
+      "claim": "The picture shows an ASOS warehouse across a harvested field from Darfield, South Yorkshire, in 2011.",
+      "evidence": "The photographer's page titles it ASOS warehouse from Darfield, places it near Great Houghton, Barnsley, and dates it 7 August 2011. The image shows a long warehouse beyond a stubble field.",
+      "id": "2f25c3063f5273de7f91",
+      "source": "https://www.geograph.org.uk/photo/2541808",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-20T12:14:12.617000Z",
+      "claim": "The photo is by Steve Fareham and licensed CC BY-SA 2.0 via Wikimedia Commons.",
+      "evidence": "The file page and the original Geograph page both name Steve Fareham and the CC BY-SA 2.0 licence, which allows commercial reuse with attribution and share-alike. The story image is the full uncropped photo at its original 1024 by 768 size, converted to WebP.",
+      "id": "3d4079ba4228cd6df87c",
+      "source": "https://commons.wikimedia.org/wiki/File:ASOS_warehouse_from_Darfield_-_geograph.org.uk_-_2541808.jpg",
+      "verdict": "supported"
+    }
+  ],
+  "checker": "Claude Opus 5.5",
+  "checkerEffort": "high",
   "events": [
-    "events/asos-ai-models-shopping-photos/0001-draft.json"
+    "events/asos-ai-models-shopping-photos/0001-draft.json",
+    "events/asos-ai-models-shopping-photos/0002-review.json"
   ],
   "findings": {},
   "originalDate": "2026-12-19",

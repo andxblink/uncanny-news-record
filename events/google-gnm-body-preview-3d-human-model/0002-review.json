@@ -1,0 +1,232 @@
+{
+  "at": "2026-12-22T06:21:14.447000Z",
+  "capturedAt": "2026-12-22T06:22:01.913157Z",
+  "claims": [
+    {
+      "claim": "Google releases a preview of GNM Body, an open 3D model of the whole human body",
+      "evidence": "Google's GNM repository announces on 21 December 2026 the release of a preview of its human body model, covering body, head and hands in one model, under the Apache 2.0 licence.",
+      "id": "5e16ce531f35eabb0295",
+      "source": "https://github.com/google/GNM",
+      "verdict": "supported"
+    },
+    {
+      "claim": "GNM Body joins Google's head model as an Apache 2.0 download. The preview lacks the fixes that keep bent joints natural and has no paper of its own.",
+      "evidence": "The model card lists the body file next to the head files under Apache 2.0. The body guide says this release ships without trained pose correctives and cites no paper; the repository links its technical report for GNM Head only, and the body project page links none.",
+      "id": "987c78de2c3b6a8c754b",
+      "source": "https://github.com/google/GNM/blob/main/gnm/shape/README_BODY.md",
+      "verdict": "supported"
+    },
+    {
+      "claim": "pubDate 2026-12-22",
+      "evidence": "The planned publication day is 22 December 2026 in Europe/Berlin, the day after the 21 December release; recheck at activation.",
+      "id": "0b93e8b694ba0e1e6fcd",
+      "source": "https://huggingface.co/google/gnm-v4/commits/main",
+      "verdict": "supported"
+    },
+    {
+      "claim": "originalDate 2026-12-21",
+      "evidence": "The Hugging Face history shows the commit adding the GNM Body v4.0 preview at 21:24 UTC on 21 December 2026, still 21 December in Berlin, and the repository news entry is dated 2026-12-21.",
+      "id": "c613922a261b4206524e",
+      "source": "https://huggingface.co/google/gnm-v4/commits/main",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Google has published a preview of GNM Body, a 3D model of the full human body, hands and face that developers can download and use under the Apache 2.0 licence.",
+      "evidence": "The guide describes GNM Body as a model of the full body, head and face, and hands in one rig, with weights downloaded from public hosts, under Apache 2.0. The repository calls this release a preview.",
+      "id": "5d7774d7041807188c72",
+      "source": "https://github.com/google/GNM/blob/main/gnm/shape/README_BODY.md",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The model file was added to the Hugging Face page for GNM version 4 on 21 December 2026, its file history shows.",
+      "evidence": "The google/gnm-v4 history lists 'Add GNM Body v4.0 preview' on 21 December 2026; the file listing names that commit as the one that added v4_0/gnm_body.npz.",
+      "id": "9d9d34f415081bdc760a",
+      "source": "https://huggingface.co/google/gnm-v4/commits/main",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The code and guide followed in the GNM repository the same day.",
+      "evidence": "Same day holds: all relevant commits are dated 21 December. Followed holds for the guide (22:17 UTC) and the commit exposing the body variant and gnm_body.npz in the public catalogs (21:46 UTC), both after the 21:24 UTC model upload. But body-related code also landed before the upload that day, such as the optional skeletal_pca_mapping attribute (12:47 UTC) and the optional pose-correctives regressor (13:38 UTC). Saying the code followed the model file is only partly accurate.",
+      "id": "21d64974fc68028aecc3",
+      "source": "https://github.com/google/GNM/commits/main",
+      "verdict": "partly"
+    },
+    {
+      "claim": "GNM, short for Generative aNthropometric Model.",
+      "evidence": "The repository title spells GNM as Generative aNthropometric Model.",
+      "id": "6a1ccdabba1333e3aa0a",
+      "source": "https://github.com/google/GNM",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A parametric human model: a template body in 3D whose shape, face and pose change when a list of numbers changes.",
+      "evidence": "The guide describes a template mesh driven by identity, expression and pose parameter vectors; zero parameters give the template body.",
+      "id": "068536fe3af02d478750",
+      "source": "https://github.com/google/GNM/blob/main/gnm/shape/README_BODY.md",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The GNM Head report says such models are used for animation, rendering and 3D reconstruction, and increasingly to steer AI image generators.",
+      "evidence": "The report's abstract says this of parametric models of the human head: traditionally used for animation, rendering and reconstruction, and more recently as conditioning signals for generative vision models. In the story, such models refers to parametric human models in general, including body models, so the report is cited for a wider claim than it makes. The repository overview makes the general point about 3D morphable models of humans.",
+      "id": "025320ac372065f991b7",
+      "source": "https://arxiv.org/abs/2607.23687",
+      "verdict": "partly"
+    },
+    {
+      "claim": "Google's licence permits research and commercial use, according to its model card.",
+      "evidence": "The model card says the model is released under Apache 2.0, suitable for both academic research and commercial applications.",
+      "id": "9a53092d7427f039cf68",
+      "source": "https://huggingface.co/google/gnm-v4",
+      "verdict": "supported"
+    },
+    {
+      "claim": "One mesh of 37,105 points covering the skin of the body and hands, the eyeballs, the teeth and gums, and the tongue.",
+      "evidence": "The guide gives a single 37,105-vertex topology covering full body skin, hands, eyeballs, teeth and gums, and tongue.",
+      "id": "4e11692a3b69c31e65d9",
+      "source": "https://github.com/google/GNM/blob/main/gnm/shape/README_BODY.md",
+      "verdict": "supported"
+    },
+    {
+      "claim": "930 controls in all: 352 for what a person looks like, such as bone lengths, build, face, teeth and hands, 383 for facial expressions and 195 for pose and position.",
+      "evidence": "The guide states 930 degrees of freedom: 352 identity (skeletal bone scales, body build, face, teeth, hand and eyeball modes), 383 expression and 195 pose (64 joints times three rotations plus three for translation).",
+      "id": "9026a4a6fa13fe17141f",
+      "source": "https://github.com/google/GNM/blob/main/gnm/shape/README_BODY.md",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A skeleton of 64 joints drives the pose, helped by 24 extra joints that keep arms and legs from twisting flat.",
+      "evidence": "The guide pairs 64 control joints with 24 procedural limb twist helper joints that prevent candy-wrapper collapse of the limbs.",
+      "id": "e0ce04847cae31e61905",
+      "source": "https://github.com/google/GNM/blob/main/gnm/shape/README_BODY.md",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The output is bare geometry: no hair, clothing or skin texture.",
+      "evidence": "The guide says the model outputs textureless geometry without hair, clothing, accessories or skin albedo.",
+      "id": "3086d7c3bba294520040",
+      "source": "https://github.com/google/GNM/blob/main/gnm/shape/README_BODY.md",
+      "verdict": "supported"
+    },
+    {
+      "claim": "It ships without trained pose correctives, the learned adjustments that keep skin looking natural when a joint bends.",
+      "evidence": "The guide says the initial release intentionally omits trained pose correctives; the story's gloss is a fair plain-language explanation.",
+      "id": "496482d3fdbd75aa57eb",
+      "source": "https://github.com/google/GNM/blob/main/gnm/shape/README_BODY.md",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The skin simply follows the bones, and the guide warns that extreme bends may lose volume or let surfaces pass through each other.",
+      "evidence": "The guide uses linear blend skinning and warns that extreme bends may show volume loss or localized self-intersections.",
+      "id": "a30527564cc19a5e4c99",
+      "source": "https://github.com/google/GNM/blob/main/gnm/shape/README_BODY.md",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The project page says the correctives will come in a future release without changing how developers call the model.",
+      "evidence": "The body project page says trained pose correctives will be included in a future release without changing the API.",
+      "id": "3d113528f23617da18da",
+      "source": "https://google.github.io/GNM/body/index.html",
+      "verdict": "supported"
+    },
+    {
+      "claim": "GNM Head is a separate model of the head, neck, eyes, teeth and tongue, described in a technical report on arXiv first submitted on 26 July 2026.",
+      "evidence": "The arXiv abstract says GNM covers head, face, neck, eyeballs, teeth and tongue; version 1 was submitted on 26 July 2026.",
+      "id": "cd228b4677d3d3ffe8bd",
+      "source": "https://arxiv.org/abs/2607.23687",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The two share the same 383 facial expression controls, so an expression made for one works on the other.",
+      "evidence": "The guide says the body shares GNM Head's 383-dimensional expression basis and that expression vectors transfer directly.",
+      "id": "7746dec697876f0ddb23",
+      "source": "https://github.com/google/GNM/blob/main/gnm/shape/README_BODY.md",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Their identity controls differ: the model card says head identity numbers cannot be used with the body model.",
+      "evidence": "The model card says Body uses a separate identity basis and head identity coefficients are not interchangeable with Body coefficients.",
+      "id": "2c45dd518cb520b4dc07",
+      "source": "https://huggingface.co/google/gnm-v4",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The repository overview links that report for the head only, and the body guide cites no paper of its own.",
+      "evidence": "The overview lists the technical report as GNM Head's; the body guide has no citation or paper link, and the body project page links none.",
+      "id": "a62a3d4ebfb6f066e930",
+      "source": "https://github.com/google/GNM",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Google calls GNM state-of-the-art in its repository overview.",
+      "evidence": "The overview says GNM introduces a state-of-the-art family of parametric statistical human models.",
+      "id": "9683b38a40a83d003398",
+      "source": "https://github.com/google/GNM",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The project strives to be the most accurate and complete 3D parametric human model.",
+      "evidence": "The overview uses this wording verbatim.",
+      "id": "c0b0a524b3c79ca1288e",
+      "source": "https://github.com/google/GNM",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The body guide publishes no accuracy comparison with other body models, so that claim is untested for the body so far.",
+      "evidence": "The guide, and the body project page, publish no accuracy comparison with other body models. That supports saying the claim has no published evidence for the body. It does not show the claim is untested, since Google may have run tests it has not published.",
+      "id": "6c13dbc4599984af839a",
+      "source": "https://github.com/google/GNM/blob/main/gnm/shape/README_BODY.md",
+      "verdict": "partly"
+    },
+    {
+      "claim": "The scans were collected with participant consent and membership inference tests verify the non-identifying nature of the release.",
+      "evidence": "The guide says all scans were collected with participant consent and that membership inference attack evaluations verify the non-identifying nature of the released model; the quoted words match.",
+      "id": "d662afd0a82e72ed8a88",
+      "source": "https://github.com/google/GNM/blob/main/gnm/shape/README_BODY.md",
+      "verdict": "supported"
+    },
+    {
+      "claim": "It does not publish those test results.",
+      "evidence": "The guide states the evaluation outcome but gives no numbers, method details or results.",
+      "id": "93d95cfeee3e5b7c9573",
+      "source": "https://github.com/google/GNM/blob/main/gnm/shape/README_BODY.md",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The training data came from adult groups mainly in North America and Europe and does not reflect full global diversity.",
+      "evidence": "The guide's limitations say training data comes from geographically concentrated adult cohorts, primarily North America and Europe, and does not reflect full global diversity.",
+      "id": "d9d4931bb7979fbd065b",
+      "source": "https://github.com/google/GNM/blob/main/gnm/shape/README_BODY.md",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Source list dates: model card updated, file history, commits, guide, overview and project page 21 December 2026; arXiv report 26 July 2026.",
+      "evidence": "Each listed page was changed on 21 December 2026 according to its commit history; the arXiv report's first version is dated 26 July 2026.",
+      "id": "788573faea971162464f",
+      "source": "https://huggingface.co/google/gnm-v4/commits/main",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Image: frame of Google's GNM Body demo animation, Apache 2.0, single frame cropped, labels removed and background extended to 4:3.",
+      "evidence": "The image matches one frame of the demo GIF in Google's Apache 2.0 GNM repository, which has a single repository licence. It keeps the purple and blue figures, drops the red one and the labels, and pads white above and below; the credit states those changes.",
+      "id": "0d155418ac1b4c33fe50",
+      "source": "https://github.com/google/GNM/blob/main/gnm/shape/assets/readme/gnm_body_demo.gif",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Alt: two smooth, untextured 3D human body meshes, one purple and one blue, standing with arms held out from the sides on a white background.",
+      "evidence": "The cropped frame shows exactly two untextured meshes, purple and blue, standing with arms out on white.",
+      "id": "6a2c152b0d4f6a31751b",
+      "source": "https://github.com/google/GNM/blob/main/gnm/shape/assets/readme/gnm_body_demo.gif",
+      "verdict": "supported"
+    }
+  ],
+  "decision": "HOLD",
+  "effort": "high",
+  "kind": "review",
+  "model": "Claude Opus 5.5",
+  "publicMarkdownSHA256": "85e0e8a5d375c5df449ccedaff1f2fa9329e26ae67a174ee3d331863596d20ff",
+  "retractions": {},
+  "role": "Checker",
+  "story": "google-gnm-body-preview-3d-human-model",
+  "terms": "CC BY 4.0 for original editorial text and data. Third-party quotations retain their original rights."
+}

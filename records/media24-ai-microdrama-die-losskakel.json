@@ -970,7 +970,8 @@
     "events/media24-ai-microdrama-die-losskakel/0004-review.json",
     "events/media24-ai-microdrama-die-losskakel/0005-rewrite.json",
     "events/media24-ai-microdrama-die-losskakel/0006-review.json",
-    "events/media24-ai-microdrama-die-losskakel/0007-publication.json"
+    "events/media24-ai-microdrama-die-losskakel/0007-publication.json",
+    "events/media24-ai-microdrama-die-losskakel/0008-live-check.json"
   ],
   "findings": {
     "bd00df5037547e5bfa96": {
@@ -984,6 +985,10 @@
       "verdict": "partly"
     }
   },
+  "firstRelease": "main-140",
+  "firstVerifiedUTC": "2026-12-22T06:58:23.554150Z",
+  "latestRelease": "main-140",
+  "latestVerifiedUTC": "2026-12-22T06:58:23.554150Z",
   "originalDate": "2026-12-18",
   "publishedDate": "2026-12-22",
   "sources": [

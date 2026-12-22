@@ -456,7 +456,8 @@
     "events/china-cac-ai-digital-human-xiaohai-fake-personas/0002-review.json",
     "events/china-cac-ai-digital-human-xiaohai-fake-personas/0003-rewrite.json",
     "events/china-cac-ai-digital-human-xiaohai-fake-personas/0004-review.json",
-    "events/china-cac-ai-digital-human-xiaohai-fake-personas/0005-publication.json"
+    "events/china-cac-ai-digital-human-xiaohai-fake-personas/0005-publication.json",
+    "events/china-cac-ai-digital-human-xiaohai-fake-personas/0006-live-check.json"
   ],
   "findings": {
     "d7bc52535257a4c4bb47": {
@@ -470,6 +471,10 @@
       "verdict": "partly"
     }
   },
+  "firstRelease": "main-140",
+  "firstVerifiedUTC": "2026-12-22T06:58:23.554150Z",
+  "latestRelease": "main-140",
+  "latestVerifiedUTC": "2026-12-22T06:58:23.554150Z",
   "originalDate": "2026-12-22",
   "publishedDate": "2026-12-22",
   "sources": [

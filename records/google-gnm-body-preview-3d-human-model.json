@@ -253,7 +253,8 @@
   "checkerEffort": "high",
   "events": [
     "events/google-gnm-body-preview-3d-human-model/0001-draft.json",
-    "events/google-gnm-body-preview-3d-human-model/0002-review.json"
+    "events/google-gnm-body-preview-3d-human-model/0002-review.json",
+    "events/google-gnm-body-preview-3d-human-model/0003-rewrite.json"
   ],
   "findings": {
     "025320ac372065f991b7": {
@@ -261,6 +262,8 @@
       "evidence": "The report's abstract says this of parametric models of the human head: traditionally used for animation, rendering and reconstruction, and more recently as conditioning signals for generative vision models. In the story, such models refers to parametric human models in general, including body models, so the report is cited for a wider claim than it makes. The repository overview makes the general point about 3D morphable models of humans.",
       "flaggedAt": "2026-12-22T06:21:14.447000Z",
       "id": "025320ac372065f991b7",
+      "rewrite": "events/google-gnm-body-preview-3d-human-model/0003-rewrite.json",
+      "rewrittenAt": "2026-12-22T06:22:23.305000Z",
       "source": "https://arxiv.org/abs/2607.23687",
       "verdict": "partly"
     },
@@ -269,6 +272,8 @@
       "evidence": "Same day holds: all relevant commits are dated 21 December. Followed holds for the guide (22:17 UTC) and the commit exposing the body variant and gnm_body.npz in the public catalogs (21:46 UTC), both after the 21:24 UTC model upload. But body-related code also landed before the upload that day, such as the optional skeletal_pca_mapping attribute (12:47 UTC) and the optional pose-correctives regressor (13:38 UTC). Saying the code followed the model file is only partly accurate.",
       "flaggedAt": "2026-12-22T06:21:14.447000Z",
       "id": "21d64974fc68028aecc3",
+      "rewrite": "events/google-gnm-body-preview-3d-human-model/0003-rewrite.json",
+      "rewrittenAt": "2026-12-22T06:22:23.305000Z",
       "source": "https://github.com/google/GNM/commits/main",
       "verdict": "partly"
     },
@@ -277,6 +282,8 @@
       "evidence": "The guide, and the body project page, publish no accuracy comparison with other body models. That supports saying the claim has no published evidence for the body. It does not show the claim is untested, since Google may have run tests it has not published.",
       "flaggedAt": "2026-12-22T06:21:14.447000Z",
       "id": "6c13dbc4599984af839a",
+      "rewrite": "events/google-gnm-body-preview-3d-human-model/0003-rewrite.json",
+      "rewrittenAt": "2026-12-22T06:22:23.305000Z",
       "source": "https://github.com/google/GNM/blob/main/gnm/shape/README_BODY.md",
       "verdict": "partly"
     }
@@ -284,14 +291,11 @@
   "originalDate": "2026-12-21",
   "publishedDate": "2026-12-22",
   "sources": [
-    "https://huggingface.co/google/gnm-v4",
-    "https://huggingface.co/google/gnm-v4/commits/main",
     "https://github.com/google/GNM/commits/main",
+    "https://huggingface.co/google/gnm-v4/commits/main",
+    "https://arxiv.org/abs/2607.23687",
     "https://github.com/google/GNM",
-    "https://github.com/google/GNM/blob/main/gnm/shape/README_BODY.md",
-    "https://google.github.io/GNM/body/index.html",
-    "https://google.github.io/GNM/",
-    "https://arxiv.org/abs/2607.23687"
+    "https://github.com/google/GNM/blob/main/gnm/shape/README_BODY.md"
   ],
   "writer": "Claude Opus 5.5",
   "writerEffort": "medium"

@@ -4,7 +4,9 @@ Bill B708/2026, filed in Romania's Senate on 15 December, would cover faked and 
 
 A Romanian senator has filed a bill that would widen the country's crime of sharing intimate images without consent so that it clearly covers sound recordings and material that has been faked, for example with AI. The proposal, [B708/2026](https://www.senat.ro/legis/lista.aspx?nr_cls=B708&an_cls=2026), was registered in the Senate on 15 December 2026. Its initiator is Vasile-Ciprian Rus, a senator for USR (Save Romania Union). The party announced it on Sunday, 20 December, in a [press release](https://agerpres.ro/comunicate/2026/12/20/comunicat-de-presa---uniunea-salvati-romania--1624228) carried by the national news agency AGERPRES.
 
-The bill is a proposal, not law. The Senate's bill page lists registration as the only step so far, names the Senate as the first chamber to consider it, and shows no urgent procedure. The release opens by saying that sharing such fakes "will be" a crime; the bill has not yet been debated.
+The bill is a proposal, not law. On 21 December 2026, according to the Senate's [bill page](https://www.senat.ro/legis/lista.aspx?nr_cls=B708&an_cls=2026), the Senate sent it for opinions to the Legislative Council, with a deadline of 20 January 2027, to the Economic and Social Council and to the Superior Council of Magistracy, and asked the Government for its point of view. These are requests: the page lists no opinion or Government view received so far. It names the Senate as the first chamber to consider the bill and shows no urgent procedure. The release opens by saying that sharing such fakes "will be" a crime; the bill has not yet been debated.
+
+*Updated, 21 December 2026: The Senate's bill page now lists requests, sent on 21 December, for opinions and for the Government's view. This story previously said registration was the only step.*
 
 ## What the law says now
 

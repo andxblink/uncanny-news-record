@@ -18,7 +18,7 @@ Project manager Gená Vorster said Afrikaans TV writers were brought in to keep 
 
 TVwithThinus, a blog by Thinus Ferreira, quotes in English reactions that it says were posted on social media, some of them under Netwerk24's own posts. The actor Stefan Lotter wrote: "It's disgusting. Our country has an abundance of incredible talent and actors fight daily for job opportunities." Liane van Vuuren asked about the crew: "It's not just the cutting out of actors. What about the crew also being cut?" The actor and producer Armand Aucamp said "This is shocking!", and Sean Aucamp Van Noordwyk, who has worked for Media24 TV, called it "a slap in the face".
 
-According to the blog, Netwerk24 deleted its Instagram post about the series and later disabled comments on its other social media posts about it. Netwerk24's explainer, last updated on 18 December, does not address the criticism. It says three microdramas will launch in the next few weeks, with Die Ander Seun and Voor die Kansel among those to follow.
+According to the blog, Netwerk24 deleted its Instagram post about the series and later disabled comments on social media posts about the series on other news pages. Netwerk24's explainer, last updated on 18 December, does not address the criticism. It says three microdramas will launch in the next few weeks, with Die Ander Seun and Voor die Kansel among those to follow.
 
 ## Why it matters
 

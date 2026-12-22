@@ -229,7 +229,8 @@
   "checkerEffort": "high",
   "events": [
     "events/china-cac-ai-digital-human-xiaohai-fake-personas/0001-draft.json",
-    "events/china-cac-ai-digital-human-xiaohai-fake-personas/0002-review.json"
+    "events/china-cac-ai-digital-human-xiaohai-fake-personas/0002-review.json",
+    "events/china-cac-ai-digital-human-xiaohai-fake-personas/0003-rewrite.json"
   ],
   "findings": {
     "d7bc52535257a4c4bb47": {
@@ -237,6 +238,8 @@
       "evidence": "The notice does bar using labels such as fictional performance or AI-generated, or no-bad-intent statements, to evade requirements. But the requirements it names are the relevant rules of online ecosystem governance in general, not the campaign's own requirements, so the story narrows the scope.",
       "flaggedAt": "2026-12-22T06:18:01.614000Z",
       "id": "d7bc52535257a4c4bb47",
+      "rewrite": "events/china-cac-ai-digital-human-xiaohai-fake-personas/0003-rewrite.json",
+      "rewrittenAt": "2026-12-22T06:18:56.050000Z",
       "source": "https://www.cac.gov.cn/2026-09/30/c_1792520301987752.htm",
       "verdict": "partly"
     }
@@ -244,9 +247,7 @@
   "originalDate": "2026-12-22",
   "publishedDate": "2026-12-22",
   "sources": [
-    "https://www.cac.gov.cn/2026-12/22/c_1799610864709197.htm",
-    "https://www.cac.gov.cn/2026-09/30/c_1792520301987752.htm",
-    "https://news.cnr.cn/native/gd/20261222/t20261222_527912144.shtml"
+    "https://www.cac.gov.cn/2026-09/30/c_1792520301987752.htm"
   ],
   "writer": "Claude Opus 5.5",
   "writerEffort": "medium"

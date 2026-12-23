@@ -8,17 +8,17 @@ AI copies are one part of a larger overhaul. The [ministry](https://www.moip.go.
 
 ## What the bill covers
 
-The [bill text](https://likms.assembly.go.kr/filegate/servlet/FileGate?bookId=24bc6d20-dc08-41b0-b099-fac391394256&type=1) introduces the term "digital representation" (our translation). It means a digital result, made with AI or similar technology, that recreates, copies, blends or alters someone's face, voice, signature, movements or other identifying features, so that the public would take it to be that person.
+The [bill text](https://likms.assembly.go.kr/filegate/servlet/FileGate?bookId=24bc6d20-dc08-41b0-b099-fac391394256&type=1) introduces the term "digital representation" (our translation). It means a digital result, made with AI or similar technology, that recreates, copies, blends or alters someone's face, voice, signature, movements or other identifying features, so that the general public or the relevant customers can recognise it as that person.
 
 Not every such copy would be banned. Under [Article 8](https://likms.assembly.go.kr/filegate/servlet/FileGate?bookId=24bc6d20-dc08-41b0-b099-fac391394256&type=1), the person's identifying features must be widely known in South Korea, either to the general public or to customers in a particular trade, and must have economic value. The use must be commercial and go against fair business practice or fair competition. Making, posting, sending, advertising or selling a copy could all count, including when it is done for someone else's business.
 
-The rule would also apply for 30 years after a person's death, if the person is still widely known when the copy is used. Someone the person named in writing or in a will could ask a court to stop the use and could claim damages. If nobody was named, the heirs could.
+The rule would also apply for 30 years after a person's death, if the person's identifying features are still widely known at the time of the use. Someone the person named in writing or in a will could ask a court to stop the use and could claim damages. If nobody was named, the heirs could.
 
 ## Penalties
 
-For unfair commercial use of a person's features or an AI copy of them, [Article 32](https://likms.assembly.go.kr/filegate/servlet/FileGate?bookId=24bc6d20-dc08-41b0-b099-fac391394256&type=1) sets a maximum of three years in prison or a fine of 300 million won. A court could impose both.
+For unfair commercial use of a living person's features or an AI copy of them, [Article 32](https://likms.assembly.go.kr/filegate/servlet/FileGate?bookId=24bc6d20-dc08-41b0-b099-fac391394256&type=1) sets a maximum of three years in prison or a fine of 300 million won. A court could impose both. Article 32 does not list the separate clause on people who have died.
 
-Existing law already protects the features of widely known people, but it has no explicit rule on AI copies and excludes this kind of violation from criminal punishment, according to an [analysis by five lawyers in Law Times](https://www.lawtimes.co.kr/news/articleView.html?idxno=229874), a South Korean legal newspaper. They say the bill would make the position on AI copies explicit.
+Existing law already protects the features of widely known people, but it has no explicit rule on AI copies and excludes this kind of violation from criminal punishment, according to an [analysis by five lawyers of the law firm Shin & Kim in Law Times](https://www.lawtimes.co.kr/news/articleView.html?idxno=229874), a South Korean legal newspaper. They say the bill would make the position on AI copies explicit.
 
 ## What is still open
 

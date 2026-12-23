@@ -253,7 +253,8 @@
   "checkerEffort": "high",
   "events": [
     "events/voice-cloning-emotional-style-other-speaker/0001-draft.json",
-    "events/voice-cloning-emotional-style-other-speaker/0002-review.json"
+    "events/voice-cloning-emotional-style-other-speaker/0002-review.json",
+    "events/voice-cloning-emotional-style-other-speaker/0003-rewrite.json"
   ],
   "findings": {
     "2f2bb8c42058d821b109": {
@@ -261,6 +262,8 @@
       "evidence": "System, speaker count and acoustic method are right, but the condition is missing. The paper reports little agreement when the emotion is set by a label (-0.04 to 0.07); it is also low, 0.02 to 0.11, with another speaker's clip. With the copied person's own emotional clip the same system reached 0.24 to 0.35, against 0.47 to 0.57 for human recordings and 0.34 to 0.42 for the reference clip itself. The paper describes that as fidelity that rises but stays below the human level. The sentence reads as a result for the system in general.",
       "flaggedAt": "2026-12-22T18:20:40.975000Z",
       "id": "2f2bb8c42058d821b109",
+      "rewrite": "events/voice-cloning-emotional-style-other-speaker/0003-rewrite.json",
+      "rewrittenAt": "2026-12-22T18:21:29.634000Z",
       "source": "https://www.researchsquare.com/article/rs-12193831/v1.pdf",
       "verdict": "partly"
     },
@@ -269,6 +272,8 @@
       "evidence": "The paper says that zero-shot text-to-speech can now clone a voice from a few seconds of audio. That is an ability of one class of systems. The story states it as how voice cloning software works in general, without 'can' or 'some', which is broader than the source.",
       "flaggedAt": "2026-12-22T18:20:40.975000Z",
       "id": "74d1bfccd0fa3a2a02ab",
+      "rewrite": "events/voice-cloning-emotional-style-other-speaker/0003-rewrite.json",
+      "rewrittenAt": "2026-12-22T18:21:29.634000Z",
       "source": "https://www.researchsquare.com/article/rs-12193831/v1.pdf",
       "verdict": "partly"
     }

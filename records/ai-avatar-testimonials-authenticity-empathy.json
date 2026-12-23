@@ -301,7 +301,8 @@
   "checkerEffort": "high",
   "events": [
     "events/ai-avatar-testimonials-authenticity-empathy/0001-draft.json",
-    "events/ai-avatar-testimonials-authenticity-empathy/0002-review.json"
+    "events/ai-avatar-testimonials-authenticity-empathy/0002-review.json",
+    "events/ai-avatar-testimonials-authenticity-empathy/0003-rewrite.json"
   ],
   "findings": {
     "078cd1b8bf962aface42": {
@@ -309,6 +310,8 @@
       "evidence": "The online experiment and the university are correct. The date is the submission date: the abstract page says 'Submitted on 19 Dec 2026'. arXiv's listing shows the paper as a new submission for Tuesday, 22 December 2026, and arXiv says weekend submissions are announced on Monday evening US Eastern time. So the paper was submitted, not publicly posted, on 19 December.",
       "flaggedAt": "2026-12-22T12:17:45.113000Z",
       "id": "078cd1b8bf962aface42",
+      "rewrite": "events/ai-avatar-testimonials-authenticity-empathy/0003-rewrite.json",
+      "rewrittenAt": "2026-12-22T12:18:56.234000Z",
       "source": "https://arxiv.org/list/cs.HC/new",
       "verdict": "partly"
     }

@@ -2,7 +2,7 @@
 
 In a Leipzig University preprint, viewers rated AI avatar versions of two real interviews less authentic, and felt less empathy, than the original videos.
 
-People who watched an AI avatar give a real person's testimony found it less authentic, and felt less empathy, than people who watched the original interview. That is the main result of an [online experiment from Leipzig University](https://arxiv.org/abs/2612.32594), posted on 19 December. The paper is a preprint, which means it was shared before peer review by other scientists. Its arXiv page lists no journal publication.
+People who watched an AI avatar give a real person's testimony found it less authentic, and felt less empathy, than people who watched the original interview. That is the main result of an [online experiment from Leipzig University](https://arxiv.org/abs/2612.32594), submitted to arXiv on 19 December. The paper is a preprint, which means it was shared before peer review by other scientists. Its arXiv page lists no journal publication.
 
 The researchers started with two video interviews by professional journalists. In one, a woman spoke about having experienced forced sex work. In the other, a man spoke about homelessness. For each interview the team made a second version with an avatar, here a computer-generated face that moves and speaks like the person in the video. According to the [full paper](https://arxiv.org/pdf/2612.32594), the avatar looked broadly similar to the interviewee, copied the timing, facial expressions and head movements of the original, and said the same words in a converted synthetic voice.
 
@@ -14,7 +14,7 @@ Viewers were also asked whether they agreed with the speaker's message, and abou
 
 The authors still see a warning in the data. People who found a testimony less authentic tended to feel less empathy, and people who felt less empathy tended to agree less and to hold less supportive attitudes. In the team's statistical model, avatars had a negative effect along this chain, even though the overall difference was not significant. The authors say other influences they did not measure may have cancelled it out.
 
-Opinions about AI did not explain the result. Participants rated their general attitude to AI before watching, and the drop in authenticity did not depend on it.
+The researchers also tested whether people's attitudes to AI changed the avatar effect. Participants rated their general attitude to AI before watching, and the drop in authenticity did not depend on it.
 
 ## How far the result carries
 

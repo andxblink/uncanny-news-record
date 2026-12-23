@@ -1,9 +1,278 @@
 {
-  "assessments": [],
-  "events": [
-    "events/voice-cloning-emotional-style-other-speaker/0001-draft.json"
+  "assessments": [
+    {
+      "checkedAt": "2026-12-22T18:20:40.975000Z",
+      "claim": "Cloned voices can carry another person's emotional style, preprint finds",
+      "evidence": "The abstract concludes that a cloned voice can preserve the target's acoustic identity while reproducing another person's emotional style. The headline keeps the 'can' and attributes the finding to a preprint. The result comes from one system, which the description and body name.",
+      "id": "91617930fb7b9ba9e20b",
+      "source": "https://www.researchsquare.com/article/rs-12193831/v1.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-22T18:20:40.975000Z",
+      "claim": "Acoustic tests of the cloning system IndexTTS-2 with 85 speakers found emotional styles that agreed little with those of the people copied.",
+      "evidence": "System, speaker count and acoustic method are right, but the condition is missing. The paper reports little agreement when the emotion is set by a label (-0.04 to 0.07); it is also low, 0.02 to 0.11, with another speaker's clip. With the copied person's own emotional clip the same system reached 0.24 to 0.35, against 0.47 to 0.57 for human recordings and 0.34 to 0.42 for the reference clip itself. The paper describes that as fidelity that rises but stays below the human level. The sentence reads as a result for the system in general.",
+      "id": "2f2bb8c42058d821b109",
+      "source": "https://www.researchsquare.com/article/rs-12193831/v1.pdf",
+      "verdict": "partly"
+    },
+    {
+      "checkedAt": "2026-12-22T18:20:40.975000Z",
+      "claim": "2026-12-23",
+      "evidence": "Planned Berlin release day, taken as given. It is after the preprint's posting date of 21 December 2026.",
+      "id": "130d9e47a60a1382e239",
+      "source": "https://www.researchsquare.com/article/rs-12193831/v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-22T18:20:40.975000Z",
+      "claim": "2026-12-21",
+      "evidence": "The cover page gives the posted date as December 21st, 2026, and the preprint page's citation metadata has the same date.",
+      "id": "237c3b5821819f801584",
+      "source": "https://www.researchsquare.com/article/rs-12193831/v1.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-22T18:20:40.975000Z",
+      "claim": "Software can match a cloned voice to one person even though the clone expresses emotion in the style of someone else. That is the main result of the preprint.",
+      "evidence": "Section 5.1 names as the main finding that a cloned voice can keep who is speaking while changing whose emotional style it expresses, with identity defined by a speaker embedding. The story's 'can' matches this.",
+      "id": "e62d1b4d2cb55b98f279",
+      "source": "https://www.researchsquare.com/article/rs-12193831/v1.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-22T18:20:40.975000Z",
+      "claim": "The preprint is by Keito Inoshita of Kansai University in Japan and was posted on Research Square on 21 December.",
+      "evidence": "The PDF lists Keito Inoshita as sole author, Faculty of Business and Commerce, Kansai University, Japan, with that posting date.",
+      "id": "b84eceb34d72a5ae7b24",
+      "source": "https://www.researchsquare.com/article/rs-12193831/v1.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-22T18:20:40.975000Z",
+      "claim": "The page says it has not been peer reviewed by a journal.",
+      "evidence": "The preprint page carries exactly this notice under the author's name.",
+      "id": "fdf86b69d657c5120e5b",
+      "source": "https://www.researchsquare.com/article/rs-12193831/v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-22T18:20:40.975000Z",
+      "claim": "Voice cloning software copies a voice from a few seconds of audio and makes it say new sentences.",
+      "evidence": "The paper says that zero-shot text-to-speech can now clone a voice from a few seconds of audio. That is an ability of one class of systems. The story states it as how voice cloning software works in general, without 'can' or 'some', which is broader than the source.",
+      "id": "74d1bfccd0fa3a2a02ab",
+      "source": "https://www.researchsquare.com/article/rs-12193831/v1.pdf",
+      "verdict": "partly"
+    },
+    {
+      "checkedAt": "2026-12-22T18:20:40.975000Z",
+      "claim": "Some systems also let the user set the emotion: one way is a label such as \"angry\", another a reference clip, a second recording whose emotion the software imitates and which can come from a different person.",
+      "evidence": "The introduction says some systems set emotion separately from the voice, for example with a label or an emotional reference recording, and gives the case of speaker A's voice with an angry recording of speaker B.",
+      "id": "bd30eb364d8cec3c4510",
+      "source": "https://www.researchsquare.com/article/rs-12193831/v1.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-22T18:20:40.975000Z",
+      "claim": "People do not all express anger in the same way. The paper asks whether a clone keeps the copied person's own way of doing it.",
+      "evidence": "The abstract says people differ in how they express the same emotion. The research question is how far clones reproduce a speaker's individual style and whose style they show. Anger is one of the four emotions tested.",
+      "id": "3325060f062659b19802",
+      "source": "https://www.researchsquare.com/article/rs-12193831/v1.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-22T18:20:40.975000Z",
+      "claim": "The main tests used IndexTTS-2 and recordings of 85 actors who read the same English sentences neutrally and with anger, happiness, sadness and fear.",
+      "evidence": "Section 4.1 names IndexTTS-2 as the main system and uses 85 of the 91 CREMA-D speakers, actors reading the same sentences in neutral speech and these four emotions. The limitations call it one English corpus of acted speech.",
+      "id": "6258caf00c424dd9b30a",
+      "source": "https://www.researchsquare.com/article/rs-12193831/v1.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-22T18:20:40.975000Z",
+      "claim": "A program measured features such as pitch, loudness and duration.",
+      "evidence": "The main analysis uses ten Praat measures, including fundamental frequency, intensity and duration. They were extracted by software.",
+      "id": "4dfe6bbe7884d802030d",
+      "source": "https://www.researchsquare.com/article/rs-12193831/v1.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-22T18:20:40.975000Z",
+      "claim": "The analysis removed each speaker's usual voice and the changes that the other speakers also made for that emotion. What remained was treated as the speaker's personal emotional style.",
+      "evidence": "Section 3.2 subtracts each speaker's average across emotions, then the mean emotion change of the other speakers. Section 3.1 calls the remaining speaker-by-emotion term the speaker's emotional style.",
+      "id": "33e80bd45d5e8a2d6937",
+      "source": "https://www.researchsquare.com/article/rs-12193831/v1.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-22T18:20:40.975000Z",
+      "claim": "The study compared these styles across different sentences. A score of 1 would mean the same pattern, and a score around 0 means no match.",
+      "evidence": "Agreement is the cosine between style estimates from two disjoint halves of the sentences, averaged over speakers and random splits. A cosine of 1 is the same pattern. The paper's permutation control falls to zero when styles are assigned to the wrong speakers.",
+      "id": "2492ab162c9eaa6f290f",
+      "source": "https://www.researchsquare.com/article/rs-12193831/v1.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-22T18:20:40.975000Z",
+      "claim": "Two sets of real recordings by the same person scored 0.47 to 0.57 on average, depending on the emotion.",
+      "evidence": "Section 4.2 gives human split-sentence agreement of 0.47 to 0.57 for the 85 speakers. Values are means over speakers, and the range covers the four emotions.",
+      "id": "65bfc6fea2bebdcd24f3",
+      "source": "https://www.researchsquare.com/article/rs-12193831/v1.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-22T18:20:40.975000Z",
+      "claim": "When IndexTTS-2 was given only an emotion label, its clones scored between -0.04 and 0.07 against the real person.",
+      "evidence": "Section 4.2 gives generated-to-human agreement of -0.04 to 0.07 in the label condition with 85 speakers. The label was the only emotion input; the voice itself came from a neutral clip.",
+      "id": "6235c069c18c83a8e99d",
+      "source": "https://www.researchsquare.com/article/rs-12193831/v1.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-22T18:20:40.975000Z",
+      "claim": "The clones' styles were steady from sentence to sentence, but they were not those of the people copied.",
+      "evidence": "In the label condition the generated styles agreed with each other at 0.42 to 0.59, close to the human level, while identification of the right speaker stayed at chance. Section 4.5 calls them stable styles that are not the speaker's own.",
+      "id": "33301fb0ddd110dd67f4",
+      "source": "https://www.researchsquare.com/article/rs-12193831/v1.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-22T18:20:40.975000Z",
+      "claim": "With an emotional clip of the same person, scores rose to between 0.24 and 0.35, still below the human level.",
+      "evidence": "Section 4.2 gives 0.24 to 0.35 with the speaker's own emotional clip and says the gap to human agreement is significant for all four emotions.",
+      "id": "c39f8f4b626f29015b7a",
+      "source": "https://www.researchsquare.com/article/rs-12193831/v1.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-22T18:20:40.975000Z",
+      "claim": "In a further test, each clone received an emotional clip from another speaker. A speaker recognition program then picked the closest match among the 85 real voices.",
+      "evidence": "In the donor exchange the emotion clip comes from another speaker and the voice clip from the target. ECAPA-TDNN takes the top match against the neutral speech of all 85 speakers.",
+      "id": "d043460ca6836810536f",
+      "source": "https://www.researchsquare.com/article/rs-12193831/v1.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-22T18:20:40.975000Z",
+      "claim": "It chose the copied person in 52 to 63% of cases, depending on the emotion, and the person in the emotional clip in only 2 to 4%.",
+      "evidence": "Section 4.3 gives identification as the target at 0.52 to 0.63 and as the donor at 0.02 to 0.04. The supplement counts utterances and gives 56% identified as the target overall, which fits a range over emotions.",
+      "id": "c4cb2171958430565640",
+      "source": "https://www.researchsquare.com/article/rs-12193831/v1.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-22T18:20:40.975000Z",
+      "claim": "The emotional style pointed the other way: 0.23 to 0.29 against real recordings of the person in the emotional clip, but 0.02 to 0.11 against those of the copied person.",
+      "evidence": "Section 4.3 gives these ranges for the donor's and the target's human speech with 85 speakers and reports the difference as significant for all four emotions.",
+      "id": "436d8bfb12d5d10c3630",
+      "source": "https://www.researchsquare.com/article/rs-12193831/v1.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-22T18:20:40.975000Z",
+      "claim": "The pattern held when the analysis kept only sentences in which the program had matched all four emotional versions to the copied person.",
+      "evidence": "Supplement S3 keeps a speaker's sentence only if all four emotional utterances are identified as the target. This leaves 21% of speaker-sentence pairs from 51 speakers. Agreement was 0.18 to 0.24 with the donor's human speech and -0.02 to 0.03 with the target's, significant for all four emotions.",
+      "id": "a600a79a390f385525d1",
+      "source": "https://www.researchsquare.com/article/rs-12193831/v1.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-22T18:20:40.975000Z",
+      "claim": "The paper notes that a system with separate controls for voice and emotion is designed to transfer the emotion in the clip. Its point is that the other speaker's individual style comes along too, which current evaluations do not measure.",
+      "evidence": "Section 5.1 makes both points, including that current evaluations do not measure this transfer. The story presents them as the paper's statements.",
+      "id": "dbd8fdf7f5be6be67b0b",
+      "source": "https://www.researchsquare.com/article/rs-12193831/v1.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-22T18:20:40.975000Z",
+      "claim": "Which style is wanted depends on the use, the author writes. In dubbing, carrying over a performer's delivery may be the goal. In speech assistance, it may replace the user's own way of expressing emotion.",
+      "evidence": "Section 5.2 says the desired source of style depends on the application and gives these two examples, both with 'may'. The story attributes them to the author.",
+      "id": "3e88ecc909882aca1437",
+      "source": "https://www.researchsquare.com/article/rs-12193831/v1.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-22T18:20:40.975000Z",
+      "claim": "The study included no listening test, so it does not show whether people would notice the difference.",
+      "evidence": "Section 5.3 states that no listening test was run. The second half is the story's own inference and follows directly.",
+      "id": "d2a251283d6b6e94f1d3",
+      "source": "https://www.researchsquare.com/article/rs-12193831/v1.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-22T18:20:40.975000Z",
+      "claim": "The paper lists other limits: the speech was acted, it came from one English collection, and the measurements do not capture every aspect of style that people perceive.",
+      "evidence": "Section 5.3 lists acted speech from one English corpus and features that do not cover all perceived aspects of style.",
+      "id": "107bc5e759ff17bcaf31",
+      "source": "https://www.researchsquare.com/article/rs-12193831/v1.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-22T18:20:40.975000Z",
+      "claim": "A second system, CosyVoice 2, was tested with only 20 speakers and was not part of the test with other people's clips. With written instructions, it did not produce steady emotional styles.",
+      "evidence": "Section 5.3 says CosyVoice 2 was tested on 20 speakers and the donor exchange used only IndexTTS-2. With text instructions its styles agreed with each other at only -0.11 to 0.14, which the paper calls not stable.",
+      "id": "442c2529e941748b0112",
+      "source": "https://www.researchsquare.com/article/rs-12193831/v1.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-22T18:20:40.975000Z",
+      "claim": "The results therefore do not describe voice cloning tools in general.",
+      "evidence": "The story's own inference, marked by 'therefore'. It follows from one main system, one smaller comparison and the author's plan to add more cloning systems.",
+      "id": "a5550850f0a68817d4bc",
+      "source": "https://www.researchsquare.com/article/rs-12193831/v1.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-22T18:20:40.975000Z",
+      "claim": "The source list names the Research Square preprint page and the full paper with supplementary material (PDF), both 21 December 2026.",
+      "evidence": "Both links open the named documents with this title and date. The PDF has the supplement at the end, from page 7.",
+      "id": "bf6b7a47188ae76057a9",
+      "source": "https://www.researchsquare.com/article/rs-12193831/v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-22T18:20:40.975000Z",
+      "claim": "This post was written with AI. Our rule is to check each claim against the linked sources.",
+      "evidence": "The linked page is the site's AI disclosure and opens. The wording is the site's standard closing line.",
+      "id": "f591f9816f6c68c286b7",
+      "source": "https://uncanny.news/legal/ai-disclosure/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-22T18:20:40.975000Z",
+      "claim": "Close-up of two black studio microphones of the same shape, side by side on a dark background, the metal mesh of the right one brightly lit. Dejan Krsmanovic, CC BY 2.0, via Wikimedia Commons. Cropped to 4:3.",
+      "evidence": "The alt text matches the picture. The file page names Dejan Krsmanovic and CC BY 2.0, confirmed by a Flickr licence review. The original is 5196 by 3468 pixels; the story's version is trimmed at the sides to 4:3.",
+      "id": "b5c61adc007c4e3654b5",
+      "source": "https://commons.wikimedia.org/wiki/File:Details_of_Modern_Condenser_Microphone_(44316982361).jpg",
+      "verdict": "supported"
+    }
   ],
-  "findings": {},
+  "checker": "Claude Opus 5.6",
+  "checkerEffort": "high",
+  "events": [
+    "events/voice-cloning-emotional-style-other-speaker/0001-draft.json",
+    "events/voice-cloning-emotional-style-other-speaker/0002-review.json"
+  ],
+  "findings": {
+    "2f2bb8c42058d821b109": {
+      "claim": "Acoustic tests of the cloning system IndexTTS-2 with 85 speakers found emotional styles that agreed little with those of the people copied.",
+      "evidence": "System, speaker count and acoustic method are right, but the condition is missing. The paper reports little agreement when the emotion is set by a label (-0.04 to 0.07); it is also low, 0.02 to 0.11, with another speaker's clip. With the copied person's own emotional clip the same system reached 0.24 to 0.35, against 0.47 to 0.57 for human recordings and 0.34 to 0.42 for the reference clip itself. The paper describes that as fidelity that rises but stays below the human level. The sentence reads as a result for the system in general.",
+      "flaggedAt": "2026-12-22T18:20:40.975000Z",
+      "id": "2f2bb8c42058d821b109",
+      "source": "https://www.researchsquare.com/article/rs-12193831/v1.pdf",
+      "verdict": "partly"
+    },
+    "74d1bfccd0fa3a2a02ab": {
+      "claim": "Voice cloning software copies a voice from a few seconds of audio and makes it say new sentences.",
+      "evidence": "The paper says that zero-shot text-to-speech can now clone a voice from a few seconds of audio. That is an ability of one class of systems. The story states it as how voice cloning software works in general, without 'can' or 'some', which is broader than the source.",
+      "flaggedAt": "2026-12-22T18:20:40.975000Z",
+      "id": "74d1bfccd0fa3a2a02ab",
+      "source": "https://www.researchsquare.com/article/rs-12193831/v1.pdf",
+      "verdict": "partly"
+    }
+  },
   "originalDate": "2026-12-21",
   "publishedDate": "2026-12-23",
   "sources": [

@@ -504,7 +504,8 @@
     "events/voice-cloning-emotional-style-other-speaker/0002-review.json",
     "events/voice-cloning-emotional-style-other-speaker/0003-rewrite.json",
     "events/voice-cloning-emotional-style-other-speaker/0004-review.json",
-    "events/voice-cloning-emotional-style-other-speaker/0005-publication.json"
+    "events/voice-cloning-emotional-style-other-speaker/0005-publication.json",
+    "events/voice-cloning-emotional-style-other-speaker/0006-live-check.json"
   ],
   "findings": {
     "2f2bb8c42058d821b109": {
@@ -528,6 +529,10 @@
       "verdict": "partly"
     }
   },
+  "firstRelease": "main-141",
+  "firstVerifiedUTC": "2026-12-23T06:30:31.513558Z",
+  "latestRelease": "main-141",
+  "latestVerifiedUTC": "2026-12-23T06:30:31.513558Z",
   "originalDate": "2026-12-21",
   "publishedDate": "2026-12-23",
   "sources": [

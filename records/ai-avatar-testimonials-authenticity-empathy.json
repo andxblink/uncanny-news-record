@@ -600,7 +600,8 @@
     "events/ai-avatar-testimonials-authenticity-empathy/0002-review.json",
     "events/ai-avatar-testimonials-authenticity-empathy/0003-rewrite.json",
     "events/ai-avatar-testimonials-authenticity-empathy/0004-review.json",
-    "events/ai-avatar-testimonials-authenticity-empathy/0005-publication.json"
+    "events/ai-avatar-testimonials-authenticity-empathy/0005-publication.json",
+    "events/ai-avatar-testimonials-authenticity-empathy/0006-live-check.json"
   ],
   "findings": {
     "078cd1b8bf962aface42": {
@@ -614,6 +615,10 @@
       "verdict": "partly"
     }
   },
+  "firstRelease": "main-141",
+  "firstVerifiedUTC": "2026-12-23T06:30:31.513558Z",
+  "latestRelease": "main-141",
+  "latestVerifiedUTC": "2026-12-23T06:30:31.513558Z",
   "originalDate": "2026-12-19",
   "publishedDate": "2026-12-23",
   "sources": [

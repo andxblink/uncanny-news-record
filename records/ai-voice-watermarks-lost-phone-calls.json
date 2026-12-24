@@ -318,9 +318,14 @@
   "events": [
     "events/ai-voice-watermarks-lost-phone-calls/0001-draft.json",
     "events/ai-voice-watermarks-lost-phone-calls/0002-review.json",
-    "events/ai-voice-watermarks-lost-phone-calls/0003-publication.json"
+    "events/ai-voice-watermarks-lost-phone-calls/0003-publication.json",
+    "events/ai-voice-watermarks-lost-phone-calls/0004-live-check.json"
   ],
   "findings": {},
+  "firstRelease": "main-142",
+  "firstVerifiedUTC": "2026-12-24T06:39:17.513890Z",
+  "latestRelease": "main-142",
+  "latestVerifiedUTC": "2026-12-24T06:39:17.513890Z",
   "originalDate": "2026-12-17",
   "publishedDate": "2026-12-24",
   "sources": [

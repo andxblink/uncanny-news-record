@@ -1,9 +1,358 @@
 {
-  "assessments": [],
-  "events": [
-    "events/south-korea-civil-society-deepfake-label-opinion/0001-draft.json"
+  "assessments": [
+    {
+      "checkedAt": "2026-12-23T12:20:06.349000Z",
+      "claim": null,
+      "evidence": "Sections 3.2 and 3.3 extend the visible deepfake label from professional users to an information provider, a term meant to include individuals who make and put out deepfakes, whether or not they do it as a business.",
+      "id": "7d02afc8a6c1fa3b6520",
+      "source": "https://digitaljustice.kr/wp/wp-content/uploads/2026/12/261223_AI%E1%84%89%E1%85%A2%E1%86%BC%E1%84%89%E1%85%A5%E1%86%BC%E1%84%86%E1%85%AE%E1%86%AF%E1%84%91%E1%85%AD%E1%84%89%E1%85%B5%E1%84%8B%E1%85%B4%E1%84%86%E1%85%AE%E1%84%8B%E1%85%B4%E1%84%80%E1%85%A7%E1%86%AB%E1%84%89%E1%85%A5.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T12:20:06.349000Z",
+      "claim": "An alliance asks a National Assembly committee to require a visible label from anyone who makes a deepfake with AI and shares it. It is a demand, not a bill.",
+      "evidence": "The paper wants those who make deepfakes with generative AI and provide or disclose them to others to carry the visible label. It is a legislative opinion submitted to the committee, not an introduced bill.",
+      "id": "5d3046d3c43c9eddf846",
+      "source": "https://digitaljustice.kr/wp/wp-content/uploads/2026/12/261223_AI%E1%84%89%E1%85%A2%E1%86%BC%E1%84%89%E1%85%A5%E1%86%BC%E1%84%86%E1%85%AE%E1%86%AF%E1%84%91%E1%85%AD%E1%84%89%E1%85%B5%E1%84%8B%E1%85%B4%E1%84%86%E1%85%AE%E1%84%8B%E1%85%B4%E1%84%80%E1%85%A7%E1%86%AB%E1%84%89%E1%85%A5.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T12:20:06.349000Z",
+      "claim": "pubDate 2026-12-24",
+      "evidence": "Planned Berlin release day. It is the day after the release and the paper, both dated 23 December 2026.",
+      "id": "528e4d030cfdc018af10",
+      "source": "https://digitaljustice.kr/54950/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T12:20:06.349000Z",
+      "claim": "originalDate 2026-12-23",
+      "evidence": "The release is dated 23 December 2026 and says the paper was submitted that day. The paper carries the same issue date.",
+      "id": "32406ec4a2699103cca1",
+      "source": "https://digitaljustice.kr/54950/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T12:20:06.349000Z",
+      "claim": null,
+      "evidence": "The paper gives the visible label duty to information providers and explains that the term covers service providers, professional users and individuals.",
+      "id": "476cb5b8136c5f79e8a3",
+      "source": "https://digitaljustice.kr/wp/wp-content/uploads/2026/12/261223_AI%E1%84%89%E1%85%A2%E1%86%BC%E1%84%89%E1%85%A5%E1%86%BC%E1%84%86%E1%85%AE%E1%86%AF%E1%84%91%E1%85%AD%E1%84%89%E1%85%B5%E1%84%8B%E1%85%B4%E1%84%86%E1%85%AE%E1%84%8B%E1%85%B4%E1%84%80%E1%85%A7%E1%86%AB%E1%84%89%E1%85%A5.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T12:20:06.349000Z",
+      "claim": "On 23 December it sent a 14-page opinion paper to the National Assembly's Science, ICT, Broadcasting and Communications Committee.",
+      "evidence": "The release says the 14-page legislative opinion was submitted on 23 December to this committee. The PDF has 14 pages.",
+      "id": "97fa7a800a8a1ea42ac1",
+      "source": "https://digitaljustice.kr/54950/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T12:20:06.349000Z",
+      "claim": "This is a demand, not a bill.",
+      "evidence": "The document is an opinion on pending amendment bills. It suggests wording for Article 31 but was not introduced as a bill.",
+      "id": "edeb3066fafc5673d41b",
+      "source": "https://digitaljustice.kr/54950/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T12:20:06.349000Z",
+      "claim": "The release does not report any reply from the committee.",
+      "evidence": "The full release describes the submission and its proposals and mentions no response.",
+      "id": "29a8a5aaf17a2d6fc350",
+      "source": "https://digitaljustice.kr/54950/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T12:20:06.349000Z",
+      "claim": "The alliance's Korean name translates roughly as Civil Society Joint Action for Accountable and Public-Interest AI.",
+      "evidence": "The Korean name speaks of civil society joint action to strengthen the accountability and public character of AI. The English version is a fair translation and is marked as rough.",
+      "id": "9209a66f172612d5ca9d",
+      "source": "https://digitaljustice.kr/wp/wp-content/uploads/2026/12/261223_AI%E1%84%89%E1%85%A2%E1%86%BC%E1%84%89%E1%85%A5%E1%86%BC%E1%84%86%E1%85%AE%E1%86%AF%E1%84%91%E1%85%AD%E1%84%89%E1%85%B5%E1%84%8B%E1%85%B4%E1%84%86%E1%85%AE%E1%84%8B%E1%85%B4%E1%84%80%E1%85%A7%E1%86%AB%E1%84%89%E1%85%A5.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T12:20:06.349000Z",
+      "claim": "The paper says 51 organisations belong to it, among them Amnesty International's Korean section, the Korean Confederation of Trade Unions and Digital Justice Network.",
+      "evidence": "Page 13 states that 51 civil society organisations take part and lists all three named groups.",
+      "id": "061859789e07c1843d99",
+      "source": "https://digitaljustice.kr/wp/wp-content/uploads/2026/12/261223_AI%E1%84%89%E1%85%A2%E1%86%BC%E1%84%89%E1%85%A5%E1%86%BC%E1%84%86%E1%85%AE%E1%86%AF%E1%84%91%E1%85%AD%E1%84%89%E1%85%B5%E1%84%8B%E1%85%B4%E1%84%86%E1%85%AE%E1%84%8B%E1%85%B4%E1%84%80%E1%85%A7%E1%86%AB%E1%84%89%E1%85%A5.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T12:20:06.349000Z",
+      "claim": "Digital Justice Network published the release.",
+      "evidence": "The release stands on Digital Justice Network's own site under its name.",
+      "id": "c654802e60b018ab425f",
+      "source": "https://digitaljustice.kr/54950/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T12:20:06.349000Z",
+      "claim": "South Korea's AI Basic Act already requires labels on deepfakes, meaning AI-made sound, images or video that are hard to tell from reality.",
+      "evidence": "Article 31(3) requires a clear notice or label on virtual sound, images or video made with an AI system that are hard to distinguish from reality.",
+      "id": "cbe059bf4c82f3b13284",
+      "source": "https://www.law.go.kr/lsInfoP.do?lsiSeq=268543",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T12:20:06.349000Z",
+      "claim": "But the duty falls on companies that develop AI or offer AI services.",
+      "evidence": "Article 31(3) binds AI business operators. Article 2(7) defines them as corporations, organisations, individuals and state bodies that develop and provide AI, or that provide AI products or services. Naming only companies leaves out individuals and public bodies that the Act expressly covers, in a story about whether individuals must label. Developing AI is also not enough: the paper itself notes that a system built only for in-house use may fall outside because it is not provided to anyone.",
+      "id": "979db2b5ec20a8463eae",
+      "source": "https://www.law.go.kr/lsInfoP.do?lsiSeq=268543",
+      "verdict": "partly"
+    },
+    {
+      "checkedAt": "2026-12-23T12:20:06.349000Z",
+      "claim": "The paper's example is an advertising agency that uses a commercial AI service to make a video resembling a real person: as a mere user, it has no duty to label.",
+      "evidence": "Page 8 gives this example and says the agency counts as a user under the Act, so the Article 31(3) duty does not apply to it.",
+      "id": "5150bacb78bed68a0945",
+      "source": "https://digitaljustice.kr/wp/wp-content/uploads/2026/12/261223_AI%E1%84%89%E1%85%A2%E1%86%BC%E1%84%89%E1%85%A5%E1%86%BC%E1%84%86%E1%85%AE%E1%86%AF%E1%84%91%E1%85%AD%E1%84%89%E1%85%B5%E1%84%8B%E1%85%B4%E1%84%86%E1%85%AE%E1%84%8B%E1%85%B4%E1%84%80%E1%85%A7%E1%86%AB%E1%84%89%E1%85%A5.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T12:20:06.349000Z",
+      "claim": "The science ministry presented an expert study group's plan on 18 December.",
+      "evidence": "The linked story reports that the Ministry of Science and ICT presented the advisory study group's proposal at a hearing on 18 December.",
+      "id": "94674d6c0ce4c630d48a",
+      "source": "https://uncanny.news/stories/korea-business-deepfake-label-proposal",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T12:20:06.349000Z",
+      "claim": "As we reported, it would bind anyone who posts a deepfake in the course of business.",
+      "evidence": "The live page says that anyone who publishes or posts a deepfake in the course of business would have to label it under the plan.",
+      "id": "f28c9e8a1b59f3dea750",
+      "source": "https://uncanny.news/stories/korea-business-deepfake-label-proposal",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T12:20:06.349000Z",
+      "claim": "The alliance goes further.",
+      "evidence": "This is the story's own comparison. It follows from the sources: the ministry plan is limited to posting in the course of business, while the alliance's duty applies regardless of business purpose.",
+      "id": "71970978509b6a9282a9",
+      "source": "https://digitaljustice.kr/wp/wp-content/uploads/2026/12/261223_AI%E1%84%89%E1%85%A2%E1%86%BC%E1%84%89%E1%85%A5%E1%86%BC%E1%84%86%E1%85%AE%E1%86%AF%E1%84%91%E1%85%AD%E1%84%89%E1%85%B5%E1%84%8B%E1%85%B4%E1%84%86%E1%85%AE%E1%84%8B%E1%85%B4%E1%84%80%E1%85%A7%E1%86%AB%E1%84%89%E1%85%A5.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T12:20:06.349000Z",
+      "claim": "It says many deepfakes online are made and spread by individuals, so a rule limited to professional users would miss them.",
+      "evidence": "Page 8 says a considerable share of deepfakes circulating online are made and distributed by individuals, who would be left out if only professional operators were covered.",
+      "id": "ea3e1a81f46664a39e33",
+      "source": "https://digitaljustice.kr/wp/wp-content/uploads/2026/12/261223_AI%E1%84%89%E1%85%A2%E1%86%BC%E1%84%89%E1%85%A5%E1%86%BC%E1%84%86%E1%85%AE%E1%86%AF%E1%84%91%E1%85%AD%E1%84%89%E1%85%B5%E1%84%8B%E1%85%B4%E1%84%86%E1%85%AE%E1%84%8B%E1%85%B4%E1%84%80%E1%85%A7%E1%86%AB%E1%84%89%E1%85%A5.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T12:20:06.349000Z",
+      "claim": "It proposes a new legal category, the information provider: anyone who uses generative AI to create or alter content and then gives it to others or makes it public.",
+      "evidence": "The proposed definition covers a person who provides or discloses to others output created or altered with a generative AI system. Page 9 explains the aim as reaching people who make and put out deepfakes.",
+      "id": "1ff971a53d97ddad65d3",
+      "source": "https://digitaljustice.kr/wp/wp-content/uploads/2026/12/261223_AI%E1%84%89%E1%85%A2%E1%86%BC%E1%84%89%E1%85%A5%E1%86%BC%E1%84%86%E1%85%AE%E1%86%AF%E1%84%91%E1%85%AD%E1%84%89%E1%85%B5%E1%84%8B%E1%85%B4%E1%84%86%E1%85%AE%E1%84%8B%E1%85%B4%E1%84%80%E1%85%A7%E1%86%AB%E1%84%89%E1%85%A5.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T12:20:06.349000Z",
+      "claim": "Whether they do so as a business would not matter.",
+      "evidence": "Page 9 says the duty should apply regardless of whether the person acts as a business.",
+      "id": "70b0c123d0a245996713",
+      "source": "https://digitaljustice.kr/wp/wp-content/uploads/2026/12/261223_AI%E1%84%89%E1%85%A2%E1%86%BC%E1%84%89%E1%85%A5%E1%86%BC%E1%84%86%E1%85%AE%E1%86%AF%E1%84%91%E1%85%AD%E1%84%89%E1%85%B5%E1%84%8B%E1%85%B4%E1%84%86%E1%85%AE%E1%84%8B%E1%85%B4%E1%84%80%E1%85%A7%E1%86%AB%E1%84%89%E1%85%A5.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T12:20:06.349000Z",
+      "claim": null,
+      "evidence": null,
+      "id": "c65cad58f04bc21aa07c",
+      "source": "https://digitaljustice.kr/wp/wp-content/uploads/2026/12/261223_AI%E1%84%89%E1%85%A2%E1%86%BC%E1%84%89%E1%85%A5%E1%86%BC%E1%84%86%E1%85%AE%E1%86%AF%E1%84%91%E1%85%AD%E1%84%89%E1%85%B5%E1%84%8B%E1%85%B4%E1%84%86%E1%85%AE%E1%84%8B%E1%85%B4%E1%84%80%E1%85%A7%E1%86%AB%E1%84%89%E1%85%A5.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T12:20:06.349000Z",
+      "claim": "People who encounter the deepfake must be able to recognise clearly that AI made or altered it.",
+      "evidence": "The suggested Article 31(3) requires a notice or label that lets people who receive or encounter the output clearly recognise that generative AI created or altered it.",
+      "id": "245ce55151ca103a5caa",
+      "source": "https://digitaljustice.kr/wp/wp-content/uploads/2026/12/261223_AI%E1%84%89%E1%85%A2%E1%86%BC%E1%84%89%E1%85%A5%E1%86%BC%E1%84%86%E1%85%AE%E1%86%AF%E1%84%91%E1%85%AD%E1%84%89%E1%85%B5%E1%84%8B%E1%85%B4%E1%84%86%E1%85%AE%E1%84%8B%E1%85%B4%E1%84%80%E1%85%A7%E1%86%AB%E1%84%89%E1%85%A5.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T12:20:06.349000Z",
+      "claim": "The alliance says the current law can be read as allowing an invisible watermark alone, which only machines detect.",
+      "evidence": "Page 10 says the law allows visible and invisible methods, leaving room to treat a watermark alone as enough, and argues that people must be able to perceive the deepfake label directly.",
+      "id": "21738edb9292ae396bb2",
+      "source": "https://digitaljustice.kr/wp/wp-content/uploads/2026/12/261223_AI%E1%84%89%E1%85%A2%E1%86%BC%E1%84%89%E1%85%A5%E1%86%BC%E1%84%86%E1%85%AE%E1%86%AF%E1%84%91%E1%85%AD%E1%84%89%E1%85%B5%E1%84%8B%E1%85%B4%E1%84%86%E1%85%AE%E1%84%8B%E1%85%B4%E1%84%80%E1%85%A7%E1%86%AB%E1%84%89%E1%85%A5.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T12:20:06.349000Z",
+      "claim": "The duty would apply equally online, on television and in newspapers.",
+      "evidence": "Page 10 says the duty is the same for uploads to networks, broadcasts, newspapers and outdoor advertising.",
+      "id": "190a890863233b1fa4e3",
+      "source": "https://digitaljustice.kr/wp/wp-content/uploads/2026/12/261223_AI%E1%84%89%E1%85%A2%E1%86%BC%E1%84%89%E1%85%A5%E1%86%BC%E1%84%86%E1%85%AE%E1%86%AF%E1%84%91%E1%85%AD%E1%84%89%E1%85%B5%E1%84%8B%E1%85%B4%E1%84%86%E1%85%AE%E1%84%8B%E1%85%B4%E1%84%80%E1%85%A7%E1%86%AB%E1%84%89%E1%85%A5.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T12:20:06.349000Z",
+      "claim": "Art and creative work would keep today's lighter rule: a label that does not spoil enjoyment of the work.",
+      "evidence": "Page 10 keeps the current treatment, under which artistic and creative works may be labelled in a way that does not harm their exhibition or enjoyment. Article 31(3) has the same rule.",
+      "id": "0ee0c8ed07b8c0d7929a",
+      "source": "https://digitaljustice.kr/wp/wp-content/uploads/2026/12/261223_AI%E1%84%89%E1%85%A2%E1%86%BC%E1%84%89%E1%85%A5%E1%86%BC%E1%84%86%E1%85%AE%E1%86%AF%E1%84%91%E1%85%AD%E1%84%89%E1%85%B5%E1%84%8B%E1%85%B4%E1%84%86%E1%85%AE%E1%84%8B%E1%85%B4%E1%84%80%E1%85%A7%E1%86%AB%E1%84%89%E1%85%A5.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T12:20:06.349000Z",
+      "claim": "Separately, AI developers would have to build machine-readable marks into their systems' output, with an exception for standard editing aids such as spell checkers.",
+      "evidence": "Page 10 asks for automatic machine-readable marking built into system design, with an exception for standard editing help such as spell checking that does not substantially change the input.",
+      "id": "670f09fc59aedc5d4832",
+      "source": "https://digitaljustice.kr/wp/wp-content/uploads/2026/12/261223_AI%E1%84%89%E1%85%A2%E1%86%BC%E1%84%89%E1%85%A5%E1%86%BC%E1%84%86%E1%85%AE%E1%86%AF%E1%84%91%E1%85%AD%E1%84%89%E1%85%B5%E1%84%8B%E1%85%B4%E1%84%86%E1%85%AE%E1%84%8B%E1%85%B4%E1%84%80%E1%85%A7%E1%86%AB%E1%84%89%E1%85%A5.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T12:20:06.349000Z",
+      "claim": "Large online platforms would have to preserve those marks where technically possible and show users a visible notice when they detect one.",
+      "evidence": "Page 11 gives online service providers above a certain size both duties, preservation within technical limits and a user-visible label on content where a machine-readable mark is detected.",
+      "id": "d7110ca3972c1d68d73d",
+      "source": "https://digitaljustice.kr/wp/wp-content/uploads/2026/12/261223_AI%E1%84%89%E1%85%A2%E1%86%BC%E1%84%89%E1%85%A5%E1%86%BC%E1%84%86%E1%85%AE%E1%86%AF%E1%84%91%E1%85%AD%E1%84%89%E1%85%B5%E1%84%8B%E1%85%B4%E1%84%86%E1%85%AE%E1%84%8B%E1%85%B4%E1%84%80%E1%85%A7%E1%86%AB%E1%84%89%E1%85%A5.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T12:20:06.349000Z",
+      "claim": "Posting content after deliberately removing or changing its label to mislead others would be banned.",
+      "evidence": "Page 11 limits the ban to posting online after intentionally removing or changing the label with the aim of misleading others.",
+      "id": "9b3174715a60524a9105",
+      "source": "https://digitaljustice.kr/wp/wp-content/uploads/2026/12/261223_AI%E1%84%89%E1%85%A2%E1%86%BC%E1%84%89%E1%85%A5%E1%86%BC%E1%84%86%E1%85%AE%E1%86%AF%E1%84%91%E1%85%AD%E1%84%89%E1%85%B5%E1%84%8B%E1%85%B4%E1%84%86%E1%85%AE%E1%84%8B%E1%85%B4%E1%84%80%E1%85%A7%E1%86%AB%E1%84%89%E1%85%A5.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T12:20:06.349000Z",
+      "claim": "People whose own work is wrongly marked as AI-made could object and have a human review it.",
+      "evidence": "Page 11 says posters and other affected people must be able to contest a wrong label on human-made content and obtain human review.",
+      "id": "be6a7775a1e5475d7260",
+      "source": "https://digitaljustice.kr/wp/wp-content/uploads/2026/12/261223_AI%E1%84%89%E1%85%A2%E1%86%BC%E1%84%89%E1%85%A5%E1%86%BC%E1%84%86%E1%85%AE%E1%86%AF%E1%84%91%E1%85%AD%E1%84%89%E1%85%B5%E1%84%8B%E1%85%B4%E1%84%86%E1%85%AE%E1%84%8B%E1%85%B4%E1%84%80%E1%85%A7%E1%86%AB%E1%84%89%E1%85%A5.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T12:20:06.349000Z",
+      "claim": "The paper proposes no fine or other penalty for failing to label.",
+      "evidence": "A reading of all 14 pages finds penalties only in descriptions of other lawmakers' bills. The alliance's own proposals name none.",
+      "id": "20188094c39963a7fb90",
+      "source": "https://digitaljustice.kr/wp/wp-content/uploads/2026/12/261223_AI%E1%84%89%E1%85%A2%E1%86%BC%E1%84%89%E1%85%A5%E1%86%BC%E1%84%86%E1%85%AE%E1%86%AF%E1%84%91%E1%85%AD%E1%84%89%E1%85%B5%E1%84%8B%E1%85%B4%E1%84%86%E1%85%AE%E1%84%8B%E1%85%B4%E1%84%80%E1%85%A7%E1%86%AB%E1%84%89%E1%85%A5.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T12:20:06.349000Z",
+      "claim": "It does not prescribe the label's wording, size or position, and leaves it to a presidential decree to define which content counts.",
+      "evidence": "The suggested text asks only for clear recognisability and covers hard-to-distinguish output as set by presidential decree. No wording, size or position is given.",
+      "id": "61c7fe3f632c033dbde8",
+      "source": "https://digitaljustice.kr/wp/wp-content/uploads/2026/12/261223_AI%E1%84%89%E1%85%A2%E1%86%BC%E1%84%89%E1%85%A5%E1%86%BC%E1%84%86%E1%85%AE%E1%86%AF%E1%84%91%E1%85%AD%E1%84%89%E1%85%B5%E1%84%8B%E1%85%B4%E1%84%86%E1%85%AE%E1%84%8B%E1%85%B4%E1%84%80%E1%85%A7%E1%86%AB%E1%84%89%E1%85%A5.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T12:20:06.349000Z",
+      "claim": "Nor does it say whether someone who only reposts another person's deepfake must label it.",
+      "evidence": "The paper speaks of people who make and put out deepfakes and separately of people who strip labels. It never states whether a person who merely passes on another's deepfake has the labelling duty.",
+      "id": "e5be42f6ee32c7dab444",
+      "source": "https://digitaljustice.kr/wp/wp-content/uploads/2026/12/261223_AI%E1%84%89%E1%85%A2%E1%86%BC%E1%84%89%E1%85%A5%E1%86%BC%E1%84%86%E1%85%AE%E1%86%AF%E1%84%91%E1%85%AD%E1%84%89%E1%85%B5%E1%84%8B%E1%85%B4%E1%84%86%E1%85%AE%E1%84%8B%E1%85%B4%E1%84%80%E1%85%A7%E1%86%AB%E1%84%89%E1%85%A5.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T12:20:06.349000Z",
+      "claim": "The alliance opposes treating content as illegal merely because its label is missing. It wants a label added instead.",
+      "evidence": "Pages 7 and 11 question classing unlabelled content as illegal information and propose a basis for having the label added. Content that is illegal in itself would still be handled under the existing procedures.",
+      "id": "661a44e9c5e4e4648ed2",
+      "source": "https://digitaljustice.kr/wp/wp-content/uploads/2026/12/261223_AI%E1%84%89%E1%85%A2%E1%86%BC%E1%84%89%E1%85%A5%E1%86%BC%E1%84%86%E1%85%AE%E1%86%AF%E1%84%91%E1%85%AD%E1%84%89%E1%85%B5%E1%84%8B%E1%85%B4%E1%84%86%E1%85%AE%E1%84%8B%E1%85%B4%E1%84%80%E1%85%A7%E1%86%AB%E1%84%89%E1%85%A5.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T12:20:06.349000Z",
+      "claim": "As of 16 December, the paper counts 13 pending amendment bills on AI labels: six to the AI Basic Act and seven to the Network Act, which governs online services.",
+      "evidence": "Page 4 gives six AI Basic Act bills and seven Network Act bills pending as of 16 December 2026. The two tables list six and seven bills.",
+      "id": "9435db7e0d39a7f500cc",
+      "source": "https://digitaljustice.kr/wp/wp-content/uploads/2026/12/261223_AI%E1%84%89%E1%85%A2%E1%86%BC%E1%84%89%E1%85%A5%E1%86%BC%E1%84%86%E1%85%AE%E1%86%AF%E1%84%91%E1%85%AD%E1%84%89%E1%85%B5%E1%84%8B%E1%85%B4%E1%84%86%E1%85%AE%E1%84%8B%E1%85%B4%E1%84%80%E1%85%A7%E1%86%AB%E1%84%89%E1%85%A5.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T12:20:06.349000Z",
+      "claim": "One of them, introduced by lawmaker Kim Sang-hoon and others, would also make information providers label deepfakes.",
+      "evidence": "The notice for bill 2210304, by Kim Sang-hoon and others, 13 lawmakers in all, says it sets a duty for information providers to label deepfake videos and similar content made with AI. The paper lists it among the seven Network Act bills.",
+      "id": "778d5a7faac3fdb95734",
+      "source": "https://pal.assembly.go.kr/napal/lgsltpa/lgsltpaDone/view.do?lgsltPaId=PRC_T2R5R0P4Q2O9P1X0X5W1W5V4T5U3B0",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T12:20:06.349000Z",
+      "claim": "The alliance objects to placing that duty in the Network Act, because it would not reach deepfakes spread offline.",
+      "evidence": "Page 9 says a definition placed in the Network Act would not apply to deepfakes distributed outside information networks. It also names overlap with the AI Basic Act as a problem.",
+      "id": "72f670b995ce755a795f",
+      "source": "https://digitaljustice.kr/wp/wp-content/uploads/2026/12/261223_AI%E1%84%89%E1%85%A2%E1%86%BC%E1%84%89%E1%85%A5%E1%86%BC%E1%84%86%E1%85%AE%E1%86%AF%E1%84%91%E1%85%AD%E1%84%89%E1%85%B5%E1%84%8B%E1%85%B4%E1%84%86%E1%85%AE%E1%84%8B%E1%85%B4%E1%84%80%E1%85%A7%E1%86%AB%E1%84%89%E1%85%A5.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T12:20:06.349000Z",
+      "claim": "Its broader reason is trust: without labels, the alliance argues, people lose the means to judge where information comes from, genuine photos fall under suspicion, and real evidence becomes easier to deny.",
+      "evidence": "Page 3 makes each of these points and calls the labelling duty a minimum safeguard against the loss of trust.",
+      "id": "be05415e9d5234b9e605",
+      "source": "https://digitaljustice.kr/wp/wp-content/uploads/2026/12/261223_AI%E1%84%89%E1%85%A2%E1%86%BC%E1%84%89%E1%85%A5%E1%86%BC%E1%84%86%E1%85%AE%E1%86%AF%E1%84%91%E1%85%AD%E1%84%89%E1%85%B5%E1%84%8B%E1%85%B4%E1%84%86%E1%85%AE%E1%84%8B%E1%85%B4%E1%84%80%E1%85%A7%E1%86%AB%E1%84%89%E1%85%A5.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T12:20:06.349000Z",
+      "claim": "Digital Justice Network: press release on the opinion paper on AI labelling duties (in Korean), 23 December 2026",
+      "evidence": "The link opens the Korean press release on the submission, dated 23 December 2026.",
+      "id": "6b298dec53d12eec38b2",
+      "source": "https://digitaljustice.kr/54950/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T12:20:06.349000Z",
+      "claim": "AI Citizens' Action (the alliance's short name): legislative opinion on the duty to label AI-generated content (PDF, in Korean), 23 December 2026",
+      "evidence": "The link opens the Korean PDF with this title, the alliance's short name and the issue date 23 December 2026.",
+      "id": "cc360f9a0bfb115205c8",
+      "source": "https://digitaljustice.kr/wp/wp-content/uploads/2026/12/261223_AI%E1%84%89%E1%85%A2%E1%86%BC%E1%84%89%E1%85%A5%E1%86%BC%E1%84%86%E1%85%AE%E1%86%AF%E1%84%91%E1%85%AD%E1%84%89%E1%85%B5%E1%84%8B%E1%85%B4%E1%84%86%E1%85%AE%E1%84%8B%E1%85%B4%E1%84%80%E1%85%A7%E1%86%AB%E1%84%89%E1%85%A5.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T12:20:06.349000Z",
+      "claim": "National Assembly of Korea: notice of bill 2210304 to amend the Network Act (in Korean), notice period 7 to 16 May 2025",
+      "evidence": "The page is the National Assembly's legislative notice for bill 2210304 and gives the notice period as 7 to 16 May 2025.",
+      "id": "2396fe579523c420aefc",
+      "source": "https://pal.assembly.go.kr/napal/lgsltpa/lgsltpaDone/view.do?lgsltPaId=PRC_T2R5R0P4Q2O9P1X0X5W1W5V4T5U3B0",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T12:20:06.349000Z",
+      "claim": "uncanny.news: South Korean expert panel proposes AI labels on deepfakes that businesses post, 19 December 2026",
+      "evidence": "The live page has this title and was published on 19 December 2026.",
+      "id": "e6a56dca5ed1da1f142f",
+      "source": "https://uncanny.news/stories/korea-business-deepfake-label-proposal",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T12:20:06.349000Z",
+      "claim": "South Korea's National Assembly building in Seoul: a wide columned front under a pale green dome, with two flagpoles, a statue, shrubs and a lawn before it. Cjb8293, CC BY-SA 4.0, via Wikimedia Commons. Cropped to 4:3.",
+      "evidence": "Commons lists the photo as own work by Cjb8293 under CC BY-SA 4.0 and describes it as a view of the National Assembly building. The story image is a 4:3 crop of it and shows everything the alt text names.",
+      "id": "cf68fa84e418e913a9a9",
+      "source": "https://commons.wikimedia.org/wiki/File:Republic_of_Korea_capitol.jpg",
+      "verdict": "supported"
+    }
   ],
-  "findings": {},
+  "checker": "Claude Opus 5.6",
+  "checkerEffort": "high",
+  "events": [
+    "events/south-korea-civil-society-deepfake-label-opinion/0001-draft.json",
+    "events/south-korea-civil-society-deepfake-label-opinion/0002-review.json"
+  ],
+  "findings": {
+    "979db2b5ec20a8463eae": {
+      "claim": "But the duty falls on companies that develop AI or offer AI services.",
+      "evidence": "Article 31(3) binds AI business operators. Article 2(7) defines them as corporations, organisations, individuals and state bodies that develop and provide AI, or that provide AI products or services. Naming only companies leaves out individuals and public bodies that the Act expressly covers, in a story about whether individuals must label. Developing AI is also not enough: the paper itself notes that a system built only for in-house use may fall outside because it is not provided to anyone.",
+      "flaggedAt": "2026-12-23T12:20:06.349000Z",
+      "id": "979db2b5ec20a8463eae",
+      "source": "https://www.law.go.kr/lsInfoP.do?lsiSeq=268543",
+      "verdict": "partly"
+    }
+  },
   "originalDate": "2026-12-23",
   "publishedDate": "2026-12-24",
   "sources": [

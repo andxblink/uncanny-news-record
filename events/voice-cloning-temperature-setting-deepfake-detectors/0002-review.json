@@ -1,0 +1,288 @@
+{
+  "at": "2026-12-23T06:34:23.850000Z",
+  "capturedAt": "2026-12-23T06:35:19.915889Z",
+  "claims": [
+    {
+      "claim": "One setting sharply weakens four deepfake detectors on one of ten voice cloners",
+      "evidence": "Table II: only temperature is changed, and E2-TTS, one of ten systems, goes from 17.4, 15.2, 12.2 and 25.5 percent equal error rate to 66.7, 62.1, 64.1 and 88.4. The title limits the effect to one system.",
+      "id": "1aa54c6b5e0b2f8c40c3",
+      "source": "https://arxiv.org/pdf/2612.35993",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A preprint finds that one voice cloner fooled four deepfake detectors far more often at the lowest setting tested. No other system showed a jump that big.",
+      "evidence": "The equal error rate is also the share of fakes missed at the balanced threshold, so a rise from 12.2-25.5 to 62.1-88.4 percent fairly reads as fooled far more often. E2-TTS rises 46.9 to 62.9 points from the printed table; the largest rise of any other system at any setting is 14.8 (Spark-TTS, QAMO). The earlier finding on the old wording no longer applies: the text now singles out the size of the jump.",
+      "id": "cafb08cdf93f73cd653d",
+      "source": "https://arxiv.org/pdf/2612.35993",
+      "verdict": "supported"
+    },
+    {
+      "claim": "2026-12-24",
+      "evidence": "Planned Berlin release day, taken as given. It falls after the source date of 21 December 2026.",
+      "id": "028ebb37fdb1da320591",
+      "source": "https://arxiv.org/abs/2612.35993",
+      "verdict": "supported"
+    },
+    {
+      "claim": "2026-12-21",
+      "evidence": "arXiv lists the only version, v1, as submitted on 21 December 2026.",
+      "id": "b1c1a6e1b00e15b96494",
+      "source": "https://arxiv.org/abs/2612.35993",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Changing one setting in a voice-cloning system can make its fakes much harder for deepfake detectors to recognise.",
+      "evidence": "Shown for E2-TTS in Table II, with every other inference parameter held at its published value (Section III). \"Can\" and \"a system\" keep it to what was shown.",
+      "id": "a2c1f0ab418d33fdbd1f",
+      "source": "https://arxiv.org/pdf/2612.35993",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A preprint by three University of Michigan researchers, submitted to arXiv on 21 December",
+      "evidence": "Authors Surya Subramani, Jaskirat Singh Sudan and Hafiz Malik; the first page gives the University of Michigan, Dearborn address for all three.",
+      "id": "48de3f3ddadfeb078837",
+      "source": "https://arxiv.org/abs/2612.35993",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Four published detectors did far worse on one system, E2-TTS, when that setting was turned to the lowest value tested.",
+      "evidence": "Conformer-TCM, Nes2Net-X, QAMO and w2v-AASIST, run with released code and checkpoints. 0.01 is the lowest value run for E2-TTS.",
+      "id": "cd24d76c17aacc12e906",
+      "source": "https://arxiv.org/pdf/2612.35993",
+      "verdict": "supported"
+    },
+    {
+      "claim": "None of the nine other systems tested showed a jump of that size.",
+      "evidence": "Recomputed for all nine and every setting with a value: the largest rise is 14.8 points, against 46.9 or more for E2-TTS. CosyVoice 2 has no value at the two lowest settings, which the story says for the lowest; its largest measured rise is 10.9.",
+      "id": "d6f0985723b603ade5b7",
+      "source": "https://arxiv.org/pdf/2612.35993",
+      "verdict": "supported"
+    },
+    {
+      "claim": "One became easier to detect at its lowest setting.",
+      "evidence": "The authors name StyleTTS 2 as the one system every detector finds easier at 0.01 than at its published setting.",
+      "id": "2a322bc7a35b31c47c63",
+      "source": "https://arxiv.org/pdf/2612.35993",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Voice-cloning software copies a voice from a few seconds of audio and reads new text in it.",
+      "evidence": "The introduction says zero-shot systems clone a voice from a few seconds of audio; prompts here lasted 6 to 12 seconds.",
+      "id": "e56df1fb952146b971af",
+      "source": "https://arxiv.org/pdf/2612.35993",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The setting, called temperature, controls how random each output is.",
+      "evidence": "The introduction says the sampling temperature sets how random each output is.",
+      "id": "c2a9e2f478c17ca9474b",
+      "source": "https://arxiv.org/pdf/2612.35993",
+      "verdict": "supported"
+    },
+    {
+      "claim": "E2-TTS builds speech out of random noise, and temperature sets how strong that starting noise is.",
+      "evidence": "Table I lists E2-TTS as flow matching with a noise knob; Section III says such a model starts from Gaussian noise scaled by the temperature. The sentence is limited to E2-TTS, as token-based systems use the setting differently.",
+      "id": "f259e17979c681020592",
+      "source": "https://arxiv.org/pdf/2612.35993",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Collections used to train and test detectors mostly contain fakes made at each system's standard setting, the authors write.",
+      "evidence": "Abstract and introduction: anti-spoofing corpora mostly draw their spoofs at the published default. Attributed to the authors.",
+      "id": "d91168f84cd5dafc3fc4",
+      "source": "https://arxiv.org/pdf/2612.35993",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Theirs has 178,495 fake clips from ten openly available systems, at up to eight settings each, and 34,502 real ones.",
+      "evidence": "Both counts match the abstract and Section III. All ten run from public checkpoints. Seven grid values plus the default make eight, or seven for Fish-Speech, whose default is on the grid: 79 conditions.",
+      "id": "3f9545fc15b5de532550",
+      "source": "https://arxiv.org/pdf/2612.35993",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The equal error rate is the share of mistakes when a detector is adjusted so that it misses fakes as often as it wrongly flags real speech. At 50 percent, it does no better than a coin toss.",
+      "evidence": "The paper uses the metric without defining it. This is its standard meaning: the threshold where missed fakes and falsely flagged real clips are equal shares. At 50 percent both are one in two, the chance level.",
+      "id": "be6e9aa5a84821c64741",
+      "source": "https://arxiv.org/pdf/2612.35993",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Above 50 percent, it tends to rate the fakes as more real than the real recordings.",
+      "evidence": "Note to Table II: above 50 percent the detector scores those spoofs as more real than the recordings. \"Tends to\" is a fair reading of overlapping scores.",
+      "id": "a7f97f1d8e8e558027e7",
+      "source": "https://arxiv.org/pdf/2612.35993",
+      "verdict": "supported"
+    },
+    {
+      "claim": "For E2-TTS at its standard setting, the four detectors had error rates of 12.2 to 25.5 percent.",
+      "evidence": "Table II, default column: 17.4, 15.2, 12.2 and 25.5.",
+      "id": "5de7cacecd21a5678495",
+      "source": "https://arxiv.org/pdf/2612.35993",
+      "verdict": "supported"
+    },
+    {
+      "claim": "At the lowest setting, the rates were 62.1 to 88.4 percent.",
+      "evidence": "Table II at 0.01: 66.7, 62.1, 64.1 and 88.4.",
+      "id": "7976f5aeb69f7516225e",
+      "source": "https://arxiv.org/pdf/2612.35993",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Two steps up, they were back down to 19.6 to 39.0 percent.",
+      "evidence": "The grid runs 0.01, 0.1, 0.3. Table II at 0.3: 25.6, 26.9, 19.6 and 39.0.",
+      "id": "a80af4b985016854e580",
+      "source": "https://arxiv.org/pdf/2612.35993",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Failed clips, such as silent ones, were not scored.",
+      "evidence": "Section III labels silent, runaway and incomplete generations; detection is reported on audible clips only, as the Table II note repeats.",
+      "id": "9c1ab90227e96d015040",
+      "source": "https://arxiv.org/pdf/2612.35993",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Eight other systems could be scored at the lowest setting. There, the change ranged from a fall of 8.7 percentage points to a rise of 14.8.",
+      "evidence": "Recomputed over all 32 system and detector pairs: lowest is StyleTTS 2 with Nes2Net-X, 45.1 to 36.4, or -8.7; highest is Spark-TTS with QAMO, 63.7 to 78.5, or +14.8. E2-TTS, these eight and CosyVoice 2 make ten.",
+      "id": "a777d0d35f3f9169e20b",
+      "source": "https://arxiv.org/pdf/2612.35993",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Fakes from one of them, Spark-TTS, gave all four detectors error rates above 50 percent, but they did so at the standard setting too.",
+      "evidence": "Table II, Spark-TTS at 0.01: 79.0, 78.0, 78.5 and 61.6. At its default: 68.2, 64.9, 63.7 and 60.2. It is the only one of the eight above 50 with all four.",
+      "id": "83a19e0ca9d03387ecad",
+      "source": "https://arxiv.org/pdf/2612.35993",
+      "verdict": "supported"
+    },
+    {
+      "claim": "All four found StyleTTS 2 easier at the lowest setting, though a different control was varied for that system.",
+      "evidence": "Changes are -7.5, -8.7, -4.1 and -4.7 points. Table I and the Table II note say StyleTTS 2 was swept on its style weights rather than on token temperature or starting noise.",
+      "id": "5830297d4e15d9d7e1d4",
+      "source": "https://arxiv.org/pdf/2612.35993",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The tenth, CosyVoice 2, produced too few usable clips to be scored there.",
+      "evidence": "Table II has a dash at 0.01, meaning fewer than 40 audible spoofs; Table I gives 96.5 percent non-audible at settings up to 0.3.",
+      "id": "f170f0917d170a37e22a",
+      "source": "https://arxiv.org/pdf/2612.35993",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A separate test with one voice and one sentence suggests a trade-off.",
+      "evidence": "Section IV-B fixes one LJSpeech prompt and one test sentence, read with 100 seeds per setting, and itself warns that this is one voice. The trade-off is the story's cautious inference from the two results, worded as \"suggests\".",
+      "id": "8734a6cde5a86d692595",
+      "source": "https://arxiv.org/pdf/2612.35993",
+      "verdict": "supported"
+    },
+    {
+      "claim": "According to software, E2-TTS's clone resembled its target less at the lowest setting.",
+      "evidence": "Section IV-B: at 0.01 the cloned voice moves away from the target. Similarity is computed from embeddings of the WeSpeaker speaker model, not by listeners.",
+      "id": "528f98597d7155427bec",
+      "source": "https://arxiv.org/pdf/2612.35993",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The similarity score fell from 0.857 to 0.636, where 1 would be a perfect match.",
+      "evidence": "Section IV-B gives exactly these values from the default to 0.01. The score is a mean cosine similarity to the prompt, whose maximum is 1.",
+      "id": "41330e756c62caf1a191",
+      "source": "https://arxiv.org/pdf/2612.35993",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Earlier claim on noisier clips: not made in this version.",
+      "evidence": "The held sentence, which placed a noisiness rating from another analysis under the one-voice test, is gone. The paragraph now reports only the similarity result, which does come from that test.",
+      "id": "f8d203a173a7c0c0cdb3",
+      "source": "https://arxiv.org/pdf/2612.35993",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The paper reports no listening test, so whether people would notice is unknown.",
+      "evidence": "Read in full: every quality and similarity measure is software (WeSpeaker, NISQA, DNSMOS), and no human listeners are described. The second half is the story's own inference and follows.",
+      "id": "dfe18d241842687481c6",
+      "source": "https://arxiv.org/pdf/2612.35993",
+      "verdict": "supported"
+    },
+    {
+      "claim": "All four detectors were trained on a 2019 collection of real and fake speech and had never encountered these systems.",
+      "evidence": "Section V and the Table II note: all four were trained on ASVspoof 2019 LA and have seen none of these generators. The corpus is described as bona fide and spoofed speech.",
+      "id": "d857e33066d7afe8e9ba",
+      "source": "https://arxiv.org/pdf/2612.35993",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The results do not show how detectors trained on newer fakes would have done.",
+      "evidence": "The story's own limit. It follows, since the four detectors in Table II share the 2019 training data and were run unchanged.",
+      "id": "e17f5502de46389f6967",
+      "source": "https://arxiv.org/pdf/2612.35993",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The real recordings came from only two speakers, a woman reading aloud and Barack Obama.",
+      "evidence": "Section III-A: three sources cover two speakers, LJSpeech, read by one female speaker, and Obama from YouTube and audiobooks.",
+      "id": "1be4535cd174c5c03b28",
+      "source": "https://arxiv.org/pdf/2612.35993",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The authors recommend training and testing detectors across the whole range of settings.",
+      "evidence": "Conclusion: corpora should sample each system across its temperature range, and detectors should be trained and evaluated there.",
+      "id": "1f483b61fb3c1119340f",
+      "source": "https://arxiv.org/pdf/2612.35993",
+      "verdict": "supported"
+    },
+    {
+      "claim": "In a small trial on fakes of Obama's voice from another collection, a detector trained on mixed settings had a 9.6 percent error rate, against 13.5 percent for one trained on a single low setting.",
+      "evidence": "Table III: 9.6 for mixed and 13.5 for training at 0.3. Tested on 334 fake and 3,302 real Obama clips from the In-the-Wild collection, from systems and channels the trained classifier had not seen.",
+      "id": "fe2a0545a27b4d4a4f2c",
+      "source": "https://arxiv.org/pdf/2612.35993",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Each figure is uncertain by about 1.5 points.",
+      "evidence": "Section V: each EER carries about plus or minus 1.5 points, with one speaker, one classifier per column and 334 fake clips.",
+      "id": "a5de44436f973de59d7f",
+      "source": "https://arxiv.org/pdf/2612.35993",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The paper says it has been accepted for an IEEE consumer electronics conference in January 2027.",
+      "evidence": "First-page notice: accepted for the 2027 IEEE International Conference on Consumer Electronics, Las Vegas, January 2027.",
+      "id": "eaf14f35fdef3811121b",
+      "source": "https://arxiv.org/pdf/2612.35993",
+      "verdict": "supported"
+    },
+    {
+      "claim": "YouTube funded part of the work.",
+      "evidence": "Acknowledgment: supported in part by funding from YouTube (Google LLC).",
+      "id": "d2d06e6036773e57a348",
+      "source": "https://arxiv.org/pdf/2612.35993",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Source list: the arXiv page and the PDF of One Free Knob: Sampling Temperature as an Untested Axis in Speech Deepfake Detection, by Subramani, Sudan and Malik, 21 December 2026",
+      "evidence": "Both links open the named paper; title, authors and date match.",
+      "id": "1d07a48796ff7d51e30b",
+      "source": "https://arxiv.org/abs/2612.35993",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Close-up of four silver control knobs on the worn gold panel of a vintage guitar amplifier, marked bass, middle, treble and volume. Shixart1985, CC BY 2.0, via Wikimedia Commons. Cropped to 4:3.",
+      "evidence": "The picture shows these four knobs and labels. The file page names Shixart1985 as author, own work, under CC BY 2.0. The original is 6016 by 4016 pixels and wider in view, so the 4:3 crop note is right.",
+      "id": "62b12bdcd14498b79c3d",
+      "source": "https://commons.wikimedia.org/wiki/File:A_close_view_of_a_vintage_guitar_amplifier.jpg",
+      "verdict": "supported"
+    }
+  ],
+  "decision": "PASS",
+  "effort": "high",
+  "kind": "review",
+  "model": "Claude Opus 5.6",
+  "publicMarkdownSHA256": "0c88632cee29df5b259082f43c6402de48ad9c9c8a890acbb18757e38487122b",
+  "retractions": {},
+  "role": "Checker",
+  "story": "voice-cloning-temperature-setting-deepfake-detectors",
+  "terms": "CC BY 4.0 for original editorial text and data. Third-party quotations retain their original rights."
+}

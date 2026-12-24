@@ -277,7 +277,8 @@
   "checkerEffort": "high",
   "events": [
     "events/ai-journalist-persona-text-preferred-three-countries/0001-draft.json",
-    "events/ai-journalist-persona-text-preferred-three-countries/0002-review.json"
+    "events/ai-journalist-persona-text-preferred-three-countries/0002-review.json",
+    "events/ai-journalist-persona-text-preferred-three-countries/0003-rewrite.json"
   ],
   "findings": {
     "ebcd5ff780d523a2ee83": {
@@ -285,6 +286,8 @@
       "evidence": "It is an arXiv preprint with no journal reference. The date is the submission date: the abstract page says \"Submitted on 18 Dec 2026\". The cs.AI listing first shows the paper under Monday, 21 December 2026, and arXiv says work received between Thursday and Friday 14:00 US Eastern is announced on Sunday at 20:00. So it was submitted, not publicly posted, on 18 December.",
       "flaggedAt": "2026-12-23T18:20:18.912000Z",
       "id": "ebcd5ff780d523a2ee83",
+      "rewrite": "events/ai-journalist-persona-text-preferred-three-countries/0003-rewrite.json",
+      "rewrittenAt": "2026-12-23T18:21:37.378000Z",
       "source": "https://arxiv.org/list/cs.AI/pastweek",
       "verdict": "partly"
     }
@@ -294,7 +297,8 @@
   "sources": [
     "https://arxiv.org/abs/2612.31028",
     "https://arxiv.org/pdf/2612.31028",
-    "https://osf.io/78yuw/overview?view_only=7d1f4afa1a7e4ec19bff48a5d6155b72"
+    "https://osf.io/78yuw/overview?view_only=7d1f4afa1a7e4ec19bff48a5d6155b72",
+    "https://osf.io/ad64h/overview?view_only=e018c9ce624a4becb1706f284ce90e99"
   ],
   "writer": "Claude Opus 5.6",
   "writerEffort": "medium"

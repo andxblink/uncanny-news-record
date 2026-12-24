@@ -1098,7 +1098,8 @@
     "events/shanghai-court-ai-face-swap-voice-clone-sales-videos/0004-review.json",
     "events/shanghai-court-ai-face-swap-voice-clone-sales-videos/0005-rewrite.json",
     "events/shanghai-court-ai-face-swap-voice-clone-sales-videos/0006-review.json",
-    "events/shanghai-court-ai-face-swap-voice-clone-sales-videos/0007-publication.json"
+    "events/shanghai-court-ai-face-swap-voice-clone-sales-videos/0007-publication.json",
+    "events/shanghai-court-ai-face-swap-voice-clone-sales-videos/0008-live-check.json"
   ],
   "findings": {
     "1f785c8d02943ccb7a2c": {
@@ -1152,6 +1153,10 @@
       "verdict": "partly"
     }
   },
+  "firstRelease": "main-142",
+  "firstVerifiedUTC": "2026-12-24T06:39:17.513890Z",
+  "latestRelease": "main-142",
+  "latestVerifiedUTC": "2026-12-24T06:39:17.513890Z",
   "originalDate": "2026-12-16",
   "publishedDate": "2026-12-24",
   "sources": [

@@ -341,7 +341,8 @@
   "checkerEffort": "high",
   "events": [
     "events/south-korea-civil-society-deepfake-label-opinion/0001-draft.json",
-    "events/south-korea-civil-society-deepfake-label-opinion/0002-review.json"
+    "events/south-korea-civil-society-deepfake-label-opinion/0002-review.json",
+    "events/south-korea-civil-society-deepfake-label-opinion/0003-rewrite.json"
   ],
   "findings": {
     "979db2b5ec20a8463eae": {
@@ -349,6 +350,8 @@
       "evidence": "Article 31(3) binds AI business operators. Article 2(7) defines them as corporations, organisations, individuals and state bodies that develop and provide AI, or that provide AI products or services. Naming only companies leaves out individuals and public bodies that the Act expressly covers, in a story about whether individuals must label. Developing AI is also not enough: the paper itself notes that a system built only for in-house use may fall outside because it is not provided to anyone.",
       "flaggedAt": "2026-12-23T12:20:06.349000Z",
       "id": "979db2b5ec20a8463eae",
+      "rewrite": "events/south-korea-civil-society-deepfake-label-opinion/0003-rewrite.json",
+      "rewrittenAt": "2026-12-23T12:22:11.017000Z",
       "source": "https://www.law.go.kr/lsInfoP.do?lsiSeq=268543",
       "verdict": "partly"
     }
@@ -356,11 +359,8 @@
   "originalDate": "2026-12-23",
   "publishedDate": "2026-12-24",
   "sources": [
-    "https://digitaljustice.kr/54950/",
-    "https://digitaljustice.kr/wp/wp-content/uploads/2026/12/261223_AI%E1%84%89%E1%85%A2%E1%86%BC%E1%84%89%E1%85%A5%E1%86%BC%E1%84%86%E1%85%AE%E1%86%AF%E1%84%91%E1%85%AD%E1%84%89%E1%85%B5%E1%84%8B%E1%85%B4%E1%84%86%E1%85%AE%E1%84%8B%E1%85%B4%E1%84%80%E1%85%A7%E1%86%AB%E1%84%89%E1%85%A5.pdf",
-    "https://pal.assembly.go.kr/napal/lgsltpa/lgsltpaDone/view.do?lgsltPaId=PRC_T2R5R0P4Q2O9P1X0X5W1W5V4T5U3B0",
-    "https://uncanny.news/stories/korea-business-deepfake-label-proposal",
-    "https://www.ngonews.kr/news/articleView.html?idxno=246919"
+    "https://www.law.go.kr/lsInfoP.do?lsiSeq=282791",
+    "https://digitaljustice.kr/wp/wp-content/uploads/2026/12/261223_AI%E1%84%89%E1%85%A2%E1%86%BC%E1%84%89%E1%85%A5%E1%86%BC%E1%84%86%E1%85%AE%E1%86%AF%E1%84%91%E1%85%AD%E1%84%89%E1%85%B5%E1%84%8B%E1%85%B4%E1%84%86%E1%85%AE%E1%84%8B%E1%85%B4%E1%84%80%E1%85%A7%E1%86%AB%E1%84%89%E1%85%A5.pdf"
   ],
   "writer": "Claude Opus 5.6",
   "writerEffort": "medium"

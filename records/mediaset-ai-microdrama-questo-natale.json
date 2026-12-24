@@ -1,9 +1,358 @@
 {
-  "assessments": [],
-  "events": [
-    "events/mediaset-ai-microdrama-questo-natale/0001-draft.json"
+  "assessments": [
+    {
+      "checkedAt": "2026-12-23T12:20:10.187000Z",
+      "claim": "Mediaset streams a 24-part Christmas romance reported to be made with AI",
+      "evidence": "DavideMaggio counts 24 episodes on Mediaset Infinity and says characters and settings were made with AI. Il Post, Gay.it, Newsroom Italia and Monza-News also report AI production. The title keeps it as reported.",
+      "id": "67075f52b7e92e470042",
+      "source": "https://www.davidemaggio.it/serie-tv/questo-natale-non-mentirmi-il-microdrama-gay-di-mediaset-infinity-usato-e-gia-visto",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T12:20:10.187000Z",
+      "claim": "Il Post says AI made the pictures, voices and script of Questo Natale non mentirmi. Its creator says people did the writing and editing.",
+      "evidence": "The Il Post half holds: it says the series was generated wholly with AI and that writing, voices and images were handed to AI. The creator half is firmer than the source. Tartaglia wrote that there is a lot of human work behind the series, including in writing, scene tests and editing (\"tanto lavoro umano, tra scrittura, prove delle scene e montaggio\"). He did not say that people, rather than AI, did the writing and editing, and the same post says he creates the series entirely with AI.",
+      "id": "754adecef4cb1e1a107d",
+      "source": "https://it.linkedin.com/posts/diegoc-tartaglia_ho-una-cosa-da-raccontarvi-senza-accorgermene-activity-7533886355018235904-Piaq",
+      "verdict": "partly"
+    },
+    {
+      "checkedAt": "2026-12-23T12:20:10.187000Z",
+      "claim": "Publication date 24 December 2026",
+      "evidence": "Planned Berlin release day as given for this check. It falls after the latest cited source, Il Post of 23 December 2026. To be checked again at activation.",
+      "id": "518923022682420a8129",
+      "source": "https://www.ilpost.it/2026/12/23/mediaset-microdrama/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T12:20:10.187000Z",
+      "claim": "Original date 21 December 2026, the start on Mediaset Infinity",
+      "evidence": "Newsroom Italia says the series has been available on Mediaset Infinity since Monday 21 December 2026. The upload time in the episode page data is midnight Italian time on 21 December.",
+      "id": "fdfbc5304d9b42abd84a",
+      "source": "https://newsroom24.it/notizia/2026/12/21/mediaset-infinity-arriva-questo-natale-non-mentirmi-di-cosa-parla-il-nuovo-microdrama",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T12:20:10.187000Z",
+      "claim": "Mediaset Infinity, the streaming service of the Italian broadcaster Mediaset, has put online a Christmas love story in 24 vertical episodes",
+      "evidence": "DavideMaggio says the series has 24 episodes in vertical format on Mediaset Infinity. All 24 episode pages opened on 23 December.",
+      "id": "5c6b35a21ca20c29d761",
+      "source": "https://www.davidemaggio.it/serie-tv/questo-natale-non-mentirmi-il-microdrama-gay-di-mediaset-infinity-usato-e-gia-visto",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T12:20:10.187000Z",
+      "claim": "Episodes of about a minute each",
+      "evidence": "DavideMaggio does say about one minute. The running times in the data of Mediaset's own 24 episode pages are longer: 69 to 135 seconds, 92 seconds on average. Every episode exceeds a minute, ten run 90 seconds or more and three run over two minutes. Il Post says of Mediaset's microdramas in general that episodes last a minute or a little more. \"One to two minutes\" or an attributed figure would fit.",
+      "id": "1573a2569e328b785023",
+      "source": "https://mediasetinfinity.mediaset.it/video-microdrama/questonatalenonmentirmi/episodio-1_F314924001000101",
+      "verdict": "partly"
+    },
+    {
+      "checkedAt": "2026-12-23T12:20:10.187000Z",
+      "claim": "Press reports and the series' creator say it was made with AI.",
+      "evidence": "Tartaglia writes that he creates the Short Club series entirely with AI and names this one as the first. Il Post, Gay.it, DavideMaggio, Newsroom Italia and Monza-News report the same in their own words.",
+      "id": "0cbe731b1dae7102a4d6",
+      "source": "https://it.linkedin.com/posts/diegoc-tartaglia_ho-una-cosa-da-raccontarvi-senza-accorgermene-activity-7533886355018235904-Piaq",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T12:20:10.187000Z",
+      "claim": "The series page did not say so in the text we read on 23 December.",
+      "evidence": "Read on 23 December, as delivered and as rendered. The synopsis, the director line, the episode texts and the footer carry no statement that the series was made with AI.",
+      "id": "179e287a6f5a8b029d76",
+      "source": "https://mediasetinfinity.mediaset.it/microdrama/questonatalenonmentirmi_SE000000002804",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T12:20:10.187000Z",
+      "claim": "Questo Natale non mentirmi is Italian for \"Don't lie to me this Christmas\"",
+      "evidence": "The title on the series page is a negative imperative, do not lie to me, with \"this Christmas\". The translation is faithful.",
+      "id": "08faeeaf865278c562eb",
+      "source": "https://mediasetinfinity.mediaset.it/microdrama/questonatalenonmentirmi_SE000000002804",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T12:20:10.187000Z",
+      "claim": "A microdrama is a serial in very short episodes, made for a phone held upright.",
+      "evidence": "Il Post defines it as a series of very short episodes meant to be watched vertically on a smartphone screen.",
+      "id": "1e696ff6f340cb1fa993",
+      "source": "https://www.ilpost.it/2026/12/23/mediaset-microdrama/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T12:20:10.187000Z",
+      "claim": "Dario spends the holidays in a snowy farmhouse with his boyfriend Luca and meets Marco, the ex who broke his heart.",
+      "evidence": "The series page synopsis has Dario reach a snow-covered farmhouse with boyfriend Luca and find Marco there, the ex who broke his heart.",
+      "id": "ab5ac587a61fc2390101",
+      "source": "https://mediasetinfinity.mediaset.it/microdrama/questonatalenonmentirmi_SE000000002804",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T12:20:10.187000Z",
+      "claim": "It has been free to watch since Monday 21 December, Newsroom Italia reports.",
+      "evidence": "Newsroom Italia says it has been available free of charge on Mediaset Infinity since Monday 21 December 2026.",
+      "id": "c566c2eacfb0d399be6f",
+      "source": "https://newsroom24.it/notizia/2026/12/21/mediaset-infinity-arriva-questo-natale-non-mentirmi-di-cosa-parla-il-nuovo-microdrama",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T12:20:10.187000Z",
+      "claim": "Il Post reported on 23 December that the series was \"generated entirely with artificial intelligence\"",
+      "evidence": "The article of 23 December 2026 says \"è stato generato integralmente con l'intelligenza artificiale\". The translation is faithful and marked as the site's own.",
+      "id": "dc0301c5cbb901661edc",
+      "source": "https://www.ilpost.it/2026/12/23/mediaset-microdrama/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T12:20:10.187000Z",
+      "claim": "Gay.it says the three leading men were generated with AI.",
+      "evidence": "Gay.it says Dario, Luca and Marco, the three protagonists, were generated with artificial intelligence.",
+      "id": "e785e972c5fc785236dc",
+      "source": "https://www.gay.it/tre-ragazzi-gay-serie-mediaset-ia-triangolo",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T12:20:10.187000Z",
+      "claim": "On the voices, DavideMaggio writes that the one speaking \"is a computer, not a real person\".",
+      "evidence": "The original is \"a parlare è un computer, mica una persona reale!\", said while criticising the dialogue and wrong pronunciations. The wording and the context are kept.",
+      "id": "b3bb948aa4d5c3379a34",
+      "source": "https://www.davidemaggio.it/serie-tv/questo-natale-non-mentirmi-il-microdrama-gay-di-mediaset-infinity-usato-e-gia-visto",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T12:20:10.187000Z",
+      "claim": "DavideMaggio is a TV site.",
+      "evidence": "The site covers television: ratings, listings, programme news and series.",
+      "id": "9143dba7fa5c6d49aff5",
+      "source": "https://www.davidemaggio.it/serie-tv/questo-natale-non-mentirmi-il-microdrama-gay-di-mediaset-infinity-usato-e-gia-visto",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T12:20:10.187000Z",
+      "claim": "The creator, Diego C. Tartaglia, opened Short Club, a page for short AI-made series.",
+      "evidence": "He writes that he opened Short Club, a page where he publishes short dramas created with AI. Gay.it and Monza-News also name him as the person behind Short Club and the series.",
+      "id": "cd7528aeae13dbbd1bea",
+      "source": "https://it.linkedin.com/posts/diegoc-tartaglia_ho-una-cosa-da-raccontarvi-senza-accorgermene-activity-7533886355018235904-Piaq",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T12:20:10.187000Z",
+      "claim": "The LinkedIn post is from this month, December 2026.",
+      "evidence": "The page data give a publication time of 2 December 2026.",
+      "id": "5d0987fbe3b12023eecd",
+      "source": "https://it.linkedin.com/posts/diegoc-tartaglia_ho-una-cosa-da-raccontarvi-senza-accorgermene-activity-7533886355018235904-Piaq",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T12:20:10.187000Z",
+      "claim": "He described its shows as \"series in short episodes that I create entirely with artificial intelligence\".",
+      "evidence": "The original is \"serie a episodi brevi che creo interamente con l'intelligenza artificiale\", describing the short dramas published on Short Club. Faithful translation.",
+      "id": "bb3b8905a3e256b1ed40",
+      "source": "https://it.linkedin.com/posts/diegoc-tartaglia_ho-una-cosa-da-raccontarvi-senza-accorgermene-activity-7533886355018235904-Piaq",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T12:20:10.187000Z",
+      "claim": "Questo Natale non mentirmi is Short Club's first.",
+      "evidence": "The post says \"La prima è Questo Natale non mentirmi\" and announces the second short drama for 26 December.",
+      "id": "81da1abadb4ac3623f9e",
+      "source": "https://it.linkedin.com/posts/diegoc-tartaglia_ho-una-cosa-da-raccontarvi-senza-accorgermene-activity-7533886355018235904-Piaq",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T12:20:10.187000Z",
+      "claim": "The accounts differ on how much people did.",
+      "evidence": "The story's own comparison. Il Post says nearly all the work was delegated to AI, writing included, while Tartaglia's post stresses a lot of human work that includes writing.",
+      "id": "6c63eefa8cbc2b1f6a21",
+      "source": "https://www.ilpost.it/2026/12/23/mediaset-microdrama/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T12:20:10.187000Z",
+      "claim": "Il Post says almost all the work was handed to AI: \"from the writing, to the voices, to the images\".",
+      "evidence": "The original is \"delegando all'AI quasi tutto il lavoro: dalla scrittura, alle voci, alle immagini\". Faithful, including the qualifier almost all.",
+      "id": "8be297aab7e440441eef",
+      "source": "https://www.ilpost.it/2026/12/23/mediaset-microdrama/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T12:20:10.187000Z",
+      "claim": "Tartaglia's post says: \"Despite the AI, there is a lot of human work behind it, including writing, scene tests and editing.\"",
+      "evidence": "The original is \"Nonostante l'AI, dietro c'è tanto lavoro umano, tra scrittura, prove delle scene e montaggio.\" Faithful translation.",
+      "id": "da2b59b17d36d29e37e4",
+      "source": "https://it.linkedin.com/posts/diegoc-tartaglia_ho-una-cosa-da-raccontarvi-senza-accorgermene-activity-7533886355018235904-Piaq",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T12:20:10.187000Z",
+      "claim": "We could not establish which description is right.",
+      "evidence": "A stated limit of the story. Neither the Il Post article nor the LinkedIn post documents the production steps, and none of the other cited reports settles it.",
+      "id": "3c5865820810140e1f7a",
+      "source": "https://www.ilpost.it/2026/12/23/mediaset-microdrama/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T12:20:10.187000Z",
+      "claim": "Neither account names the AI tools.",
+      "evidence": "Neither the full text of the LinkedIn post nor that of the Il Post article names a generation tool or model for this series.",
+      "id": "6d6edd82acd23c31218a",
+      "source": "https://it.linkedin.com/posts/diegoc-tartaglia_ho-una-cosa-da-raccontarvi-senza-accorgermene-activity-7533886355018235904-Piaq",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T12:20:10.187000Z",
+      "claim": "The text of the series page and of four episode pages, including the first and the last, did not say that the series was made with AI.",
+      "evidence": "This check read the series page and all 24 episode pages on 23 December. None contains a statement that the series was made with AI.",
+      "id": "698e962bdb798c6ac606",
+      "source": "https://mediasetinfinity.mediaset.it/video-microdrama/questonatalenonmentirmi/episodio-24_F314924001002401",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T12:20:10.187000Z",
+      "claim": "The series page lists the director as \"Non Dichiarata\", or \"not declared\".",
+      "evidence": "The page reads \"Regia: Non Dichiarata.\" Regia is the directing credit and the translation is right.",
+      "id": "a1c5550be4d842d9d924",
+      "source": "https://mediasetinfinity.mediaset.it/microdrama/questonatalenonmentirmi_SE000000002804",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T12:20:10.187000Z",
+      "claim": "AI does appear in the copyright notice, which forbids using Mediaset's content to train generative AI.",
+      "evidence": "The footer prohibits any use of transmitted or reproduced content for training generative AI systems. It is the only mention of AI found in the text.",
+      "id": "139b8f67aab9c98c0498",
+      "source": "https://mediasetinfinity.mediaset.it/microdrama/questonatalenonmentirmi_SE000000002804",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T12:20:10.187000Z",
+      "claim": "The finding covers the page text only. No video loaded from outside Italy, so it is not known whether a notice appears in the episodes themselves.",
+      "evidence": "Opened from Germany on 23 December, the episode page showed a notice about Mediaset's international channel for viewers outside Italy and no video element. The limit is stated correctly.",
+      "id": "572aef88d7b83e477dd4",
+      "source": "https://mediasetinfinity.mediaset.it/video-microdrama/questonatalenonmentirmi/episodio-1_F314924001000101",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T12:20:10.187000Z",
+      "claim": "Gay.it reports that a promotional video on Mediaset Infinity's Instagram profile carries the small text \"AI Generated\" at the bottom left.",
+      "evidence": "Gay.it describes a video on the platform's official Instagram profile and says small text reading \"AI Generated\" appears at the bottom left during the scenes of the promo.",
+      "id": "27db2d4c4bed842e8bc5",
+      "source": "https://www.gay.it/tre-ragazzi-gay-serie-mediaset-ia-triangolo",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T12:20:10.187000Z",
+      "claim": "We did not open Instagram to check.",
+      "evidence": "The story states this limit openly and attributes the label to Gay.it alone. Instagram was not opened for this check either.",
+      "id": "60bcb04b113215353d30",
+      "source": "https://www.gay.it/tre-ragazzi-gay-serie-mediaset-ia-triangolo",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T12:20:10.187000Z",
+      "claim": "DavideMaggio reports that Short Club had been publishing the series on its own social channels since 1 December, with the ending planned for 24 December.",
+      "evidence": "DavideMaggio says it was already published on Short Club's social channels from 1 December, with the conclusion planned for 24 December. Newsroom Italia gives the same start and a finale on Christmas Eve.",
+      "id": "80210b15b7433e6c4e40",
+      "source": "https://www.davidemaggio.it/serie-tv/questo-natale-non-mentirmi-il-microdrama-gay-di-mediaset-infinity-usato-e-gia-visto",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T12:20:10.187000Z",
+      "claim": "Mediaset Infinity put up all the episodes at once.",
+      "evidence": "DavideMaggio contrasts the daily social release with Mediaset Infinity, which uploaded all the episodes. All 24 pages carry the same upload time.",
+      "id": "f9e5e325cfbce17451c7",
+      "source": "https://www.davidemaggio.it/serie-tv/questo-natale-non-mentirmi-il-microdrama-gay-di-mediaset-infinity-usato-e-gia-visto",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T12:20:10.187000Z",
+      "claim": "Whether Mediaset helped produce the series or acquired it for distribution has not been made clear, according to the local news site Monza-News.",
+      "evidence": "Monza-News says it has not been clarified whether Mediaset took part in the production or acquired the project to distribute it on its platform.",
+      "id": "00ac579525e8b13d8800",
+      "source": "https://www.monza-news.it/news/257904512518/mediaset-la-serie-di-natale-con-l-ia-fa-discutere",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T12:20:10.187000Z",
+      "claim": "A viewer who starts from the series page may not learn there that the characters are reported to be synthetic.",
+      "evidence": "The story's own inference, worded with may. It follows from the series page text, which has no AI statement, and from the reports that the characters are AI-made.",
+      "id": "6749e3cce2de56a284f2",
+      "source": "https://mediasetinfinity.mediaset.it/microdrama/questonatalenonmentirmi_SE000000002804",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T12:20:10.187000Z",
+      "claim": "The reported Instagram label would reach only people who see that video.",
+      "evidence": "The story's own inference about one label in one video, kept as reported. It does not claim that no other notice exists.",
+      "id": "34d00de716cec17e25db",
+      "source": "https://www.gay.it/tre-ragazzi-gay-serie-mediaset-ia-triangolo",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T12:20:10.187000Z",
+      "claim": "Broadcasters elsewhere are trying the format too",
+      "evidence": "The only example given is Media24. The linked page calls it a South African media group and a news publisher that runs the series on its news site Netwerk24, not a broadcaster, and the same sentence of this story calls it a publisher. One media group does not support the plural \"broadcasters\". \"A media group elsewhere is trying the format too\" would fit.",
+      "id": "76529a75086dd2fb27f7",
+      "source": "https://uncanny.news/stories/media24-ai-microdrama-die-losskakel",
+      "verdict": "partly"
+    },
+    {
+      "checkedAt": "2026-12-23T12:20:10.187000Z",
+      "claim": "We reported this week on an Afrikaans microdrama from South Africa's Media24, where the publisher's own news site said that the characters were generated with AI.",
+      "evidence": "The live page is dated 22 December 2026, in the same week as the planned release. It quotes Netwerk24, Media24's news site, saying that characters and surroundings were generated with AI.",
+      "id": "3c35afe027175f2e4a9b",
+      "source": "https://uncanny.news/stories/media24-ai-microdrama-die-losskakel",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T12:20:10.187000Z",
+      "claim": "The source list names each page with publisher, title and date.",
+      "evidence": "All listed pages opened and match their publisher and date: Gay.it and Newsroom Italia 21 December, DavideMaggio and Monza-News 22 December, Il Post 23 December, LinkedIn December 2026. The Newsroom Italia headline is shortened and the Monza-News title is the page title.",
+      "id": "87bc8fd046d817bd5f98",
+      "source": "https://www.monza-news.it/news/257904512518/mediaset-la-serie-di-natale-con-l-ia-fa-discutere",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T12:20:10.187000Z",
+      "claim": "Photo of a hand in a dark pinstriped sleeve holding a smartphone upright, screen dark, before a bright window with a curtain. Credit: Nenad Stojkovic, CC BY 2.0, via Wikimedia Commons. Cropped to 4:3.",
+      "evidence": "The image matches the alt text and is a 4:3 crop of the portrait original. The Commons page names Nenad Stojkovic and CC BY 2.0.",
+      "id": "2a96eccc6b449d170732",
+      "source": "https://commons.wikimedia.org/wiki/File:Close-up_of_a_woman_holding_a_mobile_phone._(51634339530).jpg",
+      "verdict": "supported"
+    }
   ],
-  "findings": {},
+  "checker": "Claude Opus 5.6",
+  "checkerEffort": "high",
+  "events": [
+    "events/mediaset-ai-microdrama-questo-natale/0001-draft.json",
+    "events/mediaset-ai-microdrama-questo-natale/0002-review.json"
+  ],
+  "findings": {
+    "1573a2569e328b785023": {
+      "claim": "Episodes of about a minute each",
+      "evidence": "DavideMaggio does say about one minute. The running times in the data of Mediaset's own 24 episode pages are longer: 69 to 135 seconds, 92 seconds on average. Every episode exceeds a minute, ten run 90 seconds or more and three run over two minutes. Il Post says of Mediaset's microdramas in general that episodes last a minute or a little more. \"One to two minutes\" or an attributed figure would fit.",
+      "flaggedAt": "2026-12-23T12:20:10.187000Z",
+      "id": "1573a2569e328b785023",
+      "source": "https://mediasetinfinity.mediaset.it/video-microdrama/questonatalenonmentirmi/episodio-1_F314924001000101",
+      "verdict": "partly"
+    },
+    "754adecef4cb1e1a107d": {
+      "claim": "Il Post says AI made the pictures, voices and script of Questo Natale non mentirmi. Its creator says people did the writing and editing.",
+      "evidence": "The Il Post half holds: it says the series was generated wholly with AI and that writing, voices and images were handed to AI. The creator half is firmer than the source. Tartaglia wrote that there is a lot of human work behind the series, including in writing, scene tests and editing (\"tanto lavoro umano, tra scrittura, prove delle scene e montaggio\"). He did not say that people, rather than AI, did the writing and editing, and the same post says he creates the series entirely with AI.",
+      "flaggedAt": "2026-12-23T12:20:10.187000Z",
+      "id": "754adecef4cb1e1a107d",
+      "source": "https://it.linkedin.com/posts/diegoc-tartaglia_ho-una-cosa-da-raccontarvi-senza-accorgermene-activity-7533886355018235904-Piaq",
+      "verdict": "partly"
+    },
+    "76529a75086dd2fb27f7": {
+      "claim": "Broadcasters elsewhere are trying the format too",
+      "evidence": "The only example given is Media24. The linked page calls it a South African media group and a news publisher that runs the series on its news site Netwerk24, not a broadcaster, and the same sentence of this story calls it a publisher. One media group does not support the plural \"broadcasters\". \"A media group elsewhere is trying the format too\" would fit.",
+      "flaggedAt": "2026-12-23T12:20:10.187000Z",
+      "id": "76529a75086dd2fb27f7",
+      "source": "https://uncanny.news/stories/media24-ai-microdrama-die-losskakel",
+      "verdict": "partly"
+    }
+  },
   "originalDate": "2026-12-21",
   "publishedDate": "2026-12-24",
   "sources": [

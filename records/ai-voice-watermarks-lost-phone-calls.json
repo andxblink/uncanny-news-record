@@ -1,7 +1,323 @@
 {
-  "assessments": [],
+  "assessments": [
+    {
+      "checkedAt": "2026-12-23T18:20:31.428000Z",
+      "claim": "Detectors often miss AI voice watermarks after simulated phone calls",
+      "evidence": "At default rules AudioSeal and WavMark miss most marks after the AMR codecs, and every watermark except CRAW is missed in most clips after the mobile, G.711, mobile chain (Table 3). All paths were simulated offline. 'Often' fits: single codecs left Perth and AWARE mostly detectable, and the text says so.",
+      "id": "5ee07b7fc62474cff5ac",
+      "source": "https://arxiv.org/pdf/2612.29798",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T18:20:31.428000Z",
+      "claim": "A preprint by Meta authors simulated phone calls offline and made no real ones. No watermark it scored met its targets on all eight mobile paths.",
+      "evidence": "The paper says it ran no live calls and used offline profiles. Table 7 marks every configuration it scored as not passing across four core mobile profiles and their four speech-enhancement variants. 'It scored' leaves room for WavMark, which was excluded. All five authors list addresses at Meta's domain.",
+      "id": "f22dc167f4030ff23076",
+      "source": "https://arxiv.org/pdf/2612.29798",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T18:20:31.428000Z",
+      "claim": "pubDate 2026-12-24",
+      "evidence": "Planned Berlin release day, taken as given. It falls after the preprint's submission on 17 December 2026.",
+      "id": "874bc73778c74398b9a9",
+      "source": "https://arxiv.org/abs/2612.29798",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T18:20:31.428000Z",
+      "claim": "originalDate 2026-12-17",
+      "evidence": "arXiv's submission history gives version 1 as Thursday 17 December 2026, 23:59 UTC. The PDF carries the same date.",
+      "id": "a21faa4eff2957a72f0b",
+      "source": "https://arxiv.org/abs/2612.29798",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T18:20:31.428000Z",
+      "claim": "A hidden mark meant to show that a voice is made by AI can be hard to find once the speech has been through a phone network's compression.",
+      "evidence": "The abstract and conclusion say a callee cannot assume that an embedded watermark is still detectable after telephone codecs. The story says 'can be', which fits the mixed results.",
+      "id": "57e4627ba5f9da6ef16c",
+      "source": "https://arxiv.org/pdf/2612.29798",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T18:20:31.428000Z",
+      "claim": "A preprint by five authors with Meta e-mail addresses, submitted to arXiv on 17 December.",
+      "evidence": "The title page lists Luo, Zhang, Zhou, Ma and Wang, each with an address at Meta's domain. arXiv records submission on 17 December 2026.",
+      "id": "db117dda964e3110daf3",
+      "source": "https://arxiv.org/pdf/2612.29798",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T18:20:31.428000Z",
+      "claim": "Every call was simulated on computers: the authors made no real calls and tested no carrier's network.",
+      "evidence": "Section 2.3 says no live calls were run and no carrier network was measured. Appendix B repeats it.",
+      "id": "a2d9d214c93abaabeec6",
+      "source": "https://arxiv.org/pdf/2612.29798",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T18:20:31.428000Z",
+      "claim": "An audio watermark is a faint pattern added to speech. People are not meant to hear it, but software called a detector can find it. A company could mark its AI phone agent's voice so that software at the other end recognises it.",
+      "evidence": "The paper describes vendors embedding inaudible watermarks in agent speech, a detector that returns a score, and a check on the receiving side. The plain-language version is accurate.",
+      "id": "6a53a5094efe56afed2a",
+      "source": "https://arxiv.org/pdf/2612.29798",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T18:20:31.428000Z",
+      "claim": "A codec, the software that compresses a call, may send a short description of the speech, from which the other end rebuilds the voice. The mark has to survive that.",
+      "evidence": "Section 2.1 says a phone codec can send a description of the speech instead of its samples, that the decoder reconstructs the speech, and that a mark must survive this. 'May' is right, because G.711 codes the waveform itself.",
+      "id": "7367675ad88f314720eb",
+      "source": "https://arxiv.org/pdf/2612.29798",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T18:20:31.428000Z",
+      "claim": "The authors tested seven versions of six published watermarks: AudioSeal (two versions), Perth, AWARE, WavMark, Timbre and CRAW.",
+      "evidence": "The paper evaluates seven released configurations from six families. Table 1 lists the same names, with a base and a streaming AudioSeal. SilentCipher failed a control and was dropped.",
+      "id": "0ae6b6f5dd5be7752b53",
+      "source": "https://arxiv.org/pdf/2612.29798",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T18:20:31.428000Z",
+      "claim": "For the main test, they added the marks to 300 clips of people reading audiobooks.",
+      "evidence": "The appraisal split has 300 marked LibriSpeech utterances, which the paper calls human audiobook speech.",
+      "id": "bcbbc8795cc02f99ee8c",
+      "source": "https://arxiv.org/pdf/2612.29798",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T18:20:31.428000Z",
+      "claim": "Tests with three AI voice generators showed broadly the same pattern.",
+      "evidence": "Section 4.1 repeats the test with Chatterbox, CosyVoice 2 and F5-TTS and says the main pattern carries over, although some paths were markedly harder for synthetic speech. 'Broadly' covers that.",
+      "id": "b56357d2d306165db01e",
+      "source": "https://arxiv.org/pdf/2612.29798",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T18:20:31.428000Z",
+      "claim": "With the detectors' usual settings, the standard AudioSeal was found in all 300 clips before compression, but in 12 after one common mobile codec, AMR-NB.",
+      "evidence": "Table 3 gives base AudioSeal 300 on the uncompressed control and 12 after AMR-NB at the default rule. The paper says handsets for voice over LTE must support AMR-NB, which supports 'common'.",
+      "id": "92340bf1729983db4792",
+      "source": "https://arxiv.org/pdf/2612.29798",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T18:20:31.428000Z",
+      "claim": "Perth was still found in 250 and AWARE in 225.",
+      "evidence": "Table 3, AMR-NB column: Perth 250 and AWARE 225 of 300, reported by the paper as default-rule results. For Perth the paper notes that no whole-clip rule is released, so the authors fixed one in advance.",
+      "id": "575be638be85f9fd6db0",
+      "source": "https://arxiv.org/pdf/2612.29798",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T18:20:31.428000Z",
+      "claim": "A harder path compressed the speech for a mobile network, converted it to the landline format G.711 and compressed it again. There, Perth was found in 111 clips, AWARE in 60 and AudioSeal in none.",
+      "evidence": "Profile P4a in Table 2 is AMR-NB, G.711, AMR-NB. Table 3 gives Perth 111, AWARE 60 and both AudioSeal versions 0 of 300. The abstract calls G.711 the landline codec.",
+      "id": "47bd130f2050b7355db9",
+      "source": "https://arxiv.org/pdf/2612.29798",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T18:20:31.428000Z",
+      "claim": "The authors found no public figures on how often that happens.",
+      "evidence": "Section 9 says the authors found no public measurement of how many calls are actually transcoded.",
+      "id": "b822484365d080a5080e",
+      "source": "https://arxiv.org/pdf/2612.29798",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T18:20:31.428000Z",
+      "claim": "On that path, CRAW was still found in 294, but software rated its sound quality lowest of all. No listeners were asked.",
+      "evidence": "Table 3 gives CRAW 294 after the chain. Table 11 gives default CRAW the lowest median on all four software measures, taken on marked speech against its source. The paper says it used objective metrics only and ran no listening test.",
+      "id": "c98a83724d6c9daf4fd7",
+      "source": "https://arxiv.org/pdf/2612.29798",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T18:20:31.428000Z",
+      "claim": "The authors set targets in advance: sound quality close to AudioSeal's, at least 90 percent of marks found, and at most one false alarm in 5,559 unmarked human clips.",
+      "evidence": "The pre-registered check in Section 5 compares quality with AudioSeal's default, asks for at least ninety percent detection and allows at most one false accept among 5,559 human utterances on each profile.",
+      "id": "faca089a531e2f5155c0",
+      "source": "https://arxiv.org/pdf/2612.29798",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T18:20:31.428000Z",
+      "claim": "No version met all three on all eight mobile paths.",
+      "evidence": "Section 5 and Table 7 say no configuration passes on the eight mobile profiles. The next sentence of the story states that WavMark was outside this check.",
+      "id": "fad5a92240af440f0bc6",
+      "source": "https://arxiv.org/pdf/2612.29798",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T18:20:31.428000Z",
+      "claim": "CRAW and Timbre failed on quality, and WavMark was left out of this check.",
+      "evidence": "Table 7 says neither CRAW nor Timbre has a setting that meets the quality condition. WavMark was excluded by the pre-registration, because its unmarked clips were only a subset. The story gives no reason and implies none.",
+      "id": "ba7b3928a132b133f1ca",
+      "source": "https://arxiv.org/pdf/2612.29798",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T18:20:31.428000Z",
+      "claim": "Some marks survived but were missed.",
+      "evidence": "The abstract and Section 6 say delay and thresholds set on clean audio make detectors reject marks that are still present.",
+      "id": "ecb9a25e91943529b2be",
+      "source": "https://arxiv.org/pdf/2612.29798",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T18:20:31.428000Z",
+      "claim": "Two of the codecs delay the sound by a few thousandths of a second, which threw AudioSeal's detector out of step.",
+      "evidence": "Section 6.1 measures 95 samples (5.9 ms) after AMR-WB and 79 samples after AMR-NB, about 4.9 ms at 16 kHz. Correcting the delay restored much of AudioSeal's detection. EVS added none.",
+      "id": "3455ed24ce487a3ead08",
+      "source": "https://arxiv.org/pdf/2612.29798",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T18:20:31.428000Z",
+      "claim": "The other cause was the detection threshold: the score a clip must reach before the detector reports a mark. A threshold set on clean audio can be too strict for phone audio.",
+      "evidence": "Section 6.2 shows most AudioSeal scores after EVS falling below the shipped threshold although marked and unmarked speech remain separable. The paper names delay and clean-audio thresholds as the two verifier-side causes.",
+      "id": "325c3a5f2ab13be33bcd",
+      "source": "https://arxiv.org/pdf/2612.29798",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T18:20:31.428000Z",
+      "claim": "With a threshold set on phone audio and a search for the right starting point, AudioSeal's result after AMR-NB rose from 12 to 296 of 300.",
+      "evidence": "Table 3 gives 12 at the default rule. Table 6, AudioSeal with offset search and a threshold from human speech on the same path, gives 296.",
+      "id": "db2ce15039a4fc8c785c",
+      "source": "https://arxiv.org/pdf/2612.29798",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T18:20:31.428000Z",
+      "claim": "It also raised seven false alarms, more than the target allowed.",
+      "evidence": "The same cell of Table 6 shows 7 false accepts among 5,559 human utterances. The target allowed one.",
+      "id": "b9b43d6d96a204c7cf11",
+      "source": "https://arxiv.org/pdf/2612.29798",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T18:20:31.428000Z",
+      "claim": "On the harder path, it found only 128 marks.",
+      "evidence": "Table 6 gives 128 of 300 after AMR-NB, G.711 and AMR-NB with the same search and calibration.",
+      "id": "f446d3845155dc45e96e",
+      "source": "https://arxiv.org/pdf/2612.29798",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T18:20:31.428000Z",
+      "claim": "These thresholds assume that the detector knows which path a call took.",
+      "evidence": "Section 5 says calibrating on the same profile assumes the verifier knows the path, and Section 9 repeats this limit.",
+      "id": "fe594409580bcf29c737",
+      "source": "https://arxiv.org/pdf/2612.29798",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T18:20:31.428000Z",
+      "claim": "AudioSeal also comes from Meta: its 2024 paper names researchers at the company's FAIR lab.",
+      "evidence": "The AudioSeal paper lists FAIR, Meta as an affiliation of four of its six authors, and its code sits in Meta's research repository.",
+      "id": "8349c3ed09fea9430b48",
+      "source": "https://arxiv.org/pdf/2401.17264",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T18:20:31.428000Z",
+      "claim": "None of its authors wrote the new study, which does not mention the connection.",
+      "evidence": "The two author lists share no name. A search of the preprint's full text finds Meta only in the title-page addresses. AudioSeal is cited without saying who made it.",
+      "id": "b29cc377102ab273d824",
+      "source": "https://arxiv.org/pdf/2612.29798",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T18:20:31.428000Z",
+      "claim": "Also on 17 December, the voice company Deepgram announced a watermark made with a firm called DeepMark.",
+      "evidence": "The post is dated 17 December 2026 and describes a partnership with DeepMark to embed an inaudible watermark in Deepgram's text-to-speech models.",
+      "id": "7df1b8069132112e408e",
+      "source": "https://deepgram.com/blog/deepgram-deepmark-flux-tts-watermarking",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T18:20:31.428000Z",
+      "claim": "It says the mark is tested to stay detectable after the landline format G.711, among other changes.",
+      "evidence": "Deepgram says the mark is tested to stay detectable after resampling to 8 kHz, G.711 mu-law encoding and background noise. The story attributes this to the company.",
+      "id": "8eefdbf8b7d72a167659",
+      "source": "https://deepgram.com/blog/deepgram-deepmark-flux-tts-watermarking",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T18:20:31.428000Z",
+      "claim": "The preprint did not test Deepgram's product.",
+      "evidence": "Deepgram appears nowhere in the paper. Its scope section says it tested open releases and not closed systems.",
+      "id": "5b327f858e4be202d633",
+      "source": "https://arxiv.org/pdf/2612.29798",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T18:20:31.428000Z",
+      "claim": "It did test AWARE, a published DeepMark method, which was found in all 300 clips after G.711 alone.",
+      "evidence": "Table 3, column C1b (G.711 alone), gives AWARE 300 of 300 at the default rule.",
+      "id": "40c1f592202b72d5e6b7",
+      "source": "https://arxiv.org/pdf/2612.29798",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T18:20:31.428000Z",
+      "claim": "AWARE is a published DeepMark method.",
+      "evidence": "The AWARE paper's title page gives DeepMark as the authors' affiliation, and its code is published under DeepMark's name.",
+      "id": "c0df405f93da2fa6b5d0",
+      "source": "https://arxiv.org/pdf/2510.17512",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T18:20:31.428000Z",
+      "claim": "Deepgram's post does not mention mobile codecs or AWARE.",
+      "evidence": "A search of the whole page finds no AWARE, AMR, EVS, mobile, cellular or VoLTE. The only codec it names is G.711.",
+      "id": "f7a1f64b4cc0e280efc0",
+      "source": "https://deepgram.com/blog/deepgram-deepmark-flux-tts-watermarking",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T18:20:31.428000Z",
+      "claim": "A missing mark does not show that a caller is human, the authors write.",
+      "evidence": "Section 2.3 says a missing mark does not show that the caller is human.",
+      "id": "296f4ad1a1b7f31fc9e9",
+      "source": "https://arxiv.org/pdf/2612.29798",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T18:20:31.428000Z",
+      "claim": "Nor does a detected mark prove who made the audio: the tools that add these marks are public.",
+      "evidence": "Section 2.3 says the embedders studied are public and that a positive decision is not proof of who created the audio.",
+      "id": "371befe680262b18b749",
+      "source": "https://arxiv.org/pdf/2612.29798",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T18:20:31.428000Z",
+      "claim": "Four sources with their publishers, titles and dates: 17 December 2026, 17 December 2026, version of 6 June 2024, version of 16 March 2026.",
+      "evidence": "All four links open the named documents. The titles match the PDFs and the Deepgram headline. The AudioSeal PDF is version 2 of 6 June 2024 and the AWARE PDF is version 2 of 16 March 2026.",
+      "id": "597339a8f404eeee825c",
+      "source": "https://arxiv.org/pdf/2510.17512",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T18:20:31.428000Z",
+      "claim": "A man seen from behind in a baseball cap holds the black receiver of a public telephone to his left ear, in black and white. Wilfredo Rodríguez (Wilfredor), CC0, via Wikimedia Commons. Cropped to 4:3.",
+      "evidence": "The picture matches the alt text. The face is turned away and only the edge of the jaw shows, so the man is not recognisable from it. The file page names the same author and CC0 and shows a row of pay phones. The site's version is a 4:3 crop of that photograph.",
+      "id": "685814ac1de38570d2a0",
+      "source": "https://commons.wikimedia.org/wiki/File:Man_talking_on_the_phone_in_Montr%C3%A9al-Pierre_Elliott_Trudeau_International_Airport_006.jpg",
+      "verdict": "supported"
+    }
+  ],
+  "checker": "Claude Opus 5.6",
+  "checkerEffort": "high",
   "events": [
-    "events/ai-voice-watermarks-lost-phone-calls/0001-draft.json"
+    "events/ai-voice-watermarks-lost-phone-calls/0001-draft.json",
+    "events/ai-voice-watermarks-lost-phone-calls/0002-review.json"
   ],
   "findings": {},
   "originalDate": "2026-12-17",

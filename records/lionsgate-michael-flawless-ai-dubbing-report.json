@@ -633,7 +633,8 @@
     "events/lionsgate-michael-flawless-ai-dubbing-report/0003-publication.json",
     "events/lionsgate-michael-flawless-ai-dubbing-report/0004-live-check.json",
     "events/lionsgate-michael-flawless-ai-dubbing-report/0005-rewrite.json",
-    "events/lionsgate-michael-flawless-ai-dubbing-report/0006-review.json"
+    "events/lionsgate-michael-flawless-ai-dubbing-report/0006-review.json",
+    "events/lionsgate-michael-flawless-ai-dubbing-report/0007-rewrite.json"
   ],
   "findings": {
     "977f326e7ce3e6123e94": {
@@ -641,6 +642,8 @@
       "evidence": "The date, the Variety report and the two added statements are right, and 'more than two dozen' can be read as higher than 'around two dozen'. But only the founders' statement is about the sale. Deadline gives 'burning through cash' and 'not delivering on its plans' as the investor's reasons for declining to put in more money, before the sale. Neither publication quotes the investor's side on the sale in these words, so 'statements from both sides on the sale' is not accurate.",
       "flaggedAt": "2026-12-23T06:38:50.415000Z",
       "id": "977f326e7ce3e6123e94",
+      "rewrite": "events/lionsgate-michael-flawless-ai-dubbing-report/0007-rewrite.json",
+      "rewrittenAt": "2026-12-23T06:43:47.707000Z",
       "source": "https://deadline.com/2026/12/inside-flawless-ai-folding-michael-1237253057/",
       "verdict": "partly"
     }
@@ -652,11 +655,10 @@
   "originalDate": "2026-12-22",
   "publishedDate": "2026-12-23",
   "sources": [
-    "https://variety.com/2026/film/news/lionsgate-used-flawless-ai-redub-michael-third-act-retooled-1236983055/",
     "https://deadline.com/2026/12/lionsgate-ai-dubbing-michael-third-act-junked-1237255585/",
     "https://deadline.com/2026/12/inside-flawless-ai-folding-michael-1237253057/",
-    "https://find-and-update.company-information.service.gov.uk/company/12603251/filing-history",
-    "https://www.sagaftra.org/files/sa_documents/DigitalReplicas.pdf"
+    "https://variety.com/2026/film/news/lionsgate-used-flawless-ai-redub-michael-third-act-retooled-1236983055/",
+    "https://find-and-update.company-information.service.gov.uk/company/12603251/filing-history"
   ],
   "writer": "Claude Opus 5.6",
   "writerEffort": "medium"

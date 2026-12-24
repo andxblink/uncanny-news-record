@@ -6,9 +6,9 @@ The film studio Lionsgate used artificial intelligence to change what actors app
 
 The studio has not confirmed this. Lionsgate declined to comment, and representatives of director Antoine Fuqua did not respond, according to Deadline. The publication says two former Flawless employees confirmed that the company worked on the film.
 
-[Variety reported the same day](https://variety.com/2026/film/news/lionsgate-used-flawless-ai-redub-michael-third-act-retooled-1236983055/), citing an unnamed person "familiar with the matter", that Flawless worked on more than two dozen shots in the film's first two acts. It also says the company was not credited, but does not mention the cast's consent. Lionsgate declined to comment to Variety too.
+[Variety reported the same day](https://variety.com/2026/film/news/lionsgate-used-flawless-ai-redub-michael-third-act-retooled-1236983055/), citing an unnamed person "familiar with the matter", that Flawless worked on more than two dozen shots in the film's first two acts. It also says the company was not credited, but does not mention the cast's consent.
 
-*Updated, 24 December 2026: Added Variety's report, with its higher count of shots, and statements from both sides on the sale of Flawless's software.*
+*Updated, 24 December 2026: Added Variety's report and statements from the founders and the largest investor on the end of Flawless.*
 
 ## New words, same footage
 
@@ -30,9 +30,9 @@ The film may not be a rare case. [In a second report](https://deadline.com/2026/
 
 Flawless Holdings Limited, the British parent company, went into administration on 13 October. This is a UK procedure in which outside specialists take control of a company that cannot pay its debts. Its intellectual property, meaning the rights to its technology, was sold the same day.
 
-The administrators' report, filed on 2 November and listed in the [Companies House filing history](https://find-and-update.company-information.service.gov.uk/company/12603251/filing-history), names the buyer as TBellScout UK Limited. It paid £1 and took on about £1.6 million that Flawless owed to a lender. Deadline reports that nearly 80 people lost their jobs, and that a small number of employees moved to the buyer to maintain existing contracts.
+The administrators' report, filed on 2 November and listed in the [Companies House filing history](https://find-and-update.company-information.service.gov.uk/company/12603251/filing-history), names the buyer as TBellScout UK Limited. It paid £1 and took on about £1.6 million that Flawless owed to a lender. Deadline says nearly 80 people lost their jobs.
 
-The two sides describe the end differently. A spokesperson for the founders, Scott Mann and Nick Lynes, [told Variety](https://variety.com/2026/film/news/lionsgate-used-flawless-ai-redub-michael-third-act-retooled-1236983055/) that "conflicting views over the future of the company ultimately led to the hostile sale of its software without the consent of the artists and filmmakers who built it". A spokesperson for the investment firm of Anthony Clake, the largest investor, [told Deadline](https://deadline.com/2026/12/inside-flawless-ai-folding-michael-1237253057/) that Flawless was "burning through cash" and "not delivering on its plans".
+A spokesperson for the founders, Scott Mann and Nick Lynes, [told Variety](https://variety.com/2026/film/news/lionsgate-used-flawless-ai-redub-michael-third-act-retooled-1236983055/) that "conflicting views over the future of the company ultimately led to the hostile sale of its software without the consent of the artists and filmmakers who built it". They consider it hostile because ACG, the firm of largest investor Anthony Clake, now owns a quarter of the buyer, [Deadline reports](https://deadline.com/2026/12/inside-flawless-ai-folding-michael-1237253057/). The administrators' report [lists ACG](https://find-and-update.company-information.service.gov.uk/company/12603251/filing-history) as a shareholder of the buyer. ACG had earlier declined to put in more money because Flawless was "burning through cash" and "not delivering on its plans", its spokesperson told Deadline.
 
 ## Sources
 

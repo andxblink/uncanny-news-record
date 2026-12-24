@@ -719,7 +719,8 @@
     "events/shanghai-court-ai-face-swap-voice-clone-sales-videos/0001-draft.json",
     "events/shanghai-court-ai-face-swap-voice-clone-sales-videos/0002-review.json",
     "events/shanghai-court-ai-face-swap-voice-clone-sales-videos/0003-rewrite.json",
-    "events/shanghai-court-ai-face-swap-voice-clone-sales-videos/0004-review.json"
+    "events/shanghai-court-ai-face-swap-voice-clone-sales-videos/0004-review.json",
+    "events/shanghai-court-ai-face-swap-voice-clone-sales-videos/0005-rewrite.json"
   ],
   "findings": {
     "1f785c8d02943ccb7a2c": {
@@ -737,6 +738,8 @@
       "evidence": "None of the three texts splits the 36,500 yuan. China.com says the defendants accepted 6,500 yuan of enforcement costs but does not say how the award is made up. The Legal Daily page also carries a video of about two minutes in which a judge speaks. It has no subtitles and its speech was not transcribed in this check, so the statement is confirmed for the written texts only. 'The written reports' would match what was checked.",
       "flaggedAt": "2026-12-23T06:32:59.255000Z",
       "id": "2655a62573e4a0e139f8",
+      "rewrite": "events/shanghai-court-ai-face-swap-voice-clone-sales-videos/0005-rewrite.json",
+      "rewrittenAt": "2026-12-23T06:34:28.395000Z",
       "source": "https://k.sina.cn/article_5952915720_v162d24908067059v44.html",
       "verdict": "partly"
     },
@@ -745,6 +748,8 @@
       "evidence": "The amount, the seller as its source, the month's book sales and the undeducted costs are supported. That it is 'a different figure' is not. The text says 25万余元, more than 250,000 yuan, which also fits about 259,000. China.com has the seller responding to the 259,000 yuan and says that estimate partly rested on data the seller admitted. Both reports may mean the same amount, rounded and described differently. Neither report says the figures differ. 'Describes the seller's figure as' or 'gives the seller's figure as' would match.",
       "flaggedAt": "2026-12-23T06:32:59.255000Z",
       "id": "307c837103b9c727e0a8",
+      "rewrite": "events/shanghai-court-ai-face-swap-voice-clone-sales-videos/0005-rewrite.json",
+      "rewrittenAt": "2026-12-23T06:34:28.395000Z",
       "source": "https://m.sohu.com/a/1118627602_120756317",
       "verdict": "partly"
     },
@@ -753,6 +758,8 @@
       "evidence": "None of the three texts names the Civil Code, another law or an article number. The Legal Daily page also carries a video of about two minutes in which a judge speaks. It has no subtitles and its speech was not transcribed in this check, so the statement is confirmed for the written texts only. 'The written reports' would match what was checked.",
       "flaggedAt": "2026-12-23T06:32:59.255000Z",
       "id": "38c5d98d26618689731a",
+      "rewrite": "events/shanghai-court-ai-face-swap-voice-clone-sales-videos/0005-rewrite.json",
+      "rewrittenAt": "2026-12-23T06:34:28.395000Z",
       "source": "https://k.sina.cn/article_5952915720_v162d24908067059v44.html",
       "verdict": "partly"
     },
@@ -761,6 +768,8 @@
       "evidence": "The texts speak only of a certain short-video platform or the platform, and none has a word for an appeal or for the judgment being final. The Legal Daily page also carries a video of about two minutes in which a judge speaks. It has no subtitles and its speech was not transcribed in this check, so the statement is confirmed for the written texts only. 'The written reports' would match what was checked.",
       "flaggedAt": "2026-12-23T06:32:59.255000Z",
       "id": "bc7c55dd904a2b3bb090",
+      "rewrite": "events/shanghai-court-ai-face-swap-voice-clone-sales-videos/0005-rewrite.json",
+      "rewrittenAt": "2026-12-23T06:34:28.395000Z",
       "source": "https://k.sina.cn/article_5952915720_v162d24908067059v44.html",
       "verdict": "partly"
     }

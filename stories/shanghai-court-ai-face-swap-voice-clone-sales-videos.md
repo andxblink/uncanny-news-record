@@ -1,4 +1,4 @@
-# Shanghai court orders payment over AI sales videos that cloned a blogger's face and voice
+# Shanghai court orders payment over AI sales videos that imitated a blogger's face and voice
 
 A first-instance court awarded 36,500 yuan and rejected the seller's defence that it could not control the AI tool that made the videos.
 
@@ -22,9 +22,9 @@ It also found that the face, and the voice's timbre, intonation and pronunciatio
 
 ## What the 36,500 yuan covers
 
-The sum is a single award for economic loss that [includes reasonable costs of enforcing the claim](https://m.sohu.com/a/1118627602_120756317). The reports give no breakdown. The blogger had asked for 100,000 yuan in damages, plus 5,000 yuan in lawyer's fees and 1,500 yuan for the notary. The company and its branch are jointly liable: under [Article 178 of the Civil Code](https://www.stats.gov.cn/gk/tjfg/xgfxfg/202503/t20250312_1958939.html), the blogger can claim part or all of the sum from either.
+The sum is a single award for economic loss that [includes reasonable costs of enforcing the claim](https://m.sohu.com/a/1118627602_120756317). The reports give no breakdown. The blogger had asked for 100,000 yuan in damages, plus 5,000 yuan in lawyer's fees and 1,500 yuan for the notary. The company and its branch are jointly liable: under [Article 178 of the Civil Code](https://www.stats.gov.cn/gk/tjfg/xgfxfg/202503/t20250312_1958939.html), the blogger can claim the whole sum from either.
 
-The two sides argued over sales of about [259,000 yuan](https://news.china.com/socialgd/10000169/20261223/50075331_all.html) linked to the videos. The seller said it had made no profit after costs. The court found that neither the loss nor the gain could be fixed precisely, and set the amount itself. It weighed the blogger's commercial value and the videos' spread, but also the seller's apology, deletions and staff training.
+The blogger's side put sales from the videos at [about 259,000 yuan](https://news.china.com/socialgd/10000169/20261223/50075331_all.html), based on a third-party estimate and data the seller acknowledged. The seller said this was only total turnover and left no profit after costs. The report credited to the court has the seller giving a different figure: [over 250,000 yuan](https://m.sohu.com/a/1118627602_120756317) as one month's book sales, before costs. The court found that neither the loss nor the gain could be fixed precisely, and set the amount itself. It weighed the blogger's commercial value and the videos' spread, but also the seller's apology, deletions and staff training.
 
 ## The rules behind it
 

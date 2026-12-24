@@ -1,0 +1,274 @@
+{
+  "at": "2026-12-23T18:24:34.311000Z",
+  "capturedAt": "2026-12-23T18:25:17.792885Z",
+  "claims": [
+    {
+      "claim": "Preprint: people in three countries preferred text to video for AI news agents",
+      "evidence": "Video agents were chosen less often than text agents in the US, UK and Switzerland, and the video persona drew less willingness to interact. Asked directly beforehand, 59% (US), 63% (UK) and 47% (Switzerland) preferred the text chatbot, against 23%, 19% and 26% for the video persona. The paper is an arXiv preprint.",
+      "id": "5dd0af41fc664a4a6ac8",
+      "source": "https://arxiv.org/pdf/2612.31028",
+      "verdict": "supported"
+    },
+    {
+      "claim": "In a survey of 4,062 adults, described AI news agents were picked less often as video than as text, and more often when based on a real journalist.",
+      "evidence": "The samples of 1,274, 1,051 and 1,737 respondents, all screened as 18 or older, add up to 4,062. Table 3 shows fewer choices for audiovisual than textual profiles and more for a real-journalist persona than for an anonymous entity in each country. The profiles were written descriptions.",
+      "id": "1cebab1af4512084e183",
+      "source": "https://arxiv.org/pdf/2612.31028",
+      "verdict": "supported"
+    },
+    {
+      "claim": "2026-12-24",
+      "evidence": "24 December 2026 is the planned Berlin release day and is taken as given. It is later than the submission of the paper on 18 December 2026.",
+      "id": "2f7a0ffb63f36c307ca9",
+      "source": "https://arxiv.org/abs/2612.31028",
+      "verdict": "supported"
+    },
+    {
+      "claim": "2026-12-18",
+      "evidence": "The submission history has one version, v1, dated Friday, 18 December 2026, 15:56:41 UTC, the same calendar day in Berlin.",
+      "id": "0a57fd883e8741a3a3a8",
+      "source": "https://arxiv.org/abs/2612.31028",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Adults in the United States, the United Kingdom and Switzerland were less likely to pick an AI news agent that talks to them like a video call than one that answers in text.",
+      "evidence": "The compared levels were audiovisual (like a video call) and textual (like text chat). The effect on choice was negative in all three countries, two-sided p < .001 each.",
+      "id": "9530c910734e850d38bd",
+      "source": "https://arxiv.org/pdf/2612.31028",
+      "verdict": "supported"
+    },
+    {
+      "claim": "They were more likely to pick one presented as the AI persona of a real journalist than an anonymous AI.",
+      "evidence": "The level \"AI persona of a real journalist\" was chosen more often than the reference level, an anonymous AI entity, in all three countries, one-sided p < .001 each.",
+      "id": "2996bbbfeb4af490b16c",
+      "source": "https://arxiv.org/pdf/2612.31028",
+      "verdict": "supported"
+    },
+    {
+      "claim": "a preprint, a paper shared before peer review, submitted to arXiv on 18 December 2026",
+      "evidence": "The abstract page says \"Submitted on 18 Dec 2026\" and names no journal version. The sentence now gives the date as the submission date, which is what the page states.",
+      "id": "ebcd5ff780d523a2ee83",
+      "source": "https://arxiv.org/abs/2612.31028",
+      "verdict": "supported"
+    },
+    {
+      "claim": "four researchers at Swiss universities",
+      "evidence": "The title page lists four authors with affiliations at the universities of Fribourg, Bern and Zurich.",
+      "id": "e533e813ab434608b9e8",
+      "source": "https://arxiv.org/pdf/2612.31028",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The 4,062 participants chose between short descriptions and later saw one still screenshot. Nobody used a working agent. The study therefore measures stated preferences, not reactions to a moving, speaking avatar or trust in daily use.",
+      "evidence": "The authors say they measured stated preferences in response to descriptions and static screenshots of hypothetical agents, after one brief exposure. The first task used text profiles; the second showed one static image of a text chat or a video persona. No participant saw a moving or speaking agent, so the conclusion follows from the design.",
+      "id": "ed0785741d04804db9b4",
+      "source": "https://arxiv.org/pdf/2612.31028",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Participants were told that a local news outlet was planning a \"digital news agent\" that answers questions about the news.",
+      "evidence": "The methods section says respondents were told a local news outlet was planning to launch a \"digital news agent\". The briefing in the plan describes tools people can ask about the news.",
+      "id": "66ed19b363100192b51e",
+      "source": "https://arxiv.org/pdf/2612.31028",
+      "verdict": "supported"
+    },
+    {
+      "claim": "They saw five pairs of made-up agents and picked the one they would rather use from each pair. Six features, such as format, identity and tone, were mixed at random.",
+      "evidence": "Each respondent saw five pairs of profiles and chose the agent they would rather use. Six attributes with three levels each were drawn independently and with equal probability; they include modality, personification and conversation style.",
+      "id": "6bce96685765b7881d91",
+      "source": "https://arxiv.org/pdf/2612.31028",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Because the mix is random, researchers can work out how much one feature moves the choice on average. Overall, an agent is picked half the time. A drop of 5 percentage points means about five fewer picks for every 100 times such an agent is shown.",
+      "evidence": "The paper estimates average marginal component effects from randomised profiles. One of two agents is chosen per pair, so the overall rate is 50% by design. The explanation is the story's own and reads a 5-point change in choice probability correctly.",
+      "id": "79734128104d04b5fc1a",
+      "source": "https://arxiv.org/pdf/2612.31028",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Video agents were picked less often than text agents: by 5.1 points in the US, 8.6 in the UK and 4.5 in Switzerland.",
+      "evidence": "Table 3 gives -5.1 (95% interval -7.3 to -2.8), -8.6 (-11.0 to -6.1) and -4.5 (-6.4 to -2.5) percentage points.",
+      "id": "8fea079feb32c2527338",
+      "source": "https://arxiv.org/pdf/2612.31028",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Voice-only agents also trailed text, by 5.2 to 8.4 points.",
+      "evidence": "Audio-only agents came out at -7.4 (US), -8.4 (UK) and -5.2 (Switzerland) points against text.",
+      "id": "979437eb55dc87529945",
+      "source": "https://arxiv.org/pdf/2612.31028",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The persona of a real journalist beat an anonymous AI by 3.6 points in the US, 9.8 in the UK and 3.7 in Switzerland.",
+      "evidence": "Table 3 gives +3.6 (95% interval 1.5 to 5.8), +9.8 (7.4 to 12.1) and +3.7 (1.8 to 5.5) points, each with one-sided p < .001.",
+      "id": "7809352c28734b4c26d8",
+      "source": "https://arxiv.org/pdf/2612.31028",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A made-up character called \"Alex\" had no reliable advantage.",
+      "evidence": "The fictional agent \"Alex\" differed from the anonymous entity by +1.4, -0.1 and +0.9 points, all p > .20. The authors say it did not differ reliably.",
+      "id": "200e9e5a55aa6dcf2d14",
+      "source": "https://arxiv.org/pdf/2612.31028",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A \"witty and snarky\" tone cost 7.2 to 16.1 points compared with a neutral one.",
+      "evidence": "The level is called \"Witty and snarky\"; its reference is neutral and informative. The effects run from -7.2 to -16.1 points, all p < .001.",
+      "id": "feea446de51d6b4103bf",
+      "source": "https://arxiv.org/pdf/2612.31028",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The authors tested whether countries differed and found that they did on format and on identity.",
+      "evidence": "Pooled models indicated country differences for every attribute except scope, all p at or below .049. Modality and personification are among those attributes.",
+      "id": "cb40b6da2d753f697bc6",
+      "source": "https://arxiv.org/pdf/2612.31028",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Being picked more often did not always mean being believed more. On a credibility scale from 0 to 10, the real-journalist persona gained only in the US, by 0.13 points.",
+      "evidence": "Credibility used a 0 to 10 slider. The persona effect was +0.13 in the US (one-sided p = .002), -0.06 in the UK and +0.03 in Switzerland, the last two not significant. The paper calls the US the only country with credibility support.",
+      "id": "237bd4259737447db290",
+      "source": "https://arxiv.org/pdf/2612.31028",
+      "verdict": "supported"
+    },
+    {
+      "claim": "In a second task, each person saw a screenshot of either a text chat or a video persona, both based on a journalist, and rated their willingness to interact from 1 to 10.",
+      "evidence": "Respondents were randomly assigned to one of two screenshots. Figure 1 labels both as based on the same reporter. Willingness to interact was rated on a 1 to 10 slider.",
+      "id": "1d8ffa593af1b6f633c1",
+      "source": "https://arxiv.org/pdf/2612.31028",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The video version averaged 4.94 against 6.38 for text in the US, 4.76 against 6.31 in the UK, and 5.70 against 6.06 in Switzerland, where the gap was small but still statistically significant.",
+      "evidence": "All six means match the results section. The standardised differences are -0.54, -0.62 and -0.15, so \"small\" fits Switzerland. The two-sided tests show significantly lower engagement with the persona in all countries, p at or below .001.",
+      "id": "bf1332a76385cd9c7f83",
+      "source": "https://arxiv.org/pdf/2612.31028",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Many participants failed the second of two attention checks: 48.7 percent in the US, 49.9 in the UK and 74.3 in Switzerland.",
+      "evidence": "Table 2 lists exactly these shares for the second attention check in the analytic samples.",
+      "id": "3f08718d28f6f8d4ba47",
+      "source": "https://arxiv.org/pdf/2612.31028",
+      "verdict": "supported"
+    },
+    {
+      "claim": "It asked how important several features had been, including one that had never been shown. Anyone who rated that feature failed.",
+      "evidence": "The plan shows the six real attributes plus an invented one, response speed, and asks how important each was. Any rating of the invented one counts as a failure.",
+      "id": "1676f58eb9215d6f2e5b",
+      "source": "https://osf.io/78yuw/overview?view_only=7d1f4afa1a7e4ec19bff48a5d6155b72",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The authors blame unclear instructions.",
+      "evidence": "The section on deviations says the failure rates were far higher because instructions for the task were unclear.",
+      "id": "c6827434e211984565a1",
+      "source": "https://arxiv.org/pdf/2612.31028",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Their plan was to keep such people only if they made up less than 15 percent of the sample. They kept them and repeated the main tests without them.",
+      "evidence": "The plan retains people who fail only the second check provided their share stays below 15%. The paper kept them in the main analyses and re-estimated all models testing H1a and H1b without them.",
+      "id": "582ddd37bf5dc245186b",
+      "source": "https://arxiv.org/pdf/2612.31028",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The results on video held. The real-journalist advantage in Switzerland shrank to 2.5 points and was no longer statistically significant.",
+      "evidence": "Without those respondents, 653 (US), 526 (UK) and 444 (Switzerland) people remained. The audiovisual and second-task results did not change; the Swiss real-journalist effect became +2.5 points, one-sided p = .093.",
+      "id": "ee43a96b463e8d4ca155",
+      "source": "https://arxiv.org/pdf/2612.31028",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The researchers had predicted that video would win.",
+      "evidence": "H1 in the plan states that users prefer to engage with audiovisual agents over text-based ones. The paper repeats it as H1a and reports it as not supported.",
+      "id": "9739d8454dd85daff680",
+      "source": "https://osf.io/78yuw/overview?view_only=7d1f4afa1a7e4ec19bff48a5d6155b72",
+      "verdict": "supported"
+    },
+    {
+      "claim": "They describe the study as preregistered for the US and Switzerland, with a plan dated July 2026. The UK was added later.",
+      "evidence": "The paper says the study was pre-registered for the US and Swiss samples and that the UK sample was added afterwards. The linked plan names only the US and Switzerland and is dated July 2026 on its first page. The story attributes the status to the authors.",
+      "id": "0295a4de4c91c7fcbfe5",
+      "source": "https://arxiv.org/pdf/2612.31028",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The copies linked from the paper were uploaded to the research platform OSF on 19 October and 5 December",
+      "evidence": "The paper links two OSF projects. OSF's file records give 19 October 2026 for the plan in the first and 5 December 2026 for the plan in the second. The two files are byte for byte identical.",
+      "id": "b2cee9923e4059cea850",
+      "source": "https://osf.io/ad64h/overview?view_only=e018c9ce624a4becb1706f284ce90e99",
+      "verdict": "supported"
+    },
+    {
+      "claim": "after the survey ran in August and September",
+      "evidence": "The methods section gives August 2026 for the US and UK and September 2026 for Switzerland. The start times in the shared US and Swiss data files fall in those months. Both upload dates are later.",
+      "id": "30d9405356bc888d6897",
+      "source": "https://arxiv.org/pdf/2612.31028",
+      "verdict": "supported"
+    },
+    {
+      "claim": "those pages show no registration date",
+      "evidence": "OSF's public records behind both links describe ordinary projects, not registrations, and list zero registrations for each. No registration date is given. The wording is limited to what these pages show, does not say that no registration exists, and stands beside the authors' own statement and the July date of the plan.",
+      "id": "e9b24a341eca5768d97c",
+      "source": "https://osf.io/ad64h/overview?view_only=e018c9ce624a4becb1706f284ce90e99",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The video screenshot showed a single persona, so the result may partly reflect that one example.",
+      "evidence": "The limitations say each condition showed a single screenshot of one persona, so the effect may partly reflect this persona.",
+      "id": "b0c8cc021202e0bf9884",
+      "source": "https://arxiv.org/pdf/2612.31028",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The authors also cannot say whether a real journalist appeals as an identifiable person or as a sign of expertise.",
+      "evidence": "The discussion says the choice experiment cannot separate the identity cue from the expertise or editorial quality a named journalist may signal.",
+      "id": "2aa2f1f0d54305013547",
+      "source": "https://arxiv.org/pdf/2612.31028",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The Swiss National Science Foundation funded the project behind the Swiss data collection.",
+      "evidence": "The funding note says data collection in Switzerland was part of a project funded by the Swiss National Science Foundation.",
+      "id": "2a76e8a07a34ba1dd86a",
+      "source": "https://arxiv.org/pdf/2612.31028",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The authors declare no competing interests.",
+      "evidence": "The title page states that the authors declare no competing interest.",
+      "id": "089f6cf1079119d186fc",
+      "source": "https://arxiv.org/pdf/2612.31028",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Sources: arXiv record and PDF, both 18 December 2026; OSF pre-analysis plan and survey data, plan dated July 2026; OSF earlier upload of the same plan, 19 October 2026",
+      "evidence": "The arXiv links lead to the named paper, submitted on 18 December 2026. The first OSF project holds the plan dated July 2026 and one data file per country. The second holds only the plan, uploaded on 19 October 2026, with identical content.",
+      "id": "54e0f4f823be1c24c1ae",
+      "source": "https://osf.io/78yuw/overview?view_only=7d1f4afa1a7e4ec19bff48a5d6155b72",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A television presenter seen from behind and above, sitting alone at a round studio desk among cameras, screens and lights. Credit: Wittylama, CC BY-SA 3.0, via Wikimedia Commons. Cropped to 4:3.",
+      "evidence": "The picture matches the alt text. The Commons page describes the main television studio seen from a balcony behind the presenter's desk and gives the same author and licence. The published image is a 4:3 section of the larger photograph, as the credit says.",
+      "id": "698af0e5d27f54178a03",
+      "source": "https://commons.wikimedia.org/wiki/File:Al_Jazeera_English_Newsroom.jpg",
+      "verdict": "supported"
+    }
+  ],
+  "decision": "PASS",
+  "effort": "high",
+  "kind": "review",
+  "model": "Claude Opus 5.6",
+  "publicMarkdownSHA256": "1c3077cdf465978ff2db31b1292b267ed833a0e99853ec29632f4eb10b363ab6",
+  "retractions": {},
+  "role": "Checker",
+  "story": "ai-journalist-persona-text-preferred-three-countries",
+  "terms": "CC BY 4.0 for original editorial text and data. Third-party quotations retain their original rights."
+}

@@ -1,6 +1,6 @@
 # Japanese supplement maker's first AI influencer is a fictional 54-year-old woman
 
-Fine, based in Osaka, has made an AI-generated former beauty adviser the face of its Job's tears range. Small print says she is not a real person.
+Fine, based in Osaka, has appointed an AI-generated former beauty adviser as ambassador for its Job's tears range. Small print says she is not a real person.
 
 Fine, a health food and supplement maker in Osaka, has appointed its first AI influencer: a fictional 54-year-old woman named Hatomugi Toko. In a [press release dated 23 December 2026](https://prtimes.jp/main/html/rd/p/000000187.000009541.html), the company says she is the ambassador for its range of extracts from Job's tears, a grain from the grass family. "Hatomugi", her family name, is the Japanese word for the plant. The release is the company's own account and the main source for this story.
 
@@ -16,9 +16,9 @@ An unnamed member of the character development team explains the choice of age. 
 
 The main picture in the release shows a smiling woman with shoulder-length brown hair and a red blouse. Small print at the bottom says, in translation: "This model is a fictional person created with generative AI and has no connection whatsoever with any real person."
 
-The release also includes four pictures of her that look like ordinary photographs, one of them at a cosmetics counter. These have no notice printed on them, although the text around them calls her an AI influencer.
+The release also includes four pictures of her that look like ordinary photographs, one of them at a cosmetics counter. These have no notice printed on them, although the text around them calls her an AI influencer. A graphic for a prize draw, also in the release, does carry the notice.
 
-On the [product's sales page](https://www.fine-kagaku.co.jp/Landing/Formlp/goldcoix.aspx), as we read it on 23 December, the large opening picture gives her name, calls her an "AI model ambassador" and carries a nearly identical notice. She appears again further down, giving a thumbs-up and holding the product beside a purchase button, without the notice.
+On the [range's sales page](https://www.fine-kagaku.co.jp/Landing/Formlp/goldcoix.aspx), as we read it on 23 December, the large opening picture gives her name, calls her an "AI model ambassador" and carries a nearly identical notice. She appears in three more pictures further down: holding a pack beside a purchase button, pointing at a sales figure, and giving a thumbs-up. None of the three carries the notice.
 
 Name and notice are part of the opening picture itself. The page's written text does not mention her, and neither does the description stored with that picture for people who use screen readers, software that reads pages aloud. It gives only the advertising slogans.
 
@@ -31,6 +31,6 @@ Fine is not the first beauty or retail business to try a made-up spokesperson. W
 ## Sources
 
 - [Fine, via PR TIMES: ファイン初！54歳・元美容部員のAI美容インフルエンサー「鳩麦透子」が「ハトムギエキスシリーズ」のアンバサダーに就任！ (Fine's first AI beauty influencer, a 54-year-old former beauty adviser, becomes ambassador)](https://prtimes.jp/main/html/rd/p/000000187.000009541.html), 23 December 2026
-- [Fine: 金のハトムギエキス (product sales page)](https://www.fine-kagaku.co.jp/Landing/Formlp/goldcoix.aspx), accessed 23 December 2026
+- [Fine: ファインのハトムギシリーズ (Fine's Job's tears series, the company's sales page for the range)](https://www.fine-kagaku.co.jp/Landing/Formlp/goldcoix.aspx), accessed 23 December 2026
 
 *This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

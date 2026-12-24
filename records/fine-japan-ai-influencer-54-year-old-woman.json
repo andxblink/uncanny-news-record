@@ -269,7 +269,8 @@
   "checkerEffort": "high",
   "events": [
     "events/fine-japan-ai-influencer-54-year-old-woman/0001-draft.json",
-    "events/fine-japan-ai-influencer-54-year-old-woman/0002-review.json"
+    "events/fine-japan-ai-influencer-54-year-old-woman/0002-review.json",
+    "events/fine-japan-ai-influencer-54-year-old-woman/0003-rewrite.json"
   ],
   "findings": {
     "1597740d9aaa747d1d4d": {
@@ -277,6 +278,8 @@
       "evidence": "The link opens the right page and the publisher is right. The page's own title is ファインのハトムギシリーズ, Fine's hatomugi series, and it sells four products. The listed name is that of one product line and not the page title.",
       "flaggedAt": "2026-12-23T06:29:15.699000Z",
       "id": "1597740d9aaa747d1d4d",
+      "rewrite": "events/fine-japan-ai-influencer-54-year-old-woman/0003-rewrite.json",
+      "rewrittenAt": "2026-12-23T06:31:11.791000Z",
       "source": "https://www.fine-kagaku.co.jp/Landing/Formlp/goldcoix.aspx",
       "verdict": "partly"
     },
@@ -285,6 +288,8 @@
       "evidence": "No picture shows both. A banner shows her holding the product beside a purchase button, a later closing picture shows a thumbs-up without the product, and a third picture between them shows her pointing at a sales figure. None of the three carries the notice. The sentence reads as one picture and leaves out the third.",
       "flaggedAt": "2026-12-23T06:29:15.699000Z",
       "id": "cd32d16748cd1870665f",
+      "rewrite": "events/fine-japan-ai-influencer-54-year-old-woman/0003-rewrite.json",
+      "rewrittenAt": "2026-12-23T06:31:11.791000Z",
       "source": "https://www.fine-kagaku.co.jp/Landing/Formlp/goldcoix.aspx",
       "verdict": "partly"
     },
@@ -293,6 +298,8 @@
       "evidence": "Osaka, the former beauty adviser role and the small print are supported. The release appoints her ambassador. It says becoming the face of the range is something the company aims to develop her into through continued contact with customers, so 'has made ... the face' states a goal as done.",
       "flaggedAt": "2026-12-23T06:29:15.699000Z",
       "id": "da59fb90c6289b78d65d",
+      "rewrite": "events/fine-japan-ai-influencer-54-year-old-woman/0003-rewrite.json",
+      "rewrittenAt": "2026-12-23T06:31:11.791000Z",
       "source": "https://prtimes.jp/main/html/rd/p/000000187.000009541.html",
       "verdict": "partly"
     }

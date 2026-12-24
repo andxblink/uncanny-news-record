@@ -325,7 +325,8 @@
   "checkerEffort": "high",
   "events": [
     "events/mediaset-ai-microdrama-questo-natale/0001-draft.json",
-    "events/mediaset-ai-microdrama-questo-natale/0002-review.json"
+    "events/mediaset-ai-microdrama-questo-natale/0002-review.json",
+    "events/mediaset-ai-microdrama-questo-natale/0003-rewrite.json"
   ],
   "findings": {
     "1573a2569e328b785023": {
@@ -333,6 +334,8 @@
       "evidence": "DavideMaggio does say about one minute. The running times in the data of Mediaset's own 24 episode pages are longer: 69 to 135 seconds, 92 seconds on average. Every episode exceeds a minute, ten run 90 seconds or more and three run over two minutes. Il Post says of Mediaset's microdramas in general that episodes last a minute or a little more. \"One to two minutes\" or an attributed figure would fit.",
       "flaggedAt": "2026-12-23T12:20:10.187000Z",
       "id": "1573a2569e328b785023",
+      "rewrite": "events/mediaset-ai-microdrama-questo-natale/0003-rewrite.json",
+      "rewrittenAt": "2026-12-23T12:21:35.098000Z",
       "source": "https://mediasetinfinity.mediaset.it/video-microdrama/questonatalenonmentirmi/episodio-1_F314924001000101",
       "verdict": "partly"
     },
@@ -341,6 +344,8 @@
       "evidence": "The Il Post half holds: it says the series was generated wholly with AI and that writing, voices and images were handed to AI. The creator half is firmer than the source. Tartaglia wrote that there is a lot of human work behind the series, including in writing, scene tests and editing (\"tanto lavoro umano, tra scrittura, prove delle scene e montaggio\"). He did not say that people, rather than AI, did the writing and editing, and the same post says he creates the series entirely with AI.",
       "flaggedAt": "2026-12-23T12:20:10.187000Z",
       "id": "754adecef4cb1e1a107d",
+      "rewrite": "events/mediaset-ai-microdrama-questo-natale/0003-rewrite.json",
+      "rewrittenAt": "2026-12-23T12:21:35.098000Z",
       "source": "https://it.linkedin.com/posts/diegoc-tartaglia_ho-una-cosa-da-raccontarvi-senza-accorgermene-activity-7533886355018235904-Piaq",
       "verdict": "partly"
     },
@@ -349,6 +354,8 @@
       "evidence": "The only example given is Media24. The linked page calls it a South African media group and a news publisher that runs the series on its news site Netwerk24, not a broadcaster, and the same sentence of this story calls it a publisher. One media group does not support the plural \"broadcasters\". \"A media group elsewhere is trying the format too\" would fit.",
       "flaggedAt": "2026-12-23T12:20:10.187000Z",
       "id": "76529a75086dd2fb27f7",
+      "rewrite": "events/mediaset-ai-microdrama-questo-natale/0003-rewrite.json",
+      "rewrittenAt": "2026-12-23T12:21:35.098000Z",
       "source": "https://uncanny.news/stories/media24-ai-microdrama-die-losskakel",
       "verdict": "partly"
     }
@@ -356,15 +363,16 @@
   "originalDate": "2026-12-21",
   "publishedDate": "2026-12-24",
   "sources": [
+    "https://www.ilpost.it/2026/12/23/mediaset-microdrama/",
+    "https://it.linkedin.com/posts/diegoc-tartaglia_ho-una-cosa-da-raccontarvi-senza-accorgermene-activity-7533886355018235904-Piaq",
     "https://www.davidemaggio.it/serie-tv/questo-natale-non-mentirmi-il-microdrama-gay-di-mediaset-infinity-usato-e-gia-visto",
     "https://mediasetinfinity.mediaset.it/microdrama/questonatalenonmentirmi_SE000000002804",
-    "https://newsroom24.it/notizia/2026/12/21/mediaset-infinity-arriva-questo-natale-non-mentirmi-di-cosa-parla-il-nuovo-microdrama",
-    "https://www.ilpost.it/2026/12/23/mediaset-microdrama/",
-    "https://www.gay.it/tre-ragazzi-gay-serie-mediaset-ia-triangolo",
-    "https://it.linkedin.com/posts/diegoc-tartaglia_ho-una-cosa-da-raccontarvi-senza-accorgermene-activity-7533886355018235904-Piaq",
     "https://mediasetinfinity.mediaset.it/video-microdrama/questonatalenonmentirmi/episodio-1_F314924001000101",
+    "https://mediasetinfinity.mediaset.it/video-microdrama/questonatalenonmentirmi/episodio-21_F314924001002101",
+    "https://mediasetinfinity.mediaset.it/video-microdrama/questonatalenonmentirmi/episodio-22_F314924001002201",
     "https://mediasetinfinity.mediaset.it/video-microdrama/questonatalenonmentirmi/episodio-24_F314924001002401",
-    "https://www.monza-news.it/news/257904512518/mediaset-la-serie-di-natale-con-l-ia-fa-discutere"
+    "https://newsroom24.it/notizia/2026/12/21/mediaset-infinity-arriva-questo-natale-non-mentirmi-di-cosa-parla-il-nuovo-microdrama",
+    "https://uncanny.news/stories/media24-ai-microdrama-die-losskakel"
   ],
   "writer": "Claude Opus 5.6",
   "writerEffort": "medium"

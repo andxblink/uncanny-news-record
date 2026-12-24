@@ -1,9 +1,374 @@
 {
-  "assessments": [],
-  "events": [
-    "events/shanghai-court-ai-face-swap-voice-clone-sales-videos/0001-draft.json"
+  "assessments": [
+    {
+      "checkedAt": "2026-12-23T06:28:38.517000Z",
+      "claim": "Shanghai court orders payment over AI sales videos that cloned a blogger's face and voice",
+      "evidence": "The court, the order to pay and the AI sales videos are supported, and a digital figure was made from the blogger's portrait photo. The word 'cloned' for the voice goes further than the reports. All three describe voice imitation (拟声); the two longer ones describe a synthetic voice highly similar to the blogger's, and one quotes the claimant's lawyer saying the voice was imitated. The only inputs they name are the portrait photo and book content. None says a recording or sample of the voice was used, and none uses a word for cloning. Wording such as 'imitated' or 'copied' would match.",
+      "id": "1f785c8d02943ccb7a2c",
+      "source": "https://news.china.com/socialgd/10000169/20261223/50075331_all.html",
+      "verdict": "partly"
+    },
+    {
+      "checkedAt": "2026-12-23T06:28:38.517000Z",
+      "claim": "A first-instance court awarded 36,500 yuan and rejected the seller's defence that it could not control the AI tool that made the videos.",
+      "evidence": "The report gives a first-instance judgment of 36,500 yuan. It sets out the defence that the tool decided variation and distribution beyond the company's control, and the judge's answer that feeding in the portrait was the company's own choice and the infringement intentional.",
+      "id": "4121e857cb6b31dd7a42",
+      "source": "https://news.china.com/socialgd/10000169/20261223/50075331_all.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T06:28:38.517000Z",
+      "claim": "The planned Berlin publication day is 24 December 2026.",
+      "evidence": "The planned release day, Berlin time, was set by the desk and taken as given. All three reports are dated 22 or 23 December 2026, before that day.",
+      "id": "540baf0c98135096e5a1",
+      "source": "https://uncanny.news/process/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T06:28:38.517000Z",
+      "claim": "The original date is 16 December 2026.",
+      "evidence": "The report credited to the court dates the first-instance judgment to 16 December. The other two reports give 16 December 2026 for the public hearing and the judgment announced in court.",
+      "id": "6008dca1b4b57e180d3b",
+      "source": "https://m.sohu.com/a/1118627602_120756317",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T06:28:38.517000Z",
+      "claim": "A company that sells study guides, and its branch, were ordered to pay the blogger.",
+      "evidence": "The two defendants are described as one study-guide business and its branch, and both are ordered to pay the claimant.",
+      "id": "bafc79e1462c1342debd",
+      "source": "https://m.sohu.com/a/1118627602_120756317",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T06:28:38.517000Z",
+      "claim": "The blogger's face and voice were copied by AI in more than 100 sales videos.",
+      "evidence": "The report says the tool generated more than 100 book-selling videos with AI face swapping and voice imitation. 'Copied' is read here as the likeness and voice being reproduced, not as a statement about method.",
+      "id": "f027e488343c5f933c49",
+      "source": "https://m.sohu.com/a/1118627602_120756317",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T06:28:38.517000Z",
+      "claim": "The Songjiang District People's Court gave the first-instance judgment on 16 December, according to a report credited to the court.",
+      "evidence": "The text names the Shanghai Songjiang District People's Court, 16 December and a first-instance judgment. Its source line names the court.",
+      "id": "1889218be0d1ae7bcc97",
+      "source": "https://m.sohu.com/a/1118627602_120756317",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T06:28:38.517000Z",
+      "claim": "First-instance judgment means the decision of the first court to hear the case.",
+      "evidence": "Plain explanation by the story of the term 一审判决, which the report uses. It is accurate.",
+      "id": "034210da04b4c207beb4",
+      "source": "https://m.sohu.com/a/1118627602_120756317",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T06:28:38.517000Z",
+      "claim": "The blogger teaches English and has more than two million followers.",
+      "evidence": "The report speaks of more than 2 million followers and a specialisation in teaching English. The other two reports agree.",
+      "id": "29f0f6cf3d001d8deb9f",
+      "source": "https://k.sina.cn/article_5952915720_v162d24908067059v44.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T06:28:38.517000Z",
+      "claim": "Legal Daily reports that the blogger had never worked with the seller.",
+      "evidence": "The Legal Daily text republished by Sina says the blogger had never cooperated with the business concerned.",
+      "id": "e6980a7fb5131b7ed84a",
+      "source": "https://k.sina.cn/article_5952915720_v162d24908067059v44.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T06:28:38.517000Z",
+      "claim": "The names used in the press differ between reports, and the story leaves them out.",
+      "evidence": "This report uses a different surname form for the blogger than Legal Daily and China.com do. The story gives neither name and uses no gendered word for the blogger.",
+      "id": "d7397ecd1d37eb3171ce",
+      "source": "https://m.sohu.com/a/1118627602_120756317",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T06:28:38.517000Z",
+      "claim": "The seller used a feature on a short-video platform called AIGC动态创意, translated as AIGC dynamic creative.",
+      "evidence": "The report says the defendants switched on the platform's AIGC动态创意 product function on a short-video platform. The English rendering and the explanation of AIGC are faithful.",
+      "id": "8d9899866fe795929a62",
+      "source": "https://news.china.com/socialgd/10000169/20261223/50075331_all.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T06:28:38.517000Z",
+      "claim": "The seller put in the blogger's portrait photo and material about its books.",
+      "evidence": "The named inputs are the blogger's portrait photo and the content of the books the seller wanted to promote. No voice recording is listed.",
+      "id": "460f595473496ca989d1",
+      "source": "https://news.china.com/socialgd/10000169/20261223/50075331_all.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T06:28:38.517000Z",
+      "claim": "The tool produced more than 100 videos with a digital figure and a synthetic voice closely resembling the blogger's.",
+      "evidence": "The report says more than 100 videos were generated automatically in bulk and that the virtual figure and synthetic voice were highly similar to the blogger.",
+      "id": "f1b63edec4bb84d7a507",
+      "source": "https://news.china.com/socialgd/10000169/20261223/50075331_all.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T06:28:38.517000Z",
+      "claim": "The videos ran on 10 accounts and a tap led to the product page.",
+      "evidence": "The report gives 10 platform accounts registered by the defendants and says a click on a video jumped to the shop's product link.",
+      "id": "4e7a962cf2b6b1e42e9a",
+      "source": "https://news.china.com/socialgd/10000169/20261223/50075331_all.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T06:28:38.517000Z",
+      "claim": "The videos began to appear on 9 July.",
+      "evidence": "The report says the videos were pushed out from 9 July onwards. The Sohu report gives 9 to 15 July for the placement, with the same start.",
+      "id": "4c25dd7d4de4a9b5a002",
+      "source": "https://news.china.com/socialgd/10000169/20261223/50075331_all.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T06:28:38.517000Z",
+      "claim": "The blogger complained to the platform and had evidence certified by a notary.",
+      "evidence": "The report describes complaints to the platform and notarised evidence for the best-selling videos. The Sohu report says the same in short.",
+      "id": "7751561f7a84d11c0963",
+      "source": "https://news.china.com/socialgd/10000169/20261223/50075331_all.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T06:28:38.517000Z",
+      "claim": "The seller had deleted all of the videos by 3 August.",
+      "evidence": "The report says all the videos were deleted before or by 3 August (8月3日前). The Sohu report uses the same date.",
+      "id": "41746991ab6ddc91eb0b",
+      "source": "https://news.china.com/socialgd/10000169/20261223/50075331_all.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T06:28:38.517000Z",
+      "claim": "The seller did not deny using the portrait.",
+      "evidence": "The report says the defendants did not deny having used the claimant's portrait. China.com adds that they did not contest the infringement or joint liability.",
+      "id": "902a0fb929456ee22888",
+      "source": "https://m.sohu.com/a/1118627602_120756317",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T06:28:38.517000Z",
+      "claim": "The seller said it had been careless, not malicious: it made too many videos to check each one, and the tool automatically decided variation and distribution, which it could not control.",
+      "evidence": "The report gives the defence of negligence and a low degree of fault, a daily volume too large to review one by one, and a tool that handled variation and distribution automatically beyond the company's control. The denial of malice is in the Sohu report.",
+      "id": "6945afa9f532babf93fd",
+      "source": "https://news.china.com/socialgd/10000169/20261223/50075331_all.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T06:28:38.517000Z",
+      "claim": "According to the China.com report, the judge said that feeding the portrait to the AI software without permission was entirely the company's own choice.",
+      "evidence": "The report attributes to the judge that the initial act of feeding the portrait to the AI software without authorisation came entirely from the company's own will.",
+      "id": "358e22335dc962405991",
+      "source": "https://news.china.com/socialgd/10000169/20261223/50075331_all.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T06:28:38.517000Z",
+      "claim": "The company knew it had no permission and let the videos go out without properly checking the likenesses and voices that might result, so the court found the infringement intentional.",
+      "evidence": "The report says the defendants knew they had no authorisation, did not meet the duty to review likely similar likenesses and voices, let the videos be published, and so infringed intentionally. The Sohu report also has intentional infringement, on the ground that they should have foreseen a close likeness and voice.",
+      "id": "53bc8936ea157a547ff6",
+      "source": "https://news.china.com/socialgd/10000169/20261223/50075331_all.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T06:28:38.517000Z",
+      "claim": "The court found the face and the voice's timbre, intonation and pronunciation style close enough for the public to link them to the blogger, given the blogger's reputation in English teaching and the sales setting.",
+      "evidence": "The court's finding names facial features and those three voice features, the reputation in English education and the promotional setting, and says they suffice for the public to point to the blogger.",
+      "id": "909dd2944d5b615739e4",
+      "source": "https://news.china.com/socialgd/10000169/20261223/50075331_all.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T06:28:38.517000Z",
+      "claim": "That infringed the blogger's portrait right and legally protected interest in their voice.",
+      "evidence": "The report says the court found the portrait right and the voice interests (声音权益) infringed. The story keeps the difference between a right and a protected interest.",
+      "id": "df8c5ba445f608ba60df",
+      "source": "https://news.china.com/socialgd/10000169/20261223/50075331_all.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T06:28:38.517000Z",
+      "claim": "The 36,500 yuan is a single award for economic loss that includes reasonable costs of enforcing the claim.",
+      "evidence": "The judgment is reported as 36,500 yuan for economic loss including reasonable enforcement spending. Legal Daily and China.com say the same.",
+      "id": "2e6be54cef652befeec8",
+      "source": "https://m.sohu.com/a/1118627602_120756317",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T06:28:38.517000Z",
+      "claim": "The reports give no breakdown of the sum.",
+      "evidence": "No report splits the 36,500 yuan. China.com says the defendants did not dispute 6,500 yuan of enforcement costs, but it does not say how much of the award covers them.",
+      "id": "2655a62573e4a0e139f8",
+      "source": "https://news.china.com/socialgd/10000169/20261223/50075331_all.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T06:28:38.517000Z",
+      "claim": "The blogger had asked for 100,000 yuan in damages, plus 5,000 yuan in lawyer's fees and 1,500 yuan for the notary.",
+      "evidence": "The report lists exactly these three amounts in the claim. China.com agrees on 100,000 yuan and on 6,500 yuan of costs in total.",
+      "id": "95397d7c4216f012da44",
+      "source": "https://m.sohu.com/a/1118627602_120756317",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T06:28:38.517000Z",
+      "claim": "The company and its branch are jointly liable.",
+      "evidence": "The judgment is reported as ordering the two defendants to compensate the claimant jointly and severally (连带赔偿).",
+      "id": "268e8352615d677c2b7e",
+      "source": "https://m.sohu.com/a/1118627602_120756317",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T06:28:38.517000Z",
+      "claim": "Under Article 178 of the Civil Code, the blogger can claim part or all of the sum from either.",
+      "evidence": "This is the story's own application of the law, worded as such. Article 178 lets the rights holder call on some or all of the jointly liable persons, and lets one who bears more than their share recover from the others. Article 518 of the same code says any joint debtor can be asked for the whole debt. That either defendant can be asked for all, and so for part, follows.",
+      "id": "feb1b1c4e5fa0a64405a",
+      "source": "https://www.stats.gov.cn/gk/tjfg/xgfxfg/202503/t20250312_1958939.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T06:28:38.517000Z",
+      "claim": "The two sides argued over sales of about 259,000 yuan linked to the videos.",
+      "evidence": "The claimant put the sales from the videos at about 259,000 yuan, using a third-party estimate and data the defendants acknowledged. The defendants answered that the figure was only total turnover. The Sohu report has the defendants naming over 250,000 yuan as one month's book sales.",
+      "id": "0bf4cb165821710614a3",
+      "source": "https://news.china.com/socialgd/10000169/20261223/50075331_all.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T06:28:38.517000Z",
+      "claim": "The seller said it had made no profit after costs.",
+      "evidence": "The defendants submitted printing, shipping, commission and advertising costs and argued that nothing was left as profit.",
+      "id": "e0ec61ec53e54ed91da1",
+      "source": "https://news.china.com/socialgd/10000169/20261223/50075331_all.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T06:28:38.517000Z",
+      "claim": "The court found that neither the loss nor the gain could be fixed precisely and set the amount itself.",
+      "evidence": "The report says loss and gain were both hard to determine precisely and that the court fixed the sum at its discretion (酌定). The Sohu report agrees.",
+      "id": "d42b2c9126fcbbdfa48c",
+      "source": "https://news.china.com/socialgd/10000169/20261223/50075331_all.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T06:28:38.517000Z",
+      "claim": "The court weighed the blogger's commercial value and the videos' spread, but also the seller's apology, deletions and staff training.",
+      "evidence": "The report lists the commercial value of the blogger's identity, more than 100 videos spread over 10 accounts, and in the seller's favour the apology, the deletions and compliance training for staff.",
+      "id": "45bee1a1629dc528734f",
+      "source": "https://news.china.com/socialgd/10000169/20261223/50075331_all.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T06:28:38.517000Z",
+      "claim": "The reports do not say which articles of law the court applied.",
+      "evidence": "All three texts were read in full and searched. None names the Civil Code, another law or an article number.",
+      "id": "38c5d98d26618689731a",
+      "source": "https://news.china.com/socialgd/10000169/20261223/50075331_all.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T06:28:38.517000Z",
+      "claim": "The Civil Code forbids using a person's portrait without consent unless the law provides otherwise (Article 1019).",
+      "evidence": "Article 1019 bars making, using or publishing a portrait without the holder's consent, except where the law provides otherwise.",
+      "id": "e8d9c430f5f3a6abfefd",
+      "source": "https://www.stats.gov.cn/gk/tjfg/xgfxfg/202503/t20250312_1958939.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T06:28:38.517000Z",
+      "claim": "The Civil Code applies the portrait rules to voices by reference (Article 1023).",
+      "evidence": "The second paragraph of Article 1023 says the protection of a natural person's voice follows the portrait-right provisions by reference.",
+      "id": "7936f7c99c4ddc67d729",
+      "source": "https://www.stats.gov.cn/gk/tjfg/xgfxfg/202503/t20250312_1958939.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T06:28:38.517000Z",
+      "claim": "In September the Supreme People's Court told judges how to treat AI faces and voices made without consent.",
+      "evidence": "The linked live story reports opinions published on 7 September 2026 that guide courts at all levels, with rules on identifiable AI likenesses and voices made without consent.",
+      "id": "d5d402919a60a356fccb",
+      "source": "https://uncanny.news/stories/china-supreme-court-ai-face-swap-voice-opinions/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T06:28:38.517000Z",
+      "claim": "The judgment itself was not found, so the account rests on the reports.",
+      "evidence": "This is the publication's statement about its own research. None of the three reports links to the judgment or gives a case number.",
+      "id": "a56352c63af5b5d84f15",
+      "source": "https://m.sohu.com/a/1118627602_120756317",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T06:28:38.517000Z",
+      "claim": "The reports do not name the platform or mention an appeal.",
+      "evidence": "This report speaks only of a certain short-video platform. A search of all three texts found no platform name and no word for appeal or for the judgment being final.",
+      "id": "bc7c55dd904a2b3bb090",
+      "source": "https://news.china.com/socialgd/10000169/20261223/50075331_all.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T06:28:38.517000Z",
+      "claim": "Source list: 知产财经 on Sohu, crediting the Songjiang District People's Court, 23 December 2026.",
+      "evidence": "The page shows that account name, the date 23 December 2026 and the court in the source line.",
+      "id": "8ad5dc70d90f1d41ab16",
+      "source": "https://m.sohu.com/a/1118627602_120756317",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T06:28:38.517000Z",
+      "claim": "Source list: Legal Daily, republished by Sina, 22 December 2026.",
+      "evidence": "The page is dated 22 December 2026, 22:56, and names Legal Daily (法治日报) as its source.",
+      "id": "16c468339514a7d935a8",
+      "source": "https://k.sina.cn/article_5952915720_v162d24908067059v44.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T06:28:38.517000Z",
+      "claim": "Source list: China.com, report on the hearing and the court's reasoning, 23 December 2026.",
+      "evidence": "The page on China.com is dated 23 December 2026 and covers the hearing, the reasoning and the amount.",
+      "id": "3953ff722cdb4c091907",
+      "source": "https://news.china.com/socialgd/10000169/20261223/50075331_all.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T06:28:38.517000Z",
+      "claim": "Source list: National Bureau of Statistics of China, Civil Code, full text in Chinese, adopted 28 May 2020.",
+      "evidence": "The page on the bureau's site carries the full code and states its adoption on 28 May 2020.",
+      "id": "849d9059b27c493be4f1",
+      "source": "https://www.stats.gov.cn/gk/tjfg/xgfxfg/202503/t20250312_1958939.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-23T06:28:38.517000Z",
+      "claim": "Photo of the Square Pagoda in Songjiang, Shanghai, by Humanclose, CC BY-SA 4.0, cropped to 4:3.",
+      "evidence": "The published picture matches the Commons file, cropped to 4:3 with the spire whole. The alt text describes what it shows. The file page gives this author and licence. It names an earlier upload as its source, which is placed in Songjiang, filed under Songjiang Square Pagoda and licensed CC BY-SA 3.0.",
+      "id": "9052441bbc08c8dff44e",
+      "source": "https://commons.wikimedia.org/wiki/File:Pagoda_at_Xingshengjiao_Temple.jpg",
+      "verdict": "supported"
+    }
   ],
-  "findings": {},
+  "checker": "Claude Opus 5.6",
+  "checkerEffort": "high",
+  "events": [
+    "events/shanghai-court-ai-face-swap-voice-clone-sales-videos/0001-draft.json",
+    "events/shanghai-court-ai-face-swap-voice-clone-sales-videos/0002-review.json"
+  ],
+  "findings": {
+    "1f785c8d02943ccb7a2c": {
+      "claim": "Shanghai court orders payment over AI sales videos that cloned a blogger's face and voice",
+      "evidence": "The court, the order to pay and the AI sales videos are supported, and a digital figure was made from the blogger's portrait photo. The word 'cloned' for the voice goes further than the reports. All three describe voice imitation (拟声); the two longer ones describe a synthetic voice highly similar to the blogger's, and one quotes the claimant's lawyer saying the voice was imitated. The only inputs they name are the portrait photo and book content. None says a recording or sample of the voice was used, and none uses a word for cloning. Wording such as 'imitated' or 'copied' would match.",
+      "flaggedAt": "2026-12-23T06:28:38.517000Z",
+      "id": "1f785c8d02943ccb7a2c",
+      "source": "https://news.china.com/socialgd/10000169/20261223/50075331_all.html",
+      "verdict": "partly"
+    }
+  },
   "originalDate": "2026-12-16",
   "publishedDate": "2026-12-24",
   "sources": [

@@ -269,7 +269,8 @@
   "checkerEffort": "high",
   "events": [
     "events/kilcher-cameron-avatar-neytiri-face-ruling/0001-draft.json",
-    "events/kilcher-cameron-avatar-neytiri-face-ruling/0002-review.json"
+    "events/kilcher-cameron-avatar-neytiri-face-ruling/0002-review.json",
+    "events/kilcher-cameron-avatar-neytiri-face-ruling/0003-rewrite.json"
   ],
   "findings": {
     "5f0d22185af8d548cf77": {
@@ -277,6 +278,8 @@
       "evidence": "Page 13 says that the complaint identifies no explicit statement in the films representing that she sponsored, endorsed, approved or was affiliated with Avatar. That is a ruling on what her complaint pleaded, at the dismissal stage. It is not a finding by the judge about the content of the films.",
       "flaggedAt": "2026-12-23T18:19:54.954000Z",
       "id": "5f0d22185af8d548cf77",
+      "rewrite": "events/kilcher-cameron-avatar-neytiri-face-ruling/0003-rewrite.json",
+      "rewrittenAt": "2026-12-23T18:21:00.201000Z",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.cacd.1018721/gov.uscourts.cacd.1018721.52.0.pdf",
       "verdict": "partly"
     },
@@ -285,6 +288,8 @@
       "evidence": "Peter's statement says they will now pursue the primary state claims in California state court. The story drops the word primary and so reports a commitment to pursue the state claims without that limit.",
       "flaggedAt": "2026-12-23T18:19:54.954000Z",
       "id": "fa9abf9081115e693622",
+      "rewrite": "events/kilcher-cameron-avatar-neytiri-face-ruling/0003-rewrite.json",
+      "rewrittenAt": "2026-12-23T18:21:00.201000Z",
       "source": "https://www.abajournal.com/news/article/james-cameron-prevails-in-false-endorsement-claim-regarding-avatar-sketch",
       "verdict": "partly"
     }
@@ -295,10 +300,8 @@
     "https://storage.courtlistener.com/recap/gov.uscourts.cacd.1018721/gov.uscourts.cacd.1018721.72.0.pdf",
     "https://storage.courtlistener.com/recap/gov.uscourts.cacd.1018721/gov.uscourts.cacd.1018721.52.0.pdf",
     "https://storage.courtlistener.com/recap/gov.uscourts.cacd.1018721/gov.uscourts.cacd.1018721.60.0.pdf",
-    "https://www.law.cornell.edu/uscode/text/15/1125",
-    "https://www.courthousenews.com/james-cameron-beats-actresss-false-endorsement-claim-over-avatar-sketch",
-    "https://www.law.cornell.edu/uscode/text/28/1367",
-    "https://www.abajournal.com/news/article/james-cameron-prevails-in-false-endorsement-claim-regarding-avatar-sketch"
+    "https://www.abajournal.com/news/article/james-cameron-prevails-in-false-endorsement-claim-regarding-avatar-sketch",
+    "https://www.courthousenews.com/james-cameron-beats-actresss-false-endorsement-claim-over-avatar-sketch"
   ],
   "writer": "Claude Opus 5.6",
   "writerEffort": "medium"

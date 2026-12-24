@@ -1,0 +1,46 @@
+# Mediaset streams a 24-part Christmas romance reported to be made with AI
+
+Il Post says AI made the pictures, voices and script of Questo Natale non mentirmi. Its creator says people did the writing and editing.
+
+Mediaset Infinity, the streaming service of the Italian broadcaster Mediaset, has put online a Christmas love story in [24 vertical episodes of about a minute each](https://www.davidemaggio.it/serie-tv/questo-natale-non-mentirmi-il-microdrama-gay-di-mediaset-infinity-usato-e-gia-visto). Press reports and the series' creator say it was made with AI. The [series page](https://mediasetinfinity.mediaset.it/microdrama/questonatalenonmentirmi_SE000000002804) did not say so in the text we read on 23 December.
+
+Questo Natale non mentirmi, Italian for "Don't lie to me this Christmas", is a microdrama: a serial in very short episodes, made for a phone held upright. Dario spends the holidays in a snowy farmhouse with his boyfriend Luca and meets Marco, the ex who broke his heart. It has been free to watch [since Monday 21 December](https://newsroom24.it/notizia/2026/12/21/mediaset-infinity-arriva-questo-natale-non-mentirmi-di-cosa-parla-il-nuovo-microdrama), Newsroom Italia reports.
+
+## Who says it is AI
+
+The Italian news site [Il Post](https://www.ilpost.it/2026/12/23/mediaset-microdrama/) reported on 23 December that the series was "generated entirely with artificial intelligence" (quotations from Italian are our translations). [Gay.it](https://www.gay.it/tre-ragazzi-gay-serie-mediaset-ia-triangolo) says the three leading men were generated with AI. On the voices, the TV site [DavideMaggio](https://www.davidemaggio.it/serie-tv/questo-natale-non-mentirmi-il-microdrama-gay-di-mediaset-infinity-usato-e-gia-visto) writes that the one speaking "is a computer, not a real person".
+
+The creator, Diego C. Tartaglia, opened Short Club, a page for short AI-made series. In a [LinkedIn post](https://it.linkedin.com/posts/diegoc-tartaglia_ho-una-cosa-da-raccontarvi-senza-accorgermene-activity-7533886355018235904-Piaq) this month, he described its shows as "series in short episodes that I create entirely with artificial intelligence". Questo Natale non mentirmi is Short Club's first.
+
+## Two accounts of the writing
+
+The accounts differ on how much people did. Il Post says almost all the work was handed to AI: "from the writing, to the voices, to the images". Tartaglia's post says: "Despite the AI, there is a lot of human work behind it, including writing, scene tests and editing." We could not establish which description is right. Neither account names the AI tools.
+
+## What Mediaset's pages say
+
+We read the text of the series page and of four episode pages, including [the first](https://mediasetinfinity.mediaset.it/video-microdrama/questonatalenonmentirmi/episodio-1_F314924001000101) and [the last](https://mediasetinfinity.mediaset.it/video-microdrama/questonatalenonmentirmi/episodio-24_F314924001002401). None said that the series was made with AI. The series page lists the director as "Non Dichiarata", or "not declared". AI does appear in the copyright notice, which forbids using Mediaset's content to train generative AI.
+
+That finding covers the page text only. No video loaded when we opened the site from outside Italy, so we do not know whether a notice appears in the episodes themselves.
+
+Mediaset's advertising is a different matter. Gay.it reports that a promotional video on Mediaset Infinity's Instagram profile carries the small text "AI Generated" at the bottom left. We did not open Instagram to check.
+
+## Shown on social media first
+
+DavideMaggio reports that Short Club had been publishing the series on its own social channels since 1 December, with the ending planned for 24 December. Mediaset Infinity put up all the episodes at once. Whether Mediaset helped produce the series or acquired it for distribution [has not been made clear](https://www.monza-news.it/news/257904512518/mediaset-la-serie-di-natale-con-l-ia-fa-discutere), according to the local news site Monza-News.
+
+## Why it matters
+
+A viewer who starts from the series page may not learn there that the characters are reported to be synthetic. The reported Instagram label would reach only people who see that video. Broadcasters elsewhere are trying the format too: we reported this week on [an Afrikaans microdrama from South Africa's Media24](https://uncanny.news/stories/media24-ai-microdrama-die-losskakel), where the publisher's own news site said that the characters were generated with AI.
+
+## Sources
+
+- [Mediaset Infinity: Questo Natale non mentirmi](https://mediasetinfinity.mediaset.it/microdrama/questonatalenonmentirmi_SE000000002804), series page, read 23 December 2026
+- [Mediaset Infinity: Episodio 1](https://mediasetinfinity.mediaset.it/video-microdrama/questonatalenonmentirmi/episodio-1_F314924001000101) and [Episodio 24](https://mediasetinfinity.mediaset.it/video-microdrama/questonatalenonmentirmi/episodio-24_F314924001002401), episode pages, read 23 December 2026
+- [Il Post: Mediaset ci sta provando con i "microdrama"](https://www.ilpost.it/2026/12/23/mediaset-microdrama/), 23 December 2026
+- [Gay.it: Tre bellissimi ragazzi gay su Mediaset per Natale: il triangolo amoroso generato con l'IA](https://www.gay.it/tre-ragazzi-gay-serie-mediaset-ia-triangolo), 21 December 2026
+- [DavideMaggio: Questo Natale Non Mentirmi, il microdrama gay di Mediaset Infinity. Usato e già visto](https://www.davidemaggio.it/serie-tv/questo-natale-non-mentirmi-il-microdrama-gay-di-mediaset-infinity-usato-e-gia-visto), 22 December 2026
+- [Diego C. Tartaglia: LinkedIn post on Short Club](https://it.linkedin.com/posts/diegoc-tartaglia_ho-una-cosa-da-raccontarvi-senza-accorgermene-activity-7533886355018235904-Piaq), December 2026
+- [Newsroom Italia: Mediaset Infinity, arriva "Questo Natale non mentirmi"](https://newsroom24.it/notizia/2026/12/21/mediaset-infinity-arriva-questo-natale-non-mentirmi-di-cosa-parla-il-nuovo-microdrama), 21 December 2026
+- [Monza-News: Mediaset, la serie di Natale con l'IA fa discutere](https://www.monza-news.it/news/257904512518/mediaset-la-serie-di-natale-con-l-ia-fa-discutere), 22 December 2026
+
+*This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

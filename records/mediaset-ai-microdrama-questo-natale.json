@@ -1002,7 +1002,8 @@
     "events/mediaset-ai-microdrama-questo-natale/0004-review.json",
     "events/mediaset-ai-microdrama-questo-natale/0005-rewrite.json",
     "events/mediaset-ai-microdrama-questo-natale/0006-review.json",
-    "events/mediaset-ai-microdrama-questo-natale/0007-publication.json"
+    "events/mediaset-ai-microdrama-questo-natale/0007-publication.json",
+    "events/mediaset-ai-microdrama-questo-natale/0008-live-check.json"
   ],
   "findings": {
     "1573a2569e328b785023": {
@@ -1036,6 +1037,10 @@
       "verdict": "partly"
     }
   },
+  "firstRelease": "main-142",
+  "firstVerifiedUTC": "2026-12-24T06:39:17.513890Z",
+  "latestRelease": "main-142",
+  "latestVerifiedUTC": "2026-12-24T06:39:17.513890Z",
   "originalDate": "2026-12-21",
   "publishedDate": "2026-12-24",
   "sources": [

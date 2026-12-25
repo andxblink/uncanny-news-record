@@ -1597,7 +1597,8 @@
     "events/india-online-safety-consultation-deepfakes/0007-rewrite.json",
     "events/india-online-safety-consultation-deepfakes/0008-review.json",
     "events/india-online-safety-consultation-deepfakes/0009-rewrite.json",
-    "events/india-online-safety-consultation-deepfakes/0010-review.json"
+    "events/india-online-safety-consultation-deepfakes/0010-review.json",
+    "events/india-online-safety-consultation-deepfakes/0011-rewrite.json"
   ],
   "findings": {
     "12edcd735f778b2eb088": {
@@ -1645,6 +1646,8 @@
       "evidence": "The News On AIR entry no longer matches its page. The page is now headed Centre proposes stricter accountability for online platforms to curb digital harms and dated 25 December 2026, 8:22 AM; the listed title survives only in the address. The other three entries match: the paper with its two dates and the note on its size, about 75 MB, the consultation page, and Storyboard18, whose title leaves out only the minister's name at the end.",
       "flaggedAt": "2026-12-25T06:07:43.097000Z",
       "id": "8f6288252714440aa5ec",
+      "rewrite": "events/india-online-safety-consultation-deepfakes/0011-rewrite.json",
+      "rewrittenAt": "2026-12-25T06:08:42.904000Z",
       "source": "https://newsonair.gov.in/govt-unveils-consultation-paper-aimed-at-protecting-citizens-from-various-forms-of-online-harm/",
       "verdict": "partly"
     },
@@ -1673,6 +1676,8 @@
       "evidence": "The linked page confirms the minister, the paper and New Delhi, but in its present form it gives no day for the event and is itself dated 25 December 2026, 8:22 AM. The day is right: The Tribune, carrying ANI with a New Delhi dateline of 24 December, says he introduced the paper on Thursday. The story does not link a page that states the day of the presentation.",
       "flaggedAt": "2026-12-25T06:07:43.097000Z",
       "id": "fbb4576aa50481ebd33e",
+      "rewrite": "events/india-online-safety-consultation-deepfakes/0011-rewrite.json",
+      "rewrittenAt": "2026-12-25T06:08:42.904000Z",
       "source": "https://newsonair.gov.in/govt-unveils-consultation-paper-aimed-at-protecting-citizens-from-various-forms-of-online-harm/",
       "verdict": "partly"
     }
@@ -1680,7 +1685,8 @@
   "originalDate": "2026-12-24",
   "publishedDate": "2026-12-25",
   "sources": [
-    "https://static.mygov.in/innovateindia/2026/12/24/mygov-999999999228200913.pdf"
+    "https://www.tribuneindia.com/news/business/ashwini-vaishnaw-introduces-consultation-paper-on-deepfakes-cyber-harassment-calls-for-greater-big-tech-accountability",
+    "https://www.storyboard18.com/digital/vaishnaw-urges-broader-approach-to-online-harms-and-platform-accountability-ws-l-117464.htm"
   ],
   "writer": "Claude Opus 5.6",
   "writerEffort": "medium"

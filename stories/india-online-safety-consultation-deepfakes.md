@@ -2,7 +2,7 @@
 
 An Indian government paper describes deepfakes and intimate images shared without consent, AI-made ones included. Comments are open until 31 January 2027.
 
-India's Ministry of Electronics and Information Technology has published a [consultation paper on online safety](https://static.mygov.in/innovateindia/2026/12/24/mygov-999999999228200913.pdf) that describes what a deepfake is and says what online services and AI generators should do about them. Minister Ashwini Vaishnaw [presented it in New Delhi](https://newsonair.gov.in/govt-unveils-consultation-paper-aimed-at-protecting-citizens-from-various-forms-of-online-harm/) on 24 December 2026. The ministry is [taking comments until 31 January 2027](https://innovateindia.mygov.in/online-safety/).
+India's Ministry of Electronics and Information Technology has published a [consultation paper on online safety](https://static.mygov.in/innovateindia/2026/12/24/mygov-999999999228200913.pdf) that describes what a deepfake is and says what online services and AI generators should do about them. Minister Ashwini Vaishnaw [presented it in New Delhi](https://www.tribuneindia.com/news/business/ashwini-vaishnaw-introduces-consultation-paper-on-deepfakes-cyber-harassment-calls-for-greater-big-tech-accountability) on 24 December 2026. The ministry is [taking comments until 31 January 2027](https://innovateindia.mygov.in/online-safety/).
 
 A consultation paper asks for views. It is not a bill and creates no duty or penalty. The paper sees "a need for a new citizen-centric legal structure". The consultation page puts it as an open question: ["whether a dedicated statutory framework is needed"](https://innovateindia.mygov.in/online-safety/), meaning a separate law.
 
@@ -49,7 +49,7 @@ The minister went further and called for [serious criminal punishment](https://w
 
 - [Ministry of Electronics and Information Technology, India: Consultation Paper on Online Safety in India (large PDF)](https://static.mygov.in/innovateindia/2026/12/24/mygov-999999999228200913.pdf), 24 December 2026, read in the version of 25 December 2026
 - [MyGov, Government of India: Consultation Paper on Online Safety](https://innovateindia.mygov.in/online-safety/), 24 December 2026
-- [News On AIR: Govt unveils consultation paper aimed at protecting citizens from various forms of online harm](https://newsonair.gov.in/govt-unveils-consultation-paper-aimed-at-protecting-citizens-from-various-forms-of-online-harm/), 24 December 2026
-- [Storyboard18: Govt not responsible for just takedowns, should provide solutions between users and platforms too](https://www.storyboard18.com/digital/vaishnaw-urges-broader-approach-to-online-harms-and-platform-accountability-ws-l-117464.htm), 24 December 2026
+- [The Tribune / ANI: Ashwini Vaishnaw introduces consultation paper on deepfakes, cyber harassment; calls for greater Big Tech accountability](https://www.tribuneindia.com/news/business/ashwini-vaishnaw-introduces-consultation-paper-on-deepfakes-cyber-harassment-calls-for-greater-big-tech-accountability), 24 December 2026
+- [Storyboard18: Govt not responsible for just takedowns, should provide solutions between users and platforms too: Ashwini Vaishnaw](https://www.storyboard18.com/digital/vaishnaw-urges-broader-approach-to-online-harms-and-platform-accountability-ws-l-117464.htm), 24 December 2026
 
 *This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

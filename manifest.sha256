@@ -2754,6 +2754,8 @@ b6dc0088d47089c8a19f7daa03cec73d0b53934713433105c99fd191eed8274a  events/meta-av
 cdacfd46249a2d03cdcb67685fd4efaccfcbdbf5a14265ba9dd0222d4b8c6140  events/meta-ava-256-dome-and-headset-capture/0003-amendment-live.sha256
 b0208a0adaed1b4f5bf8888f6b1233bd08df5b8b950e02acb6201462f626b5ec  events/meta-ava-256-dome-and-headset-capture/main-116-verified-revision.json
 d0485f602ed5428a10b2fe50723631a9c4efbd82717795af579eb5bfdf8de987  events/meta-ava-256-dome-and-headset-capture/main-116-verified-revision.sha256
+4f01bef1dcc2510024111a65a1cbb73cecfcc3e70c2a1dd2cd0b16c4289fddbf  events/meta-erica-photorealistic-ai-agent-vr/0001-draft.json
+e55348ed3b71ccee360d0a1a68433080247ef41fee1ac23db80a69230917dff1  events/meta-erica-photorealistic-ai-agent-vr/0001-draft.sha256
 4fe2cadc5ebd363e0b7f515b7258c8916b6aee162555c45746520c8d9b746385  events/meta-muse-voice-expressive-avatars/0001-amendment.json
 aa7a92852ff64bcb8926c72f581fd046da110cc3682a7a0bcb40149b6e83cf79  events/meta-muse-voice-expressive-avatars/0001-amendment.sha256
 fdc351f33036df345b3c79de389372dd5ac01fbc0d195bd59edba8ec23a7781a  events/meta-muse-voice-expressive-avatars/0002-review.json
@@ -5187,6 +5189,7 @@ cf7761ff85a7381aa8db02aceaac5c52216d403c18ea8f792014520fdbc68e0e  records/meetmi
 5e4d4a52e8d931a8a5f3c1a7d0363c267ca671181991ae6188a7c1c579473c0b  records/meta-ai-info-label-moved-to-menu.json
 173f21c91224f29cec9c2bb2991be68d3471cbe382083a1aee50eefab645e660  records/meta-ai-studio-stops-new-characters.json
 dd44db57421b4a16025b54f7bbbb3055a25e742bbe58a3078adba1fa048fa154  records/meta-ava-256-dome-and-headset-capture.json
+c2a667c254834b61a700b7e93fed630412ed7d09747af867f8628c57cb013c6c  records/meta-erica-photorealistic-ai-agent-vr.json
 508ba30d0f23db059f1266608f08c9cb0fb7062467898f9d91760dd2ffb953c5  records/meta-muse-voice-expressive-avatars.json
 864d7c53f216e82a2f93f5c0f5c5bafdaef97fc5e1d3bafbf8fe7c84b6f85ccb  records/meta-quest-pro-inward-sensors-avatar-eyebrows.json
 2f5d1fabee1778df2633b43afcc2197ca179a991578b8e2654634942f769d8ad  records/meta-ray-ban-display-whatsapp-hologram-calls.json
@@ -5612,7 +5615,7 @@ ba093710bc63aa629fd5efd0b2c848dcc443bf2ad1a03191778d0fd2699079e0  releases/main-
 ba4f9ddec215a94fb41b44b4841386782498597f716d3cc8eb62d9747b293e34  releases/main-97.json
 8503f5aa7f2513db5fdebb100da76fd1843b7414134798fe09fa3cd2343fccbf  releases/main-98.json
 95914a39c5b85f3e15b897a84435cbdfeae13d38a4bb1e6387a872908e1c56d1  releases/main-99.json
-9747c2838a2642ca278b48817f81ac200df95cf1c0640e630df4c8bb9fd69ba5  rights.json
+a27b93050d51f663a7e8e4cc33a177329023e163537ebf40f1229daef5a66b87  rights.json
 e4facf0034ca1a131bceef388bde4f5a03a593a41cfe8baef4c37bb06a971859  skills/uncanny-news/SKILL.md
 07009c5e69835720bbc44246ca04e619cfd11cb3041fb152d570c074c5e7bce2  stories/abba-voyage-ilm-lasers-reflect-digital-costumes.md
 1b3a743b041dc22b21222c46a6e528115e5fcedbeaf620ae2d9c4597ea03a7bc  stories/adobe-project-morpheus-ai-frame-level-face-editing.md
@@ -5848,6 +5851,7 @@ ed166409a7e4be1a48ae8f8c8fb87d89c5665a6aa45b58629b60f992de5b7a3c  stories/mango-
 8cb766d5ddec9c83e5fba4317820babca71762979f43749a69e1882ee91585e9  stories/meta-ai-info-label-moved-to-menu.md
 d9630b7391c6472b654a63add7fa6b7421509b9fe07ad4d571e62e56b509470d  stories/meta-ai-studio-stops-new-characters.md
 c5821ed786e7ea0dee7ce0d6bd4d4e168ba91fc5588a3e424561cd1bc1e971a4  stories/meta-ava-256-dome-and-headset-capture.md
+f0583da622ba4995c4a6ce65a30c49df923dc129734aba453c2dd1331fcc94a8  stories/meta-erica-photorealistic-ai-agent-vr.md
 a40218348b35ace1dc82d13a73ab2b5ee1b96ba3270b813c487e75989ab94f7e  stories/meta-muse-voice-expressive-avatars.md
 cc4495728f6416f613c77e2e08dba60632b5c8e7081d34240567fd055f5dc3ba  stories/meta-quest-pro-inward-sensors-avatar-eyebrows.md
 03f0b3e32f5b98b009329b2f0653fe59afb5559078b9afd7be930da655332582  stories/meta-ray-ban-display-whatsapp-hologram-calls.md

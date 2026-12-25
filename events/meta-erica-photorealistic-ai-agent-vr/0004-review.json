@@ -1,0 +1,253 @@
+{
+  "at": "2026-12-25T06:19:30.005000Z",
+  "capturedAt": "2026-12-25T06:20:18.212846Z",
+  "claims": [
+    {
+      "claim": "Meta tests a photorealistic AI agent that turns to face people in VR",
+      "evidence": "All authors are listed under Meta. The paper presents a photorealistic full-body agent that orients toward the user in VR and reports a study with 20 participants. The title claims no result.",
+      "id": "913b5df4cb024ca2b6b5",
+      "source": "https://arxiv.org/pdf/2612.41148",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Most of 20 testers liked the full version of Meta's Erica best, but the study could not show that it beat the same agent on a flat panel.",
+      "evidence": "Table 2 shows 11 of 20 first-place votes for the full system, a majority. Its rank advantage over the 2D panel (2.15 against 3.45, difference 1.30, critical difference 1.69) is reported as not significant. The description gives sample size and that limit.",
+      "id": "c923f5bb2b8414648f8c",
+      "source": "https://arxiv.org/pdf/2612.41148",
+      "verdict": "supported"
+    },
+    {
+      "claim": "pubDate 2026-12-26",
+      "evidence": "Planned Berlin release day, taken as given. It falls after both the arXiv submission and the project page date.",
+      "id": "8c04d75044cd3c83208c",
+      "source": "https://arxiv.org/abs/2612.41148",
+      "verdict": "supported"
+    },
+    {
+      "claim": "originalDate 2026-12-11; date of the authors' project page; submitted to arXiv on 10 December",
+      "evidence": "The project page's own metadata gives 2026-12-11 as its publication date. The arXiv submission history shows version 1 on Thursday 10 December 2026, 16:25 UTC, and no later version.",
+      "id": "8cd0839766bd66dc0f8a",
+      "source": "https://vasuagrawal.com/publications/ierica/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Meta researchers have built Erica, an AI agent with a photorealistic full body that holds a spoken conversation in virtual reality and turns toward the person as they walk around.",
+      "evidence": "Abstract and Figure 1 describe a photorealistic full-body agent that converses live by voice in VR and orients toward the user as they move about. The appendix gives the agent's name as Erica.",
+      "id": "d18d03c49cebe9be63ad",
+      "source": "https://arxiv.org/pdf/2612.41148",
+      "verdict": "supported"
+    },
+    {
+      "claim": "In a test with 20 people, 11 ranked the complete version first. But the study could not show that it beat the same agent shown on a flat panel.",
+      "evidence": "Table 2, first round: 11 votes for the full system out of 20. Section 4.1 says its preference over the 2D version was not significant; the 2D version used the same models and avatar on a panel.",
+      "id": "67ba948e5bc054016021",
+      "source": "https://arxiv.org/pdf/2612.41148",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The work is described in a preprint on arXiv, a paper shared before peer review.",
+      "evidence": "The arXiv record names no journal, conference or acceptance, and the authors' citation entry calls it a preprint.",
+      "id": "ae3089766f13d234f8f2",
+      "source": "https://arxiv.org/abs/2612.41148",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Erica is a research system, and the paper announces no product.",
+      "evidence": "The full text, including limitations, conclusion and appendices, describes a research system and gives no product, launch or availability plan.",
+      "id": "d056011cc6ae2499a205",
+      "source": "https://arxiv.org/pdf/2612.41148",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The authors' project page says a live conversation runs on six powerful graphics processors in the cloud. Only one renders the picture, which is streamed to a Meta Quest 3 headset.",
+      "evidence": "The page counts six cloud GPUs: three H200s for the audio engine, two A100s for motion and one RTX PRO 6000 for the display client. The display client renders the stereo picture, which is streamed to a Quest 3. Figure 5 of the paper agrees.",
+      "id": "0b484630eaae6022775f",
+      "source": "https://vasuagrawal.com/publications/ierica/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Each tester tried six versions in VR, for up to two minutes each: a voice with no body; the agent on a flat panel; a moving face on a frozen body; a moving face and body; the same, with the agent also turning toward the tester; the full version, which also keeps the head pointed at the tester.",
+      "evidence": "Section 4.1 and Figure 6 list the same six versions in this order, all shown in VR with a cap of two minutes per version. The full version adds a render-time correction that directs the head at the user.",
+      "id": "47e74ea84556aeefa965",
+      "source": "https://arxiv.org/pdf/2612.41148",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The voice always came first, which the authors list among the study's limits. The other five followed in random order.",
+      "evidence": "Section 4.1 says every session began with the audio-only version, followed by the other five in randomized order. Section 5 names audio-only first among the study's limits.",
+      "id": "c300009bacc4f21a35de",
+      "source": "https://arxiv.org/pdf/2612.41148",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The testers were chosen only because they were available, and none was directly affiliated with the project.",
+      "evidence": "Appendix A.1 says the 20 participants were chosen solely by availability and that none was directly affiliated with the work, meaning neither authors nor people named in the acknowledgments.",
+      "id": "92b34503a5bbd77ebd9b",
+      "source": "https://arxiv.org/pdf/2612.41148",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Twelve reported a lot of experience with VR.",
+      "evidence": "Figure 9e: four chose a lot of experience without owning a headset and eight chose a lot of experience and owning one, which makes 12 of 20.",
+      "id": "b5a715c8203dc4567ef5",
+      "source": "https://arxiv.org/pdf/2612.41148",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The paper does not give their ages or genders, or say whether they work for Meta.",
+      "evidence": "Figure 9 covers only experience with avatars, chatbots and VR. No age, gender or employer of the participants appears in the text, figures or appendix; only direct affiliation with the project is ruled out.",
+      "id": "af017e1c28166495842e",
+      "source": "https://arxiv.org/pdf/2612.41148",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Testers ranked the versions from best to worst, so lower averages are better. The full version averaged 2.15, the flat panel 3.45, the frozen body 4.45 and the voice 4.55.",
+      "evidence": "Table 10 gives exactly these mean ranks and defines 1 as most preferred. The two versions not given a number in the story have mean ranks of 3.70 and 2.70.",
+      "id": "626fa18f3db638053d57",
+      "source": "https://arxiv.org/pdf/2612.41148",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The full version's lead over the voice and the frozen body was statistically significant, meaning chance alone is an unlikely explanation.",
+      "evidence": "Table 10 marks both differences as significant after correction: 2.40 against audio-only (p < .001) and 2.30 against the face-only version (p < .01). The explanation of the term is the story's own and is fair.",
+      "id": "f8fc580c194a58de8b47",
+      "source": "https://arxiv.org/pdf/2612.41148",
+      "verdict": "supported"
+    },
+    {
+      "claim": "So was the same lead of the version that turns without keeping its head on the tester.",
+      "evidence": "Table 10 marks the version with turning but no head correction as significantly ahead of audio-only (1.85) and the face-only version (1.75), both p < .05. Figure 6 says it looks only in the user's general direction, with delay; the exact head pointing is what the full version adds.",
+      "id": "43fcdb135a7176a49d7e",
+      "source": "https://arxiv.org/pdf/2612.41148",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The full version's lead over the flat panel was not. Nor were the differences among the three versions with a moving body.",
+      "evidence": "Table 10: 1.30 against the 2D panel, and 1.00, 1.55 and 0.55 among the three moving-body versions, all below the critical difference of 1.69. Section 4.1 says the same.",
+      "id": "f27d0a1a4591c3cb3865",
+      "source": "https://arxiv.org/pdf/2612.41148",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The authors call their study too small to settle those comparisons.",
+      "evidence": "Section 5 describes the 20-participant study as underpowered for the gaps to 2D and among the animated 3D versions.",
+      "id": "f1e975754474ad9b5615",
+      "source": "https://arxiv.org/pdf/2612.41148",
+      "verdict": "supported"
+    },
+    {
+      "claim": "On a five-step scale for naturalness, the full version averaged 2.90 out of 5, the highest of the six but just below the middle option, \"neither unnatural or natural\".",
+      "evidence": "Table 1 gives 2.90 for the full version; the other five range from 1.85 to 2.75. Figure 10c shows five options, with the third worded as quoted. Section 5 also says naturalness fell below the midpoint.",
+      "id": "634b429407504eb87647",
+      "source": "https://arxiv.org/pdf/2612.41148",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The paper reports no significance test for such scores.",
+      "evidence": "Table 1 and Figure 10 give means, standard deviations and distributions only. The Friedman and Nemenyi tests are applied to the preference rankings.",
+      "id": "9928065685bf345ec9a8",
+      "source": "https://arxiv.org/pdf/2612.41148",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Some testers found the motion \"uncanny\".",
+      "evidence": "The project page says some participants found the motion \"uncanny\". Section 5 of the paper uses the word in the same passage on body motion. The quoted word and what it refers to both match.",
+      "id": "6ccc964b08555e5f58b6",
+      "source": "https://vasuagrawal.com/publications/ierica/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Keeping the agent's head pointed at them could feel \"a bit too much\".",
+      "evidence": "The project page and Table 1's caption report this from participant feedback on the version that directs the agent's head at the user. The wording matches.",
+      "id": "88afe5c1750300d5efff",
+      "source": "https://vasuagrawal.com/publications/ierica/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "In a separate 30-minute measurement with looped recorded speech, the median delay over 31 replies was 1.6 seconds, not counting the last step to the headset. Half took longer, half were quicker.",
+      "evidence": "Section 4.6 and Tables 8 and 9 report a median of 1627 ms over 31 turns of a 30-minute session driven by looped user speech, measured up to the audio callback before headset playback. Speech replayed in a loop is stored rather than live, so \"recorded\" follows. The last sentence explains the median.",
+      "id": "13cef8a0ebd2180b3cf4",
+      "source": "https://arxiv.org/pdf/2612.41148",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The authors compare that with a gap of about 0.2 seconds between human speakers.",
+      "evidence": "Section 5 sets the 1.6-second median against a human turn gap of 200 ms, citing earlier research, and calls it eight times as long.",
+      "id": "8e770a126652fb2787c6",
+      "source": "https://arxiv.org/pdf/2612.41148",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Erica follows the tester's position but cannot see gestures. Only her head and torso turn, because the system does not control her gaze.",
+      "evidence": "User position is an input to the body model. Section 5 calls the system visually blind, unable to see gestures, and says that without eye gaze the agent turns only its head and torso.",
+      "id": "a8ffa37ae3fb9d3310bb",
+      "source": "https://arxiv.org/pdf/2612.41148",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Each such avatar is modelled on one person, filmed in a dome with 265 to 442 cameras.",
+      "evidence": "Section 3.4 calls the avatars person-specific. Appendix D says each is trained on a dome capture with 265 to 442 cameras.",
+      "id": "f24c715e3448bd157e80",
+      "source": "https://arxiv.org/pdf/2612.41148",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Our earlier story on Meta's Ava-256 dataset describes dome recordings of 256 people.",
+      "evidence": "The live story reports that the dataset holds data from 256 people, each recorded in a high-resolution dome and also with a headset.",
+      "id": "e1c2dd4c121330f68258",
+      "source": "https://uncanny.news/stories/meta-ava-256-dome-and-headset-capture/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Erica's voice imitates a sample recording.",
+      "evidence": "Appendix B.7 says the voice is set by a single audio file that the model emulates.",
+      "id": "e1aa8502addd2fb79dc2",
+      "source": "https://arxiv.org/pdf/2612.41148",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The paper does not say whose body or voice Erica has, or what anyone agreed to.",
+      "evidence": "No person is named as the model for the body or the voice anywhere in the paper. Its only mention of consent is the general sentence on disclosure in Section 5.",
+      "id": "3e954de2312bffc940e9",
+      "source": "https://arxiv.org/pdf/2612.41148",
+      "verdict": "supported"
+    },
+    {
+      "claim": "On disclosure in general, the authors propose a future test of whether people can tell such an agent from a human controlling the same avatar.",
+      "evidence": "Section 5 proposes an embodied Turing test as a way to measure progress: whether VR users can tell an agent from a person driving the same avatar.",
+      "id": "45e795e26459bc1b93a4",
+      "source": "https://arxiv.org/pdf/2612.41148",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Outside that test, they write, agents \"must disclose they are AI and obtain consent\".",
+      "evidence": "The words match the last sentence of Section 5, which applies them to use outside the proposed test, as the story does.",
+      "id": "e7cf0c2cc291b2730075",
+      "source": "https://arxiv.org/pdf/2612.41148",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Sources: arXiv abstract page, submitted 10 December 2026; arXiv full paper (PDF), 10 December 2026; Vasu Agrawal, I, ERICA project page, 11 December 2026.",
+      "evidence": "All three links open the named pages. Title and lead author match, the paper carries 10 December 2026 and the project page's metadata 11 December 2026.",
+      "id": "820fadc03fb20c33555c",
+      "source": "https://arxiv.org/abs/2612.41148",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Alt text: A person wears a white virtual reality headset amid blurred rings of coloured light at Campus Party, a tech event in Brazil, in September 2024. Credit: Campus Party Brasil, CC BY-SA 2.0, via Wikimedia Commons. Cropped to 4:3.",
+      "evidence": "The picture shows what the alt text says. Commons lists Campus Party Brasil as author, 5 September 2024 as date, Campus Party Nordeste as subject, a Brazil category and a confirmed CC BY-SA 2.0 licence. The original is 3:2 and the used file 4:3. The alt text places it at an event in 2024, so it is not presented as the study, a tester or Erica.",
+      "id": "1a613377d546ba511b49",
+      "source": "https://commons.wikimedia.org/wiki/File:Campus_Party_Nordeste_-_54197542691.jpg",
+      "verdict": "supported"
+    }
+  ],
+  "decision": "PASS",
+  "effort": "high",
+  "kind": "review",
+  "model": "Claude Opus 5.6",
+  "publicMarkdownSHA256": "99ec240cec94642304b4aea987e9d7ebc0091303636f556dfad091572a9316c5",
+  "retractions": {},
+  "role": "Checker",
+  "story": "meta-erica-photorealistic-ai-agent-vr",
+  "terms": "CC BY 4.0 for original editorial text and data. Third-party quotations retain their original rights."
+}

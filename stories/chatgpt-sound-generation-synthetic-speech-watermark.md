@@ -1,6 +1,6 @@
 # ChatGPT can now read scripts aloud in synthetic voices, with a hidden AI watermark
 
-OpenAI's paid users can now make speech, sound effects and music. It says voice cloning is not supported and that every clip carries a SynthID mark.
+OpenAI's paid users can now make speech, sound effects and music, and the company says voice cloning is not supported and every clip carries a SynthID mark.
 
 People who pay for ChatGPT can now have it speak a script in a synthetic voice and add sound effects and instrumental music. OpenAI [listed the feature in its release notes on 23 December 2026](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) and said it was being introduced gradually worldwide. The company says users cannot clone a voice with it, and that each clip carries a hidden watermark. Our sources include no independent test of either statement.
 
@@ -22,7 +22,7 @@ Each clip contains [SynthID](https://deploymentsafety.openai.com/sound), a water
 
 Anyone can upload an audio file to OpenAI's [public checking page](https://openai.com/research/verify/), which advises using clips of 10 to 60 seconds. A detected mark means the file was probably processed by OpenAI's tools. If none is found, the clip could still be AI-made: the mark may have been damaged, or another company's model may have made the audio.
 
-The pages we read mention no spoken or visible notice telling listeners that a clip is AI-made. OpenAI says elsewhere that watermarks [do not replace visible labels](https://help.openai.com/en/articles/8912793-provenance-signals-in-content-processed-by-openai-tools) or other notices that may be required. Its [terms of use for Europe](https://openai.com/policies/terms-of-use/) forbid users to present its output as made by a human when it was not.
+The pages we read mention no spoken or visible notice telling listeners that a clip is AI-made. OpenAI says elsewhere that watermarks [do not replace visible labels](https://help.openai.com/en/articles/8912793-provenance-signals-in-content-processed-by-openai-tools) or other notices that may be required. Its [terms of use for Europe](https://openai.com/policies/eu-terms-of-use/) forbid users to present its output as made by a human when it was not.
 
 A separate preprint, covered in [our report on watermarks and phone calls](https://uncanny.news/stories/ai-voice-watermarks-lost-phone-calls/), found that several other audio watermarks were often missed after simulated calls. SynthID was not among them.
 
@@ -44,7 +44,7 @@ OpenAI does not say. The [system card](https://deploymentsafety.openai.com/sound
 - [OpenAI: Verify OpenAI-generated content](https://openai.com/research/verify/), read 25 December 2026
 - [OpenAI: Provenance signals in content processed by OpenAI tools](https://help.openai.com/en/articles/8912793-provenance-signals-in-content-processed-by-openai-tools), read 25 December 2026
 - [OpenAI: Usage policies](https://openai.com/policies/usage-policies/), effective 17 December 2026
-- [OpenAI: Europe terms of use](https://openai.com/policies/terms-of-use/), updated 16 January 2026
+- [OpenAI: Europe terms of use](https://openai.com/policies/eu-terms-of-use/), updated 16 January 2026
 - [Voice Over Herald: ChatGPT Can Now Voice Your Script, Score the Scene and Add the Footsteps](https://www.voiceoverherald.com/chatgpt-codex-sound-generation-speech-narration-voice-actors/), 24 December 2026
 
 *This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

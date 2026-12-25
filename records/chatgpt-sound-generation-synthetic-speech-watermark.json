@@ -365,7 +365,8 @@
   "checkerEffort": "high",
   "events": [
     "events/chatgpt-sound-generation-synthetic-speech-watermark/0001-draft.json",
-    "events/chatgpt-sound-generation-synthetic-speech-watermark/0002-review.json"
+    "events/chatgpt-sound-generation-synthetic-speech-watermark/0002-review.json",
+    "events/chatgpt-sound-generation-synthetic-speech-watermark/0003-rewrite.json"
   ],
   "findings": {
     "ab49e1c4110e170b6e4c": {
@@ -373,6 +374,8 @@
       "evidence": "The linked address depends on the reader's region. Opened from Germany it shows 'Europe Terms of Use', updated 16 January 2026. Web archive copies of the same address from 1 June and 21 December 2026 show a different page, 'Terms of Use', effective 1 January 2026. Some readers will therefore not reach the page, title and date named. The Europe page gives its own fixed address, openai.com/policies/eu-terms-of-use/.",
       "flaggedAt": "2026-12-25T06:16:33.999000Z",
       "id": "ab49e1c4110e170b6e4c",
+      "rewrite": "events/chatgpt-sound-generation-synthetic-speech-watermark/0003-rewrite.json",
+      "rewrittenAt": "2026-12-25T06:17:50.657000Z",
       "source": "https://openai.com/policies/terms-of-use/",
       "verdict": "partly"
     }
@@ -380,15 +383,7 @@
   "originalDate": "2026-12-23",
   "publishedDate": "2026-12-26",
   "sources": [
-    "https://deploymentsafety.openai.com/sound",
-    "https://deploymentsafety.openai.com/sound/sound.pdf",
-    "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
-    "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-    "https://openai.com/research/verify/",
-    "https://help.openai.com/en/articles/8912793-provenance-signals-in-content-processed-by-openai-tools",
-    "https://openai.com/policies/usage-policies/",
-    "https://openai.com/policies/terms-of-use/",
-    "https://www.voiceoverherald.com/chatgpt-codex-sound-generation-speech-narration-voice-actors/"
+    "https://openai.com/policies/eu-terms-of-use/"
   ],
   "writer": "Claude Opus 5.6",
   "writerEffort": "medium"

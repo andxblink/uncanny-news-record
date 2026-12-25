@@ -889,7 +889,8 @@
     "events/india-online-safety-consultation-deepfakes/0003-rewrite.json",
     "events/india-online-safety-consultation-deepfakes/0004-review.json",
     "events/india-online-safety-consultation-deepfakes/0005-rewrite.json",
-    "events/india-online-safety-consultation-deepfakes/0006-review.json"
+    "events/india-online-safety-consultation-deepfakes/0006-review.json",
+    "events/india-online-safety-consultation-deepfakes/0007-rewrite.json"
   ],
   "findings": {
     "12edcd735f778b2eb088": {
@@ -907,6 +908,8 @@
       "evidence": "The quotation matches and the harm has its own chapter. The paper's description is narrower: the threat must be made to force the person, or a family member, to do something they are not legally bound to do. The story leaves out this element, so a threat without any demand appears to be covered.",
       "flaggedAt": "2026-12-24T18:16:37.499000Z",
       "id": "55f2e67878edcbfbfb8d",
+      "rewrite": "events/india-online-safety-consultation-deepfakes/0007-rewrite.json",
+      "rewrittenAt": "2026-12-24T18:17:30.796000Z",
       "source": "https://static.mygov.in/innovateindia/2026/12/24/mygov-999999999228200913.pdf",
       "verdict": "partly"
     },
@@ -915,6 +918,8 @@
       "evidence": "The deepfake half (page 312) and the closing date hold. The paper gives no understanding of 'an AI-made intimate image'. Page 311 describes a non-consensual intimate image: one published or shared without the person's consent, with AI-generated or morphed images included. The description drops the missing consent, which is the core of that text, and suggests a separate description for AI-made images, while the story's body says both kinds are described together.",
       "flaggedAt": "2026-12-24T18:16:37.499000Z",
       "id": "5d7468ca5da1056d2cd8",
+      "rewrite": "events/india-online-safety-consultation-deepfakes/0007-rewrite.json",
+      "rewrittenAt": "2026-12-24T18:17:30.796000Z",
       "source": "https://static.mygov.in/innovateindia/2026/12/24/mygov-999999999228200913.pdf",
       "verdict": "partly"
     },
@@ -943,6 +948,8 @@
       "evidence": "Page 47 does point to criminal and civil law, but in chapter 3, 'Online safety of women'. It says there that deepfakes and the circulation of intimate images have a serious detrimental impact on women. The story turns this into a statement about victims in general and does not say whom the page is about, although the source says so plainly.",
       "flaggedAt": "2026-12-24T18:16:37.499000Z",
       "id": "d562fa95b15c0d98a629",
+      "rewrite": "events/india-online-safety-consultation-deepfakes/0007-rewrite.json",
+      "rewrittenAt": "2026-12-24T18:17:30.796000Z",
       "source": "https://static.mygov.in/innovateindia/2026/12/24/mygov-999999999228200913.pdf",
       "verdict": "partly"
     }
@@ -950,10 +957,7 @@
   "originalDate": "2026-12-24",
   "publishedDate": "2026-12-25",
   "sources": [
-    "https://static.mygov.in/innovateindia/2026/12/24/mygov-999999999228200913.pdf",
-    "https://innovateindia.mygov.in/online-safety/",
-    "https://newsonair.gov.in/govt-unveils-consultation-paper-aimed-at-protecting-citizens-from-various-forms-of-online-harm/",
-    "https://www.storyboard18.com/digital/vaishnaw-urges-broader-approach-to-online-harms-and-platform-accountability-ws-l-117464.htm"
+    "https://static.mygov.in/innovateindia/2026/12/24/mygov-999999999228200913.pdf"
   ],
   "writer": "Claude Opus 5.6",
   "writerEffort": "medium"

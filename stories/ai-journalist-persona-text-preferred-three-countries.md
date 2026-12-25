@@ -18,7 +18,7 @@ Because the mix is random, researchers can work out how much one feature moves t
 - The persona of a real journalist beat an anonymous AI by 3.6 points in the US, 9.8 in the UK and 3.7 in Switzerland. A made-up character called "Alex" had no reliable advantage.
 - A "witty and snarky" tone cost 7.2 to 16.1 points compared with a neutral one.
 
-The authors tested whether countries differed and found that they did on format and on identity.
+The authors tested whether countries differed and found that they did on every feature except scope, meaning the range of questions the agent would answer.
 
 Being picked more often did not always mean being believed more. On a credibility scale from 0 to 10, the real-journalist persona gained only in the US, by 0.13 points.
 
@@ -40,5 +40,7 @@ The Swiss National Science Foundation funded the project behind the Swiss data c
 - [Rohrbach et al.: Designing Digital Journalistic Agents (PDF)](https://arxiv.org/pdf/2612.31028), 18 December 2026
 - [OSF: Pre-analysis plan and survey data for the study](https://osf.io/78yuw/overview?view_only=7d1f4afa1a7e4ec19bff48a5d6155b72), plan dated July 2026
 - [OSF: Earlier upload of the same pre-analysis plan](https://osf.io/ad64h/overview?view_only=e018c9ce624a4becb1706f284ce90e99), 19 October 2026
+
+*Correction, 25 December 2026. An earlier version named only format and identity as features on which the countries differed, although the paper reports differences on every feature except scope.*
 
 *This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

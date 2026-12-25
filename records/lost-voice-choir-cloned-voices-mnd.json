@@ -656,7 +656,8 @@
     "events/lost-voice-choir-cloned-voices-mnd/0002-review.json",
     "events/lost-voice-choir-cloned-voices-mnd/0003-rewrite.json",
     "events/lost-voice-choir-cloned-voices-mnd/0004-review.json",
-    "events/lost-voice-choir-cloned-voices-mnd/0005-publication.json"
+    "events/lost-voice-choir-cloned-voices-mnd/0005-publication.json",
+    "events/lost-voice-choir-cloned-voices-mnd/0006-live-check.json"
   ],
   "findings": {
     "72303d3ad3c21b861b60": {
@@ -710,6 +711,10 @@
       "verdict": "partly"
     }
   },
+  "firstRelease": "main-144",
+  "firstVerifiedUTC": "2026-12-25T23:07:38.265883Z",
+  "latestRelease": "main-144",
+  "latestVerifiedUTC": "2026-12-25T23:07:38.265883Z",
   "originalDate": "2026-12-02",
   "publishedDate": "2026-12-26",
   "sources": [

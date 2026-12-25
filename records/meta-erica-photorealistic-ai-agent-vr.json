@@ -261,7 +261,8 @@
   "checkerEffort": "high",
   "events": [
     "events/meta-erica-photorealistic-ai-agent-vr/0001-draft.json",
-    "events/meta-erica-photorealistic-ai-agent-vr/0002-review.json"
+    "events/meta-erica-photorealistic-ai-agent-vr/0002-review.json",
+    "events/meta-erica-photorealistic-ai-agent-vr/0003-rewrite.json"
   ],
   "findings": {
     "6ccc964b08555e5f58b6": {
@@ -269,6 +270,8 @@
       "evidence": "The quoted word is real, but it was not said of the agent as a whole. The project page says some participants found the motion \"uncanny\". The paper's limitations use the word directly after the point that body motion is jerkier than captured motion, and never say that testers called the agent uncanny.",
       "flaggedAt": "2026-12-25T06:15:47.002000Z",
       "id": "6ccc964b08555e5f58b6",
+      "rewrite": "events/meta-erica-photorealistic-ai-agent-vr/0003-rewrite.json",
+      "rewrittenAt": "2026-12-25T06:17:13.610000Z",
       "source": "https://vasuagrawal.com/publications/ierica/",
       "verdict": "partly"
     }
@@ -276,9 +279,9 @@
   "originalDate": "2026-12-11",
   "publishedDate": "2026-12-26",
   "sources": [
-    "https://arxiv.org/abs/2612.41148",
     "https://arxiv.org/pdf/2612.41148",
-    "https://vasuagrawal.com/publications/ierica/"
+    "https://vasuagrawal.com/publications/ierica/",
+    "https://commons.wikimedia.org/wiki/File:Campus_Party_Nordeste_-_54197542691.jpg"
   ],
   "writer": "Claude Opus 5.6",
   "writerEffort": "medium"

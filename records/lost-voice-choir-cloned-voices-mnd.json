@@ -1,9 +1,358 @@
 {
-  "assessments": [],
-  "events": [
-    "events/lost-voice-choir-cloned-voices-mnd/0001-draft.json"
+  "assessments": [
+    {
+      "checkedAt": "2026-12-25T12:18:01.055000Z",
+      "claim": "The Lost Voice Choir's single was sung by a guide singer, then turned into cloned voices",
+      "evidence": "The campaign site's answer on how the voices were recreated says a guide vocal was converted into each member's voice, then tuned and arranged. The film's description credits guide vocals to one named singer. No source mentions new singing by the members, so the headline describes the published method.",
+      "id": "d32c318bb2ccd6388fb2",
+      "source": "https://lostvoicechoir.com/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-25T12:18:01.055000Z",
+      "claim": "Seven people with motor neurone disease appear on a UK charity's Christmas single through AI voice clones and AI avatars.",
+      "evidence": "The charity's page says seven people living with MND sang again, that the faces are AI avatars and that professional voice clones are made with ElevenLabs.",
+      "id": "b6934246cde16dab1282",
+      "source": "https://challengingmnd.org/voice",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-25T12:18:01.055000Z",
+      "claim": "The planned Berlin publication date is 26 December 2026.",
+      "evidence": "The planned release day is taken as given and matches the story's pubDate. It is checked again at activation.",
+      "id": "89f336af41d0a6323323",
+      "source": "https://uncanny.news/process/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-25T12:18:01.055000Z",
+      "claim": "The film and single were released on 2 December 2026.",
+      "evidence": "The campaign site gives 2 December 2026 for film and single. The YouTube upload date is the same day.",
+      "id": "f67f76e677dd1c5022a5",
+      "source": "https://lostvoicechoir.com/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-25T12:18:01.055000Z",
+      "claim": "The UK charity Challenging MND released a Christmas single by the Lost Voice Choir, seven people living with MND, on 2 December 2026.",
+      "evidence": "The campaign site names seven members and the release date, and the charity is registered in England and Wales. The YouTube description and the closing scene of the film also show seven. The BBC article calls one man one of six members but then counts his voice alongside six others, which makes seven.",
+      "id": "a032c73a5964a29f29e3",
+      "source": "https://lostvoicechoir.com/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-25T12:18:01.055000Z",
+      "claim": "The song is East 17's \"Stay Another Day\".",
+      "evidence": "The campaign site names the song and the band and dates the original to 1994.",
+      "id": "10e08475c9efeb88d9c0",
+      "source": "https://lostvoicechoir.com/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-25T12:18:01.055000Z",
+      "claim": "The voices are AI copies of the members' own and the singing faces in the film are AI avatars.",
+      "evidence": "The charity's page says the faces are AI avatars and the voices were rebuilt from the members' recordings. The film also contains real family footage, but the singing faces are the avatars.",
+      "id": "6e941ddb86e98f300c30",
+      "source": "https://challengingmnd.org/voice",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-25T12:18:01.055000Z",
+      "claim": "MND causes gradual muscle weakness and changes to speech, as the BBC explains.",
+      "evidence": "The BBC article describes the condition in these terms.",
+      "id": "75b28044691485de69b5",
+      "source": "https://www.yahoo.com/news/world/articles/choir-mnd-voices-recreated-ai-161732120.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-25T12:18:01.055000Z",
+      "claim": "The charity says the members \"sang again\".",
+      "evidence": "The words stand on the charity's page and on the campaign site.",
+      "id": "668de2305382a740cc17",
+      "source": "https://challengingmnd.org/voice",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-25T12:18:01.055000Z",
+      "claim": "A guide vocal was converted into each member's voice, then tuned and arranged into solos, duets and full-choir parts.",
+      "evidence": "The campaign site describes these steps in this order.",
+      "id": "83087128b321000cdae7",
+      "source": "https://lostvoicechoir.com/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-25T12:18:01.055000Z",
+      "claim": "So someone else sang the notes first, and software gave that singing the sound of each member's voice.",
+      "evidence": "This is the story's inference, introduced with \"So\". It follows from the converted guide vocal on the campaign site and the credit for guide vocals to Michelle Ward, who is not a choir member. No source says a member's own new singing was used.",
+      "id": "d04016c22b6cf1041dbe",
+      "source": "https://www.youtube.com/watch?v=8Q1xbpHQNks",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-25T12:18:01.055000Z",
+      "claim": "The film's YouTube description credits the guide vocals to Michelle Ward.",
+      "evidence": "The description has a line crediting guide vocals to Michelle Ward.",
+      "id": "0af3a3038c180f4fa916",
+      "source": "https://www.youtube.com/watch?v=8Q1xbpHQNks",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-25T12:18:01.055000Z",
+      "claim": "The campaign site mentions the guide vocal in its account of the method but does not name the singer.",
+      "evidence": "The answer on how the voices were recreated mentions a guide vocal. The singer's name does not occur in the page.",
+      "id": "0ff27564f012f1e4f68d",
+      "source": "https://lostvoicechoir.com/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-25T12:18:01.055000Z",
+      "claim": "ElevenLabs rebuilt the voices from old recordings, with each member's permission, the campaign site says.",
+      "evidence": "The campaign site says this in its summary table and in its questions and answers.",
+      "id": "40f9d53df9923d8dadc8",
+      "source": "https://lostvoicechoir.com/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-25T12:18:01.055000Z",
+      "claim": "For Alex Gibson, who founded the charity, the source was about two minutes of his wedding speech.",
+      "evidence": "The charity's page names him as founder and says the only recording left was about two minutes of his wedding speech.",
+      "id": "98725bb8272a7167c53c",
+      "source": "https://challengingmnd.org/voice",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-25T12:18:01.055000Z",
+      "claim": "For Nonly Malinga there were seven seconds of audio.",
+      "evidence": "The campaign site gives seven seconds for her. The charity's page adds that the clip was her wedding vows.",
+      "id": "dd7a88df4baee5345c8b",
+      "source": "https://lostvoicechoir.com/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-25T12:18:01.055000Z",
+      "claim": "Stuart Gulvin \"has not lost his voice yet\", the BBC reported on the day of release, so the choir's name does not describe everyone in it.",
+      "evidence": "The BBC article of 2 December 2026 has these words about him. The remark on the choir's name follows from them.",
+      "id": "5e1947d2ed99e860d43d",
+      "source": "https://www.yahoo.com/news/world/articles/choir-mnd-voices-recreated-ai-161732120.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-25T12:18:01.055000Z",
+      "claim": "The charity says his voice was preserved while he can still speak.",
+      "evidence": "His card on the charity's page says so.",
+      "id": "b531cc39dd7c89dce658",
+      "source": "https://challengingmnd.org/voice",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-25T12:18:01.055000Z",
+      "claim": "\"When the time comes, it will be amazing to continue to converse using my real voice,\" he told the BBC.",
+      "evidence": "The quotation matches the BBC article word for word and is attributed to him there.",
+      "id": "7ee01fdcb4333e82b519",
+      "source": "https://www.yahoo.com/news/world/articles/choir-mnd-voices-recreated-ai-161732120.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-25T12:18:01.055000Z",
+      "claim": "The charity says it built the avatars and the edit itself.",
+      "evidence": "The campaign site says the avatars and the edit were built by Challenging MND.",
+      "id": "c347affe31f27223ef15",
+      "source": "https://lostvoicechoir.com/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-25T12:18:01.055000Z",
+      "claim": "A later BBC video page credits the AI parts to the charity \"and its team of AI partners\", without naming them.",
+      "evidence": "The quoted words are correct and no partner is named. But the BBC's note covers the AI components in its own video on that page. The story places the sentence after the making of the charity's film and does not say so, so a reader takes it as a credit for the film. Say that the note is about the AI parts shown in the BBC's video.",
+      "id": "911482399f8ba133de74",
+      "source": "https://www.bbc.com/news/videos/cmgqqy75pkv5o",
+      "verdict": "partly"
+    },
+    {
+      "checkedAt": "2026-12-25T12:18:01.055000Z",
+      "claim": "The film says early on that it uses AI.",
+      "evidence": "At about 12 seconds a subtitle says AI helped to recreate the voices, and a label marks one face as an AI avatar.",
+      "id": "9f4154c76a3f3a215b2b",
+      "source": "https://www.youtube.com/watch?v=8Q1xbpHQNks",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-25T12:18:01.055000Z",
+      "claim": "About half a minute in, the subtitles under one member's avatar read: \"What you are seeing is not real. What you are hearing is.\"",
+      "evidence": "Seen in the film as two consecutive subtitles at roughly 26 to 29 seconds under the avatar labelled Tom. The wording matches.",
+      "id": "42638397c8ec25ccb855",
+      "source": "https://www.youtube.com/watch?v=8Q1xbpHQNks",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-25T12:18:01.055000Z",
+      "claim": "A smaller caption follows: \"AI-generated performances using voices recreated from recordings of the choir members.\"",
+      "evidence": "Seen in the film in smaller type from about 28 to 34 seconds. It starts under the second subtitle and stays on over the next shots. The wording matches.",
+      "id": "a8426ac1a51009989d38",
+      "source": "https://www.youtube.com/watch?v=8Q1xbpHQNks",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-25T12:18:01.055000Z",
+      "claim": "YouTube's own information panel for the video says \"Made with AI\".",
+      "evidence": "The watch page carries a panel with this heading and a line saying that sounds or visuals were altered or fully generated.",
+      "id": "46ce025d65de1f9494e9",
+      "source": "https://www.youtube.com/watch?v=8Q1xbpHQNks",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-25T12:18:01.055000Z",
+      "claim": "The two on-screen lines pull in different directions, and both make sense only if the sound of a voice and the act of singing are treated as separate things.",
+      "evidence": "No source says this, and the story does not mark it as its own reading. \"Only\" is too firm: the caption can also be read as being about the avatars' performances, which agrees with the subtitle that the pictures are not real, and it states itself that recreated voices were used. The reason given for the first line, that the voices belong to the members, comes from the charity's page and not from the film. It is no judgment on the members. Mark it as one possible reading and drop \"only\".",
+      "id": "72896f1c98e53cc559c8",
+      "source": "https://www.youtube.com/watch?v=8Q1xbpHQNks",
+      "verdict": "partly"
+    },
+    {
+      "checkedAt": "2026-12-25T12:18:01.055000Z",
+      "claim": "The pages read do not say which software converted the guide vocal or made the avatars.",
+      "evidence": "The five linked pages do not name a tool for either step. But under the heading \"What is not known\" the sentence leaves out a published answer for the first step: PR Moment, a trade report listed on the charity's press page, says ElevenLabs' voice-cloning technology was used to convert the guide vocal into each participant's voice. No page checked names the avatar software. Attribute the first point to PR Moment and keep only the avatars as open.",
+      "id": "eedcd4ab475e52be7316",
+      "source": "https://www.prmoment.com/pr-news-december-2026/the-ripple-effect-challenging-mnd-launch-the-lost-voice-choir-securing-rights-to-east-17s-stay-another-day",
+      "verdict": "partly"
+    },
+    {
+      "checkedAt": "2026-12-25T12:18:01.055000Z",
+      "claim": "The pages mention permission for the voices but do not describe a separate agreement for the faces.",
+      "evidence": "The linked pages speak of permission only for the voices. The charity's privacy and data protection pages, pilot page and waitlist page do not mention avatars or an agreement on likeness.",
+      "id": "501cd0c9eb4406f1af1b",
+      "source": "https://lostvoicechoir.com/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-25T12:18:01.055000Z",
+      "claim": "The pages do not say who controls the voice models, or whether a member can have one deleted.",
+      "evidence": "The linked pages are silent on this. But the charity's page links to its waitlist page, which answers the question of who owns a restored voice: the person does, it is created only for their own use, and they can ask for their recordings and details to be deleted. That is said of the 2027 programme, not of the choir, and does not expressly mention deleting the voice model. Without it the story suggests the charity says nothing on the matter. Add it with those limits.",
+      "id": "97a506830bbec73609b8",
+      "source": "https://challengingmnd.org/voice/waitlist",
+      "verdict": "partly"
+    },
+    {
+      "checkedAt": "2026-12-25T12:18:01.055000Z",
+      "claim": "The charity used the film in a fundraising campaign for a programme that would rebuild or preserve more voices.",
+      "evidence": "The charity's page asks for donations for its Voice Restoration Programme, which is to recreate lost voices and preserve existing ones. The campaign site says the film was released for the charity's Christmas appeal.",
+      "id": "c37ed5f02bafe2ea2e10",
+      "source": "https://challengingmnd.org/voice",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-25T12:18:01.055000Z",
+      "claim": "We reported on an ElevenLabs album released on 11 December, on which seven musicians sing with AI-made voices.",
+      "evidence": "The live story gives 11 December 2026 as the release date and seven musicians who sing with AI-made voices.",
+      "id": "aa93d49bf2cb4e990510",
+      "source": "https://uncanny.news/stories/elevenlabs-impact-album-restored-voices/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-25T12:18:01.055000Z",
+      "claim": "We reported on Apple's Personal Voice, which builds a synthetic version of a user's own speaking voice.",
+      "evidence": "The live story describes the feature in these terms.",
+      "id": "15e451c4c0903a7ee7e3",
+      "source": "https://uncanny.news/stories/apple-personal-voice-live-speech-accessibility-preview/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-25T12:18:01.055000Z",
+      "claim": "Source entry: Challenging MND, The Lost Voice Choir campaign site, film released 2 December 2026, coverage list updated 24 December 2026.",
+      "evidence": "The page belongs to the charity, gives the release date and shows its coverage list as last updated on 24 December 2026.",
+      "id": "9ecc60a077e1ab02a585",
+      "source": "https://lostvoicechoir.com/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-25T12:18:01.055000Z",
+      "claim": "Source entry: Challenging MND, The Lost Voice Choir, accessed 25 December 2026.",
+      "evidence": "The page has this title and no publication date. It was reachable on 25 December 2026.",
+      "id": "3c2e5498a0ec1e8dd5de",
+      "source": "https://challengingmnd.org/voice",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-25T12:18:01.055000Z",
+      "claim": "Source entry: Challenging MND on YouTube, the film and its description, 2 December 2026.",
+      "evidence": "The video is on the charity's channel with an upload date of 2 December 2026. The entry describes the page and does not claim to give the video's title.",
+      "id": "b1902b420df5bb3595ea",
+      "source": "https://www.youtube.com/watch?v=8Q1xbpHQNks",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-25T12:18:01.055000Z",
+      "claim": "Source entry: BBC via Yahoo News, Choir with MND have voices recreated with AI, 2 December 2026.",
+      "evidence": "Title and date match the page, which carries the BBC bylines.",
+      "id": "addbbc1ddc8995295e59",
+      "source": "https://www.yahoo.com/news/world/articles/choir-mnd-voices-recreated-ai-161732120.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-25T12:18:01.055000Z",
+      "claim": "Source entry: BBC News, MND Lost Voice Choir sings for Christmas thanks to AI, 24 December 2026.",
+      "evidence": "Publisher and title match. The date does not: the BBC page gives its publication time as 25 December 2026, 05:33 UTC. The date of 24 December comes from the coverage list on the campaign site. Use 25 December 2026.",
+      "id": "72303d3ad3c21b861b60",
+      "source": "https://www.bbc.com/news/videos/cmgqqy75pkv5o",
+      "verdict": "partly"
+    },
+    {
+      "checkedAt": "2026-12-25T12:18:01.055000Z",
+      "claim": "Four black music stands and an empty chair on a wooden stage in front of a pale curtain. Credit: Mustang Joe, CC0, via Wikimedia Commons (cropped).",
+      "evidence": "The picture shows four black stands, one empty chair and a wooden floor before a pale curtain. Commons names Mustang Joe as author and CC0 as licence, with a passed licence review. The original is upright and the story uses a landscape crop, so the crop note is right.",
+      "id": "9401a60a4ea062e0851c",
+      "source": "https://commons.wikimedia.org/wiki/File:Before_the_concert_(48200704331).jpg",
+      "verdict": "supported"
+    }
   ],
-  "findings": {},
+  "checker": "Claude Opus 5.6",
+  "checkerEffort": "high",
+  "events": [
+    "events/lost-voice-choir-cloned-voices-mnd/0001-draft.json",
+    "events/lost-voice-choir-cloned-voices-mnd/0002-review.json"
+  ],
+  "findings": {
+    "72303d3ad3c21b861b60": {
+      "claim": "Source entry: BBC News, MND Lost Voice Choir sings for Christmas thanks to AI, 24 December 2026.",
+      "evidence": "Publisher and title match. The date does not: the BBC page gives its publication time as 25 December 2026, 05:33 UTC. The date of 24 December comes from the coverage list on the campaign site. Use 25 December 2026.",
+      "flaggedAt": "2026-12-25T12:18:01.055000Z",
+      "id": "72303d3ad3c21b861b60",
+      "source": "https://www.bbc.com/news/videos/cmgqqy75pkv5o",
+      "verdict": "partly"
+    },
+    "72896f1c98e53cc559c8": {
+      "claim": "The two on-screen lines pull in different directions, and both make sense only if the sound of a voice and the act of singing are treated as separate things.",
+      "evidence": "No source says this, and the story does not mark it as its own reading. \"Only\" is too firm: the caption can also be read as being about the avatars' performances, which agrees with the subtitle that the pictures are not real, and it states itself that recreated voices were used. The reason given for the first line, that the voices belong to the members, comes from the charity's page and not from the film. It is no judgment on the members. Mark it as one possible reading and drop \"only\".",
+      "flaggedAt": "2026-12-25T12:18:01.055000Z",
+      "id": "72896f1c98e53cc559c8",
+      "source": "https://www.youtube.com/watch?v=8Q1xbpHQNks",
+      "verdict": "partly"
+    },
+    "911482399f8ba133de74": {
+      "claim": "A later BBC video page credits the AI parts to the charity \"and its team of AI partners\", without naming them.",
+      "evidence": "The quoted words are correct and no partner is named. But the BBC's note covers the AI components in its own video on that page. The story places the sentence after the making of the charity's film and does not say so, so a reader takes it as a credit for the film. Say that the note is about the AI parts shown in the BBC's video.",
+      "flaggedAt": "2026-12-25T12:18:01.055000Z",
+      "id": "911482399f8ba133de74",
+      "source": "https://www.bbc.com/news/videos/cmgqqy75pkv5o",
+      "verdict": "partly"
+    },
+    "97a506830bbec73609b8": {
+      "claim": "The pages do not say who controls the voice models, or whether a member can have one deleted.",
+      "evidence": "The linked pages are silent on this. But the charity's page links to its waitlist page, which answers the question of who owns a restored voice: the person does, it is created only for their own use, and they can ask for their recordings and details to be deleted. That is said of the 2027 programme, not of the choir, and does not expressly mention deleting the voice model. Without it the story suggests the charity says nothing on the matter. Add it with those limits.",
+      "flaggedAt": "2026-12-25T12:18:01.055000Z",
+      "id": "97a506830bbec73609b8",
+      "source": "https://challengingmnd.org/voice/waitlist",
+      "verdict": "partly"
+    },
+    "eedcd4ab475e52be7316": {
+      "claim": "The pages read do not say which software converted the guide vocal or made the avatars.",
+      "evidence": "The five linked pages do not name a tool for either step. But under the heading \"What is not known\" the sentence leaves out a published answer for the first step: PR Moment, a trade report listed on the charity's press page, says ElevenLabs' voice-cloning technology was used to convert the guide vocal into each participant's voice. No page checked names the avatar software. Attribute the first point to PR Moment and keep only the avatars as open.",
+      "flaggedAt": "2026-12-25T12:18:01.055000Z",
+      "id": "eedcd4ab475e52be7316",
+      "source": "https://www.prmoment.com/pr-news-december-2026/the-ripple-effect-challenging-mnd-launch-the-lost-voice-choir-securing-rights-to-east-17s-stay-another-day",
+      "verdict": "partly"
+    }
+  },
   "originalDate": "2026-12-02",
   "publishedDate": "2026-12-26",
   "sources": [

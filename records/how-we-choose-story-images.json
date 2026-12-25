@@ -4546,7 +4546,8 @@
     "events/how-we-choose-story-images/0028-rewrite.json",
     "events/how-we-choose-story-images/0029-review.json",
     "events/how-we-choose-story-images/0030-rewrite.json",
-    "events/how-we-choose-story-images/0031-review.json"
+    "events/how-we-choose-story-images/0031-review.json",
+    "events/how-we-choose-story-images/0032-rewrite.json"
   ],
   "findings": {
     "1186f1193434a4e4321c": {
@@ -4594,6 +4595,8 @@
       "evidence": "The labels were changed on 4 December, in the edition activated at 18:03 UTC. The last day named before \"that day\" is 29 November, so the sentence reads as if the labels changed then. On 29 November no version with these labels had been published. Naming 4 December in the sentence would settle it.",
       "flaggedAt": "2026-12-24T07:09:10.991000Z",
       "id": "68b21822ccc1c88d8db1",
+      "rewrite": "events/how-we-choose-story-images/0032-rewrite.json",
+      "rewrittenAt": "2026-12-24T07:14:38.228000Z",
       "source": "https://uncanny.news/stories/how-we-choose-story-images/",
       "verdict": "partly"
     },
@@ -4632,6 +4635,8 @@
       "evidence": "The 4 December note does not name that date in the sentence. It says \"that day\" straight after naming 29 November. The change itself did go live on 4 December. Naming the date in the older note makes this sentence right as well.",
       "flaggedAt": "2026-12-24T07:09:10.991000Z",
       "id": "9efa8501a3690b81ccc3",
+      "rewrite": "events/how-we-choose-story-images/0032-rewrite.json",
+      "rewrittenAt": "2026-12-24T07:14:38.228000Z",
       "source": "https://uncanny.news/stories/how-we-choose-story-images/",
       "verdict": "partly"
     },
@@ -4683,13 +4688,8 @@
   "originalDate": "2026-11-28",
   "publishedDate": "2026-11-28",
   "sources": [
-    "https://uncanny.news/legal/ai-disclosure/",
-    "https://uncanny.news/process/snapshots/how-we-make-our-images-evidence.json",
     "https://uncanny.news/stories/how-we-choose-story-images/",
-    "https://raw.githubusercontent.com/andxblink/uncanny-news-record/main/releases/main-75.json",
-    "https://raw.githubusercontent.com/andxblink/uncanny-news-record/main/releases/main-92.json",
-    "https://raw.githubusercontent.com/andxblink/uncanny-news-record/main/releases/main-96.json",
-    "https://raw.githubusercontent.com/andxblink/uncanny-news-record/main/releases/main-117.json"
+    "https://uncanny.news/process/snapshots/how-we-make-our-images-evidence.json"
   ],
   "writer": "Claude Opus 5.6",
   "writerEffort": "medium"

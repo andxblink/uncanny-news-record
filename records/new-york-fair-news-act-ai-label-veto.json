@@ -1,7 +1,355 @@
 {
-  "assessments": [],
+  "assessments": [
+    {
+      "checkedAt": "2026-12-24T06:26:00.114000Z",
+      "claim": "New York governor vetoes bill that would have required AI notices on news",
+      "evidence": "The Assembly record ends with a veto on 12/19/2026. Section 1802 would have required a notice on news media content substantially created with generative AI. The headline shortens this; the description and lead state that only largely AI-made content was covered.",
+      "id": "e7470ed9d08f16b6d886",
+      "source": "https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=S08451&term=2025&Summary=Y&Actions=Y&Memo=Y&Text=Y",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-24T06:26:00.114000Z",
+      "claim": "The vetoed NY FAIR News Act covered text, video and audio news made largely with generative AI. No duty to label AI presenters or voices follows from it.",
+      "evidence": "Section 1802 names pages, webpages, images, graphics, video, other audio/visual content and audio, when substantially created with generative AI. The bill was vetoed, so nothing in it binds anyone. The sentence is limited to this bill and does not deny other rules.",
+      "id": "750315df6861942642d4",
+      "source": "https://legislation.nysenate.gov/pdf/bills/2025/S8451B",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-24T06:26:00.114000Z",
+      "claim": "25 December 2026",
+      "evidence": "Planned Berlin release day, taken as given. It falls after the veto recorded on 19 December 2026; the day is checked again at activation.",
+      "id": "5e0a184cfab8956257d1",
+      "source": "https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=S08451&term=2025&Summary=Y&Actions=Y&Memo=Y&Text=Y",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-24T06:26:00.114000Z",
+      "claim": "19 December 2026",
+      "evidence": "The last action listed is the veto of 12/19/2026, which is the event the story reports.",
+      "id": "25356bcf834d33c45584",
+      "source": "https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=S08451&term=2025&Summary=Y&Actions=Y&Memo=Y&Text=Y",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-24T06:26:00.114000Z",
+      "claim": "Governor Kathy Hochul vetoed the bill on 19 December 2026; it would have required a notice on news made largely with generative AI.",
+      "evidence": "New York Focus lists the bill as vetoed on December 19 and shows the governor's message disapproving it. The Assembly record gives the same date. Largely is a fair plain-word rendering of the bill's substantially, which the story quotes and discusses below.",
+      "id": "3d7c330b21dd778eb3c4",
+      "source": "https://nysfocus.com/interactives/2026-veto-watch/bills/S8451/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-24T06:26:00.114000Z",
+      "claim": "The state Assembly's record lists it as veto memo 142.",
+      "evidence": "The final action line reads as vetoed, memo 142, dated 12/19/2026. New York Focus also gives number 142.",
+      "id": "6ebd84753c04391ea24c",
+      "source": "https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=S08451&term=2025&Summary=Y&Actions=Y&Memo=Y&Text=Y",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-24T06:26:00.114000Z",
+      "claim": "The bill is S8451-B, or the NY FAIR News Act.",
+      "evidence": "The record is for bill number S08451B. Its short title is the New York fundamental artificial intelligence requirements in (FAIR) news act; the guild's statement uses the short form NY FAIR News Act.",
+      "id": "ecc955892112e2c529af",
+      "source": "https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=S08451&term=2025&Summary=Y&Actions=Y&Memo=Y&Text=Y",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-24T06:26:00.114000Z",
+      "claim": "The bill therefore creates no duty to tell audiences that a news presenter or voice was made with AI.",
+      "evidence": "The bill needed to become law to take effect, sixty days later under its section 4. It was vetoed, and the record shows no later action. The conclusion is the story's own, follows from this and concerns this bill only.",
+      "id": "8bd3b21f1da08b2d64ab",
+      "source": "https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=S08451&term=2025&Summary=Y&Actions=Y&Memo=Y&Text=Y",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-24T06:26:00.114000Z",
+      "claim": "The linked text is the one both chambers passed.",
+      "evidence": "Print 8451B is dated 06/01/2026. The Senate passed it on 06/04/2026; the Assembly substituted it for A8962B and passed it on 06/05/2026. No amendment follows. The operative text of A8962-B was compared and is the same.",
+      "id": "7d0a0d94d7ec522b448c",
+      "source": "https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=S08451&term=2025&Summary=Y&Actions=Y&Memo=Y&Text=Y",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-24T06:26:00.114000Z",
+      "claim": "It applied to news media content \"substantially composed, authored, or otherwise created through the use of generative artificial intelligence\".",
+      "evidence": "Section 1802 has these words, lines 32 to 33 of page 2.",
+      "id": "6a3c0ed8402a6a5335d0",
+      "source": "https://legislation.nysenate.gov/pdf/bills/2025/S8451B",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-24T06:26:00.114000Z",
+      "claim": "The bill did not define \"substantially\".",
+      "evidence": "Section 1801 defines three terms: artificial intelligence model, generative artificial intelligence and news media. Nothing in the bill defines substantially.",
+      "id": "1b2dbf68c5a613263c12",
+      "source": "https://legislation.nysenate.gov/pdf/bills/2025/S8451B",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-24T06:26:00.114000Z",
+      "claim": "News media meant \"any publication or programming, regardless of the medium or method of distribution, that provides news, weather, traffic, sports, or entertainment reports or programming\".",
+      "evidence": "Word for word the first sentence of section 1801, subdivision 3.",
+      "id": "c0b5353d41e6751a1d22",
+      "source": "https://legislation.nysenate.gov/pdf/bills/2025/S8451B",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-24T06:26:00.114000Z",
+      "claim": "The listed examples include newspapers, websites, newsletters, television, radio and podcasts.",
+      "evidence": "The second sentence of the definition names all six, along with magazines, journals, periodicals, cable programming and internet or satellite-based content. The story says include, so the selection is fair.",
+      "id": "6687fb81ccf57895ffad",
+      "source": "https://legislation.nysenate.gov/pdf/bills/2025/S8451B",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-24T06:26:00.114000Z",
+      "claim": "The text set no minimum size for a publisher.",
+      "evidence": "The full text was read. Neither the definition nor the notice section has a threshold for audience, staff or revenue.",
+      "id": "9908caeedd0e9249516c",
+      "source": "https://legislation.nysenate.gov/pdf/bills/2025/S8451B",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-24T06:26:00.114000Z",
+      "claim": "It covered content published, broadcast or accessible in New York.",
+      "evidence": "Section 1802 covers content published, broadcast, or otherwise disseminated or accessible within the state.",
+      "id": "9a8786ef99f59b600d8f",
+      "source": "https://legislation.nysenate.gov/pdf/bills/2025/S8451B",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-24T06:26:00.114000Z",
+      "claim": "Pages, images and videos would have needed a conspicuous notice at the top.",
+      "evidence": "Section 1802 calls for a conspicuous imprint on the top of the page, webpage, image, graphic, video or other visual or audio/visual content.",
+      "id": "32b961a6e4235ed74316",
+      "source": "https://legislation.nysenate.gov/pdf/bills/2025/S8451B",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-24T06:26:00.114000Z",
+      "claim": "Audio would have needed a spoken notice at the start.",
+      "evidence": "For audio content, section 1802 requires the statement to be spoken at the onset.",
+      "id": "90aa39a1f8a026f2bb26",
+      "source": "https://legislation.nysenate.gov/pdf/bills/2025/S8451B",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-24T06:26:00.114000Z",
+      "claim": "Audio and video were clearly covered, and the bill's definition of generative AI included systems that make them.",
+      "evidence": "The notice section names video, audio/visual and audio content. The definition of generative AI lists videos and audio among the synthetic content such models generate.",
+      "id": "8a05197e6087e13d2786",
+      "source": "https://legislation.nysenate.gov/pdf/bills/2025/S8451B",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-24T06:26:00.114000Z",
+      "claim": "A news video or radio bulletin created largely by AI fell within the wording, unless the exception applied.",
+      "evidence": "The story's own reading. It follows from the definition of news media, which includes television and radio programming, and from the notice section, and it keeps the copyright exception.",
+      "id": "248dab082f84612e1616",
+      "source": "https://legislation.nysenate.gov/pdf/bills/2025/S8451B",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-24T06:26:00.114000Z",
+      "claim": "The operative rules do not mention presenters, avatars or cloned voices.",
+      "evidence": "Sections 1801 to 1803 contain none of these terms. The findings in section 1800 mention voice actors as news workers, which the words operative rules correctly leave aside.",
+      "id": "be0c1223c95f0c3ed93f",
+      "source": "https://legislation.nysenate.gov/pdf/bills/2025/S8451B",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-24T06:26:00.114000Z",
+      "claim": "They do not say whether an AI voice reading a human-written script would make the whole item \"substantially\" AI-created.",
+      "evidence": "No provision addresses mixed items or separates script from delivery, and substantially is undefined. The question is left open as the story says.",
+      "id": "6fbb774cc56dea49feb3",
+      "source": "https://legislation.nysenate.gov/pdf/bills/2025/S8451B",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-24T06:26:00.114000Z",
+      "claim": "There was one exception: content \"eligible for copyright registration\" needed no notice.",
+      "evidence": "The last sentence of section 1802 lifts the disclosure requirement for content eligible for copyright registration. The test is eligibility, not actual registration, as the story puts it. No other exemption appears.",
+      "id": "0e798081b06abaccc7bb",
+      "source": "https://legislation.nysenate.gov/pdf/bills/2025/S8451B",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-24T06:26:00.114000Z",
+      "claim": "This could have mattered a great deal.",
+      "evidence": "The story's own inference, worded as a possibility. The report says human expression stays protected in works that include AI material, so the exception might have reached many mixed items. The governor's message also questions how reliable the exceptions would be.",
+      "id": "45fadb7ce53eee3626f5",
+      "source": "https://www.copyright.gov/ai/Copyright-and-Artificial-Intelligence-Part-2-Copyrightability-Report.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-24T06:26:00.114000Z",
+      "claim": "The US Copyright Office's 2025 report says copyright does not extend to purely AI-generated material.",
+      "evidence": "This is one of the listed conclusions in the executive summary of the January 2025 report.",
+      "id": "2340445de71e64ce2ff8",
+      "source": "https://www.copyright.gov/ai/Copyright-and-Artificial-Intelligence-Part-2-Copyrightability-Report.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-24T06:26:00.114000Z",
+      "claim": "The report says copyright does protect a human author's original expression in a work that also includes AI material.",
+      "evidence": "The same list says original expression in a work by a human author is protected even if the work also includes AI-generated material.",
+      "id": "c704765cf20f40d4f84a",
+      "source": "https://www.copyright.gov/ai/Copyright-and-Artificial-Intelligence-Part-2-Copyrightability-Report.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-24T06:26:00.114000Z",
+      "claim": "It says whether the human contribution is enough must be judged case by case.",
+      "evidence": "The executive summary says the sufficiency of human contributions to AI outputs for authorship must be analyzed case by case.",
+      "id": "e74e86b201f6b7b38678",
+      "source": "https://www.copyright.gov/ai/Copyright-and-Artificial-Intelligence-Part-2-Copyrightability-Report.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-24T06:26:00.114000Z",
+      "claim": "The passed version did not require a person to review AI content before publication.",
+      "evidence": "No section of the B print has such a requirement. The first print of July 2025 did, in its section 1154, so the words passed version are apt.",
+      "id": "9d21c089f9ac36e03444",
+      "source": "https://legislation.nysenate.gov/pdf/bills/2025/S8451B",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-24T06:26:00.114000Z",
+      "claim": "It contained only the notice duty and its enforcement.",
+      "evidence": "The only operative sections are 1802, transparency requirements, and 1803, enforcement. The rest is the title, findings, definitions, severability and effective date. The worker and source protection rules of the first print are gone.",
+      "id": "77297194e1bd20b75737",
+      "source": "https://legislation.nysenate.gov/pdf/bills/2025/S8451B",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-24T06:26:00.114000Z",
+      "claim": "The attorney general could have asked a court to stop violations.",
+      "evidence": "Section 1803, subdivision 1, lets the attorney general apply to a court for an injunction. No other party is given a right to sue in the text.",
+      "id": "c654596afca495691b19",
+      "source": "https://legislation.nysenate.gov/pdf/bills/2025/S8451B",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-24T06:26:00.114000Z",
+      "claim": "The court could have imposed a civil penalty of $1,000 for a first offense and $5,000 for each later one.",
+      "evidence": "Section 1803, subdivision 2, says the court may impose one thousand dollars for the first offense and five thousand for each subsequent offense. The bill states no knowledge condition, and the story does not claim one.",
+      "id": "284948ee6b466f13f0b5",
+      "source": "https://legislation.nysenate.gov/pdf/bills/2025/S8451B",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-24T06:26:00.114000Z",
+      "claim": "New York Focus, a nonprofit newsroom, reproduces the veto message.",
+      "evidence": "The bill page has a section with the governor's veto message in full, and the site describes itself as a nonprofit, nonpartisan newsroom.",
+      "id": "6920e59dedf7cb32d3fc",
+      "source": "https://nysfocus.com/interactives/2026-veto-watch/bills/S8451/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-24T06:26:00.114000Z",
+      "claim": "The desk did not find the message on an official site.",
+      "evidence": "A statement about the desk's own search. The Assembly record lists the memo number but has no message text, and searches for this check found no official copy either.",
+      "id": "97d5743600a2eae1c435",
+      "source": "https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=S08451&term=2025&Summary=Y&Actions=Y&Memo=Y&Text=Y",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-24T06:26:00.114000Z",
+      "claim": "Hochul writes that she shares concerns about AI's possible harm to journalism professionals and the public.",
+      "evidence": "The message says she shares the concerns about potential negative impacts of AI on journalism professionals and the public.",
+      "id": "9a1284bb0e11edddb03e",
+      "source": "https://nysfocus.com/interactives/2026-veto-watch/bills/S8451/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-24T06:26:00.114000Z",
+      "claim": "She says the bill \"does not provide adequate clarity to make it workable\".",
+      "evidence": "Word for word in the third paragraph of the message as shown.",
+      "id": "af4edbb0730956c0c6fc",
+      "source": "https://nysfocus.com/interactives/2026-veto-watch/bills/S8451/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-24T06:26:00.114000Z",
+      "claim": "She cites \"broad definitions, ambiguous standards for the notification requirement and limited exceptions that may not be effective or reliable in practice\".",
+      "evidence": "Word for word in the same sentence. The message offers these as examples and gives no other specific objection. Its remarks on the benefits of responsible AI and on further work with the Legislature are not stated as separate grounds.",
+      "id": "b60efe2013ef23b35041",
+      "source": "https://nysfocus.com/interactives/2026-veto-watch/bills/S8451/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-24T06:26:00.114000Z",
+      "claim": "The NewsGuild of New York, a media workers' union that supported the bill, criticized the veto.",
+      "evidence": "The statement describes a union of nearly 6,000 media workers and journalists, lists the guild among the bill's supporters and calls the veto a big step back.",
+      "id": "3d82de036fb62582c707",
+      "source": "https://nyguild.org/news/statements/gov-hochul-s-rejection-of-ny-fair-news-act-a-big-step-back-on-ai-transparency",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-24T06:26:00.114000Z",
+      "claim": "Its president, Susan DeCarava, said the governor had an opportunity to take \"a first and deeply necessary step on AI transparency in New York media\".",
+      "evidence": "The statement attributes the sentence to Susan DeCarava, president of the guild. The quoted words match exactly.",
+      "id": "76f3d13e380a8d84df22",
+      "source": "https://nyguild.org/news/statements/gov-hochul-s-rejection-of-ny-fair-news-act-a-big-step-back-on-ai-transparency",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-24T06:26:00.114000Z",
+      "claim": "New York has a disclosure rule for some ads: businesses that make commercial ads must disclose computer-made performers not recognizable as any real performer, when they know the ad contains one.",
+      "evidence": "General Business Law 396-b, subdivisions 1(c) and 3, sets this duty for a business that produces or creates an advertisement for its property or service, with an actual knowledge condition. A 2026 bill to change the definition shows only a committee referral.",
+      "id": "a70762567187caffaf39",
+      "source": "https://legislation.nysenate.gov/pdf/laws/GBS396-B",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-24T06:26:00.114000Z",
+      "claim": "The site reported this rule earlier in the linked story.",
+      "evidence": "The live page covers section 396-b, the definition, the actual knowledge condition and the exceptions in the same sense.",
+      "id": "1ea00507eeb85c7ff6ad",
+      "source": "https://uncanny.news/stories/new-york-synthetic-performer-ad-disclosure/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-24T06:26:00.114000Z",
+      "claim": "That rule concerns ads, and it exempts audio-only ones.",
+      "evidence": "Subdivision 3 applies to advertisements. Subdivision 7(a) takes audio advertisements out of the section.",
+      "id": "4605f0cae2c3858916f4",
+      "source": "https://legislation.nysenate.gov/pdf/laws/GBS396-B",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-24T06:26:00.114000Z",
+      "claim": "The sources read do not say whether lawmakers will try to override the veto or bring the bill back.",
+      "evidence": "None of the linked pages mentions an override or a new bill. The message speaks generally of working with the Legislature, and the guild of continuing to fight, but neither names such a step.",
+      "id": "8dd0b74ac1066fa399de",
+      "source": "https://nysfocus.com/interactives/2026-veto-watch/bills/S8451/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-24T06:26:00.114000Z",
+      "claim": "The source list names the linked pages, publishers and dates.",
+      "evidence": "All five links open the named pages. The B print date of 1 June 2026, the last Assembly action of 19 December 2026, the guild date of 21 December 2026 and the report date of January 2025 all match.",
+      "id": "6b6743ee9a752af1e0ef",
+      "source": "https://legislation.nysenate.gov/pdf/bills/2025/S8451B",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-24T06:26:00.114000Z",
+      "claim": "New York State Capitol in Albany; Beyond My Ken, CC BY-SA 4.0, via Wikimedia Commons, cropped to 4:3.",
+      "evidence": "The Commons page names this building, the author Beyond My Ken and CC BY-SA 4.0 among the licences offered. The picture shows the pale stone front, red-roofed corner towers, wide steps and a mounted statue. Compared with the original, the sides are trimmed to 4:3.",
+      "id": "5c78ca702c250c314ed9",
+      "source": "https://commons.wikimedia.org/wiki/File:2019_New_York_State_Capitol_southeast_facade,_Albany,_New_York.jpg",
+      "verdict": "supported"
+    }
+  ],
+  "checker": "Claude Opus 5.6",
+  "checkerEffort": "high",
   "events": [
-    "events/new-york-fair-news-act-ai-label-veto/0001-draft.json"
+    "events/new-york-fair-news-act-ai-label-veto/0001-draft.json",
+    "events/new-york-fair-news-act-ai-label-veto/0002-review.json"
   ],
   "findings": {},
   "originalDate": "2026-12-19",

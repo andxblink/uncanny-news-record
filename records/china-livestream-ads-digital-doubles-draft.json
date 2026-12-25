@@ -293,7 +293,8 @@
   "checkerEffort": "high",
   "events": [
     "events/china-livestream-ads-digital-doubles-draft/0001-draft.json",
-    "events/china-livestream-ads-digital-doubles-draft/0002-review.json"
+    "events/china-livestream-ads-digital-doubles-draft/0002-review.json",
+    "events/china-livestream-ads-digital-doubles-draft/0003-rewrite.json"
   ],
   "findings": {
     "28d68b6006df3e934f91": {
@@ -301,6 +302,8 @@
       "evidence": "The rule on civil liability for using a name or image in an advert without consent is Article 68 of the law in force. The amendment of 29 April 2021 deleted Article 60 and renumbered the rest. Article 69 now deals with company heads after a licence is revoked. The number 69 is right only for the superseded 2018 text.",
       "flaggedAt": "2026-12-25T12:18:42.856000Z",
       "id": "28d68b6006df3e934f91",
+      "rewrite": "events/china-livestream-ads-digital-doubles-draft/0003-rewrite.json",
+      "rewrittenAt": "2026-12-25T12:21:00.456000Z",
       "source": "https://scjgj.sh.gov.cn/903/20250924/7e43b9954ca24b349488e5b464e83ac8.html",
       "verdict": "not supported"
     },
@@ -309,6 +312,8 @@
       "evidence": "Item 11 does bar recommending goods the person has not used. But item 12 treats the duty as met when a close relative has used the goods enough, if that is clearly stated in the livestream. The story gives the ban without this exception, so it is firmer than the draft.",
       "flaggedAt": "2026-12-25T12:18:42.856000Z",
       "id": "537e66100261f8bf270e",
+      "rewrite": "events/china-livestream-ads-digital-doubles-draft/0003-rewrite.json",
+      "rewrittenAt": "2026-12-25T12:21:00.456000Z",
       "source": "https://www.samr.gov.cn/cms_files/filemanager/1647978232/attach/202612/01a8203f92be4e7ebcf554edb6ee04cb.wps",
       "verdict": "partly"
     },
@@ -317,6 +322,8 @@
       "evidence": "Existing law does address consent. But the linked page carries the text as amended in 2018, and the law was amended again on 29 April 2021. The source list names the 2018 text, yet the story never says it has been superseded and presents it as existing law.",
       "flaggedAt": "2026-12-25T12:18:42.856000Z",
       "id": "e642841b3014d583a32a",
+      "rewrite": "events/china-livestream-ads-digital-doubles-draft/0003-rewrite.json",
+      "rewrittenAt": "2026-12-25T12:21:00.456000Z",
       "source": "https://www.beijing.gov.cn/zhengce/zhengcefagui/qtwj/202509/t20250916_4203005.html",
       "verdict": "partly"
     }
@@ -324,12 +331,10 @@
   "originalDate": "2026-12-18",
   "publishedDate": "2026-12-26",
   "sources": [
-    "https://www.samr.gov.cn/hd/zjdc/art/2026/art_73aa0b837b3f4461b7a56588d865c391.html",
     "https://www.samr.gov.cn/cms_files/filemanager/1647978232/attach/202612/ee71a3c816ac403f87b5b115774cf315.wps",
     "https://www.samr.gov.cn/cms_files/filemanager/1647978232/attach/202612/01a8203f92be4e7ebcf554edb6ee04cb.wps",
-    "https://www.samr.gov.cn/cms_files/filemanager/1647978232/attach/202612/c5958033b5de4efdbdb821294ee283b4.wps",
-    "https://www.samr.gov.cn/cms_files/filemanager/1647978232/attach/202612/38f9770ddf994efa9c4be56ebc4bde4d.wps",
-    "https://www.gov.cn/guoqing/2021-10/29/content_5647620.htm",
+    "https://scjgj.sh.gov.cn/903/20250924/7e43b9954ca24b349488e5b464e83ac8.html",
+    "https://www.beijing.gov.cn/zhengce/zhengcefagui/qtwj/202509/t20250916_4203005.html",
     "https://www.cac.gov.cn/2026-01/07/c_1769516655383334.htm"
   ],
   "writer": "Claude Opus 5.6",

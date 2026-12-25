@@ -2647,9 +2647,417 @@
       "id": "857fe71789c344c31975",
       "source": "https://github.com/andxblink/uncanny-news-record/tree/main/events/how-we-checked-271-stories",
       "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-24T06:55:59.415000Z",
+      "claim": "How we checked our first 271 stories: 7,686 assessments and 512 findings.",
+      "evidence": "Recounted from the raw files at the pinned commit: the 271 stories verified in main-35 hold 7,686 assessment entries and 512 findings.",
+      "id": "3ebae88383eaabc1ca23",
+      "source": "https://github.com/andxblink/uncanny-news-record/tree/1b615d47699131e7aecb4c3f08b2e8dae190bba2/records",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-24T06:55:59.415000Z",
+      "claim": "An independent model checked 271 stories against their sources and recorded 512 findings; the writers' change log holds 654 entries for 163 stories, including dated correction notes.",
+      "evidence": "All 271 records name GPT-6.2 Astra as checker. Their change-log lists hold 654 entries in 163 stories, and entries without a finding include added correction notes.",
+      "id": "bec06f82c07a2382d87d",
+      "source": "https://github.com/andxblink/uncanny-news-record/tree/1b615d47699131e7aecb4c3f08b2e8dae190bba2/records",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-24T06:55:59.415000Z",
+      "claim": "The publication date is 28 November 2026.",
+      "evidence": "The story first went live in main-70 at 13:07 UTC on 28 November 2026, the same day in Berlin. The date stays while the correction is planned for 25 December.",
+      "id": "15214e78a76db5398f6a",
+      "source": "https://uncanny.news/stories/how-we-checked-271-stories/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-24T06:55:59.415000Z",
+      "claim": "The underlying audit dates to 28 November 2026.",
+      "evidence": "The receipt that closes the audit was verified at 03:57:23 UTC on 28 November 2026, and all findings were routed that day.",
+      "id": "6b6de12e47aaf8a7f114",
+      "source": "https://github.com/andxblink/uncanny-news-record/blob/1b615d47699131e7aecb4c3f08b2e8dae190bba2/releases/main-34.json",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-24T06:55:59.415000Z",
+      "claim": "Every story is written by an AI model and checked by a second model run against its sources; for the first 271 the records name Claude Opus 5.5 as writer and GPT-6.2 Astra as checker, from different companies.",
+      "evidence": "All 271 records give these two models, made by Anthropic and OpenAI. The process page counts a recorded check for the current text of all 410 stories it covers.",
+      "id": "994726f399a2f79d9961",
+      "source": "https://github.com/andxblink/uncanny-news-record/tree/1b615d47699131e7aecb4c3f08b2e8dae190bba2/records",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-24T06:55:59.415000Z",
+      "claim": "Since 3 December 2026 the checker has also been a Claude model, so writer and checker now come from the same company.",
+      "evidence": "All story checks recorded since 3 December were counted, not sampled: 524 by Claude Opus 5.5 from 3 to 22 December and 28 by Claude Opus 5.6 from 22 December. None names another company. The last GPT-6.2 Astra check is dated 29 November.",
+      "id": "4ab4f19b022b7eea1ac6",
+      "source": "https://uncanny.news/process/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-24T06:55:59.415000Z",
+      "claim": "Since 3 December the check has been a fresh run at high effort.",
+      "evidence": "All 552 recorded checks since 3 December carry high effort, and the run records agree. None ran in a thread that wrote the story. All but one were the first run of their thread; the exception finished the same checker's own interrupted check.",
+      "id": "7c2668ea0205d363f7ad",
+      "source": "https://uncanny.news/process/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-24T06:55:59.415000Z",
+      "claim": "The revision history at the foot of each story names the model recorded for each check.",
+      "evidence": "All 419 story pages in the live sitemap were read, the first 271 included. Each has a revision history, and every one of the 998 claim checks listed there names a model: 446 GPT-6.2 Astra, 525 Claude Opus 5.5 and 27 Claude Opus 5.6.",
+      "id": "5a9de641d2e665229476",
+      "source": "https://uncanny.news/stories/uniresavatar-single-photo-head-density-construction-time/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-24T06:55:59.415000Z",
+      "claim": "The public editorial record at commit 1b615d4 shows how the check went for the first 271 stories.",
+      "evidence": "The commit exists in the public repository and holds a record for each of the 271 stories verified in main-35.",
+      "id": "0543160c68685536c154",
+      "source": "https://github.com/andxblink/uncanny-news-record/tree/1b615d47699131e7aecb4c3f08b2e8dae190bba2/records",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-24T06:55:59.415000Z",
+      "claim": "Of the 654 change-log entries, 456 name the finding behind an edit, logged once per finding; the other 198 name none and include correction-notice entries; 487 record old and new wording that differ.",
+      "evidence": "A recount gives 456 entries with a finding ID and 198 without. In 487 both passages are present and differ; 162 have no old text and 5 no new text. Entries without a finding include added correction notes.",
+      "id": "71a48817ff2c4480c6fa",
+      "source": "https://github.com/andxblink/uncanny-news-record/tree/1b615d47699131e7aecb4c3f08b2e8dae190bba2/records",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-24T06:55:59.415000Z",
+      "claim": "The first 270 stories were all online by main-33, and their audit produced 7,660 assessment rows and all 512 findings.",
+      "evidence": "The receipt lists 270 stories. Their records hold 7,660 assessment entries and all 512 findings.",
+      "id": "9c44a9ed2308792e6338",
+      "source": "https://github.com/andxblink/uncanny-news-record/blob/1b615d47699131e7aecb4c3f08b2e8dae190bba2/releases/main-33.json",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-24T06:55:59.415000Z",
+      "claim": "Most of the 270 were checked against their public copy after release; 23 also show a check of the exact file before first release.",
+      "evidence": "Of the 270 records, 247 state an audit of the public copy and 23 state a check of the exact revision before first publication.",
+      "id": "61818d0635994d1f886a",
+      "source": "https://github.com/andxblink/uncanny-news-record/tree/1b615d47699131e7aecb4c3f08b2e8dae190bba2/records",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-24T06:55:59.415000Z",
+      "claim": "The audit's corrections reached the public site in three editions, and all final approved corrections were online by main-34.",
+      "evidence": "The verification times of applied findings match only the receipts of main-24, main-27 and main-34. The desk's closing audit places the final approved wording in main-34.",
+      "id": "24ffbf8137c379a9b015",
+      "source": "https://github.com/andxblink/uncanny-news-record/blob/1b615d47699131e7aecb4c3f08b2e8dae190bba2/releases/main-34.json",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-24T06:55:59.415000Z",
+      "claim": "The desk verified main-34 with all 270 stories at 04:57 Berlin time on 28 November 2026, which completes the audit.",
+      "evidence": "The receipt lists 270 stories and a verification time of 03:57:23 UTC, 04:57 in Berlin.",
+      "id": "732b28b8badbc62cc6ca",
+      "source": "https://github.com/andxblink/uncanny-news-record/blob/1b615d47699131e7aecb4c3f08b2e8dae190bba2/releases/main-34.json",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-24T06:55:59.415000Z",
+      "claim": "Story 271, on the UniResAvatar head-model preprint, was outside the audit and was checked before publication, with 26 assessment rows on the exact file and no findings.",
+      "evidence": "The record states a check of the exact revision before first publication and holds 26 assessment entries and no findings.",
+      "id": "9dd30f0ef5a281202b11",
+      "source": "https://github.com/andxblink/uncanny-news-record/blob/1b615d47699131e7aecb4c3f08b2e8dae190bba2/records/uniresavatar-single-photo-head-density-construction-time.json",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-24T06:55:59.415000Z",
+      "claim": "Story 271 first went live in main-35, verified at 04:59 Berlin time; 7,660 plus 26 gives 7,686.",
+      "evidence": "It is the only story in main-35 that main-34 lacks. The receipt was verified at 03:59:25 UTC, 04:59 in Berlin, and the sum is correct.",
+      "id": "95bb1fc93440aad8f936",
+      "source": "https://github.com/andxblink/uncanny-news-record/blob/1b615d47699131e7aecb4c3f08b2e8dae190bba2/releases/main-35.json",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-24T06:55:59.415000Z",
+      "claim": "An assessment row can cover a single fact, several related facts, a date or an editorial check; the rows count checks, not unique claims.",
+      "evidence": "The process page describes the rows in the same way and says they are not unique factual claims.",
+      "id": "fad3c7b18d8656bd764b",
+      "source": "https://uncanny.news/process/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-24T06:55:59.415000Z",
+      "claim": "Of the 7,686 rows, the public record gives 7,128 as supported or passed, 460 partly supported, 77 not supported, 2 source unreachable and 19 administrative.",
+      "evidence": "The labels are 7,103 supported and 25 PASS, 460 partly, 77 not supported, 2 source unreachable, and 18 administrative plus 1 activation entry.",
+      "id": "c7d0a7add132e8f654d7",
+      "source": "https://github.com/andxblink/uncanny-news-record/tree/1b615d47699131e7aecb4c3f08b2e8dae190bba2/records",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-24T06:55:59.415000Z",
+      "claim": "The record marks the YouTube Help row on likeness detection, accessed 27 November, as partly supported, while its source ledger and recheck say supported.",
+      "evidence": "The public row reads partly. The same row reads supported in the audit's source ledger and in its recheck, and the process page notes one access date rechecked as supported.",
+      "id": "e520f6df2b161e853b8d",
+      "source": "https://github.com/andxblink/uncanny-news-record/blob/1b615d47699131e7aecb4c3f08b2e8dae190bba2/records/youtube-likeness-detection-all-adult-creators.json",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-24T06:55:59.415000Z",
+      "claim": "Of the 512 findings, 401 rated a passage partly supported, 62 not supported, 2 source unreachable and 47 supported.",
+      "evidence": "Counting the verdict field over all 512 findings gives these four numbers.",
+      "id": "658f74d1eadf24fb2a0c",
+      "source": "https://github.com/andxblink/uncanny-news-record/tree/1b615d47699131e7aecb4c3f08b2e8dae190bba2/records",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-24T06:55:59.415000Z",
+      "claim": "Some supported findings suggested another source, six findings were later retracted, and the verdicts describe the version reviewed.",
+      "evidence": "Eighteen findings are marked as source suggestions and six as retracted. Each finding keeps the wording it assessed.",
+      "id": "19590927ecf893a91ceb",
+      "source": "https://github.com/andxblink/uncanny-news-record/tree/1b615d47699131e7aecb4c3f08b2e8dae190bba2/records",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-24T06:55:59.415000Z",
+      "claim": "The checker found the old pilot headline only partly supported by Table 3 of the JMIR paper, and the headline was replaced by the quoted 13-student one.",
+      "evidence": "The finding is rated partly, cites Table 3 of that paper, and records both headlines word for word.",
+      "id": "adf2b398ff6572db1704",
+      "source": "https://github.com/andxblink/uncanny-news-record/blob/1b615d47699131e7aecb4c3f08b2e8dae190bba2/records/ai-avatar-vs-human-explainer-video-pilot.json",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-24T06:55:59.415000Z",
+      "claim": "The JMIR Formative Research paper compares AI avatar and human explainers in a pilot with 13 students.",
+      "evidence": "The full text describes a randomized crossover feasibility study with 13 undergraduates. It found no significant difference in learning gain; its Table 3 compares user ratings, which favoured the human video. The publisher page answered an automated request without text, so the open full text was read.",
+      "id": "3883a6ce8431be9daa4b",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13320012/fullTextXML",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-24T06:55:59.415000Z",
+      "claim": "The pilot story now carries the new headline and a correction notice.",
+      "evidence": "The live page shows the 13-student headline and a correction dated 28 November 2026.",
+      "id": "cfc185506a1bce44b969",
+      "source": "https://uncanny.news/stories/ai-avatar-vs-human-explainer-video-pilot/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-24T06:55:59.415000Z",
+      "claim": "In the facial-expression story, the sentence saying each of the 83 participants saw an avatar in four versions became one saying each saw one of four versions.",
+      "evidence": "The finding records both quoted sentences word for word up to the colon and cites section 3 of the paper. The live story carries the new sentence.",
+      "id": "aef5b9049f28f6b97dde",
+      "source": "https://github.com/andxblink/uncanny-news-record/blob/1b615d47699131e7aecb4c3f08b2e8dae190bba2/records/avatar-expression-coverage-identification-uncanniness.json",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-24T06:55:59.415000Z",
+      "claim": "The new sentence matches section 3 of the authors' paper.",
+      "evidence": "Section 3 sets out a 2x2 between-subjects design. The abstract gives 83 participants, and Figure 1 says participants faced one of four conditions.",
+      "id": "d5d1ba5d087db440e083",
+      "source": "https://cg.cs.tu-dortmund.de/publications/2025-facial-expressions.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-24T06:55:59.415000Z",
+      "claim": "Of the 512 findings, 439 were applied and not retracted; all have a routing time, 350 also a public verification time, and that field is blank for 89.",
+      "evidence": "A recount gives 425 amended and 14 referred and then amended findings, 439 in all, each with a routing time; 350 have a live verification time and 89 have none.",
+      "id": "c1e13fa6aea1d799148b",
+      "source": "https://github.com/andxblink/uncanny-news-record/tree/1b615d47699131e7aecb4c3f08b2e8dae190bba2/records",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-24T06:55:59.415000Z",
+      "claim": "From whole-second timestamps, the median of the 350 is 67 minutes 50 seconds and the longest 73 minutes 57 seconds.",
+      "evidence": "Recomputed: median 4,070 seconds and maximum 4,437 seconds.",
+      "id": "86f53278b0d0f60ca203",
+      "source": "https://github.com/andxblink/uncanny-news-record/tree/1b615d47699131e7aecb4c3f08b2e8dae190bba2/records",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-24T06:55:59.415000Z",
+      "claim": "The shortest time is 8 minutes 57 seconds, shared by the Danish digital imitation bill, New York's posthumous digital replica rule and the Genie 4 world model.",
+      "evidence": "The minimum is 537 seconds, and findings of exactly these three stories reach it.",
+      "id": "c7eba15744d7b44037b3",
+      "source": "https://github.com/andxblink/uncanny-news-record/blob/1b615d47699131e7aecb4c3f08b2e8dae190bba2/records/denmark-l49-digital-imitation-bill.json",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-24T06:55:59.415000Z",
+      "claim": "8 of the 350 timed findings were first verified online in main-24, 83 in main-27 and 259 in main-34.",
+      "evidence": "The live verification times of the 350 fall on the three receipts in exactly these numbers.",
+      "id": "dee492de04de0f3441c5",
+      "source": "https://github.com/andxblink/uncanny-news-record/tree/1b615d47699131e7aecb4c3f08b2e8dae190bba2/records",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-24T06:55:59.415000Z",
+      "claim": "The 350 timed findings have 370 change-log entries (332 with one, 16 with two, 2 with three), and the timing replay matched 359 of them to a wording change between verified editions.",
+      "evidence": "The public record gives the 370 and its split. A fresh replay on the release archive matched 359 entries: 342 findings through one, 7 through two and 1 through three.",
+      "id": "1472afc263a33c45e7b0",
+      "source": "https://github.com/andxblink/uncanny-news-record/tree/1b615d47699131e7aecb4c3f08b2e8dae190bba2/records",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-24T06:55:59.415000Z",
+      "claim": "All 512 findings were routed between 03:31 and 04:50 Berlin time on 28 November 2026 in one correction pass; the times do not measure how long an error stayed online.",
+      "evidence": "The routing times run from 02:31:46 to 03:50:19 UTC. The interval starts at routing, not at first publication, which the records list separately.",
+      "id": "1befcde9847912044745",
+      "source": "https://github.com/andxblink/uncanny-news-record/tree/1b615d47699131e7aecb4c3f08b2e8dae190bba2/records",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-24T06:55:59.415000Z",
+      "claim": "The 29 November comparison linked 14 of the 89 through a writer's follow-up entry to wording changes in consecutive verified editions ending in main-34: 7 on children and robot creepiness, 6 on avatar gaze and 1 on the robot trust game.",
+      "evidence": null,
+      "id": "bd730eb0b683bb74a57d",
+      "source": "https://uncanny.news/process/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-24T06:55:59.415000Z",
+      "claim": "With those 14, 364 findings are timed and the split is 8, 83 and 273.",
+      "evidence": "The replay gives 364 of 439, split 8, 83 and 273. The process page gives 364 of 439.",
+      "id": "f5fffaf95e1eb165242c",
+      "source": "https://uncanny.news/process/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-24T06:55:59.415000Z",
+      "claim": "The median, shortest and longest times do not change; with sub-second routing times the median is 67 minutes 49 seconds.",
+      "evidence": "For the 364 the whole-second values stay at 4,070, 537 and 4,437 seconds. With the sub-second routing times the median is 4,069.0 seconds.",
+      "id": "853c1fa3067ea7820d73",
+      "source": "https://uncanny.news/process/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-24T06:55:59.415000Z",
+      "claim": "For the other 75, no qualifying old-to-new change was found between two verified editions, so their timing remains unknown.",
+      "evidence": "The replay leaves 75 of the 439 without a match, and the process page says 75 have no measured interval.",
+      "id": "da0ab738bc3627315ec7",
+      "source": "https://uncanny.news/process/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-24T06:55:59.415000Z",
+      "claim": "The figures from the record at commit 1b615d4 were recomputed from its raw files with a saved script.",
+      "evidence": "This check recomputed all of them again from the same raw files with its own script and got the same values.",
+      "id": "06cbc813497c1243a9ae",
+      "source": "https://github.com/andxblink/uncanny-news-record/tree/1b615d47699131e7aecb4c3f08b2e8dae190bba2/records",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-24T06:55:59.415000Z",
+      "claim": "The 29 November figures come from the desk's dispatch records, writers' logs and release archive, which are not public.",
+      "evidence": null,
+      "id": "d2780890232cceda6b6c",
+      "source": "https://uncanny.news/process/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-24T06:55:59.415000Z",
+      "claim": "The process dashboard shows running totals that have grown since story 271.",
+      "evidence": "The live page shows 410 stories, 20,088 assessment rows and 853 findings, above 271, 7,686 and 512.",
+      "id": "6a41eab4bda8223f86a4",
+      "source": "https://uncanny.news/process/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-24T06:55:59.415000Z",
+      "claim": "The 25 December note says the opening, like the 3 December note, said that since 3 December the check had been a fresh Claude Opus 5.5 run.",
+      "evidence": "The live opening says so in these words, and the 3 December note says the check is a fresh Claude Opus 5.5 run since 3 December.",
+      "id": "c0aa276e0fcbf30755b6",
+      "source": "https://uncanny.news/stories/how-we-checked-271-stories/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-24T06:55:59.415000Z",
+      "claim": "That stopped being true on 22 December, when checks began to run on Claude Opus 5.6.",
+      "evidence": "The last recorded Opus 5.5 story check ended at 06:27 UTC on 22 December and the first Opus 5.6 check at 12:17 UTC that day. All recorded checks since then name Opus 5.6.",
+      "id": "fce045cdb48046b2b913",
+      "source": "https://uncanny.news/stories/ai-avatar-testimonials-authenticity-empathy/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-24T06:55:59.415000Z",
+      "claim": "The opening now says the checker has been a Claude model since 3 December and that each story's revision history names the model for each check; no figure has changed.",
+      "evidence": "Compared with the live version, only the opening sentences on the checker differ and this note is new. Every figure is the same.",
+      "id": "a483b60cc7d7d1fae5da",
+      "source": "https://uncanny.news/stories/how-we-checked-271-stories/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-24T06:55:59.415000Z",
+      "claim": "The 29 November note, first published on 3 December, describes the 28 November version: all new wording online by main-34, the 350 called changes, the 89 lacking one of two timestamps, no whole-second basis and only the Danish bill named; the record figures are unchanged.",
+      "evidence": "The first published text has each of these points. The note first appeared in main-92, released on 3 December, and the timing section still says what the note announces.",
+      "id": "38ee3a57fd9ad24bb6e0",
+      "source": "https://github.com/andxblink/uncanny-news-record/tree/main/events/how-we-checked-271-stories",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-24T06:55:59.415000Z",
+      "claim": "The 3 December note describes the 28 November version: 654 wording edits and a rule that the checker comes from a different company; it gives 456, 198 and 487, the 370 entries and the sub-second sources, with no figure changed.",
+      "evidence": "The first published text has both statements. The present summary, opening and timing section still give the added points. The switch of 22 December, which overtook its last remark on the opening, is stated in the 25 December note.",
+      "id": "5df614d92ea0021ffdb1",
+      "source": "https://github.com/andxblink/uncanny-news-record/tree/main/events/how-we-checked-271-stories",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-24T06:55:59.415000Z",
+      "claim": null,
+      "evidence": "The text released on 3 December has that split in both places. The public entries have no such label, and both places still give 456 and 198.",
+      "id": "e712b504aa06656cb123",
+      "source": "https://github.com/andxblink/uncanny-news-record/tree/main/events/how-we-checked-271-stories",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-24T06:55:59.415000Z",
+      "claim": "The 9 December note says the assessment section now notes the YouTube Help row marked partly while its source ledger and recheck say supported.",
+      "evidence": "The section released on 3 December lacked the remark, the present one has it, and the public row reads partly.",
+      "id": "db478690ab81ac762a50",
+      "source": "https://github.com/andxblink/uncanny-news-record/blob/1b615d47699131e7aecb4c3f08b2e8dae190bba2/records/youtube-likeness-detection-all-adult-creators.json",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-24T06:55:59.415000Z",
+      "claim": "The 9 December note says the 29 November note described the 28 November version but first appeared on 3 December without saying so, and now gives that date and follows that version more closely.",
+      "evidence": "The version released on 3 December carries the note with only the 29 November date. The present note adds the date of first publication and uses the wording of the first version.",
+      "id": "5bb792d6611c7eb43419",
+      "source": "https://github.com/andxblink/uncanny-news-record/tree/main/events/how-we-checked-271-stories",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-24T06:55:59.415000Z",
+      "claim": "The 9 December note says the 3 December note had also described wording from unpublished drafts and now describes only the 28 November version.",
+      "evidence": "The note released on 3 December mentions a per-finding rule and a 359 explanation that appear in no published version. The present note leaves them out.",
+      "id": "857fe71789c344c31975",
+      "source": "https://github.com/andxblink/uncanny-news-record/tree/main/events/how-we-checked-271-stories",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-24T06:55:59.415000Z",
+      "claim": null,
+      "evidence": "The story's record names Claude as writer, and this check confirmed both sets of figures from the sources named. The linked page explains the site's AI use.",
+      "id": "d15d3cd6df8d8f2c7a37",
+      "source": "https://uncanny.news/legal/ai-disclosure/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-24T06:55:59.415000Z",
+      "claim": "The source list names the pinned records and editions, the 2026 JMIR paper, the 2025 TU Dortmund paper and the process dashboard.",
+      "evidence": "Every GitHub link opens the file it names, and the receipts are dated 28 November 2026. The JMIR article appeared in June 2026, and the paper is hosted by TU Dortmund. The JMIR page blocks automated reading; its identity was confirmed from the open full text.",
+      "id": "a95f467157cd87a3329b",
+      "source": "https://github.com/andxblink/uncanny-news-record/tree/1b615d47699131e7aecb4c3f08b2e8dae190bba2/records",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-24T06:55:59.415000Z",
+      "claim": "The lead image is an AI-generated illustration of a fictional editor sorting pages in blue pixels, credited to uncanny.news.",
+      "evidence": "The file is a blue pixel figure with page-like shapes on both sides and below. The live page shows the same alt text and credit, linked to the AI disclosure. The image is unchanged since first publication.",
+      "id": "c63466a9d7aa44ecc0ca",
+      "source": "https://uncanny.news/stories/how-we-checked-271-stories/",
+      "verdict": "supported"
     }
   ],
-  "checker": "Claude Opus 5.5",
+  "checker": "Claude Opus 5.6",
   "checkerEffort": "high",
   "events": [
     "events/how-we-checked-271-stories/0001-draft.json",
@@ -2673,7 +3081,8 @@
     "events/how-we-checked-271-stories/0019-rewrite.json",
     "events/how-we-checked-271-stories/0020-review.json",
     "events/how-we-checked-271-stories/0021-amendment-live.json",
-    "events/how-we-checked-271-stories/0022-rewrite.json"
+    "events/how-we-checked-271-stories/0022-rewrite.json",
+    "events/how-we-checked-271-stories/0023-review.json"
   ],
   "findings": {
     "1472afc263a33c45e7b0": {

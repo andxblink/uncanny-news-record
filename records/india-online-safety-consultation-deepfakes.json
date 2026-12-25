@@ -1952,7 +1952,8 @@
     "events/india-online-safety-consultation-deepfakes/0010-review.json",
     "events/india-online-safety-consultation-deepfakes/0011-rewrite.json",
     "events/india-online-safety-consultation-deepfakes/0012-review.json",
-    "events/india-online-safety-consultation-deepfakes/0013-publication.json"
+    "events/india-online-safety-consultation-deepfakes/0013-publication.json",
+    "events/india-online-safety-consultation-deepfakes/0014-live-check.json"
   ],
   "findings": {
     "12edcd735f778b2eb088": {
@@ -2036,6 +2037,10 @@
       "verdict": "partly"
     }
   },
+  "firstRelease": "main-143",
+  "firstVerifiedUTC": "2026-12-25T06:37:07.931794Z",
+  "latestRelease": "main-143",
+  "latestVerifiedUTC": "2026-12-25T06:37:07.931794Z",
   "originalDate": "2026-12-24",
   "publishedDate": "2026-12-25",
   "sources": [

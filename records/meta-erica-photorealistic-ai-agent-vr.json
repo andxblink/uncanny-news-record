@@ -536,7 +536,8 @@
     "events/meta-erica-photorealistic-ai-agent-vr/0002-review.json",
     "events/meta-erica-photorealistic-ai-agent-vr/0003-rewrite.json",
     "events/meta-erica-photorealistic-ai-agent-vr/0004-review.json",
-    "events/meta-erica-photorealistic-ai-agent-vr/0005-publication.json"
+    "events/meta-erica-photorealistic-ai-agent-vr/0005-publication.json",
+    "events/meta-erica-photorealistic-ai-agent-vr/0006-live-check.json"
   ],
   "findings": {
     "6ccc964b08555e5f58b6": {
@@ -550,6 +551,10 @@
       "verdict": "partly"
     }
   },
+  "firstRelease": "main-144",
+  "firstVerifiedUTC": "2026-12-25T23:07:38.265883Z",
+  "latestRelease": "main-144",
+  "latestVerifiedUTC": "2026-12-25T23:07:38.265883Z",
   "originalDate": "2026-12-11",
   "publishedDate": "2026-12-26",
   "sources": [

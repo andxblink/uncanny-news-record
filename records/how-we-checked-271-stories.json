@@ -2672,7 +2672,8 @@
     "events/how-we-checked-271-stories/0018-review.json",
     "events/how-we-checked-271-stories/0019-rewrite.json",
     "events/how-we-checked-271-stories/0020-review.json",
-    "events/how-we-checked-271-stories/0021-amendment-live.json"
+    "events/how-we-checked-271-stories/0021-amendment-live.json",
+    "events/how-we-checked-271-stories/0022-rewrite.json"
   ],
   "findings": {
     "1472afc263a33c45e7b0": {
@@ -2733,11 +2734,8 @@
   "originalDate": "2026-11-28",
   "publishedDate": "2026-11-28",
   "sources": [
-    "https://github.com/andxblink/uncanny-news-record/tree/1b615d47699131e7aecb4c3f08b2e8dae190bba2/records",
-    "https://uncanny.news/process/",
-    "https://api.github.com/repos/andxblink/uncanny-news-record/git/trees/1b615d47699131e7aecb4c3f08b2e8dae190bba2?recursive=1",
-    "https://raw.githubusercontent.com/andxblink/uncanny-news-record/1b615d47699131e7aecb4c3f08b2e8dae190bba2/records/youtube-likeness-detection-all-adult-creators.json"
+    "https://uncanny.news/process/"
   ],
-  "writer": "Claude Opus 5.5",
+  "writer": "Claude Opus 5.6",
   "writerEffort": "medium"
 }

@@ -728,7 +728,8 @@
     "events/chatgpt-sound-generation-synthetic-speech-watermark/0002-review.json",
     "events/chatgpt-sound-generation-synthetic-speech-watermark/0003-rewrite.json",
     "events/chatgpt-sound-generation-synthetic-speech-watermark/0004-review.json",
-    "events/chatgpt-sound-generation-synthetic-speech-watermark/0005-publication.json"
+    "events/chatgpt-sound-generation-synthetic-speech-watermark/0005-publication.json",
+    "events/chatgpt-sound-generation-synthetic-speech-watermark/0006-live-check.json"
   ],
   "findings": {
     "ab49e1c4110e170b6e4c": {
@@ -742,6 +743,10 @@
       "verdict": "partly"
     }
   },
+  "firstRelease": "main-144",
+  "firstVerifiedUTC": "2026-12-25T23:07:38.265883Z",
+  "latestRelease": "main-144",
+  "latestVerifiedUTC": "2026-12-25T23:07:38.265883Z",
   "originalDate": "2026-12-23",
   "publishedDate": "2026-12-26",
   "sources": [

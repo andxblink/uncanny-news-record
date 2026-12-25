@@ -309,7 +309,8 @@
   "checkerEffort": "high",
   "events": [
     "events/lost-voice-choir-cloned-voices-mnd/0001-draft.json",
-    "events/lost-voice-choir-cloned-voices-mnd/0002-review.json"
+    "events/lost-voice-choir-cloned-voices-mnd/0002-review.json",
+    "events/lost-voice-choir-cloned-voices-mnd/0003-rewrite.json"
   ],
   "findings": {
     "72303d3ad3c21b861b60": {
@@ -317,6 +318,8 @@
       "evidence": "Publisher and title match. The date does not: the BBC page gives its publication time as 25 December 2026, 05:33 UTC. The date of 24 December comes from the coverage list on the campaign site. Use 25 December 2026.",
       "flaggedAt": "2026-12-25T12:18:01.055000Z",
       "id": "72303d3ad3c21b861b60",
+      "rewrite": "events/lost-voice-choir-cloned-voices-mnd/0003-rewrite.json",
+      "rewrittenAt": "2026-12-25T12:20:37.625000Z",
       "source": "https://www.bbc.com/news/videos/cmgqqy75pkv5o",
       "verdict": "partly"
     },
@@ -325,6 +328,8 @@
       "evidence": "No source says this, and the story does not mark it as its own reading. \"Only\" is too firm: the caption can also be read as being about the avatars' performances, which agrees with the subtitle that the pictures are not real, and it states itself that recreated voices were used. The reason given for the first line, that the voices belong to the members, comes from the charity's page and not from the film. It is no judgment on the members. Mark it as one possible reading and drop \"only\".",
       "flaggedAt": "2026-12-25T12:18:01.055000Z",
       "id": "72896f1c98e53cc559c8",
+      "rewrite": "events/lost-voice-choir-cloned-voices-mnd/0003-rewrite.json",
+      "rewrittenAt": "2026-12-25T12:20:37.625000Z",
       "source": "https://www.youtube.com/watch?v=8Q1xbpHQNks",
       "verdict": "partly"
     },
@@ -333,6 +338,8 @@
       "evidence": "The quoted words are correct and no partner is named. But the BBC's note covers the AI components in its own video on that page. The story places the sentence after the making of the charity's film and does not say so, so a reader takes it as a credit for the film. Say that the note is about the AI parts shown in the BBC's video.",
       "flaggedAt": "2026-12-25T12:18:01.055000Z",
       "id": "911482399f8ba133de74",
+      "rewrite": "events/lost-voice-choir-cloned-voices-mnd/0003-rewrite.json",
+      "rewrittenAt": "2026-12-25T12:20:37.625000Z",
       "source": "https://www.bbc.com/news/videos/cmgqqy75pkv5o",
       "verdict": "partly"
     },
@@ -341,6 +348,8 @@
       "evidence": "The linked pages are silent on this. But the charity's page links to its waitlist page, which answers the question of who owns a restored voice: the person does, it is created only for their own use, and they can ask for their recordings and details to be deleted. That is said of the 2027 programme, not of the choir, and does not expressly mention deleting the voice model. Without it the story suggests the charity says nothing on the matter. Add it with those limits.",
       "flaggedAt": "2026-12-25T12:18:01.055000Z",
       "id": "97a506830bbec73609b8",
+      "rewrite": "events/lost-voice-choir-cloned-voices-mnd/0003-rewrite.json",
+      "rewrittenAt": "2026-12-25T12:20:37.625000Z",
       "source": "https://challengingmnd.org/voice/waitlist",
       "verdict": "partly"
     },
@@ -349,6 +358,8 @@
       "evidence": "The five linked pages do not name a tool for either step. But under the heading \"What is not known\" the sentence leaves out a published answer for the first step: PR Moment, a trade report listed on the charity's press page, says ElevenLabs' voice-cloning technology was used to convert the guide vocal into each participant's voice. No page checked names the avatar software. Attribute the first point to PR Moment and keep only the avatars as open.",
       "flaggedAt": "2026-12-25T12:18:01.055000Z",
       "id": "eedcd4ab475e52be7316",
+      "rewrite": "events/lost-voice-choir-cloned-voices-mnd/0003-rewrite.json",
+      "rewrittenAt": "2026-12-25T12:20:37.625000Z",
       "source": "https://www.prmoment.com/pr-news-december-2026/the-ripple-effect-challenging-mnd-launch-the-lost-voice-choir-securing-rights-to-east-17s-stay-another-day",
       "verdict": "partly"
     }
@@ -358,8 +369,10 @@
   "sources": [
     "https://lostvoicechoir.com/",
     "https://challengingmnd.org/voice",
+    "https://challengingmnd.org/voice/waitlist",
     "https://www.youtube.com/watch?v=8Q1xbpHQNks",
     "https://www.yahoo.com/news/world/articles/choir-mnd-voices-recreated-ai-161732120.html",
+    "https://www.prmoment.com/pr-news-december-2026/the-ripple-effect-challenging-mnd-launch-the-lost-voice-choir-securing-rights-to-east-17s-stay-another-day",
     "https://www.bbc.com/news/videos/cmgqqy75pkv5o"
   ],
   "writer": "Claude Opus 5.6",

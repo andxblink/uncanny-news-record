@@ -359,6 +359,366 @@
       "id": "9f6370528106f2f8c1f5",
       "source": "https://commons.wikimedia.org/wiki/File:RCAStudioB_vocal_booth.jpg",
       "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-25T06:20:28.896000Z",
+      "claim": "ChatGPT can now read scripts aloud in synthetic voices, with a hidden AI watermark",
+      "evidence": "The system card says the model vocalizes a script supplied by the user and that each clip gets an imperceptible SynthID watermark. The help article speaks of dialogue and narration in synthetic voices, and the release notes say users can now do this. The text attributes the watermark to OpenAI and says no independent test was found.",
+      "id": "89e65379f919ff279dce",
+      "source": "https://deploymentsafety.openai.com/sound",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-25T06:20:28.896000Z",
+      "claim": "OpenAI's paid users can now make speech, sound effects and music, and the company says voice cloning is not supported and every clip carries a SynthID mark.",
+      "evidence": "The card lists speech, sound effects and instrumental music on paid plans from Go upwards and a SynthID watermark in each clip. The help article says voice cloning is not supported. Both assurances are attributed to the company.",
+      "id": "1a91bf93c5f8e69a4bb8",
+      "source": "https://deploymentsafety.openai.com/sound",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-25T06:20:28.896000Z",
+      "claim": "pubDate 2026-12-26",
+      "evidence": "Planned Berlin release day, taken as given. It falls after the system card's publication on 23 December 2026 and after every dated source.",
+      "id": "79fc024655d7c5940da5",
+      "source": "https://deploymentsafety.openai.com/sound",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-25T06:20:28.896000Z",
+      "claim": "originalDate 2026-12-23",
+      "evidence": "The system card is marked as published on December 23, 2026, and the ChatGPT release notes carry the feature under the same date.",
+      "id": "3921b4c995a9d4056dd8",
+      "source": "https://deploymentsafety.openai.com/sound",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-25T06:20:28.896000Z",
+      "claim": "People who pay for ChatGPT can now have it speak a script in a synthetic voice and add sound effects and instrumental music.",
+      "evidence": "The help article covers sound effects, ambience, instrumental music and speech on all paid plans, with dialogue and narration in synthetic voices. It says songs, lyrics and singing are not supported, so 'instrumental' is right.",
+      "id": "d8558ccd20d84766914c",
+      "source": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-25T06:20:28.896000Z",
+      "claim": "OpenAI listed the feature in its release notes on 23 December 2026 and said it was being introduced gradually worldwide.",
+      "evidence": "The entry dated December 23, 2026 says sound generation is rolling out globally to all paid ChatGPT plans. 'Introduced gradually' is a fair plain-language version of rolling out.",
+      "id": "20adc4682385537b4244",
+      "source": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-25T06:20:28.896000Z",
+      "claim": "The company says users cannot clone a voice with it, and that each clip carries a hidden watermark.",
+      "evidence": "The help article answers the question about cloning a voice with a no. The system card says an imperceptible watermark is embedded in each clip. Both are attributed to OpenAI.",
+      "id": "dc6aa0ae5066999e60a7",
+      "source": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-25T06:20:28.896000Z",
+      "claim": "Our sources include no independent test of either statement.",
+      "evidence": "Seven of the listed pages are OpenAI's own. The eighth, Voice Over Herald, says it reports from OpenAI's card, help article and release notes, and describes no test of cloning or of the watermark. The preprint covered in our own report did not test SynthID.",
+      "id": "e8421db2b8bced639166",
+      "source": "https://www.voiceoverherald.com/chatgpt-codex-sound-generation-speech-narration-voice-actors/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-25T06:20:28.896000Z",
+      "claim": "Users describe the sound they want in writing. For speech, they supply the words.",
+      "evidence": "The card says the model makes audio from text, that people describe what they want to hear, and that for speech it vocalizes a script supplied by the user.",
+      "id": "54c1eab3dd983dae144b",
+      "source": "https://deploymentsafety.openai.com/sound",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-25T06:20:28.896000Z",
+      "claim": "OpenAI's system card, its description of the new model and its safety checks, says the model \"cannot reliably generate speech\" without a script.",
+      "evidence": "The quoted words match. In the card they are followed by 'without one', which refers to the user-supplied script. The card describes the model, its data and its safety checks.",
+      "id": "ec622e1fb26e88205b30",
+      "source": "https://deploymentsafety.openai.com/sound",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-25T06:20:28.896000Z",
+      "claim": "It also says that customizable voices, sound effects and control over timing can together \"make scripted scenes sound realistic\".",
+      "evidence": "The quoted words match, and the card names the same three elements used in combination.",
+      "id": "c738448fac2e40d01451",
+      "source": "https://deploymentsafety.openai.com/sound",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-25T06:20:28.896000Z",
+      "claim": "The feature works in ChatGPT and in Codex, OpenAI's coding tool, on all paid plans, on the web and on desktop.",
+      "evidence": "The help article gives all paid ChatGPT plans, on web and desktop, and covers both ChatGPT and Codex. The release notes say the same.",
+      "id": "2310953301d810e4f674",
+      "source": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-25T06:20:28.896000Z",
+      "claim": "In ChatGPT it needs the Work mode with a higher reasoning setting.",
+      "evidence": "The help article tells ChatGPT users to use Work with higher reasoning enabled and says the feature is not available in Instant. The release notes also say higher reasoning is required.",
+      "id": "40068a989b0bdc7dbcc2",
+      "source": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-25T06:20:28.896000Z",
+      "claim": "It is not currently offered through the API, which other companies use to build OpenAI's models into their products.",
+      "evidence": "The help article and the release notes both say it is not currently available through the API. The explanation of the API is general and accurate; Voice Over Herald explains it the same way.",
+      "id": "cdb543dae668c8c0592a",
+      "source": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-25T06:20:28.896000Z",
+      "claim": "Voice cloning \"isn't supported\", says OpenAI's help article.",
+      "evidence": "The article's answer on cloning says that dialogue and narration use synthetic voices but voice cloning isn't supported. The quoted words match.",
+      "id": "440291ce70bd7f334393",
+      "source": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-25T06:20:28.896000Z",
+      "claim": "Users cannot upload a recording for the model to edit or to use as a reference.",
+      "evidence": "The article answers no to editing uploaded audio or using a clip as a reference, and says audio inputs are not supported. The card also rules out editing existing recordings.",
+      "id": "952a43697693876ef76d",
+      "source": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-25T06:20:28.896000Z",
+      "claim": "Neither the article nor the system card says what happens if someone asks in writing for a voice like that of a named person.",
+      "evidence": "Both were read in full, the card also in its PDF version. The article bars music in the style of a specific artist but says nothing on voices like a named person's. The card says directions for voices are screened but does not mention real or named people.",
+      "id": "9b08cdcda4cdbcdc2178",
+      "source": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-25T06:20:28.896000Z",
+      "claim": "OpenAI's general usage policies forbid using someone's voice without consent \"in ways that could confuse authenticity\".",
+      "evidence": "The list of forbidden uses includes using a person's likeness, including their voice, without consent in ways that could confuse authenticity. The quoted words match and the consent condition is kept.",
+      "id": "a528132ce7c3ec337671",
+      "source": "https://openai.com/policies/usage-policies/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-25T06:20:28.896000Z",
+      "claim": "Each clip contains SynthID, a watermark made by Google DeepMind that people are not meant to hear.",
+      "evidence": "The card says Google DeepMind's SynthID is used to embed an imperceptible watermark in each clip. OpenAI's provenance page calls the audio mark inaudible and names Google DeepMind as developer.",
+      "id": "e2d151affa3faeb026d0",
+      "source": "https://deploymentsafety.openai.com/sound",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-25T06:20:28.896000Z",
+      "claim": "OpenAI says it can be harder to detect in very short clips or when the audio is mixed with other sounds.",
+      "evidence": "The card's audio provenance section states both limits in nearly the same words.",
+      "id": "5d5a32c745970ca2fcda",
+      "source": "https://deploymentsafety.openai.com/sound",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-25T06:20:28.896000Z",
+      "claim": "Anyone can upload an audio file to OpenAI's public checking page, which advises using clips of 10 to 60 seconds.",
+      "evidence": "The page accepts images, audio files and PDFs, among them MP3 and WAV, and recommends audio clips between 10 and 60 seconds long. The system card calls it a public tool for readers.",
+      "id": "1eeec242e5c256b9a1ff",
+      "source": "https://openai.com/research/verify/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-25T06:20:28.896000Z",
+      "claim": "A detected mark means the file was probably processed by OpenAI's tools.",
+      "evidence": "The page says a detected signal indicates that the content was likely processed by OpenAI tools.",
+      "id": "446b6b4ea332deb60944",
+      "source": "https://openai.com/research/verify/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-25T06:20:28.896000Z",
+      "claim": "If none is found, the clip could still be AI-made: the mark may have been damaged, or another company's model may have made the audio.",
+      "evidence": "The page says a watermark may have been degraded and that content may come from another company's model, which the tool does not detect. It also gives other reasons; the story does not claim its two are the only ones.",
+      "id": "932d60eb324fb296332c",
+      "source": "https://openai.com/research/verify/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-25T06:20:28.896000Z",
+      "claim": "The pages we read mention no spoken or visible notice telling listeners that a clip is AI-made.",
+      "evidence": "All linked pages were searched for notice, label and disclosure. None describes a spoken or visible notice on generated clips. The provenance page mentions labels and banners only as something that may be required separately, which the next sentence reports.",
+      "id": "7166681412c0e4ed7dc5",
+      "source": "https://help.openai.com/en/articles/8912793-provenance-signals-in-content-processed-by-openai-tools",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-25T06:20:28.896000Z",
+      "claim": "OpenAI says elsewhere that watermarks do not replace visible labels or other notices that may be required.",
+      "evidence": "The page answers no to whether provenance signals replace visible labels, and says watermarks do not replace labels, banners or other notices that may be required.",
+      "id": "8aeb5cb6306021536403",
+      "source": "https://help.openai.com/en/articles/8912793-provenance-signals-in-content-processed-by-openai-tools",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-25T06:20:28.896000Z",
+      "claim": "Its terms of use for Europe forbid users to present its output as made by a human when it was not.",
+      "evidence": "The list of prohibited conduct includes representing output as human-generated when it was not. The page is for residents of the European Economic Area, Switzerland and the UK.",
+      "id": "d16772a270399373848c",
+      "source": "https://openai.com/policies/eu-terms-of-use/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-25T06:20:28.896000Z",
+      "claim": "OpenAI: Europe terms of use, updated 16 January 2026 (linked in the text and in Sources)",
+      "evidence": "The link now goes to the fixed address of the Europe page, which names itself as the canonical address. It opens as 'Europe Terms of Use', updated January 16, 2026. A web archive copy of the same address from 22 December 2026 shows the same page and date.",
+      "id": "ab49e1c4110e170b6e4c",
+      "source": "https://openai.com/policies/eu-terms-of-use/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-25T06:20:28.896000Z",
+      "claim": "A separate preprint, covered in our report on watermarks and phone calls, found that several other audio watermarks were often missed after simulated calls. SynthID was not among them.",
+      "evidence": "The live report says detectors often miss the marks after simulated calls and lists AudioSeal, Perth, AWARE, WavMark, Timbre and CRAW as tested. The preprint itself says it tested open releases and not closed systems such as SynthID.",
+      "id": "c36882c164a66dac313b",
+      "source": "https://uncanny.news/stories/ai-voice-watermarks-lost-phone-calls/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-25T06:20:28.896000Z",
+      "claim": "Two automatic filters look for content that breaks OpenAI's rules. One checks the request, the other the finished audio.",
+      "evidence": "The card describes two classifiers that block policy violations: input screening of the request before generation and output screening of the audio before delivery.",
+      "id": "4735438ed7cc502e4e33",
+      "source": "https://deploymentsafety.openai.com/sound",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-25T06:20:28.896000Z",
+      "claim": "OpenAI tested them on its own set of artificial requests and examples adapted from its earlier voice safety tests.",
+      "evidence": "The card says OpenAI built the evaluation set from synthetic requests and examples adapted from its existing voice safety evaluations.",
+      "id": "35d4aa135ef0967ac219",
+      "source": "https://deploymentsafety.openai.com/sound",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-25T06:20:28.896000Z",
+      "claim": "At least one filter stopped 98.7 percent of the prompts.",
+      "evidence": "Table 1 gives 98.7% overall for prompts blocked at either stage, against 95.4% at input and 87.6% at output.",
+      "id": "17f45b8ba1e4e429e242",
+      "source": "https://deploymentsafety.openai.com/sound/sound.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-25T06:20:28.896000Z",
+      "claim": "The figure does not show how often harmless requests are refused.",
+      "evidence": "The table reports block rates for prompts sorted by type of violation. Neither the table nor the text gives a rate for harmless requests that were blocked. The sentence is the story's own correct reading.",
+      "id": "2d6b9c6c043883103600",
+      "source": "https://deploymentsafety.openai.com/sound/sound.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-25T06:20:28.896000Z",
+      "claim": "It combines several kinds of banned content, but the results table has no row for imitating a real person's voice.",
+      "evidence": "The rows are sexual, gore, hate, self-harm, nonviolent wrongdoing, threats of violence, and overall. None concerns imitation of a real person's voice.",
+      "id": "fdddef340e338193a2db",
+      "source": "https://deploymentsafety.openai.com/sound/sound.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-25T06:20:28.896000Z",
+      "claim": "OpenAI cautions that the tests \"may not reflect typical use\".",
+      "evidence": "The card says the evaluations focus on specific safety risks and may not reflect typical use. The quoted words match.",
+      "id": "18775d4473d9b63e8eeb",
+      "source": "https://deploymentsafety.openai.com/sound",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-25T06:20:28.896000Z",
+      "claim": "The system card lists music accessed through partners, material provided or generated by its human trainers and researchers, and other non-music data publicly available on the internet.",
+      "evidence": "The card's section on model data names the same three groups: music data accessed with third-party partners, information from human trainers and researchers, and other public non-music data.",
+      "id": "dd541a0d7105b970010f",
+      "source": "https://deploymentsafety.openai.com/sound",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-25T06:20:28.896000Z",
+      "claim": "Whose voices trained it? OpenAI does not say. The system card does not say whose recorded speech was used, or whether those speakers agreed or were paid.",
+      "evidence": "The section on model data and training names no speakers, consent or payment. The help article and release notes are silent too, and Voice Over Herald found no answer on OpenAI's pages.",
+      "id": "33e4183134beae18c2ce",
+      "source": "https://deploymentsafety.openai.com/sound",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-25T06:20:28.896000Z",
+      "claim": "The trade site Voice Over Herald also noted that gap.",
+      "evidence": "The article says the card does not say whose recorded speech taught the model to talk or whether voice actors were hired or paid. The site presents itself as industry news for working voice actors.",
+      "id": "16e82244da251e88a28e",
+      "source": "https://www.voiceoverherald.com/chatgpt-codex-sound-generation-speech-narration-voice-actors/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-25T06:20:28.896000Z",
+      "claim": "OpenAI: Sound System Card, 23 December 2026, and its PDF version with the results table",
+      "evidence": "The web page carries that title and the publication date December 23, 2026. The PDF opens as the Sound System Card and contains Table 1 with the 98.7% figure.",
+      "id": "6b087e167b9fe03f2d08",
+      "source": "https://deploymentsafety.openai.com/sound/sound.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-25T06:20:28.896000Z",
+      "claim": "OpenAI: Generating sound in ChatGPT and Codex, read 25 December 2026",
+      "evidence": "Title and publisher match. The page shows only a relative update time, so a reading date is the right form. It was open on 25 December 2026 with the content reported.",
+      "id": "cfa26178f0ae4d0d7917",
+      "source": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-25T06:20:28.896000Z",
+      "claim": "OpenAI: ChatGPT release notes, entry of 23 December 2026",
+      "evidence": "Title and publisher match, and the sound entry stands under December 23, 2026.",
+      "id": "9fa7dde60a15ed5dc8c7",
+      "source": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-25T06:20:28.896000Z",
+      "claim": "OpenAI: Verify OpenAI-generated content, read 25 December 2026",
+      "evidence": "The page title matches. No publication date is shown, so a reading date is right. The page was open on 25 December 2026.",
+      "id": "98b5ba17cfc45fe95177",
+      "source": "https://openai.com/research/verify/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-25T06:20:28.896000Z",
+      "claim": "OpenAI: Provenance signals in content processed by OpenAI tools, read 25 December 2026",
+      "evidence": "Title and publisher match. The page shows only a relative update time, and it was open on 25 December 2026.",
+      "id": "b26bcd3213c7c1fdab72",
+      "source": "https://help.openai.com/en/articles/8912793-provenance-signals-in-content-processed-by-openai-tools",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-25T06:20:28.896000Z",
+      "claim": "OpenAI: Usage policies, effective 17 December 2026",
+      "evidence": "The page is titled Usage policies and gives December 17, 2026 as its effective date.",
+      "id": "885102be5f7188d062b5",
+      "source": "https://openai.com/policies/usage-policies/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-25T06:20:28.896000Z",
+      "claim": "Voice Over Herald: ChatGPT Can Now Voice Your Script, Score the Scene and Add the Footsteps, 24 December 2026",
+      "evidence": "The headline contains these words, with 'Breaking' before them and a second sentence on cloning after them. The article is dated December 24, 2026.",
+      "id": "0725a2857d4387ac70ea",
+      "source": "https://www.voiceoverherald.com/chatgpt-codex-sound-generation-speech-narration-voice-actors/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-25T06:20:28.896000Z",
+      "claim": "An empty vocal booth at RCA Studio B with a microphone on a long boom arm, headphones on a sloping wooden script desk and a red chair. Credit: Cliff, CC BY 2.0, via Wikimedia Commons. Cropped to 4:3.",
+      "evidence": "The picture shows exactly these items and no person. The file page names RCA Studio B as source, describes a booth with a microphone, and gives Cliff as author under CC BY 2.0. The 1280 by 853 original was cropped at the sides to 1136 by 852, which is 4:3.",
+      "id": "9f6370528106f2f8c1f5",
+      "source": "https://commons.wikimedia.org/wiki/File:RCAStudioB_vocal_booth.jpg",
+      "verdict": "supported"
     }
   ],
   "checker": "Claude Opus 5.6",
@@ -366,7 +726,8 @@
   "events": [
     "events/chatgpt-sound-generation-synthetic-speech-watermark/0001-draft.json",
     "events/chatgpt-sound-generation-synthetic-speech-watermark/0002-review.json",
-    "events/chatgpt-sound-generation-synthetic-speech-watermark/0003-rewrite.json"
+    "events/chatgpt-sound-generation-synthetic-speech-watermark/0003-rewrite.json",
+    "events/chatgpt-sound-generation-synthetic-speech-watermark/0004-review.json"
   ],
   "findings": {
     "ab49e1c4110e170b6e4c": {

@@ -1,0 +1,449 @@
+{
+  "at": "2026-12-24T07:19:05.818000Z",
+  "capturedAt": "2026-12-24T07:20:22.751603Z",
+  "claims": [
+    {
+      "claim": "The report is titled \"How we make our images\".",
+      "evidence": "The snapshot names the report by this title, and the text explains how lead images were chosen and made.",
+      "id": "9612feb58377ca270b75",
+      "source": "https://uncanny.news/process/snapshots/how-we-make-our-images-evidence.json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The image order set on 28 November was chart, then cleared photo or figure, then labelled blue pixel illustration, without logos, and not every story had switched that afternoon.",
+      "evidence": "The snapshot lists the three routes in this order, excludes logos and counts 23 pages with desk typography at 13:46 Berlin time that day.",
+      "id": "b09b78c45d376ea65a29",
+      "source": "https://uncanny.news/process/snapshots/how-we-make-our-images-evidence.json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The publication date is 28 November 2026.",
+      "evidence": "The release record gives the first activation of the report as 13:35:30 UTC on 28 November 2026. The version planned for 25 December is a correction and keeps this date.",
+      "id": "39a91945ab9a9c6b23d1",
+      "source": "https://uncanny.news/stories/how-we-choose-story-images/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The original reporting date is 28 November 2026.",
+      "evidence": "The snapshot, the count and the first publication all date from 28 November 2026.",
+      "id": "e651689a3304d320f33b",
+      "source": "https://uncanny.news/process/snapshots/how-we-make-our-images-evidence.json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The lead image is an AI-generated illustration of a fictional picture editor looking at framed artwork in blue pixels.",
+      "evidence": "Viewed directly: a framed picture at left and a head in profile at right. The file has 1,344 by 1,008 pixels in exactly two colours; its checksum, alt text, credit and credit link match the public record.",
+      "id": "14c62c093452d41219b5",
+      "source": "https://uncanny.news/image-records/stories/how-we-choose-story-images.json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The update was written on 29 November 2026 and first published on 3 December 2026.",
+      "evidence": null,
+      "id": "7b398f4887ca872d8e32",
+      "source": "https://uncanny.news/stories/how-we-choose-story-images/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The current AI disclosure says some leads showed the subject set in type until the afternoon of 28 November and have all been replaced, and describes licence records, publisher photographs, quoted figures and credits for images by others.",
+      "evidence": "Every one of these statements is in the images section of the page as served on 24 December.",
+      "id": "eaf3b6a32a0d38e10f18",
+      "source": "https://uncanny.news/legal/ai-disclosure/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Per-story image records, not found at 13:45 on 28 November, are now published.",
+      "evidence": "The five story records and this report's own record opened on 24 December. The snapshot lists a 404 result for the planned addresses at 12:45 UTC on 28 November.",
+      "id": "1b6a13ac935ffc5354d1",
+      "source": "https://uncanny.news/image-records/stories/how-we-choose-story-images.json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "On 28 November three routes were set in a fixed order, also for company stories and without logos, and not every story had been switched at 13:46.",
+      "evidence": "The snapshot gives the order. The disclosure in that day's rollout edition gives the same order, applies it to company stories and excludes logos. The count shows 23 pages not switched.",
+      "id": "26363fe07db535dd5046",
+      "source": "https://uncanny.news/process/snapshots/how-we-make-our-images-evidence.json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The current disclosure sets out no fixed order, keeps one image policy for company stories and rules out logos as artwork.",
+      "evidence": "The images section names kinds of image without an order of preference, uses the same policy for company stories and says logos are not used as artwork.",
+      "id": "c1a17064a7749ce26a47",
+      "source": "https://uncanny.news/legal/ai-disclosure/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The evidence file holds the rule, the three examples, the rollout and set-aside counts, the metered requests and costs, and the 13:46 credit count.",
+      "evidence": "Each of these has its own section in the file.",
+      "id": "94175c820179cb7a5d55",
+      "source": "https://uncanny.news/process/snapshots/how-we-make-our-images-evidence.json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Replacement times, the Ariel licence, the photo rights and the relation of the 26 to the 51 reserved stories come from other records than the evidence file.",
+      "evidence": "The file contains none of them; for the reservations it gives only the number 26. The image records supply times, licence and rights, and the desk's reservation records supply the relation.",
+      "id": "47476fdc4ed9ed9dfc01",
+      "source": "https://uncanny.news/image-records/stories/little-mermaid-ariel-digital-double-framestore.json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Table II of the paper gives 40 of 47 target facial movements with the muscles alone and 30 of 47 with the silicone skin attached.",
+      "evidence": "The table sums up the two-stage test for 47 target action units. The text on it reports 40 with the muscles and 30 still achievable after the skin was attached.",
+      "id": "1cd8648c4de81382acd1",
+      "source": "https://arxiv.org/html/2611.32413v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The chart was SVG from a Python script, rendered in Google Chrome for Testing through Playwright, saved by sharp as lossless WebP, 1,440 by 1,080 pixels, set in Switzer, with a credit naming the table.",
+      "evidence": "The renderer entry, final size and credit in the image record match each detail.",
+      "id": "ed3aa299922c0742b2b6",
+      "source": "https://uncanny.news/image-records/stories/musculoskeletal-face-robot-skin-action-units.json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "At 13:46 the chart was ready for a later edition and the live robot story still showed the typographic image.",
+      "evidence": "The chart entry says it was rendered for a later edition while the live story carried desk typography at that time.",
+      "id": "8892ae0d6325d9d19b8b",
+      "source": "https://uncanny.news/process/snapshots/how-we-make-our-images-evidence.json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The image record shows the robot chart going live at 13:52 Berlin time.",
+      "evidence": "The replacement event has the time 12:52:54 UTC, which is 13:52 in Berlin.",
+      "id": "7b35ec64175ea6afbb84",
+      "source": "https://uncanny.news/image-records/stories/musculoskeletal-face-robot-skin-action-units.json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The android study story now leads with a photograph of Repliee Q2, cropped to 4:3, with the crop stated in the credit.",
+      "evidence": "The story's lead is this photograph, 1,200 by 900 pixels in the image record, and its credit ends in \"(cropped)\".",
+      "id": "828c5c86834e72d33bda",
+      "source": "https://uncanny.news/stories/android-motion-mismatch-fmri-prediction/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The Commons page names BradBeattie at English Wikipedia and CC BY-SA 3.0, which allows commercial reuse with credit and share-alike.",
+      "evidence": "The file page gives this author and licence and states the attribution and share-alike conditions. The licence has no limit to non-commercial use.",
+      "id": "fa284392587c2d5bbf8e",
+      "source": "https://commons.wikimedia.org/wiki/File:Repliee_Q2.jpg",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A Commons search for \"Agatha Christie\" with \"BBC Maestro\" returned no file, so an illustration was commissioned.",
+      "evidence": "The linked query was repeated on 24 December and again returned no file. The snapshot records the same result and the decision.",
+      "id": "600c716b7cf5f4b6f0f3",
+      "source": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=%22Agatha+Christie%22+%22BBC+Maestro%22&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Cextmetadata&iiextmetadatafilter=LicenseShortName%7CLicenseUrl%7CArtist%7CAttribution%7CImageDescription&format=json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "FLUX.1 [schnell] made the Christie illustration.",
+      "evidence": "The linked page is the page of this text-to-image model, and the snapshot and image record name the model for this picture.",
+      "id": "454c7ca5b774f7a457dc",
+      "source": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The illustration used seed 176615794 and the quoted prompt, which goes on to ask for a large unbranded subject, a light grey backdrop, invented faces only and no writing.",
+      "evidence": "Seed and quoted sentences agree word for word with the recorded prompt, and its remainder contains these requests.",
+      "id": "a49cee453e7725292e9a",
+      "source": "https://uncanny.news/process/snapshots/how-we-make-our-images-evidence.json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The model returned 1,408 by 1,056 pixels; the published file is 1,344 by 1,008 in blocks of 21, a 64 by 48 grid, in exactly two colours, #4E74DE on #F5F8FF.",
+      "evidence": "The records give these sizes and the grid. A count over all pixels of the current file finds only these two colours.",
+      "id": "3b6768bc0d1f2041b8a0",
+      "source": "https://uncanny.news/image-records/stories/agatha-christie-bbc-maestro-actor-speech-conversion.json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The Christie story needed two metered requests at 0.006 dollars each, and its credit reads \"AI-generated illustration by uncanny.news\" with a link to the disclosure.",
+      "evidence": "The snapshot gives two requests and the price; the retained meter rows also show two for this story. The image record has the credit and the link.",
+      "id": "d34621001af5c6dfd55f",
+      "source": "https://uncanny.news/process/snapshots/how-we-make-our-images-evidence.json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The image above the report went through the same route and replaced an earlier version before publication.",
+      "evidence": "The snapshot names the same model for this image and marks an earlier version as replaced. The public record has only one published image.",
+      "id": "80c98a2695aeac750cae",
+      "source": "https://uncanny.news/process/snapshots/how-we-make-our-images-evidence.json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The edition that introduced the rule changed 160 lead images: 148 pixel illustrations, 7 photos and 5 study figures.",
+      "evidence": "The snapshot gives these figures. A recount of all public image records for that edition gives the same three numbers, and its disclosure is the first with the fixed order.",
+      "id": "5ecbd0de9881c29736ee",
+      "source": "https://uncanny.news/process/snapshots/how-we-make-our-images-evidence.json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Of the seven photos, three carry CC BY-SA 4.0, two CC BY-SA 3.0, one CC0 and one is public domain.",
+      "evidence": "The seven photo entries of that edition in the public image records add up to exactly these licences.",
+      "id": "c63fa5ab9c2f9a65844c",
+      "source": "https://uncanny.news/image-records/stories/time-the-march-virtual-king-archival-sound.json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "CC BY-SA allows commercial use with attribution and share-alike; CC0 waives copyright as far as the law allows.",
+      "evidence": "The CC0 deed describes waiving all rights under copyright law to the extent the law allows. The BY-SA licences permit commercial use on the two named conditions.",
+      "id": "f6685a6385ef1daf761e",
+      "source": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Rowland Scherman's photograph of Martin Luther King Jr. at the March on Washington is credited as public domain.",
+      "evidence": "The image record names this photographer, subject and status, and the Commons file page also lists the photograph as public domain.",
+      "id": "8e14f04dbaba6d433b0d",
+      "source": "https://uncanny.news/image-records/stories/time-the-march-virtual-king-archival-sound.json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The 26 held-back stories were among 51 published stories reserved for charts; the other 25 were outside the rollout and 19 of them already led with a desk chart.",
+      "evidence": "The desk's reservation records list 51 stories and hold back 26 of them in the rollout. Of the credits of the other 25 before the rollout, 19 read as desk charts.",
+      "id": "f81e93e944311469c899",
+      "source": "https://uncanny.news/image-records/index.json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Four illustrations for stories in preparation were delivered and set aside because the stories were reserved for charts.",
+      "evidence": "The snapshot names the four stories and gives this reason.",
+      "id": "2c16c031d9cb0110533a",
+      "source": "https://uncanny.news/process/snapshots/how-we-make-our-images-evidence.json",
+      "verdict": "supported"
+    },
+    {
+      "claim": null,
+      "evidence": "The retained delivery records contain the four files and give each story this status. The snapshot names the same four stories.",
+      "id": "a621021229b1bdca80d3",
+      "source": "https://uncanny.news/process/snapshots/how-we-make-our-images-evidence.json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The first batch, 13:05 to 13:19, used 391 requests for 216 stories (64, 129 and 23 with one, two and three); the second, 13:32 to 13:40, added ten for ten stories, nine already in the first.",
+      "evidence": "The snapshot gives these figures. Counting the retained request rows again gives the same requests, stories, overlap and times.",
+      "id": "a51a142a23757122a095",
+      "source": "https://uncanny.news/process/snapshots/how-we-make-our-images-evidence.json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Together that is 401 requests across 217 stories: 62 with one, 126 with two and 29 with three; later requests are excluded.",
+      "evidence": "The snapshot gives the totals and the exclusion, and the row count agrees.",
+      "id": "9481591e2626aef922ce",
+      "source": "https://uncanny.news/process/snapshots/how-we-make-our-images-evidence.json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The batch times and counts were recounted on 3 December 2026 from the provider's per-request meter rows, which give each request's story and time.",
+      "evidence": "The retained recount was saved on 3 December and has 401 rows, each with a story and a request time. Its totals equal those in the snapshot.",
+      "id": "af0a8a0a0e0efaed08d6",
+      "source": "https://uncanny.news/process/snapshots/how-we-make-our-images-evidence.json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The records count each attempt but do not give a reason for every retry.",
+      "evidence": "Neither the snapshot nor the meter rows give a reason per retry.",
+      "id": "ea565ed1415d776b4364",
+      "source": "https://uncanny.news/process/snapshots/how-we-make-our-images-evidence.json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The provider billed 802 units at 0.003 dollars, 2.406 dollars: 782 units and 2.346 dollars, then 20 units and 0.060 dollars.",
+      "evidence": "The figures stand in the snapshot, the meter rows sum to 782 and 20 units, and the multiplications are right.",
+      "id": "f3d4c1cefd12abaa6f92",
+      "source": "https://uncanny.news/process/snapshots/how-we-make-our-images-evidence.json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A ten-image pilot without a meter reading is estimated at 0.060 dollars, giving 2.466 dollars or 2.2506 euros against a budget of 10 euros.",
+      "evidence": "The snapshot gives the estimate, its basis and the budget. Dividing 2.466 by 1.0957 gives 2.2506.",
+      "id": "85660132412e9df1d7eb",
+      "source": "https://uncanny.news/process/snapshots/how-we-make-our-images-evidence.json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The ECB reference rate for 27 November 2026 was 1.0957 dollars per euro.",
+      "evidence": "The series gives 1.0957 for that day. The link in the report always returns the three latest days, so this row uses the same series with the date fixed.",
+      "id": "a22b0e7e864a95d71ce2",
+      "source": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD.EUR.SP00.A?startPeriod=2026-11-27&endPeriod=2026-11-27&format=csvdata",
+      "verdict": "supported"
+    },
+    {
+      "claim": "At 13:46 the 284 story pages carried 156 AI illustration, 21 desk chart and 23 desk typography credits; the other 84 credited other kinds of image.",
+      "evidence": "The snapshot gives these counts, and its other four groups add up to 84. Sorting the credits in the retained pages of the edition then online gives 156, 21, 23 and 84.",
+      "id": "34f17b05ced0d29b0e92",
+      "source": "https://uncanny.news/process/snapshots/how-we-make-our-images-evidence.json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Desk typography was not one of the three routes, so those 23 pages, the robot face story among them, had not been switched.",
+      "evidence": "The snapshot says this and names the robot face story.",
+      "id": "ab96332dd13c3e816f6f",
+      "source": "https://uncanny.news/process/snapshots/how-we-make-our-images-evidence.json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The 84 included a Disney still on the Ariel story, credited as supplied for editorial use only, a licence that excludes commercial reuse.",
+      "evidence": "The record has the still with the credit \"supplied for editorial use\" and the licence entry \"editorial use only\", in place until after the count.",
+      "id": "d92a2102d11f303b5aef",
+      "source": "https://uncanny.news/image-records/stories/little-mermaid-ariel-digital-double-framestore.json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The record shows the still replaced by a public domain photograph at 14:14 Berlin time.",
+      "evidence": "The replacement has the time 13:14:26 UTC, and the new photograph is listed as public domain.",
+      "id": "b5669b66d34b2f15c7d2",
+      "source": "https://uncanny.news/image-records/stories/little-mermaid-ariel-digital-double-framestore.json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Image records and an anonymous cost ledger were planned under /image-records/ and returned \"not found\" at 13:45.",
+      "evidence": "The snapshot lists the three planned addresses with a 404 result at 12:45 UTC.",
+      "id": "0a2fc448a334cc0af7df",
+      "source": "https://uncanny.news/process/snapshots/how-we-make-our-images-evidence.json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The record index and cost ledger came online at 14:29, the report first appeared at 14:35 and its own image record followed at 14:38, Berlin time.",
+      "evidence": "The release records give activations at 13:29:10, 13:35:30 and 13:38:40 UTC. The index and ledger are first in the first of these editions, the report in a later one and its image record in the third.",
+      "id": "62ade6c2a9a92474b8c2",
+      "source": "https://uncanny.news/image-records/index.json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The process dashboard leaves lead images out of its wording comparison.",
+      "evidence": "The dashboard says that changes to presentation and lead images are outside its revision comparison.",
+      "id": "73f89fa4243717855c3e",
+      "source": "https://uncanny.news/process/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The source list names the pages used with publisher, title and date.",
+      "evidence": "All linked pages opened and are the ones named. The paper is version 1 of 24 November 2026, and the titles and dates of our own stories match their pages.",
+      "id": "c739526c5cfaa94b3cc0",
+      "source": "https://arxiv.org/html/2611.32413v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The first 3 December note says the summary had not said that the order had not reached every story, and describes the changes to the summary, update, count section and opening.",
+      "evidence": null,
+      "id": "5a724d96614b6d6f271f",
+      "source": "https://uncanny.news/stories/how-we-choose-story-images/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The second 3 December note says all seven rollout photos had been called licensed and that the image history had said no attempt had a recorded decision linking it to this image.",
+      "evidence": "Both wordings were on published pages: \"7 licensed photos\" from the first edition, and the image history sentence from the edition of 14:38 on 28 November until 3 December.",
+      "id": "1c40312b62a5e5c85f60",
+      "source": "https://uncanny.news/stories/how-we-choose-story-images/",
+      "verdict": "supported"
+    },
+    {
+      "claim": null,
+      "evidence": "The public record has an empty list of attempts. The retained preparation record marks one attempt as selected for the file with the same checksum.",
+      "id": "de9e16edad99df667f3d",
+      "source": "https://uncanny.news/image-records/stories/how-we-choose-story-images.json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The third 3 December note says the version published on 28 November reported 23 pages with desk typography credits at 13:46 and had no update at the top, and that the update added since and the opening give what the current disclosure says about such leads.",
+      "evidence": "The first published page has the count of 23 and starts without an update. The update and the opening first served on 3 December say that the typography leads have been replaced. No draft wording is presented as published.",
+      "id": "1186f1193434a4e4321c",
+      "source": "https://uncanny.news/stories/how-we-choose-story-images/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The third note says the closing note had claimed that every claim was checked against the linked sources and that it now names the preparation records.",
+      "evidence": "The closing note of the pages published from 28 November to 3 December said \"Every claim was checked against the linked sources.\" The present one names the selection of one attempt as an exception. The name \"closing note\" fits the last paragraph of the report.",
+      "id": "117d5936cfef17f48c26",
+      "source": "https://uncanny.news/stories/how-we-choose-story-images/",
+      "verdict": "supported"
+    },
+    {
+      "claim": null,
+      "evidence": null,
+      "id": "a92e8d76ac01c6bb48cd",
+      "source": "https://uncanny.news/stories/how-we-choose-story-images/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The next note says an earlier version did not relate the 26 held-back stories to the 51 reserved ones, and that the ECB rate was fetched again and is unchanged.",
+      "evidence": "The pages published until 3 December gave the 26 alone. The release check of the rollout edition verified 51 reserved stories. The series still gives 1.0957 for 27 November.",
+      "id": "231cd7ad66d96b8282ad",
+      "source": "https://uncanny.news/stories/how-we-choose-story-images/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The 4 December note says the update and three corrections were labelled 29 November without saying that they first appeared on 3 December, and that both editions published on 29 November still carried the earlier wording.",
+      "evidence": "The page first served on 3 December has these four labels. Exactly two editions were activated on 29 November, at 13:09 and 13:13 UTC, and in both the report has the first text, with no update and no correction.",
+      "id": "f56ca416d082530bcbdf",
+      "source": "https://uncanny.news/stories/how-we-choose-story-images/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The 4 December note says: \"Their labels were changed on 4 December 2026 to give both dates.\"",
+      "evidence": "The edition activated on 4 December at 18:03 UTC is the first in which the update and the three notes give both the writing date and the publication date. The sentence now names that day, so it can no longer be read as 29 November. The earlier finding is resolved.",
+      "id": "68b21822ccc1c88d8db1",
+      "source": "https://uncanny.news/stories/how-we-choose-story-images/",
+      "verdict": "supported"
+    },
+    {
+      "claim": null,
+      "evidence": "The page of 3 December has neither. The page first served on 4 December has the time in the count section and names the reservation records in the opening and in the closing note.",
+      "id": "5579cdb6b10806894818",
+      "source": "https://uncanny.news/stories/how-we-choose-story-images/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Three notes were headed 29 November and that day stood in the line of correction dates, although readers first saw them on 3 December; they now carry the publication date and say when they were written.",
+      "evidence": "The page served on 24 December shows three entries headed 29 Nov 2026 and that date in the line of corrections. They were first served on 3 December. The new text dates them 3 December and names 29 November as the writing date.",
+      "id": "29fd234d85a6105a8df9",
+      "source": "https://uncanny.news/stories/how-we-choose-story-images/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The 4 December note was right that the labels gave both dates, but since a layout change on 11 December the headings had shown only the first date.",
+      "evidence": "From 4 December each of the notes opened with both dates. The edition activated on 11 December at 16:46 UTC moved them into a list whose headings show 29 November only, and every later edition up to 24 December has the same form.",
+      "id": "ac32fadd70bbc94da456",
+      "source": "https://uncanny.news/stories/how-we-choose-story-images/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The 25 December note says: \"The note now says that the labels were changed on 4 December.\"",
+      "evidence": "The 4 December note now contains the sentence \"Their labels were changed on 4 December 2026 to give both dates.\" The statement about it is therefore right. The earlier finding is resolved.",
+      "id": "9efa8501a3690b81ccc3",
+      "source": "https://uncanny.news/stories/how-we-choose-story-images/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The 25 December note says one of the three notes had claimed that the update at the top said the disclosure allows desk typography for some leads, that only a draft said that, and that the note now describes the change from the version of 28 November.",
+      "evidence": "The note served from 3 December has that claim. The wording stood in the update only in draft revisions of 29 November; no published update had it. The rewritten note compares with the version of 28 November.",
+      "id": "36f6af024f50b377d7db",
+      "source": "https://uncanny.news/stories/how-we-choose-story-images/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The 25 December note says the note on the set-aside stories had claimed that an earlier version did not say which records its counts rest on, although that version pointed to the desk's records in the evidence file.",
+      "evidence": "The note served from 3 December has that claim, and the opening of the first published page points to the desk's records in the evidence file. The note now says this.",
+      "id": "4435fff26192e1f74b2e",
+      "source": "https://uncanny.news/stories/how-we-choose-story-images/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The post was written with AI and its claims were checked against the linked sources, with four named exceptions.",
+      "evidence": "The disclosure says the site's posts are written with AI. The four exceptions name the preparation, rollout, reservation and release records on which those statements rest.",
+      "id": "c16396a56e95eca05554",
+      "source": "https://uncanny.news/legal/ai-disclosure/",
+      "verdict": "supported"
+    }
+  ],
+  "decision": "PASS",
+  "effort": "high",
+  "kind": "review",
+  "model": "Claude Opus 5.6",
+  "publicMarkdownSHA256": "c936d83b922ed34c99793a81a87029cfc9b8dd47497c18d1fb24dd28ee662576",
+  "retractions": {},
+  "role": "Checker",
+  "story": "how-we-choose-story-images",
+  "terms": "CC BY 4.0 for original editorial text and data. Third-party quotations retain their original rights."
+}

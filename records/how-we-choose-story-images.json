@@ -4048,7 +4048,8 @@
     "events/how-we-choose-story-images/0026-review.json",
     "events/how-we-choose-story-images/0027-amendment-live.json",
     "events/how-we-choose-story-images/0028-rewrite.json",
-    "events/how-we-choose-story-images/0029-review.json"
+    "events/how-we-choose-story-images/0029-review.json",
+    "events/how-we-choose-story-images/0030-rewrite.json"
   ],
   "findings": {
     "1186f1193434a4e4321c": {
@@ -4056,6 +4057,8 @@
       "evidence": "No published version said this. From 28 November to 3 December the page had no update at all. The update that first appeared on 3 December already said the typography leads had been replaced. The quoted statement existed only in drafts of 29 November.",
       "flaggedAt": "2026-12-24T06:56:21.710000Z",
       "id": "1186f1193434a4e4321c",
+      "rewrite": "events/how-we-choose-story-images/0030-rewrite.json",
+      "rewrittenAt": "2026-12-24T07:02:09.676000Z",
       "source": "https://uncanny.news/stories/how-we-choose-story-images/",
       "verdict": "not supported"
     },
@@ -4124,6 +4127,8 @@
       "evidence": null,
       "flaggedAt": "2026-12-24T06:56:21.710000Z",
       "id": "a92e8d76ac01c6bb48cd",
+      "rewrite": "events/how-we-choose-story-images/0030-rewrite.json",
+      "rewrittenAt": "2026-12-24T07:02:09.676000Z",
       "source": "https://uncanny.news/stories/how-we-choose-story-images/",
       "verdict": "partly"
     },
@@ -4166,7 +4171,12 @@
   "publishedDate": "2026-11-28",
   "sources": [
     "https://uncanny.news/legal/ai-disclosure/",
-    "https://uncanny.news/process/snapshots/how-we-make-our-images-evidence.json"
+    "https://uncanny.news/process/snapshots/how-we-make-our-images-evidence.json",
+    "https://uncanny.news/stories/how-we-choose-story-images/",
+    "https://raw.githubusercontent.com/andxblink/uncanny-news-record/main/releases/main-75.json",
+    "https://raw.githubusercontent.com/andxblink/uncanny-news-record/main/releases/main-92.json",
+    "https://raw.githubusercontent.com/andxblink/uncanny-news-record/main/releases/main-96.json",
+    "https://raw.githubusercontent.com/andxblink/uncanny-news-record/main/releases/main-117.json"
   ],
   "writer": "Claude Opus 5.6",
   "writerEffort": "medium"

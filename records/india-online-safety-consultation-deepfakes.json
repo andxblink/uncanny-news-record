@@ -269,7 +269,8 @@
   "checkerEffort": "high",
   "events": [
     "events/india-online-safety-consultation-deepfakes/0001-draft.json",
-    "events/india-online-safety-consultation-deepfakes/0002-review.json"
+    "events/india-online-safety-consultation-deepfakes/0002-review.json",
+    "events/india-online-safety-consultation-deepfakes/0003-rewrite.json"
   ],
   "findings": {
     "12edcd735f778b2eb088": {
@@ -277,6 +278,8 @@
       "evidence": "The article says this of online sexual and other harms in general, not of deepfakes. In this deepfake section, \"also\" reads as a deepfake proposal. For deepfakes the article mentions a definition, punishments and provider responsibility, and for false and manipulated information it reports an investigation before removal. The sentence should state the general scope.",
       "flaggedAt": "2026-12-24T12:27:15.459000Z",
       "id": "12edcd735f778b2eb088",
+      "rewrite": "events/india-online-safety-consultation-deepfakes/0003-rewrite.json",
+      "rewrittenAt": "2026-12-24T12:30:11.633000Z",
       "source": "https://www.tribuneindia.com/news/india/indian-government-proposes-criminal-proceedings-for-online-sexual-and-other-harms-invites-public-opinion/",
       "verdict": "partly"
     },
@@ -285,6 +288,8 @@
       "evidence": "The alt text, date, credit, licence and crop note match the file page. The picture does not meet the editorial line for stories that cover intimate-image abuse, which calls for abstract visuals such as law, courtrooms, documents or screens. This is a recognisable portrait of a person.",
       "flaggedAt": "2026-12-24T12:27:15.459000Z",
       "id": "6ea267aa942a1357dd3f",
+      "rewrite": "events/india-online-safety-consultation-deepfakes/0003-rewrite.json",
+      "rewrittenAt": "2026-12-24T12:30:11.633000Z",
       "source": "https://commons.wikimedia.org/wiki/File:Ashwini_Vaishnaw_assumed_charge_as_the_Minister_of_Railways_at_Rail_Bhavan.jpg",
       "verdict": "partly"
     },
@@ -293,6 +298,8 @@
       "evidence": "The story also relies on press accounts of what the paper contains: ANI on the request for definitions, and The Tribune on the paper defining deepfakes and proposing criminal proceedings and removal. The sentence should name press reports about the paper as well as about the minister's remarks.",
       "flaggedAt": "2026-12-24T12:27:15.459000Z",
       "id": "d43d623400dcf790e5dc",
+      "rewrite": "events/india-online-safety-consultation-deepfakes/0003-rewrite.json",
+      "rewrittenAt": "2026-12-24T12:30:11.633000Z",
       "source": "https://www.tribuneindia.com/news/india/indian-government-proposes-criminal-proceedings-for-online-sexual-and-other-harms-invites-public-opinion/",
       "verdict": "partly"
     }
@@ -301,11 +308,7 @@
   "publishedDate": "2026-12-25",
   "sources": [
     "https://innovateindia.mygov.in/online-safety/",
-    "https://newsonair.gov.in/govt-unveils-consultation-paper-aimed-at-protecting-citizens-from-various-forms-of-online-harm/",
-    "https://www.tribuneindia.com/news/india/indian-government-proposes-criminal-proceedings-for-online-sexual-and-other-harms-invites-public-opinion/",
-    "https://newsable.asianetnews.com/business/government-seeks-public-input-to-define-cyber-harassment-and-deepfakes-articleshow-heh8xn7",
-    "https://www.storyboard18.com/digital/vaishnaw-urges-broader-approach-to-online-harms-and-platform-accountability-ws-l-117464.htm",
-    "https://www.storyboard18.com/digital/centre-starts-consultations-on-online-safety-and-digital-threats-ws-l-117461.htm"
+    "https://www.tribuneindia.com/news/india/indian-government-proposes-criminal-proceedings-for-online-sexual-and-other-harms-invites-public-opinion/"
   ],
   "writer": "Claude Opus 5.6",
   "writerEffort": "medium"

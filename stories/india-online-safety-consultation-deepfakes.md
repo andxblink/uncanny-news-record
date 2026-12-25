@@ -1,12 +1,12 @@
 # India asks the public how to define deepfakes in an online safety consultation
 
-India's IT ministry is taking comments until 31 January 2027 on a paper that covers deepfakes and online impersonation. Nothing has been decided.
+India's IT ministry is taking comments until 31 January 2027 on a consultation paper that covers deepfakes and online impersonation.
 
 India's electronics and IT minister, Ashwini Vaishnaw, [presented a consultation paper on online safety](https://newsonair.gov.in/govt-unveils-consultation-paper-aimed-at-protecting-citizens-from-various-forms-of-online-harm/) in New Delhi on 24 December 2026. Deepfakes, meaning realistic fake images, video or audio of people, are among its subjects. The ministry is [taking comments until 31 January 2027](https://innovateindia.mygov.in/online-safety/).
 
 A consultation paper asks for views. It is not a bill and creates no duty or penalty. The ministry's page says the open question is "whether a dedicated statutory framework is needed", in other words whether India should have a separate law on online safety.
 
-We could not open the paper itself. On 24 December the link to it on the consultation page led nowhere, and we found no other copy. This story relies on that page and on press reports of what the minister said.
+We could not open the paper itself. On 24 December the link to it on the consultation page led nowhere, and we found no other copy. What we write about the consultation rests on that page, on press reports of what the minister said, and on press reports of what the paper contains.
 
 ## What counts as a deepfake
 
@@ -14,7 +14,9 @@ The news agency ANI reports that the paper [seeks public suggestions on how to d
 
 According to the trade publication Storyboard18, Vaishnaw said that [routine editing, or using AI in good faith to make a video, should not count](https://www.storyboard18.com/digital/vaishnaw-urges-broader-approach-to-online-harms-and-platform-accountability-ws-l-117464.htm). For malicious deepfakes, he called for immediate removal and criminal punishment of the people who make and spread them. The public broadcaster's news service reports that he wants [all online services, including messaging apps](https://newsonair.gov.in/govt-unveils-consultation-paper-aimed-at-protecting-citizens-from-various-forms-of-online-harm/), to act as soon as a deepfake comes to their notice.
 
-Those are the minister's statements. The Tribune writes that the paper itself also [proposes criminal proceedings against offenders and immediate removal by online services](https://www.tribuneindia.com/news/india/indian-government-proposes-criminal-proceedings-for-online-sexual-and-other-harms-invites-public-opinion/). These remain proposals open for comment. The reports we read give no prison terms, fines or removal deadlines.
+Those are the minister's statements. On the paper itself, The Tribune writes that it [proposes criminal proceedings against offenders and immediate removal by online services](https://www.tribuneindia.com/news/india/indian-government-proposes-criminal-proceedings-for-online-sexual-and-other-harms-invites-public-opinion/) for online sexual and other harms in general. That sentence does not name deepfakes. On cyber harassment, online impersonation and deepfakes, the newspaper says that the paper defines them and proposes punishments and responsibility for online services. For false and manipulated information that harms individuals or prejudices India's security, among other interests, it reports that a service should investigate first and then remove the material.
+
+These remain proposals open for comment. The reports we read give no prison terms, fines or removal deadlines.
 
 ## Impersonation is treated separately
 

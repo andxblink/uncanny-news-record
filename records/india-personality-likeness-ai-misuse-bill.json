@@ -317,7 +317,8 @@
   "checkerEffort": "high",
   "events": [
     "events/india-personality-likeness-ai-misuse-bill/0001-draft.json",
-    "events/india-personality-likeness-ai-misuse-bill/0002-review.json"
+    "events/india-personality-likeness-ai-misuse-bill/0002-review.json",
+    "events/india-personality-likeness-ai-misuse-bill/0003-rewrite.json"
   ],
   "findings": {
     "ef6b43c0b0e5b4d393ab": {
@@ -325,6 +326,8 @@
       "evidence": "The prior consent rule and the ban on creating and sharing are correct. The threshold is not. Clause 3(1)(a) requires the imitation to be realistically indistinguishable, and clause 2(1)(k) defines that as an ordinary and reasonable person being likely to believe that it depicts the real individual, in the absence of disclosure. \"Could be taken\" describes a mere possibility and so gives the ban a wider reach than the bill. The same sentence uses \"likely\" only for the second case, which suggests a difference in threshold that the bill does not make.",
       "flaggedAt": "2026-12-24T18:16:21.698000Z",
       "id": "ef6b43c0b0e5b4d393ab",
+      "rewrite": "events/india-personality-likeness-ai-misuse-bill/0003-rewrite.json",
+      "rewrittenAt": "2026-12-24T18:18:05.280000Z",
       "source": "https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/94%20of%202026%20AS1224202693259PM.pdf?source=legislation",
       "verdict": "partly"
     }
@@ -333,9 +336,9 @@
   "publishedDate": "2026-12-25",
   "sources": [
     "https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/94%20of%202026%20AS1224202693259PM.pdf?source=legislation",
-    "https://sansad.in/api_rs/legislation/getBills?loksabha=18&billName=Personality&house=Lok%20Sabha&page=1&size=30&locale=en",
+    "https://sansad.in/ls/legislation/introduction",
     "https://www.cnbctv18.com/technology/deepfakes-without-consent-could-mean-3-years-in-jail-platforms-face-fines-of-up-to-rs10-crore-20060467.htm",
-    "https://prsindia.org/articles-by-prs-team/fridays-in-parliament-are-graveyard-of-ideas-even-under-modi-govt"
+    "https://prsindia.org/files/parliament/vital_stats/Functioning-17th_Lok_Sabha.pdf"
   ],
   "writer": "Claude Opus 5.6",
   "writerEffort": "medium"

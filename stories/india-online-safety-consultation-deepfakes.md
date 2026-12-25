@@ -47,7 +47,7 @@ The minister went further and called for [serious criminal punishment](https://w
 
 ## Sources
 
-- [Ministry of Electronics and Information Technology, India: Consultation Paper on Online Safety in India (PDF, 2,160 pages, 86 MB)](https://static.mygov.in/innovateindia/2026/12/24/mygov-999999999228200913.pdf), 24 December 2026
+- [Ministry of Electronics and Information Technology, India: Consultation Paper on Online Safety in India (large PDF)](https://static.mygov.in/innovateindia/2026/12/24/mygov-999999999228200913.pdf), 24 December 2026, read in the version of 25 December 2026
 - [MyGov, Government of India: Consultation Paper on Online Safety](https://innovateindia.mygov.in/online-safety/), 24 December 2026
 - [News On AIR: Govt unveils consultation paper aimed at protecting citizens from various forms of online harm](https://newsonair.gov.in/govt-unveils-consultation-paper-aimed-at-protecting-citizens-from-various-forms-of-online-harm/), 24 December 2026
 - [Storyboard18: Govt not responsible for just takedowns, should provide solutions between users and platforms too](https://www.storyboard18.com/digital/vaishnaw-urges-broader-approach-to-online-harms-and-platform-accountability-ws-l-117464.htm), 24 December 2026

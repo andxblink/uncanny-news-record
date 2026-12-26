@@ -285,7 +285,8 @@
   "checkerEffort": "high",
   "events": [
     "events/overwatch-french-voices-recording-hold-ai/0001-draft.json",
-    "events/overwatch-french-voices-recording-hold-ai/0002-review.json"
+    "events/overwatch-french-voices-recording-hold-ai/0002-review.json",
+    "events/overwatch-french-voices-recording-hold-ai/0003-rewrite.json"
   ],
   "findings": {
     "2d08cfbcf5c4d33078aa": {
@@ -293,6 +294,8 @@
       "evidence": "Creator, licence and link match the file page, and the alt text fits: microphone on a tall stand, headphones on the wall, control room window, no person and no legible logo. But the published picture is a clear crop of the original, which also shows loudspeakers, a chair and more of the room, and the credit does not say it was cropped.",
       "flaggedAt": "2026-12-26T12:19:23.210000Z",
       "id": "2d08cfbcf5c4d33078aa",
+      "rewrite": "events/overwatch-french-voices-recording-hold-ai/0003-rewrite.json",
+      "rewrittenAt": "2026-12-26T12:21:02.177000Z",
       "source": "https://commons.wikimedia.org/wiki/File:Tracking_room_of_Supernatural_Sound_(2).jpg",
       "verdict": "partly"
     },
@@ -301,6 +304,8 @@
       "evidence": "The Netflix annex supports this. The second example in the paragraph, the casting Equity warned about, does not: Equity describes one item, AI/LLM Training and Speech Model Usage, in which the voice trains software and creates a recognisable voice model. Training and copy are joined there, so the paragraph's opening does not cover both examples.",
       "flaggedAt": "2026-12-26T12:19:23.210000Z",
       "id": "6288450e605ae670f12c",
+      "rewrite": "events/overwatch-french-voices-recording-hold-ai/0003-rewrite.json",
+      "rewrittenAt": "2026-12-26T12:21:02.177000Z",
       "source": "https://www.equity.org.uk/news/2026/urgent-information-on-a-recent-video-game-casting",
       "verdict": "partly"
     },
@@ -309,6 +314,8 @@
       "evidence": "The training half matches. The first half is firmer than the captions. The speaker wants the clause to protect against cloning, then says permission should be requested and each actor is free to choose, although in general they do not want to give it. That is protection with a consent requirement, not a flat demand for no copies, and the story's own body says so.",
       "flaggedAt": "2026-12-26T12:19:23.210000Z",
       "id": "e77218616687d314f130",
+      "rewrite": "events/overwatch-french-voices-recording-hold-ai/0003-rewrite.json",
+      "rewrittenAt": "2026-12-26T12:21:02.177000Z",
       "source": "https://www.dailymotion.com/video/xc6ds8i",
       "verdict": "partly"
     }
@@ -316,11 +323,10 @@
   "originalDate": "2026-12-21",
   "publishedDate": "2026-12-27",
   "sources": [
-    "https://www.bsmart.fr/emissions/play-smart",
     "https://www.dailymotion.com/video/xc6ds8i",
-    "https://us.forums.blizzard.com/en/overwatch/t/what-is-the-current-situation-regarding-the-french-version/1001044",
-    "https://sfa-cgt.fr/presse/2234",
-    "https://www.voiceoverherald.com/overwatch-french-voice-actors-pause-recording-ai-cloning-dva/"
+    "https://www.voiceoverherald.com/overwatch-french-voice-actors-pause-recording-ai-cloning-dva/",
+    "https://www.equity.org.uk/news/2026/urgent-information-on-a-recent-video-game-casting",
+    "https://www.bffs.de/wp-content/blogs.dir/42/files/2026/11/BFFS_Netflix-KI-Anlage_Synchronschauspiel.pdf"
   ],
   "writer": "Claude Opus 5.6",
   "writerEffort": "medium"

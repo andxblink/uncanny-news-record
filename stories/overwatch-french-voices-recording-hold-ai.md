@@ -1,10 +1,10 @@
 # A French voice actor says Overwatch recording is partly on hold over AI terms
 
-On the B Smart programme Play Smart, the actors' side asked for two protections: no copies of their voices and no AI training on their recordings.
+On the B Smart programme Play Smart, the actors' side asked for two protections: consent before voice cloning and no AI training on their recordings.
 
 Recording of French voices for the video game Overwatch is partly on hold because of a contract dispute over AI, according to a voice actor on French television. The statement came in the 21 December edition of [Play Smart, a games programme on the business channel B Smart](https://www.bsmart.fr/emissions/play-smart).
 
-The programme page names two voice actors as guests, Adeline Chetail and Geneviève Doang. We worked from the automatic French captions on [the broadcaster's video](https://www.dailymotion.com/video/xc6ds8i), which do not show who is speaking. We therefore paraphrase, and do not say which of the two made the statement.
+The programme page names two voice actors as guests, Adeline Chetail and Geneviève Doang. We worked from the automatic French captions on [the broadcaster's video](https://www.dailymotion.com/video/xc6ds8i), which do not show who is speaking. We therefore paraphrase, and do not say which of the two made the statement. The trade site [Voice Over Herald](https://www.voiceoverherald.com/overwatch-french-voice-actors-pause-recording-ai-cloning-dva/) attributes it to Doang.
 
 ## Two separate demands
 
@@ -34,7 +34,7 @@ That clause ties the need for consent to the performer's "unique and recognisabl
 
 ## Other contracts
 
-Copies and training are also treated separately elsewhere. [Netflix's German dubbing deal](https://uncanny.news/stories/netflix-german-dubbing-ai-voice-consent) requires separate consent for a digital copy of a voice, while another clause has actors consent to the use of their recordings for work with AI systems. In Britain, the union Equity [warned about a video game casting](https://uncanny.news/stories/equity-galaxy-video-game-voice-likeness-rights) whose terms, it said, included AI training.
+Other terms handle copies and training in different ways. [Netflix's German dubbing deal](https://uncanny.news/stories/netflix-german-dubbing-ai-voice-consent) requires separate consent for a digital copy of a voice, while another clause has actors consent to the use of their recordings for work with AI systems. In Britain, the union Equity [warned about a video game casting](https://uncanny.news/stories/equity-galaxy-video-game-voice-likeness-rights) in which, it said, one item covered both: a performer's voice would be used to train AI software and to create a voice model the performer would likely recognise.
 
 ## What is not known
 

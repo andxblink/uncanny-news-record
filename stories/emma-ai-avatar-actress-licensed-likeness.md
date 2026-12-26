@@ -1,6 +1,6 @@
-# Actress who licensed her face for AI avatar Emma asked for off-limits topics
+# Actress behind AI avatar Emma asked for politics and religion to be off-limits
 
-Courtney Goffney licensed her face and voice to Nuance Labs for the avatar Emma. She says she had politics and religion ruled out.
+Courtney Goffney, who licensed her face and voice to Nuance Labs for the avatar Emma, says she had politics and religion ruled out.
 
 Emma is an AI avatar that talks with people face to face on a screen. Her face and voice come from a real actress, Courtney Goffney, who licensed them to the company Nuance Labs. In a Washington Post interview published on 26 December, which we read [on Yahoo](https://www.yahoo.com/lifestyle/family-relationships/articles/she-sold-her-likeness-ai-110000715.html), Goffney describes the limits she asked for.
 
@@ -20,7 +20,7 @@ An avatar that visibly resembles a Black woman but will not discuss race has dra
 
 ## What the company says
 
-That article, dated 9 November, confirms that Emma's face and voice are licensed from an actress, without naming her. It lists the company's own rules for the product:
+That article, dated 9 November, confirms that Emma's face and voice are licensed from an actress, without naming her. The company's own rules for the product include:
 
 - Emma never claims to be human.
 - Video delivered through the API, the connection other developers use to build with the technology, carries a visible watermark.

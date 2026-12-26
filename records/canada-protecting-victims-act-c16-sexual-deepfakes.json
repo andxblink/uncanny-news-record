@@ -1,7 +1,267 @@
 {
-  "assessments": [],
+  "assessments": [
+    {
+      "checkedAt": "2026-12-10T16:45:11.808000Z",
+      "claim": "Canada's Criminal Code now covers sexual deepfakes shared without consent.",
+      "evidence": "The current section 162.1 defines an intimate image to include an AI or electronically made depiction of an identifiable person likely to be mistaken for a real recording, and makes sharing it without consent an offence. The title is factual and not sensational.",
+      "id": "5799c9038a236c73959b",
+      "source": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-162.1.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:45:11.808000Z",
+      "claim": "Bill C-16 extends Canada's intimate-image offence to realistic AI-made depictions and makes threatening to share them a crime; in force since 18 July 2026.",
+      "evidence": "Section 15 of the enacted bill adds the new definition covering depictions made by any electronic means including AI that are likely to be mistaken for a recording, and adds a threat offence in subsection 162.1(1.1). Section 205 brings these provisions into force on the 30th day after royal assent on 18 June 2026, which is 18 July 2026.",
+      "id": "746eca4f51f7cdecc406",
+      "source": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-16/royal-assent",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:45:11.808000Z",
+      "claim": "The prospective Berlin publication date is 10 December 2026.",
+      "evidence": "The story's frontmatter sets the publication date to 10 December 2026, matching the planned Berlin publication day; the process page states that a story's publication date follows its byline.",
+      "id": "4afab21fd2b1c55d7222",
+      "source": "https://uncanny.news/process/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:45:11.808000Z",
+      "claim": "The original date of the news is 18 June 2026, the day Bill C-16 received royal assent.",
+      "evidence": "LEGISinfo states that the bill received royal assent on Thursday, June 18, 2026.",
+      "id": "48bfe2805e5519ef2619",
+      "source": "https://www.parl.ca/legisinfo/en/bill/45-1/C-16",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:45:11.808000Z",
+      "claim": "The Protecting Victims Act, Bill C-16, received royal assent on 18 June 2026 and became Statutes of Canada 2026, chapter 19.",
+      "evidence": "The royal assent text is headed Chapter 19 and records assent on 18 June 2026. The Justice Canada backgrounder names the bill the Protecting Victims Act.",
+      "id": "44aeeb578a0758fe67eb",
+      "source": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-16/royal-assent",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:45:11.808000Z",
+      "claim": "Section 162.1 has carried the new wording since 18 July 2026.",
+      "evidence": "The consolidated section shows the new wording with the amending citation 2026, c. 19, s. 15, and the archived earlier version is dated as in force until 17 July 2026. The act's coming-into-force clause sets the 30th day after royal assent.",
+      "id": "eac1f19edcd5afea671a",
+      "source": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-162.1.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:45:11.808000Z",
+      "claim": "Since 2015, section 162.1 has made it a crime to publish, distribute, transmit, sell, make available or advertise an intimate image without consent.",
+      "evidence": "The archived version of section 162.1 runs from 9 March 2015 and lists exactly those six acts done without the depicted person's consent.",
+      "id": "be4a45bf38d64fd77a02",
+      "source": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-162.1-20150309.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:45:11.808000Z",
+      "claim": "Until 17 July 2026 the earlier version defined an intimate image only as a visual recording made where the person had a reasonable expectation of privacy.",
+      "evidence": "The earlier version, valid from 9 March 2015 to 17 July 2026, defines an intimate image solely as a visual recording made in circumstances giving rise to a reasonable expectation of privacy that the person retains.",
+      "id": "331b5024da86c7328026",
+      "source": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-162.1-20150309.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:45:11.808000Z",
+      "claim": "Justice Canada's background page says the offence \"does not apply to sexual deepfakes.\"",
+      "evidence": "The backgrounder's table describes the previous law and states that the offence does not apply to sexual deepfakes, using those words.",
+      "id": "986d90eb4fce43d6c2f0",
+      "source": "https://www.justice.gc.ca/eng/csj-sjc/pl/c16/index.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:45:11.808000Z",
+      "claim": "The enacted text adds a visual representation made by electronic or mechanical means, including AI software, showing an identifiable person depicted as nude, nearly nude, exposing their sexual organs or engaged in explicit sexual activity, if likely to be mistaken for a visual recording of that person.",
+      "evidence": "New paragraph 162.1(2)(b) in section 15 of the enacted bill contains this wording, and the quoted fragments match the text exactly.",
+      "id": "66b826a9335854b7c0ce",
+      "source": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-16/royal-assent",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:45:11.808000Z",
+      "claim": "Subsection 162.1(1.1) adds an offence of threatening to share an intimate image, with intent to intimidate or to be taken seriously, knowing the person would not consent or being reckless about it.",
+      "evidence": "Subsection 162.1(1.1) contains these elements, applying to each of the six listed acts.",
+      "id": "ab0ca201bdbfef7909c4",
+      "source": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-162.1.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:45:11.808000Z",
+      "claim": "Because the definition now includes deepfakes, the threat offence covers them too.",
+      "evidence": "The backgrounder says the new law makes it illegal to threaten to distribute intimate images, including sexual deepfakes. The threat offence also uses the section's single intimate image definition.",
+      "id": "b8c6e2a7f8420172701e",
+      "source": "https://www.justice.gc.ca/eng/csj-sjc/pl/c16/index.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:45:11.808000Z",
+      "claim": "Justice Canada says threats to release intimate images form \"part of many sextortion cases\".",
+      "evidence": "The backgrounder says the previous law did not capture threatening to release intimate images, which forms part of many sextortion cases.",
+      "id": "f6103980ce2f57edfdf2",
+      "source": "https://www.justice.gc.ca/eng/csj-sjc/pl/c16/index.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:45:11.808000Z",
+      "claim": "The maximum sentence on indictment for sharing without consent rose from five years to 10 years.",
+      "evidence": "The archived version sets a maximum of five years on indictment and the current section sets 10 years. Justice Canada's backgrounder states the same change.",
+      "id": "bcb9fec898b1f22c3cd2",
+      "source": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-162.1.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:45:11.808000Z",
+      "claim": null,
+      "evidence": "Subparagraph 162.1(1)(a)(ii) sets up to 14 years in exactly that case.",
+      "id": "c26f800fcf241b3bb420",
+      "source": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-162.1.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:45:11.808000Z",
+      "claim": "The threat offence carries up to 10 years on indictment, and both offences can also be prosecuted by summary conviction.",
+      "evidence": "Subsection 162.1(1.1)(a) sets up to 10 years on indictment, and paragraphs (1)(b) and (1.1)(b) provide for summary conviction.",
+      "id": "5f2e5d025c3fb22b3206",
+      "source": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-162.1.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:45:11.808000Z",
+      "claim": "A court sentencing under section 162.1 may bar the offender from using the internet except on conditions it sets, under section 162.2 as amended by the act.",
+      "evidence": "Subsection 162.2(1) allows an order prohibiting use of the internet or other digital network unless in accordance with court-set conditions for a 162.1 offence. The section cites 2026, c. 19, s. 16 as an amending provision, matching section 16 of the enacted bill.",
+      "id": "5e527b7e29405bb4b4f7",
+      "source": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-162.2.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:45:11.808000Z",
+      "claim": "Under section 164.1 a judge can order a computer system's custodian to remove illicit material and identify the person who posted it.",
+      "evidence": "Subsection 164.1(1) lets a judge order the custodian to ensure the material is no longer stored and made available and to provide information to identify and locate the poster. The enacted bill's definition of illicit material includes an intimate image linked to a 162.1 offence.",
+      "id": "2dc1632466222f486d9f",
+      "source": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-164.1.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:45:11.808000Z",
+      "claim": "New subsection 164.1(5.1) requires the court to order deletion of an intimate image linked to a 162.1 offence within 48 hours after the order is made.",
+      "evidence": "Subsection 164.1(5.1), cited to 2026, c. 19, s. 19, says the court must order the custodian to delete the material within 48 hours after the order is made.",
+      "id": "4358094e232d5800f51e",
+      "source": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-164.1.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:45:11.808000Z",
+      "claim": "A court can order a person convicted under subsection 162.1(1) to repay a victim's reasonable costs of removing the image from the internet.",
+      "evidence": "Paragraph 738(1)(e) allows restitution, for an offence under subsection 162.1(1), of reasonable, readily ascertainable expenses incurred to remove the intimate image from the internet or other digital network. The story does not claim this rule is new.",
+      "id": "7b62ae71af7e5a8fdf4d",
+      "source": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-738.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:45:11.808000Z",
+      "claim": "Both the takedown and the cost rules are tied to the section 162.1 definition, which now includes deepfakes.",
+      "evidence": "Subsection 164.1(5.1) refers to an intimate image as defined in subsection 162.1(2), and paragraph 738(1)(e) refers to offences under subsection 162.1(1), which uses that definition.",
+      "id": "046120c5440be5bbc1e8",
+      "source": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-164.1.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:45:11.808000Z",
+      "claim": "The definition covers visual depictions only and says nothing about audio, such as a cloned voice.",
+      "evidence": "Both branches of the definition in subsection 162.1(2) speak only of a visual recording or a visual representation; no audio is mentioned.",
+      "id": "0e32a15cabfc260b47ea",
+      "source": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-162.1.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:45:11.808000Z",
+      "claim": "The definition applies only to an identifiable person depicted in the listed ways and only where the depiction is likely to be mistaken for a visual recording of that person.",
+      "evidence": "Paragraph 162.1(2)(b) contains both conditions.",
+      "id": "32184c0f61ba323e4b2f",
+      "source": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-162.1.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:45:11.808000Z",
+      "claim": "The offence targets sharing and threatening to share; making such an image without sharing or threatening is not among the listed acts.",
+      "evidence": "Subsections 162.1(1) and (1.1) list publishing, distributing, transmitting, selling, making available and advertising, and threats to do so; creating an image is not listed.",
+      "id": "228174b06e698237db5e",
+      "source": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-162.1.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:45:11.808000Z",
+      "claim": "The public-good defence in subsection 162.1(3) stays.",
+      "evidence": "Subsection 162.1(3) in the current version keeps the same public-good defence as the 2015 version.",
+      "id": "c661b4b1096a9dba365c",
+      "source": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-162.1.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:45:11.808000Z",
+      "claim": "In these provisions, takedown runs through a court order.",
+      "evidence": "Section 164.1 operates by a judge's order to the custodian on information on oath; the cited provisions set no other takedown route.",
+      "id": "b7470c2467c299463fbd",
+      "source": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-164.1.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:45:11.808000Z",
+      "claim": "Bill C-16's other parts include a new offence of coercive or controlling conduct towards an intimate partner and changes to rules on trial delays and victims' rights.",
+      "evidence": "The enacted bill's summary and text create a coercive or controlling conduct offence, a new Part on unreasonable delay and amendments to the Canadian Victims Bill of Rights.",
+      "id": "2910961b9ebd8245f6d9",
+      "source": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-16/royal-assent",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:45:11.808000Z",
+      "claim": "Quebec's ethics commission has formed an expert committee to recommend measures on malicious deepfakes.",
+      "evidence": "The Commission de l'éthique en science et en technologie announces the formation of an expert committee on malicious deepfakes. The linked uncanny.news story reports its remit to recommend measures to the Quebec government.",
+      "id": "21266e6a09390a277b4b",
+      "source": "https://www.ethique.gouv.qc.ca/actualites/la-cest-annonce-la-formation-dun-comite-dexperts-et-dexpertes-pour-se-pencher-sur-la-question-des-hypertrucages-malveillants/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:45:11.808000Z",
+      "claim": "The UK government is gathering evidence on image-based abuse that current criminal law may miss.",
+      "evidence": "The Ministry of Justice call for evidence, published 2 December 2026 and open until 31 January 2027, seeks to identify online image-based abuse not already covered by the criminal law.",
+      "id": "80a9a308b78f06c4ca20",
+      "source": "https://www.gov.uk/government/calls-for-evidence/online-misogynistic-image-based-abuse",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:45:11.808000Z",
+      "claim": "The lead image shows the empty temporary Senate chamber in Ottawa seen from the gallery, with rows of wooden desks on a red carpet and two Canadian flags at the far end.",
+      "evidence": "The image matches the alt: an elevated gallery view over an unoccupied chamber floor with wooden desks, red carpet and two flags beside the thrones; the Commons page identifies it as the temporary chamber in the Senate of Canada Building. It is an abstract institutional image with no bodies or identifiable faces.",
+      "id": "39c139bf6a7a422a4c18",
+      "source": "https://commons.wikimedia.org/wiki/File:Senate_of_Canada_temporary_chamber,_2019.jpg",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:45:11.808000Z",
+      "claim": "The image is a photo by Kelvin Chan, licensed CC BY-SA 4.0, via Wikimedia Commons.",
+      "evidence": "The Commons file page names Kelvin Chan as author and licenses the file under CC BY-SA 4.0.",
+      "id": "6ec4e6b657b120d55794",
+      "source": "https://commons.wikimedia.org/wiki/File:Senate_of_Canada_temporary_chamber,_2019.jpg",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-10T16:45:11.808000Z",
+      "claim": "The story contains no explicit description, no salacious wording, names no victim and makes no claim about which groups are affected; it states what the law does, whom it protects, penalties, takedown, redress and gaps.",
+      "evidence": "The story uses only the statute's own neutral definition wording, names no individual and makes no gender or group claim. Protection of the identifiable depicted person, penalties, the 48-hour court takedown, removal-cost restitution and gaps are all covered and match the official text.",
+      "id": "4f60552786c1550f51f3",
+      "source": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-162.1.html",
+      "verdict": "supported"
+    }
+  ],
+  "checker": "Claude Opus 5.5",
+  "checkerEffort": "high",
   "events": [
-    "events/canada-protecting-victims-act-c16-sexual-deepfakes/0001-draft.json"
+    "events/canada-protecting-victims-act-c16-sexual-deepfakes/0001-draft.json",
+    "events/canada-protecting-victims-act-c16-sexual-deepfakes/0002-review.json"
   ],
   "findings": {},
   "originalDate": "2026-06-18",

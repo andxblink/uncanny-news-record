@@ -7067,7 +7067,8 @@
     "events/how-we-redrew-moris-uncanny-valley-graph/0037-review.json",
     "events/how-we-redrew-moris-uncanny-valley-graph/0038-amendment-live.json",
     "events/how-we-redrew-moris-uncanny-valley-graph/0039-rewrite.json",
-    "events/how-we-redrew-moris-uncanny-valley-graph/0040-review.json"
+    "events/how-we-redrew-moris-uncanny-valley-graph/0040-review.json",
+    "events/how-we-redrew-moris-uncanny-valley-graph/0041-rewrite.json"
   ],
   "findings": {
     "35bec425e11910dd7137": {
@@ -7075,6 +7076,8 @@
       "evidence": "Making is recorded for all six versions. Checking is recorded for v05 to v08 and for v10, by opened files or the desk’s own report. For v09 the logs show the enlarged files being made and only the phone-size chart being opened, and the desk’s v09 message mentions no 400% check.",
       "flaggedAt": "2026-12-26T02:21:14.255000Z",
       "id": "35bec425e11910dd7137",
+      "rewrite": "events/how-we-redrew-moris-uncanny-valley-graph/0041-rewrite.json",
+      "rewrittenAt": "2026-12-26T02:23:45.053000Z",
       "source": "https://uncanny.news/process/snapshots/mori/source-chronicle.json",
       "verdict": "partly"
     },
@@ -7133,6 +7136,8 @@
       "evidence": "The operator’s whole message is that it still looks unclean. It has no image and names neither the line nor any other part of the chart. That the line was meant is Lead’s reading. Six minutes later the operator used the same word for the lines to the labels, which v05 also had. The v05 section correctly writes “called it”.",
       "flaggedAt": "2026-12-26T02:21:14.255000Z",
       "id": "a4e4b1348aa0958dda5d",
+      "rewrite": "events/how-we-redrew-moris-uncanny-valley-graph/0041-rewrite.json",
+      "rewrittenAt": "2026-12-26T02:23:45.053000Z",
       "source": "https://uncanny.news/process/snapshots/mori/source-chronicle.json",
       "verdict": "partly"
     },

@@ -261,20 +261,26 @@
   "checkerEffort": "high",
   "events": [
     "events/canada-protecting-victims-act-c16-sexual-deepfakes/0001-draft.json",
-    "events/canada-protecting-victims-act-c16-sexual-deepfakes/0002-review.json"
+    "events/canada-protecting-victims-act-c16-sexual-deepfakes/0002-review.json",
+    "events/canada-protecting-victims-act-c16-sexual-deepfakes/0003-rewrite.json"
   ],
   "findings": {},
   "originalDate": "2026-06-18",
-  "publishedDate": "2026-12-10",
+  "publishedDate": "2026-12-27",
   "sources": [
     "https://www.parl.ca/legisinfo/en/bill/45-1/C-16",
     "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-16/royal-assent",
     "https://www.justice.gc.ca/eng/csj-sjc/pl/c16/index.html",
-    "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-162.1.html",
-    "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-162.1-20150309.html",
-    "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-164.1.html",
-    "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-738.html"
+    "https://web.archive.org/web/20261205090652/https://laws-lois.justice.gc.ca/eng/acts/C-46/section-162.1.html",
+    "https://web.archive.org/web/20261122133004/https://laws-lois.justice.gc.ca/eng/acts/c-46/section-163.1.html",
+    "https://web.archive.org/web/20261206223550/https://laws-lois.justice.gc.ca/eng/acts/C-46/section-164.1.html",
+    "https://web.archive.org/web/20260616025849/https://laws-lois.justice.gc.ca/eng/acts/c-46/section-738.html",
+    "https://raw.githubusercontent.com/justicecanada/laws-lois-xml/main/eng/acts/C-46.xml",
+    "https://web.archive.org/web/20261208234232/https://laws-lois.justice.gc.ca/eng/acts/C-46/section-787.html",
+    "https://www.cbc.ca/news/canada/nova-scotia/ai-deepfakes-new-canadian-law-intimate-images-criminal-code-9.7249071",
+    "https://www.parl.ca/legisinfo/en/bill/45-1/C-34",
+    "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-34/first-reading"
   ],
-  "writer": "Claude Opus 5.5",
+  "writer": "Claude Opus 5.6",
   "writerEffort": "medium"
 }

@@ -1156,7 +1156,8 @@
     "events/overwatch-french-voices-recording-hold-ai/0006-review.json",
     "events/overwatch-french-voices-recording-hold-ai/0007-rewrite.json",
     "events/overwatch-french-voices-recording-hold-ai/0008-review.json",
-    "events/overwatch-french-voices-recording-hold-ai/0009-publication.json"
+    "events/overwatch-french-voices-recording-hold-ai/0009-publication.json",
+    "events/overwatch-french-voices-recording-hold-ai/0010-live-check.json"
   ],
   "findings": {
     "18c37dd2e9cc7c3f49a4": {
@@ -1200,6 +1201,10 @@
       "verdict": "partly"
     }
   },
+  "firstRelease": "main-145",
+  "firstVerifiedUTC": "2026-12-26T23:05:24.723988Z",
+  "latestRelease": "main-145",
+  "latestVerifiedUTC": "2026-12-26T23:05:24.723988Z",
   "originalDate": "2026-12-21",
   "publishedDate": "2026-12-27",
   "sources": [

@@ -1445,7 +1445,8 @@
     "events/mediaset-ai-microdrama-questo-natale/0007-publication.json",
     "events/mediaset-ai-microdrama-questo-natale/0008-live-check.json",
     "events/mediaset-ai-microdrama-questo-natale/0009-rewrite.json",
-    "events/mediaset-ai-microdrama-questo-natale/0010-review.json"
+    "events/mediaset-ai-microdrama-questo-natale/0010-review.json",
+    "events/mediaset-ai-microdrama-questo-natale/0011-rewrite.json"
   ],
   "findings": {
     "00ac579525e8b13d8800": {
@@ -1453,6 +1454,8 @@
       "evidence": "The statement about Mediaset's role is there. The date is not supported by the page as it stands on 26 December: it shows 24 December 2026, 22:00, updated 24 December, 18:29. VD News is dated 23 December, so \"a day earlier\" conflicts with the linked page.",
       "flaggedAt": "2026-12-26T12:16:26.178000Z",
       "id": "00ac579525e8b13d8800",
+      "rewrite": "events/mediaset-ai-microdrama-questo-natale/0011-rewrite.json",
+      "rewrittenAt": "2026-12-26T12:18:05.852000Z",
       "source": "https://www.monza-news.it/news/257904512518/mediaset-la-serie-di-natale-con-l-ia-fa-discutere",
       "verdict": "partly"
     },
@@ -1471,6 +1474,8 @@
       "evidence": "Zeta reports the purchase and carries no statement by Mediaset about it. That and a search of other coverage support \"we found no confirmation by Mediaset\", which is how the body puts it. The note states as a fact that Mediaset has not confirmed it, which is firmer than what was established.",
       "flaggedAt": "2026-12-26T12:16:26.178000Z",
       "id": "54bab2b4294d2f7b4b8a",
+      "rewrite": "events/mediaset-ai-microdrama-questo-natale/0011-rewrite.json",
+      "rewrittenAt": "2026-12-26T12:18:05.852000Z",
       "source": "https://zetaluiss.it/2026/12/26/prompt-si-gira/",
       "verdict": "partly"
     },
@@ -1499,6 +1504,8 @@
       "evidence": "Monza-News is listed as 22 December 2026, but the page now shows 24 December 2026. The other entries match: Zeta 26 December, Il Post and VD News 23 December, DavideMaggio 22 December, Gay.it and Newsroom Italia 21 December, LinkedIn December 2026. All links open the pages they name.",
       "flaggedAt": "2026-12-26T12:16:26.178000Z",
       "id": "87bc8fd046d817bd5f98",
+      "rewrite": "events/mediaset-ai-microdrama-questo-natale/0011-rewrite.json",
+      "rewrittenAt": "2026-12-26T12:18:05.852000Z",
       "source": "https://www.monza-news.it/news/257904512518/mediaset-la-serie-di-natale-con-l-ia-fa-discutere",
       "verdict": "partly"
     }
@@ -1510,13 +1517,9 @@
   "originalDate": "2026-12-21",
   "publishedDate": "2026-12-24",
   "sources": [
-    "https://zetaluiss.it/2026/12/26/prompt-si-gira/",
-    "https://www.ilpost.it/2026/12/23/mediaset-microdrama/",
-    "https://www.vdnews.it/intrattenimento/2026/12/23/news/il-microdrama-di-natale-e-un-triangolo-gay-e-l-ha-fatto-mediaset-con-l-ai-23888241/",
     "https://www.monza-news.it/news/257904512518/mediaset-la-serie-di-natale-con-l-ia-fa-discutere",
-    "https://www.davidemaggio.it/serie-tv/questo-natale-non-mentirmi-il-microdrama-gay-di-mediaset-infinity-usato-e-gia-visto",
-    "https://it.linkedin.com/posts/diegoc-tartaglia_ho-una-cosa-da-raccontarvi-senza-accorgermene-activity-7533886355018235904-Piaq",
-    "https://mediasetinfinity.mediaset.it/microdrama/questonatalenonmentirmi_SE000000002804"
+    "https://www.vdnews.it/intrattenimento/2026/12/23/news/il-microdrama-di-natale-e-un-triangolo-gay-e-l-ha-fatto-mediaset-con-l-ai-23888241/",
+    "https://zetaluiss.it/2026/12/26/prompt-si-gira/"
   ],
   "writer": "Claude Opus 5.6",
   "writerEffort": "medium"

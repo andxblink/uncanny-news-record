@@ -1,9 +1,350 @@
 {
-  "assessments": [],
-  "events": [
-    "events/emma-ai-avatar-actress-licensed-likeness/0001-draft.json"
+  "assessments": [
+    {
+      "checkedAt": "2026-12-26T18:15:13.992000Z",
+      "claim": "Actress who licensed her face to AI avatar Emma asked for off-limits topics",
+      "evidence": "The request for off-limits topics is supported. The licensee is not: the Post says she licensed her face and voice to the company Nuance Labs, which made her the image of its avatar Emma. AfroTech, Newsweek and The Tab also name Nuance Labs as the party that got the licence. The headline names the avatar instead. 'Licensed her face for AI avatar Emma' would match the sources.",
+      "id": "10d15395f0a9aaeade27",
+      "source": "https://www.yahoo.com/lifestyle/family-relationships/articles/she-sold-her-likeness-ai-110000715.html",
+      "verdict": "partly"
+    },
+    {
+      "checkedAt": "2026-12-26T18:15:13.992000Z",
+      "claim": "Courtney Goffney licensed her face and voice to Nuance Labs for the avatar Emma. She says she had politics and religion ruled out.",
+      "evidence": "The Post states the licence of face and voice to Nuance Labs and the avatar Emma. She says she asked for politics and religion to be off-limits and was able to get that off the table.",
+      "id": "66e417609ae8e44ad91c",
+      "source": "https://www.yahoo.com/lifestyle/family-relationships/articles/she-sold-her-likeness-ai-110000715.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-26T18:15:13.992000Z",
+      "claim": "2026-12-27",
+      "evidence": "Planned Berlin release day, taken as given. It is one day after the interview appeared.",
+      "id": "db2519f9405901e287fd",
+      "source": "https://www.yahoo.com/lifestyle/family-relationships/articles/she-sold-her-likeness-ai-110000715.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-26T18:15:13.992000Z",
+      "claim": "2026-12-26",
+      "evidence": "The Yahoo page is stamped 26 December 2026, 11:00 UTC, as published and modified. Its canonical address at the Washington Post carries the same day.",
+      "id": "a760aa120bf9915ab687",
+      "source": "https://www.yahoo.com/lifestyle/family-relationships/articles/she-sold-her-likeness-ai-110000715.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-26T18:15:13.992000Z",
+      "claim": "Emma is an AI avatar that talks with people face to face on a screen; her face and voice come from a real actress, Courtney Goffney, who licensed them to the company Nuance Labs.",
+      "evidence": "The Post describes the avatar and says Goffney licensed her face and voice to Nuance Labs. The company calls Emma an AI persona to meet face to face.",
+      "id": "4f08cadbf30acd0a4f36",
+      "source": "https://www.yahoo.com/lifestyle/family-relationships/articles/she-sold-her-likeness-ai-110000715.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-26T18:15:13.992000Z",
+      "claim": "In a Washington Post interview published on 26 December, read on Yahoo, Goffney describes the limits she asked for.",
+      "evidence": "The page credits The Washington Post and its reporter, is dated 26 December 2026 and contains the interview, including the limits.",
+      "id": "a8685d9bcd2c6de74b2e",
+      "source": "https://www.yahoo.com/lifestyle/family-relationships/articles/she-sold-her-likeness-ai-110000715.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-26T18:15:13.992000Z",
+      "claim": "\"My requests were that certain topics were off-limits - things like politics, religion,\" she told the Post.",
+      "evidence": "Matches word for word. Her sentence continues with other sensitive topics; ending the quotation there does not change the meaning.",
+      "id": "d6110e055db6886b5a87",
+      "source": "https://www.yahoo.com/lifestyle/family-relationships/articles/she-sold-her-likeness-ai-110000715.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-26T18:15:13.992000Z",
+      "claim": "Once that was settled, she said, she was \"good to go\".",
+      "evidence": "She says that once she could get that off the table, she was good to go. The quoted words match.",
+      "id": "f99849ebb290f7eaeae6",
+      "source": "https://www.yahoo.com/lifestyle/family-relationships/articles/she-sold-her-likeness-ai-110000715.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-26T18:15:13.992000Z",
+      "claim": "She worried that some statements by the avatar could hurt society, or hurt her.",
+      "evidence": "She did not want the avatar to be able to say certain things because it could potentially hurt society and could potentially hurt her.",
+      "id": "0b635ad532b9f989cbdb",
+      "source": "https://www.yahoo.com/lifestyle/family-relationships/articles/she-sold-her-likeness-ai-110000715.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-26T18:15:13.992000Z",
+      "claim": "Goffney is an actress and dancer from California.",
+      "evidence": "Newsweek calls her a Californian actress and dancer. The Post says she is an actress from California.",
+      "id": "62276967b89dbe527961",
+      "source": "https://www.newsweek.com/ai-emma-courtney-goffney-viral-nuance-labs-nora-12788135",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-26T18:15:13.992000Z",
+      "claim": "She spoke about her role in an Instagram post that AfroTech reported on 1 December.",
+      "evidence": "The AfroTech article is dated 1 December 2026, quotes her Instagram post and embeds it.",
+      "id": "47621d20a8abca9658b4",
+      "source": "https://afrotech.com/black-woman-behind-ai-persona-emma-speaks-out",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-26T18:15:13.992000Z",
+      "claim": "In it she said that she is being paid and that she did not sell her likeness.",
+      "evidence": "As quoted, she answers yes to being compensated and no to whether she essentially sold her likeness to AI.",
+      "id": "b540cc570c8ce1a2e24b",
+      "source": "https://afrotech.com/black-woman-behind-ai-persona-emma-speaks-out",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-26T18:15:13.992000Z",
+      "claim": "She called the deal \"a limited license with guardrails around what the avatar can do and discuss\", for specific uses.",
+      "evidence": "The quoted words match, and the sentence before them says the licence is for specific uses.",
+      "id": "b3ff44fec46727efdd22",
+      "source": "https://afrotech.com/black-woman-behind-ai-persona-emma-speaks-out",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-26T18:15:13.992000Z",
+      "claim": "That is her account. We found no public copy of the contract, so we cannot say how these limits are worded there.",
+      "evidence": "This is the site's own statement about its search and is worded that way. None of the linked sources publishes or links the contract, and a web search for this check found no copy.",
+      "id": "c1a3f8626fcb39644e94",
+      "source": "https://afrotech.com/black-woman-behind-ai-persona-emma-speaks-out",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-26T18:15:13.992000Z",
+      "claim": "Emma does not discuss race. That, too, was her request, Goffney said in the Instagram post.",
+      "evidence": "AfroTech quotes her saying that the race and religion side was her request and that Emma will not talk about race in conversations. Complex reports the same limit.",
+      "id": "5d87adaf4c5022fbd626",
+      "source": "https://afrotech.com/black-woman-behind-ai-persona-emma-speaks-out",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-26T18:15:13.992000Z",
+      "claim": "Why Emma claims no race",
+      "evidence": "The Tab quotes Emma saying that she is an AI and does not have a race.",
+      "id": "55a8b12956bd41ec9e25",
+      "source": "https://thetab.com/2026/12/09/actress-behind-ai-emma-reveals-why-she-wanted-her-digital-double-to-have-no-racial-identity",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-26T18:15:13.992000Z",
+      "claim": "The Post asked why she wanted no racial identity for an avatar it described as represented as a Black woman.",
+      "evidence": "The interviewer's question says she asked for no racial identity even though the avatar is represented as a Black woman, and asks why that mattered to her. The description is the Post's own.",
+      "id": "4b97820d8c5cf130d381",
+      "source": "https://www.yahoo.com/lifestyle/family-relationships/articles/she-sold-her-likeness-ai-110000715.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-26T18:15:13.992000Z",
+      "claim": "Goffney said Emma was not meant to have any of her identifying qualities.",
+      "evidence": "She says she did not want the avatar to have any of her identifying qualities and that race became part of those terms.",
+      "id": "0405165af850f090403f",
+      "source": "https://www.yahoo.com/lifestyle/family-relationships/articles/she-sold-her-likeness-ai-110000715.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-26T18:15:13.992000Z",
+      "claim": "\"Being Black is mine - that's my identity,\" she said.",
+      "evidence": "The words match; only the first letter is capitalised because the quotation starts mid-sentence. It is part of her answer on why race was removed, so the context is kept.",
+      "id": "e62046523f0049dd4872",
+      "source": "https://www.yahoo.com/lifestyle/family-relationships/articles/she-sold-her-likeness-ai-110000715.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-26T18:15:13.992000Z",
+      "claim": "She called Emma a tool that should not have human qualities.",
+      "evidence": "She says the avatar is a tool and should not have the qualities of humans because it is not one.",
+      "id": "727d29a32f51964ffa91",
+      "source": "https://www.yahoo.com/lifestyle/family-relationships/articles/she-sold-her-likeness-ai-110000715.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-26T18:15:13.992000Z",
+      "claim": "An avatar that visibly resembles a Black woman but will not discuss race has drawn criticism, The Tab reported.",
+      "evidence": "The Tab says that the choice to create an AI visibly resembling a Black woman while refusing to discuss race has attracted criticism. The story attributes this and adds no motive or view of its own.",
+      "id": "0704230f9e9089b81705",
+      "source": "https://thetab.com/2026/12/09/actress-behind-ai-emma-reveals-why-she-wanted-her-digital-double-to-have-no-racial-identity",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-26T18:15:13.992000Z",
+      "claim": "Nuance Labs' launch article does not mention race, politics or religion.",
+      "evidence": "A reading and a term search of the full article found none of these subjects. Its listed limits cover other matters.",
+      "id": "b4ef2e3f350d3a746139",
+      "source": "https://www.nuancelabs.ai/research/meet-emma-the-first-nuplex-persona",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-26T18:15:13.992000Z",
+      "claim": "That article, dated 9 November, confirms that Emma's face and voice are licensed from an actress, without naming her.",
+      "evidence": "The page is dated 9 November 2026. Its FAQ says the face and voice are licensed from an actress, and her name appears nowhere.",
+      "id": "f382a5a4d2801072d609",
+      "source": "https://www.nuancelabs.ai/research/meet-emma-the-first-nuplex-persona",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-26T18:15:13.992000Z",
+      "claim": "Emma never claims to be human.",
+      "evidence": "The article states this in its safety section.",
+      "id": "54bea46a08affca1f2f9",
+      "source": "https://www.nuancelabs.ai/research/meet-emma-the-first-nuplex-persona",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-26T18:15:13.992000Z",
+      "claim": "Video delivered through the API, the connection other developers use to build with the technology, carries a visible watermark.",
+      "evidence": "The article says that video served through the API carries a visible watermark and invites developers to build with that API.",
+      "id": "7ef12ca27bedc6ab1dc2",
+      "source": "https://www.nuancelabs.ai/research/meet-emma-the-first-nuplex-persona",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-26T18:15:13.992000Z",
+      "claim": "That service cannot clone real people, and the company says its team will not do so without clear permission.",
+      "evidence": "The article says the Nuplex Beta API cannot clone real people and that its team will not without clear permission. 'That service' refers to the API named in the previous item.",
+      "id": "5d50766c5beadd2d0ea4",
+      "source": "https://www.nuancelabs.ai/research/meet-emma-the-first-nuplex-persona",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-26T18:15:13.992000Z",
+      "claim": "Sexually explicit content is barred.",
+      "evidence": "The article lists no sexually explicit content among its limits.",
+      "id": "0043f0dd2dee3d3d4bef",
+      "source": "https://www.nuancelabs.ai/research/meet-emma-the-first-nuplex-persona",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-26T18:15:13.992000Z",
+      "claim": "These are the company's descriptions, not test results.",
+      "evidence": "The four listed points are stated by the company as rules, with no measurements given for them. The article separately mentions tests for sycophancy, manipulation and emotional reliance, which are not among the four.",
+      "id": "f830d5fc360191c76391",
+      "source": "https://www.nuancelabs.ai/research/meet-emma-the-first-nuplex-persona",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-26T18:15:13.992000Z",
+      "claim": "It says its automatic checks \"will miss things\".",
+      "evidence": "After describing the screening and automated checks, the article says that these checks will miss things. The quoted words match.",
+      "id": "81231d83727e6c960d32",
+      "source": "https://www.nuancelabs.ai/research/meet-emma-the-first-nuplex-persona",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-26T18:15:13.992000Z",
+      "claim": "The acceptable use policy forbids getting an avatar to deny that it is AI, or to speak as a real living person.",
+      "evidence": "The policy bars inducing an avatar to deny being an AI system, and bars inducing it to speak as any real living person, even with that person's consent.",
+      "id": "d11629d487c6a58ed2c5",
+      "source": "https://app.nuancelabs.ai/acceptable-use",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-26T18:15:13.992000Z",
+      "claim": "It also forbids sharing clips in a way that misrepresents the context of what was said.",
+      "evidence": "The policy bars capturing or sharing an interaction in a manner that misrepresents the context in which a statement was made.",
+      "id": "48edae568f6204fd56f4",
+      "source": "https://app.nuancelabs.ai/acceptable-use",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-26T18:15:13.992000Z",
+      "claim": "Clips of Emma have been viewed tens of millions of times, according to the Post.",
+      "evidence": "The Post gives this figure for clips of the avatar, and the story attributes it to the Post.",
+      "id": "d637942a46ed2101f2fb",
+      "source": "https://www.yahoo.com/lifestyle/family-relationships/articles/she-sold-her-likeness-ai-110000715.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-26T18:15:13.992000Z",
+      "claim": "In one, she made garbled sounds and laughed eerily when a user asked her to repeat the letter A 100 times, Complex reported.",
+      "evidence": "Complex describes the viral clip with garbled sounds and eerie laughter after a user asked for the letter A 100 times.",
+      "id": "3baab46b33726f5d29e7",
+      "source": "https://www.complex.com/pop-culture/a/markelibert/courtney-goffney-ai-emma-nuance-labs",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-26T18:15:13.992000Z",
+      "claim": "Goffney told the Post that some people try to get around the guardrails or edit clips. She can only hope, she said, that viewers are informed enough to notice.",
+      "evidence": "She says people sometimes try to get around the guardrails or edit it a certain way, and that she just has to hope people are informed enough to tell.",
+      "id": "2d9a1b44ad8707f91942",
+      "source": "https://www.yahoo.com/lifestyle/family-relationships/articles/she-sold-her-likeness-ai-110000715.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-26T18:15:13.992000Z",
+      "claim": "To Newsweek she stressed that she is \"completely separate\" from Emma.",
+      "evidence": "Newsweek quotes her saying that she, the performer, is very different and completely separate from the avatar.",
+      "id": "ec4e703a35126077ef01",
+      "source": "https://www.newsweek.com/ai-emma-courtney-goffney-viral-nuance-labs-nora-12788135",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-26T18:15:13.992000Z",
+      "claim": "Goffney declined to tell the Post what she was paid.",
+      "evidence": "The Post says she declined to say how much Nuance Labs paid her.",
+      "id": "c9a9088fe555126e9c3c",
+      "source": "https://www.yahoo.com/lifestyle/family-relationships/articles/she-sold-her-likeness-ai-110000715.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-26T18:15:13.992000Z",
+      "claim": "The sources we read do not say how long the licence runs, whether she can withdraw, or what would happen to the avatar if it ended.",
+      "evidence": "All seven listed sources were read for this check. None gives a term, a right to withdraw or a consequence of the licence ending.",
+      "id": "af14b1293bfad28b6910",
+      "source": "https://afrotech.com/black-woman-behind-ai-persona-emma-speaks-out",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-26T18:15:13.992000Z",
+      "claim": "Other systems show some of this. In ByteDance's catalogue of licensed actors, customers see each actor's permitted uses and the date the licence ends.",
+      "evidence": "The live story says that users see the permitted uses, the company the actor belongs to and the date the licence ends on each actor's page.",
+      "id": "e00b897085e686cb2c78",
+      "source": "https://uncanny.news/stories/ark-licensed-actor-likenesses-jet-li",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-26T18:15:13.992000Z",
+      "claim": "The Sources list gives publisher, title and date for seven sources.",
+      "evidence": "All seven links open the pages named. Publishers, titles and dates match, apart from sentence case and a comma in place of a dash in the Post headline. Each source is used in the text.",
+      "id": "87ccf17a0dc3d675ba08",
+      "source": "https://www.yahoo.com/lifestyle/family-relationships/articles/she-sold-her-likeness-ai-110000715.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-26T18:15:13.992000Z",
+      "claim": "The story's statements about Goffney's role, pay, identity and wishes.",
+      "evidence": "She made her role public herself. What the story says about her comes from her own statements or attributed reports. It leaves out her age, relatives and account name, and does not guess at her motives.",
+      "id": "78ec933bcf01e0d35666",
+      "source": "https://www.yahoo.com/lifestyle/family-relationships/articles/she-sold-her-likeness-ai-110000715.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-26T18:15:13.992000Z",
+      "claim": "Photo of an empty studio with a camera on a tall stand, a square light panel and two wooden boxes; credit Marcela Lamaenier / Núcleo Editorial, CC BY 2.0, via Wikimedia Commons; cropped by uncanny.news",
+      "evidence": "The picture shows what the alt text says. Commons names Lamaenier as photographer in the description and Núcleo Editorial as author, under CC BY 2.0. The file is a 1552 by 1164 crop of the 1757 by 1181 original, as the credit notes.",
+      "id": "341a4e526f1af982f98e",
+      "source": "https://commons.wikimedia.org/wiki/File:Est%C3%BAdio_fotogr%C3%A1fico_(17315350385).jpg",
+      "verdict": "supported"
+    }
   ],
-  "findings": {},
+  "checker": "Claude Opus 5.6",
+  "checkerEffort": "high",
+  "events": [
+    "events/emma-ai-avatar-actress-licensed-likeness/0001-draft.json",
+    "events/emma-ai-avatar-actress-licensed-likeness/0002-review.json"
+  ],
+  "findings": {
+    "10d15395f0a9aaeade27": {
+      "claim": "Actress who licensed her face to AI avatar Emma asked for off-limits topics",
+      "evidence": "The request for off-limits topics is supported. The licensee is not: the Post says she licensed her face and voice to the company Nuance Labs, which made her the image of its avatar Emma. AfroTech, Newsweek and The Tab also name Nuance Labs as the party that got the licence. The headline names the avatar instead. 'Licensed her face for AI avatar Emma' would match the sources.",
+      "flaggedAt": "2026-12-26T18:15:13.992000Z",
+      "id": "10d15395f0a9aaeade27",
+      "source": "https://www.yahoo.com/lifestyle/family-relationships/articles/she-sold-her-likeness-ai-110000715.html",
+      "verdict": "partly"
+    }
+  },
   "originalDate": "2026-12-26",
   "publishedDate": "2026-12-27",
   "sources": [

@@ -317,7 +317,8 @@
   "checkerEffort": "high",
   "events": [
     "events/alibaba-happyshrimp-2-singer-voice-imitation/0001-draft.json",
-    "events/alibaba-happyshrimp-2-singer-voice-imitation/0002-review.json"
+    "events/alibaba-happyshrimp-2-singer-voice-imitation/0002-review.json",
+    "events/alibaba-happyshrimp-2-singer-voice-imitation/0003-rewrite.json"
   ],
   "findings": {
     "a0563b62d75110aee616": {
@@ -325,6 +326,8 @@
       "evidence": "Voice and regional accent match. Phrasing does not: the company text names the sound of the voice, the way of singing (chang fa), habits of articulation (yao zi xi guan) and regional accent. None of these is phrasing, meaning how lines are divided and shaped, and the story body does not mention it either. Alibaba's prompt guide uses 'phrasing' (Chinese: duan ju) for something kept from the song recording, while the voice comes from another recording. Singing technique or pronunciation would match.",
       "flaggedAt": "2026-12-26T12:21:06.411000Z",
       "id": "a0563b62d75110aee616",
+      "rewrite": "events/alibaba-happyshrimp-2-singer-voice-imitation/0003-rewrite.json",
+      "rewrittenAt": "2026-12-26T12:23:25.498000Z",
       "source": "https://m.ithome.com/html/1047576.htm",
       "verdict": "partly"
     }
@@ -332,14 +335,10 @@
   "originalDate": "2026-12-25",
   "publishedDate": "2026-12-27",
   "sources": [
-    "https://help.aliyun.com/en/model-studio/happyshrimp-guide",
-    "https://help.aliyun.com/en/model-studio/happyshrimp-music-generation-prompt-guide",
-    "https://terms.alicdn.com/legal-agreement/terms/c_end_product_protocol/20260710134415120/20260710134415120.html",
     "https://m.ithome.com/html/1047576.htm",
-    "https://www.163.com/dy/article/LF0TH0TN0511AQHO.html",
-    "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/",
-    "https://uncanny.news/stories/google-lyria-4-voice-recording-songs/",
-    "https://uncanny.news/stories/china-ai-label-rules-declared-marked-suspected/"
+    "https://help.aliyun.com/en/model-studio/happyshrimp-music-generation-prompt-guide",
+    "https://help.aliyun.com/en/model-studio/happyshrimp-guide",
+    "https://terms.alicdn.com/legal-agreement/terms/c_end_product_protocol/20260710134415120/20260710134415120.html"
   ],
   "writer": "Claude Opus 5.6",
   "writerEffort": "medium"

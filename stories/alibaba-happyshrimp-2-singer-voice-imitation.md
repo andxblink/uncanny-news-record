@@ -1,4 +1,4 @@
-# Alibaba says its new music model can copy a singer's voice, phrasing and accent
+# Alibaba says its new music model can copy a singer's voice, pronunciation and accent
 
 HappyShrimp 2.0 makes songs in a voice taken from a recording. The rules ask for permission, and developers can turn off the spoken AI notice.
 
@@ -10,7 +10,7 @@ That is Alibaba's description. We found no independent test of how closely the c
 
 Alibaba Cloud's [guide for developers](https://help.aliyun.com/en/model-studio/happyshrimp-guide) says users can supply one to three recordings, each between 10 seconds and 10 minutes long. A written instruction says what to take from each: the melody, the voice or the style.
 
-For a voice, a [second guide](https://help.aliyun.com/en/model-studio/happyshrimp-music-generation-prompt-guide) recommends 20 to 30 seconds of clear solo singing or speech. Its example of a cover uses two recordings, a song and a voice sample. The model is told to change only the lead voice and keep the backing track, melody, rhythm and lyrics.
+For a voice, a [second guide](https://help.aliyun.com/en/model-studio/happyshrimp-music-generation-prompt-guide) recommends 20 to 30 seconds of clear solo singing or speech. Its example of a cover uses two recordings, a song and a voice sample. The model is told to change only the lead voice and keep the backing track, melody, rhythm, lyrics, section order and repetitions.
 
 The Chinese technology outlet Machine Heart [tried the model](https://www.163.com/dy/article/LF0TH0TN0511AQHO.html) with a child's voice and a Christmas song. It reported that the tune was kept and the song became livelier. It did not say how close the new voice was to the sample.
 
@@ -36,7 +36,7 @@ In China, version 2.0 runs [on the web and in an Android app](https://m.ithome.c
 
 ## What is not known
 
-The pages we read do not say which recordings the model was trained on, or whether the singers agreed. The Chinese terms say users' uploads may be used for training unless they opt out. We found no public response from singers or record labels.
+The pages we read do not say which recordings the model was trained on, or whether the singers agreed. The Chinese terms say users' uploads may be used for training unless they opt out by e-mail, which does not undo earlier use. We found no public response from singers or record labels.
 
 ## Sources
 

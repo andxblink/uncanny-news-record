@@ -341,7 +341,8 @@
   "checkerEffort": "high",
   "events": [
     "events/netflix-german-dubbing-ai-voice-consent/0001-draft.json",
-    "events/netflix-german-dubbing-ai-voice-consent/0002-review.json"
+    "events/netflix-german-dubbing-ai-voice-consent/0002-review.json",
+    "events/netflix-german-dubbing-ai-voice-consent/0003-rewrite.json"
   ],
   "findings": {
     "7177c800a2bb45d5034e": {
@@ -349,6 +350,8 @@
       "evidence": "The AI systems clause and the consent sentences were there. The scope of the synthetic voice rule was not the same. In 2025 a synthetic voice was one speaking a role for which the actor was not hired. The new annex requires that neither the actor nor any other natural person was hired for the role. The definition the story gives is therefore the new, narrower one, and the consent rule rests on it. The story says the rule was already there and does not mention this change.",
       "flaggedAt": "2026-12-26T06:19:38.895000Z",
       "id": "7177c800a2bb45d5034e",
+      "rewrite": "events/netflix-german-dubbing-ai-voice-consent/0003-rewrite.json",
+      "rewrittenAt": "2026-12-26T06:20:53.797000Z",
       "source": "https://www.bffs.de/wp-content/blogs.dir/42/files/2026/01/20250620_DE_GVR-Ergaenzung_zu_KI_fuer_Synchronschauspiel_FINAL_unterschrieben.pdf",
       "verdict": "partly"
     },
@@ -357,6 +360,8 @@
       "evidence": "The dates that follow are right, and they show the deal is not fresh news. But the words say the terms themselves are not new. The press release calls the agreement new, and the story itself says new terms apply and lists additions such as the fee rule. Only part of the terms continues from 2025. The sentence should say that the deal was announced earlier, not that its terms are old.",
       "flaggedAt": "2026-12-26T06:19:38.895000Z",
       "id": "85a3b2a5b0150f0c9a5b",
+      "rewrite": "events/netflix-german-dubbing-ai-voice-consent/0003-rewrite.json",
+      "rewrittenAt": "2026-12-26T06:20:53.797000Z",
       "source": "https://www.bffs.de/pressemitteilung-bffs-und-netflix-einigen-sich-in-neuer-vereinbarung-auf-verbesserte-folgeverguetungen-fuer-schauspielerinnen-im-deutschen-synchronbereich/",
       "verdict": "partly"
     }

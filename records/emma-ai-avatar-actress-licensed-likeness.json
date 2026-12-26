@@ -1002,7 +1002,8 @@
     "events/emma-ai-avatar-actress-licensed-likeness/0004-review.json",
     "events/emma-ai-avatar-actress-licensed-likeness/0005-rewrite.json",
     "events/emma-ai-avatar-actress-licensed-likeness/0006-review.json",
-    "events/emma-ai-avatar-actress-licensed-likeness/0007-publication.json"
+    "events/emma-ai-avatar-actress-licensed-likeness/0007-publication.json",
+    "events/emma-ai-avatar-actress-licensed-likeness/0008-live-check.json"
   ],
   "findings": {
     "10d15395f0a9aaeade27": {
@@ -1016,6 +1017,10 @@
       "verdict": "partly"
     }
   },
+  "firstRelease": "main-145",
+  "firstVerifiedUTC": "2026-12-26T23:05:24.723988Z",
+  "latestRelease": "main-145",
+  "latestVerifiedUTC": "2026-12-26T23:05:24.723988Z",
   "originalDate": "2026-12-26",
   "publishedDate": "2026-12-27",
   "sources": [

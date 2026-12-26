@@ -1,0 +1,253 @@
+{
+  "at": "2026-12-26T06:21:20.943000Z",
+  "capturedAt": "2026-12-26T06:22:19.725736Z",
+  "claims": [
+    {
+      "claim": "A Japanese city puts an AI double of its mayor on reception duty",
+      "evidence": "The release announces an AI avatar modelled on the mayor that tells visitors where to go, starting on 4 January 2027 on the ground floor of a temporary office. It classes the avatar as a general reception type.",
+      "id": "d73231f67dfad781b71c",
+      "source": "https://www.city.matsudo.chiba.jp/shisei/matsudo_kouhou/pressrelease/R8/20261225.files/20261225houkoku1.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "From 4 January, a talking avatar made from photos of Matsudo's mayor will direct visitors in a temporary city hall. The voice is not his.",
+      "evidence": "The paper says photos of the mayor are used, that the avatar guides people by voice and text, and that the voice is not the mayor's own. The city's release gives 4 January 2027 as the first day of the trial.",
+      "id": "d28b42de52309cdf0fc8",
+      "source": "https://resuka.co.jp/townnews/2026/12/9208/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "pubDate 2026-12-26",
+      "evidence": "The story keeps its first publication day, 26 December 2026, one day after the press conference and the paper's report. The new version is dated by its own note of 27 December.",
+      "id": "17f59a26583bcddce27e",
+      "source": "https://resuka.co.jp/townnews/2026/12/9208/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "originalDate 2026-12-25",
+      "evidence": "The release is dated 25 December of Reiwa 8, which is 2026. The city's page and the paper give the same day for the press conference.",
+      "id": "54a8369c983afff3b862",
+      "source": "https://www.city.matsudo.chiba.jp/shisei/matsudo_kouhou/pressrelease/R8/20261225.files/20261225houkoku1.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The mayor is Takamasa Matsudo; Matsudo is a city in Chiba Prefecture.",
+      "evidence": "The city's page on the mayor gives the name with its reading, Matsudo Takamasa. The city's address is in Chiba Prefecture.",
+      "id": "99a0322fc9cc6d96c725",
+      "source": "https://www.city.matsudo.chiba.jp/shisei/shityoushitu/index.html",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The city showed the press the AI avatar on 25 December 2026, as the local paper Asahi Resuka Plus reports.",
+      "evidence": "The paper says the avatar was shown to reporters at the regular press conference on 25 December. The site describes itself as a local information paper for the Tokatsu area of Chiba.",
+      "id": "366bf4bb592f076aba3b",
+      "source": "https://resuka.co.jp/townnews/2026/12/9208/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The trial runs from 4 January to 31 March 2027, on days the office is open, from 9:00 am to 4:30 pm, the city's press release says.",
+      "evidence": "The release gives the period as Monday 4 January to Wednesday 31 March of Reiwa 9 (2027), on opening days, 9:00 to 16:30.",
+      "id": "08b2479e6a9dfa0faec0",
+      "source": "https://www.city.matsudo.chiba.jp/shisei/matsudo_kouhou/pressrelease/R8/20261225.files/20261225houkoku1.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The avatar appears on an upright screen with a microphone.",
+      "evidence": "The paper says it is shown on a digital sign and that questions are asked through a microphone. Its photo shows a tall upright display with a microphone in front of it.",
+      "id": "f296ba863353143b971d",
+      "source": "https://resuka.co.jp/townnews/2026/12/9208/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Visitors ask a question, and it tells them in speech and text which building and floor they need and which documents to bring.",
+      "evidence": "The paper says that, when asked, it explains by voice and text which building and floor has the right counter and what documents are needed.",
+      "id": "03cd19e8fa1e533c05e7",
+      "source": "https://resuka.co.jp/townnews/2026/12/9208/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Note of 27 December: the release is now online and says the trial is part of the NEC agreement; what the story said before; what was added from the release; the 15 languages are attributed to the paper; the newsletter location was removed.",
+      "evidence": "The city's page, updated 26 December, links the release. Comparing the two versions of the story confirms both earlier statements quoted in the note and each listed addition, the new attribution and the removal. The changes the note does not list are wording and translation labels, not facts.",
+      "id": "c19a0c91b064d5960153",
+      "source": "https://www.city.matsudo.chiba.jp/shisei/matsudo_kouhou/pressrelease/R8/20261225.html",
+      "verdict": "supported"
+    },
+    {
+      "claim": "It uses photos of the mayor, its mouth moves and its eyes blink so that he seems to be speaking, but the voice is not his, the paper says.",
+      "evidence": "The paper says all of this directly: photos of the mayor, moving mouth, blinking, the impression that he is talking, and a voice that is not his.",
+      "id": "f130edf9ab7f151fa16c",
+      "source": "https://resuka.co.jp/townnews/2026/12/9208/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Neither the paper nor the city's press release says where the voice comes from.",
+      "evidence": "The one-page release was read in full and does not mention the origin of the voice. The paper only says that it is not the mayor's.",
+      "id": "5a797c3b6733fbe12a55",
+      "source": "https://www.city.matsudo.chiba.jp/shisei/matsudo_kouhou/pressrelease/R8/20261225.files/20261225houkoku1.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The city calls the avatar DH Matsudo. DH is short for digital human and a play on baseball's designated hitter: a stand-in for the staff.",
+      "evidence": "Note 2 of the release explains DH as short for digital human and, as with the baseball DH, as something that handles the city's counters in place of staff.",
+      "id": "70642d11bbd9cf595ffb",
+      "source": "https://www.city.matsudo.chiba.jp/shisei/matsudo_kouhou/pressrelease/R8/20261225.files/20261225houkoku1.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The city says generative AI builds the answers only from public information, such as its website.",
+      "evidence": "The release says generative AI learns only public information, such as the city's official website, and answers from it.",
+      "id": "d0c41e34d07342235782",
+      "source": "https://www.city.matsudo.chiba.jp/shisei/matsudo_kouhou/pressrelease/R8/20261225.files/20261225houkoku1.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The local paper says the avatar handles 15 languages; the city says support for 15 foreign languages is planned. A QR code on the screen opens the avatar on a phone.",
+      "evidence": "The release says 15 foreign languages are planned and that scanning the QR code on the sign lets people ask by voice from a smartphone. The paper states support for 15 languages as a fact and also describes the QR code.",
+      "id": "292f5dd68ba1855370ab",
+      "source": "https://www.city.matsudo.chiba.jp/shisei/matsudo_kouhou/pressrelease/R8/20261225.files/20261225houkoku1.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The city is moving many of its service counters out of its current city hall because of concerns about earthquake safety, into four temporary sites near Matsudo Station.",
+      "evidence": "The city's guide says it is moving to four temporary offices around Matsudo Station to deal with earthquake-resistance problems in the main and new buildings. Work not covered by the move stays in the present offices. The special newsletter linked there lists the many sections that move.",
+      "id": "61fa94fbe448b186b40c",
+      "source": "https://www.city.matsudo.chiba.jp/shisei/siyuzaisan/karityousha/index.html",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The mayor told reporters that visitors need to be pointed to the right building and floor.",
+      "evidence": "In its report from the press conference, the paper quotes the mayor as saying that the offices are split over four buildings and people must be guided properly to the right building and floor.",
+      "id": "f977070984e63a7a243d",
+      "source": "https://resuka.co.jp/townnews/2026/12/9208/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The avatar will stand on the ground floor of one of them, Kitemite Matsudo.",
+      "evidence": "The release places the trial device, one digital sign, in the shared space on floor 1 of Kitemite Matsudo. In Japan, floor 1 is the ground floor.",
+      "id": "3d1ba4054ce3956e28dd",
+      "source": "https://www.city.matsudo.chiba.jp/shisei/matsudo_kouhou/pressrelease/R8/20261225.files/20261225houkoku1.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Asahi Resuka Plus says it will be the only guide on that floor, with staffed general counters on the fifth and tenth floors.",
+      "evidence": "The paper says general counters with staff are on floors 5 and 10, and that floor 1 has guidance by the AI avatar only.",
+      "id": "19e1f447a0b403726587",
+      "source": "https://resuka.co.jp/townnews/2026/12/9208/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The city's press release also lists a large monitor and a tablet in the fifth-floor waiting area, for presenting and testing the avatar.",
+      "evidence": "The release lists one set of a large monitor and a tablet in the waiting space on floor 5, marked as being for introduction and testing.",
+      "id": "c993d19c7dac6fbbe54c",
+      "source": "https://www.city.matsudo.chiba.jp/shisei/matsudo_kouhou/pressrelease/R8/20261225.files/20261225houkoku1.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "He said he wanted to greet residents himself as head of the city, and to promote its work with AI and digital services.",
+      "evidence": "The paper quotes him as wanting, as the city's top official, to welcome residents, and as wanting to publicise the city's work on generative AI and digital transformation.",
+      "id": "80920138e853a1aed256",
+      "source": "https://resuka.co.jp/townnews/2026/12/9208/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Whether the avatar stays after March, and whether it keeps his face, will depend on how it is used and on survey answers.",
+      "evidence": "The paper says that keeping it from April, or using an avatar other than the mayor, will be decided from usage and survey results.",
+      "id": "d7cde24731a774fdbbee",
+      "source": "https://resuka.co.jp/townnews/2026/12/9208/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Asked where a new resident should register, it named the residents' affairs section on the fifth floor.",
+      "evidence": "The paper's reporter asked about moving to Matsudo, and the avatar pointed to the residents' section on floor 5 of Kitemite Matsudo to file a moving-in notice.",
+      "id": "ce495f8d049f9347205b",
+      "source": "https://resuka.co.jp/townnews/2026/12/9208/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Asked whether the mayor would run in the next election, it replied that he had not published any information about that.",
+      "evidence": "The paper prints the reply: there is no information made public by the mayor himself about standing in the next election.",
+      "id": "69e28589323a1f0cfa3f",
+      "source": "https://resuka.co.jp/townnews/2026/12/9208/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Yes, in small type. A phone screenshot shows a line at the top saying that AI is being used to respond. Under the answer is a second note: \"automatically generated by AI\" (our translation).",
+      "evidence": "The screenshot shows both small Japanese lines. The one at the top says AI is used to respond. The one under the answer means automatic generation by AI. The English quotation is faithful and is now marked as our translation, which settles the earlier finding.",
+      "id": "0ff616cbb57d27b6f05f",
+      "source": "https://resuka.co.jp/wp-content/uploads/2026/12/IMG_9312.png",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The same screenshot says it is powered by Uchi no AI, with the name in Japanese script.",
+      "evidence": "The bottom right corner reads Powered By in English, followed by the product name as written in Japanese: hiragana for Uchi no, then the letters AI.",
+      "id": "b501df6b1963c6268868",
+      "source": "https://resuka.co.jp/wp-content/uploads/2026/12/IMG_9312.png",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Uchi no AI is the name of a customer service product from the Tokyo company JetB, which announced an avatar trial in the town of Nagatoro in March 2026.",
+      "evidence": "JetB, based in Shinjuku, Tokyo, describes Uchi no AI as its conversational AI service for businesses, used for customer service and counter guidance. The page dates the start of the Nagatoro trial, run with the avatar version, to 27 March 2026.",
+      "id": "ecc99e99972f12638280",
+      "source": "https://uchino.ai/information/nagatoro327/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Neither the local paper nor a Sankei report carried by ITmedia names a supplier. The city's press release does not say who built the avatar.",
+      "evidence": "The full texts of both reports name no company behind the avatar. The release names NEC only as partner in the agreement and does not say who made the avatar; its picture shows no maker's name.",
+      "id": "024e7a9b8edfe6f03023",
+      "source": "https://www.itmedia.co.jp/news/article/2612/25/2000004411/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "In January, the city had announced plans to test AI avatar reception under an agreement with the technology company NEC.",
+      "evidence": "The city's paper of 28 January 2026 announces the agreement with NEC and lists an AI avatar reception service among the planned work, marked as a planned trial.",
+      "id": "8014848b5ea9c710bc39",
+      "source": "https://www.city.matsudo.chiba.jp/shisei/matsudo_kouhou/pressrelease/R7/20260128kisyakaiken.files/20260128houkoku_2.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "That paper described the avatar as a 3D model standing in for reception staff, not the mayor.",
+      "evidence": "A note in the January paper says that avatar here means a 3D model acting as the double of reception staff. It does not mention the mayor's likeness.",
+      "id": "64eb82db4d1fddf8f6c4",
+      "source": "https://www.city.matsudo.chiba.jp/shisei/matsudo_kouhou/pressrelease/R7/20260128kisyakaiken.files/20260128houkoku_2.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The December press release says the trial of the mayor's avatar is based on the same agreement, signed on 4 February 2026.",
+      "evidence": "The release says this trial is an initiative based on the city's co-creation agreement with NEC, and note 3 gives 4 February of Reiwa 8 (2026) as the date it was concluded. The January paper uses the same agreement name and planned the signing for that day.",
+      "id": "de13388a5bff5a6a5685",
+      "source": "https://www.city.matsudo.chiba.jp/shisei/matsudo_kouhou/pressrelease/R8/20261225.files/20261225houkoku1.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The sources we read give no cost, no error rate and no rules for how the mayor's likeness may be used.",
+      "evidence": "None of the three appears in the release, the paper's report, the Sankei text or the city's January paper.",
+      "id": "b5db7649949195547a9c",
+      "source": "https://www.city.matsudo.chiba.jp/shisei/matsudo_kouhou/pressrelease/R8/20261225.files/20261225houkoku1.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The eight entries in the source list, with their publishers, titles and dates.",
+      "evidence": "All eight links open the pages they name. The dates match: 25 December for the release and both reports, 26 December for the update of the city's document page, 28 January for the NEC paper and 27 March for JetB. The city guide has no date and is listed without one. The translated ITmedia headline is marked as ours.",
+      "id": "2dda0a21da12bc7bc020",
+      "source": "https://www.city.matsudo.chiba.jp/shisei/matsudo_kouhou/pressrelease/R8/20261225.html",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Photo: front entrance of Matsudo City Hall, three storeys with a small clock tower, blue sky, April 2011. Eurotuber, CC BY-SA 3.0, via Wikimedia Commons. Cropped to 4:3.",
+      "evidence": "The file page names Eurotuber as author, 24 April 2011 as the date and CC BY-SA 3.0 as the licence. The picture shows what the alt text says, and the image used is a 4:3 crop of the wider original.",
+      "id": "33086eb4f9e17ca01a96",
+      "source": "https://commons.wikimedia.org/wiki/File:Matsudo_City_Hall_2.jpg",
+      "verdict": "supported"
+    }
+  ],
+  "decision": "PASS",
+  "effort": "high",
+  "kind": "review",
+  "model": "Claude Opus 5.6",
+  "publicMarkdownSHA256": "1752d1ba34f43fc7f0ad62b65b149934c757f146ed7b8b2c1c114ad08458766f",
+  "retractions": {},
+  "role": "Checker",
+  "story": "matsudo-mayor-ai-avatar-city-hall",
+  "terms": "CC BY 4.0 for original editorial text and data. Third-party quotations retain their original rights."
+}

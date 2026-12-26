@@ -1,0 +1,323 @@
+{
+  "at": "2026-12-26T12:32:08.685000Z",
+  "capturedAt": "2026-12-26T12:33:19.982492Z",
+  "claims": [
+    {
+      "claim": "Alibaba says its new music model can copy a singer's voice, pronunciation and accent",
+      "evidence": "The company text says the model reproduces the sound of a voice and also captures way of singing, habits of articulation and regional accent. The title attributes this to Alibaba.",
+      "id": "a0563b62d75110aee616",
+      "source": "https://m.ithome.com/html/1047576.htm",
+      "verdict": "supported"
+    },
+    {
+      "claim": "HappyShrimp 2.0 makes songs in a voice taken from a recording. The rules ask for permission, and developers can turn off the spoken AI notice.",
+      "evidence": "The guide offers voice references for covers, tells users to obtain authorization for another person's voice, and names a setting that disables the audible sentence at the end of a track.",
+      "id": "6f9f54c9f34a4a842720",
+      "source": "https://help.aliyun.com/en/model-studio/happyshrimp-guide",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The planned Berlin release day is 27 December 2026.",
+      "evidence": "The byline carries 27 December 2026, the planned Berlin release day given for this check.",
+      "id": "46724f5f733fb685589b",
+      "source": "https://uncanny.news/process/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The original date is 25 December 2026.",
+      "evidence": "The report is dated 25 December 2026, 16:52, and says version 2.0 was released that day.",
+      "id": "25a6fb9ecbb2805b54e4",
+      "source": "https://m.ithome.com/html/1047576.htm",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Alibaba has released HappyShrimp 2.0, an AI model that makes songs and can sing them in a voice taken from a recording.",
+      "evidence": "The report says Alibaba's music model released version 2.0 on 25 December, with voice imitation and reference recordings among its main functions.",
+      "id": "61e1952b340197925c85",
+      "source": "https://m.ithome.com/html/1047576.htm",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The company says it copies more than the sound of a voice: it also picks up singing technique, habits of pronunciation and regional accent.",
+      "evidence": "The Chinese text says the function restores the texture of the voice and further captures way of singing, habits of articulation and even regional accent.",
+      "id": "95bc7adf123bc62b2f0c",
+      "source": "https://m.ithome.com/html/1047576.htm",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The result sounds \"as if the person had sung it\" (our translation).",
+      "evidence": "The Chinese phrase says the generated voice sounds as though the person themselves were singing. The translation is faithful and marked as ours.",
+      "id": "5b0399050004010139a4",
+      "source": "https://m.ithome.com/html/1047576.htm",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The company text was carried by the Chinese site IT Home on 25 December 2026.",
+      "evidence": "IT Home introduces the upgrade as the company's official statement and then runs the product description, dated 25 December 2026.",
+      "id": "616ed9e254a3609a017c",
+      "source": "https://m.ithome.com/html/1047576.htm",
+      "verdict": "supported"
+    },
+    {
+      "claim": "That is Alibaba's description. We found no independent test of how closely the copies match real singers.",
+      "evidence": "The statement comes from the company text. Our searches in English and Chinese found launch reports and feature trials, but no independent measurement or comparison of voice similarity. Worded as the limit of our search.",
+      "id": "e71a32eb260d71d36c46",
+      "source": "https://m.ithome.com/html/1047576.htm",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Users can supply one to three recordings, each between 10 seconds and 10 minutes long.",
+      "evidence": "The input requirements say one to three MP3 or WAV files, each 10 seconds to 10 minutes long. The Chinese version gives the same figures.",
+      "id": "674ad31fe9aaff6e91f1",
+      "source": "https://help.aliyun.com/en/model-studio/happyshrimp-guide",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A written instruction says what to take from each: the melody, the voice or the style.",
+      "evidence": "Users refer to the clips by number in the prompt and specify which melody, voice or style to use.",
+      "id": "2ca9c61cf39a12d435d5",
+      "source": "https://help.aliyun.com/en/model-studio/happyshrimp-guide",
+      "verdict": "supported"
+    },
+    {
+      "claim": "For a voice, a second guide recommends 20 to 30 seconds of clear solo singing or speech.",
+      "evidence": "The section on voice references recommends 20 to 30 seconds of clear solo singing or speech. The Chinese version matches.",
+      "id": "40cb835b894079ebb353",
+      "source": "https://help.aliyun.com/en/model-studio/happyshrimp-music-generation-prompt-guide",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The cover example uses two recordings, a song and a voice sample. The model is told to change only the lead voice and keep the backing track, melody, rhythm, lyrics, section order and repetitions.",
+      "evidence": "The example prompt covers Audio 1 in the voice of Audio 2, changes only the lead voice, and lists backing track, melody, rhythm, lyrics, section order and repetitions as kept. The story's list is complete.",
+      "id": "18f656f1413c2a72da25",
+      "source": "https://help.aliyun.com/en/model-studio/happyshrimp-music-generation-prompt-guide",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The Chinese technology outlet Machine Heart tried the model with a child's voice and a Christmas song.",
+      "evidence": "The article describes having the model imitate a recording of a child's voice to cover We Wish You A Merry Christmas.",
+      "id": "ee0ffc8accd489619d38",
+      "source": "https://www.163.com/dy/article/LF0TH0TN0511AQHO.html",
+      "verdict": "supported"
+    },
+    {
+      "claim": "It reported that the tune was kept and the song became livelier. It did not say how close the new voice was to the sample.",
+      "evidence": "It says the original melody was preserved and the song gained a lively, cute feel with the child's voice. It gives no judgement on how close the result was to the uploaded voice.",
+      "id": "756574923a4018b982e8",
+      "source": "https://www.163.com/dy/article/LF0TH0TN0511AQHO.html",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The developer guide tells users to obtain authorization before using another person's voice, song or lyrics.",
+      "evidence": "The rights entry under input requirements says exactly this, in the English and the Chinese version.",
+      "id": "9e1bf1a0683a90625057",
+      "source": "https://help.aliyun.com/en/model-studio/happyshrimp-guide",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The guide describes no check that users have obtained authorization.",
+      "evidence": "The full guide was read in English and Chinese. It states the duty but describes no verification step.",
+      "id": "1b9b6622cd1b6ddc120e",
+      "source": "https://help.aliyun.com/en/model-studio/happyshrimp-guide",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The Chinese terms cover the HappyShrimp website and app and carry no date.",
+      "evidence": "The scope clause names the web version, the mobile app and later forms of the service. The document shows no update or effective date.",
+      "id": "1eb4c4d9154e7210efc6",
+      "source": "https://terms.alicdn.com/legal-agreement/terms/c_end_product_protocol/20260710134415120/20260710134415120.html",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The operator may run voiceprint checks, which compare the features of a voice, on uploaded audio.",
+      "evidence": "Clause 3.6.3 gives the operator the right to run voiceprint detection on recorded or uploaded audio, to protect voice rights and prevent impersonation. The explanation in the sentence is a fair plain-language gloss.",
+      "id": "1c7e7e70a553f0f57977",
+      "source": "https://terms.alicdn.com/legal-agreement/terms/c_end_product_protocol/20260710134415120/20260710134415120.html",
+      "verdict": "supported"
+    },
+    {
+      "claim": "If a voice matches a list of restricted voices, including well-known singers, actors and presenters, the operator will refuse to create it or will take it down.",
+      "evidence": "Clause 3.6.3 says that on a match with the restricted list, which includes but is not limited to well-known singers, actors and hosts, the voice will not be created or an existing one will be taken down.",
+      "id": "5b9c904a6991960139cc",
+      "source": "https://terms.alicdn.com/legal-agreement/terms/c_end_product_protocol/20260710134415120/20260710134415120.html",
+      "verdict": "supported"
+    },
+    {
+      "claim": "In special cases, such as public figures or minors, the operator may ask for proof of permission.",
+      "evidence": "Clause 3.6.2 gives the operator the right to require the authorization documents in special cases such as the voices of public figures and minors.",
+      "id": "9b18b064bd99a9738301",
+      "source": "https://terms.alicdn.com/legal-agreement/terms/c_end_product_protocol/20260710134415120/20260710134415120.html",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The terms do not say how often such checks run, how accurate they are or who is on the list.",
+      "evidence": "The full terms were read. Clause 3.6.3 gives only categories of people and no frequency, accuracy figure or names.",
+      "id": "20983e13aef6daba781f",
+      "source": "https://terms.alicdn.com/legal-agreement/terms/c_end_product_protocol/20260710134415120/20260710134415120.html",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The developer guide does not mention the list.",
+      "evidence": "Neither the English nor the Chinese guide mentions restricted voices or a list of them.",
+      "id": "11db5daedfcb99232780",
+      "source": "https://help.aliyun.com/en/model-studio/happyshrimp-guide",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The music service Suno asks users to record a random phrase to show that a voice is their own, The Decoder reports.",
+      "evidence": "The Decoder writes that Suno users have to record a randomly generated phrase to verify that the voice is theirs.",
+      "id": "c90626a4064c4c0c7177",
+      "source": "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Google's posts about its Lyria 4 music model described no check that an uploaded voice belongs to the uploader.",
+      "evidence": "The live story says the posts do not describe any check that an uploaded voice belongs to the person uploading it.",
+      "id": "3c87c35afd3c3337fc16",
+      "source": "https://uncanny.news/stories/google-lyria-4-voice-recording-songs/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "By default, a track made through the developer interface ends with a sentence in Chinese meaning \"This content was generated by AI\".",
+      "evidence": "The guide says that by default the track ends with a Chinese sentence and gives the same English meaning in brackets.",
+      "id": "21dee319df70be56306b",
+      "source": "https://help.aliyun.com/en/model-studio/happyshrimp-guide",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Developers can switch it off with one setting.",
+      "evidence": "The guide says to set one parameter, enable_aigc_watermark, to false.",
+      "id": "a8bacfbe68a02e7eefc4",
+      "source": "https://help.aliyun.com/en/model-studio/happyshrimp-guide",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The guide mentions no hidden mark in the file.",
+      "evidence": "The only mark described in either language version is the audible one.",
+      "id": "fb001ec7b1c483e9780e",
+      "source": "https://help.aliyun.com/en/model-studio/happyshrimp-guide",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The terms say labels that people can hear or see may be left off in certain cases, while hidden ones stay in the file.",
+      "evidence": "Clause 3.3 says the operator may in specific scenarios supply content without the explicit label, and that the implicit label is retained as the law requires.",
+      "id": "9faf985bc6c82debb4a5",
+      "source": "https://terms.alicdn.com/legal-agreement/terms/c_end_product_protocol/20260710134415120/20260710134415120.html",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Users who ask for this must promise to label the content clearly when they publish it.",
+      "evidence": "Under clause 3.3, users who apply for unlabelled output undertake to mark it prominently as AI-generated when publishing or spreading it.",
+      "id": "278d3aaee7e6a5a1ab0b",
+      "source": "https://terms.alicdn.com/legal-agreement/terms/c_end_product_protocol/20260710134415120/20260710134415120.html",
+      "verdict": "supported"
+    },
+    {
+      "claim": "China's labelling measures allow such requests under conditions.",
+      "evidence": "The live story says Article 9 lets a provider supply output without the visible label at a user's request, on condition of an agreement with the user and records kept for at least six months.",
+      "id": "01705f3d702bb462fb06",
+      "source": "https://uncanny.news/stories/china-ai-label-rules-declared-marked-suspected/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "In China, version 2.0 runs on the web and in an Android app.",
+      "evidence": "The report says version 2.0 is available in China on the desktop web version and the Android app from that day.",
+      "id": "b44b48327d32c5003945",
+      "source": "https://m.ithome.com/html/1047576.htm",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The developer interface is offered only in Alibaba Cloud's Beijing region.",
+      "evidence": "The scope section says only China (Beijing) is supported. The Chinese version says the same.",
+      "id": "9f38dbf60fc6de1b5fac",
+      "source": "https://help.aliyun.com/en/model-studio/happyshrimp-guide",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Outside China, people can try the model on a separate website with up to two reference recordings, according to The Decoder.",
+      "evidence": "The Decoder says version 2.0 is free to try outside China at a separate web address with up to two reference recordings.",
+      "id": "fdd3ed4fbf71832151f0",
+      "source": "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The pages we read do not say which recordings the model was trained on, or whether the singers agreed.",
+      "evidence": "Both guides, the terms, the privacy policy and the three press reports were read. None names the recordings used to train the model or any consent from singers.",
+      "id": "504afdae7917dd79fea5",
+      "source": "https://help.aliyun.com/en/model-studio/happyshrimp-guide",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The operator's terms say uploads, including voices, may be used for training unless users opt out by e-mail.",
+      "evidence": "Clause 5.7 says uploaded text and audio may be used to train models, and that users can refuse by e-mail. Clause 3.6.6 says users can use that route to withdraw their voice and related audio from training.",
+      "id": "3aad486054efd0a6b547",
+      "source": "https://terms.alicdn.com/legal-agreement/terms/c_end_product_protocol/20260710134415120/20260710134415120.html",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Opting out does not undo earlier use.",
+      "evidence": "Clause 5.7 says operations carried out before the user's notice cannot be revoked, rolled back or restored.",
+      "id": "26a5be41b0813dc701a9",
+      "source": "https://terms.alicdn.com/legal-agreement/terms/c_end_product_protocol/20260710134415120/20260710134415120.html",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The privacy policy for the Chinese website and app has been in effect since 22 December 2026.",
+      "evidence": "The policy states an update date of 15 December 2026 and an effective date of 22 December 2026, and covers the website and the app.",
+      "id": "f0f46c39ce99119d4fa0",
+      "source": "https://terms.alicdn.com/legal-agreement/terms/privacy_policy_full/20260710134711545/20260710134711545.html",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The policy allows training on written prompts, generated music and feedback, also with an e-mail opt-out.",
+      "evidence": "The section on AI training names text instructions, generated music and related feedback, and gives an e-mail address for opting out.",
+      "id": "d13117f010a5fb7d853d",
+      "source": "https://terms.alicdn.com/legal-agreement/terms/privacy_policy_full/20260710134711545/20260710134711545.html",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The policy says voice samples and other voice data are not used without the user's separate, explicit consent.",
+      "evidence": "The section excludes voiceprint data and voice information from model training unless the user gives separate, explicit consent. The policy's definitions say voiceprint data means users' voice samples, voice model files and related audio features, so the wording is faithful.",
+      "id": "6802646c337dcc4c2a3d",
+      "source": "https://terms.alicdn.com/legal-agreement/terms/privacy_policy_full/20260710134711545/20260710134711545.html",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The operator's own documents do not fit together on whether uploaded voices are used for training.",
+      "evidence": "This is the story's own reading and it follows. The terms treat voices as usable until the user opts out, while the policy requires separate consent first. Both documents name the same operator and service, and the story reports both rules.",
+      "id": "99070d34464e7a51213a",
+      "source": "https://terms.alicdn.com/legal-agreement/terms/privacy_policy_full/20260710134711545/20260710134711545.html",
+      "verdict": "supported"
+    },
+    {
+      "claim": "We found no public response from singers or record labels.",
+      "evidence": "Our searches in English and Chinese found no statement from a singer, label or industry body on version 2.0. Worded as the limit of our search.",
+      "id": "218b720328529b595caa",
+      "source": "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The seven listed sources have the stated publishers, titles and dates, and each is used in the story.",
+      "evidence": "All seven pages open and match their entries. Dates shown on the pages agree: IT Home and Machine Heart 25 December, The Decoder 26 December, privacy policy updated 15 December and effective 22 December 2026. The terms show no date. Each source is linked in the body.",
+      "id": "1d60f57b6a31415d9501",
+      "source": "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The photo shows a glass office block at Alibaba's Binjiang campus in Hangzhou, joined to a white lattice roof above green trees. Credit: Danielinblue, CC BY-SA 4.0, via Wikimedia Commons; architects HASSELL; cropped to 4:3.",
+      "evidence": "The file page describes Alibaba's Hangzhou headquarters, names Danielinblue as author and HASSELL as architects, and gives CC BY-SA 4.0. The image shows what the alt text says and is a 4:3 crop of the wider original.",
+      "id": "9973f6917afb68431fb8",
+      "source": "https://commons.wikimedia.org/wiki/File:Alibaba_Binjiang_Park.jpg",
+      "verdict": "supported"
+    }
+  ],
+  "decision": "PASS",
+  "effort": "high",
+  "kind": "review",
+  "model": "Claude Opus 5.6",
+  "publicMarkdownSHA256": "ccb2148e0985033fb1adf020551b1b5da201f2457cadbd0c408ae04ccb12fc34",
+  "retractions": {},
+  "role": "Checker",
+  "story": "alibaba-happyshrimp-2-singer-voice-imitation",
+  "terms": "CC BY 4.0 for original editorial text and data. Third-party quotations retain their original rights."
+}

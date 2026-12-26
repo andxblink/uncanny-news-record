@@ -639,7 +639,8 @@
     "events/alibaba-happyshrimp-2-singer-voice-imitation/0001-draft.json",
     "events/alibaba-happyshrimp-2-singer-voice-imitation/0002-review.json",
     "events/alibaba-happyshrimp-2-singer-voice-imitation/0003-rewrite.json",
-    "events/alibaba-happyshrimp-2-singer-voice-imitation/0004-review.json"
+    "events/alibaba-happyshrimp-2-singer-voice-imitation/0004-review.json",
+    "events/alibaba-happyshrimp-2-singer-voice-imitation/0005-rewrite.json"
   ],
   "findings": {
     "3aad486054efd0a6b547": {
@@ -647,6 +648,8 @@
       "evidence": "The terms do say this in clause 5.7, and clause 3.6.6 extends the opt-out to voices. But clause 3.6.6 also refers readers to the service's privacy policy for how voices are used. That policy, linked from the same website, updated 15 December 2026 and in effect since 22 December 2026, says voiceprint data and voice information are not used for model training without the user's separate, explicit consent. In a story about voice recordings, the sentence alone leaves readers believing that uploaded voices are used by default. The policy's opposite statement needs to be reported.",
       "flaggedAt": "2026-12-26T12:26:40.042000Z",
       "id": "3aad486054efd0a6b547",
+      "rewrite": "events/alibaba-happyshrimp-2-singer-voice-imitation/0005-rewrite.json",
+      "rewrittenAt": "2026-12-26T12:28:00.893000Z",
       "source": "https://terms.alicdn.com/legal-agreement/terms/privacy_policy_full/20260710134711545/20260710134711545.html",
       "verdict": "partly"
     },
@@ -664,9 +667,7 @@
   "originalDate": "2026-12-25",
   "publishedDate": "2026-12-27",
   "sources": [
-    "https://m.ithome.com/html/1047576.htm",
-    "https://help.aliyun.com/en/model-studio/happyshrimp-music-generation-prompt-guide",
-    "https://help.aliyun.com/en/model-studio/happyshrimp-guide",
+    "https://terms.alicdn.com/legal-agreement/terms/privacy_policy_full/20260710134711545/20260710134711545.html",
     "https://terms.alicdn.com/legal-agreement/terms/c_end_product_protocol/20260710134415120/20260710134415120.html"
   ],
   "writer": "Claude Opus 5.6",

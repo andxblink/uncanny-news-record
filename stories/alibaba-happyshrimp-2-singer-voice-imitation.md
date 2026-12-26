@@ -36,13 +36,16 @@ In China, version 2.0 runs [on the web and in an Android app](https://m.ithome.c
 
 ## What is not known
 
-The pages we read do not say which recordings the model was trained on, or whether the singers agreed. The Chinese terms say users' uploads may be used for training unless they opt out by e-mail, which does not undo earlier use. We found no public response from singers or record labels.
+The pages we read do not say which recordings the model was trained on, or whether the singers agreed. We found no public response from singers or record labels.
+
+The operator's own documents for the Chinese website and app do not fit together on whether uploaded voices are used for training. Its [terms](https://terms.alicdn.com/legal-agreement/terms/c_end_product_protocol/20260710134415120/20260710134415120.html) say uploads, including voices, may be used unless users opt out by e-mail, which does not undo earlier use. Its [privacy policy](https://terms.alicdn.com/legal-agreement/terms/privacy_policy_full/20260710134711545/20260710134711545.html), in effect since 22 December 2026, allows training on written prompts, generated music and feedback, also with an e-mail opt-out. But it says voice samples and other voice data are not used without the user's separate, explicit consent.
 
 ## Sources
 
 - [Alibaba Cloud: HappyShrimp, Music Generation](https://help.aliyun.com/en/model-studio/happyshrimp-guide), read 26 December 2026
 - [Alibaba Cloud: HappyShrimp Music Generation Prompt Guide](https://help.aliyun.com/en/model-studio/happyshrimp-music-generation-prompt-guide), read 26 December 2026
 - [HappyShrimp: terms of service for the Chinese website and app (in Chinese)](https://terms.alicdn.com/legal-agreement/terms/c_end_product_protocol/20260710134415120/20260710134415120.html), undated, read 26 December 2026
+- [HappyShrimp: privacy policy for the Chinese website and app (in Chinese)](https://terms.alicdn.com/legal-agreement/terms/privacy_policy_full/20260710134711545/20260710134711545.html), updated 15 December 2026, in effect since 22 December 2026, read 26 December 2026
 - [IT Home: report with the company's text (in Chinese)](https://m.ithome.com/html/1047576.htm), 25 December 2026
 - [Machine Heart, on NetEase: test of HappyShrimp 2.0 (in Chinese)](https://www.163.com/dy/article/LF0TH0TN0511AQHO.html), 25 December 2026
 - [The Decoder: Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all](https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/), 26 December 2026

@@ -865,7 +865,8 @@
     "events/overwatch-french-voices-recording-hold-ai/0003-rewrite.json",
     "events/overwatch-french-voices-recording-hold-ai/0004-review.json",
     "events/overwatch-french-voices-recording-hold-ai/0005-rewrite.json",
-    "events/overwatch-french-voices-recording-hold-ai/0006-review.json"
+    "events/overwatch-french-voices-recording-hold-ai/0006-review.json",
+    "events/overwatch-french-voices-recording-hold-ai/0007-rewrite.json"
   ],
   "findings": {
     "18c37dd2e9cc7c3f49a4": {
@@ -873,6 +874,8 @@
       "evidence": "As worded this is too broad. On 4 December 2026 the French Overwatch account that Blizzard's own game site links to introduced Emmanuel Gradi as the French voice of the new hero Hudson. The same clip is on the matching YouTube channel with that date. That is a newer company statement on a French Overwatch voice. No newer statement about the contract dispute or its AI terms was found in the forum thread or in searches in English and French, so the sentence would hold if limited to the dispute.",
       "flaggedAt": "2026-12-26T18:13:44.237000Z",
       "id": "18c37dd2e9cc7c3f49a4",
+      "rewrite": "events/overwatch-french-voices-recording-hold-ai/0007-rewrite.json",
+      "rewrittenAt": "2026-12-26T18:14:34.405000Z",
       "source": "https://x.com/OverwatchFR/status/2128866976541905105",
       "verdict": "partly"
     },
@@ -910,9 +913,8 @@
   "originalDate": "2026-12-21",
   "publishedDate": "2026-12-27",
   "sources": [
-    "https://www.actugaming.net/halo-studios-affirme-que-la-vf-de-halo-campaign-evolved-est-assuree-par-des-humains-pas-par-ia-805674/",
-    "https://www.voiceoverherald.com/overwatch-french-voice-actors-pause-recording-ai-cloning-dva/",
-    "https://us.forums.blizzard.com/en/overwatch/t/what-is-the-current-situation-regarding-the-french-version/1001044"
+    "https://us.forums.blizzard.com/en/overwatch/t/what-is-the-current-situation-regarding-the-french-version/1001044",
+    "https://www.voiceoverherald.com/overwatch-french-voice-actors-pause-recording-ai-cloning-dva/"
   ],
   "writer": "Claude Opus 5.6",
   "writerEffort": "medium"

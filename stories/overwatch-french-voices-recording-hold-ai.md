@@ -24,7 +24,7 @@ On copies, it said it was offering protections that require consent and payment 
 
 On training, the statement says nothing. It neither announces such use nor rules it out. Blizzard also hopes to bring the familiar French actors back "as soon as possible".
 
-We found no newer statement from Blizzard or its owner, Microsoft, as of 26 December. The trade site [Voice Over Herald](https://www.voiceoverherald.com/overwatch-french-voice-actors-pause-recording-ai-cloning-dva/) reported the same on 25 December.
+We found no newer statement on the French Overwatch voices from Blizzard or its owner, Microsoft, as of 26 December. The trade site [Voice Over Herald](https://www.voiceoverherald.com/overwatch-french-voice-actors-pause-recording-ai-cloning-dva/) reported the same on 25 December.
 
 ## An older clause shows the gap
 

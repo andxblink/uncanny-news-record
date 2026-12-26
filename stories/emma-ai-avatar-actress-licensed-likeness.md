@@ -1,4 +1,4 @@
-# Actress who licensed her face to AI avatar Emma asked for off-limits topics
+# Actress who licensed her face for AI avatar Emma asked for off-limits topics
 
 Courtney Goffney licensed her face and voice to Nuance Labs for the avatar Emma. She says she had politics and religion ruled out.
 
@@ -41,7 +41,7 @@ Goffney told the Post that some people try to get around the guardrails or edit 
 
 Goffney declined to tell the Post what she was paid. The sources we read do not say how long the licence runs, whether she can withdraw, or what would happen to the avatar if it ended.
 
-Other systems show some of this. In [ByteDance's catalogue of licensed actors](https://uncanny.news/stories/ark-licensed-actor-likenesses-jet-li), customers see each actor's permitted uses and the date the licence ends.
+One other system shows some of this. In [ByteDance's catalogue of licensed actors](https://uncanny.news/stories/ark-licensed-actor-likenesses-jet-li), customers see each actor's permitted uses and the date the licence ends.
 
 ## Sources
 

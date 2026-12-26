@@ -333,7 +333,8 @@
   "checkerEffort": "high",
   "events": [
     "events/emma-ai-avatar-actress-licensed-likeness/0001-draft.json",
-    "events/emma-ai-avatar-actress-licensed-likeness/0002-review.json"
+    "events/emma-ai-avatar-actress-licensed-likeness/0002-review.json",
+    "events/emma-ai-avatar-actress-licensed-likeness/0003-rewrite.json"
   ],
   "findings": {
     "10d15395f0a9aaeade27": {
@@ -341,6 +342,8 @@
       "evidence": "The request for off-limits topics is supported. The licensee is not: the Post says she licensed her face and voice to the company Nuance Labs, which made her the image of its avatar Emma. AfroTech, Newsweek and The Tab also name Nuance Labs as the party that got the licence. The headline names the avatar instead. 'Licensed her face for AI avatar Emma' would match the sources.",
       "flaggedAt": "2026-12-26T18:15:13.992000Z",
       "id": "10d15395f0a9aaeade27",
+      "rewrite": "events/emma-ai-avatar-actress-licensed-likeness/0003-rewrite.json",
+      "rewrittenAt": "2026-12-26T18:16:05.495000Z",
       "source": "https://www.yahoo.com/lifestyle/family-relationships/articles/she-sold-her-likeness-ai-110000715.html",
       "verdict": "partly"
     }
@@ -349,12 +352,7 @@
   "publishedDate": "2026-12-27",
   "sources": [
     "https://www.yahoo.com/lifestyle/family-relationships/articles/she-sold-her-likeness-ai-110000715.html",
-    "https://www.nuancelabs.ai/research/meet-emma-the-first-nuplex-persona",
-    "https://app.nuancelabs.ai/acceptable-use",
-    "https://afrotech.com/black-woman-behind-ai-persona-emma-speaks-out",
-    "https://www.newsweek.com/ai-emma-courtney-goffney-viral-nuance-labs-nora-12788135",
-    "https://www.complex.com/pop-culture/a/markelibert/courtney-goffney-ai-emma-nuance-labs",
-    "https://thetab.com/2026/12/09/actress-behind-ai-emma-reveals-why-she-wanted-her-digital-double-to-have-no-racial-identity"
+    "https://uncanny.news/stories/ark-licensed-actor-likenesses-jet-li"
   ],
   "writer": "Claude Opus 5.6",
   "writerEffort": "medium"

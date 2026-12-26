@@ -14,25 +14,25 @@ Music made with "the limited aid of licensed and authorised AI tools" can still 
 
 ## Other countries
 
-The rule follows [principles published on 30 July](https://www.ifpi.org/ifpi-rolls-out-global-principles-for-the-eligibility-of-recordings-developed-using-ai-in-official-music-charts-worldwide/) by IFPI, which represents the recording industry worldwide. IFPI said it had applied them to charts it manages itself, such as those in Brazil, Mexico and South Africa. It was working with national groups on others, including New Zealand, France and Ireland.
+The rule follows [principles published on 30 July](https://www.ifpi.org/ifpi-rolls-out-global-principles-for-the-eligibility-of-recordings-developed-using-ai-in-official-music-charts-worldwide/) by IFPI, which represents the recording industry worldwide. IFPI said it had applied them to charts it manages itself, such as those in Brazil, Mexico and South Africa. It was working with national groups on others, including France and Ireland.
 
 Australia's version has applied since the [chart dated 31 August](https://aria.com.au/charts/news/aria-charts-set-eligibility-rules-for-recordings-made-with-ai). Its [question page](https://www.aria.com.au/aria-chart-changes-faqs) also excludes AI lead vocals, but is more specific about what is allowed. A human lead with AI backing vocals can chart. So can a human performance that AI has changed, for example into another language.
 
-Sweden's rules took effect with the [chart of 21 August](https://www.svt.se/kultur/nya-regler-infors-for-musik-genererad-av-ai-artister), the broadcaster SVT reported. In [Germany](https://www.musikindustrie.de/fileadmin/bvmi/upload/02_Markt-Bestseller/Offizielle_Charts/Dokumente-zum-Download/2026/Systembeschreibung_6_4_FINAL.pdf), recordings made with AI must name human performers, and AI imitations of real voices need explicit consent.
+Sweden's [rules](https://sverigetopplistan.se/regler) have applied since 21 August. A recording must be mainly made by humans, and fully synthetic ones are out. In [Germany](https://www.musikindustrie.de/fileadmin/bvmi/upload/02_Markt-Bestseller/Offizielle_Charts/Dokumente-zum-Download/2026/Systembeschreibung_6_4_FINAL.pdf), recordings made with AI must name human performers, and AI imitations of real voices need explicit consent.
 
 The UK is not on IFPI's list. The [singles rules](https://www.officialcharts.com/sites/default/files/2023-08/Official%20UK%20Singles%20Chart%20Rules%20August%202023.pdf) linked from the [Official Charts website](https://www.officialcharts.com/getting-into-the-charts/meeting-the-chart-rules/) date from August 2023 and do not mention AI. That describes the document, not how the company handles such songs.
 
 ## Who decides, and how
 
-In New Zealand, the charts team [decides first](https://aotearoamusiccharts.co.nz/api/media/file/Chart%20Rules%20-%20Effective%2014%20December%202026.pdf?prefix=media). Disputes go to the head of Recorded Music NZ and, if needed, to a committee drawn from its members. The [question page](https://aotearoamusiccharts.co.nz/pages/ai-in-the-charts) says the team uses "a range of tools". If it suspects undeclared AI, it checks metadata, information from record labels and distributors, and public statements. The page does not name the tools, say how reliable they are, or explain how an AI vocal would be told from a human one.
+In New Zealand, the charts team [decides first](https://aotearoamusiccharts.co.nz/api/media/file/Chart%20Rules%20-%20Effective%2014%20December%202026.pdf?prefix=media). Disputes go to the head of Recorded Music NZ and, if needed, to a committee drawn from its members. The [question page](https://aotearoamusiccharts.co.nz/pages/ai-in-the-charts) says the team uses "a range of tools". If it suspects undeclared AI, its checks include metadata, label or distributor information, public statements and information from other chart compilers. The page does not name the tools, say how reliable they are, or explain how an AI vocal would be told from a human one.
 
-Australia relies on a [declaration](https://www.aria.com.au/aria-chart-changes-faqs) made with each release. Germany goes further: if at least two independent detection tools flag a recording, it is [presumed not to be substantially human made](https://www.musikindustrie.de/fileadmin/bvmi/upload/02_Markt-Bestseller/Offizielle_Charts/Dokumente-zum-Download/2026/Systembeschreibung_6_4_FINAL.pdf). The people behind it can rebut that with evidence such as drafts and session files.
+Australia relies on a [declaration](https://www.aria.com.au/aria-chart-changes-faqs) made with each release. Germany goes further: if at least two independent detection tools flag a recording, and they are suitable, documented and state of the art, it is [presumed not to be substantially human made](https://www.musikindustrie.de/fileadmin/bvmi/upload/02_Markt-Bestseller/Offizielle_Charts/Dokumente-zum-Download/2026/Systembeschreibung_6_4_FINAL.pdf). The people behind it can rebut that with evidence such as drafts and session files.
 
-A song already in New Zealand's charts can lose its place. If it is found ineligible, Recorded Music NZ [may remove it](https://aotearoamusiccharts.co.nz/news/official-aotearoa-music-charts-adopts-principles-for-the-eligibility-of-recordings-developed-using-ai) "prospectively or retrospectively" and take back a number one award. The notice does not say whether this covers charts from before 14 December.
+If a song already in New Zealand's charts is found ineligible, Recorded Music NZ [may remove it](https://aotearoamusiccharts.co.nz/news/official-aotearoa-music-charts-adopts-principles-for-the-eligibility-of-recordings-developed-using-ai) "prospectively or retrospectively", withdraw its accreditations and take back a number one award. The song is also shut out of the Aotearoa Music Awards. The notice does not say whether this covers charts from before 14 December.
 
 New Zealand's test is about how a recording was made. Rule 4.4 does not ask whether the named artist is a real person.
 
-We reported earlier on [Tidal's ban on fully AI-made tracks](https://uncanny.news/stories/tidal-wholly-ai-recordings-artist-name-impersonation/). That decides what the streaming service carries. Chart rules decide only what is ranked.
+We reported earlier on [Tidal's ban on fully AI-made tracks](https://uncanny.news/stories/tidal-wholly-ai-recordings-artist-name-impersonation/). That decides what the streaming service carries. Chart rules decide rankings and, in New Zealand, awards too.
 
 ## Sources
 
@@ -42,7 +42,7 @@ We reported earlier on [Tidal's ban on fully AI-made tracks](https://uncanny.new
 - [IFPI: principles for recordings developed using AI in official charts](https://www.ifpi.org/ifpi-rolls-out-global-principles-for-the-eligibility-of-recordings-developed-using-ai-in-official-music-charts-worldwide/), 30 July 2026
 - [ARIA: eligibility rules for recordings made with AI](https://aria.com.au/charts/news/aria-charts-set-eligibility-rules-for-recordings-made-with-ai), 25 August 2026
 - [ARIA: AI and the ARIA Charts](https://www.aria.com.au/aria-chart-changes-faqs), accessed 25 December 2026
-- [SVT: new rules for music by "AI artists" (in Swedish)](https://www.svt.se/kultur/nya-regler-infors-for-musik-genererad-av-ai-artister), 12 August 2026, updated 24 August 2026
+- [Sverigetopplistan: chart rules (in Swedish)](https://sverigetopplistan.se/regler), accessed 25 December 2026
 - [Offizielle Deutsche Charts: system description 6.4 (in German)](https://www.musikindustrie.de/fileadmin/bvmi/upload/02_Markt-Bestseller/Offizielle_Charts/Dokumente-zum-Download/2026/Systembeschreibung_6_4_FINAL.pdf), 30 October 2026
 - [Official Charts Company: meeting the chart rules](https://www.officialcharts.com/getting-into-the-charts/meeting-the-chart-rules/), accessed 25 December 2026
 - [Official Charts Company: UK singles chart rules](https://www.officialcharts.com/sites/default/files/2023-08/Official%20UK%20Singles%20Chart%20Rules%20August%202023.pdf), August 2023

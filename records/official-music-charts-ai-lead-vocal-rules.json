@@ -309,7 +309,8 @@
   "checkerEffort": "high",
   "events": [
     "events/official-music-charts-ai-lead-vocal-rules/0001-draft.json",
-    "events/official-music-charts-ai-lead-vocal-rules/0002-review.json"
+    "events/official-music-charts-ai-lead-vocal-rules/0002-review.json",
+    "events/official-music-charts-ai-lead-vocal-rules/0003-rewrite.json"
   ],
   "findings": {
     "0d6ca02606a4aae1031b": {
@@ -317,6 +318,8 @@
       "evidence": "The rules decide ranking, but not only that. The notice says an ineligible recording may also lose its accreditations and any number one award, and is not eligible for the Aotearoa Music Awards. Rule 2.4 of the same Chart Rules also governs Gold and Platinum certification. ARIA's page describes the same consequences in Australia. The contrast with a streaming service's catalogue holds; the word \"only\" does not.",
       "flaggedAt": "2026-12-25T18:16:54.563000Z",
       "id": "0d6ca02606a4aae1031b",
+      "rewrite": "events/official-music-charts-ai-lead-vocal-rules/0003-rewrite.json",
+      "rewrittenAt": "2026-12-25T18:18:21.153000Z",
       "source": "https://aotearoamusiccharts.co.nz/news/official-aotearoa-music-charts-adopts-principles-for-the-eligibility-of-recordings-developed-using-ai",
       "verdict": "partly"
     }
@@ -325,15 +328,9 @@
   "publishedDate": "2026-12-27",
   "sources": [
     "https://aotearoamusiccharts.co.nz/news/official-aotearoa-music-charts-adopts-principles-for-the-eligibility-of-recordings-developed-using-ai",
-    "https://aotearoamusiccharts.co.nz/api/media/file/Chart%20Rules%20-%20Effective%2014%20December%202026.pdf?prefix=media",
     "https://aotearoamusiccharts.co.nz/pages/ai-in-the-charts",
-    "https://www.ifpi.org/ifpi-rolls-out-global-principles-for-the-eligibility-of-recordings-developed-using-ai-in-official-music-charts-worldwide/",
-    "https://aria.com.au/charts/news/aria-charts-set-eligibility-rules-for-recordings-made-with-ai",
-    "https://www.aria.com.au/aria-chart-changes-faqs",
-    "https://www.svt.se/kultur/nya-regler-infors-for-musik-genererad-av-ai-artister",
-    "https://www.musikindustrie.de/fileadmin/bvmi/upload/02_Markt-Bestseller/Offizielle_Charts/Dokumente-zum-Download/2026/Systembeschreibung_6_4_FINAL.pdf",
-    "https://www.officialcharts.com/sites/default/files/2023-08/Official%20UK%20Singles%20Chart%20Rules%20August%202023.pdf",
-    "https://www.officialcharts.com/getting-into-the-charts/meeting-the-chart-rules/"
+    "https://sverigetopplistan.se/regler",
+    "https://www.musikindustrie.de/fileadmin/bvmi/upload/02_Markt-Bestseller/Offizielle_Charts/Dokumente-zum-Download/2026/Systembeschreibung_6_4_FINAL.pdf"
   ],
   "writer": "Claude Opus 5.6",
   "writerEffort": "medium"

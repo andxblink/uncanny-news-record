@@ -1,9 +1,294 @@
 {
-  "assessments": [],
-  "events": [
-    "events/mixia-fm-ai-radio-hosts-spain/0001-draft.json"
+  "assessments": [
+    {
+      "checkedAt": "2026-12-27T06:08:54.810000Z",
+      "claim": "Spanish web radio MIXIA FM says all 17 of its hosts are AI voices",
+      "evidence": "The 11 December release says 17 virtual hosts present the station and that they are voices created with AI. The key facts list repeats 17 voices created with AI. The title attributes this to the station.",
+      "id": "234af6e722208784ad94",
+      "source": "https://www.mixiafm.com/prensa",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-27T06:08:54.810000Z",
+      "claim": "Listeners can call Mía, one of the voices, and may be heard on air. The station from Valencia also offers its programme to FM stations.",
+      "evidence": "The home page has a button to call Mía, described there as a voice made with AI, and says calls go on air. The release places the station in Valencia and carries the offer to FM stations in Spain.",
+      "id": "d5175f75831ac0ec9d78",
+      "source": "https://www.mixiafm.com/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-27T06:08:54.810000Z",
+      "claim": "28 December 2026",
+      "evidence": "Planned Berlin release day, taken as given for this check. The pages cited were read on 27 December 2026.",
+      "id": "7d29404ad2478c248c30",
+      "source": "https://www.mixiafm.com/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-27T06:08:54.810000Z",
+      "claim": "11 December 2026",
+      "evidence": "The launch release is dated 11 December 2026 in both its Spanish and its English version.",
+      "id": "ea6d65350a9fe5ed94d1",
+      "source": "https://www.mixiafm.com/prensa",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-27T06:08:54.810000Z",
+      "claim": "MIXIA FM, an online radio station from Valencia, Spain, says that none of its 17 hosts exists.",
+      "evidence": "The release names six hosts, says none of them exists, and calls them the hosts of the station with 17 virtual hosts. The 19 December release says the same of the other hosts: all are AI-generated voices. It describes itself as an internet radio station founded in Valencia.",
+      "id": "724032661947ed825fec",
+      "source": "https://www.mixiafm.com/prensa",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-27T06:08:54.810000Z",
+      "claim": "\"They are voices created with artificial intelligence\", says its launch release of 11 December 2026",
+      "evidence": "The station publishes its own English version, which contains these words after a colon. Only the capital letter is changed, so no translation mark is needed. The Spanish text says the same.",
+      "id": "d05b51419706a44311fd",
+      "source": "https://www.mixiafm.com/prensa",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-27T06:08:54.810000Z",
+      "claim": "Almost everything known about the station comes from the station itself.",
+      "evidence": "This is the story's own assessment and it holds for both trade reports. Voice Over Herald lists the station's release and web pages plus Panorama Audiovisual as its sources, and says nobody outside the company has measured the audience. Panorama Audiovisual largely repeats the release.",
+      "id": "cf0af726b9b28119dc8b",
+      "source": "https://www.voiceoverherald.com/mixia-fm-ai-radio-17-virtual-hosts-spain-fm-stations/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-27T06:08:54.810000Z",
+      "claim": "According to the release, AI writes the scripts, the news bulletins and the introductions to songs.",
+      "evidence": "The Spanish text says scripts, bulletins and the presentation of each song come from artificial intelligence; the English version says they are written by AI.",
+      "id": "c764a093c59b7a15e1ab",
+      "source": "https://www.mixiafm.com/prensa",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-27T06:08:54.810000Z",
+      "claim": "The station says it runs 24 hours a day, with editions for 22 countries.",
+      "evidence": "Both releases state 24-hour broadcasting and 22 countries. The key facts list says 22 Spanish-speaking countries and Andorra, which the home page counts as 23.",
+      "id": "13c00627aa49595b943e",
+      "source": "https://www.mixiafm.com/prensa",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-27T06:08:54.810000Z",
+      "claim": "A second release, dated 19 December, presents a daily segment of news about AI. It says its hosts, Carla and Dani, do not exist either.",
+      "evidence": "The release dated 19 December 2026 introduces the daily AI news segment and says neither Carla nor Dani exists, both being AI voices like the other hosts.",
+      "id": "e4d2cdd7aa006217d14a",
+      "source": "https://www.mixiafm.com/prensa",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-27T06:08:54.810000Z",
+      "claim": "The sister channel MIXIA TV announced a quiz with an AI-made host, Vega, on 15 December.",
+      "evidence": "The release dated 15 December 2026 launches the channel and describes its daily live quiz. It says the host Vega does not exist and was created with AI, and calls MIXIA FM the sister station.",
+      "id": "28aedc999ec1b4edfa9e",
+      "source": "https://www.mixiatv.com/prensa",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-27T06:08:54.810000Z",
+      "claim": "The legal notice names one person, Gabriel Cerro Moreno, as sole owner and as responsible for the content.",
+      "evidence": null,
+      "id": "e0e28ba8b80d04426ab0",
+      "source": "https://www.mixiafm.com/aviso-legal",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-27T06:08:54.810000Z",
+      "claim": "The page for FM stations says a person reviews local news made for partners before it airs.",
+      "evidence": "Under local information, the page says a person checks the news before it is broadcast.",
+      "id": "e14ae5681cadd62d05da",
+      "source": "https://www.mixiafm.com/asociate",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-27T06:08:54.810000Z",
+      "claim": "We found no such statement about the station's own bulletins.",
+      "evidence": "No statement about a person checking the station's own bulletins was found on the home, press, local radio, AI explainer, live or legal pages. The home page says its written news is made with AI from the national press and checked against it, without saying by whom. Voice Over Herald made the same observation.",
+      "id": "b46aa81947f2d911da5c",
+      "source": "https://www.mixiafm.com/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-27T06:08:54.810000Z",
+      "claim": "On the home page, listeners can record a message of up to 45 seconds or call Mía, one of the voices.",
+      "evidence": "The participation box offers an audio message of up to 45 seconds and a separate button to call Mía.",
+      "id": "3a251e16e9f6f7364f13",
+      "source": "https://www.mixiafm.com/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-27T06:08:54.810000Z",
+      "claim": "The page says a call goes on air within minutes, and also that contributions may be broadcast after a review. It does not say who, or what, does the reviewing.",
+      "evidence": "The call box says the call goes on air a few minutes later. A line higher up says a contribution may go on air after the review. Neither names a reviewer.",
+      "id": "644605b8a7b0910d4ea8",
+      "source": "https://www.mixiafm.com/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-27T06:08:54.810000Z",
+      "claim": "Before the buttons work, callers must tick a box. It says they are at least 14 and accept that their voice is used on air and in programmes on demand.",
+      "evidence": "The box states an age of at least 14 and consent to the voice being used on air and in on-demand programmes. The page says to enter a name and tick the box to activate the buttons.",
+      "id": "9ff81d634ec1e38bd6dd",
+      "source": "https://www.mixiafm.com/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-27T06:08:54.810000Z",
+      "claim": "The privacy policy adds that a caller's name or nickname and city may be heard too, and that consent can be withdrawn by writing to the station.",
+      "evidence": "Section 4 says voice, name or nickname and city may be heard on air and on demand. Sections 3 and 9 say consent can be withdrawn by writing to the station. The text read is the one updated on 26 December 2026.",
+      "id": "93cde829f764ebf1b5ee",
+      "source": "https://www.mixiafm.com/privacidad",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-27T06:08:54.810000Z",
+      "claim": "The home page carries this notice below the day's schedule: \"The voices of MIXIA FM are made with artificial intelligence\" (our translation from Spanish).",
+      "evidence": "The Spanish sentence stands directly after the day's schedule. The translation is faithful and marked.",
+      "id": "e769db6a73ea2254bc4f",
+      "source": "https://www.mixiafm.com/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-27T06:08:54.810000Z",
+      "claim": "Beside the call button it says: \"Mía is a voice made with artificial intelligence: when you call, you talk to her in real time\" (our translation).",
+      "evidence": "The sentence stands in the introduction of the box that holds the call button. The translation is faithful and marked.",
+      "id": "8a760c9f5ad1cd4d23aa",
+      "source": "https://www.mixiafm.com/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-27T06:08:54.810000Z",
+      "claim": "The separate live page, which gives the stream address for cars and other players, also introduces Mía. We found no AI notice in its text on 27 December.",
+      "evidence": "The page gives stream addresses for cars and other players and opens by naming Mía among what listeners will hear. Neither its visible text, its page description nor its page script contained an AI notice on 27 December.",
+      "id": "df587bf9f380a2b7b406",
+      "source": "https://www.mixiafm.com/directo",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-27T06:08:54.810000Z",
+      "claim": "We did not listen to the stream or call, so we cannot say what is announced there.",
+      "evidence": "This is a statement about the limits of the story's own work and claims nothing about the stream. The launch release says the station itself states that its voices are made with AI.",
+      "id": "fd7f108a82910237bcdc",
+      "source": "https://www.mixiafm.com/directo",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-27T06:08:54.810000Z",
+      "claim": "MIXIA FM offers FM stations in Spain up to 20 hours a day free of charge, with \"no presenters to pay\" (our translation).",
+      "evidence": "The full option is up to 20 hours a day and the network programming costs the station nothing. The Spanish phrase means without presenters to pay. The translation is faithful and marked.",
+      "id": "b46b5c5c50ae7ac2b46e",
+      "source": "https://www.mixiafm.com/asociate",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-27T06:08:54.810000Z",
+      "claim": "Partners would keep their local advertising and receive 30% of the national advertising MIXIA airs in their area.",
+      "evidence": "Local advertising stays with the partner. The 30% is only the standard share. The same sentence on the page gives founding partners 40%, for the length of the contract, and this applies to the first 50 stations that sign before 31 March 2027. A station signing when this story appears would therefore be offered 40% while places last. The launch release and Panorama Audiovisual also give both figures.",
+      "id": "23a00ef2c8de0563eac0",
+      "source": "https://www.mixiafm.com/asociate",
+      "verdict": "partly"
+    },
+    {
+      "checkedAt": "2026-12-27T06:08:54.810000Z",
+      "claim": "On FM, the page says, the station identifies itself as \"the radio made with artificial intelligence\" (our translation).",
+      "evidence": "The conditions for FM partners say that on air MIXIA FM identifies itself with this phrase, as European AI rules require. The page says on air and does so within its FM terms. The translation is faithful and marked.",
+      "id": "df28fcf1d1c0dcf0456a",
+      "source": "https://www.mixiafm.com/asociate",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-27T06:08:54.810000Z",
+      "claim": "The pages we read do not say how the voices were made, which company supplies them, or whether recordings of real people are behind them.",
+      "evidence": "The privacy policy mentions voice providers without naming any. The press, home, live, partner, advertiser, AI explainer and legal pages give no supplier, method or source recordings.",
+      "id": "551bc93f49dbf80ee58b",
+      "source": "https://www.mixiafm.com/privacidad",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-27T06:08:54.810000Z",
+      "claim": "By contrast, Spotify named the employee whose voice was the model for its AI DJ.",
+      "evidence": "The live story says Spotify's DJ voice is modelled on its employee Xavier Jernigan, who provided the first voice model.",
+      "id": "8f89ab999de62e777bf9",
+      "source": "https://uncanny.news/stories/spotify-dj-xavier-jernigan-sonantic-voice/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-27T06:08:54.810000Z",
+      "claim": "We found no audience figures and no named FM partner.",
+      "evidence": "None were found on the station's press, partner, advertiser and home pages. The advertiser page answers the audience question without a number. Voice Over Herald also reports that no audience figures are published.",
+      "id": "35f05dce01f5e3df38a5",
+      "source": "https://www.voiceoverherald.com/mixia-fm-ai-radio-17-virtual-hosts-spain-fm-stations/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-27T06:08:54.810000Z",
+      "claim": "The trade site Voice Over Herald wrote on 15 December that none had been announced.",
+      "evidence": "The article, published on 15 December 2026, says the station has not announced any FM partner yet.",
+      "id": "89813ce5d40f3ead4c38",
+      "source": "https://www.voiceoverherald.com/mixia-fm-ai-radio-17-virtual-hosts-spain-fm-stations/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-27T06:08:54.810000Z",
+      "claim": "It also counted more than 20 host names in the schedule, not 17.",
+      "evidence": "The article sets the 17 voices in the release against more than 20 host names in that day's schedule. It adds that one voice may be using several names.",
+      "id": "496c163bc4b71aab324b",
+      "source": "https://www.voiceoverherald.com/mixia-fm-ai-radio-17-virtual-hosts-spain-fm-stations/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-27T06:08:54.810000Z",
+      "claim": "Panorama Audiovisual, a Spanish trade site, called it the \"first\" radio station in Spanish created entirely with AI, with \"first\" in quotation marks. We could not check that.",
+      "evidence": "The headline of 14 December 2026 has the Spanish word for first in quotation marks and says the station was created 100% with AI. The story leaves the claim open, as Voice Over Herald does.",
+      "id": "8722cf1f9f9ad80e5bb1",
+      "source": "https://www.panoramaaudiovisual.com/2026/12/14/mixia-fm-radio-espanol-inteligencia-artificial/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-27T06:08:54.810000Z",
+      "claim": "In a 2025 survey in six countries, which did not include Spain, 19% were comfortable with news organisations using AI to create an artificial presenter or author.",
+      "evidence": "The live story gives 19% of respondents across Argentina, Denmark, France, Japan, the UK and the US, surveyed in June and July 2025, for one item covering an artificial presenter or author.",
+      "id": "6f47f796ab2a43f747c7",
+      "source": "https://uncanny.news/stories/reuters-institute-2025-artificial-presenter-comfort/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-27T06:08:54.810000Z",
+      "claim": "The nine sources with their titles, dates and languages",
+      "evidence": "All nine links open the named pages and each is used. Legal notice and privacy policy show 25 and 26 December 2026; the two articles are dated 14 and 15 December. The titles of the two articles are given in shortened form.",
+      "id": "97400eb17aeea2bda42e",
+      "source": "https://www.mixiafm.com/prensa",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-27T06:08:54.810000Z",
+      "claim": "An older radio mixing desk with coloured sliders and buttons on a wooden table, photographed in a radio museum in Connecticut, US. Ethan Long, CC BY-SA 2.0, via Wikimedia Commons; cropped by uncanny.news",
+      "evidence": "The picture shows a white mixing desk with coloured sliders and buttons on a wooden surface. The file page names Ethan Long, CC BY-SA 2.0 and the Vintage Radio and Communications Museum of CT in Windsor, Connecticut. The upright original was cropped, as the credit says.",
+      "id": "44d24e07bdbe625371f5",
+      "source": "https://commons.wikimedia.org/wiki/File:Broadcast_Studio_(53998133784).jpg",
+      "verdict": "supported"
+    }
   ],
-  "findings": {},
+  "checker": "Claude Opus 5.6",
+  "checkerEffort": "high",
+  "events": [
+    "events/mixia-fm-ai-radio-hosts-spain/0001-draft.json",
+    "events/mixia-fm-ai-radio-hosts-spain/0002-review.json"
+  ],
+  "findings": {
+    "23a00ef2c8de0563eac0": {
+      "claim": "Partners would keep their local advertising and receive 30% of the national advertising MIXIA airs in their area.",
+      "evidence": "Local advertising stays with the partner. The 30% is only the standard share. The same sentence on the page gives founding partners 40%, for the length of the contract, and this applies to the first 50 stations that sign before 31 March 2027. A station signing when this story appears would therefore be offered 40% while places last. The launch release and Panorama Audiovisual also give both figures.",
+      "flaggedAt": "2026-12-27T06:08:54.810000Z",
+      "id": "23a00ef2c8de0563eac0",
+      "source": "https://www.mixiafm.com/asociate",
+      "verdict": "partly"
+    }
+  },
   "originalDate": "2026-12-11",
   "publishedDate": "2026-12-28",
   "sources": [

@@ -277,7 +277,8 @@
   "checkerEffort": "high",
   "events": [
     "events/mixia-fm-ai-radio-hosts-spain/0001-draft.json",
-    "events/mixia-fm-ai-radio-hosts-spain/0002-review.json"
+    "events/mixia-fm-ai-radio-hosts-spain/0002-review.json",
+    "events/mixia-fm-ai-radio-hosts-spain/0003-rewrite.json"
   ],
   "findings": {
     "23a00ef2c8de0563eac0": {
@@ -285,6 +286,8 @@
       "evidence": "Local advertising stays with the partner. The 30% is only the standard share. The same sentence on the page gives founding partners 40%, for the length of the contract, and this applies to the first 50 stations that sign before 31 March 2027. A station signing when this story appears would therefore be offered 40% while places last. The launch release and Panorama Audiovisual also give both figures.",
       "flaggedAt": "2026-12-27T06:08:54.810000Z",
       "id": "23a00ef2c8de0563eac0",
+      "rewrite": "events/mixia-fm-ai-radio-hosts-spain/0003-rewrite.json",
+      "rewrittenAt": "2026-12-27T06:10:15.126000Z",
       "source": "https://www.mixiafm.com/asociate",
       "verdict": "partly"
     }
@@ -292,17 +295,10 @@
   "originalDate": "2026-12-11",
   "publishedDate": "2026-12-28",
   "sources": [
-    "https://www.mixiafm.com/prensa",
     "https://www.mixiafm.com/",
-    "https://www.mixiafm.com/directo",
     "https://www.mixiafm.com/asociate",
-    "https://www.mixiafm.com/aviso-legal",
-    "https://www.mixiafm.com/privacidad",
-    "https://www.mixiatv.com/prensa",
-    "https://www.panoramaaudiovisual.com/2026/12/14/mixia-fm-radio-espanol-inteligencia-artificial/",
-    "https://www.voiceoverherald.com/mixia-fm-ai-radio-17-virtual-hosts-spain-fm-stations/",
-    "https://uncanny.news/stories/spotify-dj-xavier-jernigan-sonantic-voice/",
-    "https://uncanny.news/stories/reuters-institute-2025-artificial-presenter-comfort/"
+    "https://www.mixiafm.com/directo",
+    "https://www.mixiafm.com/prensa"
   ],
   "writer": "Claude Opus 5.6",
   "writerEffort": "medium"

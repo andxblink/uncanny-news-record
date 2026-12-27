@@ -10,7 +10,7 @@ According to the release, AI writes the scripts, the news bulletins and the intr
 
 A [second release, dated 19 December](https://www.mixiafm.com/prensa), presents a daily segment of news about AI. It says its hosts, Carla and Dani, do not exist either. The sister channel MIXIA TV announced a quiz with an AI-made host, Vega, [on 15 December](https://www.mixiatv.com/prensa).
 
-The [legal notice](https://www.mixiafm.com/aviso-legal) names one person, Gabriel Cerro Moreno, as sole owner and as responsible for the content. The [page for FM stations](https://www.mixiafm.com/asociate) says a person reviews local news made for partners before it airs. We found no such statement about the station's own bulletins.
+The [legal notice](https://www.mixiafm.com/aviso-legal) names one person, Gabriel Cerro Moreno, as sole owner and as responsible for the content. The [page for FM stations](https://www.mixiafm.com/asociate) says a person reviews local news made for partners before it airs. The [home page](https://www.mixiafm.com/) says the station's written news is made with AI from the national press and checked against it, without saying by whom. We found no statement that a person reviews the station's own bulletins.
 
 ## Calling an AI host
 
@@ -22,11 +22,11 @@ Before the buttons work, callers must tick a box. It says they are at least 14 a
 
 The [home page](https://www.mixiafm.com/) carries this notice below the day's schedule: "The voices of MIXIA FM are made with artificial intelligence" (our translation from Spanish). Beside the call button it says: "Mía is a voice made with artificial intelligence: when you call, you talk to her in real time" (our translation).
 
-The separate [live page](https://www.mixiafm.com/directo), which gives the stream address for cars and other players, also introduces Mía. We found no AI notice in its text on 27 December. We did not listen to the stream or call, so we cannot say what is announced there.
+The separate [live page](https://www.mixiafm.com/directo), which gives the stream address for cars and other players, also names Mía. We found no AI notice in its text on 27 December. The [launch release](https://www.mixiafm.com/prensa) says the station itself states that its voices are AI-made. We did not listen to the stream or call, so we cannot say what is announced there.
 
 ## The offer to FM stations
 
-MIXIA FM offers FM stations in Spain [up to 20 hours a day free of charge](https://www.mixiafm.com/asociate), with "no presenters to pay" (our translation). Partners would keep their local advertising and receive 30% of the national advertising MIXIA airs in their area. On FM, the page says, the station identifies itself as "the radio made with artificial intelligence" (our translation).
+MIXIA FM offers FM stations in Spain [up to 20 hours a day free of charge](https://www.mixiafm.com/asociate), with "no presenters to pay" (our translation). Partners would keep their local advertising and receive 30% of the national advertising MIXIA airs in their area. Founding partners, the first 50 stations to sign before 31 March 2027, get 40%. On air, the page says, the station identifies itself as "the radio made with artificial intelligence" (our translation).
 
 ## What is not known
 

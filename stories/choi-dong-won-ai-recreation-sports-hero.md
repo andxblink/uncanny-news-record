@@ -10,15 +10,15 @@ His son, Choi Ki-ho, was in the room and accepted the plaque for the family. "It
 
 The Korean Sport & Olympic Committee, the national body for sport, has [chosen Sports Heroes since 2011](https://isplus.com/article/view/isp202612150056). Choi is the 19th, and the first from baseball. In 1984 he won four games of the Korean Series, the championship final, and brought the Lotte Giants of Busan their first title. He also [campaigned for players' rights](https://www.koreajoongangdaily.com/sports/late-baseball-legend-choi-dongwon-posthumously-inducted-into-hall-of-fame/13024781).
 
-The [news agency Newsis](https://www.fnnews.com/news/202612151557562814) reported that people across the hall wiped away tears when the recreation appeared. The daily [Dong-A Ilbo](https://m.news.nate.com/view/20261216n01356) wrote that it spoke in Busan dialect, the speech of his home city.
+The [news agency Newsis](https://www.fnnews.com/news/202612151557562814) reported that people in various parts of the hall were seen wiping away tears when the recreation appeared. The daily [Dong-A Ilbo](https://www.donga.com/news/Sports/article/all/20261215/135207378/2) wrote that it spoke in Busan dialect, the speech of his home city.
 
-Asked what his father would have said had he really been there, the son [imagined a joke](https://isplus.com/article/view/isp202612150119): "Look, your dad's cool, isn't he?"
+Asked what his father would have said had he really been there, the son [imagined a joke](https://isplus.com/article/view/isp202612150119) (our translation): "Look, your dad's cool, isn't he?"
 
 ## What the maker says
 
-The video was made by [VaiceOne](https://www.vaiceone.com/), a South Korean company that recreates voices and faces with AI. In a [statement reported by ETNews](https://www.etnews.com/20261218000181) on 18 December, it said it worked from surviving material and aimed to make the face, the voice and his particular way of speaking seem natural. The report does not name the recordings or pictures used.
+VaiceOne, a South Korean company that recreates voices and faces with AI, says it made the video, [ETNews reported](https://www.etnews.com/20261218000181) on 18 December. According to the same report, it worked from surviving material and aimed to make the face, the voice and his particular way of speaking seem natural. The report does not name the recordings or pictures used.
 
-The company's head, Won Jeong-woo, said the team had worked with care because many people still remember the player. AI "cannot take the place of someone who has gone", he said, but it can help people recall what that person stood for and how they sounded (our translation).
+The company's head, Won Jeong-woo, said the team had worked with care because many people still remember the player. AI "cannot take the place of someone who has gone", Won said, but it can help people recall what that person stood for and how they sounded (our translation).
 
 It was not the first recreation of Choi. In 2022 the game company Com2uS [showed how it had rebuilt him](https://www.mt.co.kr/tech/2022/07/19/2022071910083258739) as he looked in his playing days, to promote a baseball game. AI software analysed his voice from broadcasts, interviews and privately held material.
 
@@ -39,9 +39,8 @@ For relatives, seeing a recreation can bring mixed feelings. In a [small study o
 - [Newsis, carried by Financial News: report from the ceremony (in Korean)](https://www.fnnews.com/news/202612151557562814), 15 December 2026
 - [Korea JoongAng Daily: Late baseball legend Choi Dong-won posthumously inducted into hall of fame](https://www.koreajoongangdaily.com/sports/late-baseball-legend-choi-dongwon-posthumously-inducted-into-hall-of-fame/13024781), 15 December 2026
 - [Star News: photograph of the screen (in Korean)](https://www.starnewskorea.com/sports/2026/12/15/2026121515262399573), 15 December 2026
-- [Dong-A Ilbo, carried by Nate: report from the ceremony (in Korean)](https://m.news.nate.com/view/20261216n01356), 16 December 2026
+- [Dong-A Ilbo: report from the ceremony (in Korean)](https://www.donga.com/news/Sports/article/all/20261215/135207378/2), 16 December 2026
 - [ETNews: statement by the maker of the video (in Korean)](https://www.etnews.com/20261218000181), 18 December 2026
-- [VaiceOne: company website (in Korean)](https://www.vaiceone.com/), checked 27 December 2026
 - [Money Today: how Com2uS recreated Choi Dong-won for a game (in Korean)](https://www.mt.co.kr/tech/2022/07/19/2022071910083258739), 19 July 2022
 - [uncanny.news: South Korean bill would cover AI copies of well-known people's faces and voices](https://uncanny.news/stories/south-korea-likeness-bill-ai-face-voice-copies/), 23 December 2026
 - [uncanny.news: South Korea's AI Act separates a service notice from a label on realistic media](https://uncanny.news/stories/south-korea-ai-act-article-31-realistic-media-label/), 27 November 2026

@@ -277,7 +277,8 @@
   "checkerEffort": "high",
   "events": [
     "events/choi-dong-won-ai-recreation-sports-hero/0001-draft.json",
-    "events/choi-dong-won-ai-recreation-sports-hero/0002-review.json"
+    "events/choi-dong-won-ai-recreation-sports-hero/0002-review.json",
+    "events/choi-dong-won-ai-recreation-sports-hero/0003-rewrite.json"
   ],
   "findings": {
     "09c4c13d572fbcee80b4": {
@@ -285,6 +286,8 @@
       "evidence": "The Korean words are in the report and the English is faithful. Star News confirms that he was asked. But this is a translated quotation and, unlike the son's other quotation and those of the company's head, it is not marked as our translation.",
       "flaggedAt": "2026-12-27T12:27:55.048000Z",
       "id": "09c4c13d572fbcee80b4",
+      "rewrite": "events/choi-dong-won-ai-recreation-sports-hero/0003-rewrite.json",
+      "rewrittenAt": "2026-12-27T12:29:17.432000Z",
       "source": "https://isplus.com/article/view/isp202612150119",
       "verdict": "partly"
     },
@@ -293,6 +296,8 @@
       "evidence": "The linked Nate page did not answer in repeated attempts on 27 December 2026, so it could not be confirmed that it holds this article. The newspaper's own page opens and carries the claim: donga.com/news/Sports/article/all/20261215/135207378/2, published 16 December 2026.",
       "flaggedAt": "2026-12-27T12:27:55.048000Z",
       "id": "856df34c41b4cd62cbbd",
+      "rewrite": "events/choi-dong-won-ai-recreation-sports-hero/0003-rewrite.json",
+      "rewrittenAt": "2026-12-27T12:29:17.432000Z",
       "source": "https://m.news.nate.com/view/20261216n01356",
       "verdict": "source unreachable"
     }
@@ -300,15 +305,14 @@
   "originalDate": "2026-12-15",
   "publishedDate": "2026-12-28",
   "sources": [
+    "https://www.koreajoongangdaily.com/sports/late-baseball-legend-choi-dongwon-posthumously-inducted-into-hall-of-fame/13024781",
     "https://isplus.com/article/view/isp202612150119",
     "https://isplus.com/article/view/isp202612150056",
     "https://www.fnnews.com/news/202612151557562814",
-    "https://www.koreajoongangdaily.com/sports/late-baseball-legend-choi-dongwon-posthumously-inducted-into-hall-of-fame/13024781",
-    "https://www.starnewskorea.com/sports/2026/12/15/2026121515262399573",
-    "https://m.news.nate.com/view/20261216n01356",
+    "https://www.donga.com/news/Sports/article/all/20261215/135207378/2",
     "https://www.etnews.com/20261218000181",
-    "https://www.vaiceone.com/",
     "https://www.mt.co.kr/tech/2022/07/19/2022071910083258739",
+    "https://www.starnewskorea.com/sports/2026/12/15/2026121515262399573",
     "https://uncanny.news/stories/south-korea-likeness-bill-ai-face-voice-copies/",
     "https://uncanny.news/stories/south-korea-ai-act-article-31-realistic-media-label/",
     "https://uncanny.news/stories/ai-memorials-bereaved-adults-china/"

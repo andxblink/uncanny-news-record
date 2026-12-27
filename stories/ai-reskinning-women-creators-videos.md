@@ -10,7 +10,7 @@ Experts call the practice "reskinning", according to a [BBC Verify investigation
 
 Older copies used face swaps, which changed only the face, [Mashable writes](https://mashable.com/life/creators-are-sick-of-ai-accounts-stealing-their-videos). With newer tools, a user uploads someone else's clip and one picture of an AI character. The software redraws the whole person, including hair, body and clothes, but keeps the movement and the light. The sound is usually left alone.
 
-"It's like I'm hearing me, but I'm not seeing me," Annika Osterlund told Mashable. The copy kept her joke, her voice and her bedroom wall. Musician Kellin Hanas found a copy of her trumpet video. "Those are my fingers playing the exact trumpet that I own," she said.
+"It's like I'm hearing me, but I'm not seeing me," Annika Osterlund told Mashable. The copy kept her joke, her voice and her bedroom wall. A trumpet video by musician Kellin Hanas was copied too. "Those are my fingers playing the exact trumpet that I own," she said.
 
 Mashable reports that some of the copying accounts lead to paid adult pages.
 
@@ -26,7 +26,7 @@ Meta, which owns Instagram, told Mashable that its rules apply to all content, A
 
 In November, [Instagram announced "content protection"](https://creators.instagram.com/blog/introducing-content-protection), a tool that alerts enrolled creators to visual matches of their videos. The company acknowledged that AI copies "may not visually match" the original. It said it would begin testing, with a small group, a search for the same spoken words "even when the visuals have been replaced by AI".
 
-Other tools look for a person's own face, such as [YouTube's likeness detection](https://uncanny.news/stories/youtube-likeness-detection-all-adult-creators). In a reskinned video, the face shown is an invented one. TikTok says it is testing a tool called Likeness Detection with a select group of US creators, [Mashable reports](https://mashable.com/life/creators-are-sick-of-ai-accounts-stealing-their-videos). It is unclear, the site writes, whether a tool built to match a creator's likeness would catch a video in which her face is gone but her voice and room are still there.
+Other tools look for a person's own face, such as [YouTube's likeness detection](https://uncanny.news/stories/youtube-likeness-detection-all-adult-creators). In a reskinned video, the face shown is an invented one. In November, [TikTok announced](https://newsroom.tiktok.com/more-tools-to-provide-clarity-and-control-around-ai-generated-content?lang=en-GB) that it was starting a global rollout of its own tool, [Likeness Detection](https://uncanny.news/stories/tiktok-likeness-detection-ai-content-checker). Descriptions differ: in [Mashable's December report](https://mashable.com/life/creators-are-sick-of-ai-accounts-stealing-their-videos), TikTok says it is testing the tool with a select group of US creators. It is unclear, the site writes, whether a tool built to match a creator's likeness would catch a video in which her face is gone but her voice and room are still there.
 
 [TikTok's guidelines](https://www.tiktok.com/safety/en/policies-and-engagement/integrity-authenticity) ban impersonation and content that violates someone else's intellectual property. They also require labels on realistic AI-generated scenes or people.
 
@@ -41,6 +41,7 @@ Neither Mashable nor the BBC gives a total for the accounts, the copied creators
 - [Mashable: AI accounts are stealing women creators' videos, bedrooms and all](https://mashable.com/life/creators-are-sick-of-ai-accounts-stealing-their-videos), 17 December 2026
 - [BBC Verify: The real people finding their work copied and stolen by AI characters](https://www.bbc.com/news/articles/cm7527kp4qrpo), 22 November 2026
 - [Instagram for Creators: Introducing content protection](https://creators.instagram.com/blog/introducing-content-protection), 17 November 2026
+- [TikTok Newsroom: More tools to provide clarity and control around AI-generated content](https://newsroom.tiktok.com/more-tools-to-provide-clarity-and-control-around-ai-generated-content?lang=en-GB), 20 November 2026
 - [TikTok Community Guidelines: Integrity and Authenticity](https://www.tiktok.com/safety/en/policies-and-engagement/integrity-authenticity), in effect since 24 September 2026
 - [Fanvue: Community Guidelines](https://legal.fanvue.com/community-guidelines), updated 27 November 2026
 

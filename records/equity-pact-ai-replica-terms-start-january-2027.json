@@ -802,7 +802,8 @@
     "events/equity-pact-ai-replica-terms-start-january-2027/0004-review.json",
     "events/equity-pact-ai-replica-terms-start-january-2027/0005-rewrite.json",
     "events/equity-pact-ai-replica-terms-start-january-2027/0006-review.json",
-    "events/equity-pact-ai-replica-terms-start-january-2027/0007-publication.json"
+    "events/equity-pact-ai-replica-terms-start-january-2027/0007-publication.json",
+    "events/equity-pact-ai-replica-terms-start-january-2027/0008-live-check.json"
   ],
   "findings": {
     "1bb8999866b0744d910c": {
@@ -836,6 +837,10 @@
       "verdict": "partly"
     }
   },
+  "firstRelease": "main-146",
+  "firstVerifiedUTC": "2026-12-27T23:05:15.771380Z",
+  "latestRelease": "main-146",
+  "latestVerifiedUTC": "2026-12-27T23:05:15.771380Z",
   "originalDate": "2026-12-02",
   "publishedDate": "2026-12-28",
   "sources": [

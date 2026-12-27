@@ -527,7 +527,8 @@
     "events/equity-pact-ai-replica-terms-start-january-2027/0001-draft.json",
     "events/equity-pact-ai-replica-terms-start-january-2027/0002-review.json",
     "events/equity-pact-ai-replica-terms-start-january-2027/0003-rewrite.json",
-    "events/equity-pact-ai-replica-terms-start-january-2027/0004-review.json"
+    "events/equity-pact-ai-replica-terms-start-january-2027/0004-review.json",
+    "events/equity-pact-ai-replica-terms-start-january-2027/0005-rewrite.json"
   ],
   "findings": {
     "1bb8999866b0744d910c": {
@@ -535,6 +536,8 @@
       "evidence": "The limit is right, the parties are wrong. CineD says the agreement applies to Equity-Pact contracts only. Equity explains what these are: contracts for featured artists and stunt performers who work on an Equity-Pact contract. They are performers' engagements on the terms the two bodies agreed, not contracts between the union and the trade body. Pact likewise speaks of provisions between artists and producers. Possible wording: The deal covers only performers working under Equity-Pact contracts.",
       "flaggedAt": "2026-12-27T18:19:05.029000Z",
       "id": "1bb8999866b0744d910c",
+      "rewrite": "events/equity-pact-ai-replica-terms-start-january-2027/0005-rewrite.json",
+      "rewrittenAt": "2026-12-27T18:20:12.214000Z",
       "source": "https://www.equity.org.uk/campaigns-policy/stop-ai-stealing-the-show",
       "verdict": "partly"
     },
@@ -562,9 +565,7 @@
   "originalDate": "2026-12-02",
   "publishedDate": "2026-12-28",
   "sources": [
-    "https://www.equity.org.uk/news/2026/performers-98-backing-for-new-tv-and-film-agreement",
-    "https://www.pact.co.uk/resource/pact-secures-deal-with-equity-that-facilitates-inward-productions-and-protects-psb-commissions-and-indie-film.html",
-    "https://www.screendaily.com/news/uk-equity-members-vote-overwhelmingly-in-favour-of-pact-film-and-tv-agreements/5223000.article",
+    "https://www.equity.org.uk/campaigns-policy/stop-ai-stealing-the-show",
     "https://www.cined.com/equity-and-pact-agree-first-uk-wide-ai-protections-for-film-and-tv-performers/"
   ],
   "writer": "Claude Opus 5.6",

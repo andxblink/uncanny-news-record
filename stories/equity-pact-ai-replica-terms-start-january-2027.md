@@ -1,6 +1,6 @@
 # Terms on AI copies of UK film and TV performers start on 1 January 2027
 
-Members of the union Equity accepted a deal with producers' body Pact: notice before scans and pay for digital replicas. One report says Equity told members the deal has no explicit protection against AI training.
+Members of the union Equity accepted a deal with producers' body Pact that brings notice before scans and pay for digital replicas.
 
 Performers working under a new UK film and TV agreement are to get 48 hours' notice before they are scanned, and payment when a digital copy of them is made and when it is used, according to their union, Equity. The agreement is with Pact, the trade body for independent producers. Equity [announced on 2 December 2026](https://www.equity.org.uk/news/2026/performers-98-backing-for-new-tv-and-film-agreement) that its members had accepted it. It applies to productions budgeted from 1 January 2027 and lasts three years.
 
@@ -18,7 +18,7 @@ Consent to a replica covers one specific production, according to [the filmmakin
 
 CineD also reports two limits, in an article published before the result. Equity told members that the agreement has [no explicit protection against using performances to train AI systems](https://www.cined.com/equity-and-pact-agree-first-uk-wide-ai-protections-for-film-and-tv-performers/), it says. And the terms do not cover the scanning traditionally done for visual effects.
 
-The deal covers only [contracts between Equity and Pact](https://www.cined.com/equity-and-pact-agree-first-uk-wide-ai-protections-for-film-and-tv-performers/). The union has [separate agreements](https://www.equity.org.uk/campaigns-policy/pact-demand-better-in-film-and-tv) for the BBC, ITV and streaming services, among others.
+The deal covers only [performers working under Equity-Pact contracts](https://www.cined.com/equity-and-pact-agree-first-uk-wide-ai-protections-for-film-and-tv-performers/). For the AI terms, Equity names [featured artists and stunt performers](https://www.equity.org.uk/campaigns-policy/stop-ai-stealing-the-show). The union has [separate agreements](https://www.equity.org.uk/campaigns-policy/pact-demand-better-in-film-and-tv) for the BBC, ITV and streaming services, among others.
 
 The clauses themselves are not public. Equity keeps the [full terms](https://www.equity.org.uk/campaigns-policy/pact-demand-better-in-film-and-tv) behind a member login, and Pact's documents are [for its members only](https://www.pact.co.uk/resource/new-pact-equity-agreements-rate-cards-now-available.html). We could therefore not check the exact wording on scans, consent, pay or training data.
 
@@ -32,6 +32,7 @@ For viewers, the public summaries mention no on-screen label for a replica. The 
 
 - [Equity: Performers 98% backing for new TV and film agreement](https://www.equity.org.uk/news/2026/performers-98-backing-for-new-tv-and-film-agreement), 2 December 2026
 - [Equity: Film & TV Pay, Rights & PACT Agreement](https://www.equity.org.uk/campaigns-policy/pact-demand-better-in-film-and-tv), updated 2 December 2026
+- [Equity: Stop AI Stealing the Show](https://www.equity.org.uk/campaigns-policy/stop-ai-stealing-the-show), campaign page, no date shown
 - [Pact: Pact secures deal with Equity that facilitates inward productions and protects PSB commissions and indie film](https://www.pact.co.uk/resource/pact-secures-deal-with-equity-that-facilitates-inward-productions-and-protects-psb-commissions-and-indie-film.html), press release, 2 December 2026
 - [Screen Daily: UK Equity members vote overwhelmingly in favour of Pact film and TV agreements](https://www.screendaily.com/news/uk-equity-members-vote-overwhelmingly-in-favour-of-pact-film-and-tv-agreements/5223000.article), 2 December 2026
 - [CineD: Equity and Pact Agree First UK-Wide AI Protections for Film and TV Performers](https://www.cined.com/equity-and-pact-agree-first-uk-wide-ai-protections-for-film-and-tv-performers/), 1 December 2026

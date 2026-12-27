@@ -317,7 +317,8 @@
   "checkerEffort": "high",
   "events": [
     "events/ai-reskinning-women-creators-videos/0001-draft.json",
-    "events/ai-reskinning-women-creators-videos/0002-review.json"
+    "events/ai-reskinning-women-creators-videos/0002-review.json",
+    "events/ai-reskinning-women-creators-videos/0003-rewrite.json"
   ],
   "findings": {
     "4b023953287035f892f8": {
@@ -325,6 +326,8 @@
       "evidence": "Osterlund describes it: someone tagged her in the copy and she recognised her own wall. For Hanas the article reports what the copy showed, the reports filed and how she felt, but not how she came across it. The statement holds for one of the two.",
       "flaggedAt": "2026-12-27T06:07:20.016000Z",
       "id": "4b023953287035f892f8",
+      "rewrite": "events/ai-reskinning-women-creators-videos/0003-rewrite.json",
+      "rewrittenAt": "2026-12-27T06:08:26.027000Z",
       "source": "https://mashable.com/life/creators-are-sick-of-ai-accounts-stealing-their-videos",
       "verdict": "partly"
     },
@@ -333,6 +336,8 @@
       "evidence": "Musicians, dancers and comedians are named as affected. Men are not shown as a group: the article presents one man whose video was copied, a Norwegian dancer, and his replacement was an AI-generated bunny, not an invented woman as in the paragraph before. Mashable, not the BBC, says that men have been reskinned with a woman.",
       "flaggedAt": "2026-12-27T06:07:20.016000Z",
       "id": "61278101c2fdc678a46d",
+      "rewrite": "events/ai-reskinning-women-creators-videos/0003-rewrite.json",
+      "rewrittenAt": "2026-12-27T06:08:26.027000Z",
       "source": "https://www.bbc.com/news/articles/cm7527kp4qrpo",
       "verdict": "partly"
     },
@@ -341,6 +346,8 @@
       "evidence": "The definition and the two interviews are supported. Only Hanas tells Mashable what a report achieved. For Osterlund the article says only that she could not work out which reason to report under and that the copy was still up; it gives no report by her and no result. The sentence credits both creators with it.",
       "flaggedAt": "2026-12-27T06:07:20.016000Z",
       "id": "9c49778223f9d5e3d9d6",
+      "rewrite": "events/ai-reskinning-women-creators-videos/0003-rewrite.json",
+      "rewrittenAt": "2026-12-27T06:08:26.027000Z",
       "source": "https://mashable.com/life/creators-are-sick-of-ai-accounts-stealing-their-videos",
       "verdict": "partly"
     }
@@ -349,11 +356,7 @@
   "publishedDate": "2026-12-28",
   "sources": [
     "https://mashable.com/life/creators-are-sick-of-ai-accounts-stealing-their-videos",
-    "https://www.bbc.com/news/articles/cm7527kp4qrpo",
-    "https://creators.instagram.com/blog/introducing-content-protection",
-    "https://www.tiktok.com/safety/en/policies-and-engagement/integrity-authenticity",
-    "https://legal.fanvue.com/community-guidelines",
-    "https://uncanny.news/stories/youtube-likeness-detection-all-adult-creators"
+    "https://www.bbc.com/news/articles/cm7527kp4qrpo"
   ],
   "writer": "Claude Opus 5.6",
   "writerEffort": "medium"

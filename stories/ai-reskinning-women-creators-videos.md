@@ -1,10 +1,10 @@
 # AI accounts keep women creators' videos and replace the woman in them
 
-In "reskinning", AI swaps the person in a real video for an invented one. Two creators told Mashable how it happened to them and what a report achieved.
+In "reskinning", AI swaps the person in a real video for an invented one. Two creators whose videos were copied this way spoke to Mashable.
 
-Accounts on TikTok and Instagram are taking videos by real creators, most of them women, and using AI to put an invented woman in their place, [Mashable reported on 17 December 2026](https://mashable.com/life/creators-are-sick-of-ai-accounts-stealing-their-videos). Two creators described to the site how they found their own work with somebody else in it.
+Accounts on TikTok and Instagram are taking videos by real creators, most of them women, and using AI to put an invented woman in their place, [Mashable reported on 17 December 2026](https://mashable.com/life/creators-are-sick-of-ai-accounts-stealing-their-videos). Two creators whose videos were copied this way spoke to the site.
 
-Experts call the practice "reskinning", according to a [BBC Verify investigation](https://www.bbc.com/news/articles/cm7527kp4qrpo) published on 22 November. It found musicians, dancers and comedians copied in the same way, men among them.
+Experts call the practice "reskinning", according to a [BBC Verify investigation](https://www.bbc.com/news/articles/cm7527kp4qrpo) published on 22 November. It names musicians, dancers and comedians among those affected. One case is a Norwegian man known for his dancing videos: the copy showed an AI-generated bunny in his place. Men have also been replaced with a woman, [Mashable writes](https://mashable.com/life/creators-are-sick-of-ai-accounts-stealing-their-videos).
 
 ## What stays and what is replaced
 
@@ -16,7 +16,7 @@ Mashable reports that some of the copying accounts lead to paid adult pages.
 
 ## Which report worked
 
-Hanas told Mashable that hundreds of followers reported the copies for impersonation and scams, and that Instagram told them nothing was wrong. The videos came down within 48 hours after she filed an intellectual property report, a complaint that someone is using your work without permission. The account was removed later. Another account with a copy of her video was still active when Mashable published.
+Hanas told Mashable that hundreds of followers reported the copies for impersonation and scams, and that Instagram told them nothing was wrong. The videos came down within 48 hours after she filed an intellectual property report, a complaint that someone is using your work without permission. The account was removed later. Another account with a copy of her video was still active when Mashable wrote its report.
 
 Osterlund could not work out which reason to choose on TikTok. "It's not impersonation... it's just not real," she said. The copy of her video was also still up.
 
@@ -26,7 +26,7 @@ Meta, which owns Instagram, told Mashable that its rules apply to all content, A
 
 In November, [Instagram announced "content protection"](https://creators.instagram.com/blog/introducing-content-protection), a tool that alerts enrolled creators to visual matches of their videos. The company acknowledged that AI copies "may not visually match" the original. It said it would begin testing, with a small group, a search for the same spoken words "even when the visuals have been replaced by AI".
 
-Other tools look for a person's own face, such as [YouTube's likeness detection](https://uncanny.news/stories/youtube-likeness-detection-all-adult-creators). In a reskinned video, the face shown is an invented one. The sources for this story do not say how face-search tools deal with such copies.
+Other tools look for a person's own face, such as [YouTube's likeness detection](https://uncanny.news/stories/youtube-likeness-detection-all-adult-creators). In a reskinned video, the face shown is an invented one. TikTok says it is testing a tool called Likeness Detection with a select group of US creators, [Mashable reports](https://mashable.com/life/creators-are-sick-of-ai-accounts-stealing-their-videos). It is unclear, the site writes, whether a tool built to match a creator's likeness would catch a video in which her face is gone but her voice and room are still there.
 
 [TikTok's guidelines](https://www.tiktok.com/safety/en/policies-and-engagement/integrity-authenticity) ban impersonation and content that violates someone else's intellectual property. They also require labels on realistic AI-generated scenes or people.
 

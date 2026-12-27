@@ -1,9 +1,350 @@
 {
-  "assessments": [],
-  "events": [
-    "events/ai-reskinning-women-creators-videos/0001-draft.json"
+  "assessments": [
+    {
+      "checkedAt": "2026-12-27T06:07:20.016000Z",
+      "claim": "AI accounts keep women creators' videos and replace the woman in them",
+      "evidence": "The article is about accounts that keep a creator's clip, voice and setting and swap the woman in it for an AI character. Its own headline speaks of stolen videos by women creators.",
+      "id": "4e9be7b3cec9fc01044c",
+      "source": "https://mashable.com/life/creators-are-sick-of-ai-accounts-stealing-their-videos",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-27T06:07:20.016000Z",
+      "claim": "In \"reskinning\", AI swaps the person in a real video for an invented one. Two creators told Mashable how it happened to them and what a report achieved.",
+      "evidence": "The definition and the two interviews are supported. Only Hanas tells Mashable what a report achieved. For Osterlund the article says only that she could not work out which reason to report under and that the copy was still up; it gives no report by her and no result. The sentence credits both creators with it.",
+      "id": "9c49778223f9d5e3d9d6",
+      "source": "https://mashable.com/life/creators-are-sick-of-ai-accounts-stealing-their-videos",
+      "verdict": "partly"
+    },
+    {
+      "checkedAt": "2026-12-27T06:07:20.016000Z",
+      "claim": "Planned publication day: 28 December 2026",
+      "evidence": "Taken as given: the planned Berlin release day. It falls after every source date used.",
+      "id": "4bdafce8b598d5efd69d",
+      "source": "https://mashable.com/life/creators-are-sick-of-ai-accounts-stealing-their-videos",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-27T06:07:20.016000Z",
+      "claim": "Original date: 17 December 2026",
+      "evidence": "The page gives its publication time as 17 December 2026, 10:00 UTC, and shows the same day in the byline.",
+      "id": "26a5c3e94b376b2bfac2",
+      "source": "https://mashable.com/life/creators-are-sick-of-ai-accounts-stealing-their-videos",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-27T06:07:20.016000Z",
+      "claim": "Accounts on TikTok and Instagram are taking videos by real creators, most of them women, and using AI to put an invented woman in their place, Mashable reported on 17 December 2026.",
+      "evidence": "Mashable describes a growing number of creators, most of them women, whose videos are remade by AI avatar accounts on TikTok and Instagram that put an AI woman over the original person.",
+      "id": "f809299148db5091fa1a",
+      "source": "https://mashable.com/life/creators-are-sick-of-ai-accounts-stealing-their-videos",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-27T06:07:20.016000Z",
+      "claim": "Two creators described to the site how they found their own work with somebody else in it.",
+      "evidence": "Osterlund describes it: someone tagged her in the copy and she recognised her own wall. For Hanas the article reports what the copy showed, the reports filed and how she felt, but not how she came across it. The statement holds for one of the two.",
+      "id": "4b023953287035f892f8",
+      "source": "https://mashable.com/life/creators-are-sick-of-ai-accounts-stealing-their-videos",
+      "verdict": "partly"
+    },
+    {
+      "checkedAt": "2026-12-27T06:07:20.016000Z",
+      "claim": "Experts call the practice \"reskinning\", according to a BBC Verify investigation published on 22 November.",
+      "evidence": "The BBC Verify article is dated 22 November 2026 and says experts call the practice reskinning.",
+      "id": "39ada499240230007a24",
+      "source": "https://www.bbc.com/news/articles/cm7527kp4qrpo",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-27T06:07:20.016000Z",
+      "claim": "It found musicians, dancers and comedians copied in the same way, men among them.",
+      "evidence": "Musicians, dancers and comedians are named as affected. Men are not shown as a group: the article presents one man whose video was copied, a Norwegian dancer, and his replacement was an AI-generated bunny, not an invented woman as in the paragraph before. Mashable, not the BBC, says that men have been reskinned with a woman.",
+      "id": "61278101c2fdc678a46d",
+      "source": "https://www.bbc.com/news/articles/cm7527kp4qrpo",
+      "verdict": "partly"
+    },
+    {
+      "checkedAt": "2026-12-27T06:07:20.016000Z",
+      "claim": "Older copies used face swaps, which changed only the face, Mashable writes.",
+      "evidence": "Mashable says older versions put an AI face on a real woman's body and left the rest, and that the earlier tools could only change the face.",
+      "id": "5e65003e7353df887ef9",
+      "source": "https://mashable.com/life/creators-are-sick-of-ai-accounts-stealing-their-videos",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-27T06:07:20.016000Z",
+      "claim": "With newer tools, a user uploads someone else's clip and one picture of an AI character.",
+      "evidence": "Mashable describes an operator uploading another person's clip together with a single image of an AI character.",
+      "id": "8469248931e275ef12a6",
+      "source": "https://mashable.com/life/creators-are-sick-of-ai-accounts-stealing-their-videos",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-27T06:07:20.016000Z",
+      "claim": "The software redraws the whole person, including hair, body and clothes, but keeps the movement and the light. The sound is usually left alone.",
+      "evidence": "Mashable lists face, hair, body shape and clothing as redrawn, movement, lighting and atmosphere as kept, and says the audio usually is not touched. The story's next paragraph adds the kept room through an example.",
+      "id": "60fe5d855bb0e65b4e5f",
+      "source": "https://mashable.com/life/creators-are-sick-of-ai-accounts-stealing-their-videos",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-27T06:07:20.016000Z",
+      "claim": "\"It's like I'm hearing me, but I'm not seeing me,\" Annika Osterlund told Mashable.",
+      "evidence": "The quotation matches word for word and is attributed to her as said to Mashable.",
+      "id": "bece92b9b9aad79afc35",
+      "source": "https://mashable.com/life/creators-are-sick-of-ai-accounts-stealing-their-videos",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-27T06:07:20.016000Z",
+      "claim": "The copy kept her joke, her voice and her bedroom wall.",
+      "evidence": "Mashable names the same three things as hers in the copy.",
+      "id": "bcd8d688b79f7e2e6464",
+      "source": "https://mashable.com/life/creators-are-sick-of-ai-accounts-stealing-their-videos",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-27T06:07:20.016000Z",
+      "claim": "Musician Kellin Hanas found a copy of her trumpet video. \"Those are my fingers playing the exact trumpet that I own,\" she said.",
+      "evidence": "Mashable introduces her as a New York-based musician whose trumpet clip was remade. The quoted sentence matches word for word. Her own public post about the copy is embedded in the article.",
+      "id": "1969464f941a1ce2d726",
+      "source": "https://mashable.com/life/creators-are-sick-of-ai-accounts-stealing-their-videos",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-27T06:07:20.016000Z",
+      "claim": "Mashable reports that some of the copying accounts lead to paid adult pages.",
+      "evidence": "Mashable says such accounts often send viewers on to adult subscription sites and traces this for accounts that copied both creators.",
+      "id": "5ba23f54290b432dd458",
+      "source": "https://mashable.com/life/creators-are-sick-of-ai-accounts-stealing-their-videos",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-27T06:07:20.016000Z",
+      "claim": "Hanas told Mashable that hundreds of followers reported the copies for impersonation and scams, and that Instagram told them nothing was wrong.",
+      "evidence": "Mashable gives this as her account, with the same number, reasons and answer.",
+      "id": "6dc7be356790fdbef18b",
+      "source": "https://mashable.com/life/creators-are-sick-of-ai-accounts-stealing-their-videos",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-27T06:07:20.016000Z",
+      "claim": "The videos came down within 48 hours after she filed an intellectual property report, a complaint that someone is using your work without permission.",
+      "evidence": "Mashable says the videos only came down after she filed an intellectual property report and were gone within 48 hours. The explanation of the term is the story's own and fits the use described.",
+      "id": "1649b68dd74ab2d93d3e",
+      "source": "https://mashable.com/life/creators-are-sick-of-ai-accounts-stealing-their-videos",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-27T06:07:20.016000Z",
+      "claim": "The account was removed later. Another account with a copy of her video was still active when Mashable published.",
+      "evidence": "Mashable says Instagram later removed the first account and that a second one, which had reskinned the video with another avatar, was still active at the time of writing.",
+      "id": "3b491e8eda152ec31b8d",
+      "source": "https://mashable.com/life/creators-are-sick-of-ai-accounts-stealing-their-videos",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-27T06:07:20.016000Z",
+      "claim": "Osterlund could not work out which reason to choose on TikTok. \"It's not impersonation... it's just not real,\" she said.",
+      "evidence": "The article says she could not work out which reason to report it under. The quotation, ellipsis included, matches.",
+      "id": "3bc1f8866cbeb0cf48df",
+      "source": "https://mashable.com/life/creators-are-sick-of-ai-accounts-stealing-their-videos",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-27T06:07:20.016000Z",
+      "claim": "The copy of her video was also still up.",
+      "evidence": "Mashable states that the copy of her video was still up at the time of writing.",
+      "id": "dae6a6dc87f00d7e4555",
+      "source": "https://mashable.com/life/creators-are-sick-of-ai-accounts-stealing-their-videos",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-27T06:07:20.016000Z",
+      "claim": "Meta, which owns Instagram, told Mashable that its rules apply to all content, AI-generated or not, and that it acts against violations.",
+      "evidence": "A Meta spokesperson wrote that the Community Standards apply to all content regardless of whether it is AI-generated and that Meta takes action against violating content.",
+      "id": "b18cd093110ed81e31f6",
+      "source": "https://mashable.com/life/creators-are-sick-of-ai-accounts-stealing-their-videos",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-27T06:07:20.016000Z",
+      "claim": "In November, Instagram announced \"content protection\", a tool that alerts enrolled creators to visual matches of their videos.",
+      "evidence": "The announcement is dated 17 November 2026. It describes a tool for eligible creators who enrol that looks for visual matches of their original videos and alerts them.",
+      "id": "3429bf7f0c084515902b",
+      "source": "https://creators.instagram.com/blog/introducing-content-protection",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-27T06:07:20.016000Z",
+      "claim": "The company acknowledged that AI copies \"may not visually match\" the original.",
+      "evidence": "The page speaks of AI-generated content that uses elements of the original work but may not visually match it. The quoted words are exact.",
+      "id": "afc57f7d1eeb9a30bc37",
+      "source": "https://creators.instagram.com/blog/introducing-content-protection",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-27T06:07:20.016000Z",
+      "claim": "It said it would begin testing, with a small group, a search for the same spoken words \"even when the visuals have been replaced by AI\".",
+      "evidence": "The page says matching by spoken words would be tested with a small group of creators in the coming weeks. The quoted words are exact.",
+      "id": "86c9dcc310031dbe9558",
+      "source": "https://creators.instagram.com/blog/introducing-content-protection",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-27T06:07:20.016000Z",
+      "claim": "Other tools look for a person's own face, such as YouTube's likeness detection.",
+      "evidence": "The live story says the tool searches uploads for the faces of enrolled creators and currently detects faces only.",
+      "id": "d1559e6a6f7df25c0913",
+      "source": "https://uncanny.news/stories/youtube-likeness-detection-all-adult-creators/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-27T06:07:20.016000Z",
+      "claim": "In a reskinned video, the face shown is an invented one.",
+      "evidence": "Follows from Mashable's description: the face is among the parts the software redraws from the image of an AI character.",
+      "id": "6533919ca5dd0a2985f5",
+      "source": "https://mashable.com/life/creators-are-sick-of-ai-accounts-stealing-their-videos",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-27T06:07:20.016000Z",
+      "claim": "The sources for this story do not say how face-search tools deal with such copies.",
+      "evidence": "No source gives an answer. Mashable does raise the question for a likeness tool that TikTok says it is testing, and says it is unclear whether it would catch a video in which the creator's face is gone.",
+      "id": "12695e5cde05e3478e4d",
+      "source": "https://mashable.com/life/creators-are-sick-of-ai-accounts-stealing-their-videos",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-27T06:07:20.016000Z",
+      "claim": "TikTok's guidelines ban impersonation and content that violates someone else's intellectual property.",
+      "evidence": "The page lists impersonation among deceptive behaviours it does not allow and says content that violates another person's intellectual property rights is not allowed.",
+      "id": "661fae110115d39935e4",
+      "source": "https://www.tiktok.com/safety/en/policies-and-engagement/integrity-authenticity",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-27T06:07:20.016000Z",
+      "claim": "They also require labels on realistic AI-generated scenes or people.",
+      "evidence": "The page requires creators to label AI-generated or significantly edited content that shows realistic-looking scenes or people.",
+      "id": "a65ae74c58cb3d11b36d",
+      "source": "https://www.tiktok.com/safety/en/policies-and-engagement/integrity-authenticity",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-27T06:07:20.016000Z",
+      "claim": "Fanvue, a subscription site that allows adult content and AI-generated creators, told Mashable that the practice is \"in total breach\" of its terms and that it acts quickly on copyright and impersonation reports.",
+      "evidence": "Mashable describes the platform this way and quotes its head of trust and safety with these words about its terms of service, and reports that it acts quickly on DMCA requests, which are copyright takedown requests, and impersonation reports.",
+      "id": "7591c330c78e257ba727",
+      "source": "https://mashable.com/life/creators-are-sick-of-ai-accounts-stealing-their-videos",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-27T06:07:20.016000Z",
+      "claim": "Its published rules say \"AI-replicated media\" needs the documented consent of the original person depicted.",
+      "evidence": "The section on AI-generated media bars deepfaked or AI-replicated media without the documented consent and identity verification of the original individual depicted. The quoted term is exact.",
+      "id": "c9b2fb7731580b8ad9b9",
+      "source": "https://legal.fanvue.com/community-guidelines",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-27T06:07:20.016000Z",
+      "claim": "Neither Mashable nor the BBC gives a total for the accounts, the copied creators or the money earned.",
+      "evidence": "Read in full, neither article gives such a total. The BBC speaks of dozens of people who complained publicly; Mashable gives figures for a platform and for single accounts only.",
+      "id": "2fa66b747c541195f9c1",
+      "source": "https://mashable.com/life/creators-are-sick-of-ai-accounts-stealing-their-videos",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-27T06:07:20.016000Z",
+      "claim": "Mashable says it is hard to establish whether the copies make money at all, and that the people behind the accounts remain largely anonymous.",
+      "evidence": "Mashable says whether any of this makes money is hard to pin down and that the person or people behind the accounts remain largely anonymous.",
+      "id": "0781183800832cd717ba",
+      "source": "https://mashable.com/life/creators-are-sick-of-ai-accounts-stealing-their-videos",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-27T06:07:20.016000Z",
+      "claim": "Mashable: AI accounts are stealing women creators' videos, bedrooms and all, 17 December 2026",
+      "evidence": "Headline and date match the page. It is used throughout the story.",
+      "id": "147157440d67bc2c618f",
+      "source": "https://mashable.com/life/creators-are-sick-of-ai-accounts-stealing-their-videos",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-27T06:07:20.016000Z",
+      "claim": "BBC Verify: The real people finding their work copied and stolen by AI characters, 22 November 2026",
+      "evidence": "Headline and date match the page. It is used for the term and for who is affected.",
+      "id": "878bbac76126575a4ddc",
+      "source": "https://www.bbc.com/news/articles/cm7527kp4qrpo",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-27T06:07:20.016000Z",
+      "claim": "Instagram for Creators: Introducing content protection, 17 November 2026",
+      "evidence": "The page title begins with these words and the page is dated 17 November 2026. It is used for the tool and the planned test.",
+      "id": "4fe30384006e191e6135",
+      "source": "https://creators.instagram.com/blog/introducing-content-protection",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-27T06:07:20.016000Z",
+      "claim": "TikTok Community Guidelines: Integrity and Authenticity, in effect since 24 September 2026",
+      "evidence": "The page carries this title and gives 24 September 2026 as its effective date. It is used for the two rules.",
+      "id": "89de29ffff43a570cb2a",
+      "source": "https://www.tiktok.com/safety/en/policies-and-engagement/integrity-authenticity",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-27T06:07:20.016000Z",
+      "claim": "Fanvue: Community Guidelines, updated 27 November 2026",
+      "evidence": "The page carries this title and this update date. It is used for the consent rule.",
+      "id": "28416c8db85ae7686adc",
+      "source": "https://legal.fanvue.com/community-guidelines",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-27T06:07:20.016000Z",
+      "claim": "Photo of a tablet in a lit ring light on a metal stand in an empty room; Mbrickn, CC BY-SA 4.0, via Wikimedia Commons; cropped by uncanny.news",
+      "evidence": "The file page names the same author and licence and describes a tablet surrounded by a ring light. The original is an upright photo; the story shows a landscape section of it, as the crop note says. The alt text matches what is visible, and no person is shown.",
+      "id": "55447052149c0f03a192",
+      "source": "https://commons.wikimedia.org/wiki/File:Selfie_Machine.jpg",
+      "verdict": "supported"
+    }
   ],
-  "findings": {},
+  "checker": "Claude Opus 5.6",
+  "checkerEffort": "high",
+  "events": [
+    "events/ai-reskinning-women-creators-videos/0001-draft.json",
+    "events/ai-reskinning-women-creators-videos/0002-review.json"
+  ],
+  "findings": {
+    "4b023953287035f892f8": {
+      "claim": "Two creators described to the site how they found their own work with somebody else in it.",
+      "evidence": "Osterlund describes it: someone tagged her in the copy and she recognised her own wall. For Hanas the article reports what the copy showed, the reports filed and how she felt, but not how she came across it. The statement holds for one of the two.",
+      "flaggedAt": "2026-12-27T06:07:20.016000Z",
+      "id": "4b023953287035f892f8",
+      "source": "https://mashable.com/life/creators-are-sick-of-ai-accounts-stealing-their-videos",
+      "verdict": "partly"
+    },
+    "61278101c2fdc678a46d": {
+      "claim": "It found musicians, dancers and comedians copied in the same way, men among them.",
+      "evidence": "Musicians, dancers and comedians are named as affected. Men are not shown as a group: the article presents one man whose video was copied, a Norwegian dancer, and his replacement was an AI-generated bunny, not an invented woman as in the paragraph before. Mashable, not the BBC, says that men have been reskinned with a woman.",
+      "flaggedAt": "2026-12-27T06:07:20.016000Z",
+      "id": "61278101c2fdc678a46d",
+      "source": "https://www.bbc.com/news/articles/cm7527kp4qrpo",
+      "verdict": "partly"
+    },
+    "9c49778223f9d5e3d9d6": {
+      "claim": "In \"reskinning\", AI swaps the person in a real video for an invented one. Two creators told Mashable how it happened to them and what a report achieved.",
+      "evidence": "The definition and the two interviews are supported. Only Hanas tells Mashable what a report achieved. For Osterlund the article says only that she could not work out which reason to report under and that the copy was still up; it gives no report by her and no result. The sentence credits both creators with it.",
+      "flaggedAt": "2026-12-27T06:07:20.016000Z",
+      "id": "9c49778223f9d5e3d9d6",
+      "source": "https://mashable.com/life/creators-are-sick-of-ai-accounts-stealing-their-videos",
+      "verdict": "partly"
+    }
+  },
   "originalDate": "2026-12-17",
   "publishedDate": "2026-12-28",
   "sources": [

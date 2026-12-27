@@ -1,9 +1,286 @@
 {
-  "assessments": [],
-  "events": [
-    "events/equity-pact-ai-replica-terms-start-january-2027/0001-draft.json"
+  "assessments": [
+    {
+      "checkedAt": "2026-12-27T18:15:39.633000Z",
+      "claim": "Terms on AI copies of UK film and TV performers start on 1 January 2027",
+      "evidence": "Equity says the new provisions take effect for productions budgeted from 1 January 2027 and that they include terms on digital replicas. The first paragraph gives the budgeting condition.",
+      "id": "06e6c827d29cc66c2c7b",
+      "source": "https://www.equity.org.uk/news/2026/performers-98-backing-for-new-tv-and-film-agreement",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-27T18:15:39.633000Z",
+      "claim": "Members of the union Equity accepted a deal with producers' body Pact: notice before scans and pay for digital replicas. AI training remains a gap.",
+      "evidence": "The vote, the notice and the pay are supported by Equity. The last sentence is flat and unattributed. CineD, writing before the result, says only that Equity told members the deal has no explicit protection against using performances to train AI. Equity's own summary lists guardrails against selling training data to third parties, and the story itself says the wording on training data could not be checked. The description needs the attribution or the word explicit, for example: no explicit protection against AI training, one report says.",
+      "id": "bf35414fd13cbaf42e8d",
+      "source": "https://www.cined.com/equity-and-pact-agree-first-uk-wide-ai-protections-for-film-and-tv-performers/",
+      "verdict": "partly"
+    },
+    {
+      "checkedAt": "2026-12-27T18:15:39.633000Z",
+      "claim": "Planned publication day in Berlin: 28 December 2026",
+      "evidence": "Taken as given from the release plan. It is later than every dated source in the story.",
+      "id": "1f84e172dbfc8e407061",
+      "source": "https://www.equity.org.uk/news/2026/performers-98-backing-for-new-tv-and-film-agreement",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-27T18:15:39.633000Z",
+      "claim": "Original date 2 December 2026",
+      "evidence": "Equity's announcement of the result is dated 02 December 2026.",
+      "id": "f8602382ff0fb94b3102",
+      "source": "https://www.equity.org.uk/news/2026/performers-98-backing-for-new-tv-and-film-agreement",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-27T18:15:39.633000Z",
+      "claim": "According to Equity, performers in UK film and TV are to get 48 hours' notice before they are scanned, and payment when a digital copy of them is made and when it is used.",
+      "evidence": "Equity lists 48 hours' notice for scanning and payment for creation and use of digital replicas. The next sentences limit the terms to the agreement with Pact.",
+      "id": "3cdeb09959f6f40b5923",
+      "source": "https://www.equity.org.uk/news/2026/performers-98-backing-for-new-tv-and-film-agreement",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-27T18:15:39.633000Z",
+      "claim": "The terms are part of Equity's agreement with Pact, the trade body for independent producers.",
+      "evidence": "Equity describes Pact as the UK screen trade body for independent production and distribution companies, and lists the AI terms as part of the agreement.",
+      "id": "417b0a1627bf653d444b",
+      "source": "https://www.equity.org.uk/campaigns-policy/pact-demand-better-in-film-and-tv",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-27T18:15:39.633000Z",
+      "claim": "Equity announced on 2 December 2026 that its members had accepted the agreement.",
+      "evidence": "The page dated 02 December 2026 says members voted overwhelmingly to accept it.",
+      "id": "5eca4615f1c36da1a940",
+      "source": "https://www.equity.org.uk/news/2026/performers-98-backing-for-new-tv-and-film-agreement",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-27T18:15:39.633000Z",
+      "claim": "It applies to productions budgeted from 1 January 2027 and lasts three years.",
+      "evidence": "Equity says the provisions take effect for productions budgeted from 1 January 2027 and last three years. Its campaign page gives 31 December 2029 as the end.",
+      "id": "fa76ca76a3c4106797f0",
+      "source": "https://www.equity.org.uk/news/2026/performers-98-backing-for-new-tv-and-film-agreement",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-27T18:15:39.633000Z",
+      "claim": "Our earlier story covered the deal while the vote was still open.",
+      "evidence": "The live story is dated 27 November 2026 and says the ballot closes at noon on 30 November.",
+      "id": "6eecca059d0fd7449fbb",
+      "source": "https://uncanny.news/stories/equity-pact-deal-digital-replica-consent/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-27T18:15:39.633000Z",
+      "claim": "Equity says it balloted almost 8,000 members. Turnout was 66%, and 98% of the votes were in favour.",
+      "evidence": "Equity gives almost 8,000 members balloted, 98% voting yes and a 66% turnout. The 98% is therefore a share of votes cast. The separate stunt ballot had other figures.",
+      "id": "35723c4c0bf646d7f2b9",
+      "source": "https://www.equity.org.uk/news/2026/performers-98-backing-for-new-tv-and-film-agreement",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-27T18:15:39.633000Z",
+      "claim": "A digital replica is a computer-made copy of a performer.",
+      "evidence": "A plain explanation of the term. It fits CineD's use: a digital double of a performer, made from a scan or from normal production footage.",
+      "id": "f2df9f9df52f7e290bc3",
+      "source": "https://www.cined.com/equity-and-pact-agree-first-uk-wide-ai-protections-for-film-and-tv-performers/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-27T18:15:39.633000Z",
+      "claim": "Equity's summary names \"protections against synthetics\".",
+      "evidence": "The phrase appears word for word in the last paragraph of Equity's announcement.",
+      "id": "45594b532635f537e7ff",
+      "source": "https://www.equity.org.uk/news/2026/performers-98-backing-for-new-tv-and-film-agreement",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-27T18:15:39.633000Z",
+      "claim": "Equity's summary names \"guardrails against AI training data sales to third party companies\".",
+      "evidence": "The phrase appears word for word in the last paragraph of Equity's announcement.",
+      "id": "78a9cda0768720ede1da",
+      "source": "https://www.equity.org.uk/news/2026/performers-98-backing-for-new-tv-and-film-agreement",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-27T18:15:39.633000Z",
+      "claim": "Equity's summary does not explain either phrase, give any fees or say whether voice copies are covered.",
+      "evidence": "The announcement gives no definition of either phrase, no amount for scans or replicas, and does not mention voice. Equity's public campaign page, its November announcement and its AI campaign page do not settle these points for the Pact deal either.",
+      "id": "96275871a5bf588680ec",
+      "source": "https://www.equity.org.uk/news/2026/performers-98-backing-for-new-tv-and-film-agreement",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-27T18:15:39.633000Z",
+      "claim": "Screen Daily reports that the agreements also outline when a production needs an artist's consent to use AI, when extra pay is due and when neither is required.",
+      "evidence": "Screen Daily says this in one sentence. Pact's own press release of the same day says the same.",
+      "id": "802fa355021bab3678bd",
+      "source": "https://www.screendaily.com/news/uk-equity-members-vote-overwhelmingly-in-favour-of-pact-film-and-tv-agreements/5223000.article",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-27T18:15:39.633000Z",
+      "claim": "So not every use of AI will need a yes from the performer.",
+      "evidence": "The story's own inference. It follows, because the agreements are reported to set out cases in which neither consent nor extra pay is required.",
+      "id": "932a9112c775c1109de5",
+      "source": "https://www.screendaily.com/news/uk-equity-members-vote-overwhelmingly-in-favour-of-pact-film-and-tv-agreements/5223000.article",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-27T18:15:39.633000Z",
+      "claim": "Consent to a replica covers one specific production, according to CineD, which cites The Guardian.",
+      "evidence": "CineD lists this as the first of the points it introduces as reported by The Guardian, and adds that open-ended consent cannot be obtained.",
+      "id": "4fa6fe64104cf88df849",
+      "source": "https://www.cined.com/equity-and-pact-agree-first-uk-wide-ai-protections-for-film-and-tv-performers/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-27T18:15:39.633000Z",
+      "claim": "We could not open the Guardian's report.",
+      "evidence": "A statement about our own access. The Guardian page also refused our request during this check, and the story takes the point from CineD, with attribution.",
+      "id": "737791829930f2451c47",
+      "source": "https://www.cined.com/equity-and-pact-agree-first-uk-wide-ai-protections-for-film-and-tv-performers/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-27T18:15:39.633000Z",
+      "claim": "CineD's article was published before the result.",
+      "evidence": "The page gives 1 December 2026 as its publication date and still says the result will be announced on 2 December.",
+      "id": "b41a11db341fa412b08d",
+      "source": "https://www.cined.com/equity-and-pact-agree-first-uk-wide-ai-protections-for-film-and-tv-performers/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-27T18:15:39.633000Z",
+      "claim": "CineD says Equity told members that the agreement has no explicit protection against using performances to train AI systems.",
+      "evidence": "CineD says so under its heading on current limitations, and attributes it to what Equity told members.",
+      "id": "bf912e1d63e813ca7e10",
+      "source": "https://www.cined.com/equity-and-pact-agree-first-uk-wide-ai-protections-for-film-and-tv-performers/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-27T18:15:39.633000Z",
+      "claim": "CineD says the terms do not cover the scanning traditionally done for visual effects.",
+      "evidence": "CineD states this as the second limitation.",
+      "id": "e5ea6215978146c7469c",
+      "source": "https://www.cined.com/equity-and-pact-agree-first-uk-wide-ai-protections-for-film-and-tv-performers/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-27T18:15:39.633000Z",
+      "claim": "The deal covers only contracts between Equity and Pact.",
+      "evidence": "CineD says the agreement applies to Equity-Pact contracts only.",
+      "id": "1bb8999866b0744d910c",
+      "source": "https://www.cined.com/equity-and-pact-agree-first-uk-wide-ai-protections-for-film-and-tv-performers/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-27T18:15:39.633000Z",
+      "claim": "The union has separate agreements for the BBC, ITV and streaming services, among others.",
+      "evidence": "Equity lists separate agreements for BBC, ITV, streamers, commercials, Welsh-language TV and other film.",
+      "id": "36b90cfaf5875fc7a933",
+      "source": "https://www.equity.org.uk/campaigns-policy/pact-demand-better-in-film-and-tv",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-27T18:15:39.633000Z",
+      "claim": "The clauses themselves are not public. Equity keeps the full terms behind a member login.",
+      "evidence": "The campaign page says a member login is required, and both links to the full terms lead to the login form. A search found no public copy.",
+      "id": "90d54abb03b7344239b0",
+      "source": "https://www.equity.org.uk/campaigns-policy/pact-demand-better-in-film-and-tv",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-27T18:15:39.633000Z",
+      "claim": "Pact's documents are for its members only.",
+      "evidence": "Pact's page says its members can download the documents and marks the content as available only to them.",
+      "id": "c65bceea0cdecf0a5eaa",
+      "source": "https://www.pact.co.uk/resource/new-pact-equity-agreements-rate-cards-now-available.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-27T18:15:39.633000Z",
+      "claim": "We could therefore not check the exact wording on scans, consent, pay or training data.",
+      "evidence": "It follows from the login on Equity's documents and the member restriction on Pact's.",
+      "id": "5b56bbc2a4ea0b4d6c79",
+      "source": "https://www.equity.org.uk/campaigns-policy/pact-demand-better-in-film-and-tv",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-27T18:15:39.633000Z",
+      "claim": "Equity calls the AI terms the first of their kind to apply across the UK.",
+      "evidence": "Equity calls them the first UK-wide contractual AI protections for performers.",
+      "id": "40ad85916cdcffc6c15c",
+      "source": "https://www.equity.org.uk/news/2026/performers-98-backing-for-new-tv-and-film-agreement",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-27T18:15:39.633000Z",
+      "claim": "Pact's deputy chief executive Max Rumney told Screen Daily they are \"the first UK AI provisions between artists and producers on film and TV productions\".",
+      "evidence": "The name, the role and the quoted words are right. The words \"told Screen Daily\" are not supported: Screen Daily only writes that Rumney said it, and the same statement stands word for word in Pact's own press release of 2 December 2026. The story should credit a Pact statement and link the release.",
+      "id": "5834cbbb302b526eaf16",
+      "source": "https://www.pact.co.uk/resource/pact-secures-deal-with-equity-that-facilitates-inward-productions-and-protects-psb-commissions-and-indie-film.html",
+      "verdict": "partly"
+    },
+    {
+      "checkedAt": "2026-12-27T18:15:39.633000Z",
+      "claim": "He also said the agreement lets UK producers stay competitive and use new technology \"effectively and responsibly\".",
+      "evidence": "Rumney says it is important that UK producers can remain competitive and use the latest technologies effectively and responsibly, and that the agreement enables this. The quoted words match.",
+      "id": "8385c74addbde2635933",
+      "source": "https://www.pact.co.uk/resource/pact-secures-deal-with-equity-that-facilitates-inward-productions-and-protects-psb-commissions-and-indie-film.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-27T18:15:39.633000Z",
+      "claim": "The public summaries mention no on-screen label for a replica. The rules they describe concern the performer and the producer.",
+      "evidence": "Neither Equity's pages, nor Screen Daily, CineD or Pact's press release mentions a label or a notice to viewers. The AI terms they list are about notice, consent, pay and data.",
+      "id": "deaa909f38c59807e3ee",
+      "source": "https://www.equity.org.uk/news/2026/performers-98-backing-for-new-tv-and-film-agreement",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-27T18:15:39.633000Z",
+      "claim": "The five entries in the source list, with publisher, title and date.",
+      "evidence": "All five links open the named pages. Titles and dates match: Equity 2 December, campaign page updated 2 December, Screen Daily 2 December, CineD 1 December, Pact 17 December 2026 and restricted to members.",
+      "id": "08ca3e33b772640ab150",
+      "source": "https://www.equity.org.uk/campaigns-policy/pact-demand-better-in-film-and-tv",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-27T18:15:39.633000Z",
+      "claim": "Entrance building of Pinewood Studios near London, by Ajay Tegala, CC BY-SA 2.0, via Wikimedia Commons.",
+      "evidence": "The file page names the place, the author and the licence, and puts the camera at Iver in Buckinghamshire, just west of London. The picture shows the tiled roof, the black and white timbered gables and an empty curving driveway, as the alt text says. It is the full frame, resized.",
+      "id": "7e10cb329bc70857a2ac",
+      "source": "https://commons.wikimedia.org/wiki/File:Entrance_to_Pinewood_Studios_-_geograph.org.uk_-_8291917.jpg",
+      "verdict": "supported"
+    }
   ],
-  "findings": {},
+  "checker": "Claude Opus 5.6",
+  "checkerEffort": "high",
+  "events": [
+    "events/equity-pact-ai-replica-terms-start-january-2027/0001-draft.json",
+    "events/equity-pact-ai-replica-terms-start-january-2027/0002-review.json"
+  ],
+  "findings": {
+    "5834cbbb302b526eaf16": {
+      "claim": "Pact's deputy chief executive Max Rumney told Screen Daily they are \"the first UK AI provisions between artists and producers on film and TV productions\".",
+      "evidence": "The name, the role and the quoted words are right. The words \"told Screen Daily\" are not supported: Screen Daily only writes that Rumney said it, and the same statement stands word for word in Pact's own press release of 2 December 2026. The story should credit a Pact statement and link the release.",
+      "flaggedAt": "2026-12-27T18:15:39.633000Z",
+      "id": "5834cbbb302b526eaf16",
+      "source": "https://www.pact.co.uk/resource/pact-secures-deal-with-equity-that-facilitates-inward-productions-and-protects-psb-commissions-and-indie-film.html",
+      "verdict": "partly"
+    },
+    "bf35414fd13cbaf42e8d": {
+      "claim": "Members of the union Equity accepted a deal with producers' body Pact: notice before scans and pay for digital replicas. AI training remains a gap.",
+      "evidence": "The vote, the notice and the pay are supported by Equity. The last sentence is flat and unattributed. CineD, writing before the result, says only that Equity told members the deal has no explicit protection against using performances to train AI. Equity's own summary lists guardrails against selling training data to third parties, and the story itself says the wording on training data could not be checked. The description needs the attribution or the word explicit, for example: no explicit protection against AI training, one report says.",
+      "flaggedAt": "2026-12-27T18:15:39.633000Z",
+      "id": "bf35414fd13cbaf42e8d",
+      "source": "https://www.cined.com/equity-and-pact-agree-first-uk-wide-ai-protections-for-film-and-tv-performers/",
+      "verdict": "partly"
+    }
+  },
   "originalDate": "2026-12-02",
   "publishedDate": "2026-12-28",
   "sources": [

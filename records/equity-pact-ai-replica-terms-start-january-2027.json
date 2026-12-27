@@ -261,7 +261,8 @@
   "checkerEffort": "high",
   "events": [
     "events/equity-pact-ai-replica-terms-start-january-2027/0001-draft.json",
-    "events/equity-pact-ai-replica-terms-start-january-2027/0002-review.json"
+    "events/equity-pact-ai-replica-terms-start-january-2027/0002-review.json",
+    "events/equity-pact-ai-replica-terms-start-january-2027/0003-rewrite.json"
   ],
   "findings": {
     "5834cbbb302b526eaf16": {
@@ -269,6 +270,8 @@
       "evidence": "The name, the role and the quoted words are right. The words \"told Screen Daily\" are not supported: Screen Daily only writes that Rumney said it, and the same statement stands word for word in Pact's own press release of 2 December 2026. The story should credit a Pact statement and link the release.",
       "flaggedAt": "2026-12-27T18:15:39.633000Z",
       "id": "5834cbbb302b526eaf16",
+      "rewrite": "events/equity-pact-ai-replica-terms-start-january-2027/0003-rewrite.json",
+      "rewrittenAt": "2026-12-27T18:16:57.468000Z",
       "source": "https://www.pact.co.uk/resource/pact-secures-deal-with-equity-that-facilitates-inward-productions-and-protects-psb-commissions-and-indie-film.html",
       "verdict": "partly"
     },
@@ -277,6 +280,8 @@
       "evidence": "The vote, the notice and the pay are supported by Equity. The last sentence is flat and unattributed. CineD, writing before the result, says only that Equity told members the deal has no explicit protection against using performances to train AI. Equity's own summary lists guardrails against selling training data to third parties, and the story itself says the wording on training data could not be checked. The description needs the attribution or the word explicit, for example: no explicit protection against AI training, one report says.",
       "flaggedAt": "2026-12-27T18:15:39.633000Z",
       "id": "bf35414fd13cbaf42e8d",
+      "rewrite": "events/equity-pact-ai-replica-terms-start-january-2027/0003-rewrite.json",
+      "rewrittenAt": "2026-12-27T18:16:57.468000Z",
       "source": "https://www.cined.com/equity-and-pact-agree-first-uk-wide-ai-protections-for-film-and-tv-performers/",
       "verdict": "partly"
     }
@@ -285,11 +290,9 @@
   "publishedDate": "2026-12-28",
   "sources": [
     "https://www.equity.org.uk/news/2026/performers-98-backing-for-new-tv-and-film-agreement",
+    "https://www.pact.co.uk/resource/pact-secures-deal-with-equity-that-facilitates-inward-productions-and-protects-psb-commissions-and-indie-film.html",
     "https://www.screendaily.com/news/uk-equity-members-vote-overwhelmingly-in-favour-of-pact-film-and-tv-agreements/5223000.article",
-    "https://www.cined.com/equity-and-pact-agree-first-uk-wide-ai-protections-for-film-and-tv-performers/",
-    "https://www.equity.org.uk/campaigns-policy/pact-demand-better-in-film-and-tv",
-    "https://www.pact.co.uk/resource/new-pact-equity-agreements-rate-cards-now-available.html",
-    "https://uncanny.news/stories/equity-pact-deal-digital-replica-consent/"
+    "https://www.cined.com/equity-and-pact-agree-first-uk-wide-ai-protections-for-film-and-tv-performers/"
   ],
   "writer": "Claude Opus 5.6",
   "writerEffort": "medium"

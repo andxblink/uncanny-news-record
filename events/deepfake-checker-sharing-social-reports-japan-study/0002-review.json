@@ -1,0 +1,281 @@
+{
+  "at": "2026-12-28T06:19:08.152000Z",
+  "capturedAt": "2026-12-28T06:20:31.530248Z",
+  "claims": [
+    {
+      "claim": "People who used a deepfake checker shared fewer fakes when they saw others' reports",
+      "evidence": "In the group shown report counts, the estimated chance of sharing a deepfake was 25.7% with the checker used and 49.8% without. The wording states an association among people who used the tool and does not say the tool caused it. Fewer fits a lower sharing rate.",
+      "id": "589c7bc5b6eff1a89fae",
+      "source": "https://www.jstage.jst.go.jp/article/pacjpa/90/0/90_1096/_pdf/-char/ja",
+      "verdict": "supported"
+    },
+    {
+      "claim": "In a Japanese test network, deepfake sharing was lower with a checker, but only where people also saw how many others had reported a video.",
+      "evidence": "The paper finds a significantly lower deepfake sharing rate with tool use only in the social condition. Read with the title, lower with a checker means when the checker was used; everybody in the study had access to it. No cause is claimed.",
+      "id": "a89d269f29588f170ff2",
+      "source": "https://www.jstage.jst.go.jp/article/pacjpa/90/0/90_1096/_pdf/-char/ja",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Publication date 2026-12-29",
+      "evidence": "Planned Berlin release day, taken as given. It is one day after the paper went online.",
+      "id": "d2c7bbcdb349d5227c89",
+      "source": "https://www.jstage.jst.go.jp/article/pacjpa/90/0/90_1096/_article/-char/ja/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Original date 2026-12-28",
+      "evidence": "The article page gives 2026/12/28 as the J-STAGE release date.",
+      "id": "e0f49f0830f5dbc3e0ba",
+      "source": "https://www.jstage.jst.go.jp/article/pacjpa/90/0/90_1096/_article/-char/ja/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "People in a Japanese experiment watched videos on a test social network and decided whether to pass them on.",
+      "evidence": "The procedure says participants watched videos on the experimental network XFinch and answered whether they would share them. The participants were Japanese.",
+      "id": "f23952b49141e96b8bd1",
+      "source": "https://www.jstage.jst.go.jp/article/pacjpa/90/0/90_1096/_pdf/-char/ja",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Those who ran a deepfake video through a built-in checker were less likely to share it, but only in the group that could also see how many other users had reported it as suspicious; with the checker's answer alone, using it made no clear difference.",
+      "evidence": "The drop in the social condition is significant (p < .001). In the independent condition the estimate is -0.031 with p = .490. The three-way interaction of tool use, condition and authenticity is also significant (p = .033).",
+      "id": "24b3e24852cbeb11c5b7",
+      "source": "https://www.jstage.jst.go.jp/article/pacjpa/90/0/90_1096/_pdf/-char/ja",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The result comes from a one-page conference paper in Japanese, put online on 28 December 2026.",
+      "evidence": "The PDF has one page and its text is Japanese. The page classes it as conference proceedings and gives the online date 2026/12/28.",
+      "id": "203524d721367f0080fe",
+      "source": "https://www.jstage.jst.go.jp/article/pacjpa/90/0/90_1096/_article/-char/ja/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The PDF lists its authors at the Institute of Science Tokyo, the National Institute of Informatics and Nagoya University.",
+      "evidence": "The PDF names exactly these three institutions. The web page shows the first author at the University of Tokyo, so naming the PDF as the basis is right.",
+      "id": "0166445d7daa0bd1b462",
+      "source": "https://www.jstage.jst.go.jp/article/pacjpa/90/0/90_1096/_pdf/-char/ja",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The network, called XFinch, looks and works much like X. Participants were connected to each other in real time.",
+      "evidence": "The paper describes a timeline similar to X, the functions and look of a real social network, and participants connected in real time.",
+      "id": "ddc4379cfa0f6bdd13f7",
+      "source": "https://www.jstage.jst.go.jp/article/pacjpa/90/0/90_1096/_pdf/-char/ja",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A detection program told them whether a video was likely or unlikely to have been manipulated.",
+      "evidence": "The tool shows a message that the probability of tampering is high or low.",
+      "id": "11502938cc07b7621c30",
+      "source": "https://www.jstage.jst.go.jp/article/pacjpa/90/0/90_1096/_pdf/-char/ja",
+      "verdict": "supported"
+    },
+    {
+      "claim": "They could watch, share or report videos.",
+      "evidence": "The paper lists viewing, sharing and reporting on the credibility of videos.",
+      "id": "b95d4bbfde335ac75dfd",
+      "source": "https://www.jstage.jst.go.jp/article/pacjpa/90/0/90_1096/_pdf/-char/ja",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A survey company recruited 1,312 Japanese participants.",
+      "evidence": "The paper says 1312 Japanese participants were recruited through a survey company.",
+      "id": "8fa21555013f20bd3f04",
+      "source": "https://www.jstage.jst.go.jp/article/pacjpa/90/0/90_1096/_pdf/-char/ja",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The paper analyses 527 of them, assigned at random to two groups: 245 could see only the checker's result, and 282 could also see the number of reports.",
+      "evidence": "It gives 527 for this analysis, randomly assigned to independent (n = 245) and social (n = 282) conditions. The two add up to 527.",
+      "id": "c807c181eb170401fc46",
+      "source": "https://www.jstage.jst.go.jp/article/pacjpa/90/0/90_1096/_pdf/-char/ja",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The researchers did not invent the numbers. They were live counts of what other users in the same group had reported.",
+      "evidence": "The paper says the counts are real-time figures that accurately reflect real users' reports, from other users within the same condition.",
+      "id": "5312efae439e00d11c4c",
+      "source": "https://www.jstage.jst.go.jp/article/pacjpa/90/0/90_1096/_pdf/-char/ja",
+      "verdict": "supported"
+    },
+    {
+      "claim": "In the group that saw reports, the estimated chance of sharing a deepfake video was 25.7% when people used the checker and 49.8% when they did not, a gap of 24.1 percentage points.",
+      "evidence": "The text gives 25.7% against 49.8% and a drop of 24.1%. Subtraction gives 24.1 percentage points. The figure caption calls the values estimated probabilities.",
+      "id": "3ca48068fc15e5d0e765",
+      "source": "https://www.jstage.jst.go.jp/article/pacjpa/90/0/90_1096/_pdf/-char/ja",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The authors call it statistically significant, meaning that chance alone would rarely produce a gap this large.",
+      "evidence": "The paper calls the drop significant, with z = -5.64 and p < .001. The plain explanation is a correct reading of a small p value and does not turn it into the probability that the finding is true.",
+      "id": "c76cb830bc5c25bd593c",
+      "source": "https://www.jstage.jst.go.jp/article/pacjpa/90/0/90_1096/_pdf/-char/ja",
+      "verdict": "supported"
+    },
+    {
+      "claim": "In the group without reports, the difference was not significant. The text gives no percentages for that group.",
+      "evidence": "The paper reports B = -0.031, SE = 0.045, p = .490 and no sharing percentages for that condition.",
+      "id": "33ae70156bb0c83c694b",
+      "source": "https://www.jstage.jst.go.jp/article/pacjpa/90/0/90_1096/_pdf/-char/ja",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The paper's chart puts both at roughly 40%.",
+      "evidence": "Read off Figure 1, the independent deepfake points lie at about 0.41 without the tool and 0.38 with it.",
+      "id": "ae7069b0e7af4361450d",
+      "source": "https://www.jstage.jst.go.jp/article/pacjpa/90/0/90_1096/_pdf/-char/ja",
+      "verdict": "supported"
+    },
+    {
+      "claim": "These figures do not prove that the checker caused the drop. The groups were formed at random, but the paper does not say that checking was.",
+      "evidence": "Random assignment is stated only for the two conditions. Tool use is analysed as a recorded yes or no variable, with no statement that it was assigned. The conclusion is the story's own and follows.",
+      "id": "f6f70002f0700e2a30db",
+      "source": "https://www.jstage.jst.go.jp/article/pacjpa/90/0/90_1096/_pdf/-char/ja",
+      "verdict": "supported"
+    },
+    {
+      "claim": "It describes people as able to use the tool and says they differed in how often they did.",
+      "evidence": "The system section says participants can use the tool, and the analysis section refers to individual differences in the tendency to use it. The procedure sentence says participants judged each video with the tool before answering, but the use against no use comparison shows that checking varied.",
+      "id": "c07567d6579847478fc1",
+      "source": "https://www.jstage.jst.go.jp/article/pacjpa/90/0/90_1096/_pdf/-char/ja",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Careful people may check more and share less anyway. The authors adjusted for each person's average use, which may not remove that problem.",
+      "evidence": "The paper used each user's mean tool use rate as a control variable. The rest is the story's own reasoning, worded as a possibility. It holds: a single control for average use removes a general tendency to share less, but not one that applies to deepfakes only, nor differences between the videos people choose to check.",
+      "id": "1b4901cd627c52d1030d",
+      "source": "https://www.jstage.jst.go.jp/article/pacjpa/90/0/90_1096/_pdf/-char/ja",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The study used 100 real videos and 100 deepfakes from public collections.",
+      "evidence": "The paper states 100 real and 100 deepfake videos from public data, naming FaceForensics++, the Presidential Deepfakes Dataset and VoxCeleb2.",
+      "id": "7b4829515fea697be7b0",
+      "source": "https://www.jstage.jst.go.jp/article/pacjpa/90/0/90_1096/_pdf/-char/ja",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The paper puts the checker's accuracy at 93.75% for the real videos and 74% for the deepfakes.",
+      "evidence": "Both figures appear in the video materials section as AI detection accuracy for the respective set.",
+      "id": "56181dbed2c4db0e80a8",
+      "source": "https://www.jstage.jst.go.jp/article/pacjpa/90/0/90_1096/_pdf/-char/ja",
+      "verdict": "supported"
+    },
+    {
+      "claim": "So it got about one deepfake in four wrong. The paper does not explain how it measured this.",
+      "evidence": "An accuracy of 74% leaves 26% wrong, about one in four. The paper gives no measuring method for the two figures.",
+      "id": "ca0ec5ba0f0681e008b8",
+      "source": "https://www.jstage.jst.go.jp/article/pacjpa/90/0/90_1096/_pdf/-char/ja",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Nor does it report what people did after a wrong answer. A real video flagged by mistake could be held back, and a missed deepfake could look safe.",
+      "evidence": "No result is split by whether the tool was right. The second sentence is the story's own inference, worded as a possibility.",
+      "id": "bd39a0c24a08a67f2595",
+      "source": "https://www.jstage.jst.go.jp/article/pacjpa/90/0/90_1096/_pdf/-char/ja",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Other research has found that detectors can be fooled on purpose.",
+      "evidence": "The live story reports a study in which small planned pixel changes fooled all 15 research detectors tested. The sentence matches it.",
+      "id": "ed5bb444e6d43b91d1a4",
+      "source": "https://uncanny.news/stories/deepfake-detectors-adversarial-attacks-query-budget/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "They suggest that the result may reflect a social motive: people adjust what they do to the community around them.",
+      "evidence": "The authors say the result shows a possible link to the social motive of connecting with others and adjusting behaviour within a community. The hedge is kept.",
+      "id": "3d496d5bf98d7a12e405",
+      "source": "https://www.jstage.jst.go.jp/article/pacjpa/90/0/90_1096/_pdf/-char/ja",
+      "verdict": "supported"
+    },
+    {
+      "claim": "For networks that add a detection tool, they consider it important to show users' shared judgments too, in the style of Community Notes.",
+      "evidence": "The closing sentence says the findings suggest that offering social sharing functions like Community Notes is important when platforms introduce AI detection tools. The paraphrase is faithful and is attributed to the authors.",
+      "id": "6ab9ae0c6436444af096",
+      "source": "https://www.jstage.jst.go.jp/article/pacjpa/90/0/90_1096/_pdf/-char/ja",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Community Notes, where users add context to posts.",
+      "evidence": "The reference describes a feature on X where contributors can add context, such as fact checks, under a post. This short explanation is the story's, not the paper's.",
+      "id": "f8f7dd2756a5d663671c",
+      "source": "https://en.wikipedia.org/wiki/Community_Notes",
+      "verdict": "supported"
+    },
+    {
+      "claim": "It appears in the proceedings of the Japanese Psychological Association's meeting of 4 to 6 September 2026.",
+      "evidence": "The page names the association's 90th annual convention, held 2026/09/04 to 2026/09/06, and its proceedings.",
+      "id": "8253136561505f655f6d",
+      "source": "https://www.jstage.jst.go.jp/article/pacjpa/90/0/90_1096/_article/-char/ja/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "This is a single source, and a short one. Neither the page nor the paper mentions peer review.",
+      "evidence": "No mention of peer review was found on the page or in the PDF. The page leaves the received and accepted dates empty.",
+      "id": "4fc6b27e9fe21ec50bc7",
+      "source": "https://www.jstage.jst.go.jp/article/pacjpa/90/0/90_1096/_article/-char/ja/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The paper does not explain why the other 785 recruits are missing from this analysis.",
+      "evidence": "1,312 minus 527 is 785. The paper says only that this analysis covers 527 of those recruited.",
+      "id": "2f2ea6e89798d01fe176",
+      "source": "https://www.jstage.jst.go.jp/article/pacjpa/90/0/90_1096/_pdf/-char/ja",
+      "verdict": "supported"
+    },
+    {
+      "claim": "It also does not say how long the effect lasts, whether it holds outside Japan, or what would happen on a real network.",
+      "evidence": "The paper has no follow-up measurement, no sample outside Japan and no test on a public network.",
+      "id": "6ba4817dd913c32b5e33",
+      "source": "https://www.jstage.jst.go.jp/article/pacjpa/90/0/90_1096/_pdf/-char/ja",
+      "verdict": "supported"
+    },
+    {
+      "claim": "We found talks about XFinch by the same team, but no earlier paper that explains the method.",
+      "evidence": "The first author's list shows XFinch talks in 2025 and 2026 and no XFinch paper. Searches of paper indexes for the name found no earlier paper, and the team's 2025 preprint on warning labels used online survey experiments and does not mention XFinch.",
+      "id": "22989a3cc8c1e38bf4e1",
+      "source": "https://researchmap.jp/kagyokuchen?lang=en",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Translations here are ours.",
+      "evidence": "The source text is Japanese and the story has no direct quotations. Its paraphrases were compared with the Japanese text and are faithful.",
+      "id": "afc6c275a03cb0c95daa",
+      "source": "https://www.jstage.jst.go.jp/article/pacjpa/90/0/90_1096/_pdf/-char/ja",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Chen et al., Proceedings of the Annual Convention of the Japanese Psychological Association: Effects of Social Corrective Information on Mitigating Deepfake Spread, 28 December 2026, in Japanese",
+      "evidence": "The link opens the article page. First author, proceedings and date match. The English title is the main title printed in the PDF, without its subtitle.",
+      "id": "ad3fedeb02c6b63da276",
+      "source": "https://www.jstage.jst.go.jp/article/pacjpa/90/0/90_1096/_article/-char/ja/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The same paper as a PDF, in Japanese",
+      "evidence": "The link opens the one-page PDF of the same paper, session number 2B-078-PN.",
+      "id": "769acb4a147426c20428",
+      "source": "https://www.jstage.jst.go.jp/article/pacjpa/90/0/90_1096/_pdf/-char/ja",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Alt text: a hand holds up a smartphone filming fireworks above a crowd in Tokyo at night, with people seen from behind and city lights blurred. Credit: Yoshikazu TAKADA, CC BY 2.0, via Wikimedia Commons. Cropped to 4:3.",
+      "evidence": "The picture shows what the alt text says, with a recording timer on the phone. The file page names this author, Asakusa in Tokyo and CC BY 2.0. The original is a 2:3 portrait and the story image is a 4:3 crop of it.",
+      "id": "e5c4209ba911a799ac3b",
+      "source": "https://commons.wikimedia.org/wiki/File:Taking_photos_of_fireworks_in_Asakusa,_Tokyo,_Japan;_July_2014.jpg",
+      "verdict": "supported"
+    }
+  ],
+  "decision": "PASS",
+  "effort": "high",
+  "kind": "review",
+  "model": "Claude Opus 5.6",
+  "publicMarkdownSHA256": "5d5362a06deb1f107db43cbecf837d21ecec088d092f6ddea30c77c448f9c8ae",
+  "retractions": {},
+  "role": "Checker",
+  "story": "deepfake-checker-sharing-social-reports-japan-study",
+  "terms": "CC BY 4.0 for original editorial text and data. Third-party quotations retain their original rights."
+}

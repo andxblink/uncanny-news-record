@@ -301,7 +301,8 @@
   "checkerEffort": "high",
   "events": [
     "events/india-asci-ai-ad-labels-synthetic-influencers-start/0001-draft.json",
-    "events/india-asci-ai-ad-labels-synthetic-influencers-start/0002-review.json"
+    "events/india-asci-ai-ad-labels-synthetic-influencers-start/0002-review.json",
+    "events/india-asci-ai-ad-labels-synthetic-influencers-start/0003-rewrite.json"
   ],
   "findings": {
     "0118b7c998b03d9ba249": {
@@ -309,6 +310,8 @@
       "evidence": "True of the IT Rules named next, but too broad as written. The same ASCI page quotes a government rule, in the Cable Television Networks Rules, 1994, under which no advertisement that violates ASCI's code may be carried in the cable service. ASCI's code page names it as Rule 7(9). For television adverts, a state rule therefore builds directly on ASCI's code. The section on enforcement does not mention this and says the state's rules are separate.",
       "flaggedAt": "2026-12-28T06:19:27.617000Z",
       "id": "0118b7c998b03d9ba249",
+      "rewrite": "events/india-asci-ai-ad-labels-synthetic-influencers-start/0003-rewrite.json",
+      "rewrittenAt": "2026-12-28T06:21:25.043000Z",
       "source": "https://www.ascionline.in/complaint-faq/",
       "verdict": "partly"
     }
@@ -319,6 +322,8 @@
     "https://www.ascionline.in/wp-content/uploads/2026/09/Guidelines-for-Responsible-Labelling-of-Synthetically-Generated-Content-in-Advertising.pdf",
     "https://www.ascionline.in/wp-content/uploads/2026/09/Press-Release_Guidelines-for-Responsible-Labelling-of-Synthetically-Generated-Content-in-Advertising.pdf",
     "https://www.khaitanco.com/sites/default/files/2026-10/Ergo_ASCI%20Guidelines%20on%20SGC%20Labelling_12%2010%202026.pdf",
+    "https://www.exchange4media.com/digital-news/ascis-ai-rules-put-creator-consent-and-brand-liability-under-the-spotlight-158737.html",
+    "https://www.ascionline.in/the-asci-code",
     "https://www.ascionline.in/wp-content/uploads/2023/07/Amendments-Disclaimer-Guidelines-July-2023.pdf",
     "https://www.ascionline.in/complaint-faq/",
     "https://www.ascionline.in/the-work-we-do/how-we-handle-complaints/"

@@ -1,10 +1,10 @@
 # India's ad industry sets out when AI-made people in adverts need a label
 
-ASCI's guideline asks for a label on invented influencers and copied voices if silence would mislead buyers. It is self-regulation, not a law.
+ASCI's guideline wants AI labels on invented influencers and copied voices if they sway buyers and silence would mislead. It is not itself a law.
 
-An advert in India that uses an invented influencer, or a copy of a real person's face or voice, may now need a label saying that AI was used. That is the aim of a [guideline from the Advertising Standards Council of India](https://www.ascionline.in/wp-content/uploads/2026/09/Guidelines-for-Responsible-Labelling-of-Synthetically-Generated-Content-in-Advertising.pdf) (ASCI), the advertising industry's own watchdog. It is not a law.
+An advert in India that uses an invented influencer, or a copy of a real person's face or voice, may now need a label saying that AI was used. That is the aim of a [guideline from the Advertising Standards Council of India](https://www.ascionline.in/wp-content/uploads/2026/09/Guidelines-for-Responsible-Labelling-of-Synthetically-Generated-Content-in-Advertising.pdf) (ASCI), the advertising industry's own watchdog. It has no legal force of its own.
 
-The start date takes some counting. The text says it applies three months after publication and names no day. It is signed 17 September, but ASCI [released it on 29 September](https://www.ascionline.in/wp-content/uploads/2026/09/Press-Release_Guidelines-for-Responsible-Labelling-of-Synthetically-Generated-Content-in-Advertising.pdf). The law firm [Khaitan & Co](https://www.khaitanco.com/sites/default/files/2026-10/Ergo_ASCI%20Guidelines%20on%20SGC%20Labelling_12%2010%202026.pdf) counts from the release and arrives at 29 December 2026.
+The start date takes some counting. The text says it applies three months after publication and names no day. It is dated 17 September, but ASCI [released it on 29 September](https://www.ascionline.in/wp-content/uploads/2026/09/Press-Release_Guidelines-for-Responsible-Labelling-of-Synthetically-Generated-Content-in-Advertising.pdf). The law firm [Khaitan & Co](https://www.khaitanco.com/sites/default/files/2026-10/Ergo_ASCI%20Guidelines%20on%20SGC%20Labelling_12%2010%202026.pdf) counts from the release and arrives at 29 December 2026, while the trade site [Exchange4media](https://www.exchange4media.com/digital-news/ascis-ai-rules-put-creator-consent-and-brand-liability-under-the-spotlight-158737.html) gives 1 January 2027 without saying why.
 
 ## When a label is needed
 
@@ -33,7 +33,9 @@ ASCI is a [voluntary body, not a government one](https://www.ascionline.in/compl
 
 The guideline names no fine. ASCI says it [publishes the names of advertisers who do not comply](https://www.ascionline.in/complaint-faq/) and passes such cases to the relevant regulator. By its own figures, more than 95% comply on average.
 
-The state's rules are separate. Changes to India's IT Rules, in force since 20 February 2026, make [online platforms label realistic AI images, video and audio](https://uncanny.news/stories/india-it-rules-synthetic-media-labels/). [Khaitan & Co](https://www.khaitanco.com/sites/default/files/2026-10/Ergo_ASCI%20Guidelines%20on%20SGC%20Labelling_12%2010%202026.pdf) points out that ASCI's text addresses advertisers instead, and that they should check both.
+On cable television, a state rule backs ASCI's code. [Rule 7(9) of the Cable Television Networks Rules, 1994](https://www.ascionline.in/the-asci-code) bars cable services from carrying adverts that violate it. [Khaitan & Co](https://www.khaitanco.com/sites/default/files/2026-10/Ergo_ASCI%20Guidelines%20on%20SGC%20Labelling_12%2010%202026.pdf) says ignoring the guideline will count as breaking the code, so a TV advert without a required label could fall under that ban.
+
+India's IT Rules are separate. Changes in force since 20 February 2026 make [online platforms label realistic AI images, video and audio](https://uncanny.news/stories/india-it-rules-synthetic-media-labels/). ASCI's text addresses advertisers instead, and the [law firm](https://www.khaitanco.com/sites/default/files/2026-10/Ergo_ASCI%20Guidelines%20on%20SGC%20Labelling_12%2010%202026.pdf) advises them to check both.
 
 Elsewhere the line runs differently. New York's advertising law covers [invented performers, not replicas of real people](https://uncanny.news/stories/new-york-synthetic-performer-ad-disclosure/).
 
@@ -43,9 +45,11 @@ The documents do not say how many adverts are affected. How ASCI will judge its 
 
 ## Sources
 
-- [ASCI: Guidelines for Responsible Labelling of Synthetically Generated Content in Advertising](https://www.ascionline.in/wp-content/uploads/2026/09/Guidelines-for-Responsible-Labelling-of-Synthetically-Generated-Content-in-Advertising.pdf), signed 17 September 2026
+- [ASCI: Guidelines for Responsible Labelling of Synthetically Generated Content in Advertising](https://www.ascionline.in/wp-content/uploads/2026/09/Guidelines-for-Responsible-Labelling-of-Synthetically-Generated-Content-in-Advertising.pdf), dated 17 September 2026
 - [ASCI: press release on the guidelines](https://www.ascionline.in/wp-content/uploads/2026/09/Press-Release_Guidelines-for-Responsible-Labelling-of-Synthetically-Generated-Content-in-Advertising.pdf), 29 September 2026
 - [Khaitan & Co: note on the ASCI guidelines](https://www.khaitanco.com/sites/default/files/2026-10/Ergo_ASCI%20Guidelines%20on%20SGC%20Labelling_12%2010%202026.pdf), 12 October 2026
+- [Exchange4media: ASCI’s AI rules put creator consent and brand liability under the spotlight](https://www.exchange4media.com/digital-news/ascis-ai-rules-put-creator-consent-and-brand-liability-under-the-spotlight-158737.html), 30 September 2026
+- [ASCI: The ASCI Code](https://www.ascionline.in/the-asci-code), undated, read on 28 December 2026
 - [ASCI: Guidelines for disclaimers](https://www.ascionline.in/wp-content/uploads/2023/07/Amendments-Disclaimer-Guidelines-July-2023.pdf), July 2023
 - [ASCI: Complaint FAQ](https://www.ascionline.in/complaint-faq/), undated, read on 28 December 2026
 - [ASCI: How we handle complaints](https://www.ascionline.in/the-work-we-do/how-we-handle-complaints/), undated, read on 28 December 2026

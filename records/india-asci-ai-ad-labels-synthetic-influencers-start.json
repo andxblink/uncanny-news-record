@@ -631,7 +631,8 @@
     "events/india-asci-ai-ad-labels-synthetic-influencers-start/0001-draft.json",
     "events/india-asci-ai-ad-labels-synthetic-influencers-start/0002-review.json",
     "events/india-asci-ai-ad-labels-synthetic-influencers-start/0003-rewrite.json",
-    "events/india-asci-ai-ad-labels-synthetic-influencers-start/0004-review.json"
+    "events/india-asci-ai-ad-labels-synthetic-influencers-start/0004-review.json",
+    "events/india-asci-ai-ad-labels-synthetic-influencers-start/0005-rewrite.json"
   ],
   "findings": {
     "0118b7c998b03d9ba249": {
@@ -649,6 +650,8 @@
       "evidence": "ASCI's complaint FAQ does give an average of over 95%, but it is undated and ASCI's newer reports contradict it as a present-tense figure. The half-yearly report 2026-27, from November 2026, puts overall voluntary compliance at 80% in 2023-24, 83% in 2024-25 and 86% in both 2025-26 and April to September 2026. The annual report 2025-26 also gives 86% overall, with 97% for television and print only. The sentence therefore overstates compliance by ASCI's own current figures.",
       "flaggedAt": "2026-12-28T06:24:32.301000Z",
       "id": "76896dc791cfc9f6df5c",
+      "rewrite": "events/india-asci-ai-ad-labels-synthetic-influencers-start/0005-rewrite.json",
+      "rewrittenAt": "2026-12-28T06:25:52.503000Z",
       "source": "https://www.ascionline.in/wp-content/uploads/2026/11/asci-half-yearly-complaints-report-2026-27.pdf",
       "verdict": "partly"
     }
@@ -660,6 +663,7 @@
     "https://www.ascionline.in/wp-content/uploads/2026/09/Press-Release_Guidelines-for-Responsible-Labelling-of-Synthetically-Generated-Content-in-Advertising.pdf",
     "https://www.khaitanco.com/sites/default/files/2026-10/Ergo_ASCI%20Guidelines%20on%20SGC%20Labelling_12%2010%202026.pdf",
     "https://www.exchange4media.com/digital-news/ascis-ai-rules-put-creator-consent-and-brand-liability-under-the-spotlight-158737.html",
+    "https://www.ascionline.in/wp-content/uploads/2026/11/asci-half-yearly-complaints-report-2026-27.pdf",
     "https://www.ascionline.in/the-asci-code",
     "https://www.ascionline.in/wp-content/uploads/2023/07/Amendments-Disclaimer-Guidelines-July-2023.pdf",
     "https://www.ascionline.in/complaint-faq/",

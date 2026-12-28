@@ -995,7 +995,8 @@
     "events/deepfake-checker-sharing-social-reports-japan-study/0005-review.json",
     "events/deepfake-checker-sharing-social-reports-japan-study/0006-rewrite.json",
     "events/deepfake-checker-sharing-social-reports-japan-study/0007-review.json",
-    "events/deepfake-checker-sharing-social-reports-japan-study/0008-publication.json"
+    "events/deepfake-checker-sharing-social-reports-japan-study/0008-publication.json",
+    "events/deepfake-checker-sharing-social-reports-japan-study/0009-live-check.json"
   ],
   "findings": {
     "4fc6b27e9fe21ec50bc7": {
@@ -1009,6 +1010,10 @@
       "verdict": "partly"
     }
   },
+  "firstRelease": "main-147",
+  "firstVerifiedUTC": "2026-12-28T23:03:09.821538Z",
+  "latestRelease": "main-147",
+  "latestVerifiedUTC": "2026-12-28T23:03:09.821538Z",
   "originalDate": "2026-12-28",
   "publishedDate": "2026-12-29",
   "sources": [

@@ -1,6 +1,6 @@
 # People who used a deepfake checker shared fewer fakes when they saw others' reports
 
-In a Japanese test network, deepfake sharing was lower with a checker, but only where people also saw how many others had reported a video.
+In a Japanese test network, people were less likely to share a deepfake when they used a checker than when they did not, but only if they also saw others' reports.
 
 People in a Japanese experiment watched videos on a test social network and decided whether to pass them on. Those who ran a deepfake video through a built-in checker were less likely to share it, but only in the group that could also see how many other users had reported the video as suspicious. Among people who had the checker's answer alone, using it made no clear difference.
 
@@ -18,7 +18,9 @@ In the group that saw reports, the estimated chance of sharing a deepfake video 
 
 In the group without reports, the difference was not significant. The text gives no percentages for that group. The paper's chart puts both at roughly 40%.
 
-These figures do not prove that the checker caused the drop. The groups were formed at random, but the paper does not say that checking was. It describes people as able to use the tool and says they differed in how often they did. Careful people may check more and share less anyway. The authors adjusted for each person's average use, which may not remove that problem.
+Real videos show the opposite pattern in the chart: sharing was higher when the checker was used, at roughly 64% against 48% without reports and 57% against 49% with them. Those are our approximate readings, and the paper's text neither gives figures for real videos nor discusses them.
+
+These figures do not prove that the checker caused the drop. The groups were formed at random, but the paper does not say that checking was. It describes people as able to use the tool and says they differed in how often they did. Yet its method section also says participants checked each video with the tool before answering, which sits oddly with a comparison of use and non-use. Careful people may check more and share less anyway. The authors adjusted for each person's average use, which may not remove that problem.
 
 ## The checker makes mistakes
 

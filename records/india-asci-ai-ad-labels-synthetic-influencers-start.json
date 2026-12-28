@@ -1,9 +1,318 @@
 {
-  "assessments": [],
-  "events": [
-    "events/india-asci-ai-ad-labels-synthetic-influencers-start/0001-draft.json"
+  "assessments": [
+    {
+      "checkedAt": "2026-12-28T06:19:27.617000Z",
+      "claim": "India's ad industry sets out when AI-made people in adverts need a label",
+      "evidence": "ASCI, the industry's self-regulatory body, says the guidelines set out when advertisers must disclose synthetic content. Invented influencers and ambassadors, and copied faces or voices, are among the listed cases.",
+      "id": "e5c6937b5f7063249dbe",
+      "source": "https://www.ascionline.in/wp-content/uploads/2026/09/Press-Release_Guidelines-for-Responsible-Labelling-of-Synthetically-Generated-Content-in-Advertising.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-28T06:19:27.617000Z",
+      "claim": "ASCI's guideline asks for a label on invented influencers and copied voices if silence would mislead buyers. It is self-regulation, not a law.",
+      "evidence": "Clause 2 requires a label where the content materially influences decisions and a missing label would mislead; influencers and copied voices are listed examples. The description shortens this to the second condition, and the body gives both. The text is an ASCI guideline, not legislation.",
+      "id": "bdd62eb3e704db9d5b18",
+      "source": "https://www.ascionline.in/wp-content/uploads/2026/09/Guidelines-for-Responsible-Labelling-of-Synthetically-Generated-Content-in-Advertising.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-28T06:19:27.617000Z",
+      "claim": "The planned Berlin publication date is 29 December 2026.",
+      "evidence": "The front matter gives 2026-12-29, which matches the planned release day named for this check.",
+      "id": "a8ca2fdcba568334817a",
+      "source": "https://uncanny.news/process/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-28T06:19:27.617000Z",
+      "claim": "The original date is 29 September 2026.",
+      "evidence": "The press release is datelined Mumbai, September 29, 2026 and says ASCI released the guidelines that day.",
+      "id": "12af1e64fe04dc6b0d96",
+      "source": "https://www.ascionline.in/wp-content/uploads/2026/09/Press-Release_Guidelines-for-Responsible-Labelling-of-Synthetically-Generated-Content-in-Advertising.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-28T06:19:27.617000Z",
+      "claim": "An advert in India that uses an invented influencer, or a copy of a real person's face or voice, may now need a label saying that AI was used.",
+      "evidence": "Both uses are listed under mandatory labelling, subject to the two conditions, so 'may' fits. Three months from the 17 September date or from the 29 September release have both been reached by 29 December. Some trade reports give 1 January 2027 without explaining it, and ASCI's documents do not give that date.",
+      "id": "3d2c00c2e8476ee53f83",
+      "source": "https://www.ascionline.in/wp-content/uploads/2026/09/Guidelines-for-Responsible-Labelling-of-Synthetically-Generated-Content-in-Advertising.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-28T06:19:27.617000Z",
+      "claim": "The guideline is from the Advertising Standards Council of India, the advertising industry's own watchdog, and is not a law.",
+      "evidence": "ASCI describes itself as a voluntary self-regulatory organisation whose members are advertisers, media and agencies, and says it is not a government body.",
+      "id": "042b776e93aab649e735",
+      "source": "https://www.ascionline.in/complaint-faq/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-28T06:19:27.617000Z",
+      "claim": "The text says it applies three months after publication and names no day.",
+      "evidence": "The closing line sets the start at the expiry of three months from publication and gives no calendar date. The press release does not give one either.",
+      "id": "0c727ee3495f526e6648",
+      "source": "https://www.ascionline.in/wp-content/uploads/2026/09/Guidelines-for-Responsible-Labelling-of-Synthetically-Generated-Content-in-Advertising.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-28T06:19:27.617000Z",
+      "claim": "It is signed 17 September, but ASCI released it on 29 September.",
+      "evidence": "The sign-off block of the guideline, for the Chairman of the Board of Governors, is dated September 17th 2026; no handwritten signature or name is shown. The press release is dated 29 September and says the guidelines were released that day.",
+      "id": "ffdfe6dc624ffab40fc7",
+      "source": "https://www.ascionline.in/wp-content/uploads/2026/09/Press-Release_Guidelines-for-Responsible-Labelling-of-Synthetically-Generated-Content-in-Advertising.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-28T06:19:27.617000Z",
+      "claim": "The law firm Khaitan & Co counts from the release and arrives at 29 December 2026.",
+      "evidence": "The note gives 29 September 2026 as the release and states the start as three months after publication, that is 29 December 2026.",
+      "id": "9d7108cf5c6d2651aee6",
+      "source": "https://www.khaitanco.com/sites/default/files/2026-10/Ergo_ASCI%20Guidelines%20on%20SGC%20Labelling_12%2010%202026.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-28T06:19:27.617000Z",
+      "claim": "Two conditions must both be met: the AI content has to matter for the buyer's decision, and leaving out the label would mislead people.",
+      "evidence": "Clause 2 joins the two with 'and': material influence on consumer decisions, and a missing label that would mislead consumers.",
+      "id": "85aa1ca93ba8b1806368",
+      "source": "https://www.ascionline.in/wp-content/uploads/2026/09/Guidelines-for-Responsible-Labelling-of-Synthetically-Generated-Content-in-Advertising.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-28T06:19:27.617000Z",
+      "claim": "The guideline gives AI-made influencers and brand ambassadors as an example.",
+      "evidence": "Clause 2A lists synthetically generated influencers and ambassadors.",
+      "id": "f0b6bab52af380a801e3",
+      "source": "https://www.ascionline.in/wp-content/uploads/2026/09/Guidelines-for-Responsible-Labelling-of-Synthetically-Generated-Content-in-Advertising.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-28T06:19:27.617000Z",
+      "claim": "A real person's copied face or voice in personalised messages to consumers, even if that person agreed.",
+      "evidence": "Clause 2B covers replicating a real person's likeness or voice for personalised messaging even with consent, and its illustration refers to messages sent to consumers.",
+      "id": "3a75c8a2b490a199a861",
+      "source": "https://www.ascionline.in/wp-content/uploads/2026/09/Guidelines-for-Responsible-Labelling-of-Synthetically-Generated-Content-in-Advertising.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-28T06:19:27.617000Z",
+      "claim": "Invented events or settings that could change how people understand the product.",
+      "evidence": "Clause 2C covers fabricated events, settings or situations that may affect consumer understanding of the product or service.",
+      "id": "5fa0a1017cdc1d6f3f48",
+      "source": "https://www.ascionline.in/wp-content/uploads/2026/09/Guidelines-for-Responsible-Labelling-of-Synthetically-Generated-Content-in-Advertising.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-28T06:19:27.617000Z",
+      "claim": "A product that does not exist yet, such as a 3D model of unbuilt housing.",
+      "evidence": "Clause 2D covers demonstrating a product that does not currently exist and gives a 3D model of an unbuilt housing complex.",
+      "id": "68e94825807a05b49a01",
+      "source": "https://www.ascionline.in/wp-content/uploads/2026/09/Guidelines-for-Responsible-Labelling-of-Synthetically-Generated-Content-in-Advertising.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-28T06:19:27.617000Z",
+      "claim": "No label is asked for when AI makes no real difference to an informed choice. That covers colour correction, decorative backgrounds, background music, subtitles and obvious fantasy, such as a fairy mending a product with magic dust.",
+      "evidence": "Clause 3 exempts uses with no material impact on an informed choice. It lists colour correction, decorative backgrounds, ambient music, subtitles and evident fantasy, with the fairy example. The story paraphrases and does not copy a sentence.",
+      "id": "7215c07e84a74f7ce3a1",
+      "source": "https://www.ascionline.in/wp-content/uploads/2026/09/Guidelines-for-Responsible-Labelling-of-Synthetically-Generated-Content-in-Advertising.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-28T06:19:27.617000Z",
+      "claim": "Some adverts break ASCI's code with or without a label. One case is using a person's likeness without consent.",
+      "evidence": "Clause 1 says prohibited content violates the code even with an AI label, and clause 1D lists use of a person's likeness without consent.",
+      "id": "fcf6d1043dda56347c44",
+      "source": "https://www.ascionline.in/wp-content/uploads/2026/09/Guidelines-for-Responsible-Labelling-of-Synthetically-Generated-Content-in-Advertising.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-28T06:19:27.617000Z",
+      "claim": "Another is an invented endorsement: AI is used to claim falsely that somebody real used, approved or recommended a product.",
+      "evidence": "Clause 1A covers using AI so that an endorsement or testimonial falsely represents that a real person used, approved, recommended or endorsed a product or service.",
+      "id": "e7251c05a87834c1cf99",
+      "source": "https://www.ascionline.in/wp-content/uploads/2026/09/Guidelines-for-Responsible-Labelling-of-Synthetically-Generated-Content-in-Advertising.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-28T06:19:27.617000Z",
+      "claim": "Misleadingly exaggerated results are also on the list, as are places that do not exist but are shown as real.",
+      "evidence": "Clauses 1B and 1C list exaggerated results that create a misleading impression, and non-existent locations depicted as real.",
+      "id": "a35fc57a3104f372bf65",
+      "source": "https://www.ascionline.in/wp-content/uploads/2026/09/Guidelines-for-Responsible-Labelling-of-Synthetically-Generated-Content-in-Advertising.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-28T06:19:27.617000Z",
+      "claim": "Advertisers may use a platform's label or their own. ASCI suggests \"Audio/Video created using AI\" or \"Audio/Video enhanced using AI\", and accepts other wording that informs people accurately.",
+      "evidence": "Clause 4 allows platform labels or a brand's own, gives both quoted texts word for word, and permits alternative labels that accurately inform the consumer.",
+      "id": "66ba8270da27fb927071",
+      "source": "https://www.ascionline.in/wp-content/uploads/2026/09/Guidelines-for-Responsible-Labelling-of-Synthetically-Generated-Content-in-Advertising.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-28T06:19:27.617000Z",
+      "claim": "The guideline itself sets no size, position or duration, and does not say whether a label for a copied voice must be spoken.",
+      "evidence": "All three pages were read. No size, placement or duration is given, and nothing is said about a spoken label.",
+      "id": "44a20f2fa87168e578e3",
+      "source": "https://www.ascionline.in/wp-content/uploads/2026/09/Guidelines-for-Responsible-Labelling-of-Synthetically-Generated-Content-in-Advertising.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-28T06:19:27.617000Z",
+      "claim": "It points to ASCI's disclaimer rules \"where applicable\", without explaining when that is.",
+      "evidence": "Clause 4 says disclaimers should follow ASCI's disclaimer guidelines 'where applicable', word for word, and gives no further explanation.",
+      "id": "b2411a18d70b07ffd3f5",
+      "source": "https://www.ascionline.in/wp-content/uploads/2026/09/Guidelines-for-Responsible-Labelling-of-Synthetically-Generated-Content-in-Advertising.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-28T06:19:27.617000Z",
+      "claim": "Those rules, written for the small print on product claims, ask for clearly readable text that stays on screen for at least four seconds per line in video.",
+      "evidence": "The applicability section limits the rules to disclaimers linked to product claims. Requirement X asks for clearly readable disclaimers in TV and digital video, held for at least 4 seconds for every line.",
+      "id": "20e067c3fd5b1062708f",
+      "source": "https://www.ascionline.in/wp-content/uploads/2023/07/Amendments-Disclaimer-Guidelines-July-2023.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-28T06:19:27.617000Z",
+      "claim": "ASCI is a voluntary body, not a government one.",
+      "evidence": "The FAQ says ASCI is not a government body and is a voluntary self-regulatory organisation.",
+      "id": "1b6a305a6b8c277359ed",
+      "source": "https://www.ascionline.in/complaint-faq/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-28T06:19:27.617000Z",
+      "claim": "Anyone can complain to it free of charge.",
+      "evidence": "The FAQ says complaints are accepted from everybody and that the regular process is free for all complainants. A paid fast track is for members only.",
+      "id": "a79043917fee2ea675cb",
+      "source": "https://www.ascionline.in/complaint-faq/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-28T06:19:27.617000Z",
+      "claim": "If its complaints council finds a breach, the advertiser has to change or withdraw the advert.",
+      "evidence": "The page says an advertiser whose advert is found in contravention of the code will need to modify or withdraw it within a set time.",
+      "id": "aebca6e4d5794c6ebc5f",
+      "source": "https://www.ascionline.in/the-work-we-do/how-we-handle-complaints/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-28T06:19:27.617000Z",
+      "claim": "The guideline names no fine.",
+      "evidence": "The full text contains no fine or other monetary penalty.",
+      "id": "e645236a837c90f457fa",
+      "source": "https://www.ascionline.in/wp-content/uploads/2026/09/Guidelines-for-Responsible-Labelling-of-Synthetically-Generated-Content-in-Advertising.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-28T06:19:27.617000Z",
+      "claim": "ASCI says it publishes the names of advertisers who do not comply and passes such cases to the relevant regulator.",
+      "evidence": "The FAQ says non-compliance is escalated to the relevant regulatory authority and that a list of all non-compliant advertisers is published on the website.",
+      "id": "4ae3eb0431e20682c3b1",
+      "source": "https://www.ascionline.in/complaint-faq/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-28T06:19:27.617000Z",
+      "claim": "By its own figures, more than 95% comply on average.",
+      "evidence": "The FAQ gives an average compliance rate of over 95% with the complaints council's recommendations. The story attributes the figure to ASCI.",
+      "id": "76896dc791cfc9f6df5c",
+      "source": "https://www.ascionline.in/complaint-faq/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-28T06:19:27.617000Z",
+      "claim": "The state's rules are separate.",
+      "evidence": "True of the IT Rules named next, but too broad as written. The same ASCI page quotes a government rule, in the Cable Television Networks Rules, 1994, under which no advertisement that violates ASCI's code may be carried in the cable service. ASCI's code page names it as Rule 7(9). For television adverts, a state rule therefore builds directly on ASCI's code. The section on enforcement does not mention this and says the state's rules are separate.",
+      "id": "0118b7c998b03d9ba249",
+      "source": "https://www.ascionline.in/complaint-faq/",
+      "verdict": "partly"
+    },
+    {
+      "checkedAt": "2026-12-28T06:19:27.617000Z",
+      "claim": "Changes to India's IT Rules, in force since 20 February 2026, make online platforms label realistic AI images, video and audio.",
+      "evidence": "Our live story reports that the amendment has applied since 20 February 2026 and requires online services to label realistic synthetic images, video and audio.",
+      "id": "41942a0b22334e4c5256",
+      "source": "https://uncanny.news/stories/india-it-rules-synthetic-media-labels/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-28T06:19:27.617000Z",
+      "claim": "Khaitan & Co points out that ASCI's text addresses advertisers instead, and that they should check both.",
+      "evidence": "The note contrasts the IT Rules' duties on intermediaries with guidelines that apply to advertisers, and says compliance should be assessed alongside any obligations under the IT Rules.",
+      "id": "adfd4c199c34e61fceca",
+      "source": "https://www.khaitanco.com/sites/default/files/2026-10/Ergo_ASCI%20Guidelines%20on%20SGC%20Labelling_12%2010%202026.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-28T06:19:27.617000Z",
+      "claim": "New York's advertising law covers invented performers, not replicas of real people.",
+      "evidence": "Our live story says the disclosure duty covers synthetic performers not recognisable as any identifiable real performer, and that a replica of a recognisable performer falls outside the definition.",
+      "id": "1ce82cfc4fd09ffe94dc",
+      "source": "https://uncanny.news/stories/new-york-synthetic-performer-ad-disclosure/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-28T06:19:27.617000Z",
+      "claim": "The documents do not say how many adverts are affected.",
+      "evidence": "No count or estimate of affected adverts appears in the guideline, the press release or the law firm's note.",
+      "id": "b3b97311551ca79e5373",
+      "source": "https://www.ascionline.in/wp-content/uploads/2026/09/Press-Release_Guidelines-for-Responsible-Labelling-of-Synthetically-Generated-Content-in-Advertising.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-28T06:19:27.617000Z",
+      "claim": "How ASCI will judge its first cases is open.",
+      "evidence": "This is the story's own observation. The note says advertisers may meet edge cases when judging material influence or a misleading impression, and none of the documents reports a decision under the guideline.",
+      "id": "95103a01f9f3c6ceb178",
+      "source": "https://www.khaitanco.com/sites/default/files/2026-10/Ergo_ASCI%20Guidelines%20on%20SGC%20Labelling_12%2010%202026.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-28T06:19:27.617000Z",
+      "claim": "Whether AI content matters enough to need a label is first a judgement for the advertiser, so a missing label does not prove that a face or voice is real.",
+      "evidence": "The guideline tells brands to ask themselves the assessment questions. The second half is the story's own inference. It follows from that and from the unlabelled uses the text allows.",
+      "id": "2d0360847ee5fbe8ebaf",
+      "source": "https://www.ascionline.in/wp-content/uploads/2026/09/Guidelines-for-Responsible-Labelling-of-Synthetically-Generated-Content-in-Advertising.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-28T06:19:27.617000Z",
+      "claim": "The Sources list names six documents with publisher, title and date.",
+      "evidence": "All six links open the named documents. The dates match: guideline 17 September 2026, press release 29 September 2026, law firm note 12 October 2026 and disclaimer rules July 2023. The two ASCI web pages show no date and are marked undated.",
+      "id": "969b6f96a66f43c92e48",
+      "source": "https://www.ascionline.in/wp-content/uploads/2026/09/Guidelines-for-Responsible-Labelling-of-Synthetically-Generated-Content-in-Advertising.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-28T06:19:27.617000Z",
+      "claim": "Two large, empty steel frames for advertising hoardings on the roofs of buildings in Bengaluru, India, under a blue sky with white clouds. Credit: T. R. Shankar Raman, CC BY-SA 4.0, via Wikimedia Commons. Cropped to 4:3.",
+      "evidence": "The picture shows two bare hoarding frames on rooftops under a blue sky with white clouds. The file page names the same author and licence and describes hoardings in Bengaluru with the flex removed. The story image is a tighter crop in 4:3 format, with no visible change to the colours.",
+      "id": "3c18d84319c2ab4b310f",
+      "source": "https://commons.wikimedia.org/wiki/File:Bangalore_billboards_removed_2.jpg",
+      "verdict": "supported"
+    }
   ],
-  "findings": {},
+  "checker": "Claude Opus 5.6",
+  "checkerEffort": "high",
+  "events": [
+    "events/india-asci-ai-ad-labels-synthetic-influencers-start/0001-draft.json",
+    "events/india-asci-ai-ad-labels-synthetic-influencers-start/0002-review.json"
+  ],
+  "findings": {
+    "0118b7c998b03d9ba249": {
+      "claim": "The state's rules are separate.",
+      "evidence": "True of the IT Rules named next, but too broad as written. The same ASCI page quotes a government rule, in the Cable Television Networks Rules, 1994, under which no advertisement that violates ASCI's code may be carried in the cable service. ASCI's code page names it as Rule 7(9). For television adverts, a state rule therefore builds directly on ASCI's code. The section on enforcement does not mention this and says the state's rules are separate.",
+      "flaggedAt": "2026-12-28T06:19:27.617000Z",
+      "id": "0118b7c998b03d9ba249",
+      "source": "https://www.ascionline.in/complaint-faq/",
+      "verdict": "partly"
+    }
+  },
   "originalDate": "2026-09-29",
   "publishedDate": "2026-12-29",
   "sources": [

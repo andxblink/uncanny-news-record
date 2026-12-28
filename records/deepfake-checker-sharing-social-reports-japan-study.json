@@ -640,7 +640,8 @@
     "events/deepfake-checker-sharing-social-reports-japan-study/0002-review.json",
     "events/deepfake-checker-sharing-social-reports-japan-study/0003-rewrite.json",
     "events/deepfake-checker-sharing-social-reports-japan-study/0004-rewrite.json",
-    "events/deepfake-checker-sharing-social-reports-japan-study/0005-review.json"
+    "events/deepfake-checker-sharing-social-reports-japan-study/0005-review.json",
+    "events/deepfake-checker-sharing-social-reports-japan-study/0006-rewrite.json"
   ],
   "findings": {
     "4fc6b27e9fe21ec50bc7": {
@@ -648,6 +649,8 @@
       "evidence": "The paper's own page and the PDF indeed say nothing about it. But J-STAGE labels this proceedings series PEER REVIEWED (査読 in Japanese) on its overview page and its information page. Telling readers only that peer review is not mentioned leaves out the platform's own statement and gives a misleading picture of the paper's status.",
       "flaggedAt": "2026-12-28T06:25:37.590000Z",
       "id": "4fc6b27e9fe21ec50bc7",
+      "rewrite": "events/deepfake-checker-sharing-social-reports-japan-study/0006-rewrite.json",
+      "rewrittenAt": "2026-12-28T06:27:10.126000Z",
       "source": "https://www.jstage.jst.go.jp/browse/pacjpa/-char/en",
       "verdict": "partly"
     }
@@ -656,7 +659,8 @@
   "publishedDate": "2026-12-29",
   "sources": [
     "https://www.jstage.jst.go.jp/article/pacjpa/90/0/90_1096/_article/-char/ja/",
-    "https://www.jstage.jst.go.jp/article/pacjpa/90/0/90_1096/_pdf/-char/ja"
+    "https://www.jstage.jst.go.jp/article/pacjpa/90/0/90_1096/_pdf/-char/ja",
+    "https://www.jstage.jst.go.jp/browse/pacjpa/-char/en"
   ],
   "writer": "Claude Opus 5.6",
   "writerEffort": "medium"

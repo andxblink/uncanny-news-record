@@ -1,6 +1,6 @@
-# People who used a deepfake checker shared fewer fakes when they saw others' reports
+# People who used a deepfake checker shared fewer fakes when they could see others' reports
 
-In a Japanese test, people were less likely to share a deepfake when they used a checker than when they did not, but only if they also saw others' reports.
+In a Japanese test, people were less likely to share a deepfake when they used a checker than when they did not, but only if they could see others' reports.
 
 People in a Japanese experiment watched videos on a test social network and decided whether to pass them on. Those who ran a deepfake video through a built-in checker were less likely to share it, but only in the group that could also see how many other users had reported the video as suspicious. Among people who had the checker's answer alone, using it made no clear difference.
 
@@ -18,9 +18,9 @@ In the group that saw reports, the estimated chance of sharing a deepfake video 
 
 In the group without reports, the difference was not significant. The text gives no percentages for that group. The paper's chart puts both at roughly 40%.
 
-Real videos show the opposite pattern in the chart: sharing was higher when the checker was used, at roughly 64% against 48% without reports and 57% against 49% with them. Those are our approximate readings, and the paper's text neither gives figures for real videos nor discusses them.
+Real videos show the opposite pattern in the chart: sharing was higher when the checker was used, at roughly 64% against 48% without reports and 57% against 49% with them. Those are our approximate readings, and the paper's text neither gives sharing figures for real videos nor discusses them.
 
-These figures do not prove that the checker caused the drop. The groups were formed at random, but the paper does not say that checking was. It describes people as able to use the tool and says they differed in how often they did. Yet its method section also says participants checked each video with the tool before answering, which sits oddly with a comparison of use and non-use. People who are wary of deepfakes may check more and also pass on fewer fakes, with or without the tool. The authors adjusted for each person's average use, which may not remove that problem.
+The authors describe the drop in deepfake sharing as an effect of the tool, one that appears when it is combined with shared reports. But these figures do not prove that the checker caused it. The groups were formed at random, but the paper does not say that checking was. It describes people as able to use the tool and says they differed in how often they did. Yet its method section also says participants checked each video with the tool before answering, which sits oddly with a comparison of use and non-use. People who are wary of deepfakes may check more and also pass on fewer fakes, with or without the tool. The authors adjusted for each person's average use, which may not remove that problem.
 
 ## The checker makes mistakes
 
@@ -34,7 +34,7 @@ They suggest that the result may reflect a social motive: people adjust what the
 
 ## What is not known
 
-This is a single source, and a short one. It appears in the proceedings of the Japanese Psychological Association's meeting of 4 to 6 September 2026. Neither the page nor the paper mentions peer review. The paper does not explain why the other 785 recruits are missing from this analysis.
+This is a single source, and a short one. It appears in the proceedings of the Japanese Psychological Association's meeting of 4 to 6 September 2026. J-STAGE, the platform that hosts it, [labels the proceedings series as peer reviewed](https://www.jstage.jst.go.jp/browse/pacjpa/-char/en). This paper's own page and text do not mention peer review, and we do not know what any review covered. The paper does not explain why the other 785 recruits are missing from this analysis.
 
 It also does not say how long the effect lasts, whether it holds outside Japan, or what would happen on a real network. We found talks about XFinch by the same team, but no earlier paper that explains the method.
 
@@ -42,5 +42,6 @@ It also does not say how long the effect lasts, whether it holds outside Japan, 
 
 - [Chen et al., Proceedings of the Annual Convention of the Japanese Psychological Association: Effects of Social Corrective Information on Mitigating Deepfake Spread](https://www.jstage.jst.go.jp/article/pacjpa/90/0/90_1096/_article/-char/ja/), 28 December 2026, in Japanese
 - [The same paper as a PDF](https://www.jstage.jst.go.jp/article/pacjpa/90/0/90_1096/_pdf/-char/ja), in Japanese
+- [J-STAGE: overview page of the proceedings series](https://www.jstage.jst.go.jp/browse/pacjpa/-char/en)
 
 *This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

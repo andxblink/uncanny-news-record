@@ -569,7 +569,8 @@
     "events/mixia-fm-ai-radio-hosts-spain/0003-rewrite.json",
     "events/mixia-fm-ai-radio-hosts-spain/0004-review.json",
     "events/mixia-fm-ai-radio-hosts-spain/0005-publication.json",
-    "events/mixia-fm-ai-radio-hosts-spain/0006-live-check.json"
+    "events/mixia-fm-ai-radio-hosts-spain/0006-live-check.json",
+    "events/mixia-fm-ai-radio-hosts-spain/0007-rewrite.json"
   ],
   "findings": {
     "23a00ef2c8de0563eac0": {
@@ -590,10 +591,15 @@
   "originalDate": "2026-12-11",
   "publishedDate": "2026-12-28",
   "sources": [
-    "https://www.mixiafm.com/",
-    "https://www.mixiafm.com/asociate",
     "https://www.mixiafm.com/directo",
-    "https://www.mixiafm.com/prensa"
+    "https://www.mixiafm.com/",
+    "https://www.mixiafm.com/prensa",
+    "https://www.mixiafm.com/asociate",
+    "https://www.mixiafm.com/aviso-legal",
+    "https://www.mixiafm.com/privacidad",
+    "https://www.mixiatv.com/prensa",
+    "https://www.panoramaaudiovisual.com/2026/12/14/mixia-fm-radio-espanol-inteligencia-artificial/",
+    "https://www.voiceoverherald.com/mixia-fm-ai-radio-17-virtual-hosts-spain-fm-stations/"
   ],
   "writer": "Claude Opus 5.6",
   "writerEffort": "medium"

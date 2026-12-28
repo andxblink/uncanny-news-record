@@ -1,7 +1,307 @@
 {
-  "assessments": [],
+  "assessments": [
+    {
+      "checkedAt": "2026-12-28T06:16:17.861000Z",
+      "claim": "ElevenLabs is retiring 19 stock voices, and its help pages disagree on when",
+      "evidence": "The Default voices page says these voices are being replaced and expire, and its table has 19 old voices with suggested successors; the Herald also counts 19. The access page speaks of voices stopping during 2027 instead of ending on 31 December 2026, so \"disagree\" is fair. The number is the count on the help page; the public voice list also shows two other premade voices, Adam and Bella, whose status the pages do not state.",
+      "id": "20e288f5d18b1463d837",
+      "source": "https://elevenlabs.io/docs/help-center/product/voices/my-voices/what-are-default-voices",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-28T06:16:17.861000Z",
+      "claim": "One ElevenLabs page ends its Default voices on 31 December 2026. Another says some can stop working at any time in 2027.",
+      "evidence": "The Default voices page gives 31 December 2026. The English access page says voices that are not re-routed can stop at any time in 2027; \"some\" reflects that restriction.",
+      "id": "c1c09db37f6c07258278",
+      "source": "https://elevenlabs.io/docs/help-center/product/voices/my-voices/how-do-i-access-eleven-labs-default-voices",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-28T06:16:17.861000Z",
+      "claim": "Publication date 2026-12-29",
+      "evidence": "Assigned Berlin release day, taken as given. It follows the 27 December report and the 28 December reading of the pages.",
+      "id": "9c035e18bb93c3bb9ac6",
+      "source": "https://www.voiceoverherald.com/elevenlabs-default-voices-expire-december-31-infinity-voices/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-28T06:16:17.861000Z",
+      "claim": "Original date 2026-12-27",
+      "evidence": "The Voice Over Herald report carries 27 December 2026 as its publication date, in the visible byline and in the page data. The company pages show readers no publication date.",
+      "id": "410290c745795a94c92d",
+      "source": "https://www.voiceoverherald.com/elevenlabs-default-voices-expire-december-31-infinity-voices/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-28T06:16:17.861000Z",
+      "claim": "A synthetic narrator known from a video series or online course may soon vanish or sound different.",
+      "evidence": "Hedged inference by the story. The company says access ends and that successors may differ in tone and style. The Herald describes the same effect for narration series and course modules. The sentence does not say that finished recordings change, and the last section states that the pages do not speak of them.",
+      "id": "f5c47ffdf343312fa488",
+      "source": "https://www.voiceoverherald.com/elevenlabs-default-voices-expire-december-31-infinity-voices/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-28T06:16:17.861000Z",
+      "claim": "ElevenLabs sells software that reads text aloud.",
+      "evidence": "The documentation describes voices used with the company's text to speech models and paid plans. The description is correct and plain enough for a new reader.",
+      "id": "bc996ed16d52ba3a28bd",
+      "source": "https://elevenlabs.io/docs/overview/capabilities/voices",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-28T06:16:17.861000Z",
+      "claim": "ElevenLabs is withdrawing its Default voices, ready-made voices with names such as Roger, Sarah and Brian.",
+      "evidence": "The page says the Default voices are being replaced and will expire. Roger, Sarah and Brian are in its table. The access page also says they are being replaced, so \"withdrawing\" fits both.",
+      "id": "d90bafe2ff327a5d23cc",
+      "source": "https://elevenlabs.io/docs/help-center/product/voices/my-voices/what-are-default-voices",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-28T06:16:17.861000Z",
+      "claim": "The help page lists 19 of them, each with a suggested successor.",
+      "evidence": "Counted from the table: 19 rows, each pairing an old voice with a new one, introduced as suggested replacements.",
+      "id": "5e519dfe308b6e86ad70",
+      "source": "https://elevenlabs.io/docs/help-center/product/voices/my-voices/what-are-default-voices",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-28T06:16:17.861000Z",
+      "claim": "Only accounts created before March 2026 have the Default voices.",
+      "evidence": "Both English help pages say these voices are available only for accounts created before March 2026.",
+      "id": "b5d4f5feef0d1a877672",
+      "source": "https://elevenlabs.io/docs/help-center/product/voices/my-voices/what-are-default-voices",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-28T06:16:17.861000Z",
+      "claim": "The linked pages do not say how many customers use these voices or how much published audio contains them.",
+      "evidence": "All linked company pages, the Herald report and the linked story were read. None gives a customer number or an amount of audio.",
+      "id": "29d6f0506bd88142148a",
+      "source": "https://www.voiceoverherald.com/elevenlabs-default-voices-expire-december-31-infinity-voices/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-28T06:16:17.861000Z",
+      "claim": "The company's own pages do not agree on when the voices stop; they were read on 28 December 2026.",
+      "evidence": "All pages were read again on 28 December 2026. Two English pages give 31 December 2026 and the English access page gives any time in 2027.",
+      "id": "558fe4aa7c383f072b36",
+      "source": "https://elevenlabs.io/docs/help-center/product/voices/my-voices/how-do-i-access-eleven-labs-default-voices",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-28T06:16:17.861000Z",
+      "claim": "\"All our Default voices will expire on December 31, 2026, and they will no longer be accessible after this date.\"",
+      "evidence": "The quotation matches the first paragraph of the page word for word.",
+      "id": "05d7333ec65a98fb0108",
+      "source": "https://elevenlabs.io/docs/help-center/product/voices/my-voices/what-are-default-voices",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-28T06:16:17.861000Z",
+      "claim": "The voices overview repeats that date.",
+      "evidence": "A warning on the overview page gives the same expiry date, 31 December 2026, in the same words.",
+      "id": "6663cf1f906ced336593",
+      "source": "https://elevenlabs.io/docs/overview/capabilities/voices",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-28T06:16:17.861000Z",
+      "claim": "\"Default voices that are not re-routed can stop working at any time in 2027.\"",
+      "evidence": "The quotation matches the English page word for word.",
+      "id": "355124a5817c5f1d23b4",
+      "source": "https://elevenlabs.io/docs/help-center/product/voices/my-voices/how-do-i-access-eleven-labs-default-voices",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-28T06:16:17.861000Z",
+      "claim": "The Spanish edition of the access page still gives 31 December 2026.",
+      "evidence": "The Spanish text says all default voices expire on 31 December 2026 and are not accessible afterwards.",
+      "id": "7d7be999377ab6626550",
+      "source": "https://elevenlabs.io/docs/es/help-center/product/voices/my-voices/how-do-i-access-eleven-labs-default-voices",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-28T06:16:17.861000Z",
+      "claim": "The German edition of the access page still gives 31 December 2026.",
+      "evidence": "The German text says all Default voices end on 31 December 2026 and are not accessible afterwards.",
+      "id": "38ba94762c23b8200c02",
+      "source": "https://elevenlabs.io/docs/de/help-center/product/voices/my-voices/how-do-i-access-eleven-labs-default-voices",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-28T06:16:17.861000Z",
+      "claim": "None of these pages tells readers when it was written.",
+      "evidence": "The displayed text of the two English pages, the overview and the Spanish and German editions has no writing or update date.",
+      "id": "36eb5502bf2aebb4db30",
+      "source": "https://elevenlabs.io/docs/help-center/product/voices/my-voices/what-are-default-voices",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-28T06:16:17.861000Z",
+      "claim": "The code marks the first page as modified on 20 November 2026.",
+      "evidence": "The structured data in the page has a dateModified value of 20 November 2026.",
+      "id": "e1c2eac72eaa0e9d47e3",
+      "source": "https://elevenlabs.io/docs/help-center/product/voices/my-voices/what-are-default-voices",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-28T06:16:17.861000Z",
+      "claim": "The code marks the second page as modified on 21 December 2026.",
+      "evidence": "The structured data in the English page has a dateModified value of 21 December 2026, UTC.",
+      "id": "f761c3e29404aea08846",
+      "source": "https://elevenlabs.io/docs/help-center/product/voices/my-voices/how-do-i-access-eleven-labs-default-voices",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-28T06:16:17.861000Z",
+      "claim": "The modification dates do not show what was changed or which statement holds; this is not known.",
+      "evidence": "The page data holds a date and no description of the change. No page says which of the two dates applies. The story draws no firmer conclusion.",
+      "id": "59eac0e566abe7e9dfca",
+      "source": "https://elevenlabs.io/docs/help-center/product/voices/my-voices/how-do-i-access-eleven-labs-default-voices",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-28T06:16:17.861000Z",
+      "claim": "The second page does not explain \"re-routed\" or say which voices it covers.",
+      "evidence": "The word appears once on the page, without an explanation or a list of voices.",
+      "id": "61162d48dadc7440496e",
+      "source": "https://elevenlabs.io/docs/help-center/product/voices/my-voices/how-do-i-access-eleven-labs-default-voices",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-28T06:16:17.861000Z",
+      "claim": "For an older group of retired voices, a help page says outside software asking for an old voice is automatically sent to its replacement.",
+      "evidence": "The page calls Legacy voices former Default voices that are fully deprecated, and says that for API users their IDs route automatically to the replacement IDs. \"Outside software\" is a fair plain wording for API use.",
+      "id": "600cc489df420f6038ad",
+      "source": "https://elevenlabs.io/docs/help-center/product/voices/my-voices/what-are-legacy-voices",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-28T06:16:17.861000Z",
+      "claim": "Whether the same is planned for these 19 is not stated.",
+      "evidence": "Neither help page about the Default voices, nor the overview or the Legacy page, says that the IDs of the 19 listed voices will be routed to their suggested successors.",
+      "id": "6ac8df544232c2b639c5",
+      "source": "https://elevenlabs.io/docs/help-center/product/voices/my-voices/how-do-i-access-eleven-labs-default-voices",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-28T06:16:17.861000Z",
+      "claim": "The successors are called Infinity voices; Roger is paired with \"Darian - Warm Grounded Storyteller\" and Brian with \"Sawyer - Midnight Storyteller\".",
+      "evidence": "The page says Infinity voices replace the Default voices. Both pairs and both labels match the table.",
+      "id": "b743169745ff25354a43",
+      "source": "https://elevenlabs.io/docs/help-center/product/voices/my-voices/what-are-default-voices",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-28T06:16:17.861000Z",
+      "claim": "ElevenLabs says the list \"is not a strict 1-to-1 replacement, and tone and style may differ\".",
+      "evidence": "The quoted words match the sentence that introduces the table.",
+      "id": "c044e8b0da0a4536248d",
+      "source": "https://elevenlabs.io/docs/help-center/product/voices/my-voices/what-are-default-voices",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-28T06:16:17.861000Z",
+      "claim": "ElevenLabs says Infinity voices have \"an infinite notice period\" and will stay in its Voice Library.",
+      "evidence": "The quoted words match, and the page says the voices will remain available in the Voice Library.",
+      "id": "733214f4b022f459f145",
+      "source": "https://elevenlabs.io/docs/help-center/product/voices/my-voices/what-are-default-voices",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-28T06:16:17.861000Z",
+      "claim": "The Voice Library is the catalogue customers choose from.",
+      "evidence": "The overview presents the Voice Library as the place where users find voices and add them to their own collection.",
+      "id": "395a658ab5cec3054f66",
+      "source": "https://elevenlabs.io/docs/overview/capabilities/voices",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-28T06:16:17.861000Z",
+      "claim": "A notice period is the time a voice keeps working for its existing users after its owner stops sharing it.",
+      "evidence": "The page says a voice leaves the library at once but stays available through the notice period for people who saved or used it before.",
+      "id": "a781288ac0d9de7c9ccd",
+      "source": "https://elevenlabs.io/docs/help-center/product/voices/voice-library/what-is-a-notice-period",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-28T06:16:17.861000Z",
+      "claim": "For voices shared by voice actors, the company sets a maximum of two years.",
+      "evidence": "The page describes the period a voice actor can set when sharing a voice and gives 30 days as the minimum and 2 years as the maximum.",
+      "id": "9b97d0b50066d0ad876f",
+      "source": "https://elevenlabs.io/docs/help-center/product/voices/voice-library/what-is-a-notice-period",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-28T06:16:17.861000Z",
+      "claim": "ElevenLabs describes the Infinity voices as \"built from licensed recordings\".",
+      "evidence": "The quoted words match the description of Infinity voices on this page and on the other linked company pages.",
+      "id": "7321a22ef8c37b77f71e",
+      "source": "https://elevenlabs.io/docs/help-center/product/voices/my-voices/what-are-default-voices",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-28T06:16:17.861000Z",
+      "claim": "The linked pages do not say that about the old Default voices and give no origin for them.",
+      "evidence": "The licensed-recordings wording is applied only to Infinity voices. No linked page says how the Default voices were made or from whom.",
+      "id": "52b677e8152fd6406e93",
+      "source": "https://elevenlabs.io/docs/help-center/product/voices/my-voices/what-are-default-voices",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-28T06:16:17.861000Z",
+      "claim": "For the new set, the pages do not say who made the recordings, whether those people agreed to this use, or how they are paid.",
+      "evidence": "No linked company page names a speaker, describes consent or gives payment terms for Infinity voices. The payment remarks on the notice period page concern voice owners who share their own voices.",
+      "id": "a3821b74e5b74d4a3eca",
+      "source": "https://elevenlabs.io/docs/help-center/product/voices/voice-library/what-is-a-notice-period",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-28T06:16:17.861000Z",
+      "claim": "The trade site Voice Over Herald reported the change on 27 December and also notes that the pages leave out who recorded the voices and how they were paid.",
+      "evidence": "The site presents itself as industry news for voice-over talent. Its report of 27 December says that none of the company pages on Default or Infinity voices names who recorded them or how they were paid.",
+      "id": "955a0cbfae2509164ada",
+      "source": "https://www.voiceoverherald.com/elevenlabs-default-voices-expire-december-31-infinity-voices/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-28T06:16:17.861000Z",
+      "claim": "Spotify named the employee whose voice its AI DJ was modelled on.",
+      "evidence": "The live story says the DJ voice is modelled on a Spotify employee, Xavier Jernigan, who is named there with his role at the company. The contrast with an unnamed speaker is the story's own and follows.",
+      "id": "1e361cdadb51f5b640f1",
+      "source": "https://uncanny.news/stories/spotify-dj-xavier-jernigan-sonantic-voice/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-28T06:16:17.861000Z",
+      "claim": "The pages about the change do not say what happens to saved projects using an old voice or to audio already made with one; they speak of access, not of finished recordings.",
+      "evidence": "The company pages describe expiry, access and testing of replacements. None mentions saved projects, audiobooks or audio that has already been produced.",
+      "id": "c197ae856418426fe5be",
+      "source": "https://elevenlabs.io/docs/help-center/product/voices/my-voices/what-are-default-voices",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-28T06:16:17.861000Z",
+      "claim": "The Sources list names the publisher, title and date of each linked page.",
+      "evidence": "Every link opened and leads to the named page, including the Spanish and German editions. The company pages show no date, as stated. The Herald entry uses the first part of the page title and the correct date, 27 December 2026.",
+      "id": "5969a208915921ab5c43",
+      "source": "https://www.voiceoverherald.com/elevenlabs-default-voices-expire-december-31-infinity-voices/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-28T06:16:17.861000Z",
+      "claim": "Black and white photograph of two studio microphones; credit Neil Godding, CC0, via Wikimedia Commons.",
+      "evidence": "The published image is the photograph on the source page, cropped at the sides. It shows two microphones on arms, one hanging upside down in a wire cradle next to a round pop filter, as the alt text says. The file page names the photographer and the CC0 dedication.",
+      "id": "6698a9749a1f2fbbb6d8",
+      "source": "https://commons.wikimedia.org/wiki/File:Neil_godding_2016_(Unsplash).jpg",
+      "verdict": "supported"
+    }
+  ],
+  "checker": "Claude Opus 5.6",
+  "checkerEffort": "high",
   "events": [
-    "events/elevenlabs-default-voices-expire-december-31/0001-draft.json"
+    "events/elevenlabs-default-voices-expire-december-31/0001-draft.json",
+    "events/elevenlabs-default-voices-expire-december-31/0002-review.json"
   ],
   "findings": {},
   "originalDate": "2026-12-27",

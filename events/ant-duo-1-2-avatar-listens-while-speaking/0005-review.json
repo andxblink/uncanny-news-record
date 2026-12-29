@@ -1,0 +1,358 @@
+{
+  "at": "2026-12-28T12:23:19.651000Z",
+  "capturedAt": "2026-12-28T12:24:21.380380Z",
+  "claims": [
+    {
+      "claim": "Ant Group's Duo 1.2 avatar is built to keep listening while it talks",
+      "evidence": "The project page describes a system that goes on perceiving sound and picture while responding, and presents version 1.2 as its current release. The headline states a design aim, not a tested result. The publisher's Hugging Face page places it within Ant Group.",
+      "id": "c52f98e3ea2330242fa6",
+      "source": "https://github.com/inclusionAI/Duo",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Duo 1.2 can be downloaded; its licence excludes the EU, UK, South Korea and USA; the published test covers version 1.",
+      "evidence": "The three 1.2 packages are public and not gated. The licence defines its excluded territories as exactly these four. The makers' report evaluates Duo v1 only.",
+      "id": "eb441d6eadc24c650f75",
+      "source": "https://huggingface.co/inclusionAI/Duo-1.2-distill/blob/main/LICENSE",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Planned Berlin release day: 30 December 2026",
+      "evidence": "Taken as the assigned release day. It falls after every event the story reports, the latest being 28 December 2026.",
+      "id": "a00a7a58bc416bc83c13",
+      "source": "https://github.com/inclusionAI/Duo",
+      "verdict": "supported"
+    },
+    {
+      "claim": "28 December 2026",
+      "evidence": "The project page dates the scheduled release of the 1.2 weights to 28 December 2026, and the file histories show uploads and fixes that day.",
+      "id": "fcc5c9ab99e61fb68959",
+      "source": "https://github.com/inclusionAI/Duo",
+      "verdict": "supported"
+    },
+    {
+      "claim": "People interrupted on a call may stop or answer mid-sentence; Duo is built for such moments.",
+      "evidence": "The scene is an everyday illustration, worded as a possibility. The page names natural turn-taking and interruptions as the purpose of the system.",
+      "id": "60a0d3e714da205e88a4",
+      "source": "https://github.com/inclusionAI/Duo",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The makers say Duo keeps taking in sound and picture while it responds.",
+      "evidence": "The introduction says it perceives audiovisual input continuously while it answers in real time. The story attributes this to the makers.",
+      "id": "fcd13671483bc9fc7759",
+      "source": "https://github.com/inclusionAI/Duo",
+      "verdict": "supported"
+    },
+    {
+      "claim": "It is meant to handle interruptions rather than wait until its own sentence is over.",
+      "evidence": "The page promises conversations with interruptions and says version 1.2 knows when to stop speaking. The story words it as an intention.",
+      "id": "8a2bc451508641866ab3",
+      "source": "https://github.com/inclusionAI/Duo",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Duo comes from inclusionAI, part of Ant Group.",
+      "evidence": "The organisation page introduces inclusionAI as the home of Ant Group's artificial general intelligence initiative.",
+      "id": "7e07cf07b89bd0609e09",
+      "source": "https://huggingface.co/inclusionAI",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The makers scheduled the release of the version 1.2 files for 28 December 2026.",
+      "evidence": "The introduction, the news list and the model table all give 28 December as the scheduled date for the updated weights.",
+      "id": "f1738ffd283037c7f2e9",
+      "source": "https://github.com/inclusionAI/Duo",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The licence of the model files does not cover the EU, the UK, South Korea or the USA.",
+      "evidence": "Definition 5 lists these four as excluded territories, and section II grants rights solely within the remaining territory.",
+      "id": "dad6605e93ef97a0e1c8",
+      "source": "https://huggingface.co/inclusionAI/Duo-1.2-distill/blob/main/LICENSE",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Videos made with Duo may not be used or shown there under this licence.",
+      "evidence": "Section V.4 bars using, reproducing, distributing or displaying the works or their outputs outside the permitted territory. Outputs include results from derivative models.",
+      "id": "c908182d86578d31ed94",
+      "source": "https://huggingface.co/inclusionAI/Duo-1.2-distill/blob/main/LICENSE",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The terms come from MiniMax, whose video model was the starting point for the part of Duo that generates picture and sound.",
+      "evidence": "The model card says these weights were initialised from MiniMax H3 and then trained by the Duo team. The package holds the Realization weights, the part the report describes as generating audio and video.",
+      "id": "924e90867651c1fa79f5",
+      "source": "https://huggingface.co/inclusionAI/Duo-1.2-distill",
+      "verdict": "supported"
+    },
+    {
+      "claim": "People in the excluded places can ask MiniMax for a separate licence.",
+      "evidence": "Section II invites interested persons in the excluded territories to contact the company about obtaining a licence, subject to controls. The story does not promise that one is granted.",
+      "id": "697132d8277337a6d53d",
+      "source": "https://huggingface.co/inclusionAI/Duo-1.2-distill/blob/main/LICENSE",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A 1.2 base model was uploaded on 13 November.",
+      "evidence": "After an initial commit on 12 November, two large uploads followed on 13 November, about 153 GB in all. The model card of that day already named version 1.2.",
+      "id": "966bd62aa9fdfb32f7ce",
+      "source": "https://huggingface.co/inclusionAI/Duo-1.2-causal-base/commits/main",
+      "verdict": "supported"
+    },
+    {
+      "claim": "On 28 December parts of the base model were replaced and others added.",
+      "evidence": null,
+      "id": "3877fa50daf46153b315",
+      "source": "https://huggingface.co/inclusionAI/Duo-1.2-causal-base/commits/main",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A version that needs fewer computing steps was uploaded on 27 December, with small fixes the next day.",
+      "evidence": "The repository was created and filled on 27 December. A metadata file and a link in the model card were corrected on 28 December. It uses 4 steps where the base uses 50.",
+      "id": "c970c12b7c91fb8be06a",
+      "source": "https://huggingface.co/inclusionAI/Duo-1.2-distill/commits/main",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A compressed version was uploaded on 27 December, with small fixes the next day.",
+      "evidence": "The quantised package was uploaded on 27 December. A model card link was corrected on 28 December.",
+      "id": "b957099ad187560aead1",
+      "source": "https://huggingface.co/inclusionAI/Duo-1.2-distill-quant/commits/main",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The makers say Duo 1.2 can generate video without a time limit and without losing visual detail.",
+      "evidence": "The news entry claims indefinite generation with no loss of visual detail over time, and the architecture section says there is no fixed duration limit. The story attributes the claim.",
+      "id": "35758c15c80e16c07b37",
+      "source": "https://github.com/inclusionAI/Duo",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The project page shows four stills from what it calls a single three-hour session, the last stamped 03:00:05.",
+      "evidence": "The figure has four frames at 00:00:17, 00:57:51, 02:23:54 and 03:00:05 and is described as one three-hour session.",
+      "id": "b081269b94523be306ff",
+      "source": "https://github.com/inclusionAI/Duo",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The page says the woman's face and the coast behind her stay consistent.",
+      "evidence": "The text above the figure says her facial features and the coastline remain consistent. The story paraphrases and attributes it.",
+      "id": "d62188f4c890d1903f94",
+      "source": "https://github.com/inclusionAI/Duo",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Stills cannot show movement, sound, listening or what happened in between.",
+      "evidence": "This is the story's own reasoning and follows from the evidence offered, which is four separate images.",
+      "id": "25f3a83eb7245e4458f4",
+      "source": "https://github.com/inclusionAI/Duo",
+      "verdict": "supported"
+    },
+    {
+      "claim": "We found no full recording on the page.",
+      "evidence": "The page carries a short animated teaser, diagrams, an interface picture and the four frames. No three-hour recording is embedded or linked there. The sentence is limited to that page.",
+      "id": "66fb073862d50ded1e7f",
+      "source": "https://github.com/inclusionAI/Duo",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A live call run with the makers' own software does have a limit: the service ends a call before a fixed technical limit is passed and tells the user to start a new one.",
+      "evidence": "What is limited is a running count of positions in the conversation. The supplied templates reserve 1,048,576 of them. Before the next block would exceed that table, the service ends the call with a message to start a new one.",
+      "id": "d09af8c97ba8977fcb33",
+      "source": "https://github.com/inclusionAI/Duo/blob/inference/vllm-omni-duo/third_party/vllm-omni/apps/duo/README.md",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The live-call limit is set against the makers' claim of video without a time limit.",
+      "evidence": "The contrast is fair. The claim concerns video generation; the guide documents a cut-off for calls in the serving software. The story separates the two, does not say the claim is false and gives no length that could be read against the three-hour session.",
+      "id": "efad42927848df007c0c",
+      "source": "https://github.com/inclusionAI/Duo/blob/inference/vllm-omni-duo/third_party/vllm-omni/apps/duo/README.md",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The setup guide does not say how long a call can last.",
+      "evidence": "A full reading finds a number of positions but no conversion to minutes or hours. The durations in the guide concern enrolment, start-up timeouts and uploaded files, not the length of a live call.",
+      "id": "a3e16a300aed38446afa",
+      "source": "https://github.com/inclusionAI/Duo/blob/inference/vllm-omni-duo/third_party/vllm-omni/apps/duo/README.md",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The only test results we found are in the makers' technical report, a November preprint about version 1.",
+      "evidence": "The report was submitted on 11 November 2026 and introduces Duo v1. The project page and the three 1.2 model cards give no test scores, and the report copy they link to carries the same version 1 text. Searches turned up no other test.",
+      "id": "e947945e08b3b25000ff",
+      "source": "https://arxiv.org/abs/2611.15131",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Thirty conversations were replayed and checked on six points, making 180 checks; 168 were passed.",
+      "evidence": "Section 7.1 describes 30 cases replayed side by side and judged on six yes-or-no criteria, with 168 of 180 passed.",
+      "id": "784620e9fc6696c97af8",
+      "source": "https://arxiv.org/pdf/2611.15131",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Duo passed every check for language, clear speech and a stable appearance.",
+      "evidence": "Section 7.1 reports that all 90 checks on language adherence, speech intelligibility and visual identity stability were passed.",
+      "id": "09440ea1aa911dc53d41",
+      "source": "https://arxiv.org/pdf/2611.15131",
+      "verdict": "supported"
+    },
+    {
+      "claim": "It did worst on content: 22 of 30 replies were judged to fit the person's words and camera picture.",
+      "evidence": "Content responsiveness reached 73.3%, or 22 of 30. The other criteria reached 90.0%, 96.7% and 100%, so this is the lowest.",
+      "id": "61d775c0e61f706eeb5c",
+      "source": "https://arxiv.org/pdf/2611.15131",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A person indoors said it had started raining just as they unlocked a shared bike; Duo missed the complaint and advised waiting to ride.",
+      "evidence": "Section 7.1 gives this case: the user sat indoors, the authors read the remark as a complaint, and the model suggested holding off on riding.",
+      "id": "d30358ee1d094d05e78c",
+      "source": "https://arxiv.org/pdf/2611.15131",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The report calls this a human evaluation but does not say how many people rated the replies or who they were.",
+      "evidence": "The section is headed Human Evaluation. It sets out the criteria and the playback conditions but gives no number, recruitment or description of the raters, and neither does the rest of the report.",
+      "id": "883866c35a03adbcbf1c",
+      "source": "https://arxiv.org/pdf/2611.15131",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The test did not ask whether viewers took Duo for a real person.",
+      "evidence": "The six criteria are content, language, intelligibility, identity stability, audio-visual synchrony and emotional consistency. None asks whether the avatar seemed to be a real person.",
+      "id": "0b3975de36b77c9d7ea4",
+      "source": "https://arxiv.org/pdf/2611.15131",
+      "verdict": "supported"
+    },
+    {
+      "claim": "In a separate company test, 26 of 54 callers took a Tavus avatar for human after a one-minute call in which they expected a human partner.",
+      "evidence": "The linked story reports 26 of 54 participants, one-minute calls and an expected human partner. Tavus's own page confirms the counts and says participants were told they would be matched with another participant for a one-minute call. The story labels it a separate company test.",
+      "id": "b7771d6a2d57dd9abc91",
+      "source": "https://uncanny.news/stories/tavus-griffin-video-call-48-percent/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Users can give the avatar a new look with a reference image.",
+      "evidence": "The guide says the interface accepts a new reference image and describes how it is encoded.",
+      "id": "c61843d47cc47d8f7603",
+      "source": "https://github.com/inclusionAI/Duo/blob/inference/vllm-omni-duo/third_party/vllm-omni/apps/duo/README.md",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The setup guide says to use material \"you have permission to process\".",
+      "evidence": "The quoted words match the guide's instruction on reference material exactly. The instruction stands in the list of parts to supply for the older file layout.",
+      "id": "c1e0b2e65a9c3c3d4907",
+      "source": "https://github.com/inclusionAI/Duo/blob/inference/vllm-omni-duo/third_party/vllm-omni/apps/duo/README.md",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The licence bans impersonating someone without their consent or a legal right to do so.",
+      "evidence": "Item 13 of the acceptable use policy bars impersonating another person without consent, authorisation or lawful right.",
+      "id": "691247ebc873545892b3",
+      "source": "https://huggingface.co/inclusionAI/Duo-1.2-distill/blob/main/LICENSE",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Anything posted publicly must be clearly marked as machine-generated.",
+      "evidence": "Item 12 bars spreading generated information in a public environment without clearly and prominently disclosing that it is machine-generated.",
+      "id": "9d8c4125c7d288d150d0",
+      "source": "https://huggingface.co/inclusionAI/Duo-1.2-distill/blob/main/LICENSE",
+      "verdict": "supported"
+    },
+    {
+      "claim": "These are rules for users; the licence does not show that the software enforces them.",
+      "evidence": "The policy is a list of uses the licensee agrees to avoid. Section V also asks service providers to maintain safeguards, but nothing in the text describes enforcement built into Duo. This is the story's own reading and it follows.",
+      "id": "c13547669cf4a71b6990",
+      "source": "https://huggingface.co/inclusionAI/Duo-1.2-distill/blob/main/LICENSE",
+      "verdict": "supported"
+    },
+    {
+      "claim": "We found no independent test of Duo 1.2 and no study of how people react to it.",
+      "evidence": "Neither the project page nor the model cards cite one, and web searches on 28 December returned only release coverage and summaries of the version 1 report. The sentence is worded as the result of a search.",
+      "id": "ba4a89957c207c376d60",
+      "source": "https://github.com/inclusionAI/Duo",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Nor did we find figures on how often it is used or how many errors occur in long sessions.",
+      "evidence": "The project page, setup guide and model cards give no usage or long-session error figures. The download count is reported separately in the next sentence.",
+      "id": "44d30aa777a1156b22f0",
+      "source": "https://huggingface.co/inclusionAI/Duo-1.2-causal-base",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The base model's page showed 60,383 downloads for the past month on 28 December.",
+      "evidence": "Read on 28 December 2026, the page shows 60,383 under downloads last month. The past tense and the date make clear that it is a reading from that day, so a later change of the counter does not make it wrong.",
+      "id": "2984e57cfd4ce25aa0fc",
+      "source": "https://huggingface.co/inclusionAI/Duo-1.2-causal-base",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A download does not show that anyone used it.",
+      "evidence": "This is the story's own caution and it follows: the page counts downloads and says nothing about whether the files were run.",
+      "id": "3e03e44ec4200e6a9ded",
+      "source": "https://huggingface.co/inclusionAI/Duo-1.2-causal-base",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The version 1 report lists staying consistent in long sessions among the things that need more testing.",
+      "evidence": "The conclusion names consistency over longer sessions, with response timing and recovery from misunderstandings, as still needing broader evaluation.",
+      "id": "8325af58c67cd85e97c8",
+      "source": "https://arxiv.org/pdf/2611.15131",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Other teams work on avatars that listen as they speak; BASE adds a moving body to existing voice AIs.",
+      "evidence": "The linked story covers a university team's layer that gives existing voice AIs a moving 3D body and handles speaking, listening and interruptions.",
+      "id": "76ee075f0391f4f14bd9",
+      "source": "https://uncanny.news/stories/base-full-duplex-avatar-listening-motion/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Source list: the Duo report on arXiv, 11 November 2026, and its PDF",
+      "evidence": "Title and submission date match, and the PDF link opens the full report.",
+      "id": "8743fa3f3620daca49ff",
+      "source": "https://arxiv.org/abs/2611.15131",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Source list: project page, updated 27 December 2026, and the setup guide",
+      "evidence": "The latest change to the default branch is dated 27 December 2026. The second link opens the setup guide for live use.",
+      "id": "df162950046945905ebd",
+      "source": "https://github.com/inclusionAI/Duo",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Source list: MiniMax H3 Community License Agreement, as supplied with Duo 1.2, 2 August 2026",
+      "evidence": "The file has this title and gives 2 August 2026 as its licence date.",
+      "id": "8ae811d4bda7fa4c21b0",
+      "source": "https://huggingface.co/inclusionAI/Duo-1.2-distill/blob/main/LICENSE",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Source list: model card, base model page, three file histories and the organisation page with their dates",
+      "evidence": "Each link opens the named page. The model card changed on 28 December, the base history runs from 12 November to 28 December, and the other two cover 27 and 28 December.",
+      "id": "464b785c64a6b2965b78",
+      "source": "https://huggingface.co/inclusionAI/Duo-1.2-distill",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A microphone on a small tripod, an open laptop and a webcam on a stand; Антон Пищулин, CC BY-SA 4.0, cropped to 4:3",
+      "evidence": "The picture shows these objects on a dark wooden table. The Commons page names this author and licence. The original is 4128 by 2322 pixels and the story's version is a 4:3 crop, as the credit says.",
+      "id": "6d22689dc5e04cd2118f",
+      "source": "https://commons.wikimedia.org/wiki/File:Microphone_and_webcam.jpg",
+      "verdict": "supported"
+    }
+  ],
+  "decision": "PASS",
+  "effort": "high",
+  "kind": "review",
+  "model": "Claude Opus 5.6",
+  "publicMarkdownSHA256": "c42fc807616456111f37f5ffea25b91650eb5dd86191126af797897def148d9a",
+  "retractions": {},
+  "role": "Checker",
+  "story": "ant-duo-1-2-avatar-listens-while-speaking",
+  "terms": "CC BY 4.0 for original editorial text and data. Third-party quotations retain their original rights."
+}

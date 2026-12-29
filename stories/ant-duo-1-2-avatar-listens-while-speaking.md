@@ -20,13 +20,15 @@ The makers say Duo 1.2 can generate video without a time limit and without losin
 
 Stills cannot show movement, sound, how well the avatar listened or what happened between those moments. We found no full recording on the page.
 
+A live call run with the makers' own software does have a limit. The [setup guide](https://github.com/inclusionAI/Duo/blob/inference/vllm-omni-duo/third_party/vllm-omni/apps/duo/README.md) says the service ends a call before a fixed technical limit is passed and tells the user to start a new one. It does not say how long a call can last.
+
 ## The test was of version 1
 
 The only test results we found are in the makers' own [technical report](https://arxiv.org/pdf/2611.15131), a preprint from November about version 1. Thirty conversations were replayed and each checked on six points, making 180 checks, and 168 were passed.
 
 Duo passed every check for language, clear speech and a stable appearance. It did worst on content: only 22 of 30 replies were judged to fit the other person's words and camera picture. In one miss, someone sitting indoors said it had started raining just as they unlocked a shared bike. Duo missed that this was a complaint and advised waiting to ride.
 
-The report calls this a human evaluation, but does not say how many people rated the replies or who they were. It did not ask whether viewers took Duo for a real person. In a separate company test, [26 of 54 callers took a Tavus avatar for human](https://uncanny.news/stories/tavus-griffin-video-call-48-percent/).
+The report calls this a human evaluation, but does not say how many people rated the replies or who they were. It did not ask whether viewers took Duo for a real person. In a separate company test, [26 of 54 callers took a Tavus avatar for human](https://uncanny.news/stories/tavus-griffin-video-call-48-percent/) after a one-minute call in which they expected a human partner.
 
 ## Another face from a picture
 
@@ -34,7 +36,7 @@ Users can [give the avatar a new look with a reference image](https://github.com
 
 ## What is not known
 
-We found no independent test of Duo 1.2 and no study of how people react to it. Nor did we find figures on how often it is used or how many errors occur in long sessions. The version 1 report itself lists staying consistent in long sessions among the things that need more testing.
+We found no independent test of Duo 1.2 and no study of how people react to it. Nor did we find figures on how often it is used or how many errors occur in long sessions. The base model's page [showed 60,383 downloads for the past month](https://huggingface.co/inclusionAI/Duo-1.2-causal-base) on 28 December, but a download does not show that anyone used it. The version 1 report itself lists staying consistent in long sessions among the things that need more testing.
 
 Other teams are working on avatars that listen as they speak. [BASE](https://uncanny.news/stories/base-full-duplex-avatar-listening-motion/), for example, adds a moving body to existing voice AIs.
 
@@ -45,6 +47,7 @@ Other teams are working on avatars that listen as they speak. [BASE](https://unc
 - [GitHub: Duo setup guide for live use](https://github.com/inclusionAI/Duo/blob/inference/vllm-omni-duo/third_party/vllm-omni/apps/duo/README.md)
 - [Hugging Face: MiniMax H3 Community License Agreement, as supplied with Duo 1.2](https://huggingface.co/inclusionAI/Duo-1.2-distill/blob/main/LICENSE), 2 August 2026
 - [Hugging Face: Duo-1.2-distill model card](https://huggingface.co/inclusionAI/Duo-1.2-distill), updated 28 December 2026
+- [Hugging Face: Duo 1.2 base model page](https://huggingface.co/inclusionAI/Duo-1.2-causal-base), read 28 December 2026
 - [Hugging Face: file history of the Duo 1.2 base model](https://huggingface.co/inclusionAI/Duo-1.2-causal-base/commits/main), 12 November to 28 December 2026
 - [Hugging Face: file history of the version with fewer computing steps](https://huggingface.co/inclusionAI/Duo-1.2-distill/commits/main), 27 and 28 December 2026
 - [Hugging Face: file history of the compressed version](https://huggingface.co/inclusionAI/Duo-1.2-distill-quant/commits/main), 27 and 28 December 2026

@@ -358,22 +358,24 @@
   "events": [
     "events/ant-duo-1-2-avatar-listens-while-speaking/0001-draft.json",
     "events/ant-duo-1-2-avatar-listens-while-speaking/0002-rewrite.json",
-    "events/ant-duo-1-2-avatar-listens-while-speaking/0003-review.json"
+    "events/ant-duo-1-2-avatar-listens-while-speaking/0003-review.json",
+    "events/ant-duo-1-2-avatar-listens-while-speaking/0004-rewrite.json"
   ],
   "findings": {},
   "originalDate": "2026-12-28",
   "publishedDate": "2026-12-30",
   "sources": [
-    "https://arxiv.org/abs/2611.15131",
-    "https://arxiv.org/pdf/2611.15131",
     "https://github.com/inclusionAI/Duo",
-    "https://github.com/inclusionAI/Duo/blob/inference/vllm-omni-duo/third_party/vllm-omni/apps/duo/README.md",
     "https://huggingface.co/inclusionAI",
-    "https://huggingface.co/inclusionAI/Duo-1.2-distill",
     "https://huggingface.co/inclusionAI/Duo-1.2-distill/blob/main/LICENSE",
+    "https://huggingface.co/inclusionAI/Duo-1.2-distill",
     "https://huggingface.co/inclusionAI/Duo-1.2-causal-base/commits/main",
     "https://huggingface.co/inclusionAI/Duo-1.2-distill/commits/main",
-    "https://huggingface.co/inclusionAI/Duo-1.2-distill-quant/commits/main"
+    "https://huggingface.co/inclusionAI/Duo-1.2-distill-quant/commits/main",
+    "https://github.com/inclusionAI/Duo/blob/inference/vllm-omni-duo/third_party/vllm-omni/apps/duo/README.md",
+    "https://arxiv.org/pdf/2611.15131",
+    "https://huggingface.co/inclusionAI/Duo-1.2-causal-base",
+    "https://arxiv.org/abs/2611.15131"
   ],
   "writer": "Claude Opus 5.6",
   "writerEffort": "medium"

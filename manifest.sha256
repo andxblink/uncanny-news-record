@@ -288,6 +288,8 @@ d9ac08e8d523f50059d0fb4951b2203c360fd949be089bb1fd1606643edbde31  events/ant-duo
 460c6c0d2265e4ce81cd93029146194204133665b1ade158c53b11049a6902f2  events/ant-duo-1-2-avatar-listens-while-speaking/0002-rewrite.sha256
 366a9c2a00d469de285df6b05b0f2fc7f8114e5f926e5649bf1640a22d414229  events/ant-duo-1-2-avatar-listens-while-speaking/0003-review.json
 b651cf3897067da285cde2de6104300062413c850db510628b0d9c85dbfca3a7  events/ant-duo-1-2-avatar-listens-while-speaking/0003-review.sha256
+10fa824297e4af31ec731af5adf173a6a4130aa0fcfe9173509158a5efe14b41  events/ant-duo-1-2-avatar-listens-while-speaking/0004-rewrite.json
+e7a0bbb9b1df313d74571d7c43134d34647aa3e56690f4b831918d2fb3b6b409  events/ant-duo-1-2-avatar-listens-while-speaking/0004-rewrite.sha256
 794e9055fa13d2ec233576ca32533ac25b72e23e37912d9e183ecaaf1132bfea  events/apple-personal-voice-live-speech-accessibility-preview/0001-amendment.json
 224dcdb398b9b501273c32f801eb72682d747bf6a1d2b61b69ca680a7713110e  events/apple-personal-voice-live-speech-accessibility-preview/0001-amendment.sha256
 b8f78c40500c9387879b46cc22b868fcbd0f1680e2af559b55fa2a8ca9f6502a  events/apple-personal-voice-live-speech-accessibility-preview/0002-review.json
@@ -5287,7 +5289,7 @@ a1d9b0cda7b141a44850aea68925ba32ff353b8ae7ad3ce1dd346938bc62a086  records/ai-new
 eb85cb28c7f116f2b362f5b03268d96f17a1916bd2c300cffa1e5e62bf928ad8  records/anam-avatar-study-conversation-ratings-full-pipelines.json
 62c61e870e9a46f7fe0cdd01076830490e897d490ce323d8363b74ebab15cc91  records/android-faces-exposure-time-animacy.json
 bba269b811d7b94518b3c380e4f245e462697879cad2ebd10536240da2b8442a  records/android-motion-mismatch-fmri-prediction.json
-76e4b6c960c86734bf15166eb251d8b1ac8fdadfc7e198d646405442e78de144  records/ant-duo-1-2-avatar-listens-while-speaking.json
+66eaf4388519da993f50f3be0fccc544ac63c75c0e05efa442100455d54c8ea4  records/ant-duo-1-2-avatar-listens-while-speaking.json
 7b8bc774f887272aa97cb39d185a598ee2c29bacb63dfc6de9dbe4c20c0b977f  records/apple-personal-voice-live-speech-accessibility-preview.json
 1f14ff7090c3f97bda9191c1caf65559681b1087bb83dadb8568d1111899012c  records/apple-vision-pro-persona-on-device-privacy-2024.json
 9cc30dafc60cc504eddee6087731cb71cc7c7fc70cf2c0acf9f340cd0ce793c2  records/arg-avatar-animation-rendering-guidance.json
@@ -5946,7 +5948,7 @@ ba093710bc63aa629fd5efd0b2c848dcc443bf2ad1a03191778d0fd2699079e0  releases/main-
 ba4f9ddec215a94fb41b44b4841386782498597f716d3cc8eb62d9747b293e34  releases/main-97.json
 8503f5aa7f2513db5fdebb100da76fd1843b7414134798fe09fa3cd2343fccbf  releases/main-98.json
 95914a39c5b85f3e15b897a84435cbdfeae13d38a4bb1e6387a872908e1c56d1  releases/main-99.json
-4bd4396393c423579866487641ead626faf21821498dd636511cd846ae197f48  rights.json
+2206ccbd977b5d4c18d0b1aa4f6a57ab12efdac1d8d7c7263138b1f039b896d5  rights.json
 e4facf0034ca1a131bceef388bde4f5a03a593a41cfe8baef4c37bb06a971859  skills/uncanny-news/SKILL.md
 07009c5e69835720bbc44246ca04e619cfd11cb3041fb152d570c074c5e7bce2  stories/abba-voyage-ilm-lasers-reflect-digital-costumes.md
 1b3a743b041dc22b21222c46a6e528115e5fcedbeaf620ae2d9c4597ea03a7bc  stories/adobe-project-morpheus-ai-frame-level-face-editing.md
@@ -5974,7 +5976,7 @@ d8b3199e95f1e6481a63bb83ede5a67bfee04a400c13d64a631b9c59ffbbe49e  stories/ampixa
 3cc47c147d063c9ee72d7e29938fc4c07ad909af523497ef0c741494a389d8a4  stories/anam-avatar-study-conversation-ratings-full-pipelines.md
 94e041fb3ba4272eba7e40263d1cfb042134f0798c140c98b834c92189ed4413  stories/android-faces-exposure-time-animacy.md
 3295678ee8ed87509227bca68502a54ec5295c6da31b943e94494726f587db64  stories/android-motion-mismatch-fmri-prediction.md
-7c6e81a92828b36830c51406d98c99588ebc7664129480d28375520b608ac2e9  stories/ant-duo-1-2-avatar-listens-while-speaking.md
+c42fc807616456111f37f5ffea25b91650eb5dd86191126af797897def148d9a  stories/ant-duo-1-2-avatar-listens-while-speaking.md
 d36af70c21bff7223313a8d5292ca40c13a5b04e85876c0562148aafa92a3e0e  stories/apple-personal-voice-live-speech-accessibility-preview.md
 78765ba30c63841c7eab1923ab809fe6d521982633d8c1f2627a151214b5e1fb  stories/apple-vision-pro-persona-on-device-privacy-2024.md
 7ac4d708e6b573c9378fd6cf314e62ddb2021d9fb7c0acd8136b149f1b7e3ddd  stories/arg-avatar-animation-rendering-guidance.md

@@ -1,7 +1,347 @@
 {
-  "assessments": [],
+  "assessments": [
+    {
+      "checkedAt": "2026-12-29T06:15:21.842000Z",
+      "claim": "South Korea flags 365 AI-made video ads, 17 of them with AI-generated experts",
+      "evidence": "The release headline gives 365 AI-generated video-type ads. Its table splits them into 348 AI-generated false or exaggerated ads and 17 ads with recommendations from AI fake doctors or other experts.",
+      "id": "cf75ad116ed9e8fbd2f1",
+      "source": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50640",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-29T06:15:21.842000Z",
+      "claim": "The food and drug ministry applied its new ban on AI-generated experts to 17 ads. The other 348 fell under older rules against false or exaggerated claims.",
+      "evidence": "The release says existing bans on false or exaggerated advertising were used for the AI-made efficacy claims, and the newly created clauses for the AI expert recommendations. The table counts 348 and 17.",
+      "id": "46ee2efbd0aa38faecc9",
+      "source": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50640",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-29T06:15:21.842000Z",
+      "claim": "The planned publication date is 30 December 2026.",
+      "evidence": "30 December 2026 is the planned Berlin release day given for this version. It falls one day after the release it reports.",
+      "id": "f1a30728f9ef7342236c",
+      "source": "https://uncanny.news/process/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-29T06:15:21.842000Z",
+      "claim": "The original date is 29 December 2026.",
+      "evidence": "The ministry page shows 29 December 2026 as its registration date, and the attached document carries the same date.",
+      "id": "3f59115df54fe1f2d7ee",
+      "source": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50640",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-29T06:15:21.842000Z",
+      "claim": "The Ministry of Food and Drug Safety has flagged 365 online ads made with AI, most of them for cosmetics and food.",
+      "evidence": "The release reports 365 cases from a check of AI-generated video-type ads on social media. Cosmetics (165) and food (118) add up to 283 of 365.",
+      "id": "3d517513ee8f68afa8b0",
+      "source": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50640",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-29T06:15:21.842000Z",
+      "claim": "Only 17 used an AI-generated doctor or other expert to recommend a product; the other 348 were AI-made too, but were flagged for false or exaggerated claims.",
+      "evidence": "The table row for 348 is labelled AI-generated false or exaggerated ads, and the row for 17 AI fake doctor and similar recommendation ads. Both rows are therefore AI-made according to the ministry.",
+      "id": "62bf7247cc775ecc0dcd",
+      "source": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50640",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-29T06:15:21.842000Z",
+      "claim": "The check accompanied new legal bans on such experts in advertising.",
+      "evidence": "The release says the check was carried out in line with the amendment and entry into force of the laws banning recommendations by AI-generated doctors and other experts.",
+      "id": "ac405d9cfdb0a4a987bc",
+      "source": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50640",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-29T06:15:21.842000Z",
+      "claim": "The ministry is based in Osong.",
+      "evidence": "The address in the page footer is in Osong-eup, Cheongju.",
+      "id": "de42868e451e8933d1fd",
+      "source": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50640",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-29T06:15:21.842000Z",
+      "claim": "The ministry says it has monitored ads continuously since May, when the first of the laws were amended.",
+      "evidence": "The release says monitoring has continued since May 2026, when the laws were amended. It dates three amendments to 26 May and the one for medical devices to 9 June.",
+      "id": "7597e93937fbba08d711",
+      "source": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50640",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-29T06:15:21.842000Z",
+      "claim": "Cosmetics: 165 ads, 5 of them with AI-generated experts.",
+      "evidence": "The table gives cosmetics 165 in total, 160 for false or exaggerated claims and 5 with AI experts.",
+      "id": "01a3f19745afb246102c",
+      "source": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50640",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-29T06:15:21.842000Z",
+      "claim": "Food: 118 ads, 10 with such experts.",
+      "evidence": "The table gives food 118 in total, 108 for false or exaggerated claims and 10 with AI experts.",
+      "id": "d8d5337a917224ecb6df",
+      "source": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50640",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-29T06:15:21.842000Z",
+      "claim": "Quasi-drugs, a Korean category that includes toothpaste, mouthwash and antiseptics: 70 ads, none with such experts.",
+      "evidence": "The table gives quasi-drugs 70 in total, all for false or exaggerated claims, with a dash in the expert row. Its keyword list for the category names external antiseptics, mouthwash and toothpaste.",
+      "id": "6a75f15574410e349cf4",
+      "source": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50640",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-29T06:15:21.842000Z",
+      "claim": "Medical devices: 12 ads, 2 with such experts.",
+      "evidence": "The table gives medical devices 12 in total, 10 for false or exaggerated claims and 2 with AI experts, and its rows add up. The appendix shows three device pictures without saying how many separate ads they come from; the story uses the table count.",
+      "id": "4dd3c7811d0d433a31d1",
+      "source": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50640",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-29T06:15:21.842000Z",
+      "claim": "The larger group includes ads that presented food as a treatment for disease, cosmetics that promised hair growth, and devices not approved in South Korea.",
+      "evidence": "The table of violation types lists food ads that may be taken as preventing or treating disease, cosmetics ads claiming hair growth, and ads for medical devices without approval in the country, separately from the AI expert ads.",
+      "id": "cad406c2fadada25a78b",
+      "source": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50640",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-29T06:15:21.842000Z",
+      "claim": "The ministry gives no count for each kind of claim.",
+      "evidence": "The violation types are listed as examples without numbers. Counts are given only by product group and by the two main categories.",
+      "id": "ce1348e838951f4c9647",
+      "source": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50640",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-29T06:15:21.842000Z",
+      "claim": "Among the 17, one ad showed a supposed urologist offering a product \"instead of surgery\" (our translation).",
+      "evidence": "The appendix of AI-generated expert ads has a food example presented as the head of a urology clinic, who recommends a product first in place of surgery. The translation is faithful and marked as ours.",
+      "id": "153dac0e6a4b96cf9a43",
+      "source": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50640",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-29T06:15:21.842000Z",
+      "claim": "The release does not say whether any of these figures copied a real person.",
+      "evidence": "Neither the text nor the appendix comments on whether a figure was modelled on a real person.",
+      "id": "9781af783af57b33d47b",
+      "source": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50640",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-29T06:15:21.842000Z",
+      "claim": "For AI-made ads claiming medical effects, the ministry says it used existing bans on false or exaggerated advertising.",
+      "evidence": "The release states this for the AI-generated ads that claim medicinal effects.",
+      "id": "d4194b0c3ee6498202d8",
+      "source": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50640",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-29T06:15:21.842000Z",
+      "claim": "It applied the new clauses only to the ads with AI-generated experts.",
+      "evidence": "The release assigns the newly created clauses to the AI expert recommendation ads and cites the four provisions. The other ads are assigned to the existing bans.",
+      "id": "ef2179cda63a2bb07bf6",
+      "source": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50640",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-29T06:15:21.842000Z",
+      "claim": "The clauses cover AI-made sound, images or video that are hard to tell from reality and could mislead people into thinking an expert recommends or uses a product.",
+      "evidence": "Article 8(1)11 covers ads using virtual sound, images or video made with an AI system and hard to distinguish from reality, where they may mislead people into believing an expert guarantees, recommends or uses the product. The cosmetics, pharmaceutical and device clauses have matching wording.",
+      "id": "2f731e6124694945a90b",
+      "source": "https://www.law.go.kr/lsInfoP.do?lsiSeq=286269",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-29T06:15:21.842000Z",
+      "claim": "They name doctors, pharmacists and university professors, among others.",
+      "evidence": "Article 13(1)4 lists doctors, dentists, Korean medicine doctors, veterinarians, pharmacists, herbal pharmacists, university professors and other experts in a related field. The other three clauses give the same list.",
+      "id": "24b3b0d242771b18ef10",
+      "source": "https://www.law.go.kr/lsInfoP.do?lsiSeq=286275",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-29T06:15:21.842000Z",
+      "claim": "The ban for food took effect on 27 November.",
+      "evidence": "The version page shows 27 November 2026 as the effective date of Act No. 21707 of 26 May 2026. The addendum sets the start six months after promulgation, and the ministry gives the same date.",
+      "id": "56d35ace2584378e1cc2",
+      "source": "https://www.law.go.kr/lsInfoP.do?lsiSeq=286269",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-29T06:15:21.842000Z",
+      "claim": "The ban for cosmetics took effect on 27 November.",
+      "evidence": "The version page shows 27 November 2026 as the effective date of Act No. 21709 of 26 May 2026. The addendum sets the start six months after promulgation, and the ministry gives the same date.",
+      "id": "a1b47d6548a9a248dfdd",
+      "source": "https://www.law.go.kr/lsInfoP.do?lsiSeq=286275",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-29T06:15:21.842000Z",
+      "claim": "The ban for medicines and quasi-drugs took effect on 27 November.",
+      "evidence": "Article 68(7) was added by Act No. 21692 of 26 May 2026. Its addendum sets a separate start for Article 68(7), six months after promulgation, and the ministry gives 27 November. The 23 December date of the displayed version belongs to a later amendment, Act No. 21963.",
+      "id": "da76c69edd146336649a",
+      "source": "https://www.law.go.kr/lsInfoP.do?lsiSeq=289921",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-29T06:15:21.842000Z",
+      "claim": "The one for medical devices followed on 10 December.",
+      "evidence": "The version page shows 10 December 2026 as the effective date of Act No. 21775 of 9 June 2026, which contains Article 24(2)3. The ministry gives the same date.",
+      "id": "ae30f79e172592b194dc",
+      "source": "https://www.law.go.kr/lsInfoP.do?lsiSeq=286715",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-29T06:15:21.842000Z",
+      "claim": "uncanny.news reported the medical device ban.",
+      "evidence": "The live story, published 13 December 2026 under the listed title, reports the ban on device ads with AI-generated experts applying from 10 December.",
+      "id": "28fadfee55b4d2d6a512",
+      "source": "https://uncanny.news/stories/korea-ai-medical-device-endorsement-rule",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-29T06:15:21.842000Z",
+      "claim": "All four are now in force.",
+      "evidence": "The release gives 27 November for three laws and 10 December for the fourth. Both dates are before publication.",
+      "id": "2c3a462f17ca983b613f",
+      "source": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50640",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-29T06:15:21.842000Z",
+      "claim": "None of the clauses mentions an exception for ads that carry an AI label.",
+      "evidence": "Article 24(2)3 contains no exception for labelled ads, and neither do the food, cosmetics and pharmaceutical clauses. The annexes to the decree and rules that these laws point to were read as well and contain no such exception.",
+      "id": "9ce25d60f1b80e4fee60",
+      "source": "https://www.law.go.kr/lsInfoP.do?lsiSeq=286715",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-29T06:15:21.842000Z",
+      "claim": "The ministry says it searched social media for terms that interest consumers and picked out video ads that the platforms' algorithms then showed.",
+      "evidence": "The release describes searching with keywords of high consumer interest and catching unlawful video-type ads surfaced by the algorithm.",
+      "id": "e303ac336a03de79fff1",
+      "source": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50640",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-29T06:15:21.842000Z",
+      "claim": "Terms listed for food include \"supplements recommended by pharmacists and doctors\" (our translation).",
+      "evidence": "The first food keyword in the table is a hashtag with this meaning. The translation is faithful and marked as ours.",
+      "id": "704018c8210d6e966140",
+      "source": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50640",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-29T06:15:21.842000Z",
+      "claim": "This was a targeted search, so the figures do not show how common such ads are.",
+      "evidence": "This is the story's own inference. It follows from the keyword search described in the release, which gives no total of ads checked.",
+      "id": "3412dafd96ae9a8b4e2d",
+      "source": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50640",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-29T06:15:21.842000Z",
+      "claim": "Since August, the ministry has also used a \"deepfake AI detection system\" (our translation) in work with the National Forensic Service.",
+      "evidence": "The release says the system was brought into monitoring in August this year in cooperation with the National Forensic Service. The translated name matches the Korean one.",
+      "id": "d66e93450bf769e9dfe6",
+      "source": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50640",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-29T06:15:21.842000Z",
+      "claim": "Before that, staff judged by eye whether AI had made an ad.",
+      "evidence": "The newspaper says that whether an ad video was AI-made was previously checked with the naked eye. The release likewise describes a move away from visual checks.",
+      "id": "ce58776aebdc00828aed",
+      "source": "https://m.sedaily.com/article/20132027",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-29T06:15:21.842000Z",
+      "claim": "The ministry calls the new method objective, but gives no error rate and does not say how many of the 365 were confirmed with the tool.",
+      "evidence": "The release speaks of identification based on objective analysis. It contains no accuracy or error figure and no count of ads confirmed with the system.",
+      "id": "b9a80e0fd8cddb23846b",
+      "source": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50640",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-29T06:15:21.842000Z",
+      "claim": "The ministry has asked the Korean commission that reviews broadcast and online content, and other bodies, to block access to the ads.",
+      "evidence": "The release says access blocking was requested from the broadcasting, media and communications review commission and others.",
+      "id": "2d1f3890d5d5a9a3f185",
+      "source": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50640",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-29T06:15:21.842000Z",
+      "claim": "It does not say how many are already offline.",
+      "evidence": "The release mentions the request only and gives no number of blocked or removed ads.",
+      "id": "648144db188a50aca07c",
+      "source": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50640",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-29T06:15:21.842000Z",
+      "claim": "It also plans on-site inspections and administrative penalties such as business suspensions for food sellers, cosmetics companies and others behind the ads.",
+      "evidence": "The release announces on-site inspections and administrative measures such as business suspension for food sellers, responsible cosmetics sellers and others, as a plan.",
+      "id": "ffe91538e0e6f31308c5",
+      "source": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50640",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-29T06:15:21.842000Z",
+      "claim": "Under the food advertising law, a suspension can last up to six months.",
+      "evidence": "Article 16(1) and (3) allow a suspension of up to six months for operators whose ads break Article 8(1), which includes the new clause.",
+      "id": "6e1ece7fb6e7fa5efeb2",
+      "source": "https://www.law.go.kr/lsInfoP.do?lsiSeq=286269",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-29T06:15:21.842000Z",
+      "claim": "The release reports no penalty already imposed. Its text does not name the platforms, say how many ads were checked in total, or say when the 17 ads ran.",
+      "evidence": "Penalties appear only as a plan. The text speaks of social media in general and contains neither a total of ads checked nor dates for the 17 ads.",
+      "id": "f0ed1e893082cad6a2bc",
+      "source": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50640",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-29T06:15:21.842000Z",
+      "claim": "One sample screenshot shows a YouTube page.",
+      "evidence": "The third food example in the appendix shows the YouTube logo and search bar above the video.",
+      "id": "6662ab87c3c4f8124931",
+      "source": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50640",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-29T06:15:21.842000Z",
+      "claim": "The source list names the ministry release, four Korean laws with articles and versions, and an earlier uncanny.news story.",
+      "evidence": "Each link opens the named page. The cited articles contain the clauses described, and the version dates match: 27 November for food and cosmetics, 23 December for the Pharmaceutical Affairs Act and 10 December for medical devices. The dates of the release and of the earlier story also match.",
+      "id": "7a0fe2334fec6265684d",
+      "source": "https://www.law.go.kr/lsInfoP.do?lsiSeq=289921",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-29T06:15:21.842000Z",
+      "claim": "View over Osong in Cheongju, South Korea, in 2015, with low houses and white apartment blocks. Credit: Minseong Kim, CC BY-SA 4.0, cropped to 4:3.",
+      "evidence": "The file page describes a cityscape of Osong-eup, Cheongju, taken on 29 March 2015 by Minseong Kim and licensed CC BY-SA 4.0. The published picture is a 4:3 crop of that photo and shows what the alt text says, including the year.",
+      "id": "8db4a93a0abac158e048",
+      "source": "https://commons.wikimedia.org/wiki/File:Osong-eup_cityscape.jpg",
+      "verdict": "supported"
+    }
+  ],
+  "checker": "Claude Opus 5.6",
+  "checkerEffort": "high",
   "events": [
-    "events/korea-ai-fake-doctor-ads-365-first-check/0001-draft.json"
+    "events/korea-ai-fake-doctor-ads-365-first-check/0001-draft.json",
+    "events/korea-ai-fake-doctor-ads-365-first-check/0002-review.json"
   ],
   "findings": {},
   "originalDate": "2026-12-29",

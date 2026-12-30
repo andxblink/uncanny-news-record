@@ -528,7 +528,8 @@
     "events/pekopa-ai-copies-tutoring-advert-japan/0002-review.json",
     "events/pekopa-ai-copies-tutoring-advert-japan/0003-rewrite.json",
     "events/pekopa-ai-copies-tutoring-advert-japan/0004-review.json",
-    "events/pekopa-ai-copies-tutoring-advert-japan/0005-publication.json"
+    "events/pekopa-ai-copies-tutoring-advert-japan/0005-publication.json",
+    "events/pekopa-ai-copies-tutoring-advert-japan/0006-live-check.json"
   ],
   "findings": {
     "39c0dfc84123c077b947": {
@@ -542,6 +543,10 @@
       "verdict": "partly"
     }
   },
+  "firstRelease": "main-149",
+  "firstVerifiedUTC": "2026-12-30T23:04:38.613848Z",
+  "latestRelease": "main-149",
+  "latestVerifiedUTC": "2026-12-30T23:04:38.613848Z",
   "originalDate": "2026-12-21",
   "publishedDate": "2026-12-31",
   "sources": [

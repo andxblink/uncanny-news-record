@@ -10,7 +10,7 @@ The [adopted text](https://www.camara.leg.br/propostas-legislativas/2665895) wou
 
 Making one "sem prévia autorização da vítima" (without the victim's prior authorisation) would be enough, whether or not it was then shared. The same penalty would apply to offering, swapping, selling, buying, storing, sharing or publishing one by any means.
 
-The penalty is 2 to 6 years in prison and a fine. It would rise by between one third and double in three situations:
+The penalty is 2 to 6 years in prison and a fine. It would be raised by at least one third and at most doubled in three situations:
 
 - The victim is a minor, an older person, or has an illness or mental disability.
 - The offender is or was in an intimate relationship with the victim.
@@ -26,6 +26,10 @@ The [opinion the committee approved](https://www.camara.leg.br/propostas-legisla
 
 Two newer laws do name AI. One raises the penalty for [psychological violence against women](https://uncanny.news/stories/brazil-lei-15123-ai-psychological-violence/) by half when technology alters the victim's image or sound. The other sets 3 to 5 years for [faking a child's participation](https://uncanny.news/stories/brazil-lei-15487-child-sexual-abuse-ai-images/) in sexual abuse material.
 
+## A similar bill in the Senate
+
+The full Chamber [passed a similar bill](https://www.camara.leg.br/noticias/1135019-camara-aprova-projeto-que-torna-crime-a-divulgacao-de-imagem-de-nudez-gerada-por-inteligencia-artificial/), PL 3821/24, on 19 February 2025. Its main offence covers making, manipulating or sharing fake nude or sexual content generated with AI or other technology, with 2 to 6 years in prison and a fine unless a more serious crime applies. A separate offence covers such images of election candidates. The [Senate's record](https://www25.senado.leg.br/web/atividade/materias/-/materia/167388), read on 29 December 2026, shows the bill still pending: on 18 November 2026 it was sent to two committees.
+
 ## What the text leaves open
 
 The adopted text is short: one new article and a start date, the day the law is published. It speaks of "the victim" but does not say whether that person must be recognisable, or whether the image must look real. It does not define artificial intelligence.
@@ -40,6 +44,8 @@ It contains no labelling rule, no duty for platforms, no removal procedure and n
 - [Câmara dos Deputados: text adopted by the committee for PL 5342/2023 (record with full text)](https://www.camara.leg.br/propostas-legislativas/2665895), 15 December 2026
 - [Câmara dos Deputados: rapporteur's opinion on PL 5342/2023 (record with full text)](https://www.camara.leg.br/propostas-legislativas/2664403), 10 December 2026
 - [Câmara dos Deputados: PL 5342/2023, bill record with original text](https://www.camara.leg.br/propostas-legislativas/2401172), introduced 6 November 2023
+- [Agência Câmara de Notícias: Câmara aprova punição para quem divulgar imagem de nudez gerada por inteligência artificial com fim de constranger](https://www.camara.leg.br/noticias/1135019-camara-aprova-projeto-que-torna-crime-a-divulgacao-de-imagem-de-nudez-gerada-por-inteligencia-artificial/), 19 February 2025
+- [Senado Federal: PL 3821/2024, bill record](https://www25.senado.leg.br/web/atividade/materias/-/materia/167388), read 29 December 2026
 - [Câmara dos Deputados: Entenda o processo legislativo](https://www.camara.leg.br/entenda-o-processo-legislativo/), read 29 December 2026
 - [Presidência da República: Código Penal (Decreto-Lei nº 2.848), consolidated text](https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm), 7 December 1940, as amended
 

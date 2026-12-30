@@ -261,7 +261,8 @@
   "checkerEffort": "high",
   "events": [
     "events/pekopa-ai-copies-tutoring-advert-japan/0001-draft.json",
-    "events/pekopa-ai-copies-tutoring-advert-japan/0002-review.json"
+    "events/pekopa-ai-copies-tutoring-advert-japan/0002-review.json",
+    "events/pekopa-ai-copies-tutoring-advert-japan/0003-rewrite.json"
   ],
   "findings": {
     "39c0dfc84123c077b947": {
@@ -269,6 +270,8 @@
       "evidence": "The listing exists, but it sits in an entry the agency dates 26 February 2025, about 22 months before this advert. Showin's own channel shows Pekopa in its adverts since 2021. The story gives neither fact, so in the section on who agreed, the listing reads as the agency's record of the AI advert and its silence on AI as telling. The page shows only the earlier commercial relationship. Give the entry's date and say the duo already advertised for the chain, or remove the sentence.",
       "flaggedAt": "2026-12-29T12:14:44.879000Z",
       "id": "39c0dfc84123c077b947",
+      "rewrite": "events/pekopa-ai-copies-tutoring-advert-japan/0003-rewrite.json",
+      "rewrittenAt": "2026-12-29T12:16:01.322000Z",
       "source": "https://sunmusic-gp.co.jp/talent/pekopa/",
       "verdict": "partly"
     }
@@ -278,10 +281,12 @@
   "sources": [
     "https://youtu.be/hR57bcETzcA",
     "https://www.showin.co.jp/assets/attachment/newsDetail/news-212.html",
+    "https://www.showin.co.jp/",
     "https://entamerush.jp/732384/",
     "https://sunmusic-gp.co.jp/talent/pekopa/",
     "https://sunmusic-gp.co.jp/news/",
-    "https://support.google.com/youtube/answer/15447836"
+    "https://support.google.com/youtube/answer/15447836",
+    "https://uncanny.news/stories/ark-licensed-actor-likenesses-jet-li"
   ],
   "writer": "Claude Opus 5.6",
   "writerEffort": "medium"

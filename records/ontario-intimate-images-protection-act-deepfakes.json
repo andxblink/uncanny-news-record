@@ -365,7 +365,8 @@
   "checkerEffort": "high",
   "events": [
     "events/ontario-intimate-images-protection-act-deepfakes/0001-draft.json",
-    "events/ontario-intimate-images-protection-act-deepfakes/0002-review.json"
+    "events/ontario-intimate-images-protection-act-deepfakes/0002-review.json",
+    "events/ontario-intimate-images-protection-act-deepfakes/0003-rewrite.json"
   ],
   "findings": {
     "cec54f79412cbe33d927": {
@@ -373,6 +374,8 @@
       "evidence": "The date and the kind of image are right: section 15 of the act took effect on 18 July 2026. But the offence is sharing without the consent of the person shown, knowing or being reckless about that. The sentence leaves consent out, so as worded it makes every such sharing a crime. The linked story says without their consent.",
       "flaggedAt": "2026-12-28T18:13:50.884000Z",
       "id": "cec54f79412cbe33d927",
+      "rewrite": "events/ontario-intimate-images-protection-act-deepfakes/0003-rewrite.json",
+      "rewrittenAt": "2026-12-28T18:15:25.512000Z",
       "source": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-16/royal-assent",
       "verdict": "partly"
     }
@@ -381,9 +384,7 @@
   "publishedDate": "2026-12-31",
   "sources": [
     "https://www.ontario.ca/laws/statute/s26015",
-    "https://www.ola.org/en/legislative-business/bills/parliament-44/session-1/bill-148/status",
-    "https://www.ontario.ca/laws/commencement-orders-and-proclamations",
-    "https://lco-cdo.org/en/lco-welcomes-proposed-intimate-images-legislation/",
+    "https://www.ontario.ca/laws/statute/26i15",
     "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-16/royal-assent"
   ],
   "writer": "Claude Opus 5.6",

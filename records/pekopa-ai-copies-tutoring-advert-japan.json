@@ -1,9 +1,278 @@
 {
-  "assessments": [],
-  "events": [
-    "events/pekopa-ai-copies-tutoring-advert-japan/0001-draft.json"
+  "assessments": [
+    {
+      "checkedAt": "2026-12-29T12:14:44.879000Z",
+      "claim": "Japanese comedy duo Pekopa appear as AI copies in a tutoring chain's advert",
+      "evidence": "The release says the comedy duo Pekopa were recreated with generative AI for a new advert of the tutoring chain Shoin Juku.",
+      "id": "330b8ae62d9f6d742365",
+      "source": "https://entamerush.jp/732384/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-29T12:14:44.879000Z",
+      "claim": "The chain says the duo's agency cooperated, and the advert carries an AI notice. The fee, the tool, the voices and the limits of use are not explained.",
+      "evidence": "The notice credits the agency's understanding and cooperation, and the film shows an on-screen AI line. Read in full, neither the notice, the release nor the video description explains fee, tool, voices or limits of use.",
+      "id": "343b3b1e5f7b1051c73d",
+      "source": "https://www.showin.co.jp/assets/attachment/newsDetail/news-212.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-29T12:14:44.879000Z",
+      "claim": "pubDate 2026-12-31",
+      "evidence": "Planned Berlin release day, taken as given. It follows the video, the notice and the republished release. To be checked again at activation.",
+      "id": "de4ccc2dba855cc9c334",
+      "source": "https://entamerush.jp/732384/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-29T12:14:44.879000Z",
+      "claim": "originalDate 2026-12-21",
+      "evidence": "YouTube's page data gives the upload as 21 December 2026, 00:58 Pacific time, which is 17:58 the same day in Japan.",
+      "id": "5e58aa24d0eddb4ba6af",
+      "source": "https://www.youtube.com/watch?v=hR57bcETzcA",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-29T12:14:44.879000Z",
+      "claim": "A Japanese tutoring chain is advertising with AI-made copies of two real comedians.",
+      "evidence": "The release describes Shoin Juku as an individual-tutoring school and says generative AI recreated the duo. The company lists franchising among its businesses.",
+      "id": "c181630fee5cabddf96c",
+      "source": "https://entamerush.jp/732384/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-29T12:14:44.879000Z",
+      "claim": "The 15-second advert for Shoin Juku went online on 21 December 2026 and is titled \"AI Pekopa\".",
+      "evidence": "The video runs 15 seconds, carries the AI Pekopa title, and was uploaded on 21 December 2026 in Japan time.",
+      "id": "3bc962ca9745cdcfafbb",
+      "source": "https://www.youtube.com/watch?v=hR57bcETzcA",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-29T12:14:44.879000Z",
+      "claim": "Pekopa are the duo Taiyu Shoinji and Shupei.",
+      "evidence": "The agency's profile gives both names with their readings, which match the romanised spellings.",
+      "id": "7f7281805dd19bdfcc02",
+      "source": "https://sunmusic-gp.co.jp/talent/pekopa/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-29T12:14:44.879000Z",
+      "claim": "The company behind the chain, Showin, says it made the advert with the cooperation of the duo's agency, Sun Music Production.",
+      "evidence": "The release names Showin as the advertiser and operator of the chain, and says the advert was realised with the cooperation of Sun Music Production.",
+      "id": "a3b9c59e369575b6a1b8",
+      "source": "https://entamerush.jp/732384/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-29T12:14:44.879000Z",
+      "claim": "Almost everything we found about the project comes from Showin itself. All translations are ours.",
+      "evidence": "The notice, the release and the video description are all the company's texts. The separate news report found on the advert is based on the same announcement. The translations are marked as the site's own.",
+      "id": "fa318ccd744bdc09a471",
+      "source": "https://entamerush.jp/732384/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-29T12:14:44.879000Z",
+      "claim": "Generative AI \"reproduced Pekopa's appearance and movements\", says the press release, as republished by Entame Rush on 29 December.",
+      "evidence": "The Japanese sentence says that generative AI recreated Pekopa's figure and movements. The page is marked as a Showin press release and dated 29 December 2026.",
+      "id": "d9c4ec5cc0a9235818ea",
+      "source": "https://entamerush.jp/732384/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-29T12:14:44.879000Z",
+      "claim": "The release does not mention the voices.",
+      "evidence": "The full release refers to appearance, movements, likeness and staging, never to voice or sound. The notice, the video description and the uploaded captions do not say how the voices were made either.",
+      "id": "fe765d3e7b268cd2c15c",
+      "source": "https://entamerush.jp/732384/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-29T12:14:44.879000Z",
+      "claim": "The release does not say whether the two men were filmed or recorded for the advert, which AI tool was used, or who operated it.",
+      "evidence": "The release credits Pekopa as the cast, but says nothing of a shoot or a recording session and names no tool, production company or operator.",
+      "id": "af5eae5ef66d009245a6",
+      "source": "https://entamerush.jp/732384/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-29T12:14:44.879000Z",
+      "claim": "The company's own notice of 22 December says the advert came about \"with the understanding and cooperation\" of the agency.",
+      "evidence": "The notice uses the Japanese words for understanding and cooperation of Sun Music Production. Showin's home page dates this notice 22 December 2026.",
+      "id": "b716198d7f38d6b4ca38",
+      "source": "https://www.showin.co.jp/assets/attachment/newsDetail/news-212.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-29T12:14:44.879000Z",
+      "claim": "The notice calls using a real performer's likeness in this way a challenge that needs careful judgement.",
+      "evidence": "The notice says that using a real performer's likeness and generating movement and staging with AI is a challenge requiring careful judgement in entertainment and advertising.",
+      "id": "bd6e4bac020ce852f86a",
+      "source": "https://www.showin.co.jp/assets/attachment/newsDetail/news-212.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-29T12:14:44.879000Z",
+      "claim": "The later release names two reasons for care: portrait rights and brand image.",
+      "evidence": "The release gives consideration for portrait rights and brand image as examples of why care is needed. The available copy is dated a week after the notice.",
+      "id": "871f6d1b8e5fc8c35127",
+      "source": "https://entamerush.jp/732384/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-29T12:14:44.879000Z",
+      "claim": "Neither text describes a contract or says in so many words that the performers gave their consent. Both carry comments from the two men.",
+      "evidence": "Both texts, read in full, refer only to the agency's cooperation and print the two comments. Neither mentions a contract or states the performers' own consent.",
+      "id": "ecef4d0072365f10a7fe",
+      "source": "https://www.showin.co.jp/assets/attachment/newsDetail/news-212.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-29T12:14:44.879000Z",
+      "claim": "The agency's page on the duo lists Shoin Juku among their commercials but does not mention AI.",
+      "evidence": "The listing exists, but it sits in an entry the agency dates 26 February 2025, about 22 months before this advert. Showin's own channel shows Pekopa in its adverts since 2021. The story gives neither fact, so in the section on who agreed, the listing reads as the agency's record of the AI advert and its silence on AI as telling. The page shows only the earlier commercial relationship. Give the entry's date and say the duo already advertised for the chain, or remove the sentence.",
+      "id": "39c0dfc84123c077b947",
+      "source": "https://sunmusic-gp.co.jp/talent/pekopa/",
+      "verdict": "partly"
+    },
+    {
+      "checkedAt": "2026-12-29T12:14:44.879000Z",
+      "claim": "On 29 December we found nothing about the advert on the agency's news pages back to early November.",
+      "evidence": "The first ten news pages, reaching back past early November 2026, contain no item naming Pekopa, the chain, the company or generative AI.",
+      "id": "c6f9d5e002ee40f83bf8",
+      "source": "https://sunmusic-gp.co.jp/news/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-29T12:14:44.879000Z",
+      "claim": "Both comments, published by the company, are jokes in part.",
+      "evidence": "Both comments are printed in the notice. Each mixes a joke about the AI version with a sincere remark.",
+      "id": "cad63d0f203a7de00567",
+      "source": "https://www.showin.co.jp/assets/attachment/newsDetail/news-212.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-29T12:14:44.879000Z",
+      "claim": "Shoinji plays on how close his name is to the chain's: \"Imagine Shoinji losing his job to AI at Shoin Juku! And what's more, it's sharper than me!!\" (our translation).",
+      "evidence": "The Japanese puts his name next to the chain's, exclaims at AI taking his job there and adds that it is sharper than he is. The translation keeps the sense and the wordplay.",
+      "id": "54257af4ba2f3e07c722",
+      "source": "https://www.showin.co.jp/assets/attachment/newsDetail/news-212.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-29T12:14:44.879000Z",
+      "claim": "Shupei says: \"The AI Shupei was so very Shupei that I couldn't help laughing!\" (our translation).",
+      "evidence": "Faithful to the Japanese, which uses his own name as the quality the copy has too much of and says he laughed despite himself.",
+      "id": "78a820af8b1614a68e88",
+      "source": "https://www.showin.co.jp/assets/attachment/newsDetail/news-212.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-29T12:14:44.879000Z",
+      "claim": "He adds that he was surprised to see his hairstyle and small details reproduced.",
+      "evidence": "His next sentence says that even the hairstyle and fine details were reproduced and that this surprised him.",
+      "id": "3c5dc4a3b7e09384d77e",
+      "source": "https://www.showin.co.jp/assets/attachment/newsDetail/news-212.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-29T12:14:44.879000Z",
+      "claim": "In the video, a small line at the lower right reads \"This advert uses AI Pekopa\" (our translation). It disappears after about two and a half seconds.",
+      "evidence": "The line stands at the lower right from the first frame and is gone at about 2.4 seconds. The translation matches the Japanese wording.",
+      "id": "23feea91eddd550ed996",
+      "source": "https://www.youtube.com/watch?v=hR57bcETzcA",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-29T12:14:44.879000Z",
+      "claim": "The video's title contains \"AI Pekopa\", and the description says generative AI was used.",
+      "evidence": "The title contains the phrase, and the description says generative AI was used for a new kind of visual expression.",
+      "id": "9b7537c2ac066bdef0f9",
+      "source": "https://www.youtube.com/watch?v=hR57bcETzcA",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-29T12:14:44.879000Z",
+      "claim": "YouTube marks the video \"Made with AI\", with the explanation \"Sounds or visuals were altered or fully generated.\"",
+      "evidence": "The English page data for this video carries exactly this label and explanation, in the section on how the video was made.",
+      "id": "54f71c371d8cd948e279",
+      "source": "https://www.youtube.com/watch?v=hR57bcETzcA",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-29T12:14:44.879000Z",
+      "claim": "That wording is generic, so it does not settle whether the voices are synthetic. Nor does it show who applied the label.",
+      "evidence": "An inference that follows: the explanation says sounds or visuals, and YouTube's help page lists several ways the label can arise. The video's label names no origin.",
+      "id": "fc0200fa47a2c053f433",
+      "source": "https://support.google.com/youtube/answer/15447836",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-29T12:14:44.879000Z",
+      "claim": "YouTube says creators can declare AI content themselves, and that it sometimes adds the label.",
+      "evidence": "The help page describes manual disclosure by the creator and says YouTube may in some cases apply a label proactively.",
+      "id": "98264b2a8adfc5584388",
+      "source": "https://support.google.com/youtube/answer/15447836",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-29T12:14:44.879000Z",
+      "claim": "The advert shows one way to use copies of living performers: involve their agency, publish the performers' reactions and put a notice in the film itself.",
+      "evidence": "The story's own summary, worded as such. The agency's cooperation and the comments are in the notice, and the on-screen line is in the video.",
+      "id": "3beb74839e0cb6f5975a",
+      "source": "https://www.showin.co.jp/assets/attachment/newsDetail/news-212.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-29T12:14:44.879000Z",
+      "claim": "Neither the notice nor the release gives the fee, or says how long the copies may be used, whether they can appear in further adverts, or whether the duo could reject a scene.",
+      "evidence": "Neither complete text states any of these terms. Shupei's wish that his AI self stay busy is a light remark in his comment, not a term of use.",
+      "id": "b835009198428af8654e",
+      "source": "https://entamerush.jp/732384/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-29T12:14:44.879000Z",
+      "claim": "Some licensing schemes say more. In ByteDance's catalogue of licensed likenesses, customers see each actor's permitted uses and the date the licence ends.",
+      "evidence": "The live linked story says users see, on each actor's page, the permitted uses, the actor's company and the licence's end date.",
+      "id": "4059c0d352aaf035dd6b",
+      "source": "https://uncanny.news/stories/ark-licensed-actor-likenesses-jet-li/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-29T12:14:44.879000Z",
+      "claim": "The source list names the six linked sources with publishers and dates.",
+      "evidence": "Every link opens the page it names, with the right publisher. The video, notice and release dates match YouTube, Showin's home page and Entame Rush.",
+      "id": "8085cbd30f200f4cedd6",
+      "source": "https://www.showin.co.jp/assets/attachment/newsDetail/news-212.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-29T12:14:44.879000Z",
+      "claim": "Empty classroom in a Japanese junior high school, with rows of wooden desks and chairs facing a green chalkboard. Credit: Darklanlan, CC0, via Wikimedia Commons.",
+      "evidence": "The picture is the full Commons photograph, uncropped. Its page describes a junior high school classroom in Japan and names Darklanlan as author under CC0. The alt text matches what is visible.",
+      "id": "49f21514031c0af0bb5e",
+      "source": "https://commons.wikimedia.org/wiki/File:Classroom2.jpg",
+      "verdict": "supported"
+    }
   ],
-  "findings": {},
+  "checker": "Claude Opus 5.6",
+  "checkerEffort": "high",
+  "events": [
+    "events/pekopa-ai-copies-tutoring-advert-japan/0001-draft.json",
+    "events/pekopa-ai-copies-tutoring-advert-japan/0002-review.json"
+  ],
+  "findings": {
+    "39c0dfc84123c077b947": {
+      "claim": "The agency's page on the duo lists Shoin Juku among their commercials but does not mention AI.",
+      "evidence": "The listing exists, but it sits in an entry the agency dates 26 February 2025, about 22 months before this advert. Showin's own channel shows Pekopa in its adverts since 2021. The story gives neither fact, so in the section on who agreed, the listing reads as the agency's record of the AI advert and its silence on AI as telling. The page shows only the earlier commercial relationship. Give the entry's date and say the duo already advertised for the chain, or remove the sentence.",
+      "flaggedAt": "2026-12-29T12:14:44.879000Z",
+      "id": "39c0dfc84123c077b947",
+      "source": "https://sunmusic-gp.co.jp/talent/pekopa/",
+      "verdict": "partly"
+    }
+  },
   "originalDate": "2026-12-21",
   "publishedDate": "2026-12-31",
   "sources": [

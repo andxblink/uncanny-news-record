@@ -1,0 +1,246 @@
+{
+  "at": "2027-01-01T12:43:36.757000Z",
+  "capturedAt": "2027-01-01T12:44:35.129289Z",
+  "claims": [
+    {
+      "claim": "SC117 publishes eight synthetic voices and reserves two for Plinth",
+      "evidence": "The repository has eight voice folders and the licence calls all the clips synthetic. Its second clause reserves exactly two of them, qingling and xiyin, for use in Plinth.",
+      "id": "ffbeed791bb7feace440",
+      "source": "https://huggingface.co/SC117/Plinth-Live-Voices/blob/main/LICENSE",
+      "verdict": "supported"
+    },
+    {
+      "claim": "SC117 reserves Qingling and Xiyin for Plinth, and its licence gives no blanket permission to reuse the other six voices.",
+      "evidence": "The whole licence is three clauses. It reserves the two character voices and contains no clause granting anyone a right to copy, change or redistribute the files. The wording describes that missing grant and does not claim a ban on the other six.",
+      "id": "a663adcbcd44f1b3f238",
+      "source": "https://huggingface.co/SC117/Plinth-Live-Voices/blob/main/LICENSE",
+      "verdict": "supported"
+    },
+    {
+      "claim": "2027-01-02",
+      "evidence": "Planned Berlin release day, taken as given. It is one day after the voice upload and the 0.2.9 release.",
+      "id": "5b1ee6547baab2d59f3e",
+      "source": "https://huggingface.co/SC117/Plinth-Live-Voices/commits/main",
+      "verdict": "supported"
+    },
+    {
+      "claim": "2027-01-01",
+      "evidence": "The commit that added all eight voices is dated 1 January 2027, 02:50 UTC, which is also 1 January in Berlin.",
+      "id": "7ba17620e188f0c3763e",
+      "source": "https://huggingface.co/SC117/Plinth-Live-Voices/commits/main",
+      "verdict": "supported"
+    },
+    {
+      "claim": "SC117 published eight synthetic voices for Plinth Live on 1 January.",
+      "evidence": null,
+      "id": "090a1acc7d5456cc0296",
+      "source": "https://huggingface.co/SC117/Plinth-Live-Voices/commits/main",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Two voices come with names and a restriction: the licence identifies Qingling and Xiyin as SC117 characters and reserves their voices for use in Plinth.",
+      "evidence": "Clause 2 names qingling and xiyin as SC117 character voices and reserves them for use in Plinth.",
+      "id": "56a2176ca56a52261738",
+      "source": "https://huggingface.co/SC117/Plinth-Live-Voices/blob/main/LICENSE",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Plinth Live lets people talk to an AI running on their own computer.",
+      "evidence": "The 0.2.8 notes describe local voice and vision calls with the MiniCPM-o 5.5 model running on the user's PC.",
+      "id": "b1e5ffae8b9ef5c5d685",
+      "source": "https://github.com/sc117-labs/plinth/releases/tag/v0.2.8",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Without a microphone, a person can type a question and hear the answer spoken aloud, according to the release notes.",
+      "evidence": "The notes say Live stays usable by typing when there is no microphone or permission is denied, and that replies to typed turns still come as spoken audio.",
+      "id": "7fd2cabba757baec903a",
+      "source": "https://github.com/sc117-labs/plinth/releases/tag/v0.2.8",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Six English labels are Lively, Warm, Composed, Calm, Bright and Neutral, and describe how a reply might sound.",
+      "evidence": "The table on the model page gives these six English display names for the voices other than the two characters. That they describe a sound is the story's own plain reading of the words.",
+      "id": "4006a23cf533fe7af293",
+      "source": "https://huggingface.co/SC117/Plinth-Live-Voices",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The other two read like character introductions: Qingling has the title Captain and Xiyin appears alongside Night Flight.",
+      "evidence": "The table pairs Qingling with Captain and Xiyin with Night Flight. The comparison with a character introduction is the story's own and is worded that way.",
+      "id": "cb380f815cc6c41f756b",
+      "source": "https://huggingface.co/SC117/Plinth-Live-Voices",
+      "verdict": "supported"
+    },
+    {
+      "claim": "SC117 says it made the voice samples with a speech generator called Qwen3-TTS VoiceDesign.",
+      "evidence": "The model page says the reference clips were generated with Qwen3-TTS-12Hz-1.7B-VoiceDesign. The story shortens the model name and attributes the statement to SC117.",
+      "id": "ab84cd2e0c58b1ff81b5",
+      "source": "https://huggingface.co/SC117/Plinth-Live-Voices",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The publisher says it neither recorded nor cloned a real person's voice to make the clips.",
+      "evidence": "The model page and the licence both state this. The story presents it as the publisher's statement, not as an independent finding.",
+      "id": "2c94e67124eae6e13121",
+      "source": "https://huggingface.co/SC117/Plinth-Live-Voices",
+      "verdict": "supported"
+    },
+    {
+      "claim": "That account of how the clips were made leaves open whether a listener might hear a resemblance to someone they know.",
+      "evidence": "The story's own inference. The page speaks only about how the clips were produced and says nothing on how they sound compared with real people, so the limit follows.",
+      "id": "bc4caed706dc67010a22",
+      "source": "https://huggingface.co/SC117/Plinth-Live-Voices",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The file list pairs each audio clip with a second file called a cache.",
+      "evidence": "Each of the eight entries lists exactly two files: a reference.wav and a prompt_cache.gguf.",
+      "id": "a03c7937c3ff519509a1",
+      "source": "https://huggingface.co/SC117/Plinth-Live-Voices/blob/main/voices.json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The cache holds data the speech software has already prepared from that clip.",
+      "evidence": "The model page says the prompt caches were baked from the reference clips using the Token2Wav speech component. The story's plain wording matches.",
+      "id": "9300f74716f9e04f7bee",
+      "source": "https://huggingface.co/SC117/Plinth-Live-Voices",
+      "verdict": "supported"
+    },
+    {
+      "claim": "SC117 explains that the software gets the matching audio example at the start of a conversation.",
+      "evidence": "The model page says the matching reference clip is sent in the session.init message, which opens the session.",
+      "id": "454bf2a20020d810686f",
+      "source": "https://huggingface.co/SC117/Plinth-Live-Voices",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The usual built-in voice sits outside this collection.",
+      "evidence": "The model page states that the engine's built-in default voice is not in the repository.",
+      "id": "d1d6a7ed10a04b0284e7",
+      "source": "https://huggingface.co/SC117/Plinth-Live-Voices",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The licence bars using Qingling or Xiyin to impersonate anyone real or to suggest an endorsement by SC117 or a third party.",
+      "evidence": "Clause 2 forbids using the two voices to impersonate real people or to imply endorsement by SC117 or any third party.",
+      "id": "b8a548c65ca204f5040a",
+      "source": "https://huggingface.co/SC117/Plinth-Live-Voices/blob/main/LICENSE",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The licence gives no general permission to reuse the other six voices elsewhere.",
+      "evidence": "The text has no grant of rights for any of the files, and the other six voices are not mentioned separately.",
+      "id": "811d71e8b479689ea2d2",
+      "source": "https://huggingface.co/SC117/Plinth-Live-Voices/blob/main/LICENSE",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The licence says the licences for the underlying tools and models still apply to those components.",
+      "evidence": "Clause 3 keeps the upstream model and tool licences, Apache-2.0 and MIT, in effect for their components.",
+      "id": "7e31a938668de8e17ed3",
+      "source": "https://huggingface.co/SC117/Plinth-Live-Voices/blob/main/LICENSE",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Plinth released version 0.2.8 on 31 December with Live in beta.",
+      "evidence": "The release is stamped 31 December 2026, 22:08 UTC, still 31 December in Berlin. Its notes head the feature Plinth Live (Beta).",
+      "id": "73f1de8222c7e8055a43",
+      "source": "https://github.com/sc117-labs/plinth/releases/tag/v0.2.8",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Version 0.2.9, released on 1 January, added a choice of eight voices in Live settings.",
+      "evidence": "The release is stamped 1 January 2027, 07:02 UTC. Its notes list eight preset voices among the changes since 0.2.8 and name pull request 823, which places the control in the Live settings and was merged at 03:44 UTC that day. The 0.2.8 notes list no voice choice.",
+      "id": "f01fdde1f081d2714a57",
+      "source": "https://github.com/sc117-labs/plinth/releases/tag/v0.2.9",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The built-in voice remains the default and needs no separate voice download.",
+      "evidence": "The 0.2.9 notes say the built-in default stays the default and needs no download. The sentence is limited to the voice, so it does not deny the separate engine and model downloads.",
+      "id": "01ede8b62f079fff28a9",
+      "source": "https://github.com/sc117-labs/plinth/releases/tag/v0.2.9",
+      "verdict": "supported"
+    },
+    {
+      "claim": "When a caller first chooses a preset, Plinth downloads that voice if it is missing.",
+      "evidence": "In the tagged 0.2.9 code, setVoice saves the choice and starts downloadVoice when the chosen preset is not installed. The release notes also describe downloads on demand.",
+      "id": "7f7083e07bc35aeedd36",
+      "source": "https://github.com/sc117-labs/plinth/blob/v0.2.9/crates/plinth-desktop/ui/js/live/call.js",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The release notes put the download at about 194 to 303 MB per voice.",
+      "evidence": "The notes give about 194 to 303 MB each. Adding the two files per voice in the published list gives 193.8 MB for the smallest and 302.5 MB for the largest, which fits.",
+      "id": "0fb9d73e42f670f6965f",
+      "source": "https://github.com/sc117-labs/plinth/releases/tag/v0.2.9",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Plinth checks the files before the call starts.",
+      "evidence": "The notes state a full size and SHA-256 verification before the start. The 0.2.9 start code refuses a preset whose files are missing or do not match.",
+      "id": "c392dc6b15e1a272445b",
+      "source": "https://github.com/sc117-labs/plinth/releases/tag/v0.2.9",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Switching to a preset requires a drive that supports hard links, a way to give the same file a second name without copying it.",
+      "evidence": "The notes say switching presets requires hard links and that exFAT and other file systems without them refuse the switch. The explanation of a hard link is the story's own and is correct.",
+      "id": "4ebfd96110a72096855a",
+      "source": "https://github.com/sc117-labs/plinth/releases/tag/v0.2.9",
+      "verdict": "supported"
+    },
+    {
+      "claim": "If the caller picks a different voice, Plinth restarts the speech software as the next call begins.",
+      "evidence": "The pull request says that changing the voice and then starting a new call restarts the engine with the new cache and reference.",
+      "id": "56fd1cc42952f06643ae",
+      "source": "https://github.com/sc117-labs/plinth/pull/823",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The voice selector is disabled while Live starts up and throughout a call.",
+      "evidence": "The 0.2.9 notes say the picker is disabled during an active or detached call or a deployment. They do not name start-up separately. The tagged screen code disables it while a call is starting or active, and the linked call code counts starting as an active state, so the statement holds.",
+      "id": "902f53fd7784433e4513",
+      "source": "https://github.com/sc117-labs/plinth/blob/v0.2.9/crates/plinth-desktop/ui/js/screens/live.js",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The selector stays disabled during a call even if the caller leaves the Live page.",
+      "evidence": "The 0.2.8 notes say leaving the Live page keeps the call running. The 0.2.9 notes say the picker is disabled during an active or detached call. Together they support the sentence.",
+      "id": "3327924a6c12f804cf3f",
+      "source": "https://github.com/sc117-labs/plinth/releases/tag/v0.2.8",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Plinth says its checks of this release did not include switching voices on a real graphics card or downloading voices over a live network.",
+      "evidence": "The notes list real GPU voice switching and real network voice downloads among the things not newly verified for 0.2.9. The story limits the statement to this release. Pull request 823 separately reports an earlier real network download test of one voice.",
+      "id": "855bb19fd926b84e2049",
+      "source": "https://github.com/sc117-labs/plinth/releases/tag/v0.2.9",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The eight listed sources have the stated publishers, subjects and dates.",
+      "evidence": "All eight links open the named page. The voice files and licence date from 1 January 2027, 0.2.8 from 31 December 2026, and the pull request, 0.2.9 and its tagged code from 1 January 2027.",
+      "id": "176f2df2f4ddc2dade6e",
+      "source": "https://github.com/sc117-labs/plinth/releases/tag/v0.2.9",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A black wired headset on a pale surface with its microphone pointing up and to the left. Petey21, Plantronics headset, CC0 1.0, via Wikimedia Commons. Cropped and converted to WebP.",
+      "evidence": "The picture shows what the alt text says. The Commons page names Petey21 as author of an own work under CC0 1.0. The story image is a 4:3 WebP that matches the wider framing of the first upload in the same file history, slightly cropped.",
+      "id": "94c27022a34c1d714e32",
+      "source": "https://commons.wikimedia.org/wiki/File:Plantronics_headset.jpg",
+      "verdict": "supported"
+    }
+  ],
+  "decision": "PASS",
+  "effort": "high",
+  "kind": "review",
+  "model": "Claude Opus 5.6",
+  "publicMarkdownSHA256": "3ac6a4da381ea37b132eb0d6c229295007df89f2cc169b55ad87821b8a6807cb",
+  "retractions": {},
+  "role": "Checker",
+  "story": "plinth-live-synthetic-voice-presets",
+  "terms": "CC BY 4.0 for original editorial text and data. Third-party quotations retain their original rights."
+}

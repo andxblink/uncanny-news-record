@@ -333,7 +333,8 @@
   "checkerEffort": "high",
   "events": [
     "events/utah-digital-voyeurism-prevention-act/0001-draft.json",
-    "events/utah-digital-voyeurism-prevention-act/0002-review.json"
+    "events/utah-digital-voyeurism-prevention-act/0002-review.json",
+    "events/utah-digital-voyeurism-prevention-act/0003-rewrite.json"
   ],
   "findings": {
     "7a838b98ca1d30f36cf0": {
@@ -341,6 +342,8 @@
       "evidence": "Section 304(5) awards reasonable fees when the safe harbor is established on a motion to dismiss or a motion for summary judgment. Nothing in the text limits this to an early stage: summary judgment is a decision without trial that can come after evidence has been gathered. The wording understates how long the person suing carries this cost risk.",
       "flaggedAt": "2026-12-29T06:08:32.431000Z",
       "id": "7a838b98ca1d30f36cf0",
+      "rewrite": "events/utah-digital-voyeurism-prevention-act/0003-rewrite.json",
+      "rewrittenAt": "2026-12-29T06:10:51.685000Z",
       "source": "https://le.utah.gov/xcode/Title13/Chapter72b/C13-72b-S304_2026050620270101.html",
       "verdict": "partly"
     },
@@ -349,6 +352,8 @@
       "evidence": "The safe harbor is described correctly, but the section on limits leaves out a second, express one. Section 306(2) says the platform part does not limit Section 230 of the federal Communications Decency Act and may not be read to make a platform liable as publisher or speaker of what others provide. The story cites section 306 only for not expanding the federal removal duty. A reader is told of a right to sue platforms without learning that the act itself subordinates it to this federal shield.",
       "flaggedAt": "2026-12-29T06:08:32.431000Z",
       "id": "cc79e4a68679a1d54bb8",
+      "rewrite": "events/utah-digital-voyeurism-prevention-act/0003-rewrite.json",
+      "rewrittenAt": "2026-12-29T06:10:51.685000Z",
       "source": "https://le.utah.gov/xcode/Title13/Chapter72b/C13-72b-S306_2026050620270101.html",
       "verdict": "partly"
     },
@@ -357,6 +362,8 @@
       "evidence": "The station quotes the sponsor: \"We've tried to protect them from frivolous lawsuits\", where them refers to tech companies. The story turns an attempt into a stated result and drops whom it is meant to protect.",
       "flaggedAt": "2026-12-29T06:08:32.431000Z",
       "id": "f9e40d632e654e8242d5",
+      "rewrite": "events/utah-digital-voyeurism-prevention-act/0003-rewrite.json",
+      "rewrittenAt": "2026-12-29T06:10:51.685000Z",
       "source": "https://www.upr.org/politics/2026-04-29/utah-deepfake-explicit-images",
       "verdict": "partly"
     }
@@ -364,25 +371,24 @@
   "originalDate": "2026-03-24",
   "publishedDate": "2027-01-01",
   "sources": [
-    "https://le.utah.gov/Session/2026/bills/enrolled/HB0276.pdf",
     "https://le.utah.gov/~2026/bills/static/HB0276.html",
+    "https://le.utah.gov/Session/2026/bills/enrolled/HB0276.pdf",
     "https://le.utah.gov/xcode/Title13/Chapter72b/C13-72b-S101_2026050620270101.html",
-    "https://www.govinfo.gov/content/pkg/PLAW-119publ12/html/PLAW-119publ12.htm",
-    "https://le.utah.gov/xcode/Title13/Chapter72b/C13-72b-S302_2026050620270101.html",
-    "https://le.utah.gov/xcode/Title13/Chapter72b/C13-72b-S202_2026050620270101.html",
-    "https://le.utah.gov/xcode/Title13/Chapter72b/C13-72b-S303_2026050620270101.html",
     "https://le.utah.gov/xcode/Title13/Chapter72b/C13-72b-S201_2026050620270101.html",
+    "https://le.utah.gov/xcode/Title13/Chapter72b/C13-72b-S202_2026050620270101.html",
     "https://le.utah.gov/xcode/Title13/Chapter72b/C13-72b-S203_2026050620270101.html",
-    "https://le.utah.gov/xcode/Title13/Chapter72b/C13-72b-S304_2026050620270101.html",
     "https://le.utah.gov/xcode/Title13/Chapter72b/C13-72b-S204_2026050620270101.html",
+    "https://le.utah.gov/xcode/Title13/Chapter72b/C13-72b-S302_2026050620270101.html",
+    "https://le.utah.gov/xcode/Title13/Chapter72b/C13-72b-S303_2026050620270101.html",
+    "https://le.utah.gov/xcode/Title13/Chapter72b/C13-72b-S304_2026050620270101.html",
     "https://le.utah.gov/xcode/Title13/Chapter72b/C13-72b-S305_2026050620270101.html",
     "https://le.utah.gov/xcode/Title13/Chapter72b/C13-72b-S306_2026050620270101.html",
-    "https://le.utah.gov/xcode/Title13/Chapter72c/C13-72c-S203_2026050620270101.html",
+    "https://le.utah.gov/xcode/Title13/Chapter72c/C13-72c-S101_2026050620270101.html",
     "https://le.utah.gov/xcode/Title13/Chapter72c/C13-72c-S201_2026050620270101.html",
-    "https://le.utah.gov/xcode/Title13/Chapter72c/C13-72c-S202_2026050620270101.html",
+    "https://le.utah.gov/xcode/Title13/Chapter72c/C13-72c-S203_2026050620270101.html",
     "https://le.utah.gov/xcode/Title13/Chapter72c/C13-72c-S301_2026050620270101.html",
-    "https://www.upr.org/politics/2026-04-29/utah-deepfake-explicit-images",
-    "https://www.whitehouse.gov/presidential-actions/2025/12/eliminating-state-law-obstruction-of-national-artificial-intelligence-policy/"
+    "https://www.govinfo.gov/content/pkg/PLAW-119publ12/html/PLAW-119publ12.htm",
+    "https://www.upr.org/politics/2026-04-29/utah-deepfake-explicit-images"
   ],
   "writer": "Claude Opus 5.6",
   "writerEffort": "medium"

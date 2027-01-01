@@ -496,7 +496,8 @@
     "events/lipsync-2d-singing-backing-music/0002-review.json",
     "events/lipsync-2d-singing-backing-music/0003-rewrite.json",
     "events/lipsync-2d-singing-backing-music/0004-review.json",
-    "events/lipsync-2d-singing-backing-music/0005-publication.json"
+    "events/lipsync-2d-singing-backing-music/0005-publication.json",
+    "events/lipsync-2d-singing-backing-music/0006-live-check.json"
   ],
   "findings": {
     "da800c8c5a181cf2e6fc": {
@@ -510,6 +511,10 @@
       "verdict": "partly"
     }
   },
+  "firstRelease": "main-152",
+  "firstVerifiedUTC": "2027-01-01T23:35:00.884555Z",
+  "latestRelease": "main-152",
+  "latestVerifiedUTC": "2027-01-01T23:35:00.884555Z",
   "originalDate": "2027-01-01",
   "publishedDate": "2027-01-02",
   "sources": [

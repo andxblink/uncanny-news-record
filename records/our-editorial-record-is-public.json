@@ -1887,9 +1887,345 @@
       "id": "126bf8de14ba36a2f8e9",
       "source": "https://uncanny.news/legal/ai-disclosure/",
       "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T06:15:53.349000Z",
+      "claim": "Our editorial record is public: what you can verify, and what it cannot show.",
+      "evidence": "The public repository can be cloned and its checks repeated from the README commands. The README also sets out what the export leaves out and what signatures and proofs do not show, which the body covers.",
+      "id": "895126d8d754ee607317",
+      "source": "https://github.com/andxblink/uncanny-news-record/tree/1b615d47699131e7aecb4c3f08b2e8dae190bba2",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T06:15:53.349000Z",
+      "claim": "Exported checks and corrections sit in a signed public Git repository; its manifest lists 893 file hashes, a later index shows edition main-58 anchored in Bitcoin block 977,933, and the report also sets out the desk's own run results.",
+      "evidence": "The manifest at the pin has 893 hash lines and the commits carry good SSH signatures. The index at commit 14ac70a gives main-58 as anchored at height 977933. The body reports the desk's own runs separately.",
+      "id": "03302f6aebae2192a20a",
+      "source": "https://github.com/andxblink/uncanny-news-record/blob/1b615d47699131e7aecb4c3f08b2e8dae190bba2/manifest.sha256",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T06:15:53.349000Z",
+      "claim": "The Berlin publication date is 28 November 2026.",
+      "evidence": "The live story page shows 28 November 2026. The first edition with the story went live at 13:35 UTC that day, 14:35 in Berlin. The date is unchanged in every version.",
+      "id": "fe633a93acaea77046ff",
+      "source": "https://uncanny.news/stories/our-editorial-record-is-public/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T06:15:53.349000Z",
+      "claim": "The source event, the pinned record commit, dates from 28 November 2026.",
+      "evidence": "The pinned commit has committer time 11:54:34 UTC on 28 November 2026, the same calendar day in Berlin. The date is unchanged in every version.",
+      "id": "5bd0e916a6e1772a6cbe",
+      "source": "https://github.com/andxblink/uncanny-news-record/commit/1b615d47699131e7aecb4c3f08b2e8dae190bba2",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T06:15:53.349000Z",
+      "claim": "GitHub hosts the public uncanny-news-record repository of how stories were checked and corrected.",
+      "evidence": "The repository was cloned anonymously for this check. It contains story texts, JSON records, event files and release files on checks and corrections.",
+      "id": "43ea85f1f2f1b9c1db9a",
+      "source": "https://github.com/andxblink/uncanny-news-record",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T06:15:53.349000Z",
+      "claim": "The report describes commit 1b615d4, made at 12:54 Berlin time on 28 November 2026.",
+      "evidence": "The short ID resolves to the linked full commit. Its committer time, 11:54:34 UTC, is 12:54 in Berlin.",
+      "id": "109e80187c8f29058b24",
+      "source": "https://github.com/andxblink/uncanny-news-record/commit/1b615d47699131e7aecb4c3f08b2e8dae190bba2",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T06:15:53.349000Z",
+      "claim": "At the pinned commit there are 284 story records and 284 story texts, each record holding sources, assessments, findings and revisions.",
+      "evidence": "A count of the tree at the pin gives 284 files in each of the two folders. The records carry fields for sources, assessments, findings and revisions.",
+      "id": "63a6a05cde708cca08a3",
+      "source": "https://github.com/andxblink/uncanny-news-record/tree/1b615d47699131e7aecb4c3f08b2e8dae190bba2",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T06:15:53.349000Z",
+      "claim": "There are 61 release files at the pin, for editions main-03 to main-63.",
+      "evidence": "A count of the release files at the pin gives 61, numbered without a gap from main-03 to main-63.",
+      "id": "27f7996ed2b99a3b7fa0",
+      "source": "https://github.com/andxblink/uncanny-news-record/tree/1b615d47699131e7aecb4c3f08b2e8dae190bba2",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T06:15:53.349000Z",
+      "claim": "Thirteen newer stories keep numbered event files; eleven have rewrite events, and the jaw-tracking and clothing-refresh stories went from review straight to publication.",
+      "evidence": "There are 13 event folders at the pin and 11 include a rewrite. The markerless jaw-tracking and avatar-clothing folders have a draft, a review, a publication and a live check, with no rewrite.",
+      "id": "4e9f2c5a82313877b73a",
+      "source": "https://github.com/andxblink/uncanny-news-record/tree/1b615d47699131e7aecb4c3f08b2e8dae190bba2/events",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T06:15:53.349000Z",
+      "claim": "The export omits production-only passages, some assessment rows lack claim wording or sources, an empty field means the value is not established, and gaps are not filled in later.",
+      "evidence": "The README supports the facts, but two of its sentences are repeated word for word without quotation marks: \"Passages kept only in production are left out of the export.\" and \"Some assessment rows lack claim wording or sources.\" The wording needs quotation marks or the desk's own words. Not filling gaps later is the README's stated policy.",
+      "id": "c7c441e83fea23d88c6c",
+      "source": "https://github.com/andxblink/uncanny-news-record/blob/1b615d47699131e7aecb4c3f08b2e8dae190bba2/README.md",
+      "verdict": "partly"
+    },
+    {
+      "checkedAt": "2027-01-01T06:15:53.349000Z",
+      "claim": "At 13:09 Berlin time on 28 November the desk ran the Git and manifest checks in a new temporary directory on a copy at the pinned commit, with Git 2.53 and OpenSSH 10.2; the timestamp client was absent, so timestamp checks ran separately.",
+      "evidence": "The desk's run log starts at 12:09:15 UTC, 13:09 in Berlin, in a temporary directory at the pinned commit. It records Git 2.53.0 and OpenSSH 10.2p1 and finds no timestamp client. The README lists the commands.",
+      "id": "4b0d67bf743b35fe9c0e",
+      "source": "https://github.com/andxblink/uncanny-news-record/blob/1b615d47699131e7aecb4c3f08b2e8dae190bba2/README.md",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T06:15:53.349000Z",
+      "claim": "The signers file matched the published key byte for byte, with fingerprint SHA256:oBfJJIS+m/mZbjkipVGsmlFP5IsX77y/BY3CEWkigds.",
+      "evidence": "Repeated on a fresh clone: the signers file equals the published key, and ssh-keygen prints the same ED25519 fingerprint as the story.",
+      "id": "512905644e8fdc922b7e",
+      "source": "https://github.com/andxblink/uncanny-news-record/blob/1b615d47699131e7aecb4c3f08b2e8dae190bba2/verification/signers",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T06:15:53.349000Z",
+      "claim": "All 100 commits in the history were marked G with the published key, and git verify-commit passed on the pinned commit.",
+      "evidence": "Repeated on a fresh clone: the log to the pin has 100 commits, every one marked G, and verify-commit accepts the pinned commit. The desk's log gives the same results.",
+      "id": "f78edc31a87f75ab853b",
+      "source": "https://github.com/andxblink/uncanny-news-record/blob/1b615d47699131e7aecb4c3f08b2e8dae190bba2/README.md",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T06:15:53.349000Z",
+      "claim": "sha256sum -c manifest.sha256 checked the 893 listed files without a mismatch.",
+      "evidence": "Repeated on a fresh clone at the pin: all 893 listed files pass and the command exits with 0. The desk's log has the same count and exit status.",
+      "id": "f917312a5d0f3e9f8818",
+      "source": "https://github.com/andxblink/uncanny-news-record/blob/1b615d47699131e7aecb4c3f08b2e8dae190bba2/manifest.sha256",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T06:15:53.349000Z",
+      "claim": "A good signature shows the key holder made the commit but does not confirm the key, so readers should compare the fingerprint with a copy obtained some other way.",
+      "evidence": "The README warns that whoever can edit it could swap both key and fingerprint, and tells readers to check the fingerprint against an independent copy.",
+      "id": "9516f6b0ffa353d8040b",
+      "source": "https://github.com/andxblink/uncanny-news-record/blob/1b615d47699131e7aecb4c3f08b2e8dae190bba2/README.md",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T06:15:53.349000Z",
+      "claim": "The timestamp section keeps three sets of evidence apart.",
+      "evidence": "The section treats three things in turn: the index at the pin, the later index at 14ac70a, and the desk's upgrades of copies of the pinned proofs. Each has its own commit or run time.",
+      "id": "0b2e45b74db7897e542c",
+      "source": "https://github.com/andxblink/uncanny-news-record/blob/1b615d47699131e7aecb4c3f08b2e8dae190bba2/timestamps/index.json",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T06:15:53.349000Z",
+      "claim": "Each release file and the initial manifest has an OpenTimestamps proof, and the pinned index lists all 62 entries as pending.",
+      "evidence": "There are 62 proof files at the pin, 61 for releases and one for the initial manifest. All 62 index entries have the status pending.",
+      "id": "a1947a1e091d90460bfa",
+      "source": "https://github.com/andxblink/uncanny-news-record/blob/1b615d47699131e7aecb4c3f08b2e8dae190bba2/timestamps/index.json",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T06:15:53.349000Z",
+      "claim": "Pending means calendar servers accepted the commitment and does not yet show the file existed by a given Bitcoin block.",
+      "evidence": "The README defines pending as acceptance by a calendar, without a Bitcoin block attestation yet.",
+      "id": "f8fab15f6567f0de6a84",
+      "source": "https://github.com/andxblink/uncanny-news-record/blob/1b615d47699131e7aecb4c3f08b2e8dae190bba2/README.md",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T06:15:53.349000Z",
+      "claim": "The index at commit 14ac70a, made at 13:20 Berlin time and signed with the same key, lists main-58 as anchored in block 977,933 and the other 61 entries as pending.",
+      "evidence": "Commit 14ac70a has committer time 12:20:26 UTC, 13:20 in Berlin, and verifies with the same key. Its index has one anchored entry, main-58 at 977933, and 61 pending entries.",
+      "id": "b5cd184a581c65213b74",
+      "source": "https://github.com/andxblink/uncanny-news-record/blob/14ac70afaaf72385285b6cf4864df7d9c0d7a8c0/timestamps/index.json",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T06:15:53.349000Z",
+      "claim": null,
+      "evidence": "The desk's log starts at 12:17:44 UTC, 13:17 in Berlin, with client 0.8.0 and copies of two proofs. Main-03 ends complete. The proofs in the pinned commit are unchanged and pending.",
+      "id": "7b4b0d25dd04845cc2f3",
+      "source": "https://github.com/andxblink/uncanny-news-record/blob/1b615d47699131e7aecb4c3f08b2e8dae190bba2/timestamps/index.json",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T06:15:53.349000Z",
+      "claim": "The main-63 proof did not complete at 13:17, with two calendars reporting its commitment in Bitcoin transactions waiting for six confirmations.",
+      "evidence": "In the same log the main-63 upgrade does not complete. Two calendars, Alice and Bob, each name a Bitcoin transaction that is waiting for six confirmations.",
+      "id": "4185b4b035289c069f6a",
+      "source": "https://github.com/andxblink/uncanny-news-record/blob/1b615d47699131e7aecb4c3f08b2e8dae190bba2/timestamps/index.json",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T06:15:53.349000Z",
+      "claim": "By 13:41 Berlin time the desk had upgraded copies of all 62 pinned proofs again without a local cache.",
+      "evidence": "The desk's second log runs from 12:39:41 to 12:41:28 UTC, ending at 13:41 in Berlin. It works on copies, without a cache, and has a result for each of the 62 proofs.",
+      "id": "fdb2f5e2cfaa43bf2d61",
+      "source": "https://github.com/andxblink/uncanny-news-record/blob/1b615d47699131e7aecb4c3f08b2e8dae190bba2/timestamps/index.json",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T06:15:53.349000Z",
+      "claim": "All 62 upgraded copies came back complete.",
+      "evidence": "Each of the 62 results in the desk's log is a complete timestamp.",
+      "id": "17a72e8179d909439622",
+      "source": "https://github.com/andxblink/uncanny-news-record/blob/1b615d47699131e7aecb4c3f08b2e8dae190bba2/timestamps/index.json",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T06:15:53.349000Z",
+      "claim": "The initial manifest and editions main-03 to main-58 point to block 977,933, dated 12:33 Berlin time.",
+      "evidence": "The desk's log assigns 57 proofs, the initial manifest and main-03 to main-58, to this block. Both explorers give its time as 11:33:31 UTC, 12:33 in Berlin.",
+      "id": "b394fc78e04cf449e887",
+      "source": "https://blockstream.info/block/000000000000000000006850acb1cc16940949ec3a178b33d4bace7ad91e909a",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T06:15:53.349000Z",
+      "claim": "Editions main-59 to main-63 point to block 977,936, dated 13:10 Berlin time.",
+      "evidence": "The desk's log assigns the five proofs for main-59 to main-63 to this block. Both explorers give its time as 12:10:42 UTC, 13:10 in Berlin.",
+      "id": "b5f56bb59e8b7fe94a08",
+      "source": "https://mempool.space/block/00000000000000000000360a2dd0b6d2a6e2c650e4c5d577c16e41b6deed8457",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T06:15:53.349000Z",
+      "claim": "The two explorers report the same Merkle root for each block, matching the root the main-03 proof requires for block 977,933.",
+      "evidence": "Read today, both explorers give the same root for each of the two blocks. For 977933 it starts 622c0afc and ends 03ba, which is the root the main-03 proof requires in the desk's log.",
+      "id": "b6c1089bd537dfc935b3",
+      "source": "https://mempool.space/block/000000000000000000006850acb1cc16940949ec3a178b33d4bace7ad91e909a",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T06:15:53.349000Z",
+      "claim": "The desk compared blocks through two explorers rather than its own node, block times are approximate, and a complete proof shows only that a release file existed by that block.",
+      "evidence": "The README says a proof shows existence by the block's time, not the time of checking or publication, and that independent verification needs a Bitcoin node. The desk's log used two explorers.",
+      "id": "d3f25bbc99f2c754177e",
+      "source": "https://github.com/andxblink/uncanny-news-record/blob/1b615d47699131e7aecb4c3f08b2e8dae190bba2/README.md",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T06:15:53.349000Z",
+      "claim": "Readers can upgrade a copy of a proof and check it themselves, as the README shows.",
+      "evidence": "The README has commands to copy a proof, upgrade the copy and verify it, including a route without a local node.",
+      "id": "d5fe02580502a4931f40",
+      "source": "https://github.com/andxblink/uncanny-news-record/blob/1b615d47699131e7aecb4c3f08b2e8dae190bba2/README.md",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T06:15:53.349000Z",
+      "claim": "Uncanny News licenses its own editorial text and original data in the repository under CC BY 4.0.",
+      "evidence": "The README's licence section puts the publisher's own editorial text and original data under CC BY 4.0.",
+      "id": "1082bc3f71f5a0d22b31",
+      "source": "https://github.com/andxblink/uncanny-news-record/blob/1b615d47699131e7aecb4c3f08b2e8dae190bba2/README.md",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T06:15:53.349000Z",
+      "claim": "Reusers must credit Uncanny News, link the licence and say what was changed.",
+      "evidence": "The licence page asks for credit, a link to the licence and a note of changes. The README names Uncanny News as the party to credit.",
+      "id": "ecbe50620d386bf3ec50",
+      "source": "https://creativecommons.org/licenses/by/4.0/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T06:15:53.349000Z",
+      "claim": "The licence does not cover third-party material; quotations and referenced media keep their original rights.",
+      "evidence": "The README excludes third-party quotations and referenced media from the licence and leaves their rights as they were.",
+      "id": "20eac77eb09334d1c360",
+      "source": "https://github.com/andxblink/uncanny-news-record/blob/1b615d47699131e7aecb4c3f08b2e8dae190bba2/README.md",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T06:15:53.349000Z",
+      "claim": "The rights file gives terms for each tracked path.",
+      "evidence": "The rights file has 894 entries at the pin, and they are exactly the tracked files.",
+      "id": "793d29a6743c5722a6e3",
+      "source": "https://github.com/andxblink/uncanny-news-record/blob/1b615d47699131e7aecb4c3f08b2e8dae190bba2/rights.json",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T06:15:53.349000Z",
+      "claim": "The rights file's 18 illustration entries cover the finished illustration, while Switzer typeface design rights remain with Indian Type Foundry.",
+      "evidence": "Exactly 18 entries name an illustration with Switzer lettering. Each licenses the finished illustration and leaves the typeface design rights with Indian Type Foundry.",
+      "id": "4cf5d39bf636979a9988",
+      "source": "https://github.com/andxblink/uncanny-news-record/blob/1b615d47699131e7aecb4c3f08b2e8dae190bba2/rights.json",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T06:15:53.349000Z",
+      "claim": "Timestamp attestations come from the named calendar servers.",
+      "evidence": "The 62 proof entries in the rights file each attribute the attestations to named calendar servers.",
+      "id": "e4b71f7c4384b83e39a9",
+      "source": "https://github.com/andxblink/uncanny-news-record/blob/1b615d47699131e7aecb4c3f08b2e8dae190bba2/rights.json",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T06:15:53.349000Z",
+      "claim": "For photos and other media in stories, the credit on each published story applies.",
+      "evidence": "The README sends readers to the credit on the published story for photos and other media.",
+      "id": "373b664c088790b0cc4e",
+      "source": "https://github.com/andxblink/uncanny-news-record/blob/1b615d47699131e7aecb4c3f08b2e8dae190bba2/README.md",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T06:15:53.349000Z",
+      "claim": "The lead image is an AI-generated illustration in blue pixels showing an open archive drawer, credited to uncanny.news.",
+      "evidence": "The published file has two colours and 64 by 48 uniform cells at 1344 by 1008 pixels. It shows an open drawer or box in blue on a light ground. The image record and the site's AI disclosure match the credit.",
+      "id": "12395cf938e0a2e12a90",
+      "source": "https://uncanny.news/image-records/stories/our-editorial-record-is-public.json",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T06:15:53.349000Z",
+      "claim": "The alt text describes the lead image as \"An open archive drawer in blue pixels\", without naming folders.",
+      "evidence": "In the published 64 by 48 cell image the open drawer is recognisable, but no single folder can be told apart. The new alt text names only what can be seen, so the earlier finding on folders is resolved.",
+      "id": "94ccc8266a7047f18489",
+      "source": "https://uncanny.news/image-records/stories/our-editorial-record-is-public.json",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T06:15:53.349000Z",
+      "claim": "All links in the story and its source list resolve to the pages they name.",
+      "evidence": "All 13 distinct external or internal addresses answered with status 200 on 1 January 2027, and each leads to the page the story names.",
+      "id": "b60ec3475c7825f32ecc",
+      "source": "https://github.com/andxblink/uncanny-news-record",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T06:15:53.349000Z",
+      "claim": "The first 3 December correction accurately states what the summary, Git-check and timestamp passages said before and what they say after that correction.",
+      "evidence": "A comparison of the published versions confirms the earlier wording on the summary, the temporary directory and the Merkle roots, and the changes named. The desk's logs confirm the reasons given.",
+      "id": "efd2437724d284218d7c",
+      "source": "https://github.com/andxblink/uncanny-news-record/blob/1b615d47699131e7aecb4c3f08b2e8dae190bba2/README.md",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T06:15:53.349000Z",
+      "claim": "The second 3 December correction accurately states the previous summary and that the summary now gives only the manifest's 893 file hashes and the later index listing main-58 in block 977,933, with desk run results left to the body.",
+      "evidence": "A comparison of the two 3 December versions confirms the earlier summary and the change. The present summary rests on the pinned manifest and the index at 14ac70a, and the body keeps the desk's results with limits.",
+      "id": "27fbeed8f9e40b3d7f2f",
+      "source": "https://github.com/andxblink/uncanny-news-record/blob/14ac70afaaf72385285b6cf4864df7d9c0d7a8c0/timestamps/index.json",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T06:15:53.349000Z",
+      "claim": "The 2 January 2027 correction gives the old alt text, the new alt text and the reason, that individual folders are indistinct in the pixel illustration.",
+      "evidence": "The old wording matches the alt text in the public image record and in all three earlier versions of the story. The new wording matches the story's present alt text. Viewing the published image confirms the reason. The correction date is the planned release day.",
+      "id": "b87a7b72efb104d3df58",
+      "source": "https://uncanny.news/image-records/stories/our-editorial-record-is-public.json",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T06:15:53.349000Z",
+      "claim": "The footer says the post was written with AI, that claims were checked against linked sources, and that desk run results were checked against unlinked run logs.",
+      "evidence": "The disclosure page describes the use of AI for texts and images. The run results in the story match the desk's logs, and the closing line says that those logs are not linked.",
+      "id": "126bf8de14ba36a2f8e9",
+      "source": "https://uncanny.news/legal/ai-disclosure/",
+      "verdict": "supported"
     }
   ],
-  "checker": "Claude Opus 5.5",
+  "checker": "Claude Opus 5.6",
   "checkerEffort": "high",
   "events": [
     "events/our-editorial-record-is-public/0001-draft.json",
@@ -1907,7 +2243,8 @@
     "events/our-editorial-record-is-public/0013-rewrite.json",
     "events/our-editorial-record-is-public/0014-review.json",
     "events/our-editorial-record-is-public/0015-amendment-live.json",
-    "events/our-editorial-record-is-public/0016-rewrite.json"
+    "events/our-editorial-record-is-public/0016-rewrite.json",
+    "events/our-editorial-record-is-public/0017-review.json"
   ],
   "findings": {
     "03302f6aebae2192a20a": {
@@ -1998,6 +2335,14 @@
       "rewrite": "events/our-editorial-record-is-public/0003-rewrite.json",
       "rewrittenAt": "2026-11-28T12:50:26.513000Z",
       "source": "https://github.com/andxblink/uncanny-news-record/blob/1b615d47699131e7aecb4c3f08b2e8dae190bba2/timestamps/index.json",
+      "verdict": "partly"
+    },
+    "c7c441e83fea23d88c6c": {
+      "claim": "The export omits production-only passages, some assessment rows lack claim wording or sources, an empty field means the value is not established, and gaps are not filled in later.",
+      "evidence": "The README supports the facts, but two of its sentences are repeated word for word without quotation marks: \"Passages kept only in production are left out of the export.\" and \"Some assessment rows lack claim wording or sources.\" The wording needs quotation marks or the desk's own words. Not filling gaps later is the README's stated policy.",
+      "flaggedAt": "2027-01-01T06:15:53.349000Z",
+      "id": "c7c441e83fea23d88c6c",
+      "source": "https://github.com/andxblink/uncanny-news-record/blob/1b615d47699131e7aecb4c3f08b2e8dae190bba2/README.md",
       "verdict": "partly"
     },
     "fdb2f5e2cfaa43bf2d61": {

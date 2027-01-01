@@ -1,7 +1,227 @@
 {
-  "assessments": [],
+  "assessments": [
+    {
+      "checkedAt": "2027-01-01T18:33:24.897000Z",
+      "claim": "Hand-drawn avatar shows less drift at the collar in a simulation",
+      "evidence": "The notes give a lower peak displacement difference between neck and clothing for V11 than for V10 on the same simulated track. The title keeps the result to a simulation and claims no visible or live improvement.",
+      "id": "e5b9b87d476769a41f02",
+      "source": "https://github.com/fruly-ZERO/vtube-avatar-public/blob/48d091105dbe17250e8b0abc41d09d360f8a66fb/docs/status.md",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T18:33:24.897000Z",
+      "claim": "In a test of two ways to animate a hand-drawn character, the artist reports that peak drift at the collar fell from about 5.2 pixels to 0.7.",
+      "evidence": "The Chinese notes give approximately 5.2 falling to 0.7 original-artwork pixels between the V10 and V11 rigs of the same character. The figure is attributed to the artist.",
+      "id": "bc11bbcfcf6fd935ac1a",
+      "source": "https://github.com/fruly-ZERO/vtube-avatar-public/blob/48d091105dbe17250e8b0abc41d09d360f8a66fb/docs/status.md",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T18:33:24.897000Z",
+      "claim": "Planned publication on 2 January 2027 in Berlin",
+      "evidence": "2 January 2027 is the assigned Berlin release day, taken as given. The source commit is dated 1 January 2027, 16:50 UTC, so it precedes that day.",
+      "id": "cbc4b62fc0cd943b4668",
+      "source": "https://github.com/fruly-ZERO/vtube-avatar-public/commit/48d091105dbe17250e8b0abc41d09d360f8a66fb",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T18:33:24.897000Z",
+      "claim": "1 January 2027, the GitHub commit date in UTC",
+      "evidence": "Author and committer timestamps are both 2027-01-01 16:50:25 UTC. GitHub's own record puts the repository's creation and first push within the same minute, which supports the date.",
+      "id": "80686c0edcdce664454a",
+      "source": "https://github.com/fruly-ZERO/vtube-avatar-public/commit/48d091105dbe17250e8b0abc41d09d360f8a66fb",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T18:33:24.897000Z",
+      "claim": "The artist behind a hand-drawn avatar reports less slippage where the character's neck meets the collar of a hoodie.",
+      "evidence": "The V11 section compares neighbouring neck and clothing points by the collar and reports a smaller difference. It names the garment as a hoodie.",
+      "id": "5e99027899814399e05d",
+      "source": "https://github.com/fruly-ZERO/vtube-avatar-public/blob/48d091105dbe17250e8b0abc41d09d360f8a66fb/docs/status.md",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T18:33:24.897000Z",
+      "claim": "The test tracked two points, one on the neck and one on the fabric, through the same simulated movements.",
+      "evidence": "The code picks the vertex nearest one fixed location on the hoodie mesh and on the neck mesh, then applies one identical input track to both versions. The notes likewise describe two adjacent sample points and the same simulated track.",
+      "id": "184cb4bf960488b5905c",
+      "source": "https://github.com/fruly-ZERO/vtube-avatar-public/blob/48d091105dbe17250e8b0abc41d09d360f8a66fb/scripts/replay.py",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T18:33:24.897000Z",
+      "claim": "The maximum drift fell from about 5.2 pixels in version 10 to 0.7 in version 11, measured in pixels of the original drawing.",
+      "evidence": "The values, the order of versions, the word for approximately, the maximum and the unit (original artwork pixels) all match. The code comment also names pixels of the original layered file.",
+      "id": "18fd26c7a4e8879807e2",
+      "source": "https://github.com/fruly-ZERO/vtube-avatar-public/blob/48d091105dbe17250e8b0abc41d09d360f8a66fb/docs/status.md",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T18:33:24.897000Z",
+      "claim": "The artist, who goes by fruly-ZERO on GitHub, posted the code and test notes on 1 January.",
+      "evidence": "The single initial commit by this account contains the scripts and the status notes. Its date and the repository's first push are 1 January 2027 UTC.",
+      "id": "1e82830701b519e44c84",
+      "source": "https://github.com/fruly-ZERO/vtube-avatar-public/commit/48d091105dbe17250e8b0abc41d09d360f8a66fb",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T18:33:24.897000Z",
+      "claim": "The artist describes drawing the character for livestreams and using Codex to turn 34 layers of artwork into a model for VTube Studio.",
+      "evidence": "The introduction says in the first person that the author drew the original character for Bilibili livestreams and worked with Codex to convert 34 layers into a native model that loads in VTube Studio.",
+      "id": "e873355cebdbd6e4caa0",
+      "source": "https://github.com/fruly-ZERO/vtube-avatar-public/blob/48d091105dbe17250e8b0abc41d09d360f8a66fb/README.md",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T18:33:24.897000Z",
+      "claim": "VTube Studio is an app that animates the character as the performer moves.",
+      "evidence": "The introduction presents the result as a face-tracking model loaded in VTube Studio, with parameters controlling the character. The status notes add that the app's face angles drive the head and the estimated torso movement.",
+      "id": "b912dd4d4026ce40c3fb",
+      "source": "https://github.com/fruly-ZERO/vtube-avatar-public/blob/48d091105dbe17250e8b0abc41d09d360f8a66fb/README.md",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T18:33:24.897000Z",
+      "claim": "In version 11, turning the head no longer pulls directly on the hoodie or the base of the neck.",
+      "evidence": "The notes say head angles no longer directly pull the hoodie or neck root. The published rig code agrees: the hoodie's head-turn input is dropped for V11.",
+      "id": "e64a96ca3fd41b27e540",
+      "source": "https://github.com/fruly-ZERO/vtube-avatar-public/blob/48d091105dbe17250e8b0abc41d09d360f8a66fb/docs/status.md",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T18:33:24.897000Z",
+      "claim": "The artist gave the shoulders, chest and waist a shared set of controls.",
+      "evidence": "The notes say shoulders, chest and waist share the torso deformer. The story's wording is a plain-language rendering of that arrangement.",
+      "id": "195b77ae40e205ea83c5",
+      "source": "https://github.com/fruly-ZERO/vtube-avatar-public/blob/48d091105dbe17250e8b0abc41d09d360f8a66fb/docs/status.md",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T18:33:24.897000Z",
+      "claim": "The upper edge of the neck follows the head while the lower edge moves with the body.",
+      "evidence": "The notes state that the neck's upper edge follows the head and the end at the neckline follows the body.",
+      "id": "724859e0ab7446e011be",
+      "source": "https://github.com/fruly-ZERO/vtube-avatar-public/blob/48d091105dbe17250e8b0abc41d09d360f8a66fb/docs/status.md",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T18:33:24.897000Z",
+      "claim": "The eyes and mouth still use the controls from version 10.",
+      "evidence": "The V11 section says the eyes and mouth carry over from V10.",
+      "id": "883d6824d2dc34fa2c9a",
+      "source": "https://github.com/fruly-ZERO/vtube-avatar-public/blob/48d091105dbe17250e8b0abc41d09d360f8a66fb/docs/status.md",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T18:33:24.897000Z",
+      "claim": "The test program puts both versions through a sequence of turns and tilts, with the body following the head after a short, fixed delay.",
+      "evidence": "The track sets synthetic left-right, up-down and sideways-tilt angles. The body values use a fixed phase lag, which the code itself describes as a small, fixed torso delay on both models.",
+      "id": "b83ed63cc039ecd30b1d",
+      "source": "https://github.com/fruly-ZERO/vtube-avatar-public/blob/48d091105dbe17250e8b0abc41d09d360f8a66fb/scripts/replay.py",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T18:33:24.897000Z",
+      "claim": "The program first marks the positions of the two points with the character at rest.",
+      "evidence": "The code samples the model with default parameters and selects the two marked vertices from that resting pose.",
+      "id": "d615eca19c923cfaaa0c",
+      "source": "https://github.com/fruly-ZERO/vtube-avatar-public/blob/48d091105dbe17250e8b0abc41d09d360f8a66fb/scripts/replay.py",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T18:33:24.897000Z",
+      "claim": "At 121 moments in the sequence, it checks how far and in which direction each point has moved from that starting position.",
+      "evidence": "The loop uses 121 evenly spaced values over one full cycle, including both ends, and stores each point's two-dimensional displacement from rest. The status notes also give 121 consecutive samples.",
+      "id": "c0989172757a0c56c86c",
+      "source": "https://github.com/fruly-ZERO/vtube-avatar-public/blob/48d091105dbe17250e8b0abc41d09d360f8a66fb/scripts/replay.py",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T18:33:24.897000Z",
+      "claim": "If the two points move the same distance in the same direction, the difference at that moment is zero.",
+      "evidence": "This follows from the calculation: the score is the length of one displacement vector minus the other, which is zero when the vectors are equal.",
+      "id": "5bcd498ec0bd200f3d94",
+      "source": "https://github.com/fruly-ZERO/vtube-avatar-public/blob/48d091105dbe17250e8b0abc41d09d360f8a66fb/scripts/replay.py",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T18:33:24.897000Z",
+      "claim": "The program reports the largest difference it finds over the full sequence.",
+      "evidence": "The code takes the maximum of the per-sample differences and prints it as the peak relative travel in pixels.",
+      "id": "bc9889967983d31623f6",
+      "source": "https://github.com/fruly-ZERO/vtube-avatar-public/blob/48d091105dbe17250e8b0abc41d09d360f8a66fb/scripts/replay.py",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T18:33:24.897000Z",
+      "claim": "That number alone cannot tell a viewer whether a gap ever opened up between neck and hoodie.",
+      "evidence": "This is the story's own inference and it follows from the method, because the score measures relative displacement of one pair of points and not visibility. The notes also say the value reflects only local joining. A separate check found no exposed upper neck edge in either version; that concerns the top of the neck and does not contradict the sentence.",
+      "id": "2518342810207d48d1ec",
+      "source": "https://github.com/fruly-ZERO/vtube-avatar-public/blob/48d091105dbe17250e8b0abc41d09d360f8a66fb/docs/status.md",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T18:33:24.897000Z",
+      "claim": "The artist's instructions for a live check ask the performer to turn slowly from side to side and watch for the shoulders and chest moving before the head.",
+      "evidence": "The V11 steps include slow left and right head turns and watching whether shoulders and chest move ahead of the head. The story selects from a longer list without presenting it as complete.",
+      "id": "47bb68ca643304847af3",
+      "source": "https://github.com/fruly-ZERO/vtube-avatar-public/blob/48d091105dbe17250e8b0abc41d09d360f8a66fb/docs/status.md",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T18:33:24.897000Z",
+      "claim": "VTube Studio uses the angles of the performer's face to estimate how the body moves and has no direct reading of which way the performer's shoulders point.",
+      "evidence": "The notes say the same set of face angles is used to estimate torso following and that the user's real shoulder direction cannot be measured.",
+      "id": "f4d619b914ca7349716a",
+      "source": "https://github.com/fruly-ZERO/vtube-avatar-public/blob/48d091105dbe17250e8b0abc41d09d360f8a66fb/docs/status.md",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T18:33:24.897000Z",
+      "claim": "The artist has yet to verify how well the character follows a real face or how it looks on a livestream.",
+      "evidence": "The section on the scope of testing says face capture with a real person and livestream results still await verification.",
+      "id": "0a053a5c95871a5b9be5",
+      "source": "https://github.com/fruly-ZERO/vtube-avatar-public/blob/48d091105dbe17250e8b0abc41d09d360f8a66fb/README.md",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T18:33:24.897000Z",
+      "claim": "The public files leave out the artwork, the model and the local test logs.",
+      "evidence": "The introduction lists the original layered files, textures, model files and local logs as not released. The repository's file list shows only code and documents.",
+      "id": "874dfcbfa3e3e7c34126",
+      "source": "https://github.com/fruly-ZERO/vtube-avatar-public/blob/48d091105dbe17250e8b0abc41d09d360f8a66fb/README.md",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T18:33:24.897000Z",
+      "claim": "Readers can inspect how the program calculates the score, but the download alone gives them no way to repeat the comparison on this character.",
+      "evidence": "The calculation is readable in the public script, which loads both versions' model and texture files. Those files are absent, and the introduction says a clone alone cannot rebuild the character.",
+      "id": "8ced24218f88669ecae4",
+      "source": "https://github.com/fruly-ZERO/vtube-avatar-public/blob/48d091105dbe17250e8b0abc41d09d360f8a66fb/README.md",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T18:33:24.897000Z",
+      "claim": "The four entries in the source list: project status notes, release commit, project introduction and replay code, each dated 1 January 2027 UTC.",
+      "evidence": "All four addresses open and lead to the named items at the same commit. The entry titles are accurate English descriptions of Chinese-language pages or code, and the date matches the commit.",
+      "id": "b7d9db2980570c3f95ee",
+      "source": "https://github.com/fruly-ZERO/vtube-avatar-public/commit/48d091105dbe17250e8b0abc41d09d360f8a66fb",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T18:33:24.897000Z",
+      "claim": "Photo of a wooden artist's mannequin with a jointed neck and shoulders on turquoise, credited to Jernej Furman, CC BY 2.0, via Wikimedia Commons, cropped to 4:3 and labelled illustrative.",
+      "evidence": "The file page gives this title, author and licence, with a completed licence review. Comparison with the original shows a tighter 4:3 crop of the same photo. The alt text describes what is visible and the credit discloses the crop.",
+      "id": "aa47edf0b5ac0f2f7cfc",
+      "source": "https://commons.wikimedia.org/wiki/File:Wooden_mannequin_on_color_background_(53156507736).jpg",
+      "verdict": "supported"
+    }
+  ],
+  "checker": "Claude Opus 5.6",
+  "checkerEffort": "high",
   "events": [
-    "events/avatar-neck-collar-drift-test/0001-draft.json"
+    "events/avatar-neck-collar-drift-test/0001-draft.json",
+    "events/avatar-neck-collar-drift-test/0002-review.json"
   ],
   "findings": {},
   "originalDate": "2027-01-01",

@@ -1,0 +1,239 @@
+{
+  "at": "2027-01-01T13:25:34.477000Z",
+  "capturedAt": "2027-01-01T13:26:33.812264Z",
+  "claims": [
+    {
+      "claim": "LipSync 2D adds singing but struggles to keep mouths open over backing music.",
+      "evidence": "The 0.5.0 release notes lead with singing support, which the notes for earlier versions do not mention. In the shipped automatic setting, the share of vowel frames with an open mouth drops from 96.5% without music to 60.8% with music at equal level.",
+      "id": "4bbcf25d8bae200ddcd5",
+      "source": "https://github.com/Lumonopolis/lipsync-2d/blob/v0.5.0/eval/results_vocalgate_v4e_gate.json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "In a test with four singers, LipSync 2D called for an open mouth in 96.5% of vowel frames with vocals alone and 60.8% with backing music.",
+      "evidence": "The results file gives an open-vowel share of 96.5 for the clean clips and 60.8 for the clips with music at 0 dB. The model card names the four test singers.",
+      "id": "c339bdcf29c6d3522294",
+      "source": "https://github.com/Lumonopolis/lipsync-2d/blob/v0.5.0/eval/results_vocalgate_v4e_gate.json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Publication date: 2 January 2027.",
+      "evidence": "The release was published at 10:57 UTC on 1 January 2027, 11:57 in Berlin, so it precedes the planned publication day of 2 January.",
+      "id": "d034935bc1bd87ff392a",
+      "source": "https://github.com/Lumonopolis/lipsync-2d/releases/tag/v0.5.0",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Original date: 1 January 2027.",
+      "evidence": "GitHub gives 1 January 2027, 10:57 UTC, as the publication time of version 0.5.0. The date is the same in Berlin.",
+      "id": "1088c7ad5ac3195e2809",
+      "source": "https://github.com/Lumonopolis/lipsync-2d/releases/tag/v0.5.0",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Lumonopolis released LipSync 2D version 0.5.0 on 1 January with support for singing.",
+      "evidence": "The release comes from the Lumonopolis account, is dated 1 January 2027 and has singing as its first highlight.",
+      "id": "0732a0d0d3a5e9bf54ba",
+      "source": "https://github.com/Lumonopolis/lipsync-2d/releases/tag/v0.5.0",
+      "verdict": "supported"
+    },
+    {
+      "claim": "In the developer's tests, adding backing music made the animation software more likely to close a character's mouth while the singer was still holding a note.",
+      "evidence": "The rate at which the VocalGate filter wrongly closes the mouth rises from 3.45% for clean clips to 35.43% with music at 0 dB. Over the same change, the open share of vowel frames falls from 96.5% to 60.8%. Each test clip is a recording of one sung vowel.",
+      "id": "c9abba8e1d6edd661f24",
+      "source": "https://github.com/Lumonopolis/lipsync-2d/blob/v0.5.0/eval/results_vocalgate_v4e_gate.json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "LipSync 2D predicts a mouth shape every 20 milliseconds.",
+      "evidence": "The model card gives an output rate of 50 predictions a second, 20 milliseconds per frame.",
+      "id": "909f2819678a0c61a24a",
+      "source": "https://huggingface.co/Lumonopolis/lipsync-2d",
+      "verdict": "supported"
+    },
+    {
+      "claim": "With the voice alone, the software called for an open mouth in 96.5% of the frames marked as vowels.",
+      "evidence": "The clean test in the shipped automatic setting records 96.5. The project code for this score counts only frames labelled as a vowel, so silent frames are outside the denominator.",
+      "id": "71446ffc1db6e266080e",
+      "source": "https://github.com/Lumonopolis/lipsync-2d/blob/v0.5.0/eval/results_vocalgate_v4e_gate.json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "When the testers mixed in music at the same level as the voice, a difference of 0 decibels, the figure fell to 60.8%.",
+      "evidence": "The same 635 clips mixed with music at +0 dB give 60.8 in the same setting. The benchmark report describes the music as polyphonic background music held out from training.",
+      "id": "0b86293a81655e9ab8b0",
+      "source": "https://github.com/Lumonopolis/lipsync-2d/blob/v0.5.0/eval/results_vocalgate_v4e_gate.json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Both results come from the default automatic setting.",
+      "evidence": "The table row containing both figures is labelled as the shipped automatic denoise setting, which the report calls the default. The separate always-on setting gives 95.3 and 59.0.",
+      "id": "a377b841d8a0159e3848",
+      "source": "https://github.com/Lumonopolis/lipsync-2d/blob/v0.5.0/BENCHMARKS.md",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A frame could count as a success on this measure when a singer holds an \"ah\" and the face shows an \"oh\", because the mouth is still open.",
+      "evidence": "The project code for the score of this name counts, among frames labelled as vowels, any predicted shape outside the closed class. It does not require the matching vowel, so an \"oh\" for an \"ah\" counts as open.",
+      "id": "18e5874df70a4ef3af92",
+      "source": "https://github.com/Lumonopolis/lipsync-2d/blob/v0.5.0/train/train_v05_singing.py",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The figures alone say nothing about how convincing a viewer would find the performance.",
+      "evidence": "The figures compare predicted mouth shapes with labels frame by frame. The VocalSet results contain no viewer ratings.",
+      "id": "13bc9f42be0c10f2dda0",
+      "source": "https://github.com/Lumonopolis/lipsync-2d/blob/v0.5.0/BENCHMARKS.md",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The test covered 635 clips from four singers in a collection called VocalSet, and a long note can account for many frames.",
+      "evidence": "The model card lists 635 clips from two female and two male singers. They contain 225,069 frames of 20 milliseconds, so a held note of one second fills 50 frames.",
+      "id": "c813ab09a30cf0ddd9ef",
+      "source": "https://huggingface.co/Lumonopolis/lipsync-2d",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Lumonopolis kept all four voices out of training and used recordings of 14 other singers from the collection to teach the software how to follow a voice.",
+      "evidence": "The model card describes a split by singer: 14 for training, two for validation and four for testing. The training code for both the main model and VocalGate excludes the four test singers.",
+      "id": "57268d0a80653ad6e05c",
+      "source": "https://huggingface.co/Lumonopolis/lipsync-2d",
+      "verdict": "supported"
+    },
+    {
+      "claim": "For one of the four singers, the open-mouth figure went from 97.2% without accompaniment to 44.0% with it.",
+      "evidence": "The breakdown by singer gives 97.2 clean and 44.0 at 0 dB for the singer labelled female9. That is the lowest of the four results with music.",
+      "id": "83a60df068b6b26b80f0",
+      "source": "https://github.com/Lumonopolis/lipsync-2d/blob/v0.5.0/eval/results_vocalgate_v4e_gate.json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "With backing music, the mouth stayed open in 41.2% of vowel frames for breathy singing and 78.4% for belting.",
+      "evidence": "The breakdown by technique at 0 dB gives 41.2 for breathy singing and 78.4 for belting. The story does not call either an extreme.",
+      "id": "e716f9ed907ab2eeef79",
+      "source": "https://github.com/Lumonopolis/lipsync-2d/blob/v0.5.0/eval/results_vocalgate_v4e_gate.json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The test report also compares LipSync 2D with Rhubarb and pyoko, which Lumonopolis used as supplied, without training them on VocalSet.",
+      "evidence": "The report names both tools and says they were evaluated out of the box, with no training on the collection.",
+      "id": "f3274207aea1767c3573",
+      "source": "https://github.com/Lumonopolis/lipsync-2d/blob/v0.5.0/BENCHMARKS.md",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The report gives no score for either tool on the VocalSet clips with backing music.",
+      "evidence": "The Rhubarb and pyoko rows contain a dash in the column for VocalSet with music at +0 dB.",
+      "id": "358759178222b43572b0",
+      "source": "https://github.com/Lumonopolis/lipsync-2d/blob/v0.5.0/BENCHMARKS.md",
+      "verdict": "supported"
+    },
+    {
+      "claim": "An animated singer who moves their lips through an instrumental break can look as if they're singing the guitar part. A filter called VocalGate tries to prevent that.",
+      "evidence": "The model card says VocalGate suppresses mouth movement caused by instrumental music while preserving singing. The guitar is an illustration of that effect.",
+      "id": "3c2ed7b1616866afdb7e",
+      "source": "https://huggingface.co/Lumonopolis/lipsync-2d",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Lumonopolis says the filter can also keep the mouth closed during quiet singing behind the music.",
+      "evidence": "The limitations section says quiet or breathy female singing buried under music at +0 dB can remain partly gated.",
+      "id": "36e5e3313d453064ebdd",
+      "source": "https://huggingface.co/Lumonopolis/lipsync-2d",
+      "verdict": "supported"
+    },
+    {
+      "claim": "For a clean recording of the voice alone, Lumonopolis recommends switching noise reduction off.",
+      "evidence": "The model card tells users to turn the denoise option off for clean, unaccompanied takes.",
+      "id": "8340a5ee5953f25c2edf",
+      "source": "https://huggingface.co/Lumonopolis/lipsync-2d",
+      "verdict": "supported"
+    },
+    {
+      "claim": "From a Synthesizer V 2 project, LipSync 2D can read a musician's instructions for how far to open the mouth.",
+      "evidence": "The README lists mouthOpening among the Synthesizer V 2 lanes it imports. The tagged import code reads that lane on a scale from 0 to 1 and uses it to adjust the mouth-opening curve.",
+      "id": "da800c8c5a181cf2e6fc",
+      "source": "https://github.com/Lumonopolis/lipsync-2d/blob/v0.5.0/README.md",
+      "verdict": "supported"
+    },
+    {
+      "claim": "From an OpenUtau project, LipSync 2D reads changes in pitch and loudness but no instructions for mouth opening.",
+      "evidence": "The linked lines pass on loudness and pitch curves, fill mouth opening with a neutral 0.5 and mark it as absent. The README also lists no mouth-opening lane for OpenUtau. Breathiness, tension and voicing are read too, which the sentence does not deny.",
+      "id": "0079e9c89e2e6da0e2c6",
+      "source": "https://github.com/Lumonopolis/lipsync-2d/blob/v0.5.0/python/lipsync_2d/performance.py#L1141-L1154",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The new release can turn cues from either project into movements for a character in Live2D or Blender.",
+      "evidence": "The release notes list Live2D motion files and Blender animation curves as outputs for both score formats. The export code works on the same performance data whichever format it came from.",
+      "id": "60f6d24a304e6ffc8975",
+      "source": "https://github.com/Lumonopolis/lipsync-2d/releases/tag/v0.5.0",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The VocalSet figures cover only what the software could work out from the sound.",
+      "evidence": "VocalSet supplies audio recordings, and the evaluation predicts mouth shapes from that audio. Score import is a separate route that uses no audio inference.",
+      "id": "d543f3fdb82358798058",
+      "source": "https://github.com/Lumonopolis/lipsync-2d/blob/v0.5.0/BENCHMARKS.md",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Source list: LipSync 2D v0.5.0 release notes, 1 January 2027.",
+      "evidence": "GitHub gives 1 January 2027, 10:57 UTC.",
+      "id": "6dea0604c338702a9e53",
+      "source": "https://github.com/Lumonopolis/lipsync-2d/releases/tag/v0.5.0",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Source list: LipSync 2D benchmarks, architecture and verification, 31 December 2026 (UTC).",
+      "evidence": "The last commit to the tagged file is dated 31 December 2026, 23:21 UTC.",
+      "id": "a706dfdbc0853436b5dd",
+      "source": "https://github.com/Lumonopolis/lipsync-2d/blob/v0.5.0/BENCHMARKS.md",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Source list: VocalGate v4e test results, 31 December 2026 (UTC).",
+      "evidence": "The last commit to the tagged file is dated 31 December 2026, 21:23 UTC.",
+      "id": "216381d203cd51a22d85",
+      "source": "https://github.com/Lumonopolis/lipsync-2d/blob/v0.5.0/eval/results_vocalgate_v4e_gate.json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Source list: LipSync 2D v0.5.0 model card, 1 January 2027.",
+      "evidence": "The Hugging Face commit for version 0.5.0 is dated 1 January 2027, 10:55 UTC. Its text matches the model card in the tagged release.",
+      "id": "bc09c859750696e884d4",
+      "source": "https://huggingface.co/Lumonopolis/lipsync-2d",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Source list: LipSync 2D v0.5.0 README, 1 January 2027.",
+      "evidence": "The last commit to the tagged README is dated 1 January 2027, 10:55 UTC.",
+      "id": "da34e95311b2e8338deb",
+      "source": "https://github.com/Lumonopolis/lipsync-2d/blob/v0.5.0/README.md",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Source list: LipSync 2D v0.5.0 OpenUtau import code, 1 January 2027.",
+      "evidence": "The last commit to the tagged file was made on 1 January 2027 at 10:47 UTC, and the file was released the same day.",
+      "id": "dc338ada5b3dc582c8cc",
+      "source": "https://github.com/Lumonopolis/lipsync-2d/blob/v0.5.0/python/lipsync_2d/performance.py#L1141-L1154",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The photo shows black headphones hanging from a studio microphone behind a pop filter in blue and pink light. Credit: WillSpirit SBLN (willspirit), Headphone Microphone Madrid, CC0 1.0, via Wikimedia Commons. Cropped and converted to WebP.",
+      "evidence": "The story image is the same photograph as the Commons original, and the description fits. Commons lists that author, title and CC0 1.0. The original measures 5860 by 3820 pixels and the story version 1800 by 1350 in WebP.",
+      "id": "c02ba1d40d232207e67a",
+      "source": "https://commons.wikimedia.org/wiki/File:Headphone_Microphone_Madrid_(Unsplash).jpg",
+      "verdict": "supported"
+    }
+  ],
+  "decision": "PASS",
+  "effort": "high",
+  "kind": "review",
+  "model": "Claude Opus 5.6",
+  "publicMarkdownSHA256": "081c944685ac5006493766fd98716bee2a2084719d6f3181df9e4d7e2cfd6ea5",
+  "retractions": {},
+  "role": "Checker",
+  "story": "lipsync-2d-singing-backing-music",
+  "terms": "CC BY 4.0 for original editorial text and data. Third-party quotations retain their original rights."
+}

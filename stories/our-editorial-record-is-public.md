@@ -54,4 +54,6 @@ Uncanny News licenses its own editorial text and original data in the repository
 
 *Correction, 3 December 2026 (second). The summary said that in the desk's own runs on 28 November, signatures and hashes verified and upgraded copies of the timestamp proofs reached Bitcoin. Readers see that summary on pages where the desk's run logs are not described, so it now states only what the public record itself shows: the manifest's 893 file hashes and the later index that lists main-58 in block 977,933. The desk's run results are given, with their limits, in the body.*
 
+*Correction, 2 January 2027. We changed the lead image’s alt text from “An open archive drawer containing folders in blue pixels” to “An open archive drawer in blue pixels” because individual folders are indistinct in the pixel illustration.*
+
 *This post was written with AI. Its claims were checked against the linked sources. The results of the desk's own verification runs were checked against the desk's run logs, which this post does not link. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

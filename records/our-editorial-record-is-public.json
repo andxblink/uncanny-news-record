@@ -1906,7 +1906,8 @@
     "events/our-editorial-record-is-public/0012-review.json",
     "events/our-editorial-record-is-public/0013-rewrite.json",
     "events/our-editorial-record-is-public/0014-review.json",
-    "events/our-editorial-record-is-public/0015-amendment-live.json"
+    "events/our-editorial-record-is-public/0015-amendment-live.json",
+    "events/our-editorial-record-is-public/0016-rewrite.json"
   ],
   "findings": {
     "03302f6aebae2192a20a": {
@@ -2017,9 +2018,9 @@
   "originalDate": "2026-11-28",
   "publishedDate": "2026-11-28",
   "sources": [
-    "https://github.com/andxblink/uncanny-news-record/tree/1b615d47699131e7aecb4c3f08b2e8dae190bba2",
-    "https://github.com/andxblink/uncanny-news-record/blob/14ac70afaaf72385285b6cf4864df7d9c0d7a8c0/timestamps/index.json"
+    "https://uncanny.news/legal/ai-disclosure/",
+    "https://github.com/andxblink/uncanny-news-record/tree/1b615d47699131e7aecb4c3f08b2e8dae190bba2"
   ],
-  "writer": "Claude Opus 5.5",
-  "writerEffort": "medium"
+  "writer": "GPT-6.3 Astra",
+  "writerEffort": "high"
 }

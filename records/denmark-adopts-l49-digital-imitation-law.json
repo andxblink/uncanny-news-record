@@ -955,7 +955,8 @@
     "events/denmark-adopts-l49-digital-imitation-law/0005-rewrite.json",
     "events/denmark-adopts-l49-digital-imitation-law/0006-review.json",
     "events/denmark-adopts-l49-digital-imitation-law/0007-rewrite.json",
-    "events/denmark-adopts-l49-digital-imitation-law/0008-review.json"
+    "events/denmark-adopts-l49-digital-imitation-law/0008-review.json",
+    "events/denmark-adopts-l49-digital-imitation-law/0009-rewrite.json"
   ],
   "findings": {
     "5a51ca68c0bbfc6a0bf8": {
@@ -963,6 +964,8 @@
       "evidence": "The lengths, the within-period condition and the first-event rule match section 65 a(2) to (4). But 'that year' has no stated year to point to except the year of the performance, named two sentences earlier. The act counts the 70 or 50 years from the end of the year of the first publication or making public. The note should name that year.",
       "flaggedAt": "2026-12-31T06:18:13.776000Z",
       "id": "5a51ca68c0bbfc6a0bf8",
+      "rewrite": "events/denmark-adopts-l49-digital-imitation-law/0009-rewrite.json",
+      "rewrittenAt": "2026-12-31T06:19:24.464000Z",
       "source": "https://www.retsinformation.dk/eli/lta/2026/1302/pdf",
       "verdict": "partly"
     },
@@ -971,6 +974,8 @@
       "evidence": "The first two sentences and both lengths match the act. In the third, 'that year' reads back to the only year the paragraph names, the year of the performance. Section 65 a(3) and (4) instead count from the end of the year in which the first publication or making public took place. For a recording released decades after the performance, the two readings differ by decades. Naming the year of that first event would settle it.",
       "flaggedAt": "2026-12-31T06:18:13.776000Z",
       "id": "7897b2f25056c40d37e6",
+      "rewrite": "events/denmark-adopts-l49-digital-imitation-law/0009-rewrite.json",
+      "rewrittenAt": "2026-12-31T06:19:24.464000Z",
       "source": "https://www.retsinformation.dk/eli/lta/2026/1302/pdf",
       "verdict": "partly"
     }
@@ -982,12 +987,8 @@
   "originalDate": "2026-12-03",
   "publishedDate": "2026-12-10",
   "sources": [
-    "https://www.retsinformation.dk/eli/lta/2026/1302/pdf",
     "https://www.retsinformation.dk/eli/lta/2026/1302",
-    "https://www.ft.dk/ripdf/samling/20261/lovforslag/l49/20261_l49_som_vedtaget.pdf",
-    "https://www.ft.dk/ripdf/samling/20261/lovforslag/l49/20261_l49_som_fremsat.pdf",
-    "https://oda.ft.dk/api/Sag(106034)?$expand=Sagsstatus,Sagstrin",
-    "https://kum.dk/aktuelt/nyheder/bill-on-protection-against-deepfakes-and-digital-imitations-has-been-passed"
+    "https://www.retsinformation.dk/eli/lta/2026/1302/pdf"
   ],
   "writer": "GPT-6.3 Astra",
   "writerEffort": "high"

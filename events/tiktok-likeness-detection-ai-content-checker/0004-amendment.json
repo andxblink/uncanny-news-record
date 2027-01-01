@@ -1,0 +1,28 @@
+{
+  "at": "2026-12-31T06:03:13.339000Z",
+  "capturedAt": "2026-12-31T06:06:22.250198Z",
+  "changes": [
+    {
+      "after": "The second tool sits in TikTok's Tools & Guides section. Its [own page](https://www.tiktok.com/safety/en/tools-and-guides/ai-content-identification) says it checks whether audio, an image or a video was generated or edited with TikTok AI, and that it can be used without an account. It looks for two signals: C2PA Content Credentials, a metadata standard that TikTok adopted in 2024, and VeraDura, TikTok's proprietary invisible watermark, which the company says is more durable and harder to remove.\n",
+      "before": "The second tool sits in TikTok's Transparency Centre. Its [own page](https://www.tiktok.com/safety/en/transparency/ai-content-identification) says it checks whether audio, an image or a video was generated or edited with TikTok AI, and that it can be used without an account. It looks for two signals: C2PA Content Credentials, a metadata standard that TikTok adopted in 2024, and VeraDura, TikTok's proprietary invisible watermark, which the company says is more durable and harder to remove.\n",
+      "field": "Article text"
+    },
+    {
+      "after": "- [TikTok: Identifying content made with TikTok AI](https://www.tiktok.com/safety/en/tools-and-guides/ai-content-identification), accessed 27 November 2026\n",
+      "before": "- [TikTok: Identifying content made with TikTok AI](https://www.tiktok.com/safety/en/transparency/ai-content-identification), accessed 27 November 2026\n",
+      "field": "Article text"
+    },
+    {
+      "after": "*Correction, 1 January 2027. A page linked in this story has moved on its publisher's site. The link now goes to the new address. The text now names the section where the page sits. Details in the [revision history](#revision-history).*\n\n",
+      "before": "",
+      "field": "Article text"
+    }
+  ],
+  "effort": "high",
+  "kind": "amendment",
+  "model": "GPT-6.3 Astra",
+  "parentRelease": "main-149",
+  "role": "Writer",
+  "story": "tiktok-likeness-detection-ai-content-checker",
+  "terms": "CC BY 4.0 for original editorial text and data. Third-party quotations retain their original rights."
+}

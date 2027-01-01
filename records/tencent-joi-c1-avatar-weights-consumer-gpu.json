@@ -399,6 +399,414 @@
       "id": "a6c5e03602ac68286796",
       "source": "https://commons.wikimedia.org/wiki/File:Asus_Strix_RTX_4090_operational.jpg",
       "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-30T06:21:30.242000Z",
+      "claim": "Tencent says its talking avatar runs on a home PC with one gaming graphics card",
+      "evidence": "The card's heading promises real-time avatars on a single consumer GPU, and the setup is for Windows or Linux PCs. The claim is attributed to Tencent. 'Gaming' is the story's word; Nvidia sells the RTX 4090 and the RTX 50 series as gaming cards.",
+      "id": "d03ac34dc38e133ec935",
+      "source": "https://huggingface.co/tencent/Joi-C1-Avatar",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-30T06:21:30.242000Z",
+      "claim": "Joi C1-Avatar turns one portrait and a voice recording into video on a home PC, the company says. Its licence excludes the EU, UK, South Korea and USA.",
+      "evidence": "The card shows a local command and a local studio that take a portrait and a speech file and return a video. It also says the H3 agreement leaves out the EU, UK, Republic of Korea and US.",
+      "id": "c2f68566806d71145a3e",
+      "source": "https://huggingface.co/tencent/Joi-C1-Avatar",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-30T06:21:30.242000Z",
+      "claim": "Publication date 2 January 2027",
+      "evidence": "Taken as the planned Berlin release day. It lies after every source date used in the story.",
+      "id": "c5145b5b1ac06e2acbd0",
+      "source": "https://huggingface.co/tencent/Joi-C1-Avatar/commits/main",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-30T06:21:30.242000Z",
+      "claim": "Original date 29 December 2026",
+      "evidence": "The commit that adds the trained weights is dated 29 December 2026, 12:25 UTC.",
+      "id": "1bdfdf87fbc4b022920b",
+      "source": "https://huggingface.co/tencent/Joi-C1-Avatar/commits/main",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-30T06:21:30.242000Z",
+      "claim": "One portrait and one voice recording are enough for a moving, speaking face",
+      "evidence": "The example command needs only an image and an audio file. Motion prompts are described as optional.",
+      "id": "e3fefcc670bdcff06853",
+      "source": "https://huggingface.co/tencent/Joi-C1-Avatar",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-30T06:21:30.242000Z",
+      "claim": "Tencent says a home computer can make the video live, without a company's online service",
+      "evidence": "The card claims real-time streaming and live sessions on one consumer card, with the studio and live player served from the user's own computer. The cloud service is a separate product that is not out yet. The sentence is marked as Tencent's claim.",
+      "id": "d869e1745d5d5d46485d",
+      "source": "https://huggingface.co/tencent/Joi-C1-Avatar",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-30T06:21:30.242000Z",
+      "claim": "Tencent has put the software for this, Joi C1-Avatar, online for download",
+      "evidence": "The page offers the weights without an access gate, and the code is in a public repository that can be copied freely.",
+      "id": "daed9937fd6018326978",
+      "source": "https://huggingface.co/tencent/Joi-C1-Avatar",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-30T06:21:30.242000Z",
+      "claim": "The model card asks for an Nvidia RTX 4090 graphics card, or one from the RTX 50 series with at least 16 gigabytes of its own memory",
+      "evidence": "The card names the RTX 4090 with 24 GB and RTX 50-series cards with 16 GB or more. Support for less memory is on its to-do list.",
+      "id": "9d2e4eca57135c5142f2",
+      "source": "https://huggingface.co/tencent/Joi-C1-Avatar",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-30T06:21:30.242000Z",
+      "claim": "Tencent calls these consumer cards, and they are sold for gaming PCs.",
+      "evidence": "This replaces the earlier wording that called them all high-end. Tencent's card says 'consumer GPUs' for exactly this range. Nvidia presents the whole RTX 50 series, including the RTX 5060 Ti with 16 GB, to gamers and creators, and titles its RTX 4090 page as graphics cards for gaming. The sentence no longer makes a claim about price or class.",
+      "id": "d65d6fa92dbec822a363",
+      "source": "https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-30T06:21:30.242000Z",
+      "claim": "Portraits, recordings and finished videos are stored on the user's machine, but an optional helper for spoken chat also sends data out.",
+      "evidence": "The security policy says these files are stored locally, also for the assistant. The sentence now adds the exception that was missing. In the main program's code we saw web addresses only for fetching model files and for references, none that receives user media.",
+      "id": "ec739a1f00abbc419688",
+      "source": "https://github.com/Tencent/Joi-C1-Avatar/blob/main/SECURITY.md",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-30T06:21:30.242000Z",
+      "claim": "Once a key for DeepSeek's online service is set, uploading a portrait to the helper also sends a copy to DeepSeek, to have the picture described",
+      "evidence": "The upload handler calls the describe function automatically whenever a DeepSeek client exists, which needs a key. The function sends the picture, normally reduced in size, to api.deepseek.com and asks for a description. If the key is entered after the upload, the picture can be sent then. Without a key nothing is sent.",
+      "id": "433f20cfb96c2af254f5",
+      "source": "https://github.com/Tencent/Joi-C1-Avatar/blob/main/assistant/avatar_lite/deepseek.py",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-30T06:21:30.242000Z",
+      "claim": "What the user says goes to DeepSeek as text, and as a sound recording when it is not recognised on the user's own machine",
+      "evidence": "Recognised speech is passed as text to the DeepSeek chat model. The recording itself is posted to DeepSeek's speech service when local recognition is switched off, not ready or fails in automatic mode, and always in the separate browser version. The condition in the sentence covers all these cases. The helper can also send screenshots, but only when its screen view or desktop control is used, and screen view is off by default. The story does not say its list is complete, so leaving this out does not mislead.",
+      "id": "7900d6307aadcba5eed6",
+      "source": "https://github.com/Tencent/Joi-C1-Avatar/blob/main/assistant/avatar_lite/app.py",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-30T06:21:30.242000Z",
+      "claim": "The news site AI Matter dates the release to 22 December",
+      "evidence": "The article of 30 December 2026 says Tencent put the model on Hugging Face and GitHub on 22 December.",
+      "id": "5e762bdd859a633fd77e",
+      "source": "https://aimatter.in/2026/12/30/tencent-says-its-downloadable-avatar-model-runs-on-one/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-30T06:21:30.242000Z",
+      "claim": "The file histories show that only near-empty pages were created on 22 December",
+      "evidence": "The first Hugging Face commit of that day holds one settings file. The first GitHub commit holds a README of 13 bytes. The GitHub history was read from a copy of the repository and GitHub's public interface, because the web page refused the request.",
+      "id": "f0bce8b8e5cddcb616ca",
+      "source": "https://huggingface.co/tencent/Joi-C1-Avatar/commits/main",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-30T06:21:30.242000Z",
+      "claim": "The program code followed on 28 December",
+      "evidence": "The commit named as the initial public release of the Turbo version is dated 28 December 2026, 13:58 UTC. Nothing lies between it and the first commit of 22 December. Read from a copy of the repository, because the history page refused the request.",
+      "id": "326a2b5423c34ced7bf7",
+      "source": "https://github.com/Tencent/Joi-C1-Avatar/commits/main",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-30T06:21:30.242000Z",
+      "claim": "The trained model itself followed on 29 December",
+      "evidence": "The commit named as the initial public release of the Turbo weights is dated 29 December 2026.",
+      "id": "fee0e05633b8e6bf5d1c",
+      "source": "https://huggingface.co/tencent/Joi-C1-Avatar/commits/main",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-30T06:21:30.242000Z",
+      "claim": "The download animates speech that comes from a recording or from other software",
+      "evidence": "The card describes video driven by a speech file or live speech. The paper says speech is made by a separate text-to-speech program.",
+      "id": "751127fb32929f4fc578",
+      "source": "https://huggingface.co/tencent/Joi-C1-Avatar",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-30T06:21:30.242000Z",
+      "claim": "Tencent's own conversation model is promised in its paper",
+      "evidence": "The abstract says the authors will release the Turbo code and weights along with the Joi C1-Interaction model.",
+      "id": "c6fb92c39672f1b60dac",
+      "source": "https://arxiv.org/abs/2612.35768v2",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-30T06:21:30.242000Z",
+      "claim": "We did not find the conversation model online on 30 December",
+      "evidence": "Our own search on 30 December agrees: Hugging Face lists only the avatar model under this name, the expected GitHub and ModelScope pages do not exist, Tencent's newest entries do not include it, and a web search found no release.",
+      "id": "2e2805ab62518e99a0e2",
+      "source": "https://huggingface.co/tencent/Joi-C1-Avatar",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-30T06:21:30.242000Z",
+      "claim": "An optional helper program can connect the face to DeepSeek's AI for spoken chat",
+      "evidence": "The guide describes a separate voice assistant that uses a DeepSeek key for replies and speech and connects to the Joi video service.",
+      "id": "df23cbcd0cd5e03587c1",
+      "source": "https://github.com/Tencent/Joi-C1-Avatar/blob/main/assistant/README_en.md",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-30T06:21:30.242000Z",
+      "claim": "A \"Standard\" version for data-centre graphics cards, with a 720p picture, is marked \"Coming soon\"",
+      "evidence": "This replaces the earlier 'larger version'. The table lists the Standard version for one H800, H100 or H200, going from 360p to 720p, with the status 'Coming soon'. The download already has an optional 720p mode for the RTX 5090, which the sentence does not deny.",
+      "id": "e003027b143d1adfee5f",
+      "source": "https://huggingface.co/tencent/Joi-C1-Avatar",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-30T06:21:30.242000Z",
+      "claim": "A cloud service is marked \"Coming soon\"",
+      "evidence": "The table lists 'Joi C1-Avatar Pro' as a cloud service with the status 'Coming soon'.",
+      "id": "223c031242a59ad8bf6b",
+      "source": "https://huggingface.co/tencent/Joi-C1-Avatar",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-30T06:21:30.242000Z",
+      "claim": "The model card gives a speed of 29 frames per second, for a 540p picture",
+      "evidence": "The table gives 29 fps for the Turbo version on one RTX 4090 or RTX 50-series card, going from 360p to 540p.",
+      "id": "3b619942650bbf546809",
+      "source": "https://huggingface.co/tencent/Joi-C1-Avatar",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-30T06:21:30.242000Z",
+      "claim": "The paper gives 25 frames per second on one RTX 4090, for a 540p picture",
+      "evidence": "The abstract states 25 FPS at 540p on a single RTX 4090.",
+      "id": "34c20a84045a20537954",
+      "source": "https://arxiv.org/abs/2612.35768v2",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-30T06:21:30.242000Z",
+      "claim": "Both figures are Tencent's",
+      "evidence": "The card is Tencent's own page, and the paper names Tencent as the authors' affiliation.",
+      "id": "e5b6fa862cf05cac21f9",
+      "source": "https://arxiv.org/pdf/2612.35768v2",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-30T06:21:30.242000Z",
+      "claim": "540p has half as many lines as Full HD",
+      "evidence": "Full HD has 1,080 lines, and 540 is half of that. The card gives the output as 540p.",
+      "id": "1fa6191176d5cef1b7ee",
+      "source": "https://huggingface.co/tencent/Joi-C1-Avatar",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-30T06:21:30.242000Z",
+      "claim": "The paper, a preprint, also compares quality",
+      "evidence": "It is an arXiv technical report. Tables 5 and 6 compare systems on two StreamEval tests.",
+      "id": "8ccc7519cfa4453c09a7",
+      "source": "https://arxiv.org/pdf/2612.35768v2",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-30T06:21:30.242000Z",
+      "claim": "Joi's scores come from a bigger setup with two data-centre graphics cards, not from the home version",
+      "evidence": "Section 7.1.1 says Joi was run on two H800 cards, with 360p video enlarged to 1080p by a second program. The home version runs on one consumer card. The sentence now names Joi's scores only.",
+      "id": "99dbc0445f3eec7d4f2c",
+      "source": "https://arxiv.org/pdf/2612.35768v2",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-30T06:21:30.242000Z",
+      "claim": "In the conversation test, Tencent's average over five measures was 84.20 for Joi, 86.45 for Vidu S3-Avatar and 86.65 for Tavus CVI Full",
+      "evidence": "Table 5 of Tencent's paper lists exactly these Quality-Overall values and explains them as an equal-weight average. Recalculating from the five columns gives the same figures. The Tavus average is the public ranking's own number, repeated in Tencent's table; the next paragraph of the story says where the Tavus figures come from.",
+      "id": "56581f8dbd07617b58fc",
+      "source": "https://arxiv.org/pdf/2612.35768v2",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-30T06:21:30.242000Z",
+      "claim": "Joi passes Tavus only through five bonus points for accepting custom faces",
+      "evidence": "Systems that accept custom avatars get 5 points, fixed-avatar systems none. That turns 84.20 against 86.65 into 89.20 against 86.65.",
+      "id": "b58f83470048a8022aa2",
+      "source": "https://arxiv.org/pdf/2612.35768v2",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-30T06:21:30.242000Z",
+      "claim": "Joi stays behind Vidu",
+      "evidence": "Vidu S3-Avatar gets the same bonus and reaches 91.45 against 89.20. It is also ahead without the bonus.",
+      "id": "a8ac5f69720feefe1b67",
+      "source": "https://arxiv.org/pdf/2612.35768v2",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-30T06:21:30.242000Z",
+      "claim": "Tencent itself scored Joi, and Vidu on four of the five measures. The Tavus figures come from a public ranking.",
+      "evidence": "The note to Table 5 says all five Joi scores and the first four Vidu scores come from the authors' own evaluation, and that only Vidu's sound-and-picture sync score is taken from the StreamEval ranking. Scores of the other 14 models, Tavus among them, are cited from that ranking. The ranking's own site data shows the same Tavus values.",
+      "id": "bfa23e91ac74ff7280cf",
+      "source": "https://arxiv.org/pdf/2612.35768v2",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-30T06:21:30.242000Z",
+      "claim": "The paper says scores from different test runs serve \"for summary comparison only\"",
+      "evidence": "The words are in the note to Table 5, which says evaluation batches were not paired session by session.",
+      "id": "f98d0a4d0cdae2d60108",
+      "source": "https://arxiv.org/pdf/2612.35768v2",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-30T06:21:30.242000Z",
+      "claim": "We found no number of test clips for this comparison",
+      "evidence": "Read through the whole paper. Counts are given for the separate speech tests, none for the two avatar tests.",
+      "id": "0a28b940ab82644d2fe4",
+      "source": "https://arxiv.org/pdf/2612.35768v2",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-30T06:21:30.242000Z",
+      "claim": "We found no test in which people judged the videos",
+      "evidence": "No user study or viewer ratings appear in the paper. People are mentioned only for spot checks of training footage.",
+      "id": "e2f5c7a926b511852330",
+      "source": "https://arxiv.org/pdf/2612.35768v2",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-30T06:21:30.242000Z",
+      "claim": "The main model builds on MiniMax's video model H3 and carries MiniMax's licence",
+      "evidence": "The supplied licence says the model was developed from MiniMax H3 and is licensed under the H3 community agreement. Smaller parts carry other licences, so limiting the sentence to the main model is right.",
+      "id": "2746a44e81d987dc1216",
+      "source": "https://huggingface.co/tencent/Joi-C1-Avatar/blob/main/LICENSE",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-30T06:21:30.242000Z",
+      "claim": "It excludes \"the European Union, the United Kingdom, the Republic of Korea and the United States of America\"",
+      "evidence": "Word for word the definition of 'Excluded Territories'.",
+      "id": "d81dc1ca790718453d49",
+      "source": "https://huggingface.co/tencent/Joi-C1-Avatar/blob/main/LICENSE",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-30T06:21:30.242000Z",
+      "claim": "Users may not \"use, reproduce, modify, distribute, or display\" the model \"or any of their Outputs\" there",
+      "evidence": "Section V.4 bars exactly these acts for the H3 works, which include derived models, and their outputs outside the permitted territory.",
+      "id": "f99df0f1502f5c89467e",
+      "source": "https://huggingface.co/tencent/Joi-C1-Avatar/blob/main/LICENSE",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-30T06:21:30.242000Z",
+      "claim": "The finished videos are covered too",
+      "evidence": "'Output' is defined as any result of using H3 or a model derived from it, and Section V.4 names outputs.",
+      "id": "21ff611529f326b04ea6",
+      "source": "https://huggingface.co/tencent/Joi-C1-Avatar/blob/main/LICENSE",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-30T06:21:30.242000Z",
+      "claim": "Ant Group's Duo 1.2, another downloadable avatar, has the same exclusions",
+      "evidence": "The live story says the licence of the Duo files leaves out the EU, the UK, South Korea and the United States, videos included, and that the terms come from MiniMax.",
+      "id": "570bb46add2c2c87f62e",
+      "source": "https://uncanny.news/stories/ant-duo-1-2-avatar-listens-while-speaking/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-30T06:21:30.242000Z",
+      "claim": "The licence bans using it \"to impersonate another person without that person's consent, authorization, or lawful right to do so\"",
+      "evidence": "Word for word item 13 of the acceptable use policy, which is part of the supplied licence.",
+      "id": "1aedba74f74fc11d5409",
+      "source": "https://huggingface.co/tencent/Joi-C1-Avatar/blob/main/LICENSE",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-30T06:21:30.242000Z",
+      "claim": "Nor may content be spread publicly \"without clearly and prominently disclosing\" that it is machine-generated",
+      "evidence": "Item 12 of the policy bars spreading generated content in any public setting without such disclosure. The quoted words match.",
+      "id": "915c52df796bec82d161",
+      "source": "https://huggingface.co/tencent/Joi-C1-Avatar/blob/main/LICENSE",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-30T06:21:30.242000Z",
+      "claim": "Tencent's card adds: \"Use portraits and speech with permission and clearly label generated media.\"",
+      "evidence": "This is the last sentence of the card, word for word.",
+      "id": "e513fb76450921cdc11c",
+      "source": "https://huggingface.co/tencent/Joi-C1-Avatar",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-30T06:21:30.242000Z",
+      "claim": "These are rules that users accept",
+      "evidence": "The agreement says that using, running or distributing any part of the model counts as acceptance.",
+      "id": "2d54831ce7b82efffe35",
+      "source": "https://huggingface.co/tencent/Joi-C1-Avatar/blob/main/LICENSE",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-30T06:21:30.242000Z",
+      "claim": "In the card, code and paper we found no mention of a consent check or a visible watermark",
+      "evidence": "A search of the whole repository in English and Chinese, the card and the paper found neither. The studio shows a line asking for media the user has permission to use, which is a notice and not a check.",
+      "id": "c798671e79ad16d079a3",
+      "source": "https://github.com/Tencent/Joi-C1-Avatar",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-30T06:21:30.242000Z",
+      "claim": "The code writes a note into the video file's data: \"AI-generated video | Joi Avatar | Powered by MiniMax H3\"",
+      "evidence": "The program sets this exact text as the comment field of the MP4 file. The live streaming service sets the same text.",
+      "id": "1313430dd57372d3a35c",
+      "source": "https://github.com/Tencent/Joi-C1-Avatar/blob/main/scripts/run_realtime_loop.py",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-30T06:21:30.242000Z",
+      "claim": "The note is not part of the picture, so someone simply watching would not see it",
+      "evidence": "The text is set as file metadata. No code draws it onto the frames.",
+      "id": "ab7d47461b75157a3819",
+      "source": "https://github.com/Tencent/Joi-C1-Avatar/blob/main/scripts/run_realtime_loop.py",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-30T06:21:30.242000Z",
+      "claim": "We found no independent test of the speed or quality",
+      "evidence": "AI Matter also says no independent lab has published a review. Our own web search on 30 December found only articles repeating Tencent's figures.",
+      "id": "4024982b500253fd2c1e",
+      "source": "https://aimatter.in/2026/12/30/tencent-says-its-downloadable-avatar-model-runs-on-one/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-30T06:21:30.242000Z",
+      "claim": "On 30 December the model's page said downloads \"are not tracked\"",
+      "evidence": "The page reads 'Downloads are not tracked for this model.'",
+      "id": "52c6ab55df98d7ff6598",
+      "source": "https://huggingface.co/tencent/Joi-C1-Avatar",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-30T06:21:30.242000Z",
+      "claim": "The Sources list with publishers, titles and dates",
+      "evidence": "The links lead to the pages named. The paper's title, version 2 and 28 December 2026 match, as do the licence date of 2 August 2026, the AI Matter title and date, and the ranges of the two file histories. The GitHub history page refused our request, so its range was confirmed from a copy of the repository.",
+      "id": "7d8f25e6d870d757d8ca",
+      "source": "https://arxiv.org/abs/2612.35768v2",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-30T06:21:30.242000Z",
+      "claim": "Photo of a large graphics card with pink and green lighting inside a dark desktop computer, credited to Benlisquare, CC BY-SA 4.0, via Wikimedia Commons",
+      "evidence": "The file page names Benlisquare as author, offers CC BY-SA 4.0 and says the photo shows an RTX 4090 running in a home-built computer. The picture used has the same 4:3 frame at a smaller size, so no crop note is needed. The alt text matches what is seen.",
+      "id": "a6c5e03602ac68286796",
+      "source": "https://commons.wikimedia.org/wiki/File:Asus_Strix_RTX_4090_operational.jpg",
+      "verdict": "supported"
     }
   ],
   "checker": "Claude Opus 5.6",
@@ -406,7 +814,8 @@
   "events": [
     "events/tencent-joi-c1-avatar-weights-consumer-gpu/0001-draft.json",
     "events/tencent-joi-c1-avatar-weights-consumer-gpu/0002-review.json",
-    "events/tencent-joi-c1-avatar-weights-consumer-gpu/0003-rewrite.json"
+    "events/tencent-joi-c1-avatar-weights-consumer-gpu/0003-rewrite.json",
+    "events/tencent-joi-c1-avatar-weights-consumer-gpu/0004-review.json"
   ],
   "findings": {
     "d65d6fa92dbec822a363": {

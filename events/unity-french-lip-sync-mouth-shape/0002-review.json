@@ -1,0 +1,232 @@
+{
+  "at": "2027-01-01T18:35:16.721000Z",
+  "capturedAt": "2027-01-01T18:36:27.699526Z",
+  "claims": [
+    {
+      "claim": "A French lip-sync add-on for Unity gives two sounds in ‘montagne’ one mouth shape",
+      "evidence": "The notes describe French configuration files for a Unity lip-sync tool and say N covers both the nasal vowel and the gn consonant. The dictionary entry for the word contains N twice and the mapping file sends N to one shape, U.",
+      "id": "655fcca9940c76dcd957",
+      "source": "https://github.com/jopango/LipSyncPro-French-Unity/blob/9f70f159cdc46fe1fd3b7c2bc01a82735c94c230/README.md",
+      "verdict": "supported"
+    },
+    {
+      "claim": "An unofficial LipSync Pro add-on assigns rounded lips to the French consonant written ‘gn’ because it shares a dictionary symbol with a vowel.",
+      "evidence": "The notes call the add-on unofficial and list, as a known limitation, that the shared symbol N makes gn appear with a rounded mouth.",
+      "id": "3f395c6510f249f1b63a",
+      "source": "https://github.com/jopango/LipSyncPro-French-Unity/blob/9f70f159cdc46fe1fd3b7c2bc01a82735c94c230/README.md",
+      "verdict": "supported"
+    },
+    {
+      "claim": "2 January 2027",
+      "evidence": "Planned Berlin release day, taken as given. It is the day after the files were posted.",
+      "id": "757505d8d6e2eb7564e0",
+      "source": "https://github.com/jopango/LipSyncPro-French-Unity/commit/9f70f159cdc46fe1fd3b7c2bc01a82735c94c230",
+      "verdict": "supported"
+    },
+    {
+      "claim": "1 January 2027",
+      "evidence": "The commit holding the files is dated 1 January 2027, 16:18 at UTC+1. The repository was created the same day.",
+      "id": "c2c413fa704a357d0cdd",
+      "source": "https://github.com/jopango/LipSyncPro-French-Unity/commit/9f70f159cdc46fe1fd3b7c2bc01a82735c94c230",
+      "verdict": "supported"
+    },
+    {
+      "claim": "An unofficial French add-on for LipSync Pro in Unity",
+      "evidence": "The notes say the files add French to the AutoSync feature of LipSync Pro for Unity and disclaim affiliation with its maker.",
+      "id": "e7128b43d71a58ec3e93",
+      "source": "https://github.com/jopango/LipSyncPro-French-Unity/blob/9f70f159cdc46fe1fd3b7c2bc01a82735c94c230/README.md",
+      "verdict": "supported"
+    },
+    {
+      "claim": "It tells an animated character to round its lips twice in montagne: first for the vowel written on, as in bon, then for the consonant written gn",
+      "evidence": "The dictionary gives the word as m, N, t, a, N. Both N sounds map to shape U. The notes identify N as the nasal vowel of bon and the gn of montagne, and describe the resulting mouth as rounded. The other three sounds map to different shapes.",
+      "id": "81fe4580322723a3648f",
+      "source": "https://github.com/jopango/LipSyncPro-French-Unity/blob/9f70f159cdc46fe1fd3b7c2bc01a82735c94c230/README.md",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The developer flags the mismatch in the project notes",
+      "evidence": "The mismatch is stated as a known limitation directly under the table of mouth shapes, in both the English and French notes.",
+      "id": "86f528b4ec2b5d94dfd4",
+      "source": "https://github.com/jopango/LipSyncPro-French-Unity/blob/9f70f159cdc46fe1fd3b7c2bc01a82735c94c230/README.md",
+      "verdict": "supported"
+    },
+    {
+      "claim": "GitHub user jopango posted the files on 1 January",
+      "evidence": "GitHub attributes the commit to the account jopango and dates it 1 January 2027. It added the mapping, language settings and notes.",
+      "id": "65ee3efc6c5a4912e1ad",
+      "source": "https://github.com/jopango/LipSyncPro-French-Unity/commit/9f70f159cdc46fe1fd3b7c2bc01a82735c94c230",
+      "verdict": "supported"
+    },
+    {
+      "claim": "To turn French dialogue into mouth instructions, the add-on relies on a pronunciation dictionary",
+      "evidence": "Installation requires downloading the Prosodylab French dictionary and placing it beside the language settings. Words missing from it cause an error.",
+      "id": "4e939f8d3f7e99100961",
+      "source": "https://github.com/jopango/LipSyncPro-French-Unity/blob/9f70f159cdc46fe1fd3b7c2bc01a82735c94c230/README.md",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The dictionary was updated in 2014",
+      "evidence": "The commit changing the French dictionary is dated 13 May 2014. The current file the notes link to is byte for byte the same as that version, and no later change to it is listed.",
+      "id": "cff04e57d1fb72d1c12f",
+      "source": "https://github.com/prosodylab/prosodylab.dictionaries/commit/dbef17597a0132b3a1851778a3ecf97934723dbc",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The Prosodylab entry reads “MONTAGNE m N t a N”",
+      "evidence": "The dictionary has one entry for the word and it matches the quotation exactly, including capitals.",
+      "id": "7c9c9d650fa4be9482b0",
+      "source": "https://raw.githubusercontent.com/prosodylab/prosodylab.dictionaries/dbef17597a0132b3a1851778a3ecf97934723dbc/fr.dict",
+      "verdict": "supported"
+    },
+    {
+      "claim": "To the right of the word are the sounds in spoken order",
+      "evidence": "Each line is a word followed by its sound symbols in sequence. For montagne they run m, nasal vowel, t, a, gn.",
+      "id": "3324a3b09efce760acac",
+      "source": "https://raw.githubusercontent.com/prosodylab/prosodylab.dictionaries/dbef17597a0132b3a1851778a3ecf97934723dbc/fr.dict",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The first capital N stands for the vowel in mon",
+      "evidence": "The entry for mon is m followed by N, and the add-on notes identify this N as the nasal vowel heard in bon.",
+      "id": "b32cc7969178c34dab82",
+      "source": "https://raw.githubusercontent.com/prosodylab/prosodylab.dictionaries/dbef17597a0132b3a1851778a3ecf97934723dbc/fr.dict",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The last capital N stands for gn",
+      "evidence": "The notes name N as the symbol for the gn consonant in montagne. Entries for ligne, signe and pagne also end in N.",
+      "id": "377ec5857af4601edaea",
+      "source": "https://github.com/jopango/LipSyncPro-French-Unity/blob/9f70f159cdc46fe1fd3b7c2bc01a82735c94c230/README.md",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The same symbol turns up in the shorter entry “BON b N”",
+      "evidence": "The entry for bon matches the quotation exactly.",
+      "id": "5ce66dde68bcf522a3d5",
+      "source": "https://raw.githubusercontent.com/prosodylab/prosodylab.dictionaries/dbef17597a0132b3a1851778a3ecf97934723dbc/fr.dict",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The mapping file gives a lowercase n the same setting as d and t",
+      "evidence": "Lowercase n, d and t are each paired with the same consonant mouth shape, CDGKNRSThYZ.",
+      "id": "342c541b1e4b4dec4d45",
+      "source": "https://github.com/jopango/LipSyncPro-French-Unity/blob/9f70f159cdc46fe1fd3b7c2bc01a82735c94c230/Assets/Rogo%20Digital/LipSync%20Pro/AutoSync/Phoneme%20Maps/ProsodyLabFR-PrestonBlair.asset",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A capital N gets a different setting called U",
+      "evidence": "Capital N is paired with U, which differs from the setting for lowercase n.",
+      "id": "2a8982a350f3e0dc3939",
+      "source": "https://github.com/jopango/LipSyncPro-French-Unity/blob/9f70f159cdc46fe1fd3b7c2bc01a82735c94c230/Assets/Rogo%20Digital/LipSync%20Pro/AutoSync/Phoneme%20Maps/ProsodyLabFR-PrestonBlair.asset",
+      "verdict": "supported"
+    },
+    {
+      "claim": "There is only one entry for capital N, with no way in that row to choose a shape by position in the word",
+      "evidence": "The map has a single row for N holding just a sound label and a shape label, with no field for position or context. The copy inside the installable package is identical.",
+      "id": "900dd51c8072f43a4206",
+      "source": "https://github.com/jopango/LipSyncPro-French-Unity/blob/9f70f159cdc46fe1fd3b7c2bc01a82735c94c230/Assets/Rogo%20Digital/LipSync%20Pro/AutoSync/Phoneme%20Maps/ProsodyLabFR-PrestonBlair.asset",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The instructions say an animator can edit the pairings in Unity",
+      "evidence": "The notes say to adjust a mouth shape by editing the mapping file in the Inspector, which is the Unity editing panel.",
+      "id": "427965a774d4c5a0188b",
+      "source": "https://github.com/jopango/LipSyncPro-French-Unity/blob/9f70f159cdc46fe1fd3b7c2bc01a82735c94c230/README.md",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Changing that one row to remove the rounding from gn would also change the vowel in montagne and in bon",
+      "evidence": "The story presents this as a hypothetical. It follows from the single N row and the dictionary entries, which use N for all three sounds.",
+      "id": "74bd0993b01a5b7bd272",
+      "source": "https://github.com/jopango/LipSyncPro-French-Unity/blob/9f70f159cdc46fe1fd3b7c2bc01a82735c94c230/Assets/Rogo%20Digital/LipSync%20Pro/AutoSync/Phoneme%20Maps/ProsodyLabFR-PrestonBlair.asset",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The setup guide says the animator supplies a recording and an exact transcript",
+      "evidence": "The usage section tells the user to provide the audio clip and its exact transcript.",
+      "id": "6e7ae0c7c78b41877a0e",
+      "source": "https://github.com/jopango/LipSyncPro-French-Unity/blob/9f70f159cdc46fe1fd3b7c2bc01a82735c94c230/README.md",
+      "verdict": "supported"
+    },
+    {
+      "claim": "AutoSync uses Montreal Forced Aligner to mark when the sounds occur",
+      "evidence": "The notes say AutoSync creates lip-sync markers from audio and transcript using the Montreal Forced Aligner.",
+      "id": "12b1ede7ee12e89cb156",
+      "source": "https://github.com/jopango/LipSyncPro-French-Unity/blob/9f70f159cdc46fe1fd3b7c2bc01a82735c94c230/README.md",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Even with every mark at the right moment, the same rule would still round the lips for gn",
+      "evidence": "This is the story’s own inference, worded as a hypothetical. It follows because the shape comes from the symbol mapping, while the aligner supplies timing.",
+      "id": "5e77865b108238fbb093",
+      "source": "https://github.com/jopango/LipSyncPro-French-Unity/blob/9f70f159cdc46fe1fd3b7c2bc01a82735c94c230/README.md",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The project requires a character set up with a collection of mouth shapes called Preston Blair",
+      "evidence": "The requirements list a character set up with the Preston Blair phoneme set of LipSync Pro. The table shows it as a set of named mouth shapes.",
+      "id": "cf410973e4fb5bc86451",
+      "source": "https://github.com/jopango/LipSyncPro-French-Unity/blob/9f70f159cdc46fe1fd3b7c2bc01a82735c94c230/README.md",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Animators need to install the alignment tool separately",
+      "evidence": "The notes say LipSync Pro does not include the aligner module and that it must be installed before the French files.",
+      "id": "b1e3ce06385bdbdfd360",
+      "source": "https://github.com/jopango/LipSyncPro-French-Unity/blob/9f70f159cdc46fe1fd3b7c2bc01a82735c94c230/README.md",
+      "verdict": "supported"
+    },
+    {
+      "claim": "They have to get the French speech model and pronunciation dictionary from other projects",
+      "evidence": "Both are separate downloads, left out because they belong to other projects.",
+      "id": "c006bfcb9fff27663a5f",
+      "source": "https://github.com/jopango/LipSyncPro-French-Unity/blob/9f70f159cdc46fe1fd3b7c2bc01a82735c94c230/README.md",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The developer credits Anthropic’s Claude with generating the settings and the documentation",
+      "evidence": "The notes state that the configuration files and documentation were generated with Claude, naming Anthropic.",
+      "id": "e9ea41ac6c18e81c8614",
+      "source": "https://github.com/jopango/LipSyncPro-French-Unity/blob/9f70f159cdc46fe1fd3b7c2bc01a82735c94c230/README.md",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The project notes give no accuracy figures and report no viewer test",
+      "evidence": "A full reading of the English and French notes found neither accuracy results nor any test with viewers.",
+      "id": "37d79491f9a83b826609",
+      "source": "https://github.com/jopango/LipSyncPro-French-Unity/blob/9f70f159cdc46fe1fd3b7c2bc01a82735c94c230/README.md",
+      "verdict": "supported"
+    },
+    {
+      "claim": "It is still unclear whether anyone watching would notice the second rounding",
+      "evidence": "This is the story’s own statement of a limit. It follows from the absence of any viewer test in the notes and claims no result.",
+      "id": "d1616ded0f7c06c20912",
+      "source": "https://github.com/jopango/LipSyncPro-French-Unity/blob/9f70f159cdc46fe1fd3b7c2bc01a82735c94c230/README.md",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Five listed sources with publishers, titles and dates",
+      "evidence": "All five links open the named page or file. The three add-on items date from 1 January 2027 and the two Prosodylab items from 13 May 2014.",
+      "id": "4ae70b7f9ef9fa5bfb0b",
+      "source": "https://github.com/prosodylab/prosodylab.dictionaries/commit/dbef17597a0132b3a1851778a3ecf97934723dbc",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Close-up of slightly parted lips seen at an angle, lit from the left; Ajor933, Bouche, CC BY-SA 3.0, via Wikimedia Commons, resized and converted to WebP",
+      "evidence": "The picture shows what the alt text says and matches the Commons photograph at the same 4:3 proportions, uncropped. Commons lists Ajor933 as author, own work, under CC BY-SA 3.0.",
+      "id": "600432cd37fecef6655c",
+      "source": "https://commons.wikimedia.org/wiki/File:Bouche.jpg",
+      "verdict": "supported"
+    }
+  ],
+  "decision": "PASS",
+  "effort": "high",
+  "kind": "review",
+  "model": "Claude Opus 5.6",
+  "publicMarkdownSHA256": "1a7487d10610e07068d7d47b130b982040255058d1a97b768c0b29f89694ce31",
+  "retractions": {},
+  "role": "Checker",
+  "story": "unity-french-lip-sync-mouth-shape",
+  "terms": "CC BY 4.0 for original editorial text and data. Third-party quotations retain their original rights."
+}

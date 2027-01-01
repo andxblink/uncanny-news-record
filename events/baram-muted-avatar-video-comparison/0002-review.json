@@ -1,0 +1,281 @@
+{
+  "at": "2026-12-30T18:20:20.797000Z",
+  "capturedAt": "2026-12-30T18:21:24.416627Z",
+  "claims": [
+    {
+      "claim": "Viewers preferred Baram to two commercial avatar services in a muted video test",
+      "evidence": "Section 7.2: in direct pairs of muted clips Baram took 70.6% against Company A and 89.0% against Company B. Both 95% intervals lie above 50%. The two rivals are hosted commercial services.",
+      "id": "08f3edbdd16b70d816d0",
+      "source": "https://arxiv.org/html/2612.46015v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Baram's developers compared four avatar systems with the sound off and found no clear overall preference when viewers saw Baram alongside LongCat.",
+      "evidence": "The crowd study pairs four systems (Baram, LongCat-Video-Avatar 1.5, Company A, Company B) with muted clips. Section 7.2 reads the 47.8% direct result as no clear preference for either model. The study was run by the developers.",
+      "id": "139b373a019ffb437501",
+      "source": "https://arxiv.org/html/2612.46015v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Published 2 January 2027",
+      "evidence": "Planned Berlin release day, taken as given. It falls after the 29 December 2026 submission.",
+      "id": "145725d08662ba04fa87",
+      "source": "https://arxiv.org/html/2612.46015v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "29 December 2026",
+      "evidence": "The arXiv history lists one version, submitted Tuesday 29 December 2026 at 06:16 UTC.",
+      "id": "3d258e626ed9d97d78e4",
+      "source": "https://arxiv.org/abs/2612.46015",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Viewers watching pairs of muted videos preferred talking avatars made by Baram to those from two commercial services, according to a study by Baram's developers at Neosapience.",
+      "evidence": "Sections 6.2 and 7.2 describe pairwise judgments of muted clips and the preference for Baram over both hosted services. The contributions section places all authors at Neosapience.",
+      "id": "3af9341ced4fe2cbd800",
+      "source": "https://arxiv.org/html/2612.46015v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Against LongCat-Video-Avatar 1.5, the same test gave no clear winner overall.",
+      "evidence": "Section 6.3 names version 1.5. The direct score on all 52 cases is 47.8% with an interval of 35.3 to 60.3, which includes an even split.",
+      "id": "b308dd66809679e97411",
+      "source": "https://arxiv.org/html/2612.46015v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Baram turns a still picture, a speech track and written instructions into a video of a character speaking and moving.",
+      "evidence": "The introduction lists a reference image, a speech track and a text prompt for scene and motion as the inputs, and a video of the character speaking the audio as the output.",
+      "id": "3fe0b6da022a5e90a979",
+      "source": "https://arxiv.org/html/2612.46015v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "In Figure 20 an avatar with folded arms sprouted a third arm to wave, while LongCat freed one of the folded arms.",
+      "evidence": "The figure and caption show Baram adding an arm for the requested wave while the crossed arms stay, and LongCat uncrossing one arm.",
+      "id": "213aa88c30820eb81ce4",
+      "source": "https://arxiv.org/html/2612.46015v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The authors chose this example to illustrate the fault; it gives no indication of how often it happened.",
+      "evidence": "The caption says the authors picked the case from Baram outputs with a low anatomy score and that it does not estimate a failure rate.",
+      "id": "e75df145774255b45597",
+      "source": "https://arxiv.org/html/2612.46015v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The team submitted the preprint to arXiv on 29 December 2026.",
+      "evidence": "The submission history gives that date for version 1, the only version.",
+      "id": "76789764e4f2f98e80a4",
+      "source": "https://arxiv.org/abs/2612.46015",
+      "verdict": "supported"
+    },
+    {
+      "claim": "All six authors list Neosapience as their affiliation.",
+      "evidence": "Six authors are named on the title page and the contributions section assigns all of them to Neosapience.",
+      "id": "ddc3a0802f7710e7582f",
+      "source": "https://arxiv.org/html/2612.46015v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Seongtae Kim, who trained Baram's base model, also designed and ran the evaluation, including the viewer study.",
+      "evidence": "The contributions section credits this author with training the base model and with the design and running of the evaluation, human study included.",
+      "id": "bcfe5a01344346e1312d",
+      "source": "https://arxiv.org/html/2612.46015v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "52 English-speaking adults were recruited through Prolific.",
+      "evidence": "Section 6.2 reports adults recruited on Prolific. Appendix A.3 required fluent English and reports that all 52 places were completed.",
+      "id": "b12802a327009fb211d7",
+      "source": "https://arxiv.org/html/2612.46015v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Each viewer compared 12 study pairs.",
+      "evidence": "The session has twelve study pairs, besides two tutorial, three check and one repeated pair. 34 retained viewers times 12 gives the reported 408 judgments.",
+      "id": "25c1a50950700f720d83",
+      "source": "https://arxiv.org/html/2612.46015v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The first 8.8 seconds of each video looped side by side with the original picture between them.",
+      "evidence": "Section 6.2: the two clips start together and loop over the first 8.8 seconds, with the reference image between them.",
+      "id": "a9371e345145dacdb048",
+      "source": "https://arxiv.org/html/2612.46015v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Viewers could see the movement instruction; system names were hidden and left-right placement was randomised.",
+      "evidence": "Appendix A.3 has raters judge against the reference image and the motion instruction. Section 6.2 confirms hidden names and random placement for each rater.",
+      "id": "2166c0f4cec199ed32f3",
+      "source": "https://arxiv.org/html/2612.46015v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Viewers judged overall quality, picture quality, match of character and clothing to the picture, and amount of movement, and flagged faults such as distorted hands.",
+      "evidence": "Section 6.2 and Appendix A.3 list these four comparison questions and a defect checklist that includes distorted hands.",
+      "id": "894b997222252a719793",
+      "source": "https://arxiv.org/html/2612.46015v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Viewers heard no voices; the team used software to check how well lips matched speech.",
+      "evidence": "The clips were muted. Lip sync was scored automatically with SyncNet and was not judged by the viewers.",
+      "id": "b911d479706c8c7edaf3",
+      "source": "https://arxiv.org/html/2612.46015v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Under rules set in advance, 10 people were excluded for failing checks with deliberately degraded video or a visible hand defect.",
+      "evidence": "Table 26 counts 2 failures on the degraded copies, 6 on the hand defect and 2 on both, 10 in all. The appendix says rules and thresholds were written before the study was published.",
+      "id": "ca04676788fad743e7f4",
+      "source": "https://arxiv.org/html/2612.46015v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Eight more triggered at least two other warnings, such as repeatedly answering very quickly or often choosing the same side.",
+      "evidence": "Table 26 lists 8 further raters with two or more soft flags. Speed, burst and side-bias checks are among those flags.",
+      "id": "dcbb5694bef53d9fa8df",
+      "source": "https://arxiv.org/html/2612.46015v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "34 viewers and 408 judgments per question remained, covering 252 of the 312 distinct pairs.",
+      "evidence": "Section 6.2 gives exactly these counts. 52 minus 10 minus 8 is 34, and 34 times 12 is 408.",
+      "id": "c9974dd849e9ac67f66d",
+      "source": "https://arxiv.org/html/2612.46015v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A win earned one point and a Similar answer half a point for each system; an even split gives 50%.",
+      "evidence": "Equation 8 adds wins and half of the ties and divides by all comparisons involving the system. The tie button reads Similar. The 50% midpoint follows from the formula.",
+      "id": "486416e7e30b22bda87c",
+      "source": "https://arxiv.org/html/2612.46015v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Baram scored 69.1% of the available points across all three opponents on the overall question.",
+      "evidence": "Table 16 gives 69.1%. Section 6.2 says the aggregate pools a system's retained judgments across its three opponents.",
+      "id": "4565149a00a0ddbbbd5b",
+      "source": "https://arxiv.org/html/2612.46015v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Baram scored 70.6% against Company A, with a 95% interval of 61.0% to 79.4%.",
+      "evidence": "Section 7.2 reports this score and interval for the direct pairs.",
+      "id": "70bc1ec9a0da3fb05258",
+      "source": "https://arxiv.org/html/2612.46015v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Baram scored 89.0% against Company B, with a 95% interval of 80.9% to 95.6%.",
+      "evidence": "Section 7.2 reports this score and interval for the direct pairs.",
+      "id": "11357bed25618513fc39",
+      "source": "https://arxiv.org/html/2612.46015v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Uncertainty was estimated by repeatedly drawing new samples from the responses, keeping each person's answers together.",
+      "evidence": "Section 6.2 describes a bootstrap over raters with 2,000 resamples. Resampling raters keeps each rater's answers as one unit.",
+      "id": "35b4871bc0259f5eb89d",
+      "source": "https://arxiv.org/html/2612.46015v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Against LongCat, Baram scored 47.8% with an interval of 35.3% to 60.3%, leaving room for a preference in either direction.",
+      "evidence": "Section 7.2 and Table 27 give these values. The interval reaches both below and above 50%, so the reading follows.",
+      "id": "47b69354fae752615b99",
+      "source": "https://arxiv.org/html/2612.46015v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The result cannot establish that the systems were equally good.",
+      "evidence": "Section 7.2 states that the direct result does not establish equivalence.",
+      "id": "6a52ae3efee86afead73",
+      "source": "https://arxiv.org/html/2612.46015v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "On 26 cases with animated animals or stylised human portraits, Baram scored 33.3% against LongCat, interval 19.0% to 48.3%.",
+      "evidence": "Table 27, study rule, stylized 26. Section 6.1 breaks the set into 16 animal-character and 10 stylized-portrait cases.",
+      "id": "65b4fb0964a515eafe22",
+      "source": "https://arxiv.org/html/2612.46015v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Counting the eight viewers with multiple warnings brought that score to 42.9%, interval 29.5% to 56.0%.",
+      "evidence": "Table 27, gold-only rule, stylized 26. That rule keeps 42 raters, the 34 plus the 8 removed for soft flags.",
+      "id": "345bff69cbc130a6255c",
+      "source": "https://arxiv.org/html/2612.46015v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The exclusions matter: with the eight viewers counted, LongCat's advantage is less certain.",
+      "evidence": "The story's own inference. It follows from Table 27: the interval lies wholly below 50% under the study rule and includes 50% under the weaker rule.",
+      "id": "8ff180639562ca8e89ad",
+      "source": "https://arxiv.org/html/2612.46015v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The viewer study covered 52 of 282 cases.",
+      "evidence": "Table 14 and the limitations in Section 8 give 52 of the 282 evaluation cases.",
+      "id": "4096ed52ced1197aad07",
+      "source": "https://arxiv.org/html/2612.46015v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The team had already used the 26 original portraits behind the human characters to help choose which version of Baram to develop further.",
+      "evidence": "Sections 4.3 and 6.1: the Stage 2 checkpoint was chosen on 31 portraits, 26 of them these originals, and was then distilled. Outfit and object variants derive from them. Animal characters were not used in that choice.",
+      "id": "d943adde554d57a0f755",
+      "source": "https://arxiv.org/html/2612.46015v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The team tested two unnamed services in September 2026 and adjusted their video sizes and frame rates.",
+      "evidence": "Section 6.3 dates the access to both services to September 2026, keeps them anonymous and describes resizing, cropping and resampling to 25 frames per second.",
+      "id": "c77f234d7cb199825baa",
+      "source": "https://arxiv.org/html/2612.46015v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Company B took a transcript and supplied its own voice and timing; for the Korean speech sample it received an English translation.",
+      "evidence": "Section 6.3 says the interface used takes text, the service speaks it with its own voice and timing, and the Korean clip was replaced by an English translation.",
+      "id": "81d7fe2a2a23a8977698",
+      "source": "https://arxiv.org/html/2612.46015v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The team left B out of the automated lip sync test.",
+      "evidence": "Section 6.3 excludes Company B from lip-sync metrics because it does not use the source audio. Table 15 has no lip-sync entry for it.",
+      "id": "cb97a19d4c5cfa644070",
+      "source": "https://arxiv.org/html/2612.46015v1",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The source list names the arXiv submission page and the full version 1 preprint, both dated 29 December 2026.",
+      "evidence": "Both links open the named report by Lee and colleagues. Title, version and date match.",
+      "id": "df5f10665edb29db100a",
+      "source": "https://arxiv.org/abs/2612.46015",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Two frames of a Baram avatar in a white shirt waving with a third arm while both arms stay folded; Figure 20, CC BY 4.0, cropped to two AI-generated Baram frames.",
+      "evidence": "The picture matches the 7.0 and 8.8 second Baram frames of Figure 20 and shows what the alt text says. The arXiv licence link and Section 8 both give CC BY 4.0 for the report, the caption names no third-party exception, and the credit states the crop.",
+      "id": "5a3beb673396b6712578",
+      "source": "https://arxiv.org/html/2612.46015v1",
+      "verdict": "supported"
+    }
+  ],
+  "decision": "PASS",
+  "effort": "high",
+  "kind": "review",
+  "model": "Claude Opus 5.6",
+  "publicMarkdownSHA256": "2773c8d8b85292388afa1b28d6fea0208bc5a70d74fab6f1dc744103f492215e",
+  "retractions": {},
+  "role": "Checker",
+  "story": "baram-muted-avatar-video-comparison",
+  "terms": "CC BY 4.0 for original editorial text and data. Third-party quotations retain their original rights."
+}

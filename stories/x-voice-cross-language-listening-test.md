@@ -2,11 +2,11 @@
 
 The second X-Voice model scored higher for clarity in Chinese and English, but its voice match scored lower in Chinese and higher in English.
 
-Five listeners [compared two X-Voice models](https://arxiv.org/html/2605.05611v3) that imitate a speaker’s voice in another language. The model with extra training scored slightly higher on average for how clearly it spoke Chinese. It scored slightly lower for how much it sounded like the original speaker. In English, both scores went up.
+Five listeners [rated speech samples from several systems](https://arxiv.org/html/2605.05611v3) that imitate a speaker’s voice in another language. Of the two X-Voice models in the test, the one with extra training scored slightly higher on average for how clearly it spoke Chinese. It scored slightly lower for how much it sounded like the original speaker. In English, both scores went up.
 
 Rixi Xu and colleagues [first submitted their preprint to arXiv on 7 May 2026](https://arxiv.org/abs/2605.05611v3). The [9 May version](https://arxiv.org/html/2605.05611v2) already included listener ratings when the original and the clone spoke the same language. When the language changed, the researchers reported how often speech recognition software got the words wrong. That left a question open. Would a listener still hear the same person?
 
-The [31 December revision](https://arxiv.org/html/2605.05611v3) adds human judgments for four language pairs. For the Chinese speech, the original speakers spoke Italian or Russian. For English, the reference recordings were in Italian or Korean. The researchers grouped the scores by the language of the clone. There is no separate score for how closely an Italian voice carried over into Chinese, for example.
+The [31 December revision](https://arxiv.org/html/2605.05611v3) adds human judgments for four language pairs. For the Chinese speech, the original speakers spoke Italian or Russian. For English, the reference recordings were in Italian or Korean. The researchers grouped listener ratings by the language of the clone. That leaves no separate listener score for how closely an Italian voice carried over into Chinese. [Table 5](https://arxiv.org/html/2605.05611v3) gives a separate score for that pair, calculated by software.
 
 ## What counted as a voice match?
 
@@ -22,6 +22,6 @@ The [30 languages in the paper’s title](https://arxiv.org/html/2605.05611v3) f
 
 - [arXiv: X-Voice, submission history](https://arxiv.org/abs/2605.05611v3), 31 December 2026
 - [arXiv: X-Voice, version 2, sections 4.3 and 4.4](https://arxiv.org/html/2605.05611v2), 9 May 2026
-- [arXiv: X-Voice, version 3, Table 6 and Appendix G](https://arxiv.org/html/2605.05611v3), 31 December 2026
+- [arXiv: X-Voice, version 3, Tables 5 and 6 and Appendix G](https://arxiv.org/html/2605.05611v3), 31 December 2026
 
 *This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

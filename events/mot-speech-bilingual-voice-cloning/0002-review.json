@@ -1,0 +1,232 @@
+{
+  "at": "2027-01-01T14:46:57.012000Z",
+  "capturedAt": "2027-01-01T14:47:26.425171Z",
+  "claims": [
+    {
+      "claim": "MoT-Speech compares two ways to clone a voice in Chinese and English",
+      "evidence": "The README describes zero-shot voice cloning in Chinese and English and sets a Quality-Tier beside a Fast-Tier in one results table.",
+      "id": "f69974cc196f05617be6",
+      "source": "https://github.com/MAXGLAXY/MoT-Speech/blob/b672ad10bc10afa4cf921edb6a0a1c52d805b1a2/README.md",
+      "verdict": "supported"
+    },
+    {
+      "claim": "In MoT-Speech’s tests, the faster setting had a higher word error rate in English and a lower character error rate in Chinese.",
+      "evidence": "English WER is 3.74% for Fast against 3.31% for Quality. Chinese CER is 3.96% for Fast against 4.00% for Quality. Fast also has the shorter time to first audio.",
+      "id": "7d1629b07535bbd2e750",
+      "source": "https://github.com/MAXGLAXY/MoT-Speech/blob/b672ad10bc10afa4cf921edb6a0a1c52d805b1a2/README.md",
+      "verdict": "supported"
+    },
+    {
+      "claim": "2027-01-02",
+      "evidence": "Planned Berlin release day, taken as given. It falls one day after the code was published.",
+      "id": "83cf953c2e318f305adb",
+      "source": "https://github.com/MAXGLAXY/MoT-Speech/commit/b672ad10bc10afa4cf921edb6a0a1c52d805b1a2",
+      "verdict": "supported"
+    },
+    {
+      "claim": "2027-01-01",
+      "evidence": "The commit is dated 1 January 2027, 07:28 UTC, which is 08:28 in Berlin. The repository was created and pushed within the same minute.",
+      "id": "a274abf8397b894e2b20",
+      "source": "https://github.com/MAXGLAXY/MoT-Speech/commit/b672ad10bc10afa4cf921edb6a0a1c52d805b1a2",
+      "verdict": "supported"
+    },
+    {
+      "claim": "MoT-Speech posted code on GitHub on 1 January for cloning voices in Chinese and English.",
+      "evidence": "This is the first and only commit in the repository, dated 1 January 2027. Its README names bilingual zero-shot voice cloning as a feature.",
+      "id": "8553fe47b2f388840e9f",
+      "source": "https://github.com/MAXGLAXY/MoT-Speech/commit/b672ad10bc10afa4cf921edb6a0a1c52d805b1a2",
+      "verdict": "supported"
+    },
+    {
+      "claim": "In the developer’s comparison, the Fast-Tier setting produced audio sooner.",
+      "evidence": "Both Fast figures for time to first audio, 157.3 and 158.3 ms, are below both Quality figures, 215.1 and 216.1 ms.",
+      "id": "258834d9b973f58ad8ef",
+      "source": "https://github.com/MAXGLAXY/MoT-Speech/blob/b672ad10bc10afa4cf921edb6a0a1c52d805b1a2/README.md",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Quality-Tier scored slightly higher on a computer test of how closely the clone resembled the original speaker.",
+      "evidence": "Both WavLM similarity figures are slightly higher for Quality: 0.6875 against 0.6831, and 0.6132 against 0.6107. The scoring is done by software.",
+      "id": "1c69e1a2398ae8e241f5",
+      "source": "https://github.com/MAXGLAXY/MoT-Speech/blob/b672ad10bc10afa4cf921edb6a0a1c52d805b1a2/README.md",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The web interface code lists Chinese and English voices to copy.",
+      "evidence": "The code fills a selection menu of built-in reference voices, each marked as Chinese or English.",
+      "id": "26567551776bc4e765a9",
+      "source": "https://github.com/MAXGLAXY/MoT-Speech/blob/b672ad10bc10afa4cf921edb6a0a1c52d805b1a2/webui_mot.py",
+      "verdict": "supported"
+    },
+    {
+      "claim": "For each, the software looks for a recording of the speaker and a transcript.",
+      "evidence": "Every built-in voice entry holds the path of a reference recording and the text spoken in it. The recordings themselves are not in the repository.",
+      "id": "3828bf27168ecc9cab02",
+      "source": "https://github.com/MAXGLAXY/MoT-Speech/blob/b672ad10bc10afa4cf921edb6a0a1c52d805b1a2/webui_mot.py",
+      "verdict": "supported"
+    },
+    {
+      "claim": "For people who want to supply their own voice, the design includes a microphone button and an option to upload a recording.",
+      "evidence": "The page code has an audio upload field and a button, labelled in Chinese, that records from the microphone.",
+      "id": "4908a79a6685fa9d75a7",
+      "source": "https://github.com/MAXGLAXY/MoT-Speech/blob/b672ad10bc10afa4cf921edb6a0a1c52d805b1a2/webui_mot.py",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The instructions suggest a clip of 3 to 10 seconds.",
+      "evidence": "The Chinese label on the upload field recommends 3 to 10 seconds.",
+      "id": "632e5a2d66d241522938",
+      "source": "https://github.com/MAXGLAXY/MoT-Speech/blob/b672ad10bc10afa4cf921edb6a0a1c52d805b1a2/webui_mot.py",
+      "verdict": "supported"
+    },
+    {
+      "claim": "One box holds the words spoken in the recording. The code calls for an automatic transcript that the user can correct.",
+      "evidence": "A text field holds the words of the reference clip. Supplied audio goes to a transcription route that uses speech recognition, and the result is put in that editable field.",
+      "id": "7ad251e564156b5fe130",
+      "source": "https://github.com/MAXGLAXY/MoT-Speech/blob/b672ad10bc10afa4cf921edb6a0a1c52d805b1a2/webui_mot.py",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A separate box takes the new words for the clone to say.",
+      "evidence": "A separate text area is labelled in Chinese as the text to synthesise.",
+      "id": "6f1a9fbde349f7f0aa14",
+      "source": "https://github.com/MAXGLAXY/MoT-Speech/blob/b672ad10bc10afa4cf921edb6a0a1c52d805b1a2/webui_mot.py",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The example already in that box opens with a welcome in Chinese and switches to English mid-paragraph.",
+      "evidence": "The default text starts with a Chinese greeting and welcome, followed in the same paragraph by an English sentence.",
+      "id": "e3b31c95b07e89d971d3",
+      "source": "https://github.com/MAXGLAXY/MoT-Speech/blob/b672ad10bc10afa4cf921edb6a0a1c52d805b1a2/webui_mot.py",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The developer’s table describes a test on 200 utterances during development.",
+      "evidence": "The table heading calls it a locked development evaluation of 200 utterances. It does not say whether that is the total or the number per language, and the story does not claim either.",
+      "id": "e312deb49bd5f66b75a6",
+      "source": "https://github.com/MAXGLAXY/MoT-Speech/blob/b672ad10bc10afa4cf921edb6a0a1c52d805b1a2/README.md",
+      "verdict": "supported"
+    },
+    {
+      "claim": "It lists two times to first audio for each setting. The figures for Fast were 157.3 and 158.3 milliseconds, compared with 215.1 and 216.1 milliseconds for Quality.",
+      "evidence": "The time-to-first-audio column, in milliseconds, gives 157.3 / 158.3 for Fast and 215.1 / 216.1 for Quality.",
+      "id": "93e7437a414c7bdae16d",
+      "source": "https://github.com/MAXGLAXY/MoT-Speech/blob/b672ad10bc10afa4cf921edb6a0a1c52d805b1a2/README.md",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The table gives no labels to distinguish the two figures in each pair.",
+      "evidence": "Neither the column heading nor the surrounding text says what separates the two values. The evaluation code records more than one kind of timing for each language, so the meaning cannot be safely inferred.",
+      "id": "525c4b4746d2d6b06802",
+      "source": "https://github.com/MAXGLAXY/MoT-Speech/blob/b672ad10bc10afa4cf921edb6a0a1c52d805b1a2/README.md",
+      "verdict": "supported"
+    },
+    {
+      "claim": "To check the words, the evaluation code has speech recognition software transcribe the synthetic voice. It compares that transcript with the text the voice was supposed to read.",
+      "evidence": "The script sends generated Chinese audio to Paraformer and generated English audio to faster-whisper, then scores the transcripts against the reference texts.",
+      "id": "e9c2e5af63d8629b0a99",
+      "source": "https://github.com/MAXGLAXY/MoT-Speech/blob/b672ad10bc10afa4cf921edb6a0a1c52d805b1a2/tools/eval_phase7_i2_flow.py",
+      "verdict": "supported"
+    },
+    {
+      "claim": "In English, the reported word error rate rose from 3.31% on Quality to 3.74% on Fast.",
+      "evidence": "The English WER column gives 3.31% for Quality and 3.74% for Fast.",
+      "id": "fc4f4add33e3bfa0b5a6",
+      "source": "https://github.com/MAXGLAXY/MoT-Speech/blob/b672ad10bc10afa4cf921edb6a0a1c52d805b1a2/README.md",
+      "verdict": "supported"
+    },
+    {
+      "claim": "In Chinese, the test counts individual characters. The error rate there fell from 4.00% to 3.96%.",
+      "evidence": "The Chinese column is a character error rate: 4.00% for Quality and 3.96% for Fast. The evaluation code splits Chinese text into single characters before counting errors.",
+      "id": "682ad9e718e7edf18d01",
+      "source": "https://github.com/MAXGLAXY/MoT-Speech/blob/b672ad10bc10afa4cf921edb6a0a1c52d805b1a2/README.md",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A voice could get every word right and still sound like somebody else.",
+      "evidence": "This is the story’s own explanation, not presented as a finding. It follows from the separate measures: transcript errors test the words, and WavLM similarity tests the voice.",
+      "id": "2d174be24932f8c64051",
+      "source": "https://github.com/MAXGLAXY/MoT-Speech/blob/b672ad10bc10afa4cf921edb6a0a1c52d805b1a2/tools/eval_stage0_wavlm_sim.py",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The project’s WavLM scoring code compares features it extracts from the generated speech with those from the original clip.",
+      "evidence": "The script extracts a speaker embedding from each generated file and from its reference recording, then computes their cosine similarity.",
+      "id": "5ead60e9b33c1c62d776",
+      "source": "https://github.com/MAXGLAXY/MoT-Speech/blob/b672ad10bc10afa4cf921edb6a0a1c52d805b1a2/tools/eval_stage0_wavlm_sim.py",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The two WavLM similarity scores were 0.6875 and 0.6132 for Quality, against 0.6831 and 0.6107 for Fast.",
+      "evidence": "The WavLM column gives these same two pairs. The table does not label the values within a pair, and the story assigns them to no language.",
+      "id": "5a7cb2fde76a932970b1",
+      "source": "https://github.com/MAXGLAXY/MoT-Speech/blob/b672ad10bc10afa4cf921edb6a0a1c52d805b1a2/README.md",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The developer reports no listening test in that comparison.",
+      "evidence": "The table contains error rates, software similarity scores and speed measures. Neither it nor the rest of the README reports ratings by human listeners.",
+      "id": "d9f9e8c560eb958f275c",
+      "source": "https://github.com/MAXGLAXY/MoT-Speech/blob/b672ad10bc10afa4cf921edb6a0a1c52d805b1a2/README.md",
+      "verdict": "supported"
+    },
+    {
+      "claim": "It leaves open whether people familiar with the speaker could hear a difference between the settings.",
+      "evidence": "This is the story’s own inference. It follows from the absence of any listener result and is worded as an open question.",
+      "id": "ed6b561c53ca74c04861",
+      "source": "https://github.com/MAXGLAXY/MoT-Speech/blob/b672ad10bc10afa4cf921edb6a0a1c52d805b1a2/README.md",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The setup instructions also assume the user has files containing what the models learned during training.",
+      "evidence": "The README gives an expected workspace layout that includes pretrained models and trained checkpoints for both settings.",
+      "id": "8709f60e2188e73bfb53",
+      "source": "https://github.com/MAXGLAXY/MoT-Speech/blob/b672ad10bc10afa4cf921edb6a0a1c52d805b1a2/README.md",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The instructions list locations outside the code folder and give no download links for the Fast and Quality model files.",
+      "evidence": "The listed paths are relative to a folder one level above the code folder. Both model files appear as paths only, with no download address.",
+      "id": "4378dd65c5a511d14dc0",
+      "source": "https://github.com/MAXGLAXY/MoT-Speech/blob/b672ad10bc10afa4cf921edb6a0a1c52d805b1a2/README.md",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The interface code calls for both at startup.",
+      "evidence": "The program builds its engine before it starts serving, and that step loads the Quality and the Fast model file.",
+      "id": "acc626c8565577f731ce",
+      "source": "https://github.com/MAXGLAXY/MoT-Speech/blob/b672ad10bc10afa4cf921edb6a0a1c52d805b1a2/webui_mot.py",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Neither model file is in the 1 January upload.",
+      "evidence": "The complete file listing of the commit contains neither named checkpoint and no other model-weight file. The repository has no releases.",
+      "id": "1724784a5ff5608f00f2",
+      "source": "https://github.com/MAXGLAXY/MoT-Speech/commit/b672ad10bc10afa4cf921edb6a0a1c52d805b1a2",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The five entries in the Sources list, each dated 1 January 2027.",
+      "evidence": "All five links open and lead to the named commit or file, fixed to the 1 January 2027 commit.",
+      "id": "0312e1b99948adee2da2",
+      "source": "https://github.com/MAXGLAXY/MoT-Speech/commit/b672ad10bc10afa4cf921edb6a0a1c52d805b1a2",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Headphones hang below a black microphone on an adjustable arm in a podcast studio. Microphones in SPNN Podcast studio by Myotus, CC BY 4.0, via Wikimedia Commons. Resized and converted to WebP.",
+      "evidence": "The picture shows what the alt text says. The Commons page names the same author, title and licence. The published file keeps the 4:3 proportions of the original at a smaller size, consistent with the change note.",
+      "id": "61e240512a7cee401957",
+      "source": "https://commons.wikimedia.org/wiki/File:Microphones_in_SPNN_Podcast_studio-01.jpg",
+      "verdict": "supported"
+    }
+  ],
+  "decision": "PASS",
+  "effort": "high",
+  "kind": "review",
+  "model": "Claude Opus 5.6",
+  "publicMarkdownSHA256": "95cfadaaa7b24eb86769ac9b5db80e52365aeab03c2fce7c6aabc46649a6e484",
+  "retractions": {},
+  "role": "Checker",
+  "story": "mot-speech-bilingual-voice-cloning",
+  "terms": "CC BY 4.0 for original editorial text and data. Third-party quotations retain their original rights."
+}

@@ -1,7 +1,251 @@
 {
-  "assessments": [],
+  "assessments": [
+    {
+      "checkedAt": "2027-01-01T06:27:43.823000Z",
+      "claim": "Calibration with synthetic faces faltered on overhead camera footage",
+      "evidence": "The paper says the synthetic calibration failed to transfer to ForenFace (Cllr 0.85 against 0.22 with own data) and gives 1.45 and 1.09 for its overhead cameras.",
+      "id": "306f34a5581ae775edee",
+      "source": "https://arxiv.org/pdf/2611.37694v2",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T06:27:43.823000Z",
+      "claim": "In a test of forensic face comparisons, a method for weighing the evidence worked well on head-on photos but gave too little weight to some genuine matches.",
+      "evidence": "Cllr was 0.001 on frontal colorFERET photographs and on the frontal ForenFace camera. The paper says true matches received too little support where the method fell short.",
+      "id": "07cdbdce29b11453dae0",
+      "source": "https://arxiv.org/pdf/2611.37694v2",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T06:27:43.823000Z",
+      "claim": "Publication date 2 January 2027",
+      "evidence": "The story date is 2 January 2027, two days after the revision it reports was posted.",
+      "id": "8de0378bb187a85601c9",
+      "source": "https://arxiv.org/abs/2611.37694v2",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T06:27:43.823000Z",
+      "claim": "Original date 31 December 2026",
+      "evidence": "The arXiv history dates version 2 to Thursday 31 December 2026.",
+      "id": "cbeae3474a03287516f3",
+      "source": "https://arxiv.org/abs/2611.37694v2",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T06:27:43.823000Z",
+      "claim": "Zeno Geradts used AI-generated faces to work out how much weight to give a face recognition score.",
+      "evidence": "Geradts is the named author. The study calibrates likelihood ratios for face recognition scores on generated faces.",
+      "id": "7a2f3f90a6d01028be37",
+      "source": "https://arxiv.org/pdf/2611.37694v2",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T06:27:43.823000Z",
+      "claim": "In the revised preprint the method worked well on head-on photographs but fared poorly on overhead surveillance footage.",
+      "evidence": "Frontal results are 0.001. The overhead ForenFace cameras gave 1.45 and 1.09, and the discussion lists overhead cameras as outside the synthetic conditions.",
+      "id": "f849a0e7d17e43b310ad",
+      "source": "https://arxiv.org/pdf/2611.37694v2",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T06:27:43.823000Z",
+      "claim": "ForenFace has images of 97 people from six surveillance cameras.",
+      "evidence": "The dataset table lists 97 subjects and six forensic CCTV cameras, with and without a cap. The 2017 dataset paper gives the same counts.",
+      "id": "267391278e2b71273ffe",
+      "source": "https://arxiv.org/pdf/2611.37694v2",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T06:27:43.823000Z",
+      "claim": "Across the whole collection, synthetic calibration made the evidence point to two different people in 23% of pairs known to show the same person.",
+      "evidence": "The paper reports 23% of mated ForenFace pairs with a ratio below 1. The denominator is same-person pairs for the set as a whole, not one camera.",
+      "id": "9014d55d33d6f99c58d0",
+      "source": "https://arxiv.org/pdf/2611.37694v2",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T06:27:43.823000Z",
+      "claim": "With real examples from ForenFace that share was 7%.",
+      "evidence": "The same sentence gives 7% of mated pairs below 1 when calibration used the set's own data.",
+      "id": "639db3e5b38ebf2ad577",
+      "source": "https://arxiv.org/pdf/2611.37694v2",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T06:27:43.823000Z",
+      "claim": "A face recognition system gives two images a score for how similar the faces look.",
+      "evidence": "The paper describes automated systems that output a similarity score for a pair of facial images.",
+      "id": "11888d2abf2c54bca518",
+      "source": "https://pure.uva.nl/ws/files/116330857/1_s2.0_S037907382200069X_main.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T06:27:43.823000Z",
+      "claim": "The ratio divides the likelihood of the score if the pictures show the same person by its likelihood if they show different people.",
+      "evidence": "The paper defines the likelihood ratio with the same-source probability above the different-source probability.",
+      "id": "da95bd5709ad2dcccb3c",
+      "source": "https://pure.uva.nl/ws/files/116330857/1_s2.0_S037907382200069X_main.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T06:27:43.823000Z",
+      "claim": "Learning how to turn a score into that ratio is called calibration.",
+      "evidence": "The paper uses calibration for the step that converts similarity scores into likelihood ratios using pairs of known origin.",
+      "id": "0f3ce2f97f92ae36ec49",
+      "source": "https://pure.uva.nl/ws/files/116330857/1_s2.0_S037907382200069X_main.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T06:27:43.823000Z",
+      "claim": "A ratio of one gives neither explanation an advantage and a ratio below one favours different people.",
+      "evidence": "This follows directly from the definition of the ratio: equal probabilities give 1, and a larger different-source probability gives less than 1.",
+      "id": "cd7ed357906ee678e909",
+      "source": "https://pure.uva.nl/ws/files/116330857/1_s2.0_S037907382200069X_main.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T06:27:43.823000Z",
+      "claim": "The 23% and 7% measure how often the ratio fell below one, and neither says how often someone was wrongly identified.",
+      "evidence": "The methods define this measure as the share of mated pairs with a ratio below 1. It is misleading evidence for true pairs, separate from the false match rates reported elsewhere in the paper.",
+      "id": "5a22b432a9fc02c71900",
+      "source": "https://arxiv.org/pdf/2611.37694v2",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T06:27:43.823000Z",
+      "claim": "The November preprint reported promising results on a surveillance collection called SCface.",
+      "evidence": "Version 1, dated 27 November 2026, gives Cllr 0.020 with synthetic calibration against 0.018 with own data on SCface.",
+      "id": "128126d8be452d6e2466",
+      "source": "https://arxiv.org/pdf/2611.37694v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T06:27:43.823000Z",
+      "claim": "He had selected the method on SCface itself, so the results needed confirmation elsewhere.",
+      "evidence": "Version 1 says the combination was picked after several were compared and needs confirming on other real CCTV sets. Version 2 repeats the SCface selection as a limitation.",
+      "id": "58f423c09068b31e7e76",
+      "source": "https://arxiv.org/pdf/2611.37694v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T06:27:43.823000Z",
+      "claim": "The 31 December revision added ForenFace, ChokePoint and colorFERET.",
+      "evidence": "The version 2 comment names all three among the added sets. Version 1 tested real faces on FairFace, BFW, RFW and SCface only.",
+      "id": "365e85dbb299c33cc263",
+      "source": "https://arxiv.org/abs/2611.37694v2",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T06:27:43.823000Z",
+      "claim": "ChokePoint is another surveillance collection and colorFERET a set of frontal studio portraits.",
+      "evidence": "The dataset table describes ChokePoint as portal CCTV and colorFERET as frontal studio photographs.",
+      "id": "7d5ea0ea796b96c573b8",
+      "source": "https://arxiv.org/pdf/2611.37694v2",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T06:27:43.823000Z",
+      "claim": "Geradts generated portraits from text descriptions and made versions that resembled surveillance stills.",
+      "evidence": "Faces came from text prompts without a real face as input, and were degraded to imitate CCTV stills.",
+      "id": "7dbc90c3b2267286e50f",
+      "source": "https://arxiv.org/pdf/2611.37694v2",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T06:27:43.823000Z",
+      "claim": "He compared the face under examination with the same 600 synthetic faces and used those scores to adjust the original score before applying the calibration learned from synthetic stills.",
+      "evidence": "The method normalises each score with the mean and spread of the probe's scores against a fixed cohort of 600 synthetic references, then applies the CCTV-still calibration.",
+      "id": "ff5ba3e47308d1b87cb3",
+      "source": "https://arxiv.org/pdf/2611.37694v2",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T06:27:43.823000Z",
+      "claim": "When calibrating on real images he kept the people used for calibration separate from those used to test it.",
+      "evidence": "Own-data calibration used five-fold cross-validation with no identity shared between folds.",
+      "id": "7813659a077a2853e36f",
+      "source": "https://arxiv.org/pdf/2611.37694v2",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T06:27:43.823000Z",
+      "claim": "Cllr takes account of direction and strength of the evidence, penalises strong support for the wrong explanation more, and lower is better.",
+      "evidence": "The published formula sums logarithmic costs that grow as the ratio moves further to the wrong side. Zero is perfect.",
+      "id": "9bec2f748f624a04b1d9",
+      "source": "https://pure.uva.nl/ws/files/116330857/1_s2.0_S037907382200069X_main.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T06:27:43.823000Z",
+      "claim": "On the colorFERET portraits both calibrations scored 0.001.",
+      "evidence": "The transfer results give 0.001 for synthetic calibration and 0.001 for own data.",
+      "id": "9de47cc338a5b1776620",
+      "source": "https://arxiv.org/pdf/2611.37694v2",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T06:27:43.823000Z",
+      "claim": "Within ForenFace the synthetic calibration also scored 0.001 on images from the camera facing people head-on.",
+      "evidence": "The paper reports Cllr 0.001 for the frontal ForenFace camera.",
+      "id": "0d65fc4e781b01781d8b",
+      "source": "https://arxiv.org/pdf/2611.37694v2",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T06:27:43.823000Z",
+      "claim": "On images from two overhead cameras it scored 1.45 and 1.09.",
+      "evidence": "The paper reports 1.45 and 1.09 for the overhead cameras. Two values for cameras in the plural are read as one value each.",
+      "id": "90eb024d56cd784fb21d",
+      "source": "https://arxiv.org/pdf/2611.37694v2",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T06:27:43.823000Z",
+      "claim": "Geradts attributes the gap to how well the generated images covered the conditions the cameras captured.",
+      "evidence": "The paper says coverage of image quality decided the outcome and that evidence was understated outside the synthetic conditions.",
+      "id": "ba09c4d31f30eaaf4646",
+      "source": "https://arxiv.org/pdf/2611.37694v2",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T06:27:43.823000Z",
+      "claim": "The forensic surveillance footage was tested with just one commercial system, whose maker and version the paper withholds.",
+      "evidence": "The limitations say the forensic CCTV was scored with System A only. The methods describe it as commercial with vendor and version withheld.",
+      "id": "619a553602db68ccb89b",
+      "source": "https://arxiv.org/pdf/2611.37694v2",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T06:27:43.823000Z",
+      "claim": "The arXiv sources are version 2 of 31 December 2026 and version 1 of 27 November 2026, under the listed titles.",
+      "evidence": "Both titles and both dates match the arXiv records.",
+      "id": "61a0f8391969df62dc42",
+      "source": "https://arxiv.org/abs/2611.37694v2",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T06:27:43.823000Z",
+      "claim": "The Forensic Science International article is dated 7 March 2022.",
+      "evidence": "The article title matches and its first page says it was available online on 7 March 2022.",
+      "id": "c7241ec14e564efc2222",
+      "source": "https://pure.uva.nl/ws/files/116330857/1_s2.0_S037907382200069X_main.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T06:27:43.823000Z",
+      "claim": "Three surveillance cameras point in different directions from the corner of a brick building against a blue sky. Hustvedt, via Wikimedia Commons, CC BY-SA 3.0, 4:3 crop.",
+      "evidence": "The image was viewed and matches the description. Commons lists Hustvedt as author and CC BY-SA 3.0 as a licence. The story file is a 4:3 crop of that photo.",
+      "id": "cebc05a3ff38fc472e6f",
+      "source": "https://commons.wikimedia.org/wiki/File:Three_Surveillance_cameras.jpg",
+      "verdict": "supported"
+    }
+  ],
+  "checker": "Claude Opus 5.6",
+  "checkerEffort": "high",
   "events": [
-    "events/synthetic-face-calibration-overhead-footage/0001-draft.json"
+    "events/synthetic-face-calibration-overhead-footage/0001-draft.json",
+    "events/synthetic-face-calibration-overhead-footage/0002-review.json"
   ],
   "findings": {},
   "originalDate": "2026-12-31",

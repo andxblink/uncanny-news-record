@@ -1,9 +1,238 @@
 {
-  "assessments": [],
-  "events": [
-    "events/agibot-nora-facial-expression-stage-robot/0001-draft.json"
+  "assessments": [
+    {
+      "checkedAt": "2026-12-30T18:19:53.710000Z",
+      "claim": "AGIBOT unveils NORA, a stage robot designed to look at whoever is speaking",
+      "evidence": "The company announces the unveiling, describes a robot built for live performance, and says it directs its attention toward each speaker while its model coordinates gaze. The title says what it is designed for and claims no proven performance.",
+      "id": "ffc3e2844631c3e016b5",
+      "source": "https://www.agibot.com/news/newsroom/agibot-unveils-nora-an-advanced-ai-powered-hyper-vb4epx",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-30T18:19:53.710000Z",
+      "claim": "AGIBOT says NORA can match its gaze and facial expressions to its speech. A reporter who watched the videos found the expressions looked artificial.",
+      "evidence": "The announcement says the model coordinates speech, gaze and facial expressions, and heise repeats this as a company claim. The heise author writes that the facial expressions in the videos still look noticeably artificial.",
+      "id": "2cdbc5646b89fed80b9b",
+      "source": "https://www.heise.de/news/Agibots-Hyper-Humanoid-Nora-KI-Idol-mit-Model-Massen-11573621.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-30T18:19:53.710000Z",
+      "claim": "Planned publication on 1 January 2027",
+      "evidence": "Planned Berlin release day, taken as given for this check. It falls after the 29 December 2026 announcement and the 30 December 2026 heise report. The day is checked again at activation.",
+      "id": "3650b74591e335fed67f",
+      "source": "https://www.agibot.com/news/newsroom/agibot-unveils-nora-an-advanced-ai-powered-hyper-vb4epx",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-30T18:19:53.710000Z",
+      "claim": "The announcement is dated 29 December 2026",
+      "evidence": "The page carries a publication stamp of 29 December 2026 and a Shanghai dateline of the same day, and says the robot was unveiled that day.",
+      "id": "943e0abe31aef35a217b",
+      "source": "https://www.agibot.com/news/newsroom/agibot-unveils-nora-an-advanced-ai-powered-hyper-vb4epx",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-30T18:19:53.710000Z",
+      "claim": "On 29 December 2026 AGIBOT unveiled NORA, a robot designed to perform on stage and then talk to people in the audience.",
+      "evidence": "The announcement gives the date and says the robot is designed to perform live and interact with audiences. A company executive describes performing first and then engaging with individual audience members.",
+      "id": "0b20dcd8efecb31c133d",
+      "source": "https://www.agibot.com/news/newsroom/agibot-unveils-nora-an-advanced-ai-powered-hyper-vb4epx",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-30T18:19:53.710000Z",
+      "claim": "AGIBOT says that when several visitors take turns speaking, NORA can tell where each voice comes from and turn toward the new speaker.",
+      "evidence": "The company says that with several people taking turns, the robot identifies the direction of each voice and directs its attention toward the speaker. The story attributes this to the company.",
+      "id": "54ddba80d5e78d5a12fc",
+      "source": "https://www.agibot.com/news/newsroom/agibot-unveils-nora-an-advanced-ai-powered-hyper-vb4epx",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-30T18:19:53.710000Z",
+      "claim": "AGIBOT says NORA is the first robot to use WITA-Omni, its AI software for coordinating speech with gestures, facial expressions and shifts in gaze.",
+      "evidence": "The announcement calls NORA the first robot to feature the model and lists speech, gestures, gaze and facial expressions as what it coordinates.",
+      "id": "81ac1ce9a22dada73abe",
+      "source": "https://www.agibot.com/news/newsroom/agibot-unveils-nora-an-advanced-ai-powered-hyper-vb4epx",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-30T18:19:53.710000Z",
+      "claim": "The idea is to give a character fans might follow on a screen a physical presence.",
+      "evidence": "The company describes taking the idea of a virtual idol off the screen and into the physical world.",
+      "id": "88e319a18fe579bc26aa",
+      "source": "https://www.agibot.com/news/newsroom/agibot-unveils-nora-an-advanced-ai-powered-hyper-vb4epx",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-30T18:19:53.710000Z",
+      "claim": "What AGIBOT showed was a concept model.",
+      "evidence": "The announcement calls the unveiled robot a concept model. heise stresses the same status.",
+      "id": "709cf6ce75bacf1426df",
+      "source": "https://www.agibot.com/news/newsroom/agibot-unveils-nora-an-advanced-ai-powered-hyper-vb4epx",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-30T18:19:53.710000Z",
+      "claim": "The company expects to introduce a commercial version in 2027.",
+      "evidence": "The announcement states an expected commercial introduction in 2027, and the story keeps it as an expectation.",
+      "id": "f59a48d56e74c06c65bf",
+      "source": "https://www.agibot.com/news/newsroom/agibot-unveils-nora-an-advanced-ai-powered-hyper-vb4epx",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-30T18:19:53.710000Z",
+      "claim": "AGIBOT pictures a theme park where visitors could meet the character they just saw in a show.",
+      "evidence": "The company gives this as an example: a live show at a theme park followed by individual meetings with visitors.",
+      "id": "9458bb780e3bad87b34d",
+      "source": "https://www.agibot.com/news/newsroom/agibot-unveils-nora-an-advanced-ai-powered-hyper-vb4epx",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-30T18:19:53.710000Z",
+      "claim": "AGIBOT says NORA can remember details from an earlier conversation and pick up the thread when a visitor comes back.",
+      "evidence": "The company says a personalized memory recalls details from earlier conversations and resumes when the robot meets someone again.",
+      "id": "5f70c04fb5a5153b5600",
+      "source": "https://www.agibot.com/news/newsroom/agibot-unveils-nora-an-advanced-ai-powered-hyper-vb4epx",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-30T18:19:53.710000Z",
+      "claim": "Volker Zota wrote the heise online report of 30 December.",
+      "evidence": "The article names Dr. Volker Zota as author and is dated 30 December 2026, 18:33.",
+      "id": "d6ab5b0d55369a9415a2",
+      "source": "https://www.heise.de/news/Agibots-Hyper-Humanoid-Nora-KI-Idol-mit-Model-Massen-11573621.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-30T18:19:53.710000Z",
+      "claim": "Zota wrote that NORA’s facial expressions still looked distinctly artificial to him in the videos.",
+      "evidence": "The German text says that in the videos the facial expressions still appear noticeably artificial. The story presents this as his impression of videos, not as a test.",
+      "id": "98a65f3c90754019414a",
+      "source": "https://www.heise.de/news/Agibots-Hyper-Humanoid-Nora-KI-Idol-mit-Model-Massen-11573621.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-30T18:19:53.710000Z",
+      "claim": "Zota cautioned that it was hard to judge from a recording how it would feel to talk to NORA in person.",
+      "evidence": "He writes that demonstration videos hardly allow a judgement on whether the robot gets past the uncanny valley in conversation, having described that effect as a feeling of unease in the viewer. The story gives the gist in plain words.",
+      "id": "3542e2e8889587492828",
+      "source": "https://www.heise.de/news/Agibots-Hyper-Humanoid-Nora-KI-Idol-mit-Model-Massen-11573621.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-30T18:19:53.710000Z",
+      "claim": "During the stage presentation, Zota thought NORA’s walk and its fingers at the piano looked a little stiff.",
+      "evidence": "He says that in the stage presentation both the walk and the finger movements at the piano still appear somewhat stiff.",
+      "id": "2cd57521ad61640b4c07",
+      "source": "https://www.heise.de/news/Agibots-Hyper-Humanoid-Nora-KI-Idol-mit-Model-Massen-11573621.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-30T18:19:53.710000Z",
+      "claim": "On NORA’s promotional website, the movements looked much smoother to Zota.",
+      "evidence": "He writes that the movements appear clearly more fluid on the promotional page for the robot.",
+      "id": "5ea4bfdd278f6a946001",
+      "source": "https://www.heise.de/news/Agibots-Hyper-Humanoid-Nora-KI-Idol-mit-Model-Massen-11573621.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-30T18:19:53.710000Z",
+      "claim": "Zota wrote that the videos leave open how much of each routine someone planned in advance, whether anyone stepped in during filming and how reliably NORA could repeat those movements.",
+      "evidence": "Intervention during filming and repeatability match. The first item does not: “how much of each routine someone planned in advance” speaks of a share of every routine, while the German asks how many of the routines were fixed beforehand (“wie viele der Abläufe vorab festgelegt wurden”).",
+      "id": "e17fc1798304dccadaa8",
+      "source": "https://www.heise.de/news/Agibots-Hyper-Humanoid-Nora-KI-Idol-mit-Model-Massen-11573621.html",
+      "verdict": "partly"
+    },
+    {
+      "checkedAt": "2026-12-30T18:19:53.710000Z",
+      "claim": "AGIBOT says more than 40 groups of artificial muscles give NORA’s face more than 30 subtle expressions.",
+      "evidence": "The announcement gives more than 40 groups of artificial facial muscles and more than 30 subtle facial expressions.",
+      "id": "3be88c423e2f1371baec",
+      "source": "https://www.agibot.com/news/newsroom/agibot-unveils-nora-an-advanced-ai-powered-hyper-vb4epx",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-30T18:19:53.710000Z",
+      "claim": "AGIBOT puts the face’s response time at less than 200 milliseconds.",
+      "evidence": "The announcement states a facial response time below 200 milliseconds. The story attributes the figure to the company.",
+      "id": "4ab675a2506ff599bc17",
+      "source": "https://www.agibot.com/news/newsroom/agibot-unveils-nora-an-advanced-ai-powered-hyper-vb4epx",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-30T18:19:53.710000Z",
+      "claim": "For the system that tracks a person’s gaze, the company reports an error of at most three degrees.",
+      "evidence": "The figure matches. “the system that tracks a person’s gaze” goes further than the company, which only says that the robot’s eye-tracking system works with an error of three degrees or less. It does not say whose eyes or gaze are tracked, or what the error is measured against.",
+      "id": "20e5e3707551ff01541e",
+      "source": "https://www.agibot.com/news/newsroom/agibot-unveils-nora-an-advanced-ai-powered-hyper-vb4epx",
+      "verdict": "partly"
+    },
+    {
+      "checkedAt": "2026-12-30T18:19:53.710000Z",
+      "claim": "The announcement leaves out what starts and stops the clock for the facial response.",
+      "evidence": "The full announcement gives the figure without a start point, end point or test setup. This is the story’s own reading of the page and it holds.",
+      "id": "3a7936dbe1af12165f65",
+      "source": "https://www.agibot.com/news/newsroom/agibot-unveils-nora-an-advanced-ai-powered-hyper-vb4epx",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-30T18:19:53.710000Z",
+      "claim": "The announcement gives no indication of how long a visitor would wait to hear a reply after asking a question.",
+      "evidence": "The full announcement contains no spoken-reply time. Its only response time concerns the face.",
+      "id": "9138a79aee4faa587cae",
+      "source": "https://www.agibot.com/news/newsroom/agibot-unveils-nora-an-advanced-ai-powered-hyper-vb4epx",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-30T18:19:53.710000Z",
+      "claim": "Neither AGIBOT nor heise reports a test in which people had an unscripted conversation with NORA and rated the experience.",
+      "evidence": "Neither linked page reports such a test. heise adds that it is not proven whether the systems work together as shown in unplanned conversations. The preceding question about two visitors is openly the story’s own.",
+      "id": "a21c3fa6a0c4e55b0dc4",
+      "source": "https://www.heise.de/news/Agibots-Hyper-Humanoid-Nora-KI-Idol-mit-Model-Massen-11573621.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-30T18:19:53.710000Z",
+      "claim": "The source list names the AGIBOT announcement of 29 December 2026 and the heise online report of 30 December 2026.",
+      "evidence": "Both links open the named pages, and the publishers, titles and dates match.",
+      "id": "332c952ea8ae754ee255",
+      "source": "https://www.heise.de/news/Agibots-Hyper-Humanoid-Nora-KI-Idol-mit-Model-Massen-11573621.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-30T18:19:53.710000Z",
+      "claim": "An open grand piano on stage at Berlin’s Konzerthaus, facing rows of empty seats. Photo by Jorge Royan, CC BY-SA 3.0, via Wikimedia Commons, illustrative, cropped to 4:3.",
+      "evidence": "The file page names the same hall, author, requested attribution and licence, which permits commercial use and adaptation with credit and share-alike. The story image is a 4:3 crop of that photo, the alt text fits, and the credit marks it as illustrative and cropped.",
+      "id": "e05e4c2cb7e737c02fd3",
+      "source": "https://commons.wikimedia.org/wiki/File:Berlin-_Grand_piano_at_the_main_hall_stage_in_the_Konzerthaus_-_4189.jpg",
+      "verdict": "supported"
+    }
   ],
-  "findings": {},
+  "checker": "Claude Opus 5.6",
+  "checkerEffort": "high",
+  "events": [
+    "events/agibot-nora-facial-expression-stage-robot/0001-draft.json",
+    "events/agibot-nora-facial-expression-stage-robot/0002-review.json"
+  ],
+  "findings": {
+    "20e5e3707551ff01541e": {
+      "claim": "For the system that tracks a person’s gaze, the company reports an error of at most three degrees.",
+      "evidence": "The figure matches. “the system that tracks a person’s gaze” goes further than the company, which only says that the robot’s eye-tracking system works with an error of three degrees or less. It does not say whose eyes or gaze are tracked, or what the error is measured against.",
+      "flaggedAt": "2026-12-30T18:19:53.710000Z",
+      "id": "20e5e3707551ff01541e",
+      "source": "https://www.agibot.com/news/newsroom/agibot-unveils-nora-an-advanced-ai-powered-hyper-vb4epx",
+      "verdict": "partly"
+    },
+    "e17fc1798304dccadaa8": {
+      "claim": "Zota wrote that the videos leave open how much of each routine someone planned in advance, whether anyone stepped in during filming and how reliably NORA could repeat those movements.",
+      "evidence": "Intervention during filming and repeatability match. The first item does not: “how much of each routine someone planned in advance” speaks of a share of every routine, while the German asks how many of the routines were fixed beforehand (“wie viele der Abläufe vorab festgelegt wurden”).",
+      "flaggedAt": "2026-12-30T18:19:53.710000Z",
+      "id": "e17fc1798304dccadaa8",
+      "source": "https://www.heise.de/news/Agibots-Hyper-Humanoid-Nora-KI-Idol-mit-Model-Massen-11573621.html",
+      "verdict": "partly"
+    }
+  },
   "originalDate": "2026-12-29",
   "publishedDate": "2027-01-01",
   "sources": [

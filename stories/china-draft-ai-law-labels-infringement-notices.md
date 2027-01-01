@@ -1,8 +1,8 @@
-# China’s draft AI law spells out how to challenge a voice clone
+# China’s draft law would let you notify AI providers when content violates your rights
 
 China’s draft AI law would let people ask a provider to stop generating or transmitting audio that violates their voice rights.
 
-China has [released a draft AI law for public comment](https://npcobserver.com/2026/12/31/china-ai-law-draft-npc/) that spells out how to challenge a voice clone. If the imitation infringes your rights, [Article 73](https://npcobserver.com/wp-content/uploads/2026/12/Artificial-Intelligence-Law-Draft.pdf) would let you ask the AI provider to stop making the audio or to stop transmitting it.
+China has [released a draft AI law for public comment](https://npcobserver.com/2026/12/31/china-ai-law-draft-npc/). If AI-generated content infringes your rights, [Article 73](https://npcobserver.com/wp-content/uploads/2026/12/Artificial-Intelligence-Law-Draft.pdf) would let you send the provider a notice asking it to stop generating or transmitting the content. One possible use of that rule would be to challenge a [clone of your voice](https://www.court.gov.cn/zixun/xiangqing/511101.html).
 
 The Standing Committee of China’s National People’s Congress opened the consultation on 31 December 2026 and set [29 January 2027 as the deadline for comments](https://npcobserver.com/2026/12/31/china-ai-law-draft-npc/), according to the legislative news site NPC Observer. The proposal has no start date. [Article 81](https://npcobserver.com/wp-content/uploads/2026/12/Artificial-Intelligence-Law-Draft.pdf) leaves the day, month and year blank.
 
@@ -16,7 +16,7 @@ If the provider failed to take necessary steps promptly after receiving the noti
 
 ## When a voice is recognisable
 
-The voice example comes from [guidance China’s Supreme People’s Court issued on 7 September 2026](https://www.court.gov.cn/zixun/xiangqing/511101.html). Item 4 describes someone using a person’s voice without consent to train AI, then imitating the sound, intonation and pronunciation so listeners can identify the speaker. Unless the law provides otherwise, the court tells judges to uphold that person’s claim that the imitation violated their voice rights.
+China’s Supreme People’s Court already addressed voice cloning in [guidance issued on 7 September 2026](https://www.court.gov.cn/zixun/xiangqing/511101.html). Item 4 describes someone using a person’s voice without consent to train AI, then imitating its sound, intonation and pronunciation to create a synthetic voice from which the person can be identified. Unless the law provides otherwise, the court tells judges to uphold that person’s claim that the imitation violated their voice rights.
 
 [Item 7](https://www.court.gov.cn/zixun/xiangqing/511101.html) already tells courts what an AI service should do after it receives a notice about a violation of personal rights such as privacy. One step is to stop generating the material. Where an internet user infringes someone’s rights, [Article 1195 of China’s Civil Code](https://www.stats.gov.cn/gk/tjfg/xgfxfg/202503/t20250312_1958939.html) lists steps such as deleting material or blocking access. It too makes the sender responsible for harm from a mistaken notice.
 

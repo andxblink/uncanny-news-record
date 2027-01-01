@@ -1,9 +1,326 @@
 {
-  "assessments": [],
-  "events": [
-    "events/china-draft-ai-law-labels-infringement-notices/0001-draft.json"
+  "assessments": [
+    {
+      "checkedAt": "2026-12-31T18:26:46.171000Z",
+      "claim": "China’s draft AI law spells out how to challenge a voice clone",
+      "evidence": "The draft sets out no procedure for voice clones. Its 81 articles contain no word for voice, voice rights or voice cloning. Article 73 gives a general notice right against AI-generated content that infringes someone’s rights. Applying it to a voice clone is a reasonable reading by the story, drawn from separate court guidance, but the title presents it as something the draft itself spells out.",
+      "id": "112bee1de351d3b7cf05",
+      "source": "https://npcobserver.com/wp-content/uploads/2026/12/Artificial-Intelligence-Law-Draft.pdf",
+      "verdict": "partly"
+    },
+    {
+      "checkedAt": "2026-12-31T18:26:46.171000Z",
+      "claim": "China’s draft AI law would let people ask a provider to stop generating or transmitting audio that violates their voice rights.",
+      "evidence": "Article 73 lets a rights holder notify a provider to take necessary measures such as stopping generation or transmission of infringing AI content. That general wording covers audio infringing voice rights, which the Supreme People’s Court recognises in item 4 of its guidance. The voice application is the story’s; the draft does not name voice or audio.",
+      "id": "d47b8873e83cfc6b3429",
+      "source": "https://npcobserver.com/wp-content/uploads/2026/12/Artificial-Intelligence-Law-Draft.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-31T18:26:46.171000Z",
+      "claim": "pubDate: 2027-01-02",
+      "evidence": "2 January 2027 is the planned Berlin release day. It falls after the 31 December 2026 release and inside the comment period that runs through 29 January 2027.",
+      "id": "a36346687ab971f9e5a7",
+      "source": "https://npcobserver.com/2026/12/31/china-ai-law-draft-npc/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-31T18:26:46.171000Z",
+      "claim": "originalDate: \"2026-12-31\"",
+      "evidence": "NPC Observer says the Standing Committee released the draft for comment on 31 December 2026.",
+      "id": "b4c83ff602a67c7a2a25",
+      "source": "https://npcobserver.com/2026/12/31/china-ai-law-draft-npc/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-31T18:26:46.171000Z",
+      "claim": "China has released a draft AI law for public comment that spells out how to challenge a voice clone.",
+      "evidence": "The release for public comment is confirmed. The draft does not spell out how to challenge a voice clone: it never mentions voices. Article 73 is a general rule on infringing AI-generated content, and the page linked here does not mention voice clones either. The sentence needs to state the general rule and mark the voice clone as an example of how it could apply.",
+      "id": "a6bba719636832b807fb",
+      "source": "https://npcobserver.com/2026/12/31/china-ai-law-draft-npc/",
+      "verdict": "partly"
+    },
+    {
+      "checkedAt": "2026-12-31T18:26:46.171000Z",
+      "claim": "If the imitation infringes your rights, Article 73 would let you ask the AI provider to stop making the audio or to stop transmitting it.",
+      "evidence": "The first sentence of Article 73 gives the rights holder the right to notify the provider to take necessary measures such as stopping generation and stopping transmission. The sentence is conditional on an infringement, so the application to audio follows from the general text.",
+      "id": "f0479518c2915f21773e",
+      "source": "https://npcobserver.com/wp-content/uploads/2026/12/Artificial-Intelligence-Law-Draft.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-31T18:26:46.171000Z",
+      "claim": "The Standing Committee of China’s National People’s Congress opened the consultation on 31 December 2026 and set 29 January 2027 as the deadline for comments, according to the legislative news site NPC Observer.",
+      "evidence": "NPC Observer says the Standing Committee released the draft on December 31, 2026 for comment through January 29, 2027.",
+      "id": "e42143c4fd2e6f119387",
+      "source": "https://npcobserver.com/2026/12/31/china-ai-law-draft-npc/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-31T18:26:46.171000Z",
+      "claim": "The proposal has no start date. Article 81 leaves the day, month and year blank.",
+      "evidence": "Article 81 says the law takes effect from a date whose year, month and day are left empty.",
+      "id": "4b166b048ed217e38a13",
+      "source": "https://npcobserver.com/wp-content/uploads/2026/12/Artificial-Intelligence-Law-Draft.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-31T18:26:46.171000Z",
+      "claim": "Article 73 covers AI-generated content that infringes someone’s rights. It names no particular kind of recording or image.",
+      "evidence": "Article 73 refers only to infringing content generated or synthesised by AI. It lists no media type.",
+      "id": "6049a7e16ac93dd0f5f4",
+      "source": "https://npcobserver.com/wp-content/uploads/2026/12/Artificial-Intelligence-Law-Draft.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-31T18:26:46.171000Z",
+      "claim": "The person who holds the right would have to give the provider their real identity and some initial evidence of the infringement.",
+      "evidence": "Article 73 says the notice should include preliminary evidence of the infringement and the rights holder’s real identity information.",
+      "id": "64b233ae2b6e929c795f",
+      "source": "https://npcobserver.com/wp-content/uploads/2026/12/Artificial-Intelligence-Law-Draft.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-31T18:26:46.171000Z",
+      "claim": "If the provider failed to take necessary steps promptly after receiving the notice, Article 73 would make it liable for the additional harm caused by the delay.",
+      "evidence": "Article 73 makes a provider that does not take necessary measures in time after notice bear tort liability for the enlarged part of the damage.",
+      "id": "78b9ee4f743c90d96ba7",
+      "source": "https://npcobserver.com/wp-content/uploads/2026/12/Artificial-Intelligence-Law-Draft.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-31T18:26:46.171000Z",
+      "claim": "The article sets no deadline in hours or days.",
+      "evidence": "Article 73 says only that measures must be taken in time. It gives no number of hours or days.",
+      "id": "0cd7dfdfd9012f59bc80",
+      "source": "https://npcobserver.com/wp-content/uploads/2026/12/Artificial-Intelligence-Law-Draft.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-31T18:26:46.171000Z",
+      "claim": "The sender would also bear responsibility if a mistaken notice harmed the provider or other users.",
+      "evidence": "Article 73 makes the rights holder liable according to law where a wrong notice causes damage to the provider or other users.",
+      "id": "05b6964744a561b18e19",
+      "source": "https://npcobserver.com/wp-content/uploads/2026/12/Artificial-Intelligence-Law-Draft.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-31T18:26:46.171000Z",
+      "claim": "For intellectual property claims, the article refers to the separate laws and regulations governing those rights.",
+      "evidence": "The last sentence of Article 73 sends infringement of intellectual property to the relevant intellectual property laws and regulations.",
+      "id": "bdbc8476bd4d4a7a7768",
+      "source": "https://npcobserver.com/wp-content/uploads/2026/12/Artificial-Intelligence-Law-Draft.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-31T18:26:46.171000Z",
+      "claim": "Article 80 defines providers as people or organisations that supply AI products or services to others or later manage or operate them.",
+      "evidence": "Article 80, item 2, defines a provider as an organisation or individual that supplies AI products or services externally, or afterwards manages or operates them.",
+      "id": "f044fa3f66673dd713ba",
+      "source": "https://npcobserver.com/wp-content/uploads/2026/12/Artificial-Intelligence-Law-Draft.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-31T18:26:46.171000Z",
+      "claim": "Under Article 3, the law would cover developing, supplying and using AI in China. It would also cover providers abroad supplying AI to people or organisations in China.",
+      "evidence": "Article 3 applies the law to development, provision and use within China, and to organisations and individuals outside China that provide AI into the country.",
+      "id": "cbe231eb3de840634824",
+      "source": "https://npcobserver.com/wp-content/uploads/2026/12/Artificial-Intelligence-Law-Draft.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-31T18:26:46.171000Z",
+      "claim": "The voice example comes from guidance China’s Supreme People’s Court issued on 7 September 2026.",
+      "evidence": "The court’s page is dated 7 September 2026 and carries the full text of its opinions on disputes involving AI, released that day. Item 4 covers imitated voices.",
+      "id": "5591c94d0fdd660306c8",
+      "source": "https://www.court.gov.cn/zixun/xiangqing/511101.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-31T18:26:46.171000Z",
+      "claim": "Item 4 describes someone using a person’s voice without consent to train AI, then imitating the sound, intonation and pronunciation so listeners can identify the speaker.",
+      "evidence": "Consent, training use and imitation of timbre, intonation and pronunciation style match item 4. The words “so listeners can identify the speaker” add a test the source does not state. Item 4 requires a synthetic voice that can identify the person and does not say that listeners must do the identifying.",
+      "id": "698d7d3e75ce43cad0ca",
+      "source": "https://www.court.gov.cn/zixun/xiangqing/511101.html",
+      "verdict": "partly"
+    },
+    {
+      "checkedAt": "2026-12-31T18:26:46.171000Z",
+      "claim": "Unless the law provides otherwise, the court tells judges to uphold that person’s claim that the imitation violated their voice rights.",
+      "evidence": "Item 4 says the people’s courts support the claim of infringed voice interests according to law, with an exception where the law provides otherwise.",
+      "id": "56636e2d582943a5710d",
+      "source": "https://www.court.gov.cn/zixun/xiangqing/511101.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-31T18:26:46.171000Z",
+      "claim": "Item 7 already tells courts what an AI service should do after it receives a notice about a violation of personal rights such as privacy. One step is to stop generating the material.",
+      "evidence": "Item 7 covers content infringing reputation, privacy and other personality interests. A generative AI provider that does not promptly take necessary measures, such as stopping generation, after notice bears liability.",
+      "id": "75575111477c2861cccf",
+      "source": "https://www.court.gov.cn/zixun/xiangqing/511101.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-31T18:26:46.171000Z",
+      "claim": "Where an internet user infringes someone’s rights, Article 1195 of China’s Civil Code lists steps such as deleting material or blocking access.",
+      "evidence": "Article 1195 lets the rights holder notify the network service provider to take necessary measures such as deletion, blocking or disconnecting links.",
+      "id": "41ab185ab94152b053ec",
+      "source": "https://www.stats.gov.cn/gk/tjfg/xgfxfg/202503/t20250312_1958939.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-31T18:26:46.171000Z",
+      "claim": "It too makes the sender responsible for harm from a mistaken notice.",
+      "evidence": "The third paragraph of Article 1195 makes the rights holder liable for damage a wrong notice causes to the user or the service provider, unless the law provides otherwise.",
+      "id": "ad9c4bf2f5be4d21d822",
+      "source": "https://www.stats.gov.cn/gk/tjfg/xgfxfg/202503/t20250312_1958939.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-31T18:26:46.171000Z",
+      "claim": "Article 45 of the draft would require those who generate or distribute AI content to label it according to national rules.",
+      "evidence": "The last paragraph of Article 45 requires activities that generate or spread AI-generated content to label it under the relevant national provisions.",
+      "id": "82d6cb93c7ec8c854f58",
+      "source": "https://npcobserver.com/wp-content/uploads/2026/12/Artificial-Intelligence-Law-Draft.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-31T18:26:46.171000Z",
+      "claim": "It would also require developers and providers to guard against generating unlawful content, act promptly when they find it and make necessary improvements.",
+      "evidence": "The second paragraph of Article 45 requires developers and providers to prevent prohibited content, deal with unlawful information promptly once found and take necessary improvement measures.",
+      "id": "4beef22139b5cc4d506a",
+      "source": "https://npcobserver.com/wp-content/uploads/2026/12/Artificial-Intelligence-Law-Draft.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-31T18:26:46.171000Z",
+      "claim": "Under China’s rules for online services that make or alter media, in force since 10 January 2023, providers and technical suppliers offering face or voice editing must prompt users to inform the person concerned and obtain separate consent.",
+      "evidence": "Article 14 sets this duty for providers and technical supporters offering editing of biometric information such as faces and voices. Article 25 gives 10 January 2023 as the start date.",
+      "id": "3cb9b52fe8d82721d7b8",
+      "source": "https://www.cac.gov.cn/2022-12/11/c_1672221949354811.htm",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-31T18:26:46.171000Z",
+      "claim": "Article 17 requires prominent labels for services such as voice imitation and face swapping when the result could mislead the public.",
+      "evidence": "Article 17 requires prominent labelling where listed services may confuse or mislead the public. The list includes synthetic and imitated voices and face replacement.",
+      "id": "e59c32b8b1c0bf72b7a2",
+      "source": "https://www.cac.gov.cn/2022-12/11/c_1672221949354811.htm",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-31T18:26:46.171000Z",
+      "claim": "For audio, labelling measures in force since 1 September 2025 allow a spoken notice, a sound cue or, in an interactive service, a prominent notice on screen.",
+      "evidence": "Article 4, item 2, lists a voice prompt or audio rhythm prompt in the audio, or a prominent notice in the interactive interface. Article 14 gives 1 September 2025 as the start date.",
+      "id": "a34afbc5b32e79b88186",
+      "source": "https://www.cac.gov.cn/2025-03/14/c_1743654684782215.htm",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-31T18:26:46.171000Z",
+      "claim": "A label identifying a synthetic voice tells listeners how the recording was made.",
+      "evidence": "This is the story’s explanation. It follows from Article 3, which describes explicit labels as marks on AI-generated content that users can clearly perceive.",
+      "id": "baa6b44ab95ad45b0bdf",
+      "source": "https://www.cac.gov.cn/2025-03/14/c_1743654684782215.htm",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-31T18:26:46.171000Z",
+      "claim": "On its own, it cannot establish whether the person agreed to the imitation.",
+      "evidence": "This is the story’s inference and reads as one. The audio label in Article 4 marks synthetic content, and nothing in the measures makes it a statement of the imitated person’s consent. Consent is dealt with separately in Article 14 of the deep synthesis provisions.",
+      "id": "105f17f55c2b55037a31",
+      "source": "https://www.cac.gov.cn/2025-03/14/c_1743654684782215.htm",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-31T18:26:46.171000Z",
+      "claim": "National People’s Congress: Draft Artificial Intelligence Law, Chinese text hosted by NPC Observer, released for comment 31 December 2026",
+      "evidence": "The link opens the 21-page Chinese draft law with Articles 1 to 81, hosted by NPC Observer. NPC Observer gives 31 December 2026 as its release date.",
+      "id": "06fa097111d1f0ff108d",
+      "source": "https://npcobserver.com/wp-content/uploads/2026/12/Artificial-Intelligence-Law-Draft.pdf",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-31T18:26:46.171000Z",
+      "claim": "NPC Observer: China Solicits Public Comment on Draft Artificial Intelligence Law, 31 December 2026",
+      "evidence": "The page has this title and is dated December 31, 2026.",
+      "id": "567a2eab70efd11eb041",
+      "source": "https://npcobserver.com/2026/12/31/china-ai-law-draft-npc/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-31T18:26:46.171000Z",
+      "claim": "Supreme People’s Court: Opinions on hearing disputes involving artificial intelligence, in Chinese, 7 September 2026",
+      "evidence": "The court’s own page reports the release and carries the full opinions in Chinese, dated 7 September 2026.",
+      "id": "0c5462d693be789fb7d3",
+      "source": "https://www.court.gov.cn/zixun/xiangqing/511101.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-31T18:26:46.171000Z",
+      "claim": "National Bureau of Statistics of China: Civil Code of the People’s Republic of China, in Chinese, adopted 28 May 2020, posted 12 March 2025",
+      "evidence": "The bureau’s page carries the Civil Code, states its adoption on 28 May 2020 and shows a posting date of 12 March 2025.",
+      "id": "afa1ca0c5b9f76dbcd58",
+      "source": "https://www.stats.gov.cn/gk/tjfg/xgfxfg/202503/t20250312_1958939.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-31T18:26:46.171000Z",
+      "claim": "Cyberspace Administration of China: Provisions on deep synthesis in internet information services, in Chinese, 11 December 2022",
+      "evidence": "The administration’s page carries the provisions in Chinese and is dated 11 December 2022.",
+      "id": "4c513c21eb63caac3780",
+      "source": "https://www.cac.gov.cn/2022-12/11/c_1672221949354811.htm",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-31T18:26:46.171000Z",
+      "claim": "Cyberspace Administration of China: Measures for labelling AI-generated and synthetic content, in Chinese, 14 March 2025",
+      "evidence": "The administration’s page carries the notice and the measures in Chinese and is dated 14 March 2025.",
+      "id": "5a236590e57459daeaf4",
+      "source": "https://www.cac.gov.cn/2025-03/14/c_1743654684782215.htm",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-31T18:26:46.171000Z",
+      "claim": "Light reflects off the woven metal wires of a microphone grille in close-up",
+      "evidence": "The image shows bright reflections on crossing metal wires, and Commons describes the photo as a microphone. It lists frankieleon as author, the title “so close” and the CC BY 2.0 licence. The story image matches the full Commons frame at a smaller size, as the credit says. It is an abstract object with no person.",
+      "id": "aeb177de531fc59f9c64",
+      "source": "https://commons.wikimedia.org/wiki/File:So_close_%283604528907%29.jpg",
+      "verdict": "supported"
+    }
   ],
-  "findings": {},
+  "checker": "Claude Opus 5.6",
+  "checkerEffort": "high",
+  "events": [
+    "events/china-draft-ai-law-labels-infringement-notices/0001-draft.json",
+    "events/china-draft-ai-law-labels-infringement-notices/0002-review.json"
+  ],
+  "findings": {
+    "112bee1de351d3b7cf05": {
+      "claim": "China’s draft AI law spells out how to challenge a voice clone",
+      "evidence": "The draft sets out no procedure for voice clones. Its 81 articles contain no word for voice, voice rights or voice cloning. Article 73 gives a general notice right against AI-generated content that infringes someone’s rights. Applying it to a voice clone is a reasonable reading by the story, drawn from separate court guidance, but the title presents it as something the draft itself spells out.",
+      "flaggedAt": "2026-12-31T18:26:46.171000Z",
+      "id": "112bee1de351d3b7cf05",
+      "source": "https://npcobserver.com/wp-content/uploads/2026/12/Artificial-Intelligence-Law-Draft.pdf",
+      "verdict": "partly"
+    },
+    "698d7d3e75ce43cad0ca": {
+      "claim": "Item 4 describes someone using a person’s voice without consent to train AI, then imitating the sound, intonation and pronunciation so listeners can identify the speaker.",
+      "evidence": "Consent, training use and imitation of timbre, intonation and pronunciation style match item 4. The words “so listeners can identify the speaker” add a test the source does not state. Item 4 requires a synthetic voice that can identify the person and does not say that listeners must do the identifying.",
+      "flaggedAt": "2026-12-31T18:26:46.171000Z",
+      "id": "698d7d3e75ce43cad0ca",
+      "source": "https://www.court.gov.cn/zixun/xiangqing/511101.html",
+      "verdict": "partly"
+    },
+    "a6bba719636832b807fb": {
+      "claim": "China has released a draft AI law for public comment that spells out how to challenge a voice clone.",
+      "evidence": "The release for public comment is confirmed. The draft does not spell out how to challenge a voice clone: it never mentions voices. Article 73 is a general rule on infringing AI-generated content, and the page linked here does not mention voice clones either. The sentence needs to state the general rule and mark the voice clone as an example of how it could apply.",
+      "flaggedAt": "2026-12-31T18:26:46.171000Z",
+      "id": "a6bba719636832b807fb",
+      "source": "https://npcobserver.com/2026/12/31/china-ai-law-draft-npc/",
+      "verdict": "partly"
+    }
+  },
   "originalDate": "2026-12-31",
   "publishedDate": "2027-01-02",
   "sources": [

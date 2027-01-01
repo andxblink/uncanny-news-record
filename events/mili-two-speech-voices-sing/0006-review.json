@@ -1,0 +1,197 @@
+{
+  "at": "2027-01-01T18:30:00.096000Z",
+  "capturedAt": "2027-01-01T18:31:43.914325Z",
+  "claims": [
+    {
+      "claim": "Mili adds browser duets for two synthetic speech voices",
+      "evidence": "The 0.3.4 notes announce a singing mode that runs in the browser through WebAssembly, with a two-voice duet for the existing voices suqing and linxi.",
+      "id": "218350287772dc60d81a",
+      "source": "https://github.com/kevinzhow/mili-tts/releases/tag/v0.3.4",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Mili says it now starts with the timing of ordinary speech, then stretches the vowels to fit the tune.",
+      "evidence": "The 0.3.6 notes say a line is first given natural speech durations and is then laid out on the score by lengthening vowels. Version 0.3.7 keeps that order.",
+      "id": "469b8478bc60bc56fa6e",
+      "source": "https://github.com/kevinzhow/mili-tts/releases/tag/v0.3.6",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Publication day: 2 January 2027",
+      "evidence": "This is the planned Berlin publication day, taken as given. It falls one day after the releases the story describes.",
+      "id": "39d6f4b482caf5125864",
+      "source": "https://github.com/kevinzhow/mili-tts/releases/tag/v0.3.4",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Original date: 1 January 2027",
+      "evidence": "The release record gives 1 January 2027, 09:27 UTC for 0.3.4. Versions 0.3.5, 0.3.6 and 0.3.7 followed the same day, also by Berlin time.",
+      "id": "0cb077b7c2dd3d1ea02f",
+      "source": "https://github.com/kevinzhow/mili-tts/releases/tag/v0.3.4",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Mili, a program that reads text aloud, introduced singing in web browsers with version 0.3.4 on 1 January.",
+      "evidence": "The notes list singing as new in this version and link a browser demo. The tagged source of 0.3.3 has a browser speaking page but no singing files. The release is dated 1 January 2027.",
+      "id": "ebba8192b3301f224f27",
+      "source": "https://github.com/kevinzhow/mili-tts/releases/tag/v0.3.4",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Two of the speaking voices, linxi and suqing, got solo and duet parts.",
+      "evidence": "The notes name solo and two-voice duet modes and the voices suqing and linxi. A third speaking voice, luchuan, is listed only for speech, so \"two of its speaking voices\" is right.",
+      "id": "56304e68913767dfd91d",
+      "source": "https://github.com/kevinzhow/mili-tts/releases/tag/v0.3.4",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The project says neither voice was retrained.",
+      "evidence": "The notes call the mode zero-retrain and state that it runs on the existing model weights and voice adapters. The story attributes this to the project.",
+      "id": "cf5f82e7d559a9b380e6",
+      "source": "https://github.com/kevinzhow/mili-tts/releases/tag/v0.3.4",
+      "verdict": "supported"
+    },
+    {
+      "claim": "In the duet code linxi takes the melody and suqing the harmony, with the same words on the same beats.",
+      "evidence": "The function that builds the singing plan gives linxi the lead line and suqing the harmony line. Both parts are made from the same text and the same beat list.",
+      "id": "e82dacb698c52fdb3e74",
+      "source": "https://github.com/kevinzhow/mili-tts/blob/v0.3.4/web/site/sing.js",
+      "verdict": "supported"
+    },
+    {
+      "claim": "In a canon the voices take turns starting the same tune: suqing goes first, and a few beats later linxi starts at the beginning while suqing carries on.",
+      "evidence": "The canon branch gives both voices the lead line, starts suqing at once and delays linxi by a set number of beats, three or four in the supplied songs. The parts overlap.",
+      "id": "75001a6c2ee559c226a3",
+      "source": "https://github.com/kevinzhow/mili-tts/blob/v0.3.4/web/site/sing.js",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The launch notes describe a melody editor with a piano preview and notes you can drag up or down.",
+      "evidence": "The notes describe an editor in which pitches are dragged along the active scale, with an immediate piano preview.",
+      "id": "abd6e6e0f5e2dfd7cacd",
+      "source": "https://github.com/kevinzhow/mili-tts/releases/tag/v0.3.4",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The editor has an option to generate a harmony part.",
+      "evidence": "The same item in the notes lists automatic harmony within the scale.",
+      "id": "f43eb848a0ca288285d4",
+      "source": "https://github.com/kevinzhow/mili-tts/releases/tag/v0.3.4",
+      "verdict": "supported"
+    },
+    {
+      "claim": "In a duet, each voice has its own animated rice grain mascot to mouth the words.",
+      "evidence": "The notes describe a rice-grain mascot with lip-sync that works independently in two-voice modes. The page code at this version creates one mascot for linxi and another for suqing and moves each from its own mouth track.",
+      "id": "924e1dc1ddbda83df234",
+      "source": "https://github.com/kevinzhow/mili-tts/releases/tag/v0.3.4",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Mili revised how it handles long vowels in version 0.3.5 later that day.",
+      "evidence": "Version 0.3.5 was published at 13:46 UTC on 1 January 2027, about four hours after 0.3.4. Its notes describe replacing the earlier frame stretching with a gentle sustain for held vowels.",
+      "id": "7fb36ff9b4beeef0c487",
+      "source": "https://github.com/kevinzhow/mili-tts/releases/tag/v0.3.5",
+      "verdict": "supported"
+    },
+    {
+      "claim": "In the 0.3.5 timing code the whole syllable fits inside the note and the s starts on the beat.",
+      "evidence": "The allocation function treats the length of a note as the budget for all sounds of its syllable and fills it in order. An opening consonant therefore begins where the note begins.",
+      "id": "013753211f97d20dce55",
+      "source": "https://github.com/kevinzhow/mili-tts/blob/v0.3.5/web/wasm/src/singing.rs",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The 0.3.5 program sets aside a little time for the s and the t and gives the rest to the ee.",
+      "evidence": "Consonants are limited to a few frames each. The central vowel receives whatever remains of the budget after their total is subtracted.",
+      "id": "3943093a07bba6d3144e",
+      "source": "https://github.com/kevinzhow/mili-tts/blob/v0.3.5/web/wasm/src/singing.rs",
+      "verdict": "supported"
+    },
+    {
+      "claim": "In version 0.3.6 the model first shapes the sounds of a line at speaking pace, and the software then stretches them to fit the music.",
+      "evidence": "The notes describe natural speaking durations first and the musical layout second. The singing code at this version follows the same order: acoustic frames at speech length, then a mapping to the score.",
+      "id": "5088940c173eb8eda04b",
+      "source": "https://github.com/kevinzhow/mili-tts/releases/tag/v0.3.6",
+      "verdict": "supported"
+    },
+    {
+      "claim": "For a long ee, version 0.3.6 picks a strong point near the middle of the vowel and varies that choice slightly as it holds the note.",
+      "evidence": "The stretching function looks for the highest energy between 40 and 60 per cent of the vowel, then lets the position it reads from wander a little around that place while the note is held.",
+      "id": "bc17ac2b08c9c1d68e12",
+      "source": "https://github.com/kevinzhow/mili-tts/blob/v0.3.6/web/wasm/src/singing.rs",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Version 0.3.6 moves the s into the last part of the preceding note or rest, so the ee starts on the beat.",
+      "evidence": "The layout function starts each vowel on its beat and takes the time for the consonants ahead of it from the end of the previous note or rest. The release notes say the same for the prior note.",
+      "id": "a114f5b5c1361980d5c2",
+      "source": "https://github.com/kevinzhow/mili-tts/blob/v0.3.6/web/wasm/src/singing.rs",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The first note of a line is an exception because there is no earlier note to borrow time from.",
+      "evidence": "The code reserves separate frames for consonants before the first vowel of a line and gives the lack of a preceding note as the reason.",
+      "id": "edd8b3f78fcbc5f67d6e",
+      "source": "https://github.com/kevinzhow/mili-tts/blob/v0.3.6/web/wasm/src/singing.rs",
+      "verdict": "supported"
+    },
+    {
+      "claim": "With version 0.3.7 the model gets a cue about how high or low to sing while it is still shaping the sounds at speaking pace.",
+      "evidence": "The notes say the target pitch now conditions the acoustic stage before retiming. In the code a new function supplies that pitch for the speech-length frames.",
+      "id": "3902c929db4cf5a883e4",
+      "source": "https://github.com/kevinzhow/mili-tts/releases/tag/v0.3.7",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The 0.3.7 code limits the range of that early cue.",
+      "evidence": "The function clamps the logarithmic pitch value it passes to the acoustic stage between a fixed lower and upper bound.",
+      "id": "0e6695e2a9912c78232a",
+      "source": "https://github.com/kevinzhow/mili-tts/blob/v0.3.7/web/wasm/src/singing.rs",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Version 0.3.7 still uses the pitch written in the score to set the target for the sung note.",
+      "evidence": "The separate function for the sung pitch curve still starts from the written note number and does not use the limited cue. It is unchanged from 0.3.6.",
+      "id": "b6bbe5b8625b9e1fd497",
+      "source": "https://github.com/kevinzhow/mili-tts/blob/v0.3.7/web/wasm/src/singing.rs",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Mili says the same update makes the breath noise in the synthetic voice rise and fall in time with each simulated pulse of the vocal folds.",
+      "evidence": "The notes say breath noise is modulated in step with the phase of the glottal pulse. The pinned sound generator at this version multiplies the noise by a wave that follows that phase on voiced singing frames.",
+      "id": "c75d3443db382a7cd90c",
+      "source": "https://github.com/kevinzhow/mili-tts/releases/tag/v0.3.7",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The release notes for 0.3.4, 0.3.5, 0.3.6 and 0.3.7 report no listening test on whether someone who knows a speaking voice would recognise it in a duet.",
+      "evidence": "All four sets of notes were read in full. They describe features, code changes and unchanged speech output. None reports a listener test or a speaker recognition result for singing.",
+      "id": "2fd2c0040be0429ff7e6",
+      "source": "https://github.com/kevinzhow/mili-tts/releases/tag/v0.3.7",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The source list names eight Mili release and code pages, all dated 1 January 2027.",
+      "evidence": "All eight addresses opened and belong to the Mili project. The four releases are dated 1 January 2027, and each code link points to the tagged version the text discusses.",
+      "id": "96a5d95e2b61a67168c1",
+      "source": "https://github.com/kevinzhow/mili-tts/releases/tag/v0.3.7",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Two black karaoke microphones with blue and red bands against a yellow background. Singstar usb microphones by DynaBlast, via Wikimedia Commons, CC BY-SA 3.0. Cropped, set against yellow and converted to WebP.",
+      "evidence": "The picture shows what the alt text says. The Commons page names DynaBlast as author and lists CC BY-SA 3.0. The original is a tall PNG with a transparent background, which fits the note on crop, yellow background and format.",
+      "id": "0084d3f1ea651a1dcc3c",
+      "source": "https://commons.wikimedia.org/wiki/File:Singstar_usb_microphones.png",
+      "verdict": "supported"
+    }
+  ],
+  "decision": "PASS",
+  "effort": "high",
+  "kind": "review",
+  "model": "Claude Opus 5.6",
+  "publicMarkdownSHA256": "3c4507244d5c501f192228ec7ef90e4ecb61d0bc9da0f310507294d032fb0b4c",
+  "retractions": {},
+  "role": "Checker",
+  "story": "mili-two-speech-voices-sing",
+  "terms": "CC BY 4.0 for original editorial text and data. Third-party quotations retain their original rights."
+}

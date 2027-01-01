@@ -1,0 +1,288 @@
+{
+  "at": "2026-12-30T18:22:29.205000Z",
+  "capturedAt": "2026-12-30T18:23:28.091387Z",
+  "claims": [
+    {
+      "claim": "US House bill would make AI tools hide a maker's mark in images, video and audio",
+      "evidence": "Section 2 requires a latent disclosure carrying the provider's name and the AI system's name; section 11 limits content to digital images, video and audio. 'Would' keeps it a proposal.",
+      "id": "d6f7cfb35becc2e94a24",
+      "source": "https://www.govinfo.gov/content/pkg/BILLS-119hr11474ih/html/BILLS-119hr11474ih.htm",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The proposed REVEAL Act would require hidden marks in AI images, video and audio and free tools to check for AI use.",
+      "evidence": "Section 2 covers the hidden marks and section 3 the no-cost verification tool. 'Proposed' marks the status. The feasibility limit is left to the first paragraph of the story.",
+      "id": "57b2bb1b482d939fbea3",
+      "source": "https://www.govinfo.gov/content/pkg/BILLS-119hr11474ih/html/BILLS-119hr11474ih.htm",
+      "verdict": "supported"
+    },
+    {
+      "claim": "pubDate 2026-12-20",
+      "evidence": "The public story page shows 20 December 2026 as its publication day. The update keeps that date and carries its own dated note.",
+      "id": "46e6a30a3c0e75f4fa05",
+      "source": "https://uncanny.news/stories/us-reveal-act-ai-content-disclosure-bill/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "originalDate 2026-12-16",
+      "evidence": "The status record gives 16 December 2026 as the introduction date, and the introduced text carries the same date.",
+      "id": "7b4f252b95f45f1f464e",
+      "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11474.xml",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A bill introduced in the US House of Representatives on 16 December 2026 would require companies that develop and offer public generative AI tools to embed hidden disclosures where technically feasible and reasonable.",
+      "evidence": "The text is dated 16 December 2026. Section 2(a)(1) sets the duty with that feasibility limit, and section 11(3) covers those who both produce and make available a publicly accessible system.",
+      "id": "8e57acb69f62943de073",
+      "source": "https://www.govinfo.gov/content/pkg/BILLS-119hr11474ih/html/BILLS-119hr11474ih.htm",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The rule would cover images, video and audio those tools create or substantially alter.",
+      "evidence": "Section 2(a)(1) reaches content the provider's system created or substantially altered; section 11(2) defines content as digital images, video and audio.",
+      "id": "0ee425ac647efe7eae40",
+      "source": "https://www.govinfo.gov/content/pkg/BILLS-119hr11474ih/html/BILLS-119hr11474ih.htm",
+      "verdict": "supported"
+    },
+    {
+      "claim": "H.R. 11474 was introduced by Troy Carter, a Louisiana Democrat.",
+      "evidence": "The record lists bill HR 11474 with sponsor Troy A. Carter, D-LA, district 2.",
+      "id": "35ef1b869bc865b12e55",
+      "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11474.xml",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Debbie Dingell, a Michigan Democrat, and James Moylan, the Republican delegate from Guam, are original cosponsors.",
+      "evidence": "Both are flagged as original cosponsors dated 16 December 2026: Dingell as D-MI, Moylan as a delegate, R-GU.",
+      "id": "189092d3c6d2c5bf5cee",
+      "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11474.xml",
+      "verdict": "supported"
+    },
+    {
+      "claim": "As of 30 December 2026, the latest action on record was its referral to the Energy and Commerce Committee on 16 December.",
+      "evidence": "Fetched on 30 December 2026, the record's latest action is the 16 December referral to the House Committee on Energy and Commerce. No later action is listed.",
+      "id": "e9e0d31e88af6cc28d03",
+      "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11474.xml",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The bill is a proposal, not law.",
+      "evidence": "The record shows only introduction and committee referral, with no vote and no enactment.",
+      "id": "9db094994080e84a4412",
+      "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11474.xml",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Updated, 1 January 2027",
+      "evidence": "This is the planned release day of the update, taken as given. The public page still showed the earlier version on 30 December 2026, so the date holds only if the update is released on that day.",
+      "id": "630178a57de097ecb6b6",
+      "source": "https://uncanny.news/stories/us-reveal-act-ai-content-disclosure-bill/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "We checked the newly published House text against the 2 December draft from Carter's office. The provisions described here match the draft.",
+      "evidence": "A word-by-word comparison of sections 1 to 12 in both documents found no difference beyond page headers and line breaks. The publisher's package record shows the introduced text was added on 30 December 2026, which supports 'newly published'.",
+      "id": "12864691fd1c45070955",
+      "source": "https://www.govinfo.gov/content/pkg/BILLS-119hr11474ih/html/BILLS-119hr11474ih.htm",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The compared document is a 2 December draft from Carter's office.",
+      "evidence": "The PDF's page footers are stamped December 2, 2026, its bill number and committee are blank, and Carter's announcement links to it on his House site.",
+      "id": "0fac12341f753c725fe0",
+      "source": "https://troycarter.house.gov/sites/evo-subsites/troycarter.house.gov/files/evo-media-document/cartla_067_xml.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "This story previously said the introduced version might differ.",
+      "evidence": "The public version read on 30 December 2026 says the introduced version may differ from the draft.",
+      "id": "e1a172b066de8e790b57",
+      "source": "https://uncanny.news/stories/us-reveal-act-ai-content-disclosure-bill/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "We also clarified what platforms would have to disclose.",
+      "evidence": "The earlier version spoke of data showing AI involvement. The new wording names content created or substantially altered by AI and says the information goes to each user, as section 4(a)(1)(B) does.",
+      "id": "33adaa197b93dec41acc",
+      "source": "https://uncanny.news/stories/us-reveal-act-ai-content-disclosure-bill/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Carter's announcement calls it the Real-time Enforcement and Verification for Ethical AI Labeling (REVEAL) Act.",
+      "evidence": "The release uses this name and abbreviation. Section 1 of the bill gives the same short titles.",
+      "id": "c0012839f090da46f603",
+      "source": "https://troycarter.house.gov/media/press-releases/representatives-carter-dingell-moylan-introduce-reveal-act-mandate-disclosure",
+      "verdict": "supported"
+    },
+    {
+      "claim": "\"People have a right to know whether the images and videos they are seeing on the Internet have been created by humans or a machine,\" Carter said in the release.",
+      "evidence": "The sentence matches the release word for word and is attributed there to Carter.",
+      "id": "0939fd697d24ac79fec8",
+      "source": "https://troycarter.house.gov/media/press-releases/representatives-carter-dingell-moylan-introduce-reveal-act-mandate-disclosure",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The release argues that people struggle to tell AI-made content from human-made content and overestimate how well they can.",
+      "evidence": "The release makes both points, citing studies. The story presents them as the release's argument, not as its own finding.",
+      "id": "2e1809f036ad159f51db",
+      "source": "https://troycarter.house.gov/media/press-releases/representatives-carter-dingell-moylan-introduce-reveal-act-mandate-disclosure",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A covered provider is anyone who creates, codes or otherwise produces a publicly accessible generative AI system and makes it available.",
+      "evidence": "Section 11(3) has the same two conditions, producing and making available, and the same public-access condition.",
+      "id": "9df0dbc248299e8bd4a5",
+      "source": "https://www.govinfo.gov/content/pkg/BILLS-119hr11474ih/html/BILLS-119hr11474ih.htm",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Where \"technically feasible and reasonable\", providers would have to include a \"latent disclosure\".",
+      "evidence": "Section 2(a)(1) sets this duty to the extent technically feasible and reasonable. Both quoted phrases appear in the text.",
+      "id": "7084e760bca4c65ec92c",
+      "source": "https://www.govinfo.gov/content/pkg/BILLS-119hr11474ih/html/BILLS-119hr11474ih.htm",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The bill defines latent as \"present but not manifest\". Software could read the mark without the viewer seeing it.",
+      "evidence": "The definition in section 11(7) matches word for word. The second sentence is the story's plain reading, and it follows from that definition together with the verification tool and machine-readable data in sections 2 to 4.",
+      "id": "6e320cbfedda1a176baf",
+      "source": "https://www.govinfo.gov/content/pkg/BILLS-119hr11474ih/html/BILLS-119hr11474ih.htm",
+      "verdict": "supported"
+    },
+    {
+      "claim": "\"To the extent technically feasible and reasonable\", the mark would have to resist tampering, name the provider and the AI system, and indicate that the system made or substantially changed the content.",
+      "evidence": "Section 2(a)(2) opens with exactly the quoted limit and applies it to the criteria. They include the provider's name, the system's name, identification of the content as created or substantially altered by it, and being difficult to tamper with. The earlier finding is resolved: the limit now stands on the criteria as well as on the duty in section 2(a)(1).",
+      "id": "806840ce6730359b5006",
+      "source": "https://www.govinfo.gov/content/pkg/BILLS-119hr11474ih/html/BILLS-119hr11474ih.htm",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The disclosure rule excludes text.",
+      "evidence": "Section 11(2)(B) says content does not include text, and the section 2 duty applies only to content.",
+      "id": "e2ca2fb8bc6ad43cac77",
+      "source": "https://www.govinfo.gov/content/pkg/BILLS-119hr11474ih/html/BILLS-119hr11474ih.htm",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Minor edits such as cropping, resizing, colour changes or removing background noise would be exempt if they made no significant difference to how people perceive or interpret the content.",
+      "evidence": "Section 8 lists these edits as not substantial alteration, on the condition that they do not significantly change the perception or meaning of the content. The story keeps that condition.",
+      "id": "f71af6e9db85d6495544",
+      "source": "https://www.govinfo.gov/content/pkg/BILLS-119hr11474ih/html/BILLS-119hr11474ih.htm",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Providers would also have to offer a free, publicly accessible tool to check whether their system created or substantially altered a file.",
+      "evidence": "Section 3(b) requires a no-cost, publicly accessible tool that lets a user assess whether the relevant system created or substantially altered content. Section 3(e) lets a provider meet this by directing users to a compliant third-party tool.",
+      "id": "c61e8e345fa8b6b09508",
+      "source": "https://www.govinfo.gov/content/pkg/BILLS-119hr11474ih/html/BILLS-119hr11474ih.htm",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Providers could reasonably limit access to address demonstrable security risks or malicious use.",
+      "evidence": "Section 3(b)(2) allows reasonable limits to prevent or respond to demonstrable risks to the system's security or integrity, or malicious misuse of the tool.",
+      "id": "785e94b80dc2c111167a",
+      "source": "https://www.govinfo.gov/content/pkg/BILLS-119hr11474ih/html/BILLS-119hr11474ih.htm",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Social media platforms would face two duties, each limited to what is technically feasible and reasonable.",
+      "evidence": "Section 4(a)(1) on detection and identification and section 4(a)(2) on alteration each open with that limit.",
+      "id": "a4f707f189f6fc8b8d9f",
+      "source": "https://www.govinfo.gov/content/pkg/BILLS-119hr11474ih/html/BILLS-119hr11474ih.htm",
+      "verdict": "supported"
+    },
+    {
+      "claim": "They would have to look for machine-readable origin data embedded in or attached to posts. If the data indicated that AI had created or substantially altered the content, platforms would have to make that information available to each user.",
+      "evidence": "Section 4(a)(1)(A) requires detecting embedded or attached provenance data. Section 4(a)(1)(B) requires giving each user enough information to identify such content as created or substantially altered by generative AI.",
+      "id": "864b328d12132437d4a9",
+      "source": "https://www.govinfo.gov/content/pkg/BILLS-119hr11474ih/html/BILLS-119hr11474ih.htm",
+      "verdict": "supported"
+    },
+    {
+      "claim": "They also could not knowingly make substantial changes to that data with the intent to deceive others.",
+      "evidence": "Section 4(a)(2) bars substantial alteration of provenance data done knowingly and with intent to deceive a third party. The story keeps all three conditions.",
+      "id": "1501410f22d7737bb70f",
+      "source": "https://www.govinfo.gov/content/pkg/BILLS-119hr11474ih/html/BILLS-119hr11474ih.htm",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The bill excludes open source models that people can download and run themselves, and services offering only non-user-generated television, music, streaming or film.",
+      "evidence": "Section 6(2) with section 11(9) covers the open source exclusion and section 6(1)(A)(ii) the media services. Section 6 lists further exclusions, for example certain video games, disability aids and code hosting; the story does not call its list complete.",
+      "id": "12087025f04fc0a0d6d1",
+      "source": "https://www.govinfo.gov/content/pkg/BILLS-119hr11474ih/html/BILLS-119hr11474ih.htm",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The Federal Trade Commission would enforce it. States could also sue on behalf of their residents.",
+      "evidence": "Section 5(a) gives enforcement to the FTC. Section 5(b) lets a state bring a civil action for its residents, though not against the same defendant while a federal action over the violation is pending.",
+      "id": "25db8e561bd06f802730",
+      "source": "https://www.govinfo.gov/content/pkg/BILLS-119hr11474ih/html/BILLS-119hr11474ih.htm",
+      "verdict": "supported"
+    },
+    {
+      "claim": "State laws would be overridden only where they conflict, and states could still require more transparency.",
+      "evidence": "Section 9(a) preempts state law only to the extent of a conflict, and section 9(b)(2) preserves state rules that provide greater transparency.",
+      "id": "3cbfb2fc860d2c143457",
+      "source": "https://www.govinfo.gov/content/pkg/BILLS-119hr11474ih/html/BILLS-119hr11474ih.htm",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A 12-member Commission on Artificial Intelligence Transparency would report on the rules yearly, including on ways people remove or fake the marks.",
+      "evidence": "Section 10 sets 12 members and a report at least annually. The report topics include techniques used to remove, degrade or falsify latent disclosures.",
+      "id": "fe1c8328ad000bd32f34",
+      "source": "https://www.govinfo.gov/content/pkg/BILLS-119hr11474ih/html/BILLS-119hr11474ih.htm",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The rules would apply one year after enactment.",
+      "evidence": "Section 12 sets the effective date at one year after enactment.",
+      "id": "192ea82f9dde669f974b",
+      "source": "https://www.govinfo.gov/content/pkg/BILLS-119hr11474ih/html/BILLS-119hr11474ih.htm",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The bill would not require a visible label on a clip with a synthetic face or cloned voice.",
+      "evidence": "Checked across all 12 sections: the provider duty is a latent disclosure, and the platform duty is to make information available. No section requires a visible label on the content itself. The example is the story's own and follows from the coverage of video and audio.",
+      "id": "6488348e24e9bd01c051",
+      "source": "https://www.govinfo.gov/content/pkg/BILLS-119hr11474ih/html/BILLS-119hr11474ih.htm",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Section 4 would let a platform give users a way to check a post's origins themselves.",
+      "evidence": "Section 4(b) lets a platform comply through a user interface where users can learn more about posted content, including whether generative AI created or substantially altered it.",
+      "id": "ccce1864552c9bb59f05",
+      "source": "https://www.govinfo.gov/content/pkg/BILLS-119hr11474ih/html/BILLS-119hr11474ih.htm",
+      "verdict": "supported"
+    },
+    {
+      "claim": "We have covered state measures with similar aims in California and New York.",
+      "evidence": "Both linked story pages open. One covers California's hidden disclosure and platform rules in SB 1000 and AB 2713, the other New York's S6954-B on origin data for AI images, video and audio.",
+      "id": "a17a3aaef3fc20ca7ed1",
+      "source": "https://uncanny.news/stories/california-ai-transparency-act-sb1000-ab2713/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Sources list: introduced text of H.R. 11474, 16 December 2026; Carter release, 16 December 2026; draft bill text, 2 December 2026; GovInfo bill status, updated 17 December 2026.",
+      "evidence": "All four links open the named documents with matching publishers and dates. The status record's update date is 17 December 2026.",
+      "id": "9180001e2ee6fe1d4bf7",
+      "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11474.xml",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Lead image: Rayburn House Office Building, ajay_suresh, CC BY 4.0, via Wikimedia Commons, cropped to 4:3; the alt text describes a white stone building with a columned entrance, two seated statues and a roof flag under a blue sky.",
+      "evidence": "The file page names the same building, author and licence. The picture shows every element in the alt text. The original is about 3:2 and the story image is 4:3, trimmed at the sides, as the crop note says.",
+      "id": "1884bd81ef3cae058604",
+      "source": "https://commons.wikimedia.org/wiki/File:Rayburn_House_Office_Building_(RHOB)_(55255174942).jpg",
+      "verdict": "supported"
+    }
+  ],
+  "decision": "PASS",
+  "effort": "high",
+  "kind": "review",
+  "model": "Claude Opus 5.6",
+  "publicMarkdownSHA256": "a3a90c155bfd6b7b169c6f41081883362aa833b80db35e2530489de78ebc917f",
+  "retractions": {},
+  "role": "Checker",
+  "story": "us-reveal-act-ai-content-disclosure-bill",
+  "terms": "CC BY 4.0 for original editorial text and data. Third-party quotations retain their original rights."
+}

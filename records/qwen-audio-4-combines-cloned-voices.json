@@ -424,7 +424,8 @@
     "events/qwen-audio-4-combines-cloned-voices/0002-review.json",
     "events/qwen-audio-4-combines-cloned-voices/0003-rewrite.json",
     "events/qwen-audio-4-combines-cloned-voices/0004-review.json",
-    "events/qwen-audio-4-combines-cloned-voices/0005-publication.json"
+    "events/qwen-audio-4-combines-cloned-voices/0005-publication.json",
+    "events/qwen-audio-4-combines-cloned-voices/0006-live-check.json"
   ],
   "findings": {
     "75ce47929e7e3bc02a7c": {
@@ -438,6 +439,10 @@
       "verdict": "partly"
     }
   },
+  "firstRelease": "main-150",
+  "firstVerifiedUTC": "2027-01-01T08:02:22.724189Z",
+  "latestRelease": "main-150",
+  "latestVerifiedUTC": "2027-01-01T08:02:22.724189Z",
   "originalDate": "2026-12-30",
   "publishedDate": "2027-01-01",
   "sources": [

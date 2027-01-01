@@ -20,7 +20,7 @@ The [test report](https://github.com/Lumonopolis/lipsync-2d/blob/v0.5.0/BENCHMAR
 
 An animated singer who moves their lips through an instrumental break can look as if they’re singing the guitar part. A filter called [VocalGate](https://huggingface.co/Lumonopolis/lipsync-2d) tries to prevent that. Lumonopolis says the filter can also keep the mouth closed during quiet singing behind the music. For a clean recording of the voice alone, it recommends switching noise reduction off.
 
-An animator with a digital score for a synthetic voice has another option. The [new release](https://github.com/Lumonopolis/lipsync-2d/releases/tag/v0.5.0) can read instructions a musician has written into a Synthesizer V 2 or OpenUtau project, including how far to open the mouth. It can turn those instructions into movements for a character in Live2D or Blender. The [VocalSet figures](https://github.com/Lumonopolis/lipsync-2d/blob/v0.5.0/BENCHMARKS.md) cover only what the software could work out from the sound.
+An animator with a digital score for a synthetic voice has another option. From a [Synthesizer V 2 project](https://github.com/Lumonopolis/lipsync-2d/blob/v0.5.0/README.md), LipSync 2D can read a musician’s instructions for how far to open the mouth. From an [OpenUtau project](https://github.com/Lumonopolis/lipsync-2d/blob/v0.5.0/python/lipsync_2d/performance.py#L1141-L1154), it reads changes in pitch and loudness but no instructions for mouth opening. The [new release](https://github.com/Lumonopolis/lipsync-2d/releases/tag/v0.5.0) can turn cues from either project into movements for a character in Live2D or Blender. The [VocalSet figures](https://github.com/Lumonopolis/lipsync-2d/blob/v0.5.0/BENCHMARKS.md) cover only what the software could work out from the sound.
 
 ## Sources
 
@@ -28,5 +28,7 @@ An animator with a digital score for a synthetic voice has another option. The [
 - [Lumonopolis: LipSync 2D benchmarks, architecture and verification](https://github.com/Lumonopolis/lipsync-2d/blob/v0.5.0/BENCHMARKS.md), 31 December 2026 (UTC)
 - [Lumonopolis: VocalGate v4e test results](https://github.com/Lumonopolis/lipsync-2d/blob/v0.5.0/eval/results_vocalgate_v4e_gate.json), 31 December 2026 (UTC)
 - [Lumonopolis: LipSync 2D v0.5.0 model card](https://huggingface.co/Lumonopolis/lipsync-2d), 1 January 2027
+- [Lumonopolis: LipSync 2D v0.5.0 README](https://github.com/Lumonopolis/lipsync-2d/blob/v0.5.0/README.md), 1 January 2027
+- [Lumonopolis: LipSync 2D v0.5.0 OpenUtau import code](https://github.com/Lumonopolis/lipsync-2d/blob/v0.5.0/python/lipsync_2d/performance.py#L1141-L1154), 1 January 2027
 
 *This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

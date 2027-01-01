@@ -237,7 +237,8 @@
   "checkerEffort": "high",
   "events": [
     "events/lipsync-2d-singing-backing-music/0001-draft.json",
-    "events/lipsync-2d-singing-backing-music/0002-review.json"
+    "events/lipsync-2d-singing-backing-music/0002-review.json",
+    "events/lipsync-2d-singing-backing-music/0003-rewrite.json"
   ],
   "findings": {
     "da800c8c5a181cf2e6fc": {
@@ -245,6 +246,8 @@
       "evidence": "Reading authored instructions from both formats is supported. The words “including how far to open the mouth” hold only for Synthesizer V 2. The bridge code names mouthOpening as a Synthesizer V 2 lane. For OpenUtau it reads pitch, dynamics, breathiness, tension, voicing and energy, sets mouth opening to a fixed neutral value and marks the authored mouth-opening lane as absent. The README for the same version lists the two formats’ controls separately in the same way. The release note puts all controls in one list, which hides the difference.",
       "flaggedAt": "2027-01-01T13:19:30.767000Z",
       "id": "da800c8c5a181cf2e6fc",
+      "rewrite": "events/lipsync-2d-singing-backing-music/0003-rewrite.json",
+      "rewrittenAt": "2027-01-01T13:22:16.168000Z",
       "source": "https://github.com/Lumonopolis/lipsync-2d/blob/v0.5.0/python/lipsync_2d/performance.py",
       "verdict": "partly"
     }
@@ -255,7 +258,9 @@
     "https://github.com/Lumonopolis/lipsync-2d/releases/tag/v0.5.0",
     "https://github.com/Lumonopolis/lipsync-2d/blob/v0.5.0/BENCHMARKS.md",
     "https://github.com/Lumonopolis/lipsync-2d/blob/v0.5.0/eval/results_vocalgate_v4e_gate.json",
-    "https://huggingface.co/Lumonopolis/lipsync-2d"
+    "https://huggingface.co/Lumonopolis/lipsync-2d",
+    "https://github.com/Lumonopolis/lipsync-2d/blob/v0.5.0/README.md",
+    "https://github.com/Lumonopolis/lipsync-2d/blob/v0.5.0/python/lipsync_2d/performance.py#L1141-L1154"
   ],
   "writer": "GPT-6.3 Astra",
   "writerEffort": "high"

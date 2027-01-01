@@ -1,9 +1,230 @@
 {
-  "assessments": [],
-  "events": [
-    "events/heygen-avatar-6-default-video-requests/0001-draft.json"
+  "assessments": [
+    {
+      "checkedAt": "2027-01-01T06:26:31.822000Z",
+      "claim": "HeyGen names Avatar 6 as the default for eligible API video requests",
+      "evidence": "The avatar and image engine entries set Avatar 6 as the default from 1 January 2027 where the account can use it. The change notice names both video creation calls. \"Eligible\" reflects the account condition.",
+      "id": "cd923ac404ede4abb402",
+      "source": "https://developers.heygen.com/docs/reference/create-video",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T06:26:31.822000Z",
+      "claim": "HeyGen lists Avatar 6 as the default from 1 January for eligible requests that omit the engine, but producers can still choose Avatar IV.",
+      "evidence": "The engine entries apply the dated default only when the engine is omitted and the account can use Avatar 6, and give the avatar_iv setting to keep the older engine.",
+      "id": "13ce2fd444d1f02608b3",
+      "source": "https://developers.heygen.com/docs/reference/create-video",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T06:26:31.822000Z",
+      "claim": "Planned publication day: 2 January 2027",
+      "evidence": "Planned Berlin release day, taken as given. It follows the notice and the effective date it reports. The day is checked again at activation.",
+      "id": "11fb5f4af56da2629ab6",
+      "source": "https://developers.heygen.com/docs/changelog",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T06:26:31.822000Z",
+      "claim": "10 December 2026, HeyGen changelog entry",
+      "evidence": "The feed item Avatar Engine Updates is stamped Thu, 10 Dec 2026 22:13:16 GMT, which is also 10 December in Berlin. The changelog page itself shows only December 2026.",
+      "id": "8042c0804da986d819b4",
+      "source": "https://developers.heygen.com/docs/changelog/rss.xml",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T06:26:31.822000Z",
+      "claim": "HeyGen has named Avatar 6 as the default for animating a digital presenter from 1 January 2027.",
+      "evidence": "The notice says the default engine moves from Avatar IV to Avatar 6 effective January 1, 2027, for single and batch video creation. Worded as an announcement, not as an observed switch.",
+      "id": "84421d846f4e8d9beca2",
+      "source": "https://developers.heygen.com/docs/changelog",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T06:26:31.822000Z",
+      "claim": "It replaces Avatar IV in the instructions for single videos and batch orders when the account has access to Avatar 6 and the request leaves out the engine.",
+      "evidence": "Both reference pages carry the same wording in the avatar and image entries: if omitted, Avatar IV until January 1, 2027, then Avatar 6 where the account can use it. The story gives the Studio and Cinematic exceptions later.",
+      "id": "894dc915e717cc51833e",
+      "source": "https://developers.heygen.com/docs/reference/create-video-batch",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T06:26:31.822000Z",
+      "claim": "The engine makes the presenter move and shapes the mouth to match the audio.",
+      "evidence": "The page describes the engine as what animates the image and says the picture is animated with lip-sync to supplied audio or generated speech. Plain explanation consistent with the page.",
+      "id": "aafbce7bd13924c63b59",
+      "source": "https://developers.heygen.com/docs/reference/create-video",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T06:26:31.822000Z",
+      "claim": "In the API, the ordering program can specify whose face to show and leave the animation choice to HeyGen.",
+      "evidence": "A request must name an avatar or supply an image; the engine field is optional and has a server default.",
+      "id": "f6119d61cca2c3848a41",
+      "source": "https://developers.heygen.com/docs/reference/create-video",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T06:26:31.822000Z",
+      "claim": "A producer could keep the same presenter, change just the script and send the next lesson in January; the software could now use a different engine although nobody on the team chose one.",
+      "evidence": "The story's own illustration, introduced as an example and worded as a possibility. It follows from a changed default for requests that omit the engine.",
+      "id": "3dadb4d682188778a103",
+      "source": "https://developers.heygen.com/docs/changelog",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T06:26:31.822000Z",
+      "claim": "Single and batch instructions give the January date for two kinds of request: a saved avatar, and an image of a face.",
+      "evidence": "On both pages the January date appears for the avatar and image request types only. The image type requires a clearly visible human-like face.",
+      "id": "d7059ef4e0e76b6971dd",
+      "source": "https://developers.heygen.com/docs/reference/create-video-batch",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T06:26:31.822000Z",
+      "claim": "HeyGen calls each version of a saved presenter a look and tells developers to check the list of engines that look supports.",
+      "evidence": "HeyGen defines a look as one outfit, pose or style of a character. The video references tell developers to check supported_api_engines on the look.",
+      "id": "2953a9a6dbb72aa3ae6f",
+      "source": "https://developers.heygen.com/docs/avatar-looks",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T06:26:31.822000Z",
+      "claim": "The batch service accepts up to 100 videos at once.",
+      "evidence": "The page allows up to 100 video creation payloads in one request, and the schema sets a maximum of 100 items.",
+      "id": "364fb0dfe69ca3652c98",
+      "source": "https://developers.heygen.com/docs/reference/create-video-batch",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T06:26:31.822000Z",
+      "claim": "The program can choose an engine for each avatar or image in the batch.",
+      "evidence": "Each avatar item and each image item has its own optional engine field.",
+      "id": "e7416fbd95257b25e885",
+      "source": "https://developers.heygen.com/docs/reference/create-video-batch",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T06:26:31.822000Z",
+      "claim": "For a single video or a batch item, producers can keep Avatar IV by specifying avatar_iv as the engine type.",
+      "evidence": "The notice names both calls and says setting the engine type to avatar_iv continues Avatar IV after the transition date. The reference entries repeat this.",
+      "id": "77b54a89d9c3edb63b86",
+      "source": "https://developers.heygen.com/docs/changelog",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T06:26:31.822000Z",
+      "claim": "For a photo avatar, Avatar 6 rejects the setting that controls expressiveness in Avatar IV.",
+      "evidence": "The expressiveness field is for photo avatars and Avatar IV only, and is rejected when the engine type is either Avatar 6 variant.",
+      "id": "84279d7dbe595973ef01",
+      "source": "https://developers.heygen.com/docs/reference/create-video",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T06:26:31.822000Z",
+      "claim": "Avatar 6 has a separate control that the company says can reduce the size and frequency of gestures and soften facial expressions.",
+      "evidence": "The motion_expressiveness option \"less\" is described as giving fewer and smaller gestures and calmer facial expressions. The story attributes the effect to the company.",
+      "id": "8e3050895c747032037f",
+      "source": "https://developers.heygen.com/docs/reference/create-video",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T06:26:31.822000Z",
+      "claim": "For Studio scenes, the single video and batch references still list Avatar IV as the default for an avatar within a scene.",
+      "evidence": "The scene-level avatar engine entry on both pages says it defaults to Avatar IV when omitted and gives no January date.",
+      "id": "f356b3f35ce3c10950cf",
+      "source": "https://developers.heygen.com/docs/reference/create-video-batch",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T06:26:31.822000Z",
+      "claim": "Cinematic Avatar builds a shot from a written description and reference material, has its own model selection, and both pages give its default as seedance_2.",
+      "evidence": "The Cinematic type takes a text prompt, avatar looks and optional reference assets. Its separate model field says omission means seedance_2, on both pages.",
+      "id": "d4c29eec1801aee17656",
+      "source": "https://developers.heygen.com/docs/reference/create-video",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T06:26:31.822000Z",
+      "claim": "The single video page still calls Avatar IV the default in its introduction, while its detailed engine entries give the January date in line with the change notice.",
+      "evidence": "Read on 1 January 2027, the introduction says \"Avatar IV by default\". The avatar and image engine entries give the January switch. The Studio scene entry is the exception already described in the story.",
+      "id": "a0f7fc241b6b93cbf38a",
+      "source": "https://developers.heygen.com/docs/reference/create-video",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T06:26:31.822000Z",
+      "claim": "The changelog feed dates that notice to 10 December 2026.",
+      "evidence": "The item Avatar Engine Updates carries a publication stamp of 10 December 2026.",
+      "id": "cfe9cb08f6971ef800cf",
+      "source": "https://developers.heygen.com/docs/changelog/rss.xml",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T06:26:31.822000Z",
+      "claim": "Those pages give no time zone",
+      "evidence": "The pages state no time zone for the 1 January switch. But the sentence does not say that it means the switch, and it directly follows the sentence about the feed date. The feed does give a time zone for that date: its stamp reads 22:13:16 GMT. As written, the statement is untrue of the feed. It needs to be limited to the 1 January switch.",
+      "id": "1759ccca195e41e375bd",
+      "source": "https://developers.heygen.com/docs/changelog/rss.xml",
+      "verdict": "partly"
+    },
+    {
+      "checkedAt": "2027-01-01T06:26:31.822000Z",
+      "claim": "Those pages give no confirmation that the switch reached every eligible account.",
+      "evidence": "The notice and both references are worded as a scheduled change. Neither they nor the feed reports a completed rollout. The story correctly separates the schedule from observed behaviour.",
+      "id": "6b17ac96d806fb4353bb",
+      "source": "https://developers.heygen.com/docs/changelog",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T06:26:31.822000Z",
+      "claim": "In a November report, HeyGen described asking viewers to judge whether clips showed real footage or an AI presenter.",
+      "evidence": "The report is dated Nov 17, 2026. Its single-clip test shows raters a real or Avatar 6 clip and asks whether it is real or AI.",
+      "id": "784cb965c50f06831cb9",
+      "source": "https://www.heygen.com/research/avatar-6-model",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T06:26:31.822000Z",
+      "claim": "The default change tells producers which engine to expect and offers no new evidence about whether viewers can tell the difference.",
+      "evidence": "The notice has three points: the affected calls, the effective date and how to keep Avatar IV. It contains no viewer test or quality result. This is the story's own, accurate conclusion.",
+      "id": "4c3c6b4edf48e7fb384d",
+      "source": "https://developers.heygen.com/docs/changelog",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T06:26:31.822000Z",
+      "claim": "Five listed HeyGen sources with their titles and dates",
+      "evidence": "All five links open the named pages. Titles match, the changelog page shows December 2026, the feed item 10 December and the report Nov 17, 2026. Both reference pages were readable on 1 January 2027.",
+      "id": "32799ccd1b7a137d4719",
+      "source": "https://www.heygen.com/research/avatar-6-model",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T06:26:31.822000Z",
+      "claim": "Alex Liivet, Vision mixer, CC0 1.0, via Wikimedia Commons, cropped and converted to WebP; rows of yellow, red and white buttons beside two silver levers on a television vision mixer",
+      "evidence": "The file page names Alex Liivet and CC0 1.0 and describes old BBC television equipment. The story picture matches an inner section of the original, so the crop note is right. The alt text describes the visible buttons and two levers.",
+      "id": "1a0b8ceb4ed0c6f80181",
+      "source": "https://commons.wikimedia.org/wiki/File:Vision_mixer_(22114818135).jpg",
+      "verdict": "supported"
+    }
   ],
-  "findings": {},
+  "checker": "Claude Opus 5.6",
+  "checkerEffort": "high",
+  "events": [
+    "events/heygen-avatar-6-default-video-requests/0001-draft.json",
+    "events/heygen-avatar-6-default-video-requests/0002-review.json"
+  ],
+  "findings": {
+    "1759ccca195e41e375bd": {
+      "claim": "Those pages give no time zone",
+      "evidence": "The pages state no time zone for the 1 January switch. But the sentence does not say that it means the switch, and it directly follows the sentence about the feed date. The feed does give a time zone for that date: its stamp reads 22:13:16 GMT. As written, the statement is untrue of the feed. It needs to be limited to the 1 January switch.",
+      "flaggedAt": "2027-01-01T06:26:31.822000Z",
+      "id": "1759ccca195e41e375bd",
+      "source": "https://developers.heygen.com/docs/changelog/rss.xml",
+      "verdict": "partly"
+    }
+  },
   "originalDate": "2026-12-10",
   "publishedDate": "2027-01-02",
   "sources": [

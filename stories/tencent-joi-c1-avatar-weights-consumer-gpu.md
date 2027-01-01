@@ -8,7 +8,7 @@ The [model card](https://huggingface.co/tencent/Joi-C1-Avatar), Tencent's descri
 
 ## What went online when
 
-The news site AI Matter [dates the release to 22 December](https://aimatter.in/2026/12/30/tencent-says-its-downloadable-avatar-model-runs-on-one/). The file histories show that only near-empty pages were created that day. The [program code](https://github.com/Tencent/Joi-C1-Avatar/commits/main) followed on 28 December and the [trained model itself](https://huggingface.co/tencent/Joi-C1-Avatar/commits/main) on 29 December.
+The news site AI Matter [dates the release to 22 December](https://aimatter.in/2026/12/30/tencent-says-its-downloadable-avatar-model-runs-on-one/). The file histories show that only near-empty pages were created that day. The [program code](https://github.com/Tencent/Joi-C1-Avatar/commits/e0fb94ddf7d10cf0dc8e81a8b6dde17d1a889acb) followed on 28 December and the [trained model itself](https://huggingface.co/tencent/Joi-C1-Avatar/commits/main) on 29 December.
 
 ## A face, not a conversation partner
 
@@ -18,9 +18,11 @@ For ordinary chat, DeepSeek receives [the transcript](https://github.com/Tencent
 
 A "Standard" version for data-centre graphics cards, with a 720p picture, and a cloud service are [marked "Coming soon"](https://huggingface.co/tencent/Joi-C1-Avatar).
 
-## Tencent's own numbers
+## Speed and picture quality
 
-The model card gives a speed of [29 frames per second](https://huggingface.co/tencent/Joi-C1-Avatar), the paper [25 on one RTX 4090](https://arxiv.org/abs/2612.35768v2). Tencent calls both results "540p". Its [RTX 4090 preset for about 29 frames per second](https://github.com/Tencent/Joi-C1-Avatar/blob/e0fb94ddf7d10cf0dc8e81a8b6dde17d1a889acb/configs/presets/rtx4090_540p_rect.json) lists 960×528 pixels for horizontal video, 528×960 for vertical and 528×528 for square. The [31 December guide](https://github.com/Tencent/Joi-C1-Avatar/blob/e0fb94ddf7d10cf0dc8e81a8b6dde17d1a889acb/docs/configs.md) lists this as an alternative to the card's 720×720 default. The [paper](https://arxiv.org/pdf/2612.35768v2) gives no exact dimensions for its test.
+The model card gives a speed of [29 frames per second](https://huggingface.co/tencent/Joi-C1-Avatar), the paper [25 on one RTX 4090](https://arxiv.org/abs/2612.35768v2). Tencent calls both results "540p". Its [RTX 4090 preset for about 29 frames per second](https://github.com/Tencent/Joi-C1-Avatar/blob/e0fb94ddf7d10cf0dc8e81a8b6dde17d1a889acb/configs/presets/rtx4090_540p_rect.json) lists 960×528 pixels for horizontal video, 528×960 for vertical and 528×528 for square. The [31 December guide](https://github.com/Tencent/Joi-C1-Avatar/blob/e0fb94ddf7d10cf0dc8e81a8b6dde17d1a889acb/docs/configs.md) lists this as an alternative to the 720×720 default for the RTX 4090. The [paper](https://arxiv.org/pdf/2612.35768v2) gives no exact dimensions for its test.
+
+The developers who added Joi to LocAvatar [published their own RTX 4090 timings](https://github.com/locraftapp/locavatar/blob/9ae740446d8381e619f726b25ac87f9416e33c2b/docs/JOI_AVATAR.md) on 31 December. Their [test script](https://github.com/locraftapp/locavatar/blob/9ae740446d8381e619f726b25ac87f9416e33c2b/benchmarks/official/run_joi_tiers_compare.py) [runs Tencent's program](https://github.com/locraftapp/locavatar/blob/9ae740446d8381e619f726b25ac87f9416e33c2b/engines/nvidia/joi/run_joi_turbo.py) at the 540p setting. They reported 26.88 to 26.97 frames per second for three 960×528 clips with speech or singing and 43.40 to 43.80 for three 528×528 clips without speech. These figures measure speed. They give no score for how lifelike the face looks.
 
 The [paper](https://arxiv.org/pdf/2612.35768v2), a preprint, also compares quality. Joi's scores come from a bigger setup with two data-centre graphics cards, not from the home version. In the conversation test, Tencent's average over five measures was 84.20 for Joi, 86.45 for Vidu S3-Avatar and 86.65 for Tavus CVI Full. Joi passes Tavus only through five bonus points for accepting custom faces, and stays behind Vidu.
 
@@ -36,19 +38,20 @@ These are rules that users accept. In the card, code and paper we found no menti
 
 ## What is not known
 
-We found no independent test of the speed or quality. How many people have the model is also open: on 30 December its page said [downloads "are not tracked"](https://huggingface.co/tencent/Joi-C1-Avatar).
+It is unclear how many people have the model. On 30 December its page said [downloads "are not tracked"](https://huggingface.co/tencent/Joi-C1-Avatar).
 
 ## Sources
 
 - [Hugging Face: Joi C1-Avatar model card](https://huggingface.co/tencent/Joi-C1-Avatar), read 30 December 2026
 - [Hugging Face: file history of Joi C1-Avatar](https://huggingface.co/tencent/Joi-C1-Avatar/commits/main), 22 to 30 December 2026
 - [Hugging Face: MiniMax H3 Community License Agreement, as supplied with Joi C1-Avatar](https://huggingface.co/tencent/Joi-C1-Avatar/blob/main/LICENSE), 2 August 2026
-- [GitHub: history of the Joi C1-Avatar code](https://github.com/Tencent/Joi-C1-Avatar/commits/main), 22 to 30 December 2026
+- [GitHub: history of the Joi C1-Avatar code](https://github.com/Tencent/Joi-C1-Avatar/commits/e0fb94ddf7d10cf0dc8e81a8b6dde17d1a889acb), 22 to 31 December 2026
 - [GitHub: Joi C1-Avatar security policy](https://github.com/Tencent/Joi-C1-Avatar/blob/main/SECURITY.md), read 30 December 2026
 - [GitHub: guide to the optional voice assistant](https://github.com/Tencent/Joi-C1-Avatar/blob/main/assistant/README_en.md), read 30 December 2026
 - [GitHub: helper code that contacts DeepSeek](https://github.com/Tencent/Joi-C1-Avatar/blob/main/assistant/avatar_lite/deepseek.py) and [helper code that handles uploads and speech](https://github.com/Tencent/Joi-C1-Avatar/blob/main/assistant/avatar_lite/app.py), read 30 December 2026
 - [GitHub: voice plug-in](https://github.com/Tencent/Joi-C1-Avatar/blob/e0fb94ddf7d10cf0dc8e81a8b6dde17d1a889acb/assistant/avatar_lite/dsh_bridge.py), [chat messages](https://github.com/Tencent/Joi-C1-Avatar/blob/e0fb94ddf7d10cf0dc8e81a8b6dde17d1a889acb/assistant/avatar_lite/front_desk.py), [audio sent to DeepSeek](https://github.com/Tencent/Joi-C1-Avatar/blob/e0fb94ddf7d10cf0dc8e81a8b6dde17d1a889acb/assistant/avatar_lite/deepseek.py) and [standalone helper](https://github.com/Tencent/Joi-C1-Avatar/blob/e0fb94ddf7d10cf0dc8e81a8b6dde17d1a889acb/assistant/avatar_lite/dialog.py), 31 December 2026
 - [GitHub: RTX 4090 preset labelled 540p](https://github.com/Tencent/Joi-C1-Avatar/blob/e0fb94ddf7d10cf0dc8e81a8b6dde17d1a889acb/configs/presets/rtx4090_540p_rect.json) and [guide to graphics card settings](https://github.com/Tencent/Joi-C1-Avatar/blob/e0fb94ddf7d10cf0dc8e81a8b6dde17d1a889acb/docs/configs.md), 31 December 2026
+- [LocAvatar: Joi C1-Avatar Turbo test results](https://github.com/locraftapp/locavatar/blob/9ae740446d8381e619f726b25ac87f9416e33c2b/docs/JOI_AVATAR.md), [test cases](https://github.com/locraftapp/locavatar/blob/9ae740446d8381e619f726b25ac87f9416e33c2b/benchmarks/official/run_joi_tiers_compare.py) and [code that runs Joi](https://github.com/locraftapp/locavatar/blob/9ae740446d8381e619f726b25ac87f9416e33c2b/engines/nvidia/joi/run_joi_turbo.py), 31 December 2026
 - [GitHub: code that writes the video file](https://github.com/Tencent/Joi-C1-Avatar/blob/main/scripts/run_realtime_loop.py), read 30 December 2026
 - [arXiv: Joi C1: Real-Time Causal Streaming Avatar Generation and Full-Duplex Interactive Intelligence](https://arxiv.org/abs/2612.35768v2), version 2, 28 December 2026, and [the full paper as a PDF](https://arxiv.org/pdf/2612.35768v2)
 - [AI Matter: Tencent says its downloadable avatar model runs on one RTX 4090](https://aimatter.in/2026/12/30/tencent-says-its-downloadable-avatar-model-runs-on-one/), 30 December 2026

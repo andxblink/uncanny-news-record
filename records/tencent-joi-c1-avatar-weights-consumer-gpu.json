@@ -1273,7 +1273,8 @@
     "events/tencent-joi-c1-avatar-weights-consumer-gpu/0003-rewrite.json",
     "events/tencent-joi-c1-avatar-weights-consumer-gpu/0004-review.json",
     "events/tencent-joi-c1-avatar-weights-consumer-gpu/0005-rewrite.json",
-    "events/tencent-joi-c1-avatar-weights-consumer-gpu/0006-review.json"
+    "events/tencent-joi-c1-avatar-weights-consumer-gpu/0006-review.json",
+    "events/tencent-joi-c1-avatar-weights-consumer-gpu/0007-rewrite.json"
   ],
   "findings": {
     "4024982b500253fd2c1e": {
@@ -1281,6 +1282,8 @@
       "evidence": "No outside quality test was found, but an outside speed measurement exists. LocAvatar, a separate project, published RTX 4090 timings on 31 December 2026: about 26.9 frames per second at 960×528 and about 43 at 528×528. Its test script starts Tencent's own program with the 540p profile. These are the developer's own published figures.",
       "flaggedAt": "2026-12-31T12:19:59.382000Z",
       "id": "4024982b500253fd2c1e",
+      "rewrite": "events/tencent-joi-c1-avatar-weights-consumer-gpu/0007-rewrite.json",
+      "rewrittenAt": "2026-12-31T12:24:22.811000Z",
       "source": "https://github.com/locraftapp/locavatar/blob/Joi/docs/JOI_AVATAR.md",
       "verdict": "partly"
     },
@@ -1289,6 +1292,8 @@
       "evidence": "The date range is out of date. The linked history now includes a commit of 31 December 2026, 09:52 UTC, which is the version the story links for the voice plug-in and settings guide. The other entries match their pages, publishers, titles and dates.",
       "flaggedAt": "2026-12-31T12:19:59.382000Z",
       "id": "7d8f25e6d870d757d8ca",
+      "rewrite": "events/tencent-joi-c1-avatar-weights-consumer-gpu/0007-rewrite.json",
+      "rewrittenAt": "2026-12-31T12:24:22.811000Z",
       "source": "https://github.com/Tencent/Joi-C1-Avatar/commits/main",
       "verdict": "partly"
     },
@@ -1327,23 +1332,26 @@
   "publishedDate": "2027-01-02",
   "sources": [
     "https://huggingface.co/tencent/Joi-C1-Avatar",
-    "https://github.com/Tencent/Joi-C1-Avatar/blob/main/SECURITY.md",
-    "https://aimatter.in/2026/12/30/tencent-says-its-downloadable-avatar-model-runs-on-one/",
-    "https://github.com/Tencent/Joi-C1-Avatar/commits/main",
     "https://huggingface.co/tencent/Joi-C1-Avatar/commits/main",
-    "https://arxiv.org/abs/2612.35768v2",
+    "https://huggingface.co/tencent/Joi-C1-Avatar/blob/main/LICENSE",
+    "https://github.com/Tencent/Joi-C1-Avatar/commits/e0fb94ddf7d10cf0dc8e81a8b6dde17d1a889acb",
+    "https://github.com/Tencent/Joi-C1-Avatar/blob/main/SECURITY.md",
     "https://github.com/Tencent/Joi-C1-Avatar/blob/main/assistant/README_en.md",
-    "https://github.com/Tencent/Joi-C1-Avatar/blob/main/assistant/avatar_lite/app.py",
     "https://github.com/Tencent/Joi-C1-Avatar/blob/main/assistant/avatar_lite/deepseek.py",
-    "https://github.com/Tencent/Joi-C1-Avatar/blob/e0fb94ddf7d10cf0dc8e81a8b6dde17d1a889acb/assistant/avatar_lite/front_desk.py",
+    "https://github.com/Tencent/Joi-C1-Avatar/blob/main/assistant/avatar_lite/app.py",
     "https://github.com/Tencent/Joi-C1-Avatar/blob/e0fb94ddf7d10cf0dc8e81a8b6dde17d1a889acb/assistant/avatar_lite/dsh_bridge.py",
+    "https://github.com/Tencent/Joi-C1-Avatar/blob/e0fb94ddf7d10cf0dc8e81a8b6dde17d1a889acb/assistant/avatar_lite/front_desk.py",
     "https://github.com/Tencent/Joi-C1-Avatar/blob/e0fb94ddf7d10cf0dc8e81a8b6dde17d1a889acb/assistant/avatar_lite/deepseek.py",
     "https://github.com/Tencent/Joi-C1-Avatar/blob/e0fb94ddf7d10cf0dc8e81a8b6dde17d1a889acb/assistant/avatar_lite/dialog.py",
     "https://github.com/Tencent/Joi-C1-Avatar/blob/e0fb94ddf7d10cf0dc8e81a8b6dde17d1a889acb/configs/presets/rtx4090_540p_rect.json",
     "https://github.com/Tencent/Joi-C1-Avatar/blob/e0fb94ddf7d10cf0dc8e81a8b6dde17d1a889acb/docs/configs.md",
+    "https://github.com/locraftapp/locavatar/blob/9ae740446d8381e619f726b25ac87f9416e33c2b/docs/JOI_AVATAR.md",
+    "https://github.com/locraftapp/locavatar/blob/9ae740446d8381e619f726b25ac87f9416e33c2b/benchmarks/official/run_joi_tiers_compare.py",
+    "https://github.com/locraftapp/locavatar/blob/9ae740446d8381e619f726b25ac87f9416e33c2b/engines/nvidia/joi/run_joi_turbo.py",
+    "https://github.com/Tencent/Joi-C1-Avatar/blob/main/scripts/run_realtime_loop.py",
+    "https://arxiv.org/abs/2612.35768v2",
     "https://arxiv.org/pdf/2612.35768v2",
-    "https://huggingface.co/tencent/Joi-C1-Avatar/blob/main/LICENSE",
-    "https://github.com/Tencent/Joi-C1-Avatar/blob/main/scripts/run_realtime_loop.py"
+    "https://aimatter.in/2026/12/30/tencent-says-its-downloadable-avatar-model-runs-on-one/"
   ],
   "writer": "GPT-6.3 Astra",
   "writerEffort": "high"

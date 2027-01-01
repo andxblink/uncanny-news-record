@@ -535,7 +535,8 @@
     "events/taamtoom-chat-character-reactions/0001-draft.json",
     "events/taamtoom-chat-character-reactions/0002-review.json",
     "events/taamtoom-chat-character-reactions/0003-rewrite.json",
-    "events/taamtoom-chat-character-reactions/0004-review.json"
+    "events/taamtoom-chat-character-reactions/0004-review.json",
+    "events/taamtoom-chat-character-reactions/0005-rewrite.json"
   ],
   "findings": {
     "76497430d63f38387b36": {
@@ -543,6 +544,8 @@
       "evidence": "The triggers support a narrower point: in this example both signals follow the chatbot's audio, and neither depends on detecting a person's speech. But the second signal is itself named user.speaking, and the page describes the listening state it sets as one for when the user is typing or speaking. The story states the opposite flatly, does not disclose the name, and follows it with “These are TaamToom’s descriptions”, which presents its own inference as the company's.",
       "flaggedAt": "2027-01-01T14:28:57.249000Z",
       "id": "76497430d63f38387b36",
+      "rewrite": "events/taamtoom-chat-character-reactions/0005-rewrite.json",
+      "rewrittenAt": "2027-01-01T14:31:07.231000Z",
       "source": "https://taamtoom.com/docs",
       "verdict": "partly"
     },

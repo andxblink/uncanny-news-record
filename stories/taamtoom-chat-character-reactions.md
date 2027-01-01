@@ -22,7 +22,7 @@ Even a look of regret can come down to [how a request ended](https://taamtoom.co
 
 For a [voice call in a web browser](https://taamtoom.com/docs), TaamToom says the character moves its mouth to the sound of the chatbot’s voice and goes back to listening when the sound stops. The developer can also supply a transcript so the character can react to the words.
 
-In [TaamToom’s example for a mobile app](https://taamtoom.com/docs), the character sits in a small web page inside the app. The app sends the character a signal when the chatbot’s audio starts. The audio itself never reaches the character. TaamToom says the mouth then moves in a speaking rhythm without matching individual words. When the chatbot’s audio stops, the app sends a second signal to make the character look as though it’s listening. Neither signal tells the character whether a person is speaking.
+In [TaamToom’s example for a mobile app](https://taamtoom.com/docs), the character sits in a small web page inside the app. The app sends the character a signal when the chatbot’s audio starts. The audio itself never reaches the character. TaamToom says the mouth then moves in a speaking rhythm without matching individual words. When the chatbot’s audio stops, the app sends a second signal to make the character look as though it’s listening.
 
 These are TaamToom’s descriptions. Uncanny did not run the software or measure how closely the mouth follows speech. The examples leave open whether the face makes people more likely to trust an answer.
 

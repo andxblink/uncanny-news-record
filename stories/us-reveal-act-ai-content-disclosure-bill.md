@@ -27,6 +27,6 @@ The bill would not require a visible label on a clip with a synthetic face or cl
 - [GovInfo: H.R. 11474, REVEAL Act, as introduced in the House](https://www.govinfo.gov/content/pkg/BILLS-119hr11474ih/html/BILLS-119hr11474ih.htm), 16 December 2026
 - [Office of Rep. Troy A. Carter: Representatives Carter, Dingell, Moylan Introduce the REVEAL Act to Mandate Disclosure of AI Content Online](https://troycarter.house.gov/media/press-releases/representatives-carter-dingell-moylan-introduce-reveal-act-mandate-disclosure), 16 December 2026
 - [Office of Rep. Troy A. Carter: REVEAL Act bill text, draft of 2 December 2026 (PDF)](https://troycarter.house.gov/sites/evo-subsites/troycarter.house.gov/files/evo-media-document/cartla_067_xml.pdf), 2 December 2026
-- [GovInfo: Bill status, H.R. 11474, 119th Congress (XML)](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11474.xml), updated 17 December 2026
+- [GovInfo: Bill status, H.R. 11474, 119th Congress (XML)](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11474.xml), snapshot GovInfo marked as updated on 30 December 2026 at 12:23:18 UTC
 
 *This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

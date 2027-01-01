@@ -496,7 +496,8 @@
     "events/lvw-clone-noisy-voice-references/0002-review.json",
     "events/lvw-clone-noisy-voice-references/0003-rewrite.json",
     "events/lvw-clone-noisy-voice-references/0004-review.json",
-    "events/lvw-clone-noisy-voice-references/0005-publication.json"
+    "events/lvw-clone-noisy-voice-references/0005-publication.json",
+    "events/lvw-clone-noisy-voice-references/0006-live-check.json"
   ],
   "findings": {
     "c7c9000d3cb951b9bbca": {
@@ -510,6 +511,10 @@
       "verdict": "partly"
     }
   },
+  "firstRelease": "main-152",
+  "firstVerifiedUTC": "2027-01-01T23:35:00.884555Z",
+  "latestRelease": "main-152",
+  "latestVerifiedUTC": "2027-01-01T23:35:00.884555Z",
   "originalDate": "2027-01-01",
   "publishedDate": "2027-01-02",
   "sources": [

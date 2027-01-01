@@ -1,0 +1,17 @@
+{
+  "assessments": [],
+  "events": [
+    "events/lipsync-2d-singing-backing-music/0001-draft.json"
+  ],
+  "findings": {},
+  "originalDate": "2027-01-01",
+  "publishedDate": "2027-01-02",
+  "sources": [
+    "https://github.com/Lumonopolis/lipsync-2d/releases/tag/v0.5.0",
+    "https://github.com/Lumonopolis/lipsync-2d/blob/v0.5.0/BENCHMARKS.md",
+    "https://github.com/Lumonopolis/lipsync-2d/blob/v0.5.0/eval/results_vocalgate_v4e_gate.json",
+    "https://huggingface.co/Lumonopolis/lipsync-2d"
+  ],
+  "writer": "GPT-6.3 Astra",
+  "writerEffort": "high"
+}

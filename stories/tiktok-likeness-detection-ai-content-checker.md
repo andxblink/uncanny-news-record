@@ -12,7 +12,7 @@ Content that breaks TikTok's rules against harmful, misleading or nonconsensual 
 
 ## A checker for TikTok's own AI
 
-The second tool sits in TikTok's Transparency Centre. Its [own page](https://www.tiktok.com/safety/en/transparency/ai-content-identification) says it checks whether audio, an image or a video was generated or edited with TikTok AI, and that it can be used without an account. It looks for two signals: C2PA Content Credentials, a metadata standard that TikTok adopted in 2024, and VeraDura, TikTok's proprietary invisible watermark, which the company says is more durable and harder to remove.
+The second tool sits in TikTok's Tools & Guides section. Its [own page](https://www.tiktok.com/safety/en/tools-and-guides/ai-content-identification) says it checks whether audio, an image or a video was generated or edited with TikTok AI, and that it can be used without an account. It looks for two signals: C2PA Content Credentials, a metadata standard that TikTok adopted in 2024, and VeraDura, TikTok's proprietary invisible watermark, which the company says is more durable and harder to remove.
 
 The page sets limits of 20 MB per image and 100 MB per video. TikTok says uploads are deleted right after the result is shown and are never used to train models. Results are offered for general information only, the page adds, and can contain errors.
 
@@ -28,8 +28,10 @@ TikTok says its systems have labelled more than 5 billion AI-generated videos to
 
 - [TikTok Newsroom: More tools to provide clarity and control around AI-generated content](https://newsroom.tiktok.com/TikTok-more-tools-to-provide-clarity-and-control-around-ai-generated-content?lang=en-150), 24 November 2026
 - [TikTok Newsroom: Updates from the 2026 TikTok Safety and Innovation Forum](https://newsroom.tiktok.com/TikTok-updates-from-the-2026-tiktok-safety-and-innovation-forum?lang=en-150), 23 November 2026
-- [TikTok: Identifying content made with TikTok AI](https://www.tiktok.com/safety/en/transparency/ai-content-identification), accessed 27 November 2026
+- [TikTok: Identifying content made with TikTok AI](https://www.tiktok.com/safety/en/tools-and-guides/ai-content-identification), accessed 27 November 2026
 
 *Correction, 28 November 2026. An earlier version said TikTok had published no full list of eligible users anywhere. The claim now covers this announcement only.*
+
+*Correction, 1 January 2027. A page linked in this story has moved on its publisher's site. The link now goes to the new address. The text now names the section where the page sits. Details in the [revision history](#revision-history).*
 
 *This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

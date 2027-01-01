@@ -1,0 +1,204 @@
+{
+  "at": "2026-12-30T18:26:49.405000Z",
+  "capturedAt": "2026-12-30T18:27:22.213393Z",
+  "claims": [
+    {
+      "claim": "Alibaba’s Qwen-Audio-4-TTS can pair one cloned voice with another’s rhythm",
+      "evidence": "Two parameters limited to qwen-audio-4-tts each take a cloned voice: one controls the voice’s characteristics, the other speaking style, intonation and rhythm. The worked example uses voice A for the first and voice B for the second.",
+      "id": "de543f848b5d88b6b438",
+      "source": "https://help.aliyun.com/zh/model-studio/qwen-audio-tts-client-events",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Alibaba Cloud says its new speech model can read text in the voice of one speaker while following the rhythm and intonation of a second.",
+      "evidence": "The reference describes exactly this split for text-to-speech, naming intonation and rhythm among what the second clone controls. The sentence is attributed to the company.",
+      "id": "1388f825d985a4dee6d1",
+      "source": "https://help.aliyun.com/zh/model-studio/qwen-audio-tts-client-events",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Publication date: 1 January 2027",
+      "evidence": "This is the planned Berlin release day, taken as given for this check. It falls after the 30 December 2026 release entry.",
+      "id": "93d4ed08d35090f51982",
+      "source": "https://help.aliyun.com/zh/model-studio/newly-released-models",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Original date: 30 December 2026",
+      "evidence": "The release log carries the qwen-audio-4-tts entry under 2026-12-30.",
+      "id": "ecabdf7b933b7a88cd75",
+      "source": "https://help.aliyun.com/zh/model-studio/newly-released-models",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Alibaba Cloud says the model can draw on two cloned voices to read a single line. In its example one voice supplies the speaker’s distinctive sound and the other the delivery.",
+      "evidence": "The guide’s section on choosing timbre and prosody for qwen-audio-4-tts explains how to take the timbre of A and the prosody of B by creating two cloned voices and passing both in one synthesis request.",
+      "id": "67b40f10d8a11beb5457",
+      "source": "https://help.aliyun.com/zh/model-studio/voice-cloning-user-guide",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Alibaba Cloud released Qwen-Audio-4-TTS on 30 December 2026.",
+      "evidence": "The model release and update log lists qwen-audio-4-tts on 2026-12-30 in both its Beijing and Singapore sections.",
+      "id": "e4e8a5b5518354127768",
+      "source": "https://help.aliyun.com/zh/model-studio/newly-released-models",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The company lists audiobooks, podcasts and dubbing for film and television among the uses.",
+      "evidence": "The model’s entry names content creation, audiobooks, podcasts and film and television dubbing as suitable uses.",
+      "id": "eacd07455d4050d6e01e",
+      "source": "https://help.aliyun.com/zh/model-studio/newly-released-models",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Illustration: the rise or fall in an audiobook line could come from a different reader than the one whose voice is recognised.",
+      "evidence": "The narrator is the story’s own example, introduced with “Imagine”. It follows from the documented split, since the second clone controls intonation, and “could” presents a possibility rather than a tested result.",
+      "id": "64ca2985c29ca6971d4d",
+      "source": "https://help.aliyun.com/zh/model-studio/qwen-audio-tts-client-events",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The reference calls the first voice’s distinctive sound its timbre. The second clone supplies speaking style, including rhythm and the rise and fall of pitch, called prosody.",
+      "evidence": "The fields are named speaker_timbre and speaker_prosody. The first covers voice characteristics and the second speaking style, intonation and rhythm. The plain-word explanation of intonation is faithful.",
+      "id": "5ddeabc1c09a07498739",
+      "source": "https://help.aliyun.com/zh/model-studio/qwen-audio-tts-client-events",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Qwen-Audio-3.1-TTS-Plus already offered voice cloning and controls for emotion, speed and volume.",
+      "evidence": "The entry for the earlier model is dated 2026-10-21. It describes voice cloning and flexible control of emotion, speaking speed and volume, among other traits.",
+      "id": "a95f33debb94590bbf16",
+      "source": "https://help.aliyun.com/zh/model-studio/newly-released-models",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The company lists the option to combine two clones specifically for version 4.",
+      "evidence": "Both the timbre and the prosody parameters are marked as applying only to qwen-audio-4-tts.",
+      "id": "9b130151572a50939211",
+      "source": "https://help.aliyun.com/zh/model-studio/qwen-audio-tts-client-events",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Both voices must be clones made for this model.",
+      "evidence": "Cloned voices are bound to their target model when created and cannot be used across models. The guide says to set qwen-audio-4-tts as the target when creating the two voices.",
+      "id": "5ffb3870a17c7492389d",
+      "source": "https://help.aliyun.com/zh/model-studio/voice-cloning-user-guide",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A voice from the built-in selection cannot fill either part.",
+      "evidence": "Both parameter descriptions allow combinations of cloned voices only and rule out mixing with system voices.",
+      "id": "2d7e7b5b7be997be86fc",
+      "source": "https://help.aliyun.com/zh/model-studio/qwen-audio-tts-client-events",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The default mode favours smooth, natural speech. A second mode for clones aims to keep the delivery close to the recording.",
+      "evidence": "The default mode is described as improving naturalness and fluency. The similarity mode tries to retain the reference audio’s style, intonation and rhythm and works only with cloned voices.",
+      "id": "606f73a3018632ed54bb",
+      "source": "https://help.aliyun.com/zh/model-studio/qwen-audio-tts-client-events",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The example gives no listening test results for the combined voice.",
+      "evidence": "The combination example is a parameter snippet with a short instruction. Neither it nor the rest of the page reports listener recognition or test results.",
+      "id": "592df62c31d4b9795ea5",
+      "source": "https://help.aliyun.com/zh/model-studio/qwen-audio-tts-client-events",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Voice cloning for this model is listed in the Beijing and Singapore service regions.",
+      "evidence": "The guide’s supported-model list names qwen-audio-4-tts under both Beijing and Singapore, and no other region is listed there.",
+      "id": "1f3950037eb7554bcb31",
+      "source": "https://help.aliyun.com/zh/model-studio/voice-cloning-user-guide",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Custom voices stay available for long-term use by default.",
+      "evidence": "The voice management section says created voices are valid long term by default.",
+      "id": "cee2bb60c527814e3e42",
+      "source": "https://help.aliyun.com/zh/model-studio/voice-cloning-user-guide",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Customers can delete a voice they no longer need.",
+      "evidence": "The voice management section lists deleting voices that are no longer used, which also frees quota.",
+      "id": "3254931e3d56a3e07936",
+      "source": "https://help.aliyun.com/zh/model-studio/voice-cloning-user-guide",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The Chinese Model Studio terms require users to own the material they submit or have permission from the rights holders to process it.",
+      "evidence": "Clause 4.3.1(2) has users assure that content is theirs or that the relevant rights holders authorised its processing. Clause 4.3.1 defines that content to include uploads and voice input. Clause 7.4 makes a similar demand for uploaded audio.",
+      "id": "4d86b317e5573a04e581",
+      "source": "https://terms.alicdn.com/legal-agreement/terms/common_platform_service/20230728213935489/20230728213935489.html",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The cloning guide does not say how the service checks whether both speakers agreed to a combined reading.",
+      "evidence": "The full guide covers setup, audio requirements, voice management, regions, quotas and billing. It contains no passage on speaker consent or on verifying it.",
+      "id": "a104eaf39c6c04ca518d",
+      "source": "https://help.aliyun.com/zh/model-studio/voice-cloning-user-guide",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The service can embed a hidden tag in WAV, MP3 and Opus files to identify the audio as AI-generated.",
+      "evidence": "An optional setting controls whether an implicit AIGC label is added to generated audio. When enabled, it is embedded in the supported formats wav, mp3 and opus.",
+      "id": "bba5faf177a1fd420950",
+      "source": "https://help.aliyun.com/zh/model-studio/qwen-audio-tts-client-events",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The hidden tag is off by default.",
+      "evidence": "The enable_aigc_tag setting is optional and its stated default is false.",
+      "id": "8076061dfe557521430e",
+      "source": "https://help.aliyun.com/zh/model-studio/qwen-audio-tts-client-events",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Clause 4.3.1(3) of the service terms requires users to label prominently, as required by law, “information that is not real” created with the service when they publish or share it.",
+      "evidence": "The clause applies when users publish or spread non-real information generated with the service, and says they should by law mark it in a prominent way. The story now keeps that narrower object and no longer extends the duty to all synthetic material.",
+      "id": "75ce47929e7e3bc02a7c",
+      "source": "https://terms.alicdn.com/legal-agreement/terms/common_platform_service/20230728213935489/20230728213935489.html",
+      "verdict": "supported"
+    },
+    {
+      "claim": "“Information that is not real” is our translation of 非真实信息.",
+      "evidence": "The Chinese phrase appears word for word in clause 4.3.1(3). The English is literal and faithful, and the story marks it as its own translation beside the original.",
+      "id": "026878c33d98588398ea",
+      "source": "https://terms.alicdn.com/legal-agreement/terms/common_platform_service/20230728213935489/20230728213935489.html",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The labelling clause is a separate duty for users, distinct from the optional hidden tag.",
+      "evidence": "The clause addresses users and calls for prominent marking, with visible watermarks and statements as examples. It does not mention the hidden audio tag, which is a technical setting in a different document.",
+      "id": "e4a8c7852e4bbd6c5b5e",
+      "source": "https://terms.alicdn.com/legal-agreement/terms/common_platform_service/20230728213935489/20230728213935489.html",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The four sources are Alibaba Cloud’s release log, voice cloning guide, client events reference and Model Studio service agreement, effective 2 September 2026.",
+      "evidence": "All four links open the Chinese pages named. The agreement states an effective date of 2 September 2026, and the release log carries 30 December 2026 entries.",
+      "id": "3888b0288de4f782f840",
+      "source": "https://terms.alicdn.com/legal-agreement/terms/common_platform_service/20230728213935489/20230728213935489.html",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Two silver studio microphones cross at their tips against a black background. Photo by Dejan Krsmanovic, CC BY 2.0, via Wikimedia Commons, cropped to 4:3.",
+      "evidence": "The picture matches the alt text and is a 4:3 crop of the wider original. The file page names the same author and title and shows a completed licence review for CC BY 2.0, which permits commercial use and adaptation with credit.",
+      "id": "c9c028b58043d27d89e8",
+      "source": "https://commons.wikimedia.org/wiki/File:Studio_Microphones_on_Stand_(51877280903).jpg",
+      "verdict": "supported"
+    }
+  ],
+  "decision": "PASS",
+  "effort": "high",
+  "kind": "review",
+  "model": "Claude Opus 5.6",
+  "publicMarkdownSHA256": "ba18a393037a52005cbc6b16b1d8fd989a5a700004a7a408b8aa302b15bdab1e",
+  "retractions": {},
+  "role": "Checker",
+  "story": "qwen-audio-4-combines-cloned-voices",
+  "terms": "CC BY 4.0 for original editorial text and data. Third-party quotations retain their original rights."
+}

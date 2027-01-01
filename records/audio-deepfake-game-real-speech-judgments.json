@@ -1,0 +1,18 @@
+{
+  "assessments": [],
+  "events": [
+    "events/audio-deepfake-game-real-speech-judgments/0001-draft.json"
+  ],
+  "findings": {},
+  "originalDate": "2027-01-01",
+  "publishedDate": "2027-01-02",
+  "sources": [
+    "https://huggingface.co/datasets/mueller91/human-perception-audio-deepfake-2026/commit/363e2862a2deec328812d18fa6877ea7e00b7a12",
+    "https://huggingface.co/datasets/mueller91/human-perception-audio-deepfake-2026/blob/363e2862a2deec328812d18fa6877ea7e00b7a12/data.csv",
+    "https://huggingface.co/datasets/mueller91/human-perception-audio-deepfake-2026",
+    "https://arxiv.org/pdf/2605.26136",
+    "https://huggingface.co/datasets/mueller91/human-perception-audio-deepfake-2026/blob/5b8c87d214b883ccd6df98e7516bcae6d5b2e539/data.csv"
+  ],
+  "writer": "GPT-6.3 Astra",
+  "writerEffort": "high"
+}

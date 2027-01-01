@@ -1,0 +1,239 @@
+{
+  "at": "2027-01-01T14:21:01.434000Z",
+  "capturedAt": "2027-01-01T14:25:39.547191Z",
+  "claims": [
+    {
+      "claim": "TaamToom gives chatbots a face that reacts as the reply arrives",
+      "evidence": "The quick start says the face thinks while the agent works, talks while the reply comes in and then takes on the tone of the reply.",
+      "id": "7ead52a163710de21dc2",
+      "source": "https://taamtoom.com/docs",
+      "verdict": "supported"
+    },
+    {
+      "claim": "TaamToom says its characters can nod when you pause mid-message, move their mouths to a chatbot’s voice and take a cue from the words in its reply.",
+      "evidence": "The documentation states all three: a nod after a typing pause, a mouth driven by the agent’s audio, and a closing mood chosen by word rules. The wording is attributed to the company.",
+      "id": "38a6ad574fb7b4876caa",
+      "source": "https://taamtoom.com/docs",
+      "verdict": "supported"
+    },
+    {
+      "claim": "2 January 2027",
+      "evidence": "Planned Berlin release day, taken as given. It falls one day after the package date shown by the version history.",
+      "id": "4697bf3066887f76fb58",
+      "source": "https://security.snyk.io/package/npm/taamtoom",
+      "verdict": "supported"
+    },
+    {
+      "claim": "1 January 2027",
+      "evidence": "The registry dates 0.1.0 to 1 January 2027, 09:54 UTC, and 0.1.1 to 11:15 UTC the same day. Both are also 1 January in Berlin. Snyk shows the same date.",
+      "id": "f56407b6da2037510769",
+      "source": "https://registry.npmjs.org/taamtoom",
+      "verdict": "supported"
+    },
+    {
+      "claim": "TaamToom released a software package on 1 January that lets developers put an animated face beside a chatbot’s replies.",
+      "evidence": "Snyk dates the published versions to 1 January 2027 and describes an animated character that follows an agent’s replies, for React and Next.js.",
+      "id": "dd1ea908858a67384d9c",
+      "source": "https://security.snyk.io/package/npm/taamtoom",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The character can appear to listen before you have sent a message.",
+      "evidence": "The user.typing event maps to the listening state, and a linked text box makes the character listen while people type.",
+      "id": "a2d06043636d3ce1ba0b",
+      "source": "https://taamtoom.com/docs",
+      "verdict": "supported"
+    },
+    {
+      "claim": "In one example the chat sends a signal with each keystroke, and the character is supposed to nod when you pause.",
+      "evidence": "The code example tells developers to send user.typing on every keystroke and says the character listens, then nods at a pause.",
+      "id": "08680a0e912d87e6d22e",
+      "source": "https://taamtoom.com/docs",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Snyk’s version history lists both 0.1.0 and 0.1.1 for that day on npm, a directory of software for developers.",
+      "evidence": "Both rows carry 1 January 2027. The list also has a third entry, 0.0.0-stage, which the registry describes as a temporary placeholder. The sentence does not say there are only two entries.",
+      "id": "8949b95496b1dd22bb6b",
+      "source": "https://security.snyk.io/package/npm/taamtoom",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The terms of service carry an earlier effective date of 28 December 2026.",
+      "evidence": "The top of the page says the terms are in effect from 28/12/2026.",
+      "id": "ab3a1c9b1d3da342847e",
+      "source": "https://taamtoom.com/terms",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Neither date tells us when the website first went live.",
+      "evidence": "The story’s own inference. An effective date for terms and a package publication date do not establish a website launch, and neither page gives one.",
+      "id": "9274209639609be08add",
+      "source": "https://taamtoom.com/terms",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The catalogue includes a person called Mira, an octopus called Varu and a robot called Wouwou.",
+      "evidence": "The catalogue labels these three names as Person, Octopus and Robot.",
+      "id": "5913e7b5b8be1eb54d4b",
+      "source": "https://taamtoom.com/collection",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The site using the face supplies the AI that writes the answers.",
+      "evidence": "The README says no AI model is included and that users bring their own agent.",
+      "id": "bcdb9424eef879524e7f",
+      "source": "https://github.com/vikasipar/taamtoom",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The new package connects the face to the chat in React, a tool for building web pages.",
+      "evidence": "The source defines a React component that wraps the face element and accepts a chat object.",
+      "id": "7ef720e6851a7009e326",
+      "source": "https://github.com/vikasipar/taamtoom/blob/5c303d91dd468baf9448dd00cbb57344aa4bbf14/packages/taamtoom/src/index.tsx",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The React component passes changes in the chat’s status and messages to the character.",
+      "evidence": "An effect depending on status and messages hands the chat to the face element’s follow method. The JavaScript in both published npm versions contains the same effect.",
+      "id": "897db440d29e42cb56cf",
+      "source": "https://github.com/vikasipar/taamtoom/blob/5c303d91dd468baf9448dd00cbb57344aa4bbf14/packages/taamtoom/src/index.tsx",
+      "verdict": "supported"
+    },
+    {
+      "claim": "It loads the code that draws the face separately from TaamToom’s website.",
+      "evidence": "The component adds a script from taamtoom.com/embed.js, and its opening comment says that script draws the character.",
+      "id": "f903eee2442b5de49b2f",
+      "source": "https://github.com/vikasipar/taamtoom/blob/5c303d91dd468baf9448dd00cbb57344aa4bbf14/packages/taamtoom/src/index.tsx",
+      "verdict": "supported"
+    },
+    {
+      "claim": "With only the text of the reply, TaamToom says the face looks thoughtful while it waits, then appears to speak as the words arrive.",
+      "evidence": "The page says plain text alone makes the face think, talk and settle, with talking tied to the arriving reply.",
+      "id": "9318d1980082d5f09424",
+      "source": "https://taamtoom.com/docs",
+      "verdict": "supported"
+    },
+    {
+      "claim": "At the end, the software looks for particular words in the answer to pick an expression.",
+      "evidence": "The page attributes the final mood to simple word rules applied to the reply in twelve languages, with neutral as the fallback.",
+      "id": "a49d54700ea435bdc738",
+      "source": "https://taamtoom.com/docs",
+      "verdict": "supported"
+    },
+    {
+      "claim": "To show a search in progress, the shop can tell the character when the chatbot starts looking up orders.",
+      "evidence": "For showing tools, the page gives a tool-call message named search_orders sent in the reply stream. The shop setting is the story’s own illustration.",
+      "id": "8c3905c9717afda6603d",
+      "source": "https://taamtoom.com/docs",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The developer can give the face a direct instruction to look as though it is searching.",
+      "evidence": "The page offers a call with agent.searching, and its event table maps that to the searching state.",
+      "id": "6d1d65d6238a11472033",
+      "source": "https://taamtoom.com/docs",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The expression alone gives the shopper no proof that the shop has checked the order.",
+      "evidence": "The story’s own inference, worded as such. The searching state can be set by a direct call, so its appearance does not establish that a lookup took place.",
+      "id": "a76410077c2a6f921ddb",
+      "source": "https://taamtoom.com/docs",
+      "verdict": "supported"
+    },
+    {
+      "claim": "TaamToom says a failed request prompts a sorry face.",
+      "evidence": "The page says a failed request shows as sorry with no extra code.",
+      "id": "8577caf30c34d24eb5d6",
+      "source": "https://taamtoom.com/docs",
+      "verdict": "supported"
+    },
+    {
+      "claim": "If you stop the same request yourself, the character skips the apology.",
+      "evidence": "The page says aborting or cancelling stops the request without a sorry face.",
+      "id": "70843034efd3ca2f1e95",
+      "source": "https://taamtoom.com/docs",
+      "verdict": "supported"
+    },
+    {
+      "claim": "For a voice call in a web browser, TaamToom says the character moves its mouth to the chatbot’s voice and goes back to listening when the sound stops.",
+      "evidence": "The page says the face talks with its mouth on the voice while the agent’s audio plays and listens when it stops. It says a web app follows the voice itself.",
+      "id": "725a224530ea6b3031f9",
+      "source": "https://taamtoom.com/docs",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The developer can also supply a transcript so the character can react to the words.",
+      "evidence": "The page says passing the transcript text as well gives the face the mood.",
+      "id": "758263d549d87cf5cdef",
+      "source": "https://taamtoom.com/docs",
+      "verdict": "supported"
+    },
+    {
+      "claim": "In TaamToom’s example for a mobile app, the character sits in a small web page inside the app.",
+      "evidence": "The mobile section runs the face in a small web view and supplies a short HTML page for it.",
+      "id": "d381231a59b8d4ce146d",
+      "source": "https://taamtoom.com/docs",
+      "verdict": "supported"
+    },
+    {
+      "claim": "It gets signals when someone starts speaking",
+      "evidence": "The mobile example ties its two signals to the agent’s audio: one when that audio starts and one when it stops. The second is named user.speaking, but the example sends it when the agent goes quiet, not when a person is detected speaking. The story’s wording gives a different trigger and omits the stop signal.",
+      "id": "e8230ad6dae9508beb81",
+      "source": "https://taamtoom.com/docs",
+      "verdict": "partly"
+    },
+    {
+      "claim": "The app’s audio never reaches the character.",
+      "evidence": "The page says audio in a native app cannot reach the web view.",
+      "id": "4bfa8d07bf7c15e76480",
+      "source": "https://taamtoom.com/docs",
+      "verdict": "supported"
+    },
+    {
+      "claim": "TaamToom says the mouth then moves in a speaking rhythm without matching individual words.",
+      "evidence": "The page describes a natural speaking rhythm that is not timed to each word.",
+      "id": "61f2d1d104bc237a4815",
+      "source": "https://taamtoom.com/docs",
+      "verdict": "supported"
+    },
+    {
+      "claim": "These are TaamToom’s descriptions. Uncanny did not run the software or measure how closely the mouth follows speech.",
+      "evidence": "The behaviour described comes from the company’s own documentation. The sentence claims no test and discloses that none was made, and the story reports no measurement.",
+      "id": "954adece9ba605839766",
+      "source": "https://taamtoom.com/docs",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The examples leave open whether the face makes people more likely to trust an answer.",
+      "evidence": "The story’s own inference. The cited examples explain set-up and behaviour and report no test of users’ trust in answers.",
+      "id": "4909896a294d1bd13f06",
+      "source": "https://taamtoom.com/docs",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Six listed sources with their publishers, titles and dates",
+      "evidence": "All six links opened at the named pages. Titles match in substance, the terms and package dates match, and the pinned source commit is dated 1 January 2027.",
+      "id": "789419913e1d52fd4036",
+      "source": "https://github.com/vikasipar/taamtoom",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A ventriloquist’s dummy with rosy cheeks, a scarf and a striped jumper in front of white drawers. Coster Joe by Nitrileglove, CC BY-SA 4.0, cropped to 4:3 and converted to WebP.",
+      "evidence": "The file page names the same author and licence and describes a ventriloquist doll. The story image is a 1440 by 1080 crop of the 1536 by 2048 original at its original scale. The alt text matches what is visible.",
+      "id": "8a7cf9f371c51f18a569",
+      "source": "https://commons.wikimedia.org/wiki/File:Coster_Joe.jpg",
+      "verdict": "supported"
+    }
+  ],
+  "decision": "HOLD",
+  "effort": "high",
+  "kind": "review",
+  "model": "Claude Opus 5.6",
+  "publicMarkdownSHA256": "90809e62e65470b3adfc9ce887a2cc9ec6d480cceb6aa74196f44d16db0833cc",
+  "retractions": {},
+  "role": "Checker",
+  "story": "taamtoom-chat-character-reactions",
+  "terms": "CC BY 4.0 for original editorial text and data. Third-party quotations retain their original rights."
+}

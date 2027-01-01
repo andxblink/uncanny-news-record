@@ -1,7 +1,299 @@
 {
-  "assessments": [],
+  "assessments": [
+    {
+      "checkedAt": "2026-12-31T06:22:40.134000Z",
+      "claim": "Humanlike AI companions worried parents more than robot-like ones in a US survey",
+      "evidence": "Section 4.1.2 reports greater concern for the human-like than the robot-like companion (z = 2.18, adjusted p = .044). All participants lived in the U.S.",
+      "id": "8ca43f38e47cc4075120",
+      "source": "https://arxiv.org/html/2612.49151v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-31T06:22:40.134000Z",
+      "claim": "488 parents surveyed; concern varied across fictional companion designs but showed no clear difference across three memory settings.",
+      "evidence": "The final sample is 488. Section 4.1.2 reports appearance differences in concern; section 4.1.3 reports no statistically significant difference in concern across no memory, scheduled deletion and permanent memory. The scenarios are hypothetical.",
+      "id": "3d321e96f03770d9f42c",
+      "source": "https://arxiv.org/html/2612.49151v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-31T06:22:40.134000Z",
+      "claim": "Publication date 2 January 2027",
+      "evidence": "Taken as given as the planned Berlin release day. It follows the 30 December 2026 submission.",
+      "id": "66798b8a7fe6f0ca0248",
+      "source": "https://arxiv.org/abs/2612.49151",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-31T06:22:40.134000Z",
+      "claim": "Original date 30 December 2026",
+      "evidence": "The submission history shows a single version, v1, dated Wed, 30 Dec 2026 18:58:25 UTC, the same calendar day in Berlin.",
+      "id": "b63c4df42b6193734097",
+      "source": "https://arxiv.org/abs/2612.49151",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-31T06:22:40.134000Z",
+      "claim": "Parents who read about a humanlike companion expressed more concern and saw less benefit than parents who read about a robot-like one.",
+      "evidence": "Concern: z = 2.18, p = .044. Benefit: z = -2.85, p = .026, both corrected for multiple comparisons. Each participant saw one vignette, so the comparison is between groups of parents, as worded.",
+      "id": "bb20efeaa624ebf215df",
+      "source": "https://arxiv.org/html/2612.49151v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-31T06:22:40.134000Z",
+      "claim": "Both fictional companions could talk, play and switch activities in response to what a child said or did.",
+      "evidence": "The DailyFriend (human) and BotPal (robot) texts use the same description of talking, playing, adapting and switching activities according to what children say and how they react, in all age and memory versions.",
+      "id": "8cd1ad4da6989d6edb47",
+      "source": "https://osf.io/download/ubv25/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-31T06:22:40.134000Z",
+      "claim": "Explaining their ratings, one parent worried a humanlike companion could make it harder for children to tell people from machines.",
+      "evidence": "Participant P13 says the human-like appearance can confuse children about the difference between humans and machines. Each rating was followed by an open question asking for the reasoning.",
+      "id": "aff91be0f2831edb1a5e",
+      "source": "https://arxiv.org/html/2612.49151v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-31T06:22:40.134000Z",
+      "claim": "Another parent feared it could take the place of human contact.",
+      "evidence": "Participant P45, a different person, says such a companion would replace the need for real human interaction. The story paraphrases and does not quote.",
+      "id": "bdd09ebf7eddea708332",
+      "source": "https://arxiv.org/html/2612.49151v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-31T06:22:40.134000Z",
+      "claim": "The study did not track how children used companions.",
+      "evidence": "Section 3.5 states that actual use was not observed; the data are survey answers to fictional vignettes.",
+      "id": "e6de52b4aefaa925d0a3",
+      "source": "https://arxiv.org/html/2612.49151v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-31T06:22:40.134000Z",
+      "claim": "The survey cannot establish whether any design harmed children.",
+      "evidence": "This is the story’s own inference. It follows from a survey of parents about hypothetical products, and the authors leave effects on children to future longitudinal or in situ studies.",
+      "id": "e44559367a75462e053a",
+      "source": "https://arxiv.org/html/2612.49151v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-31T06:22:40.134000Z",
+      "claim": "Lanjing Liu and colleagues submitted their preprint to arXiv on 30 December 2026.",
+      "evidence": "Lanjing Liu is first author and submitter, with three co-authors: Yaman Yu, Haojian Jin and Yaxing Yao. The date matches the submission history.",
+      "id": "db60f9add568cd01bd1c",
+      "source": "https://arxiv.org/abs/2612.49151",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-31T06:22:40.134000Z",
+      "claim": "The analysis covered 488 parents living in the US.",
+      "evidence": "Section 3.2 gives a final sample of 488 after removing five low-quality responses. U.S. residence and having children were recruitment criteria.",
+      "id": "0ac8696a1d2151ea8da6",
+      "source": "https://arxiv.org/html/2612.49151v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-31T06:22:40.134000Z",
+      "claim": "The team used the research platform Prolific to recruit adults fluent in English.",
+      "evidence": "Section 3.2 lists the Prolific criteria: at least 18, living in the U.S., fluent in English, with children, and an approval rate above 95%.",
+      "id": "c4dc5f182e60d96e0eb0",
+      "source": "https://arxiv.org/html/2612.49151v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-31T06:22:40.134000Z",
+      "claim": "Each parent read one scenario and rated concern and potential benefit separately on five-point scales.",
+      "evidence": "Section 3.1 says each participant evaluated one vignette. Overall concern and perceived benefit were rated on 5-point Likert scales, shown as two questions in the appendix.",
+      "id": "a1a01976f02d08a8c0e4",
+      "source": "https://arxiv.org/html/2612.49151v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-31T06:22:40.134000Z",
+      "claim": "Parents were recruited according to their children’s ages.",
+      "evidence": "Recruitment used child age groups, and a footnote states that age group was not randomly assigned.",
+      "id": "509d68c880ddaa831a67",
+      "source": "https://arxiv.org/html/2612.49151v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-31T06:22:40.134000Z",
+      "claim": "Within each age group, software randomly assigned each parent one of four appearances combined with one of three memory settings.",
+      "evidence": "Qualtrics randomly assigned participants within each age group to one of 12 combinations of appearance and memory retention.",
+      "id": "a7d98b385f0ffd0a5958",
+      "source": "https://arxiv.org/html/2612.49151v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-31T06:22:40.134000Z",
+      "claim": "The companion could resemble a person, a robot, a fairy or a puppy.",
+      "evidence": "The sheet describes DailyFriend (human), BotPal (robot), FairyFriend (fairy) and PawPal (puppy). The paper names the same four levels.",
+      "id": "170a14308da45ca3f9e1",
+      "source": "https://osf.io/download/ubv25/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-31T06:22:40.134000Z",
+      "claim": "It could start each conversation afresh, remember recent exchanges until a scheduled deletion or keep a permanent memory.",
+      "evidence": "The three columns describe no memory of earlier interactions, recent interactions kept until a scheduled deletion, and permanent memory building on all earlier interactions.",
+      "id": "b3524230618615f182f4",
+      "source": "https://osf.io/download/ubv25/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-31T06:22:40.134000Z",
+      "claim": "The researchers accounted for child age group and memory setting when comparing designs.",
+      "evidence": "Section 3.3.1: each cumulative link model included appearance, memory condition and child age group.",
+      "id": "854401cda7b967b6eeef",
+      "source": "https://arxiv.org/html/2612.49151v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-31T06:22:40.134000Z",
+      "claim": "They adjusted their tests to reduce the risk of false alarms from several comparisons.",
+      "evidence": "The Benjamini-Hochberg procedure for false discovery rate correction was applied to the pairwise comparisons.",
+      "id": "976912a66478fc8cdd1e",
+      "source": "https://arxiv.org/html/2612.49151v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-31T06:22:40.134000Z",
+      "claim": "The puppy drew less concern than any of the other three designs.",
+      "evidence": "Lower concern than human-like (z = 5.76), fairy-like (z = 4.12) and robot-like (z = 3.73) companions, each p < .001.",
+      "id": "3b110ab546b6d049d368",
+      "source": "https://arxiv.org/html/2612.49151v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-31T06:22:40.134000Z",
+      "claim": "Parents were less willing to accept the puppy as a learning aid than the humanlike companion or the fairy.",
+      "evidence": "Learning support was more accepted for human-like (z = 2.45, p = .043) and fairy-like (z = 2.80, p = .031) than for puppy-like companions. The paper reports no such result for the robot, and the story does not claim one.",
+      "id": "fc16bbe7311195052d11",
+      "source": "https://arxiv.org/html/2612.49151v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-31T06:22:40.134000Z",
+      "claim": "The puppy scenario gave the companion different abilities: PawPal wagged its tail when stroked and fetched toys.",
+      "evidence": "All nine PawPal texts describe tail wagging when petted, fetching thrown toys, response to touch and voice commands, and excitement through movement and sounds. They lack the adaptive activity text of the other designs.",
+      "id": "ebfcfb83e07f0ad78930",
+      "source": "https://osf.io/download/ubv25/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-31T06:22:40.134000Z",
+      "claim": "Only the other three descriptions said the companion could talk.",
+      "evidence": "FairyFriend, BotPal and DailyFriend can each talk and play in every version. No PawPal text mentions talking, and its row is labelled as having no language.",
+      "id": "206849f7bd042e76d18c",
+      "source": "https://osf.io/download/ubv25/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-31T06:22:40.134000Z",
+      "claim": "That makes it hard to separate the puppy’s looks from its behaviour.",
+      "evidence": "This is the story’s own inference, placed directly after the facts it rests on. Appearance and described abilities change together in the PawPal texts, so the two cannot be separated in comparisons with the puppy.",
+      "id": "aa9e5661e18539f09df7",
+      "source": "https://osf.io/download/ubv25/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-31T06:22:40.134000Z",
+      "claim": "The example questionnaire first asks parents to think of a child aged 15 to 18, then to imagine a child under 10 using PawPal.",
+      "evidence": "Appendix A.1 introduces the scenario with a child aged 15 to 18 (born between 2007 and 2010) in mind; the PawPal text that follows ends with a child under 10. HTML and PDF agree.",
+      "id": "4dc55b2a096cbc80ea62",
+      "source": "https://arxiv.org/html/2612.49151v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-31T06:22:40.134000Z",
+      "claim": "The scenario sheet lists the middle age group as 10 to 15.",
+      "evidence": "All twelve scenarios for the middle group say aged 10-15 years old.",
+      "id": "8313e19b2401cbb9c511",
+      "source": "https://osf.io/download/ubv25/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-31T06:22:40.134000Z",
+      "claim": "The paper gives the middle age group as 10 to 14.",
+      "evidence": "The method section, Table 1, Table 2 and the appendix all give 10-14, so the two materials do disagree.",
+      "id": "ffd282b6a7103571079c",
+      "source": "https://arxiv.org/html/2612.49151v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-31T06:22:40.134000Z",
+      "claim": "There was no statistically significant difference in overall concern or perceived benefit between any two memory settings.",
+      "evidence": "Section 4.1.3 reports that no significant pairwise differences were detected across memory conditions, including for benefits and concerns.",
+      "id": "2121144a758cc541ca74",
+      "source": "https://arxiv.org/html/2612.49151v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-31T06:22:40.134000Z",
+      "claim": "They did not check how well parents understood the settings, and the sample may have been too small to pick up subtle differences.",
+      "evidence": "Section 3.5 says comprehension of the memory conditions was not assessed and that the sample may have limited power for smaller effects. The authors say they cannot establish equivalence.",
+      "id": "c880e8ff809531bd7ac4",
+      "source": "https://arxiv.org/html/2612.49151v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-31T06:22:40.134000Z",
+      "claim": "In written answers, parents raised data or privacy concerns more often when the companion kept information, even temporarily, than when it remembered nothing between conversations.",
+      "evidence": "Section 4.2.3: more data and privacy concerns for permanent (z = 3.38, p = .023) and scheduled memory (z = 3.97, p = .007) than for no memory, from open-ended answers.",
+      "id": "3e3e7e10a6104df9b57a",
+      "source": "https://arxiv.org/html/2612.49151v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-31T06:22:40.134000Z",
+      "claim": "One parent saw a problem with forgetting: whether it would confuse a child to start every conversation with a companion that had forgotten the last one.",
+      "evidence": "Participant P18 questions whether an AI without recollection of earlier interactions suits their child and says the child may become confused at every interaction. The closing question paraphrases this and is not marked as a quotation.",
+      "id": "07b59727746f4ba7f562",
+      "source": "https://arxiv.org/html/2612.49151v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-31T06:22:40.134000Z",
+      "claim": "Source entry: Designing Child–AI Relationships: Parents’ Perspectives on AI Companions, arXiv, 30 December 2026",
+      "evidence": "The linked page is version 1 of the paper with this title.",
+      "id": "1ca61ccfb45adda41480",
+      "source": "https://arxiv.org/html/2612.49151v1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-31T06:22:40.134000Z",
+      "claim": "Source entry: submission history for the preprint, arXiv, 30 December 2026",
+      "evidence": "The linked abstract page carries the submission history with that date.",
+      "id": "e57962acf48ec9a1bac5",
+      "source": "https://arxiv.org/abs/2612.49151",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-31T06:22:40.134000Z",
+      "claim": "Source entry: Vignettes.pdf, survey scenarios, Open Science Framework, file created 4 December 2026",
+      "evidence": "The file record names Vignettes.pdf, created 2026-12-04, in project jfcyb, the project the paper cites for its vignettes. The downloaded file matches the recorded checksum.",
+      "id": "e27a082ee6c295ca9cf7",
+      "source": "https://api.osf.io/v2/files/ubv25/",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-31T06:22:40.134000Z",
+      "claim": "Image: a pink Aibo robot dog lifts a paw to its nose on a clear display stand. Credit: Algebar, Aibo ichigo 03, via Wikimedia Commons, illustrative photo, cropped under CC BY-SA 4.0.",
+      "evidence": "The picture shows a pink robot dog with one front paw raised beside its muzzle on a clear round stand. The file page names Algebar as author, own work, CC BY-SA 4.0, and a Sony Aibo. Comparison with the 4000 x 3000 original confirms a crop. The credit says the photo is illustrative and gives the licence, whose link is recorded with it.",
+      "id": "a010bafce35c94b7b460",
+      "source": "https://commons.wikimedia.org/wiki/File:Aibo_ichigo_03.jpg",
+      "verdict": "supported"
+    }
+  ],
+  "checker": "Claude Opus 5.6",
+  "checkerEffort": "high",
   "events": [
-    "events/us-parents-humanlike-ai-companion-concern/0001-draft.json"
+    "events/us-parents-humanlike-ai-companion-concern/0001-draft.json",
+    "events/us-parents-humanlike-ai-companion-concern/0002-review.json"
   ],
   "findings": {},
   "originalDate": "2026-12-30",

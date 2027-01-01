@@ -1018,7 +1018,8 @@
     "events/malaysia-cybercrimes-act-deepfakes-intimate-images/0004-review.json",
     "events/malaysia-cybercrimes-act-deepfakes-intimate-images/0005-rewrite.json",
     "events/malaysia-cybercrimes-act-deepfakes-intimate-images/0006-review.json",
-    "events/malaysia-cybercrimes-act-deepfakes-intimate-images/0007-publication.json"
+    "events/malaysia-cybercrimes-act-deepfakes-intimate-images/0007-publication.json",
+    "events/malaysia-cybercrimes-act-deepfakes-intimate-images/0008-live-check.json"
   ],
   "findings": {
     "634ca9d7249bb471709b": {
@@ -1042,6 +1043,10 @@
       "verdict": "partly"
     }
   },
+  "firstRelease": "main-152",
+  "firstVerifiedUTC": "2027-01-01T23:35:00.884555Z",
+  "latestRelease": "main-152",
+  "latestVerifiedUTC": "2027-01-01T23:35:00.884555Z",
   "originalDate": "2026-12-11",
   "publishedDate": "2027-01-02",
   "sources": [

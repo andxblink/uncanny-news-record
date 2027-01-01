@@ -8,7 +8,7 @@ TaamToom [released a software package on 1 January](https://security.snyk.io/pac
 
 The [character catalogue](https://taamtoom.com/collection) includes a person called Mira, an octopus called Varu and a robot called Wouwou. The site using the face supplies the [AI that writes the answers](https://github.com/vikasipar/taamtoom).
 
-The new package connects the face to the chat in React, a tool for building web pages. The [React component](https://github.com/vikasipar/taamtoom/blob/5c303d91dd468baf9448dd00cbb57344aa4bbf14/packages/taamtoom/src/index.tsx) passes changes in the chat’s status and messages to the character. It loads the code that draws the face separately from TaamToom’s website.
+The new package connects the face to the chat in React, a tool for building web pages. The [React component](https://github.com/vikasipar/taamtoom/blob/5c303d91dd468baf9448dd00cbb57344aa4bbf14/packages/taamtoom/src/index.tsx) passes changes in the chat’s status and messages to the character. By default, the component loads a separate script from taamtoom.com to draw the face.
 
 ## What makes a face look busy?
 
@@ -22,7 +22,7 @@ Even a look of regret can come down to [how a request ended](https://taamtoom.co
 
 For a [voice call in a web browser](https://taamtoom.com/docs), TaamToom says the character moves its mouth to the sound of the chatbot’s voice and goes back to listening when the sound stops. The developer can also supply a transcript so the character can react to the words.
 
-In [TaamToom’s example for a mobile app](https://taamtoom.com/docs), the character sits in a small web page inside the app. It gets signals when someone starts speaking, but the app’s audio never reaches it. TaamToom says the mouth then moves in a speaking rhythm without matching individual words.
+In [TaamToom’s example for a mobile app](https://taamtoom.com/docs), the character sits in a small web page inside the app. The app sends the character a signal when the chatbot’s audio starts. The audio itself never reaches the character. TaamToom says the mouth then moves in a speaking rhythm without matching individual words. When the chatbot’s audio stops, the app sends a second signal to make the character look as though it’s listening. Neither signal tells the character whether a person is speaking.
 
 These are TaamToom’s descriptions. Uncanny did not run the software or measure how closely the mouth follows speech. The examples leave open whether the face makes people more likely to trust an answer.
 

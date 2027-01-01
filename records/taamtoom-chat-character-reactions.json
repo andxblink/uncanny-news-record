@@ -261,7 +261,8 @@
   "checkerEffort": "high",
   "events": [
     "events/taamtoom-chat-character-reactions/0001-draft.json",
-    "events/taamtoom-chat-character-reactions/0002-review.json"
+    "events/taamtoom-chat-character-reactions/0002-review.json",
+    "events/taamtoom-chat-character-reactions/0003-rewrite.json"
   ],
   "findings": {
     "e8230ad6dae9508beb81": {
@@ -269,6 +270,8 @@
       "evidence": "The mobile example ties its two signals to the agent’s audio: one when that audio starts and one when it stops. The second is named user.speaking, but the example sends it when the agent goes quiet, not when a person is detected speaking. The story’s wording gives a different trigger and omits the stop signal.",
       "flaggedAt": "2027-01-01T14:21:01.434000Z",
       "id": "e8230ad6dae9508beb81",
+      "rewrite": "events/taamtoom-chat-character-reactions/0003-rewrite.json",
+      "rewrittenAt": "2027-01-01T14:26:08.557000Z",
       "source": "https://taamtoom.com/docs",
       "verdict": "partly"
     }

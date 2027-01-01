@@ -18,7 +18,7 @@ The [same article](https://www.bottlemusic.ai/en/legal/terms) makes exceptions f
 
 A detail shared with a singer can turn up elsewhere. [BottleMusic’s privacy policy](https://www.bottlemusic.ai/en/legal/privacy) says the service can remember up to 50 facts from a signed-in member’s artist chat on the website, such as a name or a taste in music. It shares those memories with The Bottles, [the AI characters that pick music for listeners](https://www.einpresswire.com/article/965873949/as-platforms-crack-down-on-ai-music-onesky-ai-launches-a-streaming-service-featuring-ai-artists). According to the [policy](https://www.bottlemusic.ai/en/legal/privacy), choosing “Clear conversation” in either chat clears both chats and their shared memories. It leaves some information in place, including what the member said they liked about songs.
 
-## Two dates for the public test
+## Timing of the public test
 
 The [terms](https://www.bottlemusic.ai/en/legal/terms) give 1 January 2027 as the official opening. The [company announcement](https://www.einpresswire.com/article/965873949/as-platforms-crack-down-on-ai-music-onesky-ai-launches-a-streaming-service-featuring-ai-artists) put the start of the free public test at 1:01:01 a.m. on 1 January, local time. If “local” means Seoul, the city in the dateline, that works out to 16:01:01 GMT on 31 December 2026, or 17:01:01 in Berlin. EIN Presswire’s timestamp for the announcement is later that day, at 16:26 GMT.
 

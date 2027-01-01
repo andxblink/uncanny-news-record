@@ -285,7 +285,8 @@
   "checkerEffort": "high",
   "events": [
     "events/bottlemusic-fictional-singers-profiles-chat/0001-draft.json",
-    "events/bottlemusic-fictional-singers-profiles-chat/0002-review.json"
+    "events/bottlemusic-fictional-singers-profiles-chat/0002-review.json",
+    "events/bottlemusic-fictional-singers-profiles-chat/0003-rewrite.json"
   ],
   "findings": {
     "0918dfeceee6cb228d67": {
@@ -293,6 +294,8 @@
       "evidence": "Neither source gives two dates for the public test. The terms give 1 January 2027 for the official opening and do not mention a public test there. The announcement gives 1 January, local time, for the start of the public beta. The two agree on the day. A second calendar date, 31 December, appears only through the story’s own time zone conversion, which the text makes conditional on local time meaning Seoul. The heading states it without that condition and reads as a conflict between sources.",
       "flaggedAt": "2026-12-31T18:25:11.918000Z",
       "id": "0918dfeceee6cb228d67",
+      "rewrite": "events/bottlemusic-fictional-singers-profiles-chat/0003-rewrite.json",
+      "rewrittenAt": "2026-12-31T18:27:11.841000Z",
       "source": "https://www.bottlemusic.ai/en/legal/terms",
       "verdict": "partly"
     }

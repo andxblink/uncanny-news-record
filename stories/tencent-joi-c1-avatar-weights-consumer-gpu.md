@@ -24,9 +24,13 @@ The model card gives a speed of [29 frames per second](https://huggingface.co/te
 
 The developers who added Joi to LocAvatar [published their own RTX 4090 timings](https://github.com/locraftapp/locavatar/blob/9ae740446d8381e619f726b25ac87f9416e33c2b/docs/JOI_AVATAR.md) on 31 December. Their [test script](https://github.com/locraftapp/locavatar/blob/9ae740446d8381e619f726b25ac87f9416e33c2b/benchmarks/official/run_joi_tiers_compare.py) [runs Tencent's program](https://github.com/locraftapp/locavatar/blob/9ae740446d8381e619f726b25ac87f9416e33c2b/engines/nvidia/joi/run_joi_turbo.py) at the 540p setting. They reported 26.88 to 26.97 frames per second for three 960×528 clips with speech or singing and 43.40 to 43.80 for three 528×528 clips without speech. These figures measure speed. They give no score for how lifelike the face looks.
 
-The [paper](https://arxiv.org/pdf/2612.35768v2), a preprint, also compares quality. Joi's scores come from a bigger setup with two data-centre graphics cards, not from the home version. In the conversation test, Tencent's average over five measures was 84.20 for Joi, 86.45 for Vidu S3-Avatar and 86.65 for Tavus CVI Full. Joi passes Tavus only through five bonus points for accepting custom faces, and stays behind Vidu.
+The [paper](https://arxiv.org/pdf/2612.35768v2), a preprint, also compares quality. Joi's conversation scores come from a bigger setup with two data-centre graphics cards, not from the home version. In the conversation test, Tencent's average over five measures was 84.20 for Joi, 86.45 for Vidu S3-Avatar and 86.65 for Tavus CVI Full. Joi passes Tavus only through five bonus points for accepting custom faces, and stays behind Vidu.
 
 Tencent itself scored Joi, and Vidu on four of the five measures. The Tavus figures come from a public ranking. The paper says scores from different test runs serve "for summary comparison only". We found no number of test clips for this comparison and no test in which people judged the videos.
+
+In a [31 December revision](https://arxiv.org/abs/2612.35768v3), Tencent added [Joi-LiveBench](https://arxiv.org/html/2612.35768v3), a separate test with 45 three-minute scripts, 41 in Chinese. Some characters were animals. An AI model judged selected frames, with audio used to check timing. Tencent reported no viewer ratings or results for the home PC version in this test.
+
+In [Tencent's results](https://arxiv.org/html/2612.35768v3), Joi C1 averaged 82.03 out of 100 across six measures, Vidu S3 80.87 and Vidu S2 73.50. Joi trailed both rivals on following instructions but led on making changes last. In one scene, Joi's character returned in a red jacket and kept it on.
 
 ## What the licence forbids
 
@@ -54,6 +58,7 @@ It is unclear how many people have the model. On 30 December its page said [down
 - [LocAvatar: Joi C1-Avatar Turbo test results](https://github.com/locraftapp/locavatar/blob/9ae740446d8381e619f726b25ac87f9416e33c2b/docs/JOI_AVATAR.md), [test cases](https://github.com/locraftapp/locavatar/blob/9ae740446d8381e619f726b25ac87f9416e33c2b/benchmarks/official/run_joi_tiers_compare.py) and [code that runs Joi](https://github.com/locraftapp/locavatar/blob/9ae740446d8381e619f726b25ac87f9416e33c2b/engines/nvidia/joi/run_joi_turbo.py), 31 December 2026
 - [GitHub: code that writes the video file](https://github.com/Tencent/Joi-C1-Avatar/blob/main/scripts/run_realtime_loop.py), read 30 December 2026
 - [arXiv: Joi C1: Real-Time Causal Streaming Avatar Generation and Full-Duplex Interactive Intelligence](https://arxiv.org/abs/2612.35768v2), version 2, 28 December 2026, and [the full paper as a PDF](https://arxiv.org/pdf/2612.35768v2)
+- [arXiv: Joi C1, version 3](https://arxiv.org/abs/2612.35768v3), 31 December 2026, [Joi-LiveBench, section 7.2, Table 7 and Figure 20](https://arxiv.org/html/2612.35768v3)
 - [AI Matter: Tencent says its downloadable avatar model runs on one RTX 4090](https://aimatter.in/2026/12/30/tencent-says-its-downloadable-avatar-model-runs-on-one/), 30 December 2026
 
 *This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

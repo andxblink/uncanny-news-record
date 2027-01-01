@@ -24,11 +24,13 @@ An AI service needs [the consent of the person shown](https://le.utah.gov/xcode/
 
 ## Limits on lawsuits
 
-AI services can [avoid liability](https://le.utah.gov/xcode/Title13/Chapter72b/C13-72b-S203_2026050620270101.html) if they do not advertise themselves for such images, publish and follow a policy against making them without consent, run and publicly describe safeguards, run a consent system, and act promptly on reports. Those that block all intimate images can skip the consent system. Platforms are protected if they [follow the removal rules in good faith](https://le.utah.gov/xcode/Title13/Chapter72b/C13-72b-S304_2026050620270101.html). One that proves this before trial gets its lawyers' fees paid. The platform rules do not limit [Section 230](https://le.utah.gov/xcode/Title13/Chapter72b/C13-72b-S306_2026050620270101.html) of the federal Communications Decency Act and may not be read to make a platform liable as publisher or speaker of what others provide.
+AI services can [avoid liability](https://le.utah.gov/xcode/Title13/Chapter72b/C13-72b-S203_2026050620270101.html) if they do not advertise themselves for such images, publish and follow a policy against making them without consent, run and publicly describe safeguards, run a consent system, and act promptly on reports. Those that block all intimate images can skip the consent system. Platforms are protected if they [follow the removal rules in good faith](https://le.utah.gov/xcode/Title13/Chapter72b/C13-72b-S304_2026050620270101.html). One that proves this before trial gets its lawyers' fees paid.
 
-The complaint must state specific facts showing why that protection does not apply to [the service](https://le.utah.gov/xcode/Title13/Chapter72b/C13-72b-S204_2026050620270101.html) or [the platform](https://le.utah.gov/xcode/Title13/Chapter72b/C13-72b-S305_2026050620270101.html). If an amended complaint fails too, the case ends and the other side gets lawyers' fees for that step.
+The complaint must state specific facts showing why Utah's own protection does not apply to [the service](https://le.utah.gov/xcode/Title13/Chapter72b/C13-72b-S204_2026050620270101.html) or [the platform](https://le.utah.gov/xcode/Title13/Chapter72b/C13-72b-S305_2026050620270101.html). If an amended complaint fails too, the case ends and the other side gets lawyers' fees for that step.
 
 The new right to sue covers neither tools that run [only on a user's own device](https://le.utah.gov/xcode/Title13/Chapter72b/C13-72b-S101_2026050620270101.html) nor the user who ordered or posted the image. But publishing it can be [a federal crime](https://www.govinfo.gov/content/pkg/PLAW-119publ12/html/PLAW-119publ12.htm) under the Take It Down Act.
+
+Utah's platform rules do not limit [Section 230](https://le.utah.gov/xcode/Title13/Chapter72b/C13-72b-S306_2026050620270101.html) of the federal Communications Decency Act and may not be read to make a platform liable as publisher or speaker of what others provide.
 
 ## What is new beside federal law
 
@@ -36,11 +38,11 @@ The 48-hour duty exists under the [Take It Down Act](https://uncanny.news/storie
 
 ## Marking AI content
 
-From the same day, makers of generative AI systems with over 1,000,000 monthly users must, where feasible and reasonable, put [hidden origin data](https://le.utah.gov/xcode/Title13/Chapter72c/C13-72c-S203_2026050620270101.html) in images, video and audio these produce. [Large platforms](https://le.utah.gov/xcode/Title13/Chapter72c/C13-72c-S201_2026050620270101.html) with [over 2,000,000 monthly users](https://le.utah.gov/xcode/Title13/Chapter72c/C13-72c-S101_2026050620270101.html) must let users inspect such data. The state can [fine up to $2,500 per violation](https://le.utah.gov/xcode/Title13/Chapter72c/C13-72c-S301_2026050620270101.html). California has [its own version](https://uncanny.news/stories/california-ai-transparency-act-sb1000-ab2713/).
+Also from 1 January 2027, makers of generative AI systems open to the public in Utah with [over 1,000,000 monthly visitors or users](https://le.utah.gov/xcode/Title13/Chapter72c/C13-72c-S101_2026050620270101.html) (only Utah residents count as users) must, where feasible and reasonable, put [hidden origin data](https://le.utah.gov/xcode/Title13/Chapter72c/C13-72c-S203_2026050620270101.html) in images, video and audio these produce. Social media, mass messaging and stand-alone search services with [over 2,000,000 monthly users living in Utah](https://le.utah.gov/xcode/Title13/Chapter72c/C13-72c-S101_2026050620270101.html) must [let users inspect such data](https://le.utah.gov/xcode/Title13/Chapter72c/C13-72c-S201_2026050620270101.html). The state can [fine up to $2,500 per violation](https://le.utah.gov/xcode/Title13/Chapter72c/C13-72c-S301_2026050620270101.html). California has [its own marking law](https://uncanny.news/stories/california-ai-transparency-act-sb1000-ab2713/).
 
 ## What is open
 
-The Abundance Institute, a tech policy group, [told Utah Public Radio](https://www.upr.org/politics/2026-04-29/utah-deepfake-explicit-images) that the bill is too vague and that smaller developers will avoid Utah. Its sponsor, Ariel Defay, said "we've tried to protect" tech companies from frivolous lawsuits.
+The Abundance Institute, a tech policy group, [told Utah Public Radio](https://www.upr.org/politics/2026-04-29/utah-deepfake-explicit-images) that the bill is too vague and that smaller developers will avoid Utah. The bill's sponsor, Ariel Defay, said "we've tried to protect" tech companies from frivolous lawsuits.
 
 ## Sources
 

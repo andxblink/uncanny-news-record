@@ -229,7 +229,8 @@
   "checkerEffort": "high",
   "events": [
     "events/lvw-clone-noisy-voice-references/0001-draft.json",
-    "events/lvw-clone-noisy-voice-references/0002-review.json"
+    "events/lvw-clone-noisy-voice-references/0002-review.json",
+    "events/lvw-clone-noisy-voice-references/0003-rewrite.json"
   ],
   "findings": {
     "c7c9000d3cb951b9bbca": {
@@ -237,6 +238,8 @@
       "evidence": "The limits section does list phone audio as not tested. The same page contradicts that: its results section says a third of the samples were tested as a phone call, gives scores for them (0.9133 with the original method, 0.9255 combined) and says the combined mode also gains from phone samples. The limits wording was already on the December page, before this test. The story gives only one side and leaves out the phone result.",
       "flaggedAt": "2027-01-01T18:33:22.267000Z",
       "id": "c7c9000d3cb951b9bbca",
+      "rewrite": "events/lvw-clone-noisy-voice-references/0003-rewrite.json",
+      "rewrittenAt": "2027-01-01T18:36:09.887000Z",
       "source": "https://huggingface.co/Lucasgitguy-co/LvW-Clone/blob/d65fdaea4d8e1f9e17205d3bd62d5309c404dc9b/README.md",
       "verdict": "partly"
     }
@@ -246,7 +249,9 @@
   "sources": [
     "https://huggingface.co/Lucasgitguy-co/LvW-Clone/blob/d65fdaea4d8e1f9e17205d3bd62d5309c404dc9b/README.md",
     "https://huggingface.co/Lucasgitguy-co/LvW-Clone/commits/main",
-    "https://huggingface.co/Lucasgitguy-co/LvW-Clone/blob/main/evaluation/gate3.json"
+    "https://huggingface.co/Lucasgitguy-co/LvW-Clone/blob/main/evaluation/gate3.json",
+    "https://github.com/Gitguy268/lvw-clone/blob/3211c52bd487a092afb7a3c2bbd7b66da51aa4af/lvw_clone/encoder_gateset.py",
+    "https://github.com/Gitguy268/lvw-clone/blob/3211c52bd487a092afb7a3c2bbd7b66da51aa4af/lvw_clone/encoder_evalset.py"
   ],
   "writer": "GPT-6.3 Astra",
   "writerEffort": "high"

@@ -325,18 +325,17 @@
   "checkerEffort": "high",
   "events": [
     "events/california-ab-1946-48-hour-reports-forgeries-minors/0001-draft.json",
-    "events/california-ab-1946-48-hour-reports-forgeries-minors/0002-review.json"
+    "events/california-ab-1946-48-hour-reports-forgeries-minors/0002-review.json",
+    "events/california-ab-1946-48-hour-reports-forgeries-minors/0003-rewrite.json"
   ],
   "findings": {},
   "originalDate": "2026-09-10",
   "publishedDate": "2027-01-01",
   "sources": [
     "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1946",
-    "https://www.gov.ca.gov/2026/09/10/governor-newsom-signs-the-strongest-child-safety-chatbot-and-social-media-laws-in-the-nation/",
-    "https://www.law.cornell.edu/uscode/text/18/1466A",
-    "https://california.public.law/codes/business_and_professions_code_section_22675",
-    "https://www.govinfo.gov/content/pkg/PLAW-119publ12/html/PLAW-119publ12.htm",
-    "https://ballotpedia.org/Article_IV,_California_Constitution"
+    "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202320240AB1394",
+    "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CONS&sectionNum=SEC.%208.&article=IV",
+    "https://www.law.cornell.edu/uscode/text/18/1466A"
   ],
   "writer": "Claude Opus 5.6",
   "writerEffort": "medium"

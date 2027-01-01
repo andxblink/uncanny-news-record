@@ -851,7 +851,8 @@
     "events/us-reveal-act-ai-content-disclosure-bill/0005-publication.json",
     "events/us-reveal-act-ai-content-disclosure-bill/0006-live-check.json",
     "events/us-reveal-act-ai-content-disclosure-bill/0007-rewrite.json",
-    "events/us-reveal-act-ai-content-disclosure-bill/0008-review.json"
+    "events/us-reveal-act-ai-content-disclosure-bill/0008-review.json",
+    "events/us-reveal-act-ai-content-disclosure-bill/0009-rewrite.json"
   ],
   "findings": {
     "1501410f22d7737bb70f": {
@@ -869,6 +870,8 @@
       "evidence": "The listed contents are right, but the unqualified 'would have to' is firmer than the text. Section 2(a)(2) attaches its own limit to these criteria: a disclosure must meet them only to the extent technically feasible and reasonable. The story attaches the limit only to including a disclosure, so a reader would take the contents and tamper resistance as unconditional once a mark is present.",
       "flaggedAt": "2026-12-30T18:18:44.294000Z",
       "id": "806840ce6730359b5006",
+      "rewrite": "events/us-reveal-act-ai-content-disclosure-bill/0009-rewrite.json",
+      "rewrittenAt": "2026-12-30T18:20:04.636000Z",
       "source": "https://www.govinfo.gov/content/pkg/BILLS-119hr11474ih/html/BILLS-119hr11474ih.htm",
       "verdict": "partly"
     },
@@ -890,10 +893,7 @@
   "originalDate": "2026-12-16",
   "publishedDate": "2026-12-20",
   "sources": [
-    "https://www.govinfo.gov/content/pkg/BILLS-119hr11474ih/html/BILLS-119hr11474ih.htm",
-    "https://troycarter.house.gov/media/press-releases/representatives-carter-dingell-moylan-introduce-reveal-act-mandate-disclosure",
-    "https://troycarter.house.gov/sites/evo-subsites/troycarter.house.gov/files/evo-media-document/cartla_067_xml.pdf",
-    "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11474.xml"
+    "https://www.govinfo.gov/content/pkg/BILLS-119hr11474ih/html/BILLS-119hr11474ih.htm"
   ],
   "writer": "GPT-6.3 Astra",
   "writerEffort": "high"

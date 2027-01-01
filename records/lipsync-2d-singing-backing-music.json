@@ -1,9 +1,254 @@
 {
-  "assessments": [],
-  "events": [
-    "events/lipsync-2d-singing-backing-music/0001-draft.json"
+  "assessments": [
+    {
+      "checkedAt": "2027-01-01T13:19:30.767000Z",
+      "claim": "LipSync 2D adds singing but struggles to keep mouths open over backing music",
+      "evidence": "The report says version 0.5.0 was fine-tuned on singing collections, which earlier release notes do not mention. Its open-mouth share on VocalSet drops from 96.5% for the clean voice to 60.8% with polyphonic music at 0 dB, and it describes some passages as still partly gated.",
+      "id": "4bbcf25d8bae200ddcd5",
+      "source": "https://github.com/Lumonopolis/lipsync-2d/blob/v0.5.0/BENCHMARKS.md",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T13:19:30.767000Z",
+      "claim": "In a test with four singers, LipSync 2D called for an open mouth in 96.5% of vowel frames with vocals alone and 60.8% with backing music.",
+      "evidence": "The shipped automatic configuration records vowel open recall of 96.5 for the clean VocalSet test and 60.8 for the 0 dB test. Both list the same four singers.",
+      "id": "c339bdcf29c6d3522294",
+      "source": "https://github.com/Lumonopolis/lipsync-2d/blob/v0.5.0/eval/results_vocalgate_v4e_gate.json",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T13:19:30.767000Z",
+      "claim": "2027-01-02",
+      "evidence": "The planned Berlin release day is taken as given. The release it reports was already public on 1 January 2027.",
+      "id": "d034935bc1bd87ff392a",
+      "source": "https://github.com/Lumonopolis/lipsync-2d/releases/tag/v0.5.0",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T13:19:30.767000Z",
+      "claim": "2027-01-01",
+      "evidence": "GitHub records publication at 10:57 UTC on 1 January 2027, which is 11:57 in Berlin. The calendar day is the same in both zones.",
+      "id": "1088c7ad5ac3195e2809",
+      "source": "https://github.com/Lumonopolis/lipsync-2d/releases/tag/v0.5.0",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T13:19:30.767000Z",
+      "claim": "Lumonopolis released LipSync 2D version 0.5.0 on 1 January with support for singing.",
+      "evidence": "The publisher account, version, date and singing support match the release page. The notes list singing as the first highlight. The preceding release, 0.4.0, dates from 27 December 2026 and its notes do not mention singing.",
+      "id": "0732a0d0d3a5e9bf54ba",
+      "source": "https://github.com/Lumonopolis/lipsync-2d/releases/tag/v0.5.0",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T13:19:30.767000Z",
+      "claim": "In the developer’s tests, adding backing music made the animation software more likely to close a character’s mouth while the singer was still holding a note.",
+      "evidence": "On the same clips the filter wrongly closes 3.45% of sung frames without music and about 35.4% with music at 0 dB. The measured frames are those where the recording carries a sung vowel. They come from several techniques, so holding a note is a loose description of ongoing singing and not a separate long-note test.",
+      "id": "c9abba8e1d6edd661f24",
+      "source": "https://github.com/Lumonopolis/lipsync-2d/blob/v0.5.0/BENCHMARKS.md",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T13:19:30.767000Z",
+      "claim": "LipSync 2D predicts a mouth shape every 20 milliseconds.",
+      "evidence": "The model card gives an output rate of 50 Hz, or 20 ms per frame.",
+      "id": "909f2819678a0c61a24a",
+      "source": "https://huggingface.co/Lumonopolis/lipsync-2d",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T13:19:30.767000Z",
+      "claim": "With the voice alone, the software called for an open mouth in 96.5% of the frames marked as vowels.",
+      "evidence": "The clean VocalSet entry for the shipped automatic setting has vowel open recall of 96.5. The denominator is frames labelled as vowels, not all 225,069 frames, of which 12.3% are labelled silent.",
+      "id": "71446ffc1db6e266080e",
+      "source": "https://github.com/Lumonopolis/lipsync-2d/blob/v0.5.0/eval/results_vocalgate_v4e_gate.json",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T13:19:30.767000Z",
+      "claim": "When the testers mixed in music at the same level as the voice, a difference of 0 decibels, the figure fell to 60.8%.",
+      "evidence": "The 0 dB VocalSet entry for the same setting has vowel open recall of 60.8. The benchmark report describes the condition as held-out polyphonic background music at 0 dB, meaning equal voice and music levels.",
+      "id": "0b86293a81655e9ab8b0",
+      "source": "https://github.com/Lumonopolis/lipsync-2d/blob/v0.5.0/eval/results_vocalgate_v4e_gate.json",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T13:19:30.767000Z",
+      "claim": "Both results come from the default automatic setting.",
+      "evidence": "The table row containing 96.5% and 60.8% is labelled auto and shipped, and the text calls automatic noise reduction the default. The separate on setting has 95.3% and 59.0%.",
+      "id": "a377b841d8a0159e3848",
+      "source": "https://github.com/Lumonopolis/lipsync-2d/blob/v0.5.0/BENCHMARKS.md",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T13:19:30.767000Z",
+      "claim": "A frame where the face switches from ah to oh could count as a success on this measure even though the lips have taken the wrong shape.",
+      "evidence": "This is the story’s own illustration and follows from the data. Open recall counts a vowel frame when the prediction is any open shape. With music it is 60.8%, while exact shape accuracy over all frames is only 39.4%. The published scoring code applies the same any-open-vowel rule.",
+      "id": "18e5874df70a4ef3af92",
+      "source": "https://github.com/Lumonopolis/lipsync-2d/blob/v0.5.0/eval/results_vocalgate_v4e_gate.json",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T13:19:30.767000Z",
+      "claim": "The figures alone say nothing about how convincing a viewer would find the performance.",
+      "evidence": "This is the story’s own limit. The file contains automatic frame scores and timing measures, with no viewer ratings.",
+      "id": "13bc9f42be0c10f2dda0",
+      "source": "https://github.com/Lumonopolis/lipsync-2d/blob/v0.5.0/eval/results_vocalgate_v4e_gate.json",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T13:19:30.767000Z",
+      "claim": "A long note can account for many frames. The test covered 635 clips from four singers in a collection called VocalSet.",
+      "evidence": "The model card gives 635 clips and 225,069 frames from four named VocalSet test singers. At 20 ms per frame, longer sounds necessarily occupy more frames.",
+      "id": "c813ab09a30cf0ddd9ef",
+      "source": "https://huggingface.co/Lumonopolis/lipsync-2d",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T13:19:30.767000Z",
+      "claim": "Lumonopolis kept all four voices out of training and used recordings of 14 other singers from the collection to teach the software how to follow a voice.",
+      "evidence": "The card lists 14 training singers, two validation singers and four unseen test singers. It states that both the main model and the filter train only on the 14 training singers within VocalSet.",
+      "id": "57268d0a80653ad6e05c",
+      "source": "https://huggingface.co/Lumonopolis/lipsync-2d",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T13:19:30.767000Z",
+      "claim": "For one of the four singers, the open-mouth figure went from 97.2% without accompaniment to 44.0% with it.",
+      "evidence": "The values belong to the singer labelled female9 in the clean and 0 dB entries of the shipped automatic setting. This is the lowest of the four results with music. The other three are 52.3%, 73.0% and 76.1%.",
+      "id": "83a60df068b6b26b80f0",
+      "source": "https://github.com/Lumonopolis/lipsync-2d/blob/v0.5.0/eval/results_vocalgate_v4e_gate.json",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T13:19:30.767000Z",
+      "claim": "The results with backing music also varied by singing technique. The mouth stayed open in 41.2% of vowel frames for breathy singing and 78.4% for belting.",
+      "evidence": "The 0 dB technique table for the shipped automatic setting has 41.2 for breathy and 78.4 for belt. Belting is not the maximum: vibrato has 83.1. The story does not call it the maximum.",
+      "id": "e716f9ed907ab2eeef79",
+      "source": "https://github.com/Lumonopolis/lipsync-2d/blob/v0.5.0/eval/results_vocalgate_v4e_gate.json",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T13:19:30.767000Z",
+      "claim": "The test report also compares LipSync 2D with two other animation tools, Rhubarb and pyoko. Lumonopolis used both as supplied, without training them on VocalSet.",
+      "evidence": "The report names both tools and states that they were evaluated out of the box, zero-shot, on both singing sets, while LipSync 2D trained on separate parts of those sets.",
+      "id": "f3274207aea1767c3573",
+      "source": "https://github.com/Lumonopolis/lipsync-2d/blob/v0.5.0/BENCHMARKS.md",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T13:19:30.767000Z",
+      "claim": "The report gives no score for either tool on the VocalSet clips with backing music.",
+      "evidence": "The VocalSet column for music at 0 dB has a dash in both the pyoko and Rhubarb rows. Their VocalSet scores are for clean recordings only.",
+      "id": "358759178222b43572b0",
+      "source": "https://github.com/Lumonopolis/lipsync-2d/blob/v0.5.0/BENCHMARKS.md",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T13:19:30.767000Z",
+      "claim": "An animated singer who moves their lips through an instrumental break can look as if they’re singing the guitar part. A filter called VocalGate tries to prevent that.",
+      "evidence": "The card says VocalGate suppresses mouth movement caused by instrumental music while preserving singing. The guitar example is the story’s own illustration.",
+      "id": "3c2ed7b1616866afdb7e",
+      "source": "https://huggingface.co/Lumonopolis/lipsync-2d",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T13:19:30.767000Z",
+      "claim": "Lumonopolis says the filter can also keep the mouth closed during quiet singing behind the music.",
+      "evidence": "The limitations section says quiet or breathy female singing buried under music at 0 dB remains partly gated. The story’s can describes that possibility without giving a rate for all quiet singing.",
+      "id": "36e5e3313d453064ebdd",
+      "source": "https://huggingface.co/Lumonopolis/lipsync-2d",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T13:19:30.767000Z",
+      "claim": "For a clean recording of the voice alone, it recommends switching noise reduction off.",
+      "evidence": "The limitations section tells users to set the denoise option to off for clean, unaccompanied takes.",
+      "id": "8340a5ee5953f25c2edf",
+      "source": "https://huggingface.co/Lumonopolis/lipsync-2d",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T13:19:30.767000Z",
+      "claim": "The new release can read instructions a musician has written into a Synthesizer V 2 or OpenUtau project, including how far to open the mouth.",
+      "evidence": "Reading authored instructions from both formats is supported. The words “including how far to open the mouth” hold only for Synthesizer V 2. The bridge code names mouthOpening as a Synthesizer V 2 lane. For OpenUtau it reads pitch, dynamics, breathiness, tension, voicing and energy, sets mouth opening to a fixed neutral value and marks the authored mouth-opening lane as absent. The README for the same version lists the two formats’ controls separately in the same way. The release note puts all controls in one list, which hides the difference.",
+      "id": "da800c8c5a181cf2e6fc",
+      "source": "https://github.com/Lumonopolis/lipsync-2d/blob/v0.5.0/python/lipsync_2d/performance.py",
+      "verdict": "partly"
+    },
+    {
+      "checkedAt": "2027-01-01T13:19:30.767000Z",
+      "claim": "It can turn those instructions into movements for a character in Live2D or Blender.",
+      "evidence": "The release notes list Live2D motion files and Blender animation curve scripts as outputs of the performance bridge.",
+      "id": "60f6d24a304e6ffc8975",
+      "source": "https://github.com/Lumonopolis/lipsync-2d/releases/tag/v0.5.0",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T13:19:30.767000Z",
+      "claim": "The VocalSet figures cover only what the software could work out from the sound.",
+      "evidence": "The VocalSet results come from running the audio pipeline on sung recordings. Score import is a separate route that the README says uses no audio inference.",
+      "id": "d543f3fdb82358798058",
+      "source": "https://github.com/Lumonopolis/lipsync-2d/blob/v0.5.0/BENCHMARKS.md",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T13:19:30.767000Z",
+      "claim": "Lumonopolis: LipSync 2D v0.5.0 release notes, 1 January 2027",
+      "evidence": "The link opens the named version’s release page from the named publisher, published on 1 January 2027.",
+      "id": "6dea0604c338702a9e53",
+      "source": "https://github.com/Lumonopolis/lipsync-2d/releases/tag/v0.5.0",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T13:19:30.767000Z",
+      "claim": "Lumonopolis: LipSync 2D benchmarks, architecture and verification, 31 December 2026 (UTC)",
+      "evidence": null,
+      "id": "a706dfdbc0853436b5dd",
+      "source": "https://github.com/Lumonopolis/lipsync-2d/blob/v0.5.0/BENCHMARKS.md",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T13:19:30.767000Z",
+      "claim": "Lumonopolis: VocalGate v4e test results, 31 December 2026 (UTC)",
+      "evidence": "The file identifies the VocalGate v4e results. Its only commit in the tagged version is dated 21:23 UTC on 31 December 2026.",
+      "id": "216381d203cd51a22d85",
+      "source": "https://github.com/Lumonopolis/lipsync-2d/blob/v0.5.0/eval/results_vocalgate_v4e_gate.json",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T13:19:30.767000Z",
+      "claim": "Lumonopolis: LipSync 2D v0.5.0 model card, 1 January 2027",
+      "evidence": "The card is headed version 0.5.0. The Hugging Face history dates its release commit to 10:55 UTC on 1 January 2027.",
+      "id": "bc09c859750696e884d4",
+      "source": "https://huggingface.co/Lumonopolis/lipsync-2d",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T13:19:30.767000Z",
+      "claim": "Black headphones hang from a studio microphone behind a pop filter in blue and pink light. WillSpirit SBLN (willspirit), CC0 1.0, via Wikimedia Commons. Cropped and converted to WebP.",
+      "evidence": "The published picture is the same photograph and matches the alt text. Commons names the same author and a CC0 dedication. The original is 5860 by 3820 pixels and the story image is 1800 by 1350, so the crop note is accurate. The headphones and microphone remain in frame.",
+      "id": "c02ba1d40d232207e67a",
+      "source": "https://commons.wikimedia.org/wiki/File:Headphone_Microphone_Madrid_(Unsplash).jpg",
+      "verdict": "supported"
+    }
   ],
-  "findings": {},
+  "checker": "Claude Opus 5.6",
+  "checkerEffort": "high",
+  "events": [
+    "events/lipsync-2d-singing-backing-music/0001-draft.json",
+    "events/lipsync-2d-singing-backing-music/0002-review.json"
+  ],
+  "findings": {
+    "da800c8c5a181cf2e6fc": {
+      "claim": "The new release can read instructions a musician has written into a Synthesizer V 2 or OpenUtau project, including how far to open the mouth.",
+      "evidence": "Reading authored instructions from both formats is supported. The words “including how far to open the mouth” hold only for Synthesizer V 2. The bridge code names mouthOpening as a Synthesizer V 2 lane. For OpenUtau it reads pitch, dynamics, breathiness, tension, voicing and energy, sets mouth opening to a fixed neutral value and marks the authored mouth-opening lane as absent. The README for the same version lists the two formats’ controls separately in the same way. The release note puts all controls in one list, which hides the difference.",
+      "flaggedAt": "2027-01-01T13:19:30.767000Z",
+      "id": "da800c8c5a181cf2e6fc",
+      "source": "https://github.com/Lumonopolis/lipsync-2d/blob/v0.5.0/python/lipsync_2d/performance.py",
+      "verdict": "partly"
+    }
+  },
   "originalDate": "2027-01-01",
   "publishedDate": "2027-01-02",
   "sources": [

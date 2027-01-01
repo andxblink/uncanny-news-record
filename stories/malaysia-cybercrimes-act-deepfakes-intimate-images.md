@@ -26,7 +26,7 @@ Sections 23 and 24 list acts of sharing or offering. Neither names the mere maki
 
 ## What affected people can do
 
-The act can apply to conduct abroad if the person affected is a Malaysian citizen or the computer system or data involved has a link to Malaysia (section 2). Prosecution needs the public prosecutor's written consent (section 58).
+The act can apply to conduct abroad if [the person affected is a Malaysian citizen](https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/3865388_BI/Act%20889%20BI.pdf) or the computer system or data involved has a link to Malaysia (section 2). Under [section 58](https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/3865388_BI/Act%20889%20BI.pdf), the Public Prosecutor can bring a prosecution directly. Anyone else who brings one needs the Public Prosecutor's written consent.
 
 Under section 54, a court can order someone to stop a breach, remedy it or make restitution to a person wronged by it, even before any charge. Only the public prosecutor or an authorised officer can apply under that section.
 

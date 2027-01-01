@@ -1,0 +1,204 @@
+{
+  "at": "2027-01-01T06:32:12.978000Z",
+  "capturedAt": "2027-01-01T06:33:26.057832Z",
+  "claims": [
+    {
+      "claim": "Five listeners rated how closely X-Voice matched a speaker in another language",
+      "evidence": "The Table 6 caption states that five listeners rated utterances in four directions where the clone speaks a language other than the reference speaker’s. One of the two rated scales is similarity to that speaker, and both X-Voice models are rows in the table.",
+      "id": "42b910f963adb3f8368e",
+      "source": "https://arxiv.org/html/2605.05611v3",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The second X-Voice model scored higher for clarity in Chinese and English, but its voice match scored lower in Chinese and higher in English.",
+      "evidence": "Table 6, first against second model: intelligibility 4.36 to 4.48 into Chinese and 4.44 to 4.52 into English; similarity 3.80 to 3.72 into Chinese and 3.84 to 3.92 into English. Clarity is one of the named criteria of the intelligibility scale.",
+      "id": "6ad71a7aefd21bacd234",
+      "source": "https://arxiv.org/html/2605.05611v3",
+      "verdict": "supported"
+    },
+    {
+      "claim": "pubDate 2 January 2027",
+      "evidence": "Planned Berlin release day, taken as given. It falls after the 31 December 2026 revision the story reports.",
+      "id": "28b6d1d8f7bea80d3305",
+      "source": "https://arxiv.org/abs/2605.05611v3",
+      "verdict": "supported"
+    },
+    {
+      "claim": "originalDate 31 December 2026",
+      "evidence": "The submission history dates version 3, which introduces the cross-language listening test, to Thursday 31 December 2026, 08:07 UTC. The day is the same in Berlin.",
+      "id": "ed80d9efc6a513ca626d",
+      "source": "https://arxiv.org/abs/2605.05611v3",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Five listeners rated speech samples from several systems that imitate a speaker’s voice in another language.",
+      "evidence": "Table 6 has eight rows: two X-Voice models, Qwen3 in two configurations, OmniVoice, LEMAS, MOSS and Fish S2. Its caption says five listeners evaluated randomly sampled utterances, with ratings given per system. The sentence now describes ratings of several systems and no longer says listeners compared the two X-Voice models.",
+      "id": "a3d3af3d849d41d5527b",
+      "source": "https://arxiv.org/html/2605.05611v3",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Of the two X-Voice models in the test, the one with extra training scored slightly higher on average for how clearly it spoke Chinese and slightly lower for how much it sounded like the original speaker. In English, both scores went up.",
+      "evidence": "The second model is the first one fine-tuned for a further 70,000 updates. Table 6 differences: Chinese intelligibility up 0.12 and similarity down 0.08; English intelligibility and similarity each up 0.08. The values are mean opinion scores, so “on average” fits.",
+      "id": "43c148b3742ec35617b3",
+      "source": "https://arxiv.org/html/2605.05611v3",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Rixi Xu and colleagues first submitted their preprint to arXiv on 7 May 2026.",
+      "evidence": "Rixi Xu is the first of 13 listed authors and the submitter. Version 1 is dated Thursday 7 May 2026.",
+      "id": "0d977ff9d007343a81d4",
+      "source": "https://arxiv.org/abs/2605.05611v3",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The 9 May version already included listener ratings when the original and the clone spoke the same language.",
+      "evidence": "Version 2 is dated 9 May 2026. Section 4.3, on same-language evaluation, reports intelligibility and similarity ratings by ten native speakers per language in its Table 6.",
+      "id": "523ca383a93e641376c0",
+      "source": "https://arxiv.org/html/2605.05611v2",
+      "verdict": "supported"
+    },
+    {
+      "claim": "When the language changed, the researchers reported how often speech recognition software got the words wrong.",
+      "evidence": "Section 4.4 and Table 7 of version 2 give only word error rates for ten language directions, computed from automatic transcripts by Paraformer and Whisper. The full text has no listener ratings for speech in a changed language.",
+      "id": "f38d515727ad5c957997",
+      "source": "https://arxiv.org/html/2605.05611v2",
+      "verdict": "supported"
+    },
+    {
+      "claim": "That left a question open. Would a listener still hear the same person?",
+      "evidence": "The story’s own inference. It follows, because version 2 measured only recognition errors when the language changed and had no human similarity ratings for that case. It is worded as a question and not credited to the authors.",
+      "id": "3990a032fbba00ffa739",
+      "source": "https://arxiv.org/html/2605.05611v2",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The 31 December revision adds human judgments for four language pairs: Italian or Russian speakers into Chinese, and Italian or Korean reference recordings into English.",
+      "evidence": "The Table 6 caption lists Italian to Chinese, Russian to Chinese, Italian to English and Korean to English. The language before the arrow is that of the prompt recording. Version 2 has no such table.",
+      "id": "32a84db931be1a0c290e",
+      "source": "https://arxiv.org/html/2605.05611v3",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The researchers grouped listener ratings by the language of the clone.",
+      "evidence": "Table 6 has one pair of columns for speech into Chinese and one for speech into English, pooling two source languages in each.",
+      "id": "4f6ac9509dc6adc43fa4",
+      "source": "https://arxiv.org/html/2605.05611v3",
+      "verdict": "supported"
+    },
+    {
+      "claim": "That leaves no separate listener score for how closely an Italian voice carried over into Chinese.",
+      "evidence": "The wording is now limited to listener scores. Tables 6 and 10 give listener results only for Chinese and English as target languages, and neither the text nor the appendices split them by source language.",
+      "id": "1103b630296b90723922",
+      "source": "https://arxiv.org/html/2605.05611v3",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Table 5 gives a separate score for that pair, calculated by software.",
+      "evidence": "Table 5 reports speaker similarity for Italian to Chinese, 0.521 for the second X-Voice model. Section 4.2 explains that it is the cosine similarity of speaker embeddings from a pre-trained WavLM model, so it is computed and not heard by people.",
+      "id": "ea9d856541e9b34431d3",
+      "source": "https://arxiv.org/html/2605.05611v3",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The instructions in Appendix G give listeners two scales from 1 to 5.",
+      "evidence": "Appendix G sets out a similarity test and an intelligibility test, each with a scale from Bad (1) to Excellent (5).",
+      "id": "bfb56c787f983611cafa",
+      "source": "https://arxiv.org/html/2605.05611v3",
+      "verdict": "supported"
+    },
+    {
+      "claim": "For intelligibility, they judged pronunciation, fluency and rhythm. Speech could be understandable yet sound robotic or have awkward pauses.",
+      "evidence": "The instructions ask for pronunciation accuracy, fluency and natural prosody, and the top grade names rhythm. The middle grade covers speech that can be understood but sounds robotic, with stiff prosody or slightly unnatural pauses.",
+      "id": "56863d8f01ee59361ab1",
+      "source": "https://arxiv.org/html/2605.05611v3",
+      "verdict": "supported"
+    },
+    {
+      "claim": "For speaker similarity, listeners had to set aside the words and the language. They were to compare the sound of the voices, how they rose and fell and even whether the background sounded the same.",
+      "evidence": "The similarity instructions tell listeners to disregard differences in content or language and to attend to voice quality, intonation and a consistent background.",
+      "id": "45291da995656fb1fb40",
+      "source": "https://arxiv.org/html/2605.05611v3",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The researchers call the first model s1 and the one they trained further s2.",
+      "evidence": "The abstract and section 4.1 use the subscripts s1 for the Stage 1 model and s2 for the model fine-tuned from it in Stage 2.",
+      "id": "2e6c23085e08b2451481",
+      "source": "https://arxiv.org/html/2605.05611v3",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Table 6 gives the Chinese intelligibility scores as 4.36 for s1 and 4.48 for s2. The voice match went the other way, from 3.80 to 3.72.",
+      "evidence": "All four values match the two X-Voice rows in the Chinese columns of Table 6, in both the HTML and the PDF.",
+      "id": "51756fa1bf03303f465b",
+      "source": "https://arxiv.org/html/2605.05611v3",
+      "verdict": "supported"
+    },
+    {
+      "claim": "In English, intelligibility rose from 4.44 to 4.52 and similarity from 3.84 to 3.92.",
+      "evidence": "All four values match the two X-Voice rows in the English columns of Table 6, in both the HTML and the PDF.",
+      "id": "e4f8ac7dc6181334182f",
+      "source": "https://arxiv.org/html/2605.05611v3",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Each of the five listeners gave each system 20 ratings across the tasks. That makes 100 ratings per system from the same five people.",
+      "evidence": "The Table 6 caption says five listeners took part, each providing 20 ratings per system across the evaluation tasks. Five times 20 is 100, which is the story’s own multiplication.",
+      "id": "a6f7ba023ca92bc348cc",
+      "source": "https://arxiv.org/html/2605.05611v3",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The authors give no breakdown of how many ratings went into each average and no estimate of how much those averages might vary.",
+      "evidence": "The caption gives only the total per listener and system. A search of the full text and appendices found no count per cell, standard deviation, confidence interval or significance test for the listening test.",
+      "id": "28e2f6a710eb95994404",
+      "source": "https://arxiv.org/html/2605.05611v3",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The small gaps leave it unclear whether another panel would hear the same differences.",
+      "evidence": "The story’s own inference, worded as uncertainty and not credited to the authors. It follows from differences of 0.08 to 0.12 points, five raters and no reported variation.",
+      "id": "7b6a2e76fba615c11752",
+      "source": "https://arxiv.org/html/2605.05611v3",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The 30 languages in the paper’s title feature in a separate test where the language stayed the same.",
+      "evidence": "The title names 30 languages. Section 4.3 and Tables 12 to 14 cover the same-language evaluation over all 30.",
+      "id": "19423e7a66d8da29f0e9",
+      "source": "https://arxiv.org/html/2605.05611v3",
+      "verdict": "supported"
+    },
+    {
+      "claim": "For the test where the language changed, listeners judged clones speaking only Chinese or English.",
+      "evidence": "The listener results in Tables 6 and 10 have only Chinese and English as target languages. Other target languages in Table 5 were scored by software.",
+      "id": "54370d45888b54478f4d",
+      "source": "https://arxiv.org/html/2605.05611v3",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The three source entries name the arXiv submission history, version 2 sections 4.3 and 4.4, and version 3 Tables 5 and 6 and Appendix G, with their dates.",
+      "evidence": "All three links open the named pages. The sections, tables and appendix carry those numbers in the HTML versions. Version 2 is dated 9 May 2026 and version 3 31 December 2026.",
+      "id": "f8aafa9b92d4f8706482",
+      "source": "https://arxiv.org/abs/2605.05611v3",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Black headphones hanging over the edge of a white desk, with one padded earcup resting on top. Alex Holyoake, CC0 1.0, via Wikimedia Commons. Cropped to 4:3.",
+      "evidence": "The published image shows what the alt text says and is a 4:3 crop of the 3:2 original. The file page names Alex Holyoake, dates the photo to 2 November 2016 and gives the CC0 1.0 dedication for Unsplash images published before 5 June 2017.",
+      "id": "9d846be000c1ac2020f1",
+      "source": "https://commons.wikimedia.org/wiki/File:Top_view_of_headphones_hanging_from_a_desk_(Unsplash).jpg",
+      "verdict": "supported"
+    }
+  ],
+  "decision": "PASS",
+  "effort": "high",
+  "kind": "review",
+  "model": "Claude Opus 5.6",
+  "publicMarkdownSHA256": "77fd916b4cf0824c866682393b9e613a5f350d702f4defdea7c3871bc313d0e3",
+  "retractions": {},
+  "role": "Checker",
+  "story": "x-voice-cross-language-listening-test",
+  "terms": "CC BY 4.0 for original editorial text and data. Third-party quotations retain their original rights."
+}

@@ -1,0 +1,232 @@
+{
+  "at": "2027-01-01T18:31:52.536000Z",
+  "capturedAt": "2027-01-01T18:33:01.774421Z",
+  "claims": [
+    {
+      "claim": "Players in an audio deepfake game called real speech fake 37.4% of the time",
+      "evidence": "Recounted from the file: 8,901 of 23,798 judgments on genuine clips were \"fake\", which is 37.40%.",
+      "id": "c4b2ef5dba64c950a883",
+      "source": "https://huggingface.co/datasets/mueller91/human-perception-audio-deepfake-2026/blob/363e2862a2deec328812d18fa6877ea7e00b7a12/data.csv",
+      "verdict": "supported"
+    },
+    {
+      "claim": "In 70,500 rounds of a listening game, players spotted 68.7% of the fakes and correctly recognized genuine speech 62.6% of the time.",
+      "evidence": "The file has 70,500 rows. 32,073 of 46,702 fakes were identified (68.68%) and 14,897 of 23,798 genuine clips were accepted (62.60%). The dataset notes give the same rounded rates.",
+      "id": "024e53f02199200bb539",
+      "source": "https://huggingface.co/datasets/mueller91/human-perception-audio-deepfake-2026/blob/363e2862a2deec328812d18fa6877ea7e00b7a12/data.csv",
+      "verdict": "supported"
+    },
+    {
+      "claim": "2 January 2027",
+      "evidence": "This is the planned Berlin release day, one day after the dataset update. It is checked again at release.",
+      "id": "1a9f69f8b927ceb9ba9e",
+      "source": "https://huggingface.co/datasets/mueller91/human-perception-audio-deepfake-2026/commit/363e2862a2deec328812d18fa6877ea7e00b7a12",
+      "verdict": "supported"
+    },
+    {
+      "claim": "1 January 2027",
+      "evidence": "The repository dates the update 1 January 2027, 12:59 UTC.",
+      "id": "87b1efa95fc2cf71db34",
+      "source": "https://huggingface.co/datasets/mueller91/human-perception-audio-deepfake-2026/commit/363e2862a2deec328812d18fa6877ea7e00b7a12",
+      "verdict": "supported"
+    },
+    {
+      "claim": "When an online listening game played genuine speech, players called it fake 37.4% of the time.",
+      "evidence": "8,901 divided by 23,798 is 37.40%. The notes describe a publicly accessible online listening game. The rate is per judgment, not per player.",
+      "id": "71be40e0f987e3699a71",
+      "source": "https://huggingface.co/datasets/mueller91/human-perception-audio-deepfake-2026/blob/363e2862a2deec328812d18fa6877ea7e00b7a12/data.csv",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The 1 January update to the game’s public data brings the tally to 70,500 judgments.",
+      "evidence": "The update title gives 70,500 judgments, its date is 1 January 2027, and the file contains exactly that many rows.",
+      "id": "938883fa1540fb77e0e0",
+      "source": "https://huggingface.co/datasets/mueller91/human-perception-audio-deepfake-2026/commit/363e2862a2deec328812d18fa6877ea7e00b7a12",
+      "verdict": "supported"
+    },
+    {
+      "claim": "In 23,798 rounds with real speech, listeners got 14,897 right and rejected the recording as fake in the other 8,901.",
+      "evidence": "Counting rows by recorded label and player answer gives exactly these three numbers.",
+      "id": "a54cf43bfa6fb64e5e22",
+      "source": "https://huggingface.co/datasets/mueller91/human-perception-audio-deepfake-2026/blob/363e2862a2deec328812d18fa6877ea7e00b7a12/data.csv",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Players made more mistakes in the other direction, accepting 14,629 fakes as real.",
+      "evidence": "The file has 14,629 fake clips answered \"real\", more than the 8,901 genuine clips answered \"fake\".",
+      "id": "ea6101d52fe85a1a3714",
+      "source": "https://huggingface.co/datasets/mueller91/human-perception-audio-deepfake-2026/blob/363e2862a2deec328812d18fa6877ea7e00b7a12/data.csv",
+      "verdict": "supported"
+    },
+    {
+      "claim": "They had many more chances to make that mistake: 46,702 rounds had fake speech, almost twice as many as with genuine speech.",
+      "evidence": "There are 46,702 fake and 23,798 genuine rounds, a ratio of 1.96. The dataset notes list the same two totals.",
+      "id": "c9c5e4cfbf79976c5003",
+      "source": "https://huggingface.co/datasets/mueller91/human-perception-audio-deepfake-2026/blob/363e2862a2deec328812d18fa6877ea7e00b7a12/data.csv",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Listeners spotted 32,073 of those fakes, or 68.7%. They recognized genuine speech at a lower rate, 62.6%.",
+      "evidence": "32,073 of 46,702 is 68.68%, and 14,897 of 23,798 is 62.60%.",
+      "id": "9884e62606d3531d70f6",
+      "source": "https://huggingface.co/datasets/mueller91/human-perception-audio-deepfake-2026/blob/363e2862a2deec328812d18fa6877ea7e00b7a12/data.csv",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Across all the rounds, players gave 46,970 correct answers, or 66.6%.",
+      "evidence": "14,897 plus 32,073 is 46,970, which is 66.62% of 70,500. The notes also report 66.6%.",
+      "id": "d551fddd808a7ca468c8",
+      "source": "https://huggingface.co/datasets/mueller91/human-perception-audio-deepfake-2026/blob/363e2862a2deec328812d18fa6877ea7e00b7a12/data.csv",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Answering \"fake\" every time on this mix would earn 46,702 correct answers, or 66.2%, while missing every genuine recording.",
+      "evidence": "This is the story’s own calculation, worded as a hypothetical. 46,702 of 70,500 is 66.24%, and such a strategy would get no genuine clip right.",
+      "id": "583de40e258e2dbd9edf",
+      "source": "https://huggingface.co/datasets/mueller91/human-perception-audio-deepfake-2026/blob/363e2862a2deec328812d18fa6877ea7e00b7a12/data.csv",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Compared with always guessing \"fake\", players gained one answer for each genuine clip recognized and lost one for each fake accepted: 268 correct answers in their favor.",
+      "evidence": "This is the story’s own arithmetic. 14,897 minus 14,629 is 268, and so is 46,970 minus 46,702.",
+      "id": "896c1d1231e9d874cfea",
+      "source": "https://huggingface.co/datasets/mueller91/human-perception-audio-deepfake-2026/blob/363e2862a2deec328812d18fa6877ea7e00b7a12/data.csv",
+      "verdict": "supported"
+    },
+    {
+      "claim": "In a May preprint, Nicolas M. Müller and Wei Herng Choong describe how the game worked.",
+      "evidence": "The title page names these two authors and is dated 21 May 2026. Section 3 describes the game.",
+      "id": "c1b5a15155763aea2f0d",
+      "source": "https://arxiv.org/pdf/2605.26136",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Players heard one English clip at a time and could replay it before deciding.",
+      "evidence": "Section 3.1 describes a single clip per round with unlimited replays before the answer, and says all audio is in English.",
+      "id": "a9f30799d886b510d491",
+      "source": "https://arxiv.org/pdf/2605.26136",
+      "verdict": "supported"
+    },
+    {
+      "claim": "After each choice they saw the correct answer and what a computer program had guessed.",
+      "evidence": "Section 3.1 says the interface then shows the true label and the prediction of the automatic detector.",
+      "id": "d377b4b77cb74cb668d1",
+      "source": "https://arxiv.org/pdf/2605.26136",
+      "verdict": "supported"
+    },
+    {
+      "claim": "When players found one system’s fakes easy to spot, the game became less likely to pick that system again.",
+      "evidence": "The selection weight for a system falls as listeners’ running accuracy on it rises, so easily spotted systems come up less often.",
+      "id": "b4f636451d5e3ac86fc7",
+      "source": "https://arxiv.org/pdf/2605.26136",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The expanded file keeps all 35,532 judgments from the May release and adds 34,968.",
+      "evidence": "A full row-by-row comparison found every one of the 35,532 May rows in the new file and 34,968 additional rows. The notes state the same.",
+      "id": "56b8ccef5c85eadba09a",
+      "source": "https://huggingface.co/datasets/mueller91/human-perception-audio-deepfake-2026/blob/363e2862a2deec328812d18fa6877ea7e00b7a12/data.csv",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The researchers’ notes say the data cover 3,500 pseudonymous participants from February 2025 through December 2026.",
+      "evidence": "The notes give 3,500 pseudonymous participants and that period. The file has 3,500 distinct participant codes. It holds no dates, so the period rests on the notes and the story attributes it to them.",
+      "id": "9503de3f69933a32ba7a",
+      "source": "https://huggingface.co/datasets/mueller91/human-perception-audio-deepfake-2026",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The number of systems that generated speech from text or changed one voice into another grew from 138 in the preprint to 169 in the update.",
+      "evidence": "The preprint counts 138 text-to-speech and voice-conversion systems and the update title counts 169. The file agrees once the In-The-Wild source label, which names no system, is set aside.",
+      "id": "07f8c1cb851e53f055d8",
+      "source": "https://huggingface.co/datasets/mueller91/human-perception-audio-deepfake-2026/commit/363e2862a2deec328812d18fa6877ea7e00b7a12",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The tally counts each row, including repeats, and compares the player’s answer with the recorded label for the clip.",
+      "evidence": "The notes define one row as one judgment, direct users to the recorded label as the truth, and say 218 rows repeat a participant and round number and one pair is identical. All are kept. The recount reproduces both, and the story’s totals use every row.",
+      "id": "97143e63624c32850f34",
+      "source": "https://huggingface.co/datasets/mueller91/human-perception-audio-deepfake-2026",
+      "verdict": "supported"
+    },
+    {
+      "claim": "For the May file alone, that gives 16,659 correct answers in 23,415 rounds with fakes, or 71.1%.",
+      "evidence": "The May file has 23,415 fake rounds with 16,659 correct answers, which is 71.147%, or 71.1% to one decimal.",
+      "id": "5e86767c31707ee4a356",
+      "source": "https://huggingface.co/datasets/mueller91/human-perception-audio-deepfake-2026/blob/5b8c87d214b883ccd6df98e7516bcae6d5b2e539/data.csv",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The preprint reports 71.2%.",
+      "evidence": "The abstract, Table 1 and Figure 1 all give 71.2% for fake clips.",
+      "id": "e02854be560f13b28dbd",
+      "source": "https://arxiv.org/pdf/2605.26136",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The reason for the small difference is unclear.",
+      "evidence": "Neither the preprint nor the dataset notes explain it. Leaving out the 328 fake In-The-Wild rounds, which name no system, would give 71.2%, but the authors do not say they did so, and the preprint’s overall 68.7% fits the full file. A rounding step would also produce it.",
+      "id": "fa95372702d355df55f5",
+      "source": "https://arxiv.org/pdf/2605.26136",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The players volunteered online.",
+      "evidence": "The notes describe self-selected web volunteers, and the preprint lists self-selection as a limit.",
+      "id": "b6bd048f0e71a772a235",
+      "source": "https://huggingface.co/datasets/mueller91/human-perception-audio-deepfake-2026",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Players could play as many rounds as they liked.",
+      "evidence": "Section 3.1 says each user may play as many rounds as they please.",
+      "id": "03dc9a9a2367ef35706c",
+      "source": "https://arxiv.org/pdf/2605.26136",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Frequent players therefore had more influence on the overall score.",
+      "evidence": "This is the story’s inference and it follows, because each row counts once. In the file, players have between 5 and 657 rounds, and the most active tenth supplied about 32% of all judgments.",
+      "id": "ca31fe265076621d6c1b",
+      "source": "https://huggingface.co/datasets/mueller91/human-perception-audio-deepfake-2026/blob/363e2862a2deec328812d18fa6877ea7e00b7a12/data.csv",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The results describe these volunteers’ decisions on English clips.",
+      "evidence": "This limit matches the notes, which list English-only audio and a self-selected sample.",
+      "id": "b781877247e222c39439",
+      "source": "https://huggingface.co/datasets/mueller91/human-perception-audio-deepfake-2026",
+      "verdict": "supported"
+    },
+    {
+      "claim": "With so many rounds in common and a different mix of systems, the two totals cannot tell us whether individual listeners got worse at recognizing real speech.",
+      "evidence": "This is the story’s own caution. The May rows are about half of the new file, the systems differ, and 1,732 of the 3,500 participants are new, so the totals do not track change within a person.",
+      "id": "45e37d21a742615ffe75",
+      "source": "https://huggingface.co/datasets/mueller91/human-perception-audio-deepfake-2026/blob/363e2862a2deec328812d18fa6877ea7e00b7a12/data.csv",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The five listed sources carry the stated publishers, titles and dates.",
+      "evidence": "All five pages open and match their entries: the update and expanded file of 1 January 2027, the current notes, the preprint of 21 May 2026 and the original file of 21 May 2026.",
+      "id": "3dd12a114bcc253589b4",
+      "source": "https://huggingface.co/datasets/mueller91/human-perception-audio-deepfake-2026/commit/363e2862a2deec328812d18fa6877ea7e00b7a12",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Black headphones with padded earcups beside a white smartphone on a dark tabletop. wu yi (takeshi2), CC0 1.0, via Wikimedia Commons. Cropped to 4:3.",
+      "evidence": "The picture is a crop of this photo. The band and shells are black, the ear cushions dark brown with a gold-colored rim, and the phone white. The page names wu yi (takeshi2), dates the photo 24 January 2017 and gives CC0 1.0. The original is 3:2 and the published picture 4:3.",
+      "id": "8ad2a69db7393757b4f6",
+      "source": "https://commons.wikimedia.org/wiki/File:Headphones_and_smartphone_(Unsplash).jpg",
+      "verdict": "supported"
+    }
+  ],
+  "decision": "PASS",
+  "effort": "high",
+  "kind": "review",
+  "model": "Claude Opus 5.6",
+  "publicMarkdownSHA256": "70dbc597f3e2dbbf22857bcfd0be29d7ade970f20ae549c77322d3d510343f4f",
+  "retractions": {},
+  "role": "Checker",
+  "story": "audio-deepfake-game-real-speech-judgments",
+  "terms": "CC BY 4.0 for original editorial text and data. Third-party quotations retain their original rights."
+}

@@ -189,7 +189,8 @@
   "checkerEffort": "high",
   "events": [
     "events/subdivisions-property-assistant-avatar-beta/0001-draft.json",
-    "events/subdivisions-property-assistant-avatar-beta/0002-review.json"
+    "events/subdivisions-property-assistant-avatar-beta/0002-review.json",
+    "events/subdivisions-property-assistant-avatar-beta/0003-rewrite.json"
   ],
   "findings": {
     "dd127931abce2daf5301": {
@@ -197,6 +198,8 @@
       "evidence": "Publisher and title match, and the page does display 18 December 2026. That is not a reliable date for this post: five other posts on the blog, with metadata dates from March 2024 to August 2026, display the same day. This page's own metadata says it was published and last modified on 29 November 2026, and the blog's feed also gives 29 November as the update date.",
       "flaggedAt": "2026-12-30T18:19:55.948000Z",
       "id": "dd127931abce2daf5301",
+      "rewrite": "events/subdivisions-property-assistant-avatar-beta/0003-rewrite.json",
+      "rewrittenAt": "2026-12-30T18:21:53.028000Z",
       "source": "https://blog.subdivisions.com/hyperlocal-advisor-digital-real-estate-advisor",
       "verdict": "partly"
     }
@@ -204,7 +207,6 @@
   "originalDate": "2026-12-30",
   "publishedDate": "2027-01-02",
   "sources": [
-    "https://ohsem.me/2026/12/subdivisions-com-gave-real-estate-data-a-voice-now-it-has-a-face/",
     "https://blog.subdivisions.com/hyperlocal-advisor-digital-real-estate-advisor"
   ],
   "writer": "GPT-6.3 Astra",

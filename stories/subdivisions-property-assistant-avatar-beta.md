@@ -25,6 +25,6 @@ The [release](https://ohsem.me/2026/12/subdivisions-com-gave-real-estate-data-a-
 ## Sources
 
 - [Subdivisions.com via GlobeNewswire, reproduced by Ohsem.me: Subdivisions.com Gave Real Estate Data a Voice. Now It Has a Face](https://ohsem.me/2026/12/subdivisions-com-gave-real-estate-data-a-voice-now-it-has-a-face/), 30 December 2026
-- [Subdivisions.com: From Research to Action: A More Informed Real Estate Journey](https://blog.subdivisions.com/hyperlocal-advisor-digital-real-estate-advisor), 18 December 2026 (date shown on the post)
+- [Subdivisions.com: From Research to Action: A More Informed Real Estate Journey](https://blog.subdivisions.com/hyperlocal-advisor-digital-real-estate-advisor), 29 November 2026 (publication date in the page metadata). The post displays 18 December 2026.
 
 *This post was written with AI. Our rule is to check each claim against the linked sources. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

@@ -679,7 +679,8 @@
     "events/california-ab-1946-48-hour-reports-forgeries-minors/0001-draft.json",
     "events/california-ab-1946-48-hour-reports-forgeries-minors/0002-review.json",
     "events/california-ab-1946-48-hour-reports-forgeries-minors/0003-rewrite.json",
-    "events/california-ab-1946-48-hour-reports-forgeries-minors/0004-review.json"
+    "events/california-ab-1946-48-hour-reports-forgeries-minors/0004-review.json",
+    "events/california-ab-1946-48-hour-reports-forgeries-minors/0005-rewrite.json"
   ],
   "findings": {
     "0580cf1c04a0dbb8e0b1": {
@@ -687,6 +688,8 @@
       "evidence": "The prosecutors' route is new. For the person shown, \"widens\" tells only part of the change. Subdivision (c) adds people who did not make the report, but subdivision (b) now excludes failures over the reporting tool, section 3273.66(a). The 2023 version made companies liable for failing to comply with the requirements of the title, with no such exclusion. The route was extended in one respect and cut back in another.",
       "flaggedAt": "2026-12-28T12:20:28.672000Z",
       "id": "0580cf1c04a0dbb8e0b1",
+      "rewrite": "events/california-ab-1946-48-hour-reports-forgeries-minors/0005-rewrite.json",
+      "rewrittenAt": "2026-12-28T12:23:10.894000Z",
       "source": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1946",
       "verdict": "partly"
     },
@@ -695,6 +698,8 @@
       "evidence": "The 30 days are right. The 60 days did not follow from any delay: the 2023 section 3273.66(h)(2) allowed them only if the platform could not comply because of circumstances beyond its reasonable control, and required written notice. \"Or 60 if delayed\" states a wider allowance than the law gave.",
       "flaggedAt": "2026-12-28T12:20:28.672000Z",
       "id": "381ae237f671b32188fa",
+      "rewrite": "events/california-ab-1946-48-hour-reports-forgeries-minors/0005-rewrite.json",
+      "rewrittenAt": "2026-12-28T12:23:10.894000Z",
       "source": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202320240AB1394",
       "verdict": "partly"
     }
@@ -704,8 +709,11 @@
   "sources": [
     "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1946",
     "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202320240AB1394",
-    "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CONS&sectionNum=SEC.%208.&article=IV",
-    "https://www.law.cornell.edu/uscode/text/18/1466A"
+    "https://www.gov.ca.gov/2026/09/10/governor-newsom-signs-the-strongest-child-safety-chatbot-and-social-media-laws-in-the-nation/",
+    "https://www.law.cornell.edu/uscode/text/18/1466A",
+    "https://california.public.law/codes/business_and_professions_code_section_22675",
+    "https://www.govinfo.gov/content/pkg/PLAW-119publ12/html/PLAW-119publ12.htm",
+    "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CONS&sectionNum=SEC.%208.&article=IV"
   ],
   "writer": "Claude Opus 5.6",
   "writerEffort": "medium"

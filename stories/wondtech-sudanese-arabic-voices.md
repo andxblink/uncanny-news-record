@@ -16,6 +16,8 @@ Each choice has a pair of files in the [voices folder](https://huggingface.co/wo
 
 Take the second male voice. WondTech’s [index of recordings](https://huggingface.co/wondtech/Sudan-TTS-V1/blob/710627895974e82b2cf8de45a7830e401f23e5b6/voices/voices_index.json) lists a 6.63-second clip for that voice. The accompanying Arabic text mentions Port Sudan, El Obeid and El Fasher. A producer could pick that recording to voice a character asking a friend over for dinner. The [program](https://huggingface.co/wondtech/Sudan-TTS-V1/blob/710627895974e82b2cf8de45a7830e401f23e5b6/speak_sudan.py) takes the words to say from the producer and passes the recording along separately. It does not read the accompanying text file.
 
+Neither the [voice index](https://huggingface.co/wondtech/Sudan-TTS-V1/blob/710627895974e82b2cf8de45a7830e401f23e5b6/voices/voices_index.json) nor the [model card](https://huggingface.co/wondtech/Sudan-TTS-V1) says how WondTech obtained the eight recordings or whether the speakers agreed to this use.
+
 ## What a listener can compare
 
 The [eight clips](https://huggingface.co/wondtech/Sudan-TTS-V1/tree/710627895974e82b2cf8de45a7830e401f23e5b6/voices) let a listener hear the examples that guide the software. Each comes with a [different passage](https://huggingface.co/wondtech/Sudan-TTS-V1/blob/710627895974e82b2cf8de45a7830e401f23e5b6/voices/voices_index.json). A pause in one clip might owe as much to the words in that passage as to the way the speaker talks.

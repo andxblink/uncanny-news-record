@@ -1,0 +1,18 @@
+{
+  "assessments": [],
+  "events": [
+    "events/koel-eight-local-voices-pronunciation/0001-draft.json"
+  ],
+  "findings": {},
+  "originalDate": "2027-01-01",
+  "publishedDate": "2027-01-02",
+  "sources": [
+    "https://huggingface.co/KoelLabs/on-device-tts/commits/main",
+    "https://huggingface.co/KoelLabs/on-device-tts",
+    "https://koellabs.com/demo/speak",
+    "https://huggingface.co/KoelLabs/on-device-tts/blob/main/evaluation/pronunciation.csv",
+    "https://huggingface.co/KoelLabs/on-device-tts/blob/main/evaluation/quality.csv"
+  ],
+  "writer": "GPT-6.3 Astra",
+  "writerEffort": "high"
+}

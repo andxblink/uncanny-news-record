@@ -1,0 +1,246 @@
+{
+  "at": "2027-01-01T18:38:23.716000Z",
+  "capturedAt": "2027-01-01T18:39:27.064408Z",
+  "claims": [
+    {
+      "claim": "LvW-Clone reports its biggest gain in voice matching on clips with room echo",
+      "evidence": "The table by damage gives the combined mode a gain of 0.0243 with echo and noise, 0.0122 on phone clips and 0.0002 on noise alone. Averaging the per-clip scores again gives the same order. The opening paragraph states that the echo clips also contain noise.",
+      "id": "c0d95ebcb2a689663810",
+      "source": "https://huggingface.co/Lucasgitguy-co/LvW-Clone/blob/d65fdaea4d8e1f9e17205d3bd62d5309c404dc9b/README.md",
+      "verdict": "supported"
+    },
+    {
+      "claim": "In the developer’s test, voice clones scored closer to the speaker on clips with echo and noise, but the score barely changed with noise alone.",
+      "evidence": "Echo and noise: 0.9071 to 0.9314. Noise alone: 0.9459 to 0.9461. The sentence presents this as the developer’s test and as a score.",
+      "id": "4fe633c6ca868909912b",
+      "source": "https://huggingface.co/Lucasgitguy-co/LvW-Clone/blob/d65fdaea4d8e1f9e17205d3bd62d5309c404dc9b/README.md",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Publication date 2 January 2027",
+      "evidence": "The planned Berlin release day is taken as given. It is the day after the model page revision the story reports.",
+      "id": "e8984b8388eee1e5ad27",
+      "source": "https://huggingface.co/Lucasgitguy-co/LvW-Clone/blob/d65fdaea4d8e1f9e17205d3bd62d5309c404dc9b/README.md",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Original date 1 January 2027",
+      "evidence": "The history dates the version 2 commit and the later comparison commit 1 January 2027.",
+      "id": "0a9f030582c6f4f2c966",
+      "source": "https://huggingface.co/Lucasgitguy-co/LvW-Clone/commits/main",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A new voice cloning method made the biggest difference on recordings with both room echo and background noise.",
+      "evidence": "The developer says echoing samples account for most of the gain, and the table agrees. All 32 clips in that group have a room and a noise entry in the score file.",
+      "id": "330fff332c4d9c5a243c",
+      "source": "https://huggingface.co/Lucasgitguy-co/LvW-Clone/blob/d65fdaea4d8e1f9e17205d3bd62d5309c404dc9b/README.md",
+      "verdict": "supported"
+    },
+    {
+      "claim": "On those clips a computer rated the synthetic voices a closer match to the speakers; with noise alone the score barely changed.",
+      "evidence": "Similarity is a cosine from a speaker verification model, so it is a software score. It rises by 0.0243 with echo and noise and by 0.0002 with noise alone.",
+      "id": "efdce1cccd6e8cea1e64",
+      "source": "https://huggingface.co/Lucasgitguy-co/LvW-Clone/blob/d65fdaea4d8e1f9e17205d3bd62d5309c404dc9b/README.md",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The developer released version 2 of LvW-Clone on 1 January.",
+      "evidence": "The public history lists the commit that adds version 2 on 1 January 2027.",
+      "id": "04ffb6de5d15285b89f4",
+      "source": "https://huggingface.co/Lucasgitguy-co/LvW-Clone/commits/main",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Version 2 changes how the speech generator ZONOS3-Mini picks up the sound of a person’s voice from a recording.",
+      "evidence": "Version 2 retrains the speaker encoder, which turns the voice sample into the description the generator works from.",
+      "id": "b28643bab71e6d46c79e",
+      "source": "https://huggingface.co/Lucasgitguy-co/LvW-Clone/blob/d65fdaea4d8e1f9e17205d3bd62d5309c404dc9b/README.md",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The test was whether it could carry that voice over to a different sentence.",
+      "evidence": "The generator speaks a sentence other than the one in the sample, and the output is scored against the clean recording of the speaker.",
+      "id": "da01cff9be17ac8efa78",
+      "source": "https://huggingface.co/Lucasgitguy-co/LvW-Clone/blob/d65fdaea4d8e1f9e17205d3bd62d5309c404dc9b/README.md",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The developer tested 96 clips of English speech from 32 speakers.",
+      "evidence": "The page gives both counts and says that all test speech is English. Counting the entries in the score file gives 96 distinct clips and 32 speakers.",
+      "id": "7ee39b127ab4ba8e72b2",
+      "source": "https://huggingface.co/Lucasgitguy-co/LvW-Clone/blob/d65fdaea4d8e1f9e17205d3bd62d5309c404dc9b/README.md",
+      "verdict": "supported"
+    },
+    {
+      "claim": "For each clip, the generator produced three versions of another sentence the same person had recorded.",
+      "evidence": "The page describes three outputs per sample of a different sentence by the same speaker. The score file holds three sets of 96 values per method.",
+      "id": "bdf6065a01108f5f67f5",
+      "source": "https://huggingface.co/Lucasgitguy-co/LvW-Clone/blob/d65fdaea4d8e1f9e17205d3bd62d5309c404dc9b/README.md",
+      "verdict": "supported"
+    },
+    {
+      "claim": "WavLM, a separate program, compared each synthetic voice with the clean recording of the speaker; a higher score means a closer match by that measure.",
+      "evidence": "The scoring model is a WavLM speaker verification model, not the encoder that was trained. Higher cosine similarity means closer by that measure.",
+      "id": "81cf070cdc2da729b490",
+      "source": "https://huggingface.co/Lucasgitguy-co/LvW-Clone/blob/d65fdaea4d8e1f9e17205d3bd62d5309c404dc9b/README.md",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The list of recordings shows three clips per speaker.",
+      "evidence": "Each of the 32 speakers has exactly three entries: one noise, one room and one phone clip.",
+      "id": "47e5fcadc51538716b88",
+      "source": "https://huggingface.co/Lucasgitguy-co/LvW-Clone/blob/main/evaluation/gate3.json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The test code adds background noise to all three clips.",
+      "evidence": "The code mixes a noise recording into every clip before it is saved, whatever its group. In the score file all 96 entries name a noise file and a noise level.",
+      "id": "56bf617951af24bf1026",
+      "source": "https://github.com/Gitguy268/lvw-clone/blob/3211c52bd487a092afb7a3c2bbd7b66da51aa4af/lvw_clone/encoder_gateset.py",
+      "verdict": "supported"
+    },
+    {
+      "claim": "One clip has noise alone and another also has room echo.",
+      "evidence": "The code applies a measured room response only to the room group and gives the noise group no further damage. The score file lists a room for those 32 clips and for no others.",
+      "id": "cd9afd5a328d5acba930",
+      "source": "https://github.com/Gitguy268/lvw-clone/blob/3211c52bd487a092afb7a3c2bbd7b66da51aa4af/lvw_clone/encoder_gateset.py",
+      "verdict": "supported"
+    },
+    {
+      "claim": "For the clip labelled “phone”, the code filters out very low and very high frequencies to simulate a phone call.",
+      "evidence": "The phone function keeps 300 to 3,400 Hz, then reduces the sampling rate and applies a telephone-style coding step. The test set code imports this function and uses it on phone clips only. The story names the filter and leaves out the coding step, which does not make the sentence wrong.",
+      "id": "ff92d582bb8e784dbd7c",
+      "source": "https://github.com/Gitguy268/lvw-clone/blob/3211c52bd487a092afb7a3c2bbd7b66da51aa4af/lvw_clone/encoder_evalset.py",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The groups used different recordings and different levels of noise, so the comparison cannot tell how much of the difference came from echo alone.",
+      "evidence": "All 96 clip identifiers differ. The mean signal-to-noise ratio is 5.3 dB for noise, 10.0 dB for phone and -1.1 dB for echo, so the echo clips are also the noisiest. The conclusion is the story’s own and follows from this design.",
+      "id": "bd7cd93d83260dce30af",
+      "source": "https://huggingface.co/Lucasgitguy-co/LvW-Clone/blob/main/evaluation/gate3.json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The generator gets a description of the speaker as 192 numbers, produced by an encoder.",
+      "evidence": "The page says this about the speaker-embedding mode, which is the setup used in the test.",
+      "id": "b7b3c584172ecceff30e",
+      "source": "https://huggingface.co/Lucasgitguy-co/LvW-Clone/blob/d65fdaea4d8e1f9e17205d3bd62d5309c404dc9b/README.md",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The new encoder was trained to take a noisy recording and give the description the original encoder would give for the clean one.",
+      "evidence": "The original encoder on the clean recording is the teacher, and the new one learns to match its answer from a damaged copy.",
+      "id": "2bce7a45ab2ee690f96d",
+      "source": "https://huggingface.co/Lucasgitguy-co/LvW-Clone/blob/d65fdaea4d8e1f9e17205d3bd62d5309c404dc9b/README.md",
+      "verdict": "supported"
+    },
+    {
+      "claim": "One setting uses both encoders: the new one takes the noisy clip, the original one a copy cleaned by NVIDIA’s RE-USE, and the generator uses the average of the two.",
+      "evidence": "This matches the page’s description of the robust mode, including the mean of the two voice descriptions.",
+      "id": "e37f1e50be4fe604742f",
+      "source": "https://huggingface.co/Lucasgitguy-co/LvW-Clone/blob/d65fdaea4d8e1f9e17205d3bd62d5309c404dc9b/README.md",
+      "verdict": "supported"
+    },
+    {
+      "claim": "With room echo and noise, the original method scored 0.9071 on average and the combination 0.9314.",
+      "evidence": "Both values are in the results by kind. Averaging the per-clip scores reproduces them.",
+      "id": "a5d30f2aa35c99eff08e",
+      "source": "https://huggingface.co/Lucasgitguy-co/LvW-Clone/blob/main/evaluation/gate3.json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "For simulated phone audio, the average rose from 0.9133 to 0.9255.",
+      "evidence": "The phone row shows 0.9133 for the noisy sample and 0.9255 for the robust mode. Averaging the scores of the 32 phone clips gives the same values. The word simulated fits, because the code makes these clips from clean speech recordings.",
+      "id": "a773334afc52429e5fb3",
+      "source": "https://huggingface.co/Lucasgitguy-co/LvW-Clone/blob/d65fdaea4d8e1f9e17205d3bd62d5309c404dc9b/README.md",
+      "verdict": "supported"
+    },
+    {
+      "claim": "For noise alone, the corresponding scores were 0.9459 and 0.9461.",
+      "evidence": "Both values are in the results by kind. Averaging the per-clip scores reproduces them.",
+      "id": "8079c62874e660684069",
+      "source": "https://huggingface.co/Lucasgitguy-co/LvW-Clone/blob/main/evaluation/gate3.json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Across all three groups, the combination scored 0.9344 against 0.9221 for the original method.",
+      "evidence": "Both values are in the results table and were confirmed by recalculation. The developer’s 95% interval for the difference runs from 0.0052 to 0.0200.",
+      "id": "000c725a001190dd1549",
+      "source": "https://huggingface.co/Lucasgitguy-co/LvW-Clone/blob/d65fdaea4d8e1f9e17205d3bd62d5309c404dc9b/README.md",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Cleaning with RE-USE before the original encoder got part of the way, at 0.9295.",
+      "evidence": "The overall figure is 0.9295, between 0.9221 and 0.9344. The sentence is about all three groups together. On phone clips alone, cleaning scored 0.9258, level with the combination.",
+      "id": "1b1066ed14163c669969",
+      "source": "https://huggingface.co/Lucasgitguy-co/LvW-Clone/blob/d65fdaea4d8e1f9e17205d3bd62d5309c404dc9b/README.md",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Giving the original encoder the clean recordings yielded 0.9454.",
+      "evidence": "The results table row for the unprocessed clean recording shows 0.9454.",
+      "id": "6b91e54fa10ae2eca623",
+      "source": "https://huggingface.co/Lucasgitguy-co/LvW-Clone/blob/d65fdaea4d8e1f9e17205d3bd62d5309c404dc9b/README.md",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The new encoder failed an earlier test: on a separate set of 99 clips it scored below the original encoder when used on its own.",
+      "evidence": "The page reports a failed earlier gate on another 99 samples: 0.9055 for the trained encoder alone against 0.9123 for the noisy sample with the original encoder.",
+      "id": "ccbaf0f091cd1a5602af",
+      "source": "https://huggingface.co/Lucasgitguy-co/LvW-Clone/blob/d65fdaea4d8e1f9e17205d3bd62d5309c404dc9b/README.md",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The write-up gives scores for simulated calls under “Results” but lists phone audio as untested under “Limits”.",
+      "evidence": "Both halves are on the page under headings with those names. The results describe a third of the samples as a phone call and give a phone row; the limits say phone audio was not tested. The story now reports both and takes no side on why they differ, which settles the earlier finding.",
+      "id": "c7c9000d3cb951b9bbca",
+      "source": "https://huggingface.co/Lucasgitguy-co/LvW-Clone/blob/d65fdaea4d8e1f9e17205d3bd62d5309c404dc9b/README.md",
+      "verdict": "supported"
+    },
+    {
+      "claim": "How well the method works on recordings of actual calls remains unknown.",
+      "evidence": "No test with recordings of real calls appears on the page, and the code shows that the phone clips were made by processing. This is the story’s own conclusion, follows from the sources and is not presented as the developer’s finding.",
+      "id": "93c2aa30fbbe09cd5b25",
+      "source": "https://huggingface.co/Lucasgitguy-co/LvW-Clone/blob/d65fdaea4d8e1f9e17205d3bd62d5309c404dc9b/README.md",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The tests covered only English speech.",
+      "evidence": "The limits section says that all test speech is English and other languages are untested.",
+      "id": "b1ee6fdb23096ccd751f",
+      "source": "https://huggingface.co/Lucasgitguy-co/LvW-Clone/blob/d65fdaea4d8e1f9e17205d3bd62d5309c404dc9b/README.md",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The developer reports no listener ratings, so the scores leave open whether someone who knows the speaker would hear a closer likeness.",
+      "evidence": "The page reports similarity, word errors and a speech quality score, all computed by software. No listening test appears there. The second half is a fair inference.",
+      "id": "3169121fb7d7d43c88ff",
+      "source": "https://huggingface.co/Lucasgitguy-co/LvW-Clone/blob/d65fdaea4d8e1f9e17205d3bd62d5309c404dc9b/README.md",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Five sources with publisher, title and the date 1 January 2027",
+      "evidence": "All five links open the pages described. The model page, history and score file date from 1 January 2027, and the two code files were added to the GitHub project that day. Their titles in the list are descriptions of what the code does.",
+      "id": "3ac0495b24a38e6f730f",
+      "source": "https://github.com/Gitguy268/lvw-clone/blob/3211c52bd487a092afb7a3c2bbd7b66da51aa4af/lvw_clone/encoder_gateset.py",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Microphone rack photograph with alt text, credit, licence and crop note",
+      "evidence": "The picture shows silver and black microphones in blue-lined wooden compartments and is a crop of the photograph on the file page. That page names the same photographer, the original title avex2 and CC BY 2.0. The credit states the crop and the conversion.",
+      "id": "435ac8b8c5db9e8b1286",
+      "source": "https://commons.wikimedia.org/wiki/File:Studio_microphone_rack,_Avex_Honolulu_Studios.jpg",
+      "verdict": "supported"
+    }
+  ],
+  "decision": "PASS",
+  "effort": "high",
+  "kind": "review",
+  "model": "Claude Opus 5.6",
+  "publicMarkdownSHA256": "a1d3eea8519a2e9dacec537a9ad4cb18879af83570555a4a1f4a7ae11a2e4f5b",
+  "retractions": {},
+  "role": "Checker",
+  "story": "lvw-clone-noisy-voice-references",
+  "terms": "CC BY 4.0 for original editorial text and data. Third-party quotations retain their original rights."
+}

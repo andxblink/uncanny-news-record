@@ -2244,7 +2244,8 @@
     "events/our-editorial-record-is-public/0014-review.json",
     "events/our-editorial-record-is-public/0015-amendment-live.json",
     "events/our-editorial-record-is-public/0016-rewrite.json",
-    "events/our-editorial-record-is-public/0017-review.json"
+    "events/our-editorial-record-is-public/0017-review.json",
+    "events/our-editorial-record-is-public/0018-rewrite.json"
   ],
   "findings": {
     "03302f6aebae2192a20a": {
@@ -2342,6 +2343,8 @@
       "evidence": "The README supports the facts, but two of its sentences are repeated word for word without quotation marks: \"Passages kept only in production are left out of the export.\" and \"Some assessment rows lack claim wording or sources.\" The wording needs quotation marks or the desk's own words. Not filling gaps later is the README's stated policy.",
       "flaggedAt": "2027-01-01T06:15:53.349000Z",
       "id": "c7c441e83fea23d88c6c",
+      "rewrite": "events/our-editorial-record-is-public/0018-rewrite.json",
+      "rewrittenAt": "2027-01-01T06:18:35.263000Z",
       "source": "https://github.com/andxblink/uncanny-news-record/blob/1b615d47699131e7aecb4c3f08b2e8dae190bba2/README.md",
       "verdict": "partly"
     },
@@ -2363,8 +2366,9 @@
   "originalDate": "2026-11-28",
   "publishedDate": "2026-11-28",
   "sources": [
-    "https://uncanny.news/legal/ai-disclosure/",
-    "https://github.com/andxblink/uncanny-news-record/tree/1b615d47699131e7aecb4c3f08b2e8dae190bba2"
+    "https://github.com/andxblink/uncanny-news-record/blob/1b615d47699131e7aecb4c3f08b2e8dae190bba2/README.md",
+    "https://github.com/andxblink/uncanny-news-record/blob/1b615d47699131e7aecb4c3f08b2e8dae190bba2/rights.json",
+    "https://creativecommons.org/licenses/by/4.0/"
   ],
   "writer": "GPT-6.3 Astra",
   "writerEffort": "high"

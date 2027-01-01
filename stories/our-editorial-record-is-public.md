@@ -8,7 +8,7 @@ The record of how uncanny.news stories were checked and corrected is now a publi
 
 At that commit there are 284 story records, 284 story texts and 61 release files, for editions main-03 to main-63. Thirteen newer stories also keep numbered event files for drafting, review, publication and live checks. Eleven of them also have rewrite events. The other two, on markerless jaw tracking and on refreshing clothing on avatars, went from review straight to publication.
 
-The record covers what was exported, not everything that happened. The [README](https://github.com/andxblink/uncanny-news-record/blob/1b615d47699131e7aecb4c3f08b2e8dae190bba2/README.md) says so: passages kept only in production are left out of the export, some assessment rows lack claim wording or sources, and an empty field means the files do not establish that value. Gaps are not filled in later.
+The public files give only a partial account of the desk’s work. As the [README](https://github.com/andxblink/uncanny-news-record/blob/1b615d47699131e7aecb4c3f08b2e8dae190bba2/README.md) explains, the export excludes passages that exist only in the production system. Some assessment entries omit the text of the claim, its sources or both. If a field is blank or marked `unrecorded`, the files contain too little information to establish its value. The README says the desk’s policy is to leave those gaps in place when it updates the record.
 
 ## The Git and manifest checks
 
@@ -34,7 +34,9 @@ These checks have limits. The desk compared block data through two public explor
 
 ## Licence
 
-Uncanny News licenses its own editorial text and original data in the repository under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): credit Uncanny News, link the licence and say what was changed. The licence does not extend to third-party material. Quotations from sources and referenced media keep their original rights. The [rights file](https://github.com/andxblink/uncanny-news-record/blob/1b615d47699131e7aecb4c3f08b2e8dae190bba2/rights.json) gives terms for each tracked path. Its 18 illustration entries cover the finished illustration, while the design rights in the Switzer typeface remain with Indian Type Foundry. Timestamp attestations come from the named calendar servers. For photos and other media in stories, the credit on each published story applies.
+In this repository, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) covers the editorial text that Uncanny News wrote and the original data it produced. If you reuse that material, you must name Uncanny News as the source, include a link to the licence and describe any changes you made. Material from others falls outside that licence. The original rights still apply to passages quoted from other sources and to media the record refers to. For photographs and other media, follow the credit published with each story.
+
+The [rights file](https://github.com/andxblink/uncanny-news-record/blob/1b615d47699131e7aecb4c3f08b2e8dae190bba2/rights.json) lists the terms for every file Git tracks. For all 18 illustrations, the licence covers the finished artwork. Indian Type Foundry retains the rights to the design of the Switzer typeface. The file credits the named calendar servers with supplying the timestamp attestations.
 
 ## Sources
 
@@ -55,5 +57,7 @@ Uncanny News licenses its own editorial text and original data in the repository
 *Correction, 3 December 2026 (second). The summary said that in the desk's own runs on 28 November, signatures and hashes verified and upgraded copies of the timestamp proofs reached Bitcoin. Readers see that summary on pages where the desk's run logs are not described, so it now states only what the public record itself shows: the manifest's 893 file hashes and the later index that lists main-58 in block 977,933. The desk's run results are given, with their limits, in the body.*
 
 *Correction, 2 January 2027. We changed the lead image’s alt text from “An open archive drawer containing folders in blue pixels” to “An open archive drawer in blue pixels” because individual folders are indistinct in the pixel illustration.*
+
+*Correction, 2 January 2027 (second). The earlier text reproduced wording from the README without quotation marks. We rewrote the passages on gaps in the record and on the licence. The substance is unchanged.*
 
 *This post was written with AI. Its claims were checked against the linked sources. The results of the desk's own verification runs were checked against the desk's run logs, which this post does not link. [About our AI use](https://uncanny.news/legal/ai-disclosure).*

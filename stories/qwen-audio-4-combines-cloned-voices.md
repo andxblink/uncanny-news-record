@@ -22,7 +22,9 @@ Alibaba Cloud [lists voice cloning for this model](https://help.aliyun.com/zh/mo
 
 Under the [Chinese terms for Alibaba Cloud’s Model Studio](https://terms.alicdn.com/legal-agreement/terms/common_platform_service/20230728213935489/20230728213935489.html), users must own the material they submit or have permission from the rights holders to process it. The [cloning guide](https://help.aliyun.com/zh/model-studio/voice-cloning-user-guide) does not say how the service checks whether both speakers agreed to a combined reading.
 
-The [developer reference](https://help.aliyun.com/zh/model-studio/qwen-audio-tts-client-events) describes an optional hidden tag identifying AI-generated audio in WAV, MP3 and Opus files. That tag is off by default. Separately, the [service terms](https://terms.alicdn.com/legal-agreement/terms/common_platform_service/20230728213935489/20230728213935489.html) tell users to label synthetic material prominently when they publish or share it as required by law.
+According to the [developer reference](https://help.aliyun.com/zh/model-studio/qwen-audio-tts-client-events), the service can embed a hidden tag in WAV, MP3 and Opus files to identify the audio as AI-generated. That tag is off by default.
+
+[Clause 4.3.1(3) of the service terms](https://terms.alicdn.com/legal-agreement/terms/common_platform_service/20230728213935489/20230728213935489.html) sets out a separate duty for users. When they publish or share “information that is not real” (our translation of 非真实信息) created with the service, they must label it prominently as required by law.
 
 ## Sources
 

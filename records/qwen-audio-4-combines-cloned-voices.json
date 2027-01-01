@@ -205,7 +205,8 @@
   "checkerEffort": "high",
   "events": [
     "events/qwen-audio-4-combines-cloned-voices/0001-draft.json",
-    "events/qwen-audio-4-combines-cloned-voices/0002-review.json"
+    "events/qwen-audio-4-combines-cloned-voices/0002-review.json",
+    "events/qwen-audio-4-combines-cloned-voices/0003-rewrite.json"
   ],
   "findings": {
     "75ce47929e7e3bc02a7c": {
@@ -213,6 +214,8 @@
       "evidence": "Clause 4.3.1(3) does require prominent labelling as the law requires, but for “非真实信息” made with the service: information that is not real or authentic (our translation). “Synthetic material” is wider, covering any AI output. The clause sits beside a ban on fabricating and spreading false information, and its examples include a statement that information is not real.",
       "flaggedAt": "2026-12-30T18:21:19.582000Z",
       "id": "75ce47929e7e3bc02a7c",
+      "rewrite": "events/qwen-audio-4-combines-cloned-voices/0003-rewrite.json",
+      "rewrittenAt": "2026-12-30T18:23:56.018000Z",
       "source": "https://terms.alicdn.com/legal-agreement/terms/common_platform_service/20230728213935489/20230728213935489.html",
       "verdict": "partly"
     }
@@ -220,10 +223,8 @@
   "originalDate": "2026-12-30",
   "publishedDate": "2027-01-01",
   "sources": [
-    "https://help.aliyun.com/zh/model-studio/newly-released-models",
-    "https://help.aliyun.com/zh/model-studio/voice-cloning-user-guide",
-    "https://help.aliyun.com/zh/model-studio/qwen-audio-tts-client-events",
-    "https://terms.alicdn.com/legal-agreement/terms/common_platform_service/20230728213935489/20230728213935489.html"
+    "https://terms.alicdn.com/legal-agreement/terms/common_platform_service/20230728213935489/20230728213935489.html",
+    "https://help.aliyun.com/zh/model-studio/qwen-audio-tts-client-events"
   ],
   "writer": "GPT-6.3 Astra",
   "writerEffort": "high"

@@ -1,0 +1,344 @@
+{
+  "at": "2026-12-31T06:20:09.597000Z",
+  "capturedAt": "2026-12-31T06:21:32.986862Z",
+  "claims": [
+    {
+      "claim": "Utah lets people sue AI services over fake intimate images made without consent",
+      "evidence": "Section 202(1) gives a person injured by a section 201 violation a civil action against the generation service, and section 201 bars such a service from distributing a counterfeit intimate image without the depicted person's consent. The wording is factual and not sensational.",
+      "id": "1888cb368975ca5e2d90",
+      "source": "https://le.utah.gov/xcode/Title13/Chapter72b/C13-72b-S202_2026050620270101.html",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Utah's Digital Voyeurism Prevention Act starts on 1 January 2027: consent before AI services hand out such images, 48-hour removal and a right to sue.",
+      "evidence": "Section 21 of the enrolled bill sets 1 January 2027 as the effective date. Sections 201, 302, 202 and 303 contain the consent rule, the 48-hour removal duty and the two civil actions.",
+      "id": "e9a6ba0b8aa2c4e045a5",
+      "source": "https://le.utah.gov/Session/2026/bills/enrolled/HB0276.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The planned Berlin publication date is 1 January 2027.",
+      "evidence": "Taken as given for this check as the planned release day. It is also the day the act takes effect, so the present tense fits.",
+      "id": "5d1bd9135cfed8475d65",
+      "source": "https://uncanny.news/process/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The original event date is 24 March 2026, when the governor signed the bill.",
+      "evidence": "The Legislature's data behind the bill page gives Governor Signed as the last action, dated 24 March 2026.",
+      "id": "ec9313e2e3f0e16e6f1e",
+      "source": "https://le.utah.gov/data/2026GS/HB0276.json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "From 1 January 2027, a person whose face or likeness is used in a realistic fake intimate image can sue the online AI service that made and delivered it without consent.",
+      "evidence": "Section 101 defines a generation service as an interactive computer service that processes image requests on resources it controls and passes the results to users, and an identifiable individual as one recognisable by face, likeness or another characteristic. Section 202 gives the injured person the action. The code page shows the 1 January 2027 effective date.",
+      "id": "f00261bf85d810c93bc9",
+      "source": "https://le.utah.gov/xcode/Title13/Chapter72b/C13-72b-S202_2026050620270101.html",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The same person can sue a platform that fails to remove the image after a valid report.",
+      "evidence": "Section 303(1) gives an action for a violation of section 301, which requires both receipt of notice under section 302 and failure to meet the takedown requirements. Section 302 ties the duty to a notice that meets the federal requirements.",
+      "id": "6777f3729eb19a6ee674",
+      "source": "https://le.utah.gov/xcode/Title13/Chapter72b/C13-72b-S303_2026050620270101.html",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The Digital Voyeurism Prevention Act is part of House Bill 276, signed on 24 March 2026.",
+      "evidence": "The enrolled bill enacts the act as chapter 72b of Title 13. The bill data records the signature on 24 March 2026.",
+      "id": "c5b79aeacb54a1226a7b",
+      "source": "https://le.utah.gov/data/2026GS/HB0276.json",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The act takes its definition from federal law: a digital forgery is an intimate image of an identifiable person, made or altered by technical means, that a reasonable person could not tell from a real one.",
+      "evidence": "Section 101(3) of the Utah chapter defines a counterfeit intimate image as a digital forgery under the Take It Down Act. The federal definition covers creation or alteration by software, AI or other technological means and requires that a reasonable person, viewing the whole, find it indistinguishable from an authentic depiction.",
+      "id": "cd274e8b2816781c4cae",
+      "source": "https://www.govinfo.gov/content/pkg/PLAW-119publ12/html/PLAW-119publ12.htm",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The person shown can report the image to a platform, which has 48 hours to remove it and must make reasonable efforts to remove identical copies.",
+      "evidence": "Section 302(2) requires a reporting mechanism for the depicted person, removal within 48 hours after a notice that meets the federal requirements, and reasonable efforts to find and remove identical copies.",
+      "id": "441e9deb7e5867638c43",
+      "source": "https://le.utah.gov/xcode/Title13/Chapter72b/C13-72b-S302_2026050620270101.html",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Anyone injured by a violation, or a deceased person's heirs, can sue the AI service or the platform.",
+      "evidence": "Sections 202(1) and 303(1) both name an injured person or the heirs of a deceased person as possible plaintiffs.",
+      "id": "75696c3311077062b969",
+      "source": "https://le.utah.gov/xcode/Title13/Chapter72b/C13-72b-S303_2026050620270101.html",
+      "verdict": "supported"
+    },
+    {
+      "claim": "They need not prove actual damage to sue.",
+      "evidence": "Sections 202(3) and 303(3) say actual damages need be neither alleged nor proved.",
+      "id": "95c41ab7e5fc40ae066e",
+      "source": "https://le.utah.gov/xcode/Title13/Chapter72b/C13-72b-S202_2026050620270101.html",
+      "verdict": "supported"
+    },
+    {
+      "claim": "On finding a violation, the court must order the defendant to stop the violation and remove or destroy the image and every copy it possesses or controls.",
+      "evidence": "Sections 202(2) and 303(2) use mandatory wording. The court enjoins the continuing violation and orders the unlawfully distributed image, plus all copies in the defendant's possession or control, removed or destroyed. The corrected sentence keeps both alternatives and the limit to copies the defendant holds or controls.",
+      "id": "c0c3bc5cde5cfb44cb83",
+      "source": "https://le.utah.gov/xcode/Title13/Chapter72b/C13-72b-S202_2026050620270101.html",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The person suing can recover compensation for any actual harm, including emotional distress.",
+      "evidence": "Sections 202(4)(a) and 303(4)(a) allow actual damages, if any, and expressly include emotional distress.",
+      "id": "5fbd52178a9ba54005dc",
+      "source": "https://le.utah.gov/xcode/Title13/Chapter72b/C13-72b-S202_2026050620270101.html",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The person suing can recover punitive damages if the violation was willful, reckless or malicious.",
+      "evidence": "Sections 202(4)(b) and 303(4)(b) set exactly these three alternative conditions.",
+      "id": "e948a895716633324760",
+      "source": "https://le.utah.gov/xcode/Title13/Chapter72b/C13-72b-S202_2026050620270101.html",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The person suing can recover reasonable lawyers' fees and costs.",
+      "evidence": "Sections 202(4)(c) and 303(4)(c) provide this.",
+      "id": "87c17768c2cef94459d7",
+      "source": "https://le.utah.gov/xcode/Title13/Chapter72b/C13-72b-S303_2026050620270101.html",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The deadline is 10 years from the violation, or three years from when it was or should have been discovered, whichever is later.",
+      "evidence": "Sections 202(6) and 303(6) set the later of the two periods, with discovery measured by actual or reasonable discovery.",
+      "id": "edc4db15414181159a54",
+      "source": "https://le.utah.gov/xcode/Title13/Chapter72b/C13-72b-S202_2026050620270101.html",
+      "verdict": "supported"
+    },
+    {
+      "claim": "An AI service needs the consent of the person shown before it hands over such an image.",
+      "evidence": "Section 201(2) forbids distribution without first obtaining the depicted person's consent. Distribution includes giving the generated image to the user.",
+      "id": "422cf25328e802d46610",
+      "source": "https://le.utah.gov/xcode/Title13/Chapter72b/C13-72b-S201_2026050620270101.html",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Consent must be given before generation, cover that one image and be revocable at any time.",
+      "evidence": "Section 101(2)(a) to (c) lists these three conditions.",
+      "id": "ebeafad38e8fc44a93ee",
+      "source": "https://le.utah.gov/xcode/Title13/Chapter72b/C13-72b-S101_2026050620270101.html",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The service must check identity and keep the record for at least seven years.",
+      "evidence": "Section 201(3)(b) and (c) require reasonably accurate assurance of the consenting person's identity and a consent record kept for no less than seven years.",
+      "id": "072bb8eed41b932db3aa",
+      "source": "https://le.utah.gov/xcode/Title13/Chapter72b/C13-72b-S201_2026050620270101.html",
+      "verdict": "supported"
+    },
+    {
+      "claim": "AI services can avoid liability if they do not advertise themselves for such images, publish and follow a policy against making them without consent, run and publicly describe safeguards, run a consent system, and act promptly on reports.",
+      "evidence": "Section 203(1)(a) to (g) lists these conditions cumulatively, and the service must demonstrate them. The summary leaves none out.",
+      "id": "f440d8651f90f8f54cf4",
+      "source": "https://le.utah.gov/xcode/Title13/Chapter72b/C13-72b-S203_2026050620270101.html",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Services that block all intimate images can skip the consent system.",
+      "evidence": "Section 203(3) releases a service from the consent-system condition when its policy and technical safeguards categorically prevent intimate images.",
+      "id": "7def496c20fd536ad0cd",
+      "source": "https://le.utah.gov/xcode/Title13/Chapter72b/C13-72b-S203_2026050620270101.html",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Platforms are protected if they follow the removal rules in good faith.",
+      "evidence": "Section 304(1) removes liability when the platform shows it kept compliant notice and removal procedures and responded to notices in good faith.",
+      "id": "cc79e4a68679a1d54bb8",
+      "source": "https://le.utah.gov/xcode/Title13/Chapter72b/C13-72b-S304_2026050620270101.html",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A platform that proves this before trial gets its lawyers' fees paid.",
+      "evidence": "Section 304(5) requires an award of reasonable fees and costs when the protection is established on a motion to dismiss or for summary judgment.",
+      "id": "7a838b98ca1d30f36cf0",
+      "source": "https://le.utah.gov/xcode/Title13/Chapter72b/C13-72b-S304_2026050620270101.html",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The complaint must state specific facts showing why Utah's own protection does not apply to the service or the platform.",
+      "evidence": "Sections 204(1) and (2) and 305(1) and (2) require particular facts showing that the defendant does not qualify for the act's own safe harbor.",
+      "id": "9bed7adf6dfc9fd94b2e",
+      "source": "https://le.utah.gov/xcode/Title13/Chapter72b/C13-72b-S204_2026050620270101.html",
+      "verdict": "supported"
+    },
+    {
+      "claim": "If an amended complaint fails too, the case ends and the other side gets lawyers' fees for that step.",
+      "evidence": "Sections 204(6) and 305(6) require dismissal with prejudice and reasonable fees for the motion against the amended complaint.",
+      "id": "c1b999b1972ce4dcdf1e",
+      "source": "https://le.utah.gov/xcode/Title13/Chapter72b/C13-72b-S305_2026050620270101.html",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The new right to sue covers neither tools that run only on a user's own device nor the user who ordered or posted the image.",
+      "evidence": "This is the story's inference and it follows. The definition of generation service excludes processing solely on the user's local device, and sections 202 and 303 name only generation services and covered platforms as defendants. The sentence is limited to the new right.",
+      "id": "5261c9a15fbadb6c1d1b",
+      "source": "https://le.utah.gov/xcode/Title13/Chapter72b/C13-72b-S101_2026050620270101.html",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Publishing such an image can be a federal crime under the Take It Down Act.",
+      "evidence": "Section 2 of the federal act makes knowing online publication of a digital forgery an offence when its conditions are met. The word can reflects that it is conditional.",
+      "id": "7e44858d5c4ca6a61598",
+      "source": "https://www.govinfo.gov/content/pkg/PLAW-119publ12/html/PLAW-119publ12.htm",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Utah's platform rules do not limit Section 230 of the federal Communications Decency Act and may not be read to make a platform liable as publisher or speaker of what others provide.",
+      "evidence": "Section 306(2) says this for the part on covered platforms, which is the scope the sentence gives.",
+      "id": "fe3b53894b9d1d334c31",
+      "source": "https://le.utah.gov/xcode/Title13/Chapter72b/C13-72b-S306_2026050620270101.html",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The 48-hour duty exists under the Take It Down Act.",
+      "evidence": "Section 3(a)(3) requires removal no later than 48 hours after a valid request. The site's linked story on that act describes the same duty.",
+      "id": "65e6ff875d7593b844a4",
+      "source": "https://www.govinfo.gov/content/pkg/PLAW-119publ12/html/PLAW-119publ12.htm",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The Federal Trade Commission enforces the federal duty.",
+      "evidence": "Section 3(b) of the federal act gives enforcement to the Commission.",
+      "id": "295741cc38c89281f198",
+      "source": "https://www.govinfo.gov/content/pkg/PLAW-119publ12/html/PLAW-119publ12.htm",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Utah's act does not expand the federal 48-hour duty.",
+      "evidence": "Section 306(1) says the platform part neither expands nor modifies the federal notice and takedown requirements.",
+      "id": "cb2afc845d58b2d4d0a0",
+      "source": "https://le.utah.gov/xcode/Title13/Chapter72b/C13-72b-S306_2026050620270101.html",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Utah's act adds a right to sue and the consent rule for AI services.",
+      "evidence": "Follows from comparing the texts. The Take It Down Act leaves its removal duty to the Commission and has no consent duty for image generators, while Utah sections 201, 202 and 303 add these. A federal bill on a civil action over digital forgeries, S. 1837, is recorded only as passed by the Senate and held in the House in the official status file last updated in August 2026.",
+      "id": "5ec50084222e953cee17",
+      "source": "https://le.utah.gov/xcode/Title13/Chapter72b/C13-72b-S202_2026050620270101.html",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Also from 1 January 2027, the marking rules cover makers of generative AI systems open to the public in Utah with over 1,000,000 monthly visitors or users.",
+      "evidence": "Section 101(5) defines a covered provider by these two conditions and leaves out systems used only internally. The chapter takes effect on 1 January 2027.",
+      "id": "cef73e4b567f813f31ec",
+      "source": "https://le.utah.gov/xcode/Title13/Chapter72c/C13-72c-S101_2026050620270101.html",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Only Utah residents count as users.",
+      "evidence": "Section 101(16) defines a user as a Utah resident. The chapter does not define visitors, and the story applies the residence limit only to users.",
+      "id": "9530d02326daccde31b5",
+      "source": "https://le.utah.gov/xcode/Title13/Chapter72c/C13-72c-S101_2026050620270101.html",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Covered makers must include a hidden disclosure in images, video and audio their systems create or substantially alter. It must follow widely accepted industry standards.",
+      "evidence": "Section 203 requires a latent disclosure, defined as present but not manifest, in such content created or substantially modified by the provider's system. Subsection (2) sets the industry-standards criterion without a feasibility condition, and the story also states both duties without one.",
+      "id": "37994705c1922f248129",
+      "source": "https://le.utah.gov/xcode/Title13/Chapter72c/C13-72c-S203_2026050620270101.html",
+      "verdict": "supported"
+    },
+    {
+      "claim": "To the extent technically feasible and reasonable, the disclosure must give, directly or through a link to a permanent website, the date and time of creation or alteration and either the recording device maker's name or digital signatures proving whether generative AI created or substantially altered the content.",
+      "evidence": "Section 203(1) attaches the feasibility and reasonableness condition only to conveying these details, allows direct statement or a permanent web link, always lists time and date, and offers the capture device manufacturer's name or sufficient digital signatures as alternatives. The story has the same structure.",
+      "id": "53d237e91ef22647d064",
+      "source": "https://le.utah.gov/xcode/Title13/Chapter72c/C13-72c-S203_2026050620270101.html",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Covered platforms must let users easily inspect all available system data on origin or authenticity that meet the law's standards.",
+      "evidence": "Section 201(1)(c) requires easily accessible inspection of all available compliant system provenance data. Section 101(4) and (15) define those data by origin or authenticity information and by compliance with specifications of a standards body.",
+      "id": "aa10ed7b959efcf2be41",
+      "source": "https://le.utah.gov/xcode/Title13/Chapter72c/C13-72c-S201_2026050620270101.html",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The inspection rule covers public-facing social media platforms, mass messaging services and stand-alone search engines only if they distribute content to users who had no part in creating it and had over 2,000,000 unique monthly users living in Utah during the preceding 12 months.",
+      "evidence": "Section 101(8)(a) sets both conditions, including unique monthly users and the preceding 12 months. The Utah limit comes from the definition of user in section 101(16). The corrected list states both conditions.",
+      "id": "7003db9ace66259f8850",
+      "source": "https://le.utah.gov/xcode/Title13/Chapter72c/C13-72c-S101_2026050620270101.html",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Mass messaging allows direct messages to over 100 users at once.",
+      "evidence": "Section 101(11) defines the term as direct messaging that lets users distribute content to more than 100 users simultaneously.",
+      "id": "487eb23b06a108221ce1",
+      "source": "https://le.utah.gov/xcode/Title13/Chapter72c/C13-72c-S101_2026050620270101.html",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Broadband internet access and telecommunications services are excluded.",
+      "evidence": "Section 101(8)(b) excludes both by reference to federal definitions.",
+      "id": "dfcccfc5e409d3d1ae2e",
+      "source": "https://le.utah.gov/xcode/Title13/Chapter72c/C13-72c-S101_2026050620270101.html",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The state can fine up to $2,500 per violation.",
+      "evidence": "Section 301(2)(a) lets the director of the Division of Consumer Protection impose an administrative fine up to this amount for each violation. A court may impose the same amount under subsection (3)(e).",
+      "id": "f376eeed0f93834375bc",
+      "source": "https://le.utah.gov/xcode/Title13/Chapter72c/C13-72c-S301_2026050620270101.html",
+      "verdict": "supported"
+    },
+    {
+      "claim": "California has its own marking law.",
+      "evidence": "The linked live story covers the California AI Transparency Act and its hidden disclosure duties.",
+      "id": "83f21dd4091cb5843c4f",
+      "source": "https://uncanny.news/stories/california-ai-transparency-act-sb1000-ab2713/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The Abundance Institute, a tech policy group, told Utah Public Radio that the bill is too vague and that smaller developers will avoid Utah.",
+      "evidence": "The report attributes both points to the institute's chief of staff, who said smaller builders will avoid the state. The story attributes them to the institute and does not adopt them.",
+      "id": "967941a8cabd5e66a142",
+      "source": "https://www.upr.org/politics/2026-04-29/utah-deepfake-explicit-images",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The bill's sponsor, Ariel Defay, said \"we've tried to protect\" tech companies from frivolous lawsuits.",
+      "evidence": "The quoted words match the report. The sponsor was speaking about the large tech companies consulted on the bill, so the paraphrase of the rest is faithful.",
+      "id": "f9e40d632e654e8242d5",
+      "source": "https://www.upr.org/politics/2026-04-29/utah-deepfake-explicit-images",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The source list names the enrolled bill, the bill page, the Utah Code sections, Public Law 119-12 and the Utah Public Radio report with their dates.",
+      "evidence": "All listed pages opened and carry the named content. The 14 linked code sections match the enrolled text, show the 1 January 2027 effective date and are still the versions the code site serves by default. The federal law was approved on 19 May 2025 and the radio report is dated 29 April 2026.",
+      "id": "4f3cd593383e367974fc",
+      "source": "https://le.utah.gov/Session/2026/bills/enrolled/HB0276.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The story keeps to the law, remedies, protection, takedown and gaps in a factual tone.",
+      "evidence": "The text has no explicit description, no victim name, no link to an abuse service and no statement about which groups are affected. It states who may sue, the remedies, the takedown route and the limits. The picture is a public building.",
+      "id": "0660fccf57d25b0a74bd",
+      "source": "https://le.utah.gov/Session/2026/bills/enrolled/HB0276.pdf",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The picture shows the top of the Utah State Capitol dome with green metal ribs, a small lantern tower and a round lamp under a pale grey sky, credited to claralieu, CC BY 2.0, via Wikimedia Commons, cropped.",
+      "evidence": "The file page names the same author and licence and describes the Utah State Capitol. The site picture is a tighter 4:3 crop of that photograph, and the alt text describes what is visible.",
+      "id": "772bf547c42da822ab0a",
+      "source": "https://commons.wikimedia.org/wiki/File:Utah_State_Capitol_-15.jpg",
+      "verdict": "supported"
+    }
+  ],
+  "decision": "PASS",
+  "effort": "high",
+  "kind": "review",
+  "model": "Claude Opus 5.6",
+  "publicMarkdownSHA256": "368cc95f04a8a53334b018ee8ee820a76e0ce9e2d5acc11f8ebf29b05ef1b028",
+  "retractions": {},
+  "role": "Checker",
+  "story": "utah-digital-voyeurism-prevention-act",
+  "terms": "CC BY 4.0 for original editorial text and data. Third-party quotations retain their original rights."
+}

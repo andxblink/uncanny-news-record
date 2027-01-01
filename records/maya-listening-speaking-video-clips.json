@@ -1,7 +1,275 @@
 {
-  "assessments": [],
+  "assessments": [
+    {
+      "checkedAt": "2027-01-01T14:58:17.378000Z",
+      "claim": "MAYA's avatars use the same video for listening and sitting idle.",
+      "evidence": "The player maps the idle mode to the listening clip, and the mapping applies to both avatars.",
+      "id": "d7710630b56f1ec37efe",
+      "source": "https://github.com/koushikpulluri/MAYA-AI-Companion/blob/966ca2b7f4fcfad13b6cf7aa479a378236c7b761/src/renderer/VideoAvatar.tsx",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T14:58:17.378000Z",
+      "claim": "The Windows companion switches to a separate clip when it speaks. Its listening loop can play even when the microphone is off.",
+      "evidence": "The Speaking status selects its own clip. Every status other than speaking, working or listening becomes idle, which plays the listening clip, and that includes the starting state in which the window shows Mic off.",
+      "id": "04940232737c215876c2",
+      "source": "https://github.com/koushikpulluri/MAYA-AI-Companion/blob/966ca2b7f4fcfad13b6cf7aa479a378236c7b761/src/renderer/VideoAvatar.tsx",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T14:58:17.378000Z",
+      "claim": "Publication date 2 January 2027.",
+      "evidence": "This is the planned Berlin release day. It falls one day after the Windows release, so nothing in the story postdates it.",
+      "id": "57dbbb918247a152c40b",
+      "source": "https://github.com/koushikpulluri/MAYA-AI-Companion/releases/tag/v1.0.0",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T14:58:17.378000Z",
+      "claim": "Original date 1 January 2027.",
+      "evidence": "GitHub records the release as published on 1 January 2027 at 12:40:07 UTC, which is 13:40 on the same day in Berlin.",
+      "id": "e8236bdb20b9717213a8",
+      "source": "https://github.com/koushikpulluri/MAYA-AI-Companion/releases/tag/v1.0.0",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T14:58:17.378000Z",
+      "claim": "Koushik Pulluri released MAYA for Windows on 1 January.",
+      "evidence": "Version 1.0.0 for Windows x64 is a full release, neither draft nor prerelease, in Pulluri's repository. A build workflow in that repository published it on 1 January 2027.",
+      "id": "6d64155620faaa07d2bd",
+      "source": "https://github.com/koushikpulluri/MAYA-AI-Companion/releases/tag/v1.0.0",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T14:58:17.378000Z",
+      "claim": "Each of the two video avatars has a silent clip for listening and another for speaking.",
+      "evidence": "The features table lists two video avatars with silent clips. Inspection of the files found a listening and a speaking clip for each avatar, and none of them contains an audio track.",
+      "id": "4452c1bc52bc1907b094",
+      "source": "https://github.com/koushikpulluri/MAYA-AI-Companion/blob/966ca2b7f4fcfad13b6cf7aa479a378236c7b761/README.md",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T14:58:17.378000Z",
+      "claim": "Even before a conversation starts, the video player can show the character listening.",
+      "evidence": "The player begins in idle mode, and idle selects the listening clip.",
+      "id": "6fb70b0a24472ff7278d",
+      "source": "https://github.com/koushikpulluri/MAYA-AI-Companion/blob/966ca2b7f4fcfad13b6cf7aa479a378236c7b761/src/renderer/VideoAvatar.tsx",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T14:58:17.378000Z",
+      "claim": "A glance at the character alone won't tell you whether the microphone is on.",
+      "evidence": "This follows from the code: the listening status and the remaining non-speaking, non-working statuses lead to the same clip, whether or not the microphone is open.",
+      "id": "ebe294ba1053333bda40",
+      "source": "https://github.com/koushikpulluri/MAYA-AI-Companion/blob/966ca2b7f4fcfad13b6cf7aa479a378236c7b761/src/renderer/motion.ts",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T14:58:17.378000Z",
+      "claim": "The voice controls start in an idle state.",
+      "evidence": "The voice component sets its status to Idle when it is created.",
+      "id": "20c7c1ee29511b35e019",
+      "source": "https://github.com/koushikpulluri/MAYA-AI-Companion/blob/966ca2b7f4fcfad13b6cf7aa479a378236c7b761/src/renderer/Voice.tsx",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T14:58:17.378000Z",
+      "claim": "The desktop window can say Mic off while the avatar plays exactly the same loop it uses when MAYA is ready to hear a question.",
+      "evidence": "The window shows Mic off when no voice session is running and passes the idle status to the avatar. The player then uses the same listening file as in an active listening session.",
+      "id": "94426ab7670227cd6d12",
+      "source": "https://github.com/koushikpulluri/MAYA-AI-Companion/blob/966ca2b7f4fcfad13b6cf7aa479a378236c7b761/src/renderer/main.tsx",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T14:58:17.378000Z",
+      "claim": "When MAYA opens the microphone for a voice conversation, the audio code can mark the session as Listening without waiting for the user to say anything.",
+      "evidence": "Once microphone capture is set up, the code sets the status to Listening unless a reply is pending. It does not wait for detected speech.",
+      "id": "a90b4d06ea5941aa36dc",
+      "source": "https://github.com/koushikpulluri/MAYA-AI-Companion/blob/966ca2b7f4fcfad13b6cf7aa479a378236c7b761/src/renderer/exchange.ts",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T14:58:17.378000Z",
+      "claim": "The animation code gives speaking priority.",
+      "evidence": "The selection function tests for Speaking first and returns that clip before it considers the working state.",
+      "id": "1b789b72373f27e2fe81",
+      "source": "https://github.com/koushikpulluri/MAYA-AI-Companion/blob/966ca2b7f4fcfad13b6cf7aa479a378236c7b761/src/renderer/motion.ts",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T14:58:17.378000Z",
+      "claim": "For the Working state, the first avatar has a third clip.",
+      "evidence": "The first avatar loads listening, speaking and working files. Its working clip is present in the source revision.",
+      "id": "de3d47d97f4716175aa8",
+      "source": "https://github.com/koushikpulluri/MAYA-AI-Companion/blob/966ca2b7f4fcfad13b6cf7aa479a378236c7b761/src/renderer/VideoAvatar.tsx",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T14:58:17.378000Z",
+      "claim": "The second avatar reuses its listening video for the Working state.",
+      "evidence": "For the second avatar, the working mode is mapped to the listening clip, and no separate working file exists for it.",
+      "id": "9a6a5fa2920e973a29e8",
+      "source": "https://github.com/koushikpulluri/MAYA-AI-Companion/blob/966ca2b7f4fcfad13b6cf7aa479a378236c7b761/src/renderer/VideoAvatar.tsx",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T14:58:17.378000Z",
+      "claim": "MAYA checks each short stretch of reply audio before playing it. If even one sample rises above a low volume threshold, the whole stretch counts as speech.",
+      "evidence": "Each received audio buffer is marked as voiced if any sample has an absolute value above 0.0005. The test runs before the buffer is scheduled for playback.",
+      "id": "3a0eb81c54a8afe6ed8f",
+      "source": "https://github.com/koushikpulluri/MAYA-AI-Companion/blob/966ca2b7f4fcfad13b6cf7aa479a378236c7b761/src/renderer/exchange.ts",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T14:58:17.378000Z",
+      "claim": "That can trigger the switch to Speaking.",
+      "evidence": "When a voiced buffer becomes active and audio output is running, the status becomes Speaking. Otherwise the code can show Waiting for speech or Restoring audio.",
+      "id": "1c8677a69aeb23dc04cd",
+      "source": "https://github.com/koushikpulluri/MAYA-AI-Companion/blob/966ca2b7f4fcfad13b6cf7aa479a378236c7b761/src/renderer/exchange.ts",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T14:58:17.378000Z",
+      "claim": "MAYA also sets the Speaking status when it calls on the computer's own synthetic voice as a backup.",
+      "evidence": "The fallback function uses the system speech synthesis with a local voice and sets the status to Speaking.",
+      "id": "094c59475051edd9d9f8",
+      "source": "https://github.com/koushikpulluri/MAYA-AI-Companion/blob/966ca2b7f4fcfad13b6cf7aa479a378236c7b761/src/renderer/exchange.ts",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T14:58:17.378000Z",
+      "claim": "The player starts the new clip at the beginning, briefly blends the two pictures and repeats the video if the reply runs long enough.",
+      "evidence": "A newly selected clip is set to time zero. The blend lasts 190 milliseconds for the first avatar and 260 for the second, and the videos are set to loop.",
+      "id": "75efa01004d2771e5693",
+      "source": "https://github.com/koushikpulluri/MAYA-AI-Companion/blob/966ca2b7f4fcfad13b6cf7aa479a378236c7b761/src/renderer/VideoAvatar.tsx",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T14:58:17.378000Z",
+      "claim": "Two different answers can therefore open with the same mouth movement.",
+      "evidence": "This follows from restarting the same speaking file at time zero. Frames from the first 1.5 seconds of both speaking clips show the mouth opening.",
+      "id": "59cb5a8ec8f7082d13c3",
+      "source": "https://github.com/koushikpulluri/MAYA-AI-Companion/blob/966ca2b7f4fcfad13b6cf7aa479a378236c7b761/src/renderer/VideoAvatar.tsx",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T14:58:17.378000Z",
+      "claim": "The code that picks the clip has no instructions for shaping the lips to form individual sounds.",
+      "evidence": "The selection code chooses only among whole clips. A search of the application source found no lip-sync, viseme or phoneme handling.",
+      "id": "ce5f2b330bda2a3e2520",
+      "source": "https://github.com/koushikpulluri/MAYA-AI-Companion/blob/966ca2b7f4fcfad13b6cf7aa479a378236c7b761/src/renderer/motion.ts",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T14:58:17.378000Z",
+      "claim": "GitHub lists 08:49 UTC on 1 January for the first upload of the Windows source beta, version 8.7.1.",
+      "evidence": "The commit that publishes the MAYA 8.7.1 Windows source beta is dated 1 January 2027, 08:49:36 UTC. The only earlier commit contained a two-line README, and an automated run for the beta started at 08:49:47 UTC.",
+      "id": "6a1cdedab75b3488f3e3",
+      "source": "https://github.com/koushikpulluri/MAYA-AI-Companion/commit/c5c57ca4d2c6a561257bcae5c08a11eda3907dbd",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T14:58:17.378000Z",
+      "claim": "The beta's instructions told users how to build the app themselves.",
+      "evidence": "The README in that commit gives steps for cloning the source, installing dependencies, building and starting the app.",
+      "id": "d00378471a7833a82d1d",
+      "source": "https://github.com/koushikpulluri/MAYA-AI-Companion/commit/c5c57ca4d2c6a561257bcae5c08a11eda3907dbd",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T14:58:17.378000Z",
+      "claim": "The beta came with two robot mascots and left out the developer's earlier personal avatar videos.",
+      "evidence": "The README in that commit names two original robot mascots and says earlier personal avatar videos are excluded. The clips in that revision show two robots.",
+      "id": "cffddf01c309f1f83070",
+      "source": "https://github.com/koushikpulluri/MAYA-AI-Companion/commit/c5c57ca4d2c6a561257bcae5c08a11eda3907dbd",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T14:58:17.378000Z",
+      "claim": "At 11:51 UTC, a change to the project page introduced a screenshot of an illustrated woman in an orange sweater.",
+      "evidence": "The commit is dated 11:51:31 UTC on 1 January 2027 and adds the desktop screenshot to the README. The image shows an illustrated woman in an orange sweater.",
+      "id": "e88df0a735d52a8e7fd5",
+      "source": "https://github.com/koushikpulluri/MAYA-AI-Companion/commit/0225ba41143b14d5080d74a0440b70ee0267f382",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T14:58:17.378000Z",
+      "claim": "The caption explained that the picture showed the original desktop. The public beta still used different characters.",
+      "evidence": "The caption says the screenshot shows the original MAYA desktop and that the public source build uses different demo avatars. The clip files had not changed since the beta commit.",
+      "id": "8b1b004c508d8ff33248",
+      "source": "https://github.com/koushikpulluri/MAYA-AI-Companion/blob/0225ba41143b14d5080d74a0440b70ee0267f382/README.md",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T14:58:17.378000Z",
+      "claim": "For version 1.0.0, Pulluri restored the five original animations as silent video files.",
+      "evidence": "The changelog in this commit says the original five animations were restored as silent WebM clips. All five files were replaced, and none has an audio track.",
+      "id": "43d0e3bd7e6c16623dee",
+      "source": "https://github.com/koushikpulluri/MAYA-AI-Companion/commit/966ca2b7f4fcfad13b6cf7aa479a378236c7b761",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T14:58:17.378000Z",
+      "claim": "The Windows release at 12:40 UTC included an installer.",
+      "evidence": "The release was published at 12:40:07 UTC and lists a Windows x64 setup file, a ZIP package and a checksum file. Its tag points to the cited source revision.",
+      "id": "06c27e444d2c4442e10f",
+      "source": "https://github.com/koushikpulluri/MAYA-AI-Companion/releases/tag/v1.0.0",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T14:58:17.378000Z",
+      "claim": "The release made the character in the orange sweater the default for new profiles.",
+      "evidence": "The release notes say new profiles start with the orange-sweater character. The source sets the second avatar as the default, and its clips show that character.",
+      "id": "9a00c3d9510086c0628f",
+      "source": "https://github.com/koushikpulluri/MAYA-AI-Companion/releases/tag/v1.0.0",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T14:58:17.378000Z",
+      "claim": "The setup guide says users can explore the planner offline, but need their own access key for the Gemini service to talk to MAYA online.",
+      "evidence": "The setup steps offer an offline option for the interface and local planner, and ask for the user's own Gemini API key for online conversation.",
+      "id": "38d08dd26891d390f1e3",
+      "source": "https://github.com/koushikpulluri/MAYA-AI-Companion/blob/966ca2b7f4fcfad13b6cf7aa479a378236c7b761/README.md",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T14:58:17.378000Z",
+      "claim": "Pulluri reports testing voice and avatar switching on a trial build.",
+      "evidence": null,
+      "id": "b410627c8b5a5934e542",
+      "source": "https://github.com/koushikpulluri/MAYA-AI-Companion/blob/966ca2b7f4fcfad13b6cf7aa479a378236c7b761/README.md",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T14:58:17.378000Z",
+      "claim": "Uncanny inspected the source files and videos without running the app. Lip match with a given reply and how natural the exchange looks remain open questions.",
+      "evidence": "The story limits its findings to source files and clips. The cited project pages give no measurement of lip match or perceived naturalness, so leaving both open is accurate.",
+      "id": "dedf769849b7033f0ab7",
+      "source": "https://github.com/koushikpulluri/MAYA-AI-Companion/blob/966ca2b7f4fcfad13b6cf7aa479a378236c7b761/README.md",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T14:58:17.378000Z",
+      "claim": "The sources section labels 11 MAYA pages on GitHub and dates each 1 January 2027.",
+      "evidence": "All 11 addresses opened and match their labels. The commits, file revisions and release all date from 1 January 2027.",
+      "id": "94d3ca0a07672a105de7",
+      "source": "https://github.com/koushikpulluri/MAYA-AI-Companion",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T14:58:17.378000Z",
+      "claim": "The photo shows a silver USB microphone clipped onto the top edge of a laptop screen, by Rillke, CC BY-SA 3.0, cropped to 4:3 and converted to WebP.",
+      "evidence": "Wikimedia Commons names Rillke as author, lists CC BY-SA 3.0 and describes the microphone mounted on a laptop. The story image is an exact 1000 by 750 pixel cut from the original, and the alternative text fits.",
+      "id": "e1f15d166be1c10e7117",
+      "source": "https://commons.wikimedia.org/wiki/File:Samson_Go_Mic_Clip-On_USB_Mikrofon_03.jpg",
+      "verdict": "supported"
+    }
+  ],
+  "checker": "Claude Opus 5.6",
+  "checkerEffort": "high",
   "events": [
-    "events/maya-listening-speaking-video-clips/0001-draft.json"
+    "events/maya-listening-speaking-video-clips/0001-draft.json",
+    "events/maya-listening-speaking-video-clips/0002-review.json"
   ],
   "findings": {},
   "originalDate": "2027-01-01",

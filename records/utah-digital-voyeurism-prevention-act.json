@@ -1380,7 +1380,8 @@
     "events/utah-digital-voyeurism-prevention-act/0006-review.json",
     "events/utah-digital-voyeurism-prevention-act/0007-rewrite.json",
     "events/utah-digital-voyeurism-prevention-act/0008-review.json",
-    "events/utah-digital-voyeurism-prevention-act/0009-publication.json"
+    "events/utah-digital-voyeurism-prevention-act/0009-publication.json",
+    "events/utah-digital-voyeurism-prevention-act/0010-live-check.json"
   ],
   "findings": {
     "7003db9ace66259f8850": {
@@ -1434,6 +1435,10 @@
       "verdict": "partly"
     }
   },
+  "firstRelease": "main-150",
+  "firstVerifiedUTC": "2027-01-01T08:02:22.724189Z",
+  "latestRelease": "main-150",
+  "latestVerifiedUTC": "2027-01-01T08:02:22.724189Z",
   "originalDate": "2026-03-24",
   "publishedDate": "2027-01-01",
   "sources": [

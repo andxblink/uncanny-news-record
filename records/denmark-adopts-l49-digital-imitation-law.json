@@ -617,7 +617,8 @@
     "events/denmark-adopts-l49-digital-imitation-law/0003-publication.json",
     "events/denmark-adopts-l49-digital-imitation-law/0004-live-check.json",
     "events/denmark-adopts-l49-digital-imitation-law/0005-rewrite.json",
-    "events/denmark-adopts-l49-digital-imitation-law/0006-review.json"
+    "events/denmark-adopts-l49-digital-imitation-law/0006-review.json",
+    "events/denmark-adopts-l49-digital-imitation-law/0007-rewrite.json"
   ],
   "findings": {},
   "firstRelease": "main-111",
@@ -627,10 +628,13 @@
   "originalDate": "2026-12-03",
   "publishedDate": "2026-12-10",
   "sources": [
+    "https://www.retsinformation.dk/eli/lta/2026/1302/pdf",
     "https://www.retsinformation.dk/eli/lta/2026/1302",
+    "https://www.ft.dk/ripdf/samling/20261/lovforslag/l49/20261_l49_som_vedtaget.pdf",
+    "https://www.ft.dk/ripdf/samling/20261/lovforslag/l49/20261_l49_som_fremsat.pdf",
     "https://oda.ft.dk/api/Sag(106034)?$expand=Sagsstatus,Sagstrin",
     "https://kum.dk/aktuelt/nyheder/bill-on-protection-against-deepfakes-and-digital-imitations-has-been-passed"
   ],
-  "writer": "Claude Opus 5.6",
-  "writerEffort": "medium"
+  "writer": "GPT-6.3 Astra",
+  "writerEffort": "high"
 }

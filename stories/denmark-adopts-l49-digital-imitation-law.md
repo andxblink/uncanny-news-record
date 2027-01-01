@@ -6,6 +6,8 @@ Denmark's parliament, the Folketing, has passed a law that makes it unlawful to 
 
 *Updated, 1 January 2027: The law is now in force. We added its number, Act no. 1302 of 15 December 2026, and a link to the signed act, and explained that older agreements stay under the earlier rules and that the law can be extended to Greenland by royal decree. This story previously said that no law number was listed yet.*
 
+*Correction, 1 January 2027. We previously wrote of performers’ rights, "The protection runs for 50 years after the year of the performance, and longer if a recording of it is published: 50 years from first publication, or 70 years for a sound recording." Protection initially lasts 50 years from the end of the year of the performance. If a recording of the performance is published or lawfully made public within that period, the first of those events determines the term. From the end of that year, protection lasts 70 years for a sound recording and 50 years for any other recording.*
+
 ## What the new rule says
 
 The law amends Denmark's copyright act. Its core is a new section 73 a. In the original Danish, "Virkelighedsnære digitalt genererede efterligninger af en fysisk persons personlige fysiske kendetegn må ikke tilgængeliggøres for almenheden uden den efterlignede persons samtykke." In plain English: realistic, digitally generated imitations of a natural person's personal physical features may not be made available to the public without the consent of the person imitated. A further section says the rule applies to all natural persons, including foreign nationals.
@@ -20,7 +22,11 @@ Caricature, satire, parody, criticism of those in power, criticism of society an
 
 ## Performers and enforcement
 
-A second new section, 65 a, protects performing artists, and a group the law adds called "artister" (artistes), against realistic digital imitations of their performances being made public without their consent. It applies to performers who are citizens or residents of a country in the European Economic Area. The protection runs for 50 years after the year of the performance, and longer if a recording of it is published: 50 years from first publication, or 70 years for a sound recording. One of the minister's amendments, set out in the parliamentary [committee report](https://www.ft.dk/ripdf/samling/20261/lovforslag/l49/20261_l49_betaenkning.pdf) of 25 November, means the act's liability rules for online content-sharing services do not apply to these imitations of performances.
+A second new section, 65 a, protects performing artists, and a group the law adds called "artister" (artistes), against realistic digital imitations of their performances being made public without their consent. It applies to performers who are citizens or residents of a country in the European Economic Area.
+
+Under [section 65 a(2) to (4)](https://www.retsinformation.dk/eli/lta/2026/1302/pdf), protection initially lasts 50 years from the end of the year of the performance. If a recording of the performance is published or lawfully made public within that period, the first of those events determines the term. From the end of that year, protection lasts 70 years for a sound recording and 50 years for any other recording.
+
+One of the minister's amendments, set out in the parliamentary [committee report](https://www.ft.dk/ripdf/samling/20261/lovforslag/l49/20261_l49_betaenkning.pdf) of 25 November, means the act's liability rules for online content-sharing services do not apply to these imitations of performances.
 
 The explanatory notes say section 73 a carries no criminal penalty. People whose features are imitated can seek damages and compensation through the civil courts. The rule does not require intent, so it also covers accidental and careless sharing. The act lets a court order infringing copies removed from the medium where they were published.
 

@@ -424,7 +424,8 @@
     "events/agibot-nora-facial-expression-stage-robot/0002-review.json",
     "events/agibot-nora-facial-expression-stage-robot/0003-rewrite.json",
     "events/agibot-nora-facial-expression-stage-robot/0004-review.json",
-    "events/agibot-nora-facial-expression-stage-robot/0005-publication.json"
+    "events/agibot-nora-facial-expression-stage-robot/0005-publication.json",
+    "events/agibot-nora-facial-expression-stage-robot/0006-live-check.json"
   ],
   "findings": {
     "20e5e3707551ff01541e": {
@@ -448,6 +449,10 @@
       "verdict": "partly"
     }
   },
+  "firstRelease": "main-150",
+  "firstVerifiedUTC": "2027-01-01T08:02:22.724189Z",
+  "latestRelease": "main-150",
+  "latestVerifiedUTC": "2027-01-01T08:02:22.724189Z",
   "originalDate": "2026-12-29",
   "publishedDate": "2027-01-01",
   "sources": [

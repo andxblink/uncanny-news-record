@@ -229,7 +229,8 @@
   "checkerEffort": "high",
   "events": [
     "events/plinth-live-synthetic-voice-presets/0001-draft.json",
-    "events/plinth-live-synthetic-voice-presets/0002-review.json"
+    "events/plinth-live-synthetic-voice-presets/0002-review.json",
+    "events/plinth-live-synthetic-voice-presets/0003-rewrite.json"
   ],
   "findings": {},
   "originalDate": "2027-01-01",
@@ -240,7 +241,9 @@
     "https://github.com/sc117-labs/plinth/releases/tag/v0.2.8",
     "https://huggingface.co/SC117/Plinth-Live-Voices",
     "https://huggingface.co/SC117/Plinth-Live-Voices/blob/main/voices.json",
-    "https://github.com/sc117-labs/plinth/pull/823"
+    "https://github.com/sc117-labs/plinth/pull/823",
+    "https://github.com/sc117-labs/plinth/releases/tag/v0.2.9",
+    "https://github.com/sc117-labs/plinth/blob/v0.2.9/crates/plinth-desktop/ui/js/live/call.js"
   ],
   "writer": "GPT-6.3 Astra",
   "writerEffort": "high"

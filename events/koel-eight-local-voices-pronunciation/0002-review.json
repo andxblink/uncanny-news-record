@@ -1,0 +1,190 @@
+{
+  "at": "2027-01-01T13:34:46.210000Z",
+  "capturedAt": "2027-01-01T13:35:25.699878Z",
+  "claims": [
+    {
+      "claim": "Koel releases eight offline voices with control over individual sounds",
+      "evidence": "The model card says all eight voices are in the download, that it works offline once loaded, and that duration, pitch and loudness can be set on an individual sound.",
+      "id": "5caf9c43b6d61fe83e62",
+      "source": "https://huggingface.co/KoelLabs/on-device-tts",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The software can say the same word two ways in one sentence; the English pronunciation test gave two voices the sounds in advance.",
+      "evidence": "The card's example gives each 'read' its own pronunciation. Its pronunciation results use Heart and Puck with prepared phone sequences.",
+      "id": "276948703244719e88d9",
+      "source": "https://huggingface.co/KoelLabs/on-device-tts",
+      "verdict": "supported"
+    },
+    {
+      "claim": "2 January 2027",
+      "evidence": "Planned Berlin release day, taken as given. It is one day after the release commit.",
+      "id": "ea4aa7986c875ac8bd5e",
+      "source": "https://huggingface.co/KoelLabs/on-device-tts/commits/main",
+      "verdict": "supported"
+    },
+    {
+      "claim": "1 January 2027",
+      "evidence": "The only commit, the release of Koel On-Device Speak 01, is stamped 1 January 2027, 10:37 UTC, which is also 1 January in Berlin.",
+      "id": "c50edaebcc2c07dc0cb5",
+      "source": "https://huggingface.co/KoelLabs/on-device-tts/commits/main",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Koel Labs released Koel On-Device Speak 01 on 1 January.",
+      "evidence": "The repository's commit history shows the release commit under that product name on that date.",
+      "id": "39ed56307a516f2a21ca",
+      "source": "https://huggingface.co/KoelLabs/on-device-tts/commits/main",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The eight synthetic voices can read aloud offline.",
+      "evidence": "The voice table lists eight IDs: two US English, two UK English, one Spanish, one French, two Hindi. The card says the package runs offline after loading.",
+      "id": "c665c06978112845fea4",
+      "source": "https://huggingface.co/KoelLabs/on-device-tts",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A writer can direct a word in one spot and leave the same word free elsewhere.",
+      "evidence": "The card says a pronunciation set on a word changes that occurrence only, and that the rest of a sentence can be left to the voice.",
+      "id": "86feb9702fad448a79a6",
+      "source": "https://huggingface.co/KoelLabs/on-device-tts",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Koel's example 'I read the books you read.': seed/bed versus bed/seed vowels and what each reading means.",
+      "evidence": "The sentence matches the card's code example. The card plays both vowel orders. The tense explanation is the story's own reading of English grammar and is correct for both orders.",
+      "id": "7083e44dace01c422110",
+      "source": "https://huggingface.co/KoelLabs/on-device-tts",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A writer can stretch a single vowel or make its pitch rise and fall.",
+      "evidence": "The card documents duration and pitch curves for one sound in a word. Its sample sets 300 ms and a pitch curve that goes up and then down on a vowel.",
+      "id": "99123efc1a27cdfed9a9",
+      "source": "https://huggingface.co/KoelLabs/on-device-tts",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Jeanne lit: stress on Jeanne answers who is reading, stress on lit says what Jeanne is doing.",
+      "evidence": "The listening table pairs the same two French words with exactly those two questions, depending on which word is emphasised.",
+      "id": "25ff047143ebc6cbffd7",
+      "source": "https://huggingface.co/KoelLabs/on-device-tts",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The browser demo offers two American and two British English voices, two Hindi, one Spanish and one French.",
+      "evidence": "The demo lists Heart and Puck (US), Isabella and Fable (UK), Alex (Spanish), Siwis (French), Alpha and Omega (Hindi).",
+      "id": "766298cf142288a27ec8",
+      "source": "https://koellabs.com/demo/speak",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Koel says the initial download is 17.06 MB and the browser processes the text on the device.",
+      "evidence": "The demo states 17.06 MB on first use, runs the voice engine in the browser and says the text stays on the device. The story attributes this to Koel.",
+      "id": "789d99c09e0b74562ce9",
+      "source": "https://koellabs.com/demo/speak",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Speak came first among 31 systems in Koel's own English pronunciation comparison.",
+      "evidence": "The file has 31 system rows and Speak has the highest overall score, 95.83 against 87.50 for the next. The story names the comparison as Koel's own.",
+      "id": "374ca5ea01edf8530b6e",
+      "source": "https://huggingface.co/KoelLabs/on-device-tts/blob/main/evaluation/pronunciation.csv",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Koel used Heart and Puck, its two American voices, in a mode called 'articulation' and supplied the sounds in advance.",
+      "evidence": "The card names both voices, the articulation mode and prepared native phone sequences for these results. Both voices are listed under US English.",
+      "id": "bab0d8cddd5305d0b291",
+      "source": "https://huggingface.co/KoelLabs/on-device-tts",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The test shows how closely voices follow directions, not how often they would pick the right vowel in 'read' from the sentence alone.",
+      "evidence": "The benchmark describes itself as measuring how accurately systems follow explicit sound and stress instructions. The second half is the story's own inference, and it follows from that design.",
+      "id": "de370885ff3430eb515f",
+      "source": "https://huggingface.co/spaces/KoelLabs/TTS-pronunciation-control-EN/blob/main/README.md",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Speak led on word stress and came third on brand names in sentences.",
+      "evidence": "Recomputed from the file: 80.36 is the highest stress score; 3.52 is the third-lowest brand error, after 2.78 and 3.45. Lower is better for errors.",
+      "id": "ab3281d83685aded4396",
+      "source": "https://huggingface.co/KoelLabs/on-device-tts/blob/main/evaluation/pronunciation.csv",
+      "verdict": "supported"
+    },
+    {
+      "claim": "For each of four tasks Koel took the share of competing systems beaten, a tie counting half; the average is 95.83%.",
+      "evidence": "The card states this method. Recomputed from the file: Speak beats 28, 28, 30 and 29 of 30 peers, or 115 of 120, which is 95.83%.",
+      "id": "84e8e32474742636f01e",
+      "source": "https://huggingface.co/KoelLabs/on-device-tts",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The 95.83% figure does not give the percentage of words pronounced correctly.",
+      "evidence": "The story's own inference. It follows because the score averages rank-based shares of peers beaten and is not an accuracy rate.",
+      "id": "f4e693af70fe01567cec",
+      "source": "https://huggingface.co/KoelLabs/on-device-tts",
+      "verdict": "supported"
+    },
+    {
+      "claim": "In a separate comparison each system produced 942 English clips and chose its own pronunciations.",
+      "evidence": "The voice-quality section states 942 English clips per system without pronunciation overrides.",
+      "id": "6a4bcefce57d7656cac3",
+      "source": "https://huggingface.co/KoelLabs/on-device-tts",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Software compared features such as speech rhythm across each set of clips with those in human recordings.",
+      "evidence": "The card says TTSDS2 compares distributions of speech features, prosody included, with human recordings. The TTSDS2 paper defines its prosody part as pitch, duration and rhythm.",
+      "id": "b830826a7cc7b6621385",
+      "source": "https://arxiv.org/abs/2506.19441",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Speak placed third of 14 without speaker identity and fifth with it.",
+      "evidence": "The file has 14 systems. Sorting gives Speak third at 90.931 without the speaker part and fifth at 85.242 with it. The card prints the same two ranks.",
+      "id": "f7254f66e35fe95ed8c5",
+      "source": "https://huggingface.co/KoelLabs/on-device-tts/blob/main/evaluation/quality.csv",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Neither result tells a listener how natural a particular line will sound.",
+      "evidence": "The card says the quality scores describe the recording set as a whole and that single lines can sound less natural. The pronunciation test measures instruction following.",
+      "id": "bf19e4bad11f3397f9a6",
+      "source": "https://huggingface.co/KoelLabs/on-device-tts",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Koel flags that excited dialogue can keep too steady a pace.",
+      "evidence": "In its list of weaknesses the card says excited dialogue can come out too evenly paced. The story gives this in its own words as a possibility.",
+      "id": "e6aed58055ac269e2f27",
+      "source": "https://huggingface.co/KoelLabs/on-device-tts",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The five listed sources carry the right publisher, subject and date.",
+      "evidence": "All five pages open and match their labels. The card and both result files were added in the 1 January release commit. The demo is marked with its access date.",
+      "id": "6b48fe78ae572cab9b1e",
+      "source": "https://huggingface.co/KoelLabs/on-device-tts/commits/main",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Photo by Josh Calabrese, CC0 1.0, cropped and converted to WebP; headphones, end of a silver phone, green leaves.",
+      "evidence": "The file page names the same author and a CC0 1.0 dedication for a photo dated 26 April 2017, before Unsplash changed its licence. The picture is a 4:3 crop of it and the alt text fits.",
+      "id": "a13655b0022c1295e29f",
+      "source": "https://commons.wikimedia.org/wiki/File:Colorful_Technology_(Unsplash).jpg",
+      "verdict": "supported"
+    }
+  ],
+  "decision": "PASS",
+  "effort": "high",
+  "kind": "review",
+  "model": "Claude Opus 5.6",
+  "publicMarkdownSHA256": "c9fc8ee4787e276c00612ff6b9c285abbbdd41b1b7b34edb2aa9cde4afd5b86c",
+  "retractions": {},
+  "role": "Checker",
+  "story": "koel-eight-local-voices-pronunciation",
+  "terms": "CC BY 4.0 for original editorial text and data. Third-party quotations retain their original rights."
+}

@@ -14,11 +14,11 @@ In [a 30 December report for heise online](https://www.heise.de/news/Agibots-Hyp
 
 [Zota also compared two views of the robot in motion](https://www.heise.de/news/Agibots-Hyper-Humanoid-Nora-KI-Idol-mit-Model-Massen-11573621.html). During the stage presentation, he thought NORA’s walk looked a little stiff. He saw the same stiffness in the fingers as the robot played the piano. On NORA’s promotional website, the movements looked much smoother to him.
 
-The videos leave open how much of each routine someone planned in advance, whether anyone stepped in during filming and how reliably NORA could repeat those movements, [Zota wrote](https://www.heise.de/news/Agibots-Hyper-Humanoid-Nora-KI-Idol-mit-Model-Massen-11573621.html).
+The videos leave open how many of the routines were set in advance, whether anyone stepped in during filming and how reliably NORA could repeat those movements, [Zota wrote](https://www.heise.de/news/Agibots-Hyper-Humanoid-Nora-KI-Idol-mit-Model-Massen-11573621.html).
 
 ## How fast does a face respond?
 
-[AGIBOT says](https://www.agibot.com/news/newsroom/agibot-unveils-nora-an-advanced-ai-powered-hyper-vb4epx) more than 40 groups of artificial muscles give NORA’s face more than 30 subtle expressions. It puts the face’s response time at less than 200 milliseconds. For the system that tracks a person’s gaze, the company reports an error of at most three degrees.
+[AGIBOT says](https://www.agibot.com/news/newsroom/agibot-unveils-nora-an-advanced-ai-powered-hyper-vb4epx) more than 40 groups of artificial muscles give NORA’s face more than 30 subtle expressions. It puts the face’s response time at less than 200 milliseconds. For NORA’s eye-tracking system, the company reports an error of at most three degrees.
 
 The [announcement](https://www.agibot.com/news/newsroom/agibot-unveils-nora-an-advanced-ai-powered-hyper-vb4epx) leaves out what starts and stops the clock for that facial response. It also gives no indication of how long a visitor would wait to hear a reply after asking a question.
 

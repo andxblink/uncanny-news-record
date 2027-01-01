@@ -213,7 +213,8 @@
   "checkerEffort": "high",
   "events": [
     "events/agibot-nora-facial-expression-stage-robot/0001-draft.json",
-    "events/agibot-nora-facial-expression-stage-robot/0002-review.json"
+    "events/agibot-nora-facial-expression-stage-robot/0002-review.json",
+    "events/agibot-nora-facial-expression-stage-robot/0003-rewrite.json"
   ],
   "findings": {
     "20e5e3707551ff01541e": {
@@ -221,6 +222,8 @@
       "evidence": "The figure matches. “the system that tracks a person’s gaze” goes further than the company, which only says that the robot’s eye-tracking system works with an error of three degrees or less. It does not say whose eyes or gaze are tracked, or what the error is measured against.",
       "flaggedAt": "2026-12-30T18:19:53.710000Z",
       "id": "20e5e3707551ff01541e",
+      "rewrite": "events/agibot-nora-facial-expression-stage-robot/0003-rewrite.json",
+      "rewrittenAt": "2026-12-30T18:22:06.103000Z",
       "source": "https://www.agibot.com/news/newsroom/agibot-unveils-nora-an-advanced-ai-powered-hyper-vb4epx",
       "verdict": "partly"
     },
@@ -229,6 +232,8 @@
       "evidence": "Intervention during filming and repeatability match. The first item does not: “how much of each routine someone planned in advance” speaks of a share of every routine, while the German asks how many of the routines were fixed beforehand (“wie viele der Abläufe vorab festgelegt wurden”).",
       "flaggedAt": "2026-12-30T18:19:53.710000Z",
       "id": "e17fc1798304dccadaa8",
+      "rewrite": "events/agibot-nora-facial-expression-stage-robot/0003-rewrite.json",
+      "rewrittenAt": "2026-12-30T18:22:06.103000Z",
       "source": "https://www.heise.de/news/Agibots-Hyper-Humanoid-Nora-KI-Idol-mit-Model-Massen-11573621.html",
       "verdict": "partly"
     }

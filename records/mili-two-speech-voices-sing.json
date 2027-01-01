@@ -559,7 +559,8 @@
     "events/mili-two-speech-voices-sing/0001-draft.json",
     "events/mili-two-speech-voices-sing/0002-review.json",
     "events/mili-two-speech-voices-sing/0003-rewrite.json",
-    "events/mili-two-speech-voices-sing/0004-review.json"
+    "events/mili-two-speech-voices-sing/0004-review.json",
+    "events/mili-two-speech-voices-sing/0005-rewrite.json"
   ],
   "findings": {},
   "originalDate": "2027-01-01",
@@ -567,14 +568,12 @@
   "sources": [
     "https://github.com/kevinzhow/mili-tts/releases/tag/v0.3.4",
     "https://github.com/kevinzhow/mili-tts/blob/v0.3.4/web/site/sing.js",
-    "https://github.com/kevinzhow/mili-tts/blob/v0.3.4/web/wasm/src/singing.rs",
-    "https://github.com/kevinzhow/mili-tts/blob/v0.3.4/web/site/mascot.js",
-    "https://github.com/kevinzhow/mili-tts/releases/tag/v0.3.3",
-    "https://github.com/kevinzhow/mili-tts/blob/v0.3.3/README.md",
-    "https://huggingface.co/kevinzhow/mili-tts/commit/c9bf052c2b6ae813397002a578d862d88e15d766",
     "https://github.com/kevinzhow/mili-tts/releases/tag/v0.3.5",
-    "https://github.com/kevinzhow/chibi_tts_flutter/blob/d47674645dfafd134ba8099ca83a35a155a7daa0/rust/crates/tts/src/model.rs",
-    "https://github.com/kevinzhow/mili-tts/blob/v0.3.5/web/wasm/src/singing.rs"
+    "https://github.com/kevinzhow/mili-tts/blob/v0.3.5/web/wasm/src/singing.rs",
+    "https://github.com/kevinzhow/mili-tts/releases/tag/v0.3.6",
+    "https://github.com/kevinzhow/mili-tts/blob/v0.3.6/web/wasm/src/singing.rs",
+    "https://github.com/kevinzhow/mili-tts/releases/tag/v0.3.7",
+    "https://github.com/kevinzhow/mili-tts/blob/v0.3.7/web/wasm/src/singing.rs"
   ],
   "writer": "GPT-6.3 Astra",
   "writerEffort": "high"

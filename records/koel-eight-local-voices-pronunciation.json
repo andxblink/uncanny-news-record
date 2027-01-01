@@ -205,7 +205,8 @@
   "checkerEffort": "high",
   "events": [
     "events/koel-eight-local-voices-pronunciation/0001-draft.json",
-    "events/koel-eight-local-voices-pronunciation/0002-review.json"
+    "events/koel-eight-local-voices-pronunciation/0002-review.json",
+    "events/koel-eight-local-voices-pronunciation/0003-rewrite.json"
   ],
   "findings": {},
   "originalDate": "2027-01-01",
@@ -215,6 +216,7 @@
     "https://huggingface.co/KoelLabs/on-device-tts",
     "https://koellabs.com/demo/speak",
     "https://huggingface.co/KoelLabs/on-device-tts/blob/main/evaluation/pronunciation.csv",
+    "https://huggingface.co/spaces/KoelLabs/TTS-pronunciation-control-EN/blob/main/README.md",
     "https://huggingface.co/KoelLabs/on-device-tts/blob/main/evaluation/quality.csv"
   ],
   "writer": "GPT-6.3 Astra",

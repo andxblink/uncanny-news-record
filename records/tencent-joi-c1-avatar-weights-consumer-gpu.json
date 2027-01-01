@@ -815,7 +815,8 @@
     "events/tencent-joi-c1-avatar-weights-consumer-gpu/0001-draft.json",
     "events/tencent-joi-c1-avatar-weights-consumer-gpu/0002-review.json",
     "events/tencent-joi-c1-avatar-weights-consumer-gpu/0003-rewrite.json",
-    "events/tencent-joi-c1-avatar-weights-consumer-gpu/0004-review.json"
+    "events/tencent-joi-c1-avatar-weights-consumer-gpu/0004-review.json",
+    "events/tencent-joi-c1-avatar-weights-consumer-gpu/0005-rewrite.json"
   ],
   "findings": {
     "d65d6fa92dbec822a363": {
@@ -853,19 +854,24 @@
   "publishedDate": "2027-01-02",
   "sources": [
     "https://huggingface.co/tencent/Joi-C1-Avatar",
-    "https://huggingface.co/tencent/Joi-C1-Avatar/commits/main",
-    "https://huggingface.co/tencent/Joi-C1-Avatar/blob/main/LICENSE",
-    "https://github.com/Tencent/Joi-C1-Avatar/commits/main",
     "https://github.com/Tencent/Joi-C1-Avatar/blob/main/SECURITY.md",
-    "https://github.com/Tencent/Joi-C1-Avatar/blob/main/assistant/README_en.md",
-    "https://github.com/Tencent/Joi-C1-Avatar/blob/main/assistant/avatar_lite/deepseek.py",
-    "https://github.com/Tencent/Joi-C1-Avatar/blob/main/assistant/avatar_lite/app.py",
-    "https://github.com/Tencent/Joi-C1-Avatar/blob/main/scripts/run_realtime_loop.py",
-    "https://arxiv.org/abs/2612.35768v2",
-    "https://arxiv.org/pdf/2612.35768v2",
     "https://aimatter.in/2026/12/30/tencent-says-its-downloadable-avatar-model-runs-on-one/",
-    "https://uncanny.news/stories/ant-duo-1-2-avatar-listens-while-speaking/"
+    "https://github.com/Tencent/Joi-C1-Avatar/commits/main",
+    "https://huggingface.co/tencent/Joi-C1-Avatar/commits/main",
+    "https://arxiv.org/abs/2612.35768v2",
+    "https://github.com/Tencent/Joi-C1-Avatar/blob/main/assistant/README_en.md",
+    "https://github.com/Tencent/Joi-C1-Avatar/blob/main/assistant/avatar_lite/app.py",
+    "https://github.com/Tencent/Joi-C1-Avatar/blob/main/assistant/avatar_lite/deepseek.py",
+    "https://github.com/Tencent/Joi-C1-Avatar/blob/e0fb94ddf7d10cf0dc8e81a8b6dde17d1a889acb/assistant/avatar_lite/front_desk.py",
+    "https://github.com/Tencent/Joi-C1-Avatar/blob/e0fb94ddf7d10cf0dc8e81a8b6dde17d1a889acb/assistant/avatar_lite/dsh_bridge.py",
+    "https://github.com/Tencent/Joi-C1-Avatar/blob/e0fb94ddf7d10cf0dc8e81a8b6dde17d1a889acb/assistant/avatar_lite/deepseek.py",
+    "https://github.com/Tencent/Joi-C1-Avatar/blob/e0fb94ddf7d10cf0dc8e81a8b6dde17d1a889acb/assistant/avatar_lite/dialog.py",
+    "https://github.com/Tencent/Joi-C1-Avatar/blob/e0fb94ddf7d10cf0dc8e81a8b6dde17d1a889acb/configs/presets/rtx4090_540p_rect.json",
+    "https://github.com/Tencent/Joi-C1-Avatar/blob/e0fb94ddf7d10cf0dc8e81a8b6dde17d1a889acb/docs/configs.md",
+    "https://arxiv.org/pdf/2612.35768v2",
+    "https://huggingface.co/tencent/Joi-C1-Avatar/blob/main/LICENSE",
+    "https://github.com/Tencent/Joi-C1-Avatar/blob/main/scripts/run_realtime_loop.py"
   ],
-  "writer": "Claude Opus 5.6",
-  "writerEffort": "medium"
+  "writer": "GPT-6.3 Astra",
+  "writerEffort": "high"
 }

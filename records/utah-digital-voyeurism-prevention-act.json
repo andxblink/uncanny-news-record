@@ -1001,7 +1001,8 @@
     "events/utah-digital-voyeurism-prevention-act/0003-rewrite.json",
     "events/utah-digital-voyeurism-prevention-act/0004-review.json",
     "events/utah-digital-voyeurism-prevention-act/0005-rewrite.json",
-    "events/utah-digital-voyeurism-prevention-act/0006-review.json"
+    "events/utah-digital-voyeurism-prevention-act/0006-review.json",
+    "events/utah-digital-voyeurism-prevention-act/0007-rewrite.json"
   ],
   "findings": {
     "7003db9ace66259f8850": {
@@ -1059,16 +1060,27 @@
   "publishedDate": "2027-01-01",
   "sources": [
     "https://le.utah.gov/Session/2026/bills/enrolled/HB0276.pdf",
+    "https://le.utah.gov/~2026/bills/static/HB0276.html",
+    "https://le.utah.gov/xcode/Title13/Chapter72b/C13-72b-S101_2026050620270101.html",
+    "https://www.govinfo.gov/content/pkg/PLAW-119publ12/html/PLAW-119publ12.htm",
+    "https://le.utah.gov/xcode/Title13/Chapter72b/C13-72b-S302_2026050620270101.html",
+    "https://le.utah.gov/xcode/Title13/Chapter72b/C13-72b-S202_2026050620270101.html",
+    "https://le.utah.gov/xcode/Title13/Chapter72b/C13-72b-S303_2026050620270101.html",
+    "https://le.utah.gov/xcode/Title13/Chapter72b/C13-72b-S201_2026050620270101.html",
     "https://le.utah.gov/xcode/Title13/Chapter72b/C13-72b-S203_2026050620270101.html",
-    "https://le.utah.gov/xcode/Title13/Chapter72b/C13-72b-S204_2026050620270101.html",
     "https://le.utah.gov/xcode/Title13/Chapter72b/C13-72b-S304_2026050620270101.html",
+    "https://le.utah.gov/xcode/Title13/Chapter72b/C13-72b-S204_2026050620270101.html",
     "https://le.utah.gov/xcode/Title13/Chapter72b/C13-72b-S305_2026050620270101.html",
     "https://le.utah.gov/xcode/Title13/Chapter72b/C13-72b-S306_2026050620270101.html",
+    "https://uncanny.news/stories/us-take-it-down-act-platform-removal-duty/",
     "https://le.utah.gov/xcode/Title13/Chapter72c/C13-72c-S101_2026050620270101.html",
-    "https://le.utah.gov/xcode/Title13/Chapter72c/C13-72c-S201_2026050620270101.html",
     "https://le.utah.gov/xcode/Title13/Chapter72c/C13-72c-S203_2026050620270101.html",
-    "https://www.upr.org/politics/2026-04-29/utah-deepfake-explicit-images"
+    "https://le.utah.gov/xcode/Title13/Chapter72c/C13-72c-S201_2026050620270101.html",
+    "https://le.utah.gov/xcode/Title13/Chapter72c/C13-72c-S301_2026050620270101.html",
+    "https://uncanny.news/stories/california-ai-transparency-act-sb1000-ab2713/",
+    "https://www.upr.org/politics/2026-04-29/utah-deepfake-explicit-images",
+    "https://uncanny.news/legal/ai-disclosure"
   ],
-  "writer": "Claude Opus 5.6",
-  "writerEffort": "medium"
+  "writer": "GPT-6.3 Astra",
+  "writerEffort": "high"
 }

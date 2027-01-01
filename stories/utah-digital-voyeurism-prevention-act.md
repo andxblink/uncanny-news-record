@@ -10,7 +10,7 @@ The act [takes its definition](https://le.utah.gov/xcode/Title13/Chapter72b/C13-
 
 They can report the image to a platform, which has [48 hours](https://le.utah.gov/xcode/Title13/Chapter72b/C13-72b-S302_2026050620270101.html) to remove it and must make reasonable efforts to remove identical copies.
 
-Anyone injured by a violation, or a deceased person's heirs, can sue [the AI service](https://le.utah.gov/xcode/Title13/Chapter72b/C13-72b-S202_2026050620270101.html) or [the platform](https://le.utah.gov/xcode/Title13/Chapter72b/C13-72b-S303_2026050620270101.html). They need not prove actual damage to sue. On finding a violation, the court must order the defendant to stop and delete its copies. The person suing can recover:
+Anyone injured by a violation, or a deceased person's heirs, can sue [the AI service](https://le.utah.gov/xcode/Title13/Chapter72b/C13-72b-S202_2026050620270101.html) or [the platform](https://le.utah.gov/xcode/Title13/Chapter72b/C13-72b-S303_2026050620270101.html). They need not prove actual damage to sue. On finding a violation, the court must order the defendant to stop the violation and remove or destroy the image and every copy it possesses or controls. The person suing can recover:
 
 - compensation for any actual harm, including emotional distress
 - punitive damages, if the violation was willful, reckless or malicious
@@ -38,7 +38,21 @@ The 48-hour duty exists under the [Take It Down Act](https://uncanny.news/storie
 
 ## Marking AI content
 
-Also from 1 January 2027, makers of generative AI systems open to the public in Utah with [over 1,000,000 monthly visitors or users](https://le.utah.gov/xcode/Title13/Chapter72c/C13-72c-S101_2026050620270101.html) (only Utah residents count as users) must, where feasible and reasonable, put [hidden origin data](https://le.utah.gov/xcode/Title13/Chapter72c/C13-72c-S203_2026050620270101.html) in images, video and audio these produce. Social media, mass messaging and stand-alone search services with [over 2,000,000 monthly users living in Utah](https://le.utah.gov/xcode/Title13/Chapter72c/C13-72c-S101_2026050620270101.html) must [let users inspect such data](https://le.utah.gov/xcode/Title13/Chapter72c/C13-72c-S201_2026050620270101.html). The state can [fine up to $2,500 per violation](https://le.utah.gov/xcode/Title13/Chapter72c/C13-72c-S301_2026050620270101.html). California has [its own marking law](https://uncanny.news/stories/california-ai-transparency-act-sb1000-ab2713/).
+Also from 1 January 2027, makers of generative AI systems open to the public in Utah with [over 1,000,000 monthly visitors or users](https://le.utah.gov/xcode/Title13/Chapter72c/C13-72c-S101_2026050620270101.html) must include a [hidden disclosure](https://le.utah.gov/xcode/Title13/Chapter72c/C13-72c-S203_2026050620270101.html) in images, video and audio their systems create or substantially alter. Only Utah residents count as users.
+
+The disclosure must follow widely accepted industry standards. To the extent technically feasible and reasonable, it must give these details directly or link to a permanent website that supplies them:
+
+- the date and time of creation or alteration
+- either the recording device maker's name or digital signatures proving whether generative AI created or substantially altered the content.
+
+The [inspection rule](https://le.utah.gov/xcode/Title13/Chapter72c/C13-72c-S101_2026050620270101.html) covers public-facing social media platforms, mass messaging services and stand-alone search engines only if they:
+
+- distribute content to users who had no part in creating it
+- had over 2,000,000 unique monthly users living in Utah during the preceding 12 months.
+
+Mass messaging allows direct messages to over 100 users at once. Broadband internet access and telecommunications services are excluded.
+
+Covered platforms must [let users easily inspect all available system data on origin or authenticity that meet the law's standards](https://le.utah.gov/xcode/Title13/Chapter72c/C13-72c-S201_2026050620270101.html). The state can [fine up to $2,500 per violation](https://le.utah.gov/xcode/Title13/Chapter72c/C13-72c-S301_2026050620270101.html). California has [its own marking law](https://uncanny.news/stories/california-ai-transparency-act-sb1000-ab2713/).
 
 ## What is open
 

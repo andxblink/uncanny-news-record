@@ -1,0 +1,20 @@
+{
+  "assessments": [],
+  "events": [
+    "events/mili-two-speech-voices-sing/0001-draft.json"
+  ],
+  "findings": {},
+  "originalDate": "2027-01-01",
+  "publishedDate": "2027-01-02",
+  "sources": [
+    "https://github.com/kevinzhow/mili-tts/releases/tag/v0.3.4",
+    "https://github.com/kevinzhow/mili-tts/blob/v0.3.4/web/site/sing.js",
+    "https://github.com/kevinzhow/mili-tts/blob/v0.3.4/web/wasm/src/singing.rs",
+    "https://github.com/kevinzhow/mili-tts/blob/v0.3.4/web/site/mascot.js",
+    "https://github.com/kevinzhow/mili-tts/releases/tag/v0.3.3",
+    "https://github.com/kevinzhow/mili-tts/blob/v0.3.3/README.md",
+    "https://huggingface.co/kevinzhow/mili-tts/commit/c9bf052c2b6ae813397002a578d862d88e15d766"
+  ],
+  "writer": "GPT-6.3 Astra",
+  "writerEffort": "high"
+}

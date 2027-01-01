@@ -1,0 +1,295 @@
+{
+  "at": "2026-12-28T12:09:04.996000Z",
+  "capturedAt": "2026-12-28T12:10:44.793036Z",
+  "claims": [
+    {
+      "claim": "Denmark passes law against sharing realistic digital imitations of people.",
+      "evidence": "Act no. 1302 states that parliament passed it and the King assented. Its section 73 a bars making realistic digitally generated imitations of a natural person's personal physical features available to the public without consent.",
+      "id": "a4b092253a953ef15fd3",
+      "source": "https://www.retsinformation.dk/eli/lta/2026/1302",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Denmark's deepfake law, Act no. 1302, is in force; since 1 January 2027, sharing realistic imitations of a person's looks or voice needs consent.",
+      "evidence": "Section 2(1) of the signed act sets entry into force on 1 January 2027, the planned day of this update. Section 73 a requires consent for making such imitations public, and the bill's notes name appearance and voice as protected features. The body gives the exceptions.",
+      "id": "aff26004bf666eee7dae",
+      "source": "https://www.retsinformation.dk/eli/lta/2026/1302",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The story was first published on 10 December 2026; this update is planned for 1 January 2027 in Berlin.",
+      "evidence": "The live page shows 10 December 2026 as its publication date, which the file keeps. The update note carries 1 January 2027, the planned Berlin release day and the act's own start date.",
+      "id": "d530f23f8c23eaf6b72e",
+      "source": "https://uncanny.news/stories/denmark-adopts-l49-digital-imitation-law/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The underlying event, adoption at the third reading, took place on 3 December 2026.",
+      "evidence": "The case record dates both the third reading and the adopted bill text 3 December 2026.",
+      "id": "81bd1f234ae5ac04c73e",
+      "source": "https://oda.ft.dk/api/Sag(106034)?$expand=Sagsstatus,Sagstrin",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Bill L 49 was passed at its third reading on 3 December 2026.",
+      "evidence": "The adopted text in the official legal database is headed as passed by the Folketing at the third reading on 3 December 2026. The Folketing's file record gives the linked PDF address for this same document.",
+      "id": "f98ddfbdb541df9a72a6",
+      "source": "https://www.retsinformation.dk/eli/ft/202613L00049",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The law was signed on 15 December 2026 as Act no. 1302.",
+      "evidence": "The act is numbered 1302, dated 15 December 2026, and closes with the royal signature given at Christiansborg on that date, countersigned by the culture minister.",
+      "id": "bd5363ae359a0765e149",
+      "source": "https://www.retsinformation.dk/eli/lta/2026/1302",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The law has been in force since 1 January 2027.",
+      "evidence": "Section 2(1) says the act enters into force on 1 January 2027. No separate commencement order or later date is set for any part. The statement is true for a reader from that day on.",
+      "id": "3ff0baf09302735dede0",
+      "source": "https://www.retsinformation.dk/eli/lta/2026/1302",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The open-data record gives the vote as 97 for, 13 against and 0 neither for nor against.",
+      "evidence": "The vote conclusion field gives 97 for, 13 against and 0 neither for nor against.",
+      "id": "40fa8e1460d68cf447ad",
+      "source": "https://oda.ft.dk/api/Sag(106034)?$expand=Sagsstatus,Sagstrin",
+      "verdict": "supported"
+    },
+    {
+      "claim": "uncanny.news reported on the bill at the committee stage.",
+      "evidence": "The linked story is live, dated 27 November 2026, and describes the bill after the committee report had been issued and before adoption.",
+      "id": "5d0ebc7cd87c50545865",
+      "source": "https://uncanny.news/stories/denmark-l49-digital-imitation-bill/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The update line says the law is now in force, that its number and a link to the signed act were added, that the rule on older agreements and the possible extension to Greenland were explained, and that the story previously said no law number was listed yet.",
+      "evidence": "Comparison with the version published on 10 December confirms each statement: that version said the law takes effect on 1 January 2027, had no law number and said none was listed, and did not mention the earlier rules for older agreements or the royal decree. The remaining changes (description, act instead of adopted text, gazette date, assent status and the source list) follow from the same step.",
+      "id": "0f9007165f99dbe2f871",
+      "source": "https://uncanny.news/stories/denmark-adopts-l49-digital-imitation-law/",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The law amends Denmark's copyright act, with a new section 73 a at its core.",
+      "evidence": "The act is titled as an amendment of the copyright act, and item 11 inserts section 73 a under its own heading on protection against realistic digital imitations of personal features.",
+      "id": "9d39c001448129b20aeb",
+      "source": "https://www.retsinformation.dk/eli/lta/2026/1302",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Section 73 a(1) is quoted in Danish and rendered in plain English.",
+      "evidence": "The quoted Danish sentence matches section 73 a(1) of the signed act character for character. The English rendering keeps every element: realistic, digitally generated, natural person, personal physical features, made available to the public, consent of the person imitated.",
+      "id": "cf707831c15e4bbfb982",
+      "source": "https://www.retsinformation.dk/eli/lta/2026/1302",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A further section says the rule applies to all natural persons, including foreign nationals.",
+      "evidence": "New section 86 a applies section 73 a to imitations of all natural persons, foreign nationals included.",
+      "id": "bd3ad483d92ce3a70f3d",
+      "source": "https://www.retsinformation.dk/eli/lta/2026/1302",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The explanatory notes name appearance, voice and movements as examples of such features.",
+      "evidence": "The general and the special notes both list appearance, voice, movements and similar traits. A later amendment only removed a comma from section 73 a(1); the committee report calls it a minor linguistic clarification.",
+      "id": "518a02c53b41aecdea0b",
+      "source": "https://www.retsinformation.dk/eli/ft/202612L00049",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A single feature, for example a distinctive voice, can be enough if the imitation could be mistaken for the real person.",
+      "evidence": "The notes protect individual features when imitating them alone is apt to create an obvious risk of confusion with the person, and give characteristic voices as an example.",
+      "id": "78a9cacbcbcacd2eae63",
+      "source": "https://www.retsinformation.dk/eli/ft/202612L00049",
+      "verdict": "supported"
+    },
+    {
+      "claim": "'Realistic' means there must be an obvious risk of confusing the imitation with a real depiction of the person.",
+      "evidence": "The notes define realistic as apt to cause an obvious risk of confusion with an actual depiction of the person imitated.",
+      "id": "fd54d7612045db742686",
+      "source": "https://www.retsinformation.dk/eli/ft/202612L00049",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A person shown as a fantasy creature, or a lifelike digitally made portrait drawing or painting, falls outside the rule.",
+      "evidence": "The notes give both as examples that are not covered, the first because it is as a starting point not apt to be confused with the person, the second because its expression cannot be mistaken for reality.",
+      "id": "4431e7200d77113f8f06",
+      "source": "https://www.retsinformation.dk/eli/ft/202612L00049",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The protection lasts until 50 years after the year of death of the person imitated.",
+      "evidence": "Section 73 a(3) lets the protection run until 50 years have passed after the year in which the imitated person died.",
+      "id": "08d5c132df1729159e3d",
+      "source": "https://www.retsinformation.dk/eli/lta/2026/1302",
+      "verdict": "supported"
+    },
+    {
+      "claim": "According to the notes, the rule only covers making imitations available to the public, not creating them.",
+      "evidence": null,
+      "id": "480bbd46cbf08efa0e44",
+      "source": "https://www.retsinformation.dk/eli/ft/202612L00049",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Caricature, satire, parody, criticism of power, criticism of society and the like are exempt unless the imitation is misinformation that can concretely cause serious danger to the rights or essential interests of others.",
+      "evidence": "Section 73 a(2) of the signed act contains this list, the open-ended addition and the misinformation limit in the same terms.",
+      "id": "2860b5366521270b337e",
+      "source": "https://www.retsinformation.dk/eli/lta/2026/1302",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The law points to the copyright act's news-reporting rules; imitations already public may be shown without consent where needed to inform about current events, but not as illustration or entertainment.",
+      "evidence": "Section 73 a(4) refers to sections 23(2) and 25 of the copyright act, which concern reporting on events of the day. The notes limit this to imitations already made available, where necessary for news coverage, and exclude use as illustration or entertainment.",
+      "id": "ba4603fc7f7b9c2ab03e",
+      "source": "https://www.retsinformation.dk/eli/ft/202612L00049",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Section 65 a protects performing artists, and an added group called 'artister', against realistic digital imitations of their performances being made public without consent.",
+      "evidence": "Section 65 a(1) covers a performing artist's performance of a literary or artistic work and an artiste's artistic performance, and requires the consent of that person. Item 2 adds the artiste group throughout the copyright act.",
+      "id": "5d7e9aaa9c36a8a93284",
+      "source": "https://www.retsinformation.dk/eli/lta/2026/1302",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Section 65 a applies to performers who are citizens or residents of a country in the European Economic Area.",
+      "evidence": "New section 86(2) limits section 65 a to performers and artistes who are nationals of, or resident in, a country in the European Economic Area.",
+      "id": "5403934acc2ffd774419",
+      "source": "https://www.retsinformation.dk/eli/lta/2026/1302",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The performer protection runs for 50 years after the year of the performance, and longer if a recording is published: 50 years from first publication, or 70 years for a sound recording.",
+      "evidence": "Section 65 a(2) to (4) set 50 years after the end of the performance year. If a recording is published within that time, the term is 50 years after the year of first publication, or 70 years for a sound recording.",
+      "id": "7897b2f25056c40d37e6",
+      "source": "https://www.retsinformation.dk/eli/lta/2026/1302",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A minister's amendment in the committee report of 25 November means the act's liability rules for online content-sharing services do not apply to these imitations of performances.",
+      "evidence": "The committee report is dated 25 November 2026. The culture minister's amendment 3 takes section 65 a out of section 52 c, and its remarks state that the liability scheme for online content-sharing services does not apply to such imitations. Item 5 of the signed act carries the change.",
+      "id": "57fd0963ac00ccb56293",
+      "source": "https://www.retsinformation.dk/eli/ft/202614L00290",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The explanatory notes say section 73 a carries no criminal penalty.",
+      "evidence": "The notes state that the provision is not punishable, and explain that the reference in section 76 is changed so that breaches of section 73 a cannot be fined. Item 13 of the signed act makes that change.",
+      "id": "9eafc58f2de120411f46",
+      "source": "https://www.retsinformation.dk/eli/ft/202612L00049",
+      "verdict": "supported"
+    },
+    {
+      "claim": "People whose features are imitated can seek damages and compensation through the civil courts.",
+      "evidence": "The notes say redress is available in the civil system, with liability for losses and compensation for non-pecuniary harm.",
+      "id": "82a4b2767bd2e7c37b18",
+      "source": "https://www.retsinformation.dk/eli/ft/202612L00049",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The rule does not require intent, so it also covers accidental and careless sharing.",
+      "evidence": "The notes state that intent is not required and that accidental and negligent making available without consent is also covered.",
+      "id": "9d995663fa2a18526ca1",
+      "source": "https://www.retsinformation.dk/eli/ft/202612L00049",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The act lets a court order infringing copies removed from the medium where they were published.",
+      "evidence": "Items 16 and 17 extend section 84(1), on what a court may order by judgment, to section 73 a and add removal from the medium on which the copy was made available.",
+      "id": "a4bb3433fee628d2f0ac",
+      "source": "https://www.retsinformation.dk/eli/lta/2026/1302",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The Ministry of Culture said tech and social media platforms 'will be responsible for acting expeditiously on notifications of illegal content.'",
+      "evidence": "The ministry's English release of 3 December 2026 on the passing of the bill contains these words, with the tech platforms and social media platforms as the subject.",
+      "id": "f464bbd098269a37d317",
+      "source": "https://kum.dk/aktuelt/nyheder/bill-on-protection-against-deepfakes-and-digital-imitations-has-been-passed",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The notes say the rules are to be read together with the EU's Digital Services Act and its duty on hosting services to take steps to remove illegal content.",
+      "evidence": "The general notes say the rules must be seen in connection with Regulation 2022/2065 on digital services as regards that duty of hosting services.",
+      "id": "6a290c3828efb8562c0f",
+      "source": "https://www.retsinformation.dk/eli/ft/202612L00049",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The notes say the rule does not alter duties under the EU AI Act, and that consent under the Danish law does not override them.",
+      "evidence": "The notes say the regulation of making imitations available does not affect the duties of providers and deployers under the AI regulation, and that consent under this law does not set those duties aside.",
+      "id": "3eaf8f18ff322ff1499a",
+      "source": "https://www.retsinformation.dk/eli/ft/202612L00049",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The two new protections do not apply to agreements made before 1 January 2027; the earlier rules still govern those.",
+      "evidence": "Section 2(2) excludes items 8 and 11, which insert sections 65 a and 73 a, for agreements made before entry into force, and says the rules in force until then apply to such agreements. Entry into force is 1 January 2027.",
+      "id": "aada128c1cd798e6b7dd",
+      "source": "https://www.retsinformation.dk/eli/lta/2026/1302",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The law does not apply to the Faroe Islands or Greenland, but a royal decree can bring all or part of it into force for Greenland, with changes to suit conditions there.",
+      "evidence": "Section 3 says exactly this: no application to either territory, and an option by royal decree, in whole or in part, for Greenland only, with the changes that Greenlandic conditions call for.",
+      "id": "81f55196f71708d0ebc6",
+      "source": "https://www.retsinformation.dk/eli/lta/2026/1302",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The signed law was published in the Danish law gazette, Lovtidende, on 16 December.",
+      "evidence": "The official PDF of the act bears the heading Lovtidende A and the publication date 16 December 2026.",
+      "id": "64ddebb65163a5fcab87",
+      "source": "https://www.retsinformation.dk/eli/lta/2026/1302",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Parliament's open-data record now lists that number and date.",
+      "evidence": "The case record shows law number 1302 and law number date 15 December 2026.",
+      "id": "abc81b01e5d5118d3fec",
+      "source": "https://oda.ft.dk/api/Sag(106034)?$expand=Sagsstatus,Sagstrin",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The record gives the bill's status as 'Stadfæstet', meaning it has received royal assent.",
+      "evidence": "The status field reads Stadfæstet. The signed act uses the same verb for the King's assent to the law passed by parliament.",
+      "id": "9f17a8c3ab79fd7dbd81",
+      "source": "https://oda.ft.dk/api/Sag(106034)?$expand=Sagsstatus,Sagstrin",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The Sources list names six documents with publisher, title and date.",
+      "evidence": "Checked against the documents: act 15 December 2026, adopted text 3 December, committee report 25 November, bill as introduced 8 October, ministry release 3 December. The open-data record was last updated on 16 December 2026. The Folketing's file data gives the three linked PDF addresses for these documents, which were read in the official legal database.",
+      "id": "ebaa4eb8c3e1321e2514",
+      "source": "https://oda.ft.dk/api/Sag(106034)?$expand=Sagsstatus,Sagstrin",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The chart and its alt text show 97 for, 13 against and 0 neither for nor against at the third reading on 3 December 2026.",
+      "evidence": "The printed values match the vote in the case record. The bar for votes against measures about 13 percent of the bar for votes in favour, which fits 13 to 97. The alt text describes what is shown.",
+      "id": "ff5d22c16720d1732b20",
+      "source": "https://oda.ft.dk/api/Sag(106034)?$expand=Sagsstatus,Sagstrin",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Image credit: chart by uncanny.news using data from Folketinget open data, case 106034.",
+      "evidence": "The credit link opens the case record that holds the plotted vote figures, and the chart names the same source.",
+      "id": "7c98c92e8c65780ae089",
+      "source": "https://oda.ft.dk/api/Sag(106034)?$expand=Sagsstatus,Sagstrin",
+      "verdict": "supported"
+    }
+  ],
+  "decision": "PASS",
+  "effort": "high",
+  "kind": "review",
+  "model": "Claude Opus 5.6",
+  "publicMarkdownSHA256": "bfbb29f20f5e617702e74029af9a6f108b1e87f389a4672996dd5ce81e48c7cf",
+  "retractions": {},
+  "role": "Checker",
+  "story": "denmark-adopts-l49-digital-imitation-law",
+  "terms": "CC BY 4.0 for original editorial text and data. Third-party quotations retain their original rights."
+}

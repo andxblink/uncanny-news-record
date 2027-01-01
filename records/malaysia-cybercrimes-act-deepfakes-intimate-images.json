@@ -317,7 +317,8 @@
   "checkerEffort": "high",
   "events": [
     "events/malaysia-cybercrimes-act-deepfakes-intimate-images/0001-draft.json",
-    "events/malaysia-cybercrimes-act-deepfakes-intimate-images/0002-review.json"
+    "events/malaysia-cybercrimes-act-deepfakes-intimate-images/0002-review.json",
+    "events/malaysia-cybercrimes-act-deepfakes-intimate-images/0003-rewrite.json"
   ],
   "findings": {
     "634ca9d7249bb471709b": {
@@ -325,6 +326,8 @@
       "evidence": "This is the maximum in section 23 itself. Section 25(1) raises it when a section 23 offence affects or involves national critical information infrastructure: up to ten years and RM1 million, fifteen years and RM1.5 million where a person is injured, and thirty to forty years or up to RM2 million, or both, where life is lost. The sentence states the maximum without that exception. Limit it to section 23 itself or add section 25.",
       "flaggedAt": "2026-12-29T12:14:54.767000Z",
       "id": "634ca9d7249bb471709b",
+      "rewrite": "events/malaysia-cybercrimes-act-deepfakes-intimate-images/0003-rewrite.json",
+      "rewrittenAt": "2026-12-29T12:16:31.349000Z",
       "source": "https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/3865388_BI/Act%20889%20BI.pdf",
       "verdict": "partly"
     },
@@ -333,6 +336,8 @@
       "evidence": "The order is public on the same federal legislation site the story links for the act: P.U. (B) 584, Appointment of Date of Coming into Operation, gazetted 28 December 2026. Published as written, the sentence would tell readers that a findable primary source could not be found. Replace it with a link to the order and list the order under Sources.",
       "flaggedAt": "2026-12-29T12:14:54.767000Z",
       "id": "8a7e3be79e910497fe01",
+      "rewrite": "events/malaysia-cybercrimes-act-deepfakes-intimate-images/0003-rewrite.json",
+      "rewrittenAt": "2026-12-29T12:16:31.349000Z",
       "source": "https://lom.agc.gov.my/ilims/upload/portal/akta/outputp/3900181/PUB%20584_2026.pdf",
       "verdict": "partly"
     }
@@ -341,8 +346,8 @@
   "publishedDate": "2027-01-02",
   "sources": [
     "https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/3865388_BI/Act%20889%20BI.pdf",
+    "https://lom.agc.gov.my/ilims/upload/portal/akta/outputp/3900181/PUB%20584_2026.pdf",
     "https://www.msc.com.my/cyberlaws/CYBERCRIMES-BILL-2026.pdf",
-    "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/akta-jenayah-siber-2026-berkuat-kuasa-pada-1-januari/",
     "https://www.lowyat.net/2026/412315/cybercrimes-act-take-effect-1-jan-2027/"
   ],
   "writer": "Claude Opus 5.6",

@@ -1,7 +1,219 @@
 {
-  "assessments": [],
+  "assessments": [
+    {
+      "checkedAt": "2027-01-01T18:33:49.082000Z",
+      "claim": "LiveBox adds virtual sales sets and product layers for digital hosts",
+      "evidence": "The 1.3.14 notes introduce six built-in virtual booths. The 1.3.17 notes add a multi-layer card for decorations and products placed before or behind the presenter.",
+      "id": "18e17e4dc61aa8b514ec",
+      "source": "https://github.com/vinhvgs/LiveBoxDigitalHuman-Releases/releases/tag/v1.3.14",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T18:33:49.082000Z",
+      "claim": "LiveBox says creators can place product photos in front of or behind a digital presenter and set a virtual camera to zoom in when the host speaks.",
+      "evidence": "Version 1.3.17 lists layers in front of and behind the presenter. Version 1.3.14 lists a slight automatic zoom during speech among the virtual camera options. The wording is attributed to LiveBox.",
+      "id": "18656cf748c11f4ae4e1",
+      "source": "https://github.com/vinhvgs/LiveBoxDigitalHuman-Releases/releases/tag/v1.3.17",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T18:33:49.082000Z",
+      "claim": "Planned publication on 2 January 2027, Berlin time",
+      "evidence": "Taken as the assigned release day. All three cited releases were published before it, the last on 1 January 2027 at 17:32 UTC.",
+      "id": "e35973c2fe776c9f1749",
+      "source": "https://github.com/vinhvgs/LiveBoxDigitalHuman-Releases/releases/tag/v1.3.18",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T18:33:49.082000Z",
+      "claim": "Original date 1 January 2027",
+      "evidence": "GitHub stamps the three cited releases 1 January 2027 at 15:21, 17:03 and 17:32 UTC. That is also 1 January in Berlin.",
+      "id": "f74a693f4ebbaca21dab",
+      "source": "https://github.com/vinhvgs/LiveBoxDigitalHuman-Releases/releases/tag/v1.3.17",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T18:33:49.082000Z",
+      "claim": "Creators can now choose from six virtual sets for sales videos, according to the developer.",
+      "evidence": "The notes count six built-in vertical booths: luxury gold, home and kitchen, fashion, cosmetics, technology and flash sale. Notes for the preceding 1.3 versions do not list them.",
+      "id": "37f74832cc79dd0ad5f1",
+      "source": "https://github.com/vinhvgs/LiveBoxDigitalHuman-Releases/releases/tag/v1.3.14",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T18:33:49.082000Z",
+      "claim": "Creators can place product photos in front of or behind a digital presenter.",
+      "evidence": "The new layer card supports layers before and behind the presenter, with controls to move each up or down in the order.",
+      "id": "85484fde23a8b97f08f2",
+      "source": "https://github.com/vinhvgs/LiveBoxDigitalHuman-Releases/releases/tag/v1.3.17",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T18:33:49.082000Z",
+      "claim": "The 1 January notes say individual pictures can be switched on and off during a live broadcast.",
+      "evidence": "The layer controls include switching on or off while live. The release carries the 1 January date on GitHub.",
+      "id": "5c10ca7c3dd6e20b708b",
+      "source": "https://github.com/vinhvgs/LiveBoxDigitalHuman-Releases/releases/tag/v1.3.17",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T18:33:49.082000Z",
+      "claim": "A shampoo bottle behind the host could be partly hidden by a shoulder, and in front could cover it. The overlap suggests depth but gives no reason to think the host handled the product.",
+      "evidence": "This is the story's own illustration, introduced with 'Imagine'. It follows from the front and behind placement in the notes and is not presented as a finding of the source.",
+      "id": "ec3db7eccf1ee9d25f58",
+      "source": "https://github.com/vinhvgs/LiveBoxDigitalHuman-Releases/releases/tag/v1.3.17",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T18:33:49.082000Z",
+      "claim": "For a JPG product photo, the program can remove a white background by working inwards from the edges.",
+      "evidence": "The notes describe automatic white background removal for JPG product images using a flood fill that starts at the outer edge.",
+      "id": "4fad36b34cf7d96329df",
+      "source": "https://github.com/vinhvgs/LiveBoxDigitalHuman-Releases/releases/tag/v1.3.17",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T18:33:49.082000Z",
+      "claim": "The idea is to keep white details inside the product, such as lettering on a dark label.",
+      "evidence": "The notes state that white details inside the product are kept. Lettering on a dark label is the story's own example of such a detail and fits the method described.",
+      "id": "2f3cf202ae964d0e0660",
+      "source": "https://github.com/vinhvgs/LiveBoxDigitalHuman-Releases/releases/tag/v1.3.17",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T18:33:49.082000Z",
+      "claim": "Each picture has its own place in the stack of images that make up the shot.",
+      "evidence": "The notes give layers an adjustable front-to-back order.",
+      "id": "03fd82da381762fec44c",
+      "source": "https://github.com/vinhvgs/LiveBoxDigitalHuman-Releases/releases/tag/v1.3.17",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T18:33:49.082000Z",
+      "claim": "In a preview available before going live, the creator can drag a picture into position and resize it with the mouse wheel.",
+      "evidence": "The notes list drag and drop and wheel scaling directly on the vertical preview, and say this can be viewed even before live mode is on.",
+      "id": "31cd17e39c9709cee033",
+      "source": "https://github.com/vinhvgs/LiveBoxDigitalHuman-Releases/releases/tag/v1.3.17",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T18:33:49.082000Z",
+      "claim": "Other options include a soft shadow and a gentle floating motion.",
+      "evidence": "A soft drop shadow and light float or pulse movement are listed as options.",
+      "id": "cea75674dd5bba63807d",
+      "source": "https://github.com/vinhvgs/LiveBoxDigitalHuman-Releases/releases/tag/v1.3.17",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T18:33:49.082000Z",
+      "claim": "Version 1.3.14 was the earlier release that day and describes a similar separation for the presenter.",
+      "evidence": "It was published at 15:21 UTC, before 1.3.17 at 17:03 UTC, and describes separating the character from its background.",
+      "id": "49363b02d8eb466ded3e",
+      "source": "https://github.com/vinhvgs/LiveBoxDigitalHuman-Releases/releases/tag/v1.3.14",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T18:33:49.082000Z",
+      "claim": "Creators can generate an image of an AI character against a plain green background.",
+      "evidence": "A new tab creates AI sample images on a green background with a stated colour code.",
+      "id": "1d5826a6d7036abd03c8",
+      "source": "https://github.com/vinhvgs/LiveBoxDigitalHuman-Releases/releases/tag/v1.3.14",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T18:33:49.082000Z",
+      "claim": "The software can strip out the green and reduce the green tint left around the character.",
+      "evidence": "The notes list chroma key background removal together with green spill suppression.",
+      "id": "e395fa5a5fbb2fcac791",
+      "source": "https://github.com/vinhvgs/LiveBoxDigitalHuman-Releases/releases/tag/v1.3.14",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T18:33:49.082000Z",
+      "claim": "It also offers a way to isolate a presenter in older footage shot without a green screen.",
+      "evidence": "An AI person matting feature is described for older characters that were not filmed against green.",
+      "id": "8729e870be72e16dd015",
+      "source": "https://github.com/vinhvgs/LiveBoxDigitalHuman-Releases/releases/tag/v1.3.14",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T18:33:49.082000Z",
+      "claim": "The sets for vertical video include themes for home and kitchen goods, fashion and cosmetics.",
+      "evidence": "The booths are given as 9:16, and all three themes appear among the six.",
+      "id": "8f788040499479b6b254",
+      "source": "https://github.com/vinhvgs/LiveBoxDigitalHuman-Releases/releases/tag/v1.3.14",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T18:33:49.082000Z",
+      "claim": "A creator can choose a wide view, a close-up of the face or a pan across a product shelf.",
+      "evidence": "The listed presets include wide, medium, face close-up and product shelf pan.",
+      "id": "1a082dbba721ec63e0b2",
+      "source": "https://github.com/vinhvgs/LiveBoxDigitalHuman-Releases/releases/tag/v1.3.14",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T18:33:49.082000Z",
+      "claim": "The virtual camera can also zoom in slightly when the host speaks.",
+      "evidence": "A slight automatic zoom while speaking is listed with the camera functions.",
+      "id": "69235c7286df4d94b8f8",
+      "source": "https://github.com/vinhvgs/LiveBoxDigitalHuman-Releases/releases/tag/v1.3.14",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T18:33:49.082000Z",
+      "claim": "A change of shot that looks like a camera operator following the pitch could therefore be automatic.",
+      "evidence": "This is the story's own inference, worded as a possibility. It follows from the automatic pan and the zoom triggered by speech.",
+      "id": "8963ea2ccd100a727da6",
+      "source": "https://github.com/vinhvgs/LiveBoxDigitalHuman-Releases/releases/tag/v1.3.14",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T18:33:49.082000Z",
+      "claim": "The later version 1.3.18 groups several steps in drawing the scene into one operation, including positioning the host and moving the camera.",
+      "evidence": "Published after 1.3.17, it merges background, parallax, presenter scale and position, camera zoom and pan, spill removal and blending into one GPU pass.",
+      "id": "eaad350659feae783eef",
+      "source": "https://github.com/vinhvgs/LiveBoxDigitalHuman-Releases/releases/tag/v1.3.18",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T18:33:49.082000Z",
+      "claim": "The developer reports a speed test. How well the software runs during a sales broadcast remains unverified.",
+      "evidence": "The notes report a render smoke test rising from about 20.4 to 24.96 frames per second. They give no independent measurement or result from a sales broadcast, so the story's limit is fair.",
+      "id": "0b0523e19afaf29e667b",
+      "source": "https://github.com/vinhvgs/LiveBoxDigitalHuman-Releases/releases/tag/v1.3.18",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T18:33:49.082000Z",
+      "claim": "None of the three releases names a campaign using the tools or reports how viewers reacted.",
+      "evidence": "The full text of all three notes was read. None names a customer or campaign, and none gives viewer responses.",
+      "id": "30527232179c6959826e",
+      "source": "https://github.com/vinhvgs/LiveBoxDigitalHuman-Releases/releases/tag/v1.3.18",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T18:33:49.082000Z",
+      "claim": "The three listed sources are the LiveBox Digital Human Studio releases 1.3.14, 1.3.17 and 1.3.18 by vinhvgs on GitHub, dated 1 January 2027.",
+      "evidence": "Each link opens the named release. Account, title, version and date match, and the repository describes itself as the official release location.",
+      "id": "deb174f4b59bc5836741",
+      "source": "https://github.com/vinhvgs/LiveBoxDigitalHuman-Releases/releases/tag/v1.3.18",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T18:33:49.082000Z",
+      "claim": "Studio lights over a curved green screen, monitor on wheels at left and cameras at right. WKOW studio, photographed by Wildfireupdateman, CC0 1.0, via Wikimedia Commons, cropped to 4:3.",
+      "evidence": "The file page names the WKOW green screen room, the author and the CC0 dedication. The alt text matches the picture. Comparison with the original shows the right side and lower floor cropped away, and the result is 4:3.",
+      "id": "59767178d3b9de5cc560",
+      "source": "https://commons.wikimedia.org/wiki/File:WKOWGreenScreenRoom.jpg",
+      "verdict": "supported"
+    }
+  ],
+  "checker": "Claude Opus 5.6",
+  "checkerEffort": "high",
   "events": [
-    "events/livebox-digital-presenter-product-layers/0001-draft.json"
+    "events/livebox-digital-presenter-product-layers/0001-draft.json",
+    "events/livebox-digital-presenter-product-layers/0002-review.json"
   ],
   "findings": {},
   "originalDate": "2027-01-01",

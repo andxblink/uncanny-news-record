@@ -1,7 +1,283 @@
 {
-  "assessments": [],
+  "assessments": [
+    {
+      "checkedAt": "2026-12-31T06:23:07.110000Z",
+      "claim": "Dutch investment screening extends to AI that makes or detects deepfakes",
+      "evidence": "Article I adds AST 6 to the designated sensitive technologies under the investment screening law. Its text names impersonation (deepfakes) and covers both making and recognising such audio or images. Article II sets the start at 1 January 2027.",
+      "id": "fe736277a7e10c6fb71f",
+      "source": "https://zoek.officielebekendmakingen.nl/stb-2026-356.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-31T06:23:07.110000Z",
+      "claim": "A minority stake in a Dutch company that develops deepfake tools can be enough to trigger a national security check.",
+      "evidence": "Article 4 applies every significant-influence threshold of the law to highly sensitive technology, and the note confirms that the first filing point is 10% of the votes. The 2026 decree adds AST 6 to that highly sensitive list. The wording \"can be enough\" fits the conditions.",
+      "id": "45fe168bafcf4c8aef9e",
+      "source": "https://zoek.officielebekendmakingen.nl/stb-2023-172.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-31T06:23:07.110000Z",
+      "claim": "pubDate 2027-01-01",
+      "evidence": "Taken as given as the planned Berlin release day. It is also the day on which Article II brings the decree into force.",
+      "id": "beee67a8b062d393cc5d",
+      "source": "https://zoek.officielebekendmakingen.nl/stb-2026-356.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-31T06:23:07.110000Z",
+      "claim": "originalDate 2026-10-30",
+      "evidence": "The official gazette page gives 30 October 2026 as the publication date, and the text says it was issued on 30 October 2026. The decree was signed two days earlier; the story uses the publication date and says so.",
+      "id": "9222b0f3078a60762b40",
+      "source": "https://zoek.officielebekendmakingen.nl/stb-2026-356.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-31T06:23:07.110000Z",
+      "claim": "From 1 January 2027, checks extend to companies that develop certain AI tools for making deepfakes.",
+      "evidence": "Article II: in force from 1 January 2027. AST 6 covers AI systems that make imitating audio or images on the stated conditions, and the note extends the filing duty to target companies that develop or integrate such systems.",
+      "id": "b26d63a214f19cb1ae24",
+      "source": "https://zoek.officielebekendmakingen.nl/stb-2026-356.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-31T06:23:07.110000Z",
+      "claim": "A company that builds software to spot the same fakes can also qualify.",
+      "evidence": "The deepfake item in AST 6 ends with both making and recognising the material, so detection systems can fall within it. \"Can\" keeps the other conditions open.",
+      "id": "59aa65a28df8dfe9a024",
+      "source": "https://zoek.officielebekendmakingen.nl/stb-2026-356.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-31T06:23:07.110000Z",
+      "claim": "The decree published on 30 October 2026 explicitly includes both activities.",
+      "evidence": "Both verbs, to make and to recognise, stand in the enacted table entry itself. Publication date confirmed on the gazette page.",
+      "id": "9638ab0e7e2b835aa95f",
+      "source": "https://zoek.officielebekendmakingen.nl/stb-2026-356.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-31T06:23:07.110000Z",
+      "claim": "A system that analyses speech samples to imitate a voice and one that analyses the recording to recognise the imitation can both fall within AST 6.",
+      "evidence": "Presented as an imagined example, not as a case in the source. It follows from AST 6: analysis of information about people collected through speech, used to make or recognise imitating audio. \"Can\" is suitably cautious.",
+      "id": "0d6d5c596b3a81e125fa",
+      "source": "https://zoek.officielebekendmakingen.nl/stb-2026-356.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-31T06:23:07.110000Z",
+      "claim": "This part of the decree covers systems designed or used to identify people, groups or objects or to impersonate people.",
+      "evidence": "Matches the opening words of the first national item in AST 6. The separate item on geographic and sensor data is not described, and \"this part\" does not claim completeness.",
+      "id": "f1134f21e9303723e901",
+      "source": "https://zoek.officielebekendmakingen.nl/stb-2026-356.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-31T06:23:07.110000Z",
+      "claim": "The systems analyse data about them gathered through images, speech or biometric tools that help identify people.",
+      "evidence": "AST 6 requires analysis of information about people, groups and objects collected through image, speech or biometric applications. The closing words are a plain explanation of biometric.",
+      "id": "45b00fa73d73774e3293",
+      "source": "https://zoek.officielebekendmakingen.nl/stb-2026-356.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-31T06:23:07.110000Z",
+      "claim": "The deepfake provision covers making or recognising audio or images that imitate a person or depict a simulated scene.",
+      "evidence": "Faithful paraphrase of the enacted definition: audio or visual material to imitate persons or show a simulated setting, to make or to recognise.",
+      "id": "370e6eeff064c7592f59",
+      "source": "https://zoek.officielebekendmakingen.nl/stb-2026-356.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-31T06:23:07.110000Z",
+      "claim": "The decree adopts an EU list of AI technologies for specific uses.",
+      "evidence": "AST 6 first refers to the AI technologies in Annex I, point 3, of Regulation (EU) 2026/1386, for the uses defined there. The regulation text was also read: point 3 defines the technology and limits it to two groups of uses.",
+      "id": "1842176dcef1ed4fd5cd",
+      "source": "https://zoek.officielebekendmakingen.nl/stb-2026-356.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-31T06:23:07.110000Z",
+      "claim": "It separately names deepfake systems to cover any that meet the Dutch criteria but fall outside that list.",
+      "evidence": "AST 6 adds its own AI systems to the extent that they fall outside the EU definition. The note says this was done to be safe because it is unclear whether the EU definition covers all of these uses.",
+      "id": "8cfb675ea63af5bd2cbf",
+      "source": "https://zoek.officielebekendmakingen.nl/stb-2026-356.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-31T06:23:07.110000Z",
+      "claim": "The explanatory note says the national risk assessment identified risks to fundamental rights and the safety and stability of society.",
+      "evidence": "The note reports a risk analysis carried out at national level and finds a raised risk, mainly from possible interference with fundamental rights, potential misuse and the effect on the safety and stability of society. Attributed to the note in the story.",
+      "id": "2c0f05e52ef7cb867582",
+      "source": "https://zoek.officielebekendmakingen.nl/stb-2026-356.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-31T06:23:07.110000Z",
+      "claim": "The law can cover a merger of previously independent companies or the purchase of assets a business needs to keep working on the technology.",
+      "evidence": "Article 2(b) covers mergers of previously independent undertakings; Article 2(e) covers acquiring assets essential to functioning in the field of sensitive technology. Text read in the official open-data copy of the same version.",
+      "id": "c30103c7a9da4b480b40",
+      "source": "https://wetten.overheid.nl/BWBR0046747/2025-09-01",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-31T06:23:07.110000Z",
+      "claim": "Making or sharing a recording alone does not trigger a filing under this law.",
+      "evidence": "The story's own inference, and it follows: Articles 2, 3 and 11 tie the filing duty to acquisition activities only, such as investments, mergers, splits and asset purchases.",
+      "id": "9086b04019f0bf00b590",
+      "source": "https://wetten.overheid.nl/BWBR0046747/2025-09-01",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-31T06:23:07.110000Z",
+      "claim": "The example concerns a company based in the Netherlands that develops one of these systems or builds it into a product or service.",
+      "evidence": "Article 1 defines the target company as an undertaking established in the Netherlands. The explanatory note to the 2026 decree names target companies that integrate or develop such AI systems as part of products and services.",
+      "id": "907f933ac0f99169e2fd",
+      "source": "https://wetten.overheid.nl/BWBR0046747/2025-09-01",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-31T06:23:07.110000Z",
+      "claim": "The decree classifies the technology as highly sensitive.",
+      "evidence": "Article I, part B, adds AST 6 to Annex 3 of the 2023 decree, the table of highly sensitive technologies. The note says the same.",
+      "id": "03f1404f14760c749fe9",
+      "source": "https://zoek.officielebekendmakingen.nl/stb-2026-356.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-31T06:23:07.110000Z",
+      "claim": "A proposed investment must generally be reported if the investor would gain control or gain or increase significant influence.",
+      "evidence": "The note states exactly these triggers for highly sensitive technology. They match Articles 2(a), 3(a) and 11(1) of the law. \"Generally\" allows for the exemptions.",
+      "id": "66779f3f513d4b232480",
+      "source": "https://zoek.officielebekendmakingen.nl/stb-2026-356.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-31T06:23:07.110000Z",
+      "claim": "One measure of influence is how many votes the investor can cast or direct at a general meeting.",
+      "evidence": "Article 4(1)(a) to (c) counts votes a person can cast or have cast at the general meeting. Items (d) and (e) are other measures, so \"one measure\" is right.",
+      "id": "d1110857451108cacc36",
+      "source": "https://wetten.overheid.nl/BWBR0046747/2025-09-01",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-31T06:23:07.110000Z",
+      "claim": "Article 4 sets thresholds at 10%, 20% and 25% of the votes.",
+      "evidence": "Article 4(1)(a), (b) and (c): at least one tenth, one fifth and one quarter of the votes.",
+      "id": "aa0ec6fa796dbf8e6203",
+      "source": "https://wetten.overheid.nl/BWBR0046747/2025-09-01",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-31T06:23:07.110000Z",
+      "claim": "The rules for highly sensitive technology apply all three.",
+      "evidence": "Article 4(1) of the 2023 decree applies items (a) to (e) of Article 4(1) of the law to companies active in highly sensitive technology. The 2026 decree leaves that article unchanged.",
+      "id": "1912dd6c5d12dc6c9cbe",
+      "source": "https://zoek.officielebekendmakingen.nl/stb-2023-172.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-31T06:23:07.110000Z",
+      "claim": "If a buyer reported a deal to reach 10%, a later plan to reach 20% can require another filing.",
+      "evidence": "The note says that where the 10% threshold applies, reaching 20%, 25% and control must also be reported if the decree so provides, and Article 4 does so provide.",
+      "id": "c9371bafe5fc3c0fe09a",
+      "source": "https://zoek.officielebekendmakingen.nl/stb-2023-172.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-31T06:23:07.110000Z",
+      "claim": "Articles 1 and 11 generally require either the buyer or the company to report the proposed investment to the Dutch minister responsible for economic affairs and climate policy.",
+      "evidence": "Article 11(1) has one of the parties under the duty report every plan to the minister. Article 1 names the acquirer and the target company as those parties and defines the minister as the one for Economic Affairs and Climate Policy.",
+      "id": "e33d472c3c4b07a6a42d",
+      "source": "https://wetten.overheid.nl/BWBR0046747/2025-09-01",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-31T06:23:07.110000Z",
+      "claim": "If the company's duty of confidentiality prevents the buyer from knowing the rules apply, the company must report the plan as soon as it learns of it.",
+      "evidence": "Article 11(5) lifts the duty from the acquirer in that case and requires the target company to report as soon as it has knowledge of the plan.",
+      "id": "0f5ab13f8e80ee27b114",
+      "source": "https://wetten.overheid.nl/BWBR0046747/2025-09-01",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-31T06:23:07.110000Z",
+      "claim": "Article 5 exempts some deals, including purchases by the Dutch state or a Dutch municipality and transactions already subject to a specific national security check under another law.",
+      "evidence": "Article 5(1)(e) covers the State, provinces, municipalities in the Netherlands and other Dutch public bodies as acquirers. Article 5(1)(b) covers activities subject to a specific national security test under another law.",
+      "id": "3d023d3fa36238264a13",
+      "source": "https://wetten.overheid.nl/BWBR0046747/2025-09-01",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-31T06:23:07.110000Z",
+      "claim": "For a covered investment, the parties generally have to wait before completing the deal.",
+      "evidence": "Article 10(1) bars the activity until the minister has said no screening decision is needed or a decision has been taken. Article 13 allows a waiver, hence \"generally\".",
+      "id": "09cf1de693b6d16fc6d9",
+      "source": "https://wetten.overheid.nl/BWBR0046747/2025-09-01",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-31T06:23:07.110000Z",
+      "claim": "The minister can decide that no further review is needed.",
+      "evidence": "Articles 10(1)(a) and 12(1) provide for a notice that no screening decision is required.",
+      "id": "a317c8c6393146451b8b",
+      "source": "https://wetten.overheid.nl/BWBR0046747/2025-09-01",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-31T06:23:07.110000Z",
+      "claim": "If a deal poses a national security risk, the minister can impose safeguards, such as requiring a security officer with power to restrict access to sensitive information.",
+      "evidence": "Article 23(1)(c) lists a security committee or a security officer protecting sensitive information, with power to limit or forbid access to or transfer of information.",
+      "id": "653c2031679b39cb39eb",
+      "source": "https://wetten.overheid.nl/BWBR0046747/2025-09-01",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-31T06:23:07.110000Z",
+      "claim": "If safeguards cannot reduce the risk enough, the law requires the minister to block the investment.",
+      "evidence": "Article 25(3) is mandatory: where requirements cannot sufficiently limit the risk, the minister prohibits the activity.",
+      "id": "4ff2f61c23b45d5f6714",
+      "source": "https://wetten.overheid.nl/BWBR0046747/2025-09-01",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-31T06:23:07.110000Z",
+      "claim": "Source list: Staatsblad 2026, 356, amendment to the decree on the scope of sensitive technology, 30 October 2026.",
+      "evidence": "Number, subject and publication date match the gazette page. The English title is a faithful short rendering of the Dutch one.",
+      "id": "96f83c325965c6f60cf2",
+      "source": "https://zoek.officielebekendmakingen.nl/stb-2026-356.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-31T06:23:07.110000Z",
+      "claim": "Source list: Wetten.nl, Wet veiligheidstoets investeringen, fusies en overnames, version in force from 1 September 2025.",
+      "evidence": "The official title matches. The government's version list shows the 1 September 2025 text as the latest, with no end date. The page itself shows a browser check to simple clients, so the text was read in the official open-data copy.",
+      "id": "ae3e3ba7a69e154ed454",
+      "source": "https://wetten.overheid.nl/BWBR0046747/2025-09-01",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-31T06:23:07.110000Z",
+      "claim": "Source list: Staatsblad 2023, 172, Besluit toepassingsbereik sensitieve technologie, 31 May 2023.",
+      "evidence": "Number, title and publication date match the gazette page. The decree was signed on 4 May 2023; the list gives the publication date.",
+      "id": "821187fcf27f5acc5510",
+      "source": "https://zoek.officielebekendmakingen.nl/stb-2023-172.html",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2026-12-31T06:23:07.110000Z",
+      "claim": "Photo of towers above fog in The Hague under a golden sky, by Frans Berkelaar, CC BY 2.0, via Wikimedia Commons, cropped to 4:3.",
+      "evidence": "The file page gives the same place, author and licence, with the licence reviewed on Commons in 2018. The published picture matches a full-height 4:3 crop of the original with no other visible change. The alt text describes what is visible: no people, logos or sensitive content.",
+      "id": "2b767c4f1c5d32b3a4e0",
+      "source": "https://commons.wikimedia.org/wiki/File:Fog_covering_the_skyline_of_The_Hague,_28_December_2016.jpg",
+      "verdict": "supported"
+    }
+  ],
+  "checker": "Claude Opus 5.6",
+  "checkerEffort": "high",
   "events": [
-    "events/dutch-investment-screening-deepfake-technology/0001-draft.json"
+    "events/dutch-investment-screening-deepfake-technology/0001-draft.json",
+    "events/dutch-investment-screening-deepfake-technology/0002-review.json"
   ],
   "findings": {},
   "originalDate": "2026-10-30",

@@ -405,7 +405,8 @@
   "checkerEffort": "high",
   "events": [
     "events/tencent-joi-c1-avatar-weights-consumer-gpu/0001-draft.json",
-    "events/tencent-joi-c1-avatar-weights-consumer-gpu/0002-review.json"
+    "events/tencent-joi-c1-avatar-weights-consumer-gpu/0002-review.json",
+    "events/tencent-joi-c1-avatar-weights-consumer-gpu/0003-rewrite.json"
   ],
   "findings": {
     "d65d6fa92dbec822a363": {
@@ -413,6 +414,8 @@
       "evidence": "True of the RTX 4090, 5080 and 5090, but the sentence covers every RTX 50 card with 16 GB. The RTX 5060 Ti is sold with 16 GB and meets the stated requirement. This review rates it as good mainstream value at a base price of 429 dollars. Tencent only says 'consumer GPU', and no source in the story calls all these cards high-end.",
       "flaggedAt": "2026-12-30T06:15:03.620000Z",
       "id": "d65d6fa92dbec822a363",
+      "rewrite": "events/tencent-joi-c1-avatar-weights-consumer-gpu/0003-rewrite.json",
+      "rewrittenAt": "2026-12-30T06:18:17.477000Z",
       "source": "https://www.tomshardware.com/pc-components/gpus/nvidia-geforce-rtx-5060-ti-16gb-review",
       "verdict": "partly"
     },
@@ -421,6 +424,8 @@
       "evidence": "The table marks a version called 'Standard' as coming soon. It needs a data-centre card and gives a 720p picture. Nothing there says the model is larger. The paper says the Turbo speed-up works by skipping layers at run time without changing the model weights. 'A version for data-centre graphics cards' would match the source.",
       "flaggedAt": "2026-12-30T06:15:03.620000Z",
       "id": "e003027b143d1adfee5f",
+      "rewrite": "events/tencent-joi-c1-avatar-weights-consumer-gpu/0003-rewrite.json",
+      "rewrittenAt": "2026-12-30T06:18:17.477000Z",
       "source": "https://huggingface.co/tencent/Joi-C1-Avatar",
       "verdict": "partly"
     },
@@ -429,6 +434,8 @@
       "evidence": "The security policy does say these files are stored locally, also for the assistant. The flat sentence follows 'without a company's online service', so readers will take it that nothing leaves the computer. That is not so with the optional helper: once a DeepSeek key is set, its code sends an uploaded portrait to api.deepseek.com to have it described, and speech goes there when local recognition is not available. The story mentions the helper but not this.",
       "flaggedAt": "2026-12-30T06:15:03.620000Z",
       "id": "ec739a1f00abbc419688",
+      "rewrite": "events/tencent-joi-c1-avatar-weights-consumer-gpu/0003-rewrite.json",
+      "rewrittenAt": "2026-12-30T06:18:17.477000Z",
       "source": "https://github.com/Tencent/Joi-C1-Avatar/blob/main/SECURITY.md",
       "verdict": "partly"
     }
@@ -442,6 +449,8 @@
     "https://github.com/Tencent/Joi-C1-Avatar/commits/main",
     "https://github.com/Tencent/Joi-C1-Avatar/blob/main/SECURITY.md",
     "https://github.com/Tencent/Joi-C1-Avatar/blob/main/assistant/README_en.md",
+    "https://github.com/Tencent/Joi-C1-Avatar/blob/main/assistant/avatar_lite/deepseek.py",
+    "https://github.com/Tencent/Joi-C1-Avatar/blob/main/assistant/avatar_lite/app.py",
     "https://github.com/Tencent/Joi-C1-Avatar/blob/main/scripts/run_realtime_loop.py",
     "https://arxiv.org/abs/2612.35768v2",
     "https://arxiv.org/pdf/2612.35768v2",

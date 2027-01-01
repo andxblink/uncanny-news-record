@@ -247,6 +247,270 @@
       "id": "e918f3cf039581160b45",
       "source": "https://commons.wikimedia.org/wiki/File:Microphone_stand_at_Audio_Mix_House,_Studio_B_(13430491904).jpg",
       "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T18:45:38.222000Z",
+      "claim": "WondTech releases eight voices for reading Sudanese Arabic aloud",
+      "evidence": "The card presents a Sudanese Arabic text-to-speech model from WondTech and names eight voices. The release commit title also counts eight.",
+      "id": "046d92a38a598cf22aa6",
+      "source": "https://huggingface.co/wondtech/Sudan-TTS-V1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T18:45:38.222000Z",
+      "claim": "Sudan TTS V1 comes with eight voice recordings, but WondTech gives listeners just two examples of the software reading the same line.",
+      "evidence": "The voices folder holds eight audio files. The card has two players under one shared text, and the samples folder holds exactly two demo files.",
+      "id": "6d8c94bd046275e9c3a7",
+      "source": "https://huggingface.co/wondtech/Sudan-TTS-V1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T18:45:38.222000Z",
+      "claim": "Publication date: 2 January 2027",
+      "evidence": "Planned Berlin release day, taken as given. It follows the release commit of 1 January 2027.",
+      "id": "faf34fe2cb745e6a8d27",
+      "source": "https://huggingface.co/wondtech/Sudan-TTS-V1/commit/710627895974e82b2cf8de45a7830e401f23e5b6",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T18:45:38.222000Z",
+      "claim": "Original date: 1 January 2027",
+      "evidence": "The release commit is stamped 1 January 2027, 17:56 UTC, which is 18:56 in Berlin. The repository was created minutes earlier the same day.",
+      "id": "21db85d96560b67bb977",
+      "source": "https://huggingface.co/wondtech/Sudan-TTS-V1/commit/710627895974e82b2cf8de45a7830e401f23e5b6",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T18:45:38.222000Z",
+      "claim": "WondTech released Sudan TTS V1 on 1 January.",
+      "evidence": "The commit by the wondtech account on that date is titled as the release of Sudan TTS V1.",
+      "id": "e8e5934667bf2c349a68",
+      "source": "https://huggingface.co/wondtech/Sudan-TTS-V1/commit/710627895974e82b2cf8de45a7830e401f23e5b6",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T18:45:38.222000Z",
+      "claim": "The software offers eight voices to read text aloud in Sudanese Arabic.",
+      "evidence": "The card describes a text-to-speech model fine-tuned for the Sudanese dialect and lists eight voice names.",
+      "id": "0434e3e35eebe6c11bf2",
+      "source": "https://huggingface.co/wondtech/Sudan-TTS-V1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T18:45:38.222000Z",
+      "claim": "WondTech gives two of those voices the same line.",
+      "evidence": "One Arabic text stands above a table with a player for the first male voice and one for the first female voice. An automatic transcription of both files returned that line, apart from small recognition errors.",
+      "id": "6232026befa92ee2616e",
+      "source": "https://huggingface.co/wondtech/Sudan-TTS-V1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T18:45:38.222000Z",
+      "claim": "The speaker introduces itself as a Sudanese AI.",
+      "evidence": "The Arabic line opens with the words for \"I am a Sudanese artificial intelligence\" (our translation).",
+      "id": "fb18aadda215f1697e79",
+      "source": "https://huggingface.co/wondtech/Sudan-TTS-V1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T18:45:38.222000Z",
+      "claim": "There are two demonstrations, a first and a second recording, which a listener can compare.",
+      "evidence": "The samples folder contains one male and one female demo file, 4.40 and 4.08 seconds long.",
+      "id": "3bb82535a4e594081f35",
+      "source": "https://huggingface.co/wondtech/Sudan-TTS-V1/tree/710627895974e82b2cf8de45a7830e401f23e5b6/samples",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T18:45:38.222000Z",
+      "claim": "The line ends with a question, and the story asks the reader to listen for pauses and pitch there.",
+      "evidence": "The Arabic text closes with a question and a question mark. The story only invites listening and reports no result of its own.",
+      "id": "e835f8a3ed19e39863ae",
+      "source": "https://huggingface.co/wondtech/Sudan-TTS-V1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T18:45:38.222000Z",
+      "claim": "The text above the players stays the same, down to the marks above and below the letters that guide pronunciation.",
+      "evidence": "A single vowelled text serves both players. The card says the model keeps Arabic diacritics and ties them to pronunciation.",
+      "id": "d3960e213f40456aadbe",
+      "source": "https://huggingface.co/wondtech/Sudan-TTS-V1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T18:45:38.222000Z",
+      "claim": "WondTech says it adapted Chatterbox Multilingual, an existing speech generator, for Sudanese Arabic.",
+      "evidence": "The card says the model is built on Chatterbox Multilingual and fine-tuned on Sudanese Arabic speech. It credits the base model to ResembleAI. The story attributes the statement to WondTech.",
+      "id": "7f552865949a86897383",
+      "source": "https://huggingface.co/wondtech/Sudan-TTS-V1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T18:45:38.222000Z",
+      "claim": "WondTech lists four voices as male and four as female.",
+      "evidence": "The card lists male voices 1 to 4 and female voices 1 to 4. The index gives the same split.",
+      "id": "4ebc54565fcdbb50d6de",
+      "source": "https://huggingface.co/wondtech/Sudan-TTS-V1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T18:45:38.222000Z",
+      "claim": "The first entry in each group gets a turn in the demonstration.",
+      "evidence": "The two players are for male voice 1 and female voice 1, the first names in the two lists.",
+      "id": "e21c731306ed0650fe66",
+      "source": "https://huggingface.co/wondtech/Sudan-TTS-V1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T18:45:38.222000Z",
+      "claim": "In the program, a user can keep the line and change just the name of the voice.",
+      "evidence": "The text and the voice name are separate inputs on the command line, so one can change while the other stays. The producer is a hypothetical user and is introduced as one.",
+      "id": "8ddc8a11feae55c582ee",
+      "source": "https://huggingface.co/wondtech/Sudan-TTS-V1/blob/710627895974e82b2cf8de45a7830e401f23e5b6/speak_sudan.py",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T18:45:38.222000Z",
+      "claim": "The choice tells the program which recording to give the speech model as an example of how to sound.",
+      "evidence": "The voice name is turned into the path of the matching audio file, and that path is passed to the model as its audio prompt.",
+      "id": "5e3ce13e24601db0e042",
+      "source": "https://huggingface.co/wondtech/Sudan-TTS-V1/blob/710627895974e82b2cf8de45a7830e401f23e5b6/speak_sudan.py",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T18:45:38.222000Z",
+      "claim": "Each choice has a pair of files in the voices folder: one with audio and one with text.",
+      "evidence": "For each of the eight names the folder has one WAV file and one TXT file. All sixteen were opened.",
+      "id": "dc1053e8aaf11a6cd365",
+      "source": "https://huggingface.co/wondtech/Sudan-TTS-V1/tree/710627895974e82b2cf8de45a7830e401f23e5b6/voices",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T18:45:38.222000Z",
+      "claim": "The program builds its list of choices from the names of the audio files.",
+      "evidence": "The code collects the names of the WAV files in the voices folder, without their extension, and sorts them.",
+      "id": "1e567f24a79bbef8af00",
+      "source": "https://huggingface.co/wondtech/Sudan-TTS-V1/blob/710627895974e82b2cf8de45a7830e401f23e5b6/speak_sudan.py",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T18:45:38.222000Z",
+      "claim": "If the voice setting is skipped, the program uses the first male voice.",
+      "evidence": "The default value of the voice option is male voice 1.",
+      "id": "82e319824e4ea82d8079",
+      "source": "https://huggingface.co/wondtech/Sudan-TTS-V1/blob/710627895974e82b2cf8de45a7830e401f23e5b6/speak_sudan.py",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T18:45:38.222000Z",
+      "claim": "The index lists a 6.63-second clip for the second male voice.",
+      "evidence": "The reference duration of male voice 2 is given as 6.63 seconds. The audio file itself measures 6.626 seconds.",
+      "id": "4ca6263033cbe39bab6d",
+      "source": "https://huggingface.co/wondtech/Sudan-TTS-V1/blob/710627895974e82b2cf8de45a7830e401f23e5b6/voices/voices_index.json",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T18:45:38.222000Z",
+      "claim": "The accompanying Arabic text mentions Port Sudan, El Obeid and El Fasher.",
+      "evidence": "All three place names are in the text for male voice 2, in a passage comparing prices. Gezira is named as well. The separate text file is identical, and a transcription of the clip gave the same places.",
+      "id": "8406cacbf5591a76f662",
+      "source": "https://huggingface.co/wondtech/Sudan-TTS-V1/blob/710627895974e82b2cf8de45a7830e401f23e5b6/voices/voices_index.json",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T18:45:38.222000Z",
+      "claim": "A producer could pick that recording to voice a character asking a friend over for dinner.",
+      "evidence": "The story's own example, worded as a possibility. It follows from the code, which accepts any text together with any of the recordings.",
+      "id": "24082f55ae9ca9bff372",
+      "source": "https://huggingface.co/wondtech/Sudan-TTS-V1/blob/710627895974e82b2cf8de45a7830e401f23e5b6/speak_sudan.py",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T18:45:38.222000Z",
+      "claim": "The program takes the words to say from the producer and passes the recording along separately.",
+      "evidence": "The model call receives the typed text as one argument and the path of the recording as another.",
+      "id": "3b165b8107a419328fb6",
+      "source": "https://huggingface.co/wondtech/Sudan-TTS-V1/blob/710627895974e82b2cf8de45a7830e401f23e5b6/speak_sudan.py",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T18:45:38.222000Z",
+      "claim": "The program does not read the accompanying text file.",
+      "evidence": "The script looks only for WAV files in the voices folder. No line in it opens a TXT file or the index.",
+      "id": "b882b6c1af07b6ce52cf",
+      "source": "https://huggingface.co/wondtech/Sudan-TTS-V1/blob/710627895974e82b2cf8de45a7830e401f23e5b6/speak_sudan.py",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T18:45:38.222000Z",
+      "claim": "Neither the voice index nor the model card says how WondTech obtained the eight recordings or whether the speakers agreed to this use.",
+      "evidence": "Both were read in full. The index gives only numbered source labels such as sudan1, clip counts, quality values and short voice descriptions, and a name for male voice 1. It does not explain the labels. The card states the amount of training speech and that it came from male and female Sudanese speakers, and gives an MIT licence for the release. Neither describes how the recordings were acquired or mentions consent. The sentence is limited to these two pages and does not claim that consent was missing.",
+      "id": "f15503dfa6e138627b21",
+      "source": "https://huggingface.co/wondtech/Sudan-TTS-V1/blob/710627895974e82b2cf8de45a7830e401f23e5b6/voices/voices_index.json",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T18:45:38.222000Z",
+      "claim": "The model card does not say how the eight recordings were obtained or whether the speakers agreed.",
+      "evidence": "The card, in Arabic and English, calls the voices distinct studio voices and describes the training speech by length and speaker gender. It has no passage on acquisition, permission or consent.",
+      "id": "2ebda240c68ef751c54e",
+      "source": "https://huggingface.co/wondtech/Sudan-TTS-V1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T18:45:38.222000Z",
+      "claim": "The eight clips let a listener hear the examples that guide the software.",
+      "evidence": "The eight WAV files in the folder are the files the program hands to the model as audio prompts.",
+      "id": "67980e59b5486037788b",
+      "source": "https://huggingface.co/wondtech/Sudan-TTS-V1/tree/710627895974e82b2cf8de45a7830e401f23e5b6/voices",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T18:45:38.222000Z",
+      "claim": "Each clip comes with a different passage.",
+      "evidence": "The eight reference texts in the index all differ from one another.",
+      "id": "9b5b70b2c61a2d69b17b",
+      "source": "https://huggingface.co/wondtech/Sudan-TTS-V1/blob/710627895974e82b2cf8de45a7830e401f23e5b6/voices/voices_index.json",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T18:45:38.222000Z",
+      "claim": "A pause in one clip might owe as much to the words in that passage as to the way the speaker talks.",
+      "evidence": "The story's own inference, worded as a possibility. It follows from the fact that every clip has other words, so speaker and text vary together.",
+      "id": "c2935dfba3d604c8c5c5",
+      "source": "https://huggingface.co/wondtech/Sudan-TTS-V1/blob/710627895974e82b2cf8de45a7830e401f23e5b6/voices/voices_index.json",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T18:45:38.222000Z",
+      "claim": "The two demonstrations hold the words constant.",
+      "evidence": "The card gives one text for both players, and both files were transcribed as that same line.",
+      "id": "e0de030345de8bee0fa8",
+      "source": "https://huggingface.co/wondtech/Sudan-TTS-V1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T18:45:38.222000Z",
+      "claim": "The demonstrations leave open how the other six voices would deliver the question and how easily listeners could tell the voices apart in a longer conversation.",
+      "evidence": "Only two of eight voices have a demo, each of about four seconds. The card calls the voices distinct and checked by ear but reports no listener test. The sentence is about what the demonstrations show.",
+      "id": "10726da723e8a3a60c8d",
+      "source": "https://huggingface.co/wondtech/Sudan-TTS-V1",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T18:45:38.222000Z",
+      "claim": "The six listed sources are WondTech pages for this release, dated 1 January 2027.",
+      "evidence": "All six addresses opened and show the page or file named. The files come from the release commit of that date, and the current card is identical to the card in that commit.",
+      "id": "f07711dca20f46f1078e",
+      "source": "https://huggingface.co/wondtech/Sudan-TTS-V1/commit/710627895974e82b2cf8de45a7830e401f23e5b6",
+      "verdict": "supported"
+    },
+    {
+      "checkedAt": "2027-01-01T18:45:38.222000Z",
+      "claim": "Photo of a microphone beside a round pop filter, with headphones and a tablet on a stand in a Las Vegas studio; by Audio Mix House (© Jonathan Benavente), CC BY 2.0, via Wikimedia Commons; cropped to 4:3 and converted to WebP.",
+      "evidence": "The image shows the objects named. Commons places Studio B in Las Vegas, credits Audio Mix House and gives CC BY 2.0. The photo metadata names Jonathan Benavente as author and copyright holder. The delivered file is 1120 by 840 pixels, a 4:3 crop of the 1351 by 900 original, in WebP.",
+      "id": "e918f3cf039581160b45",
+      "source": "https://commons.wikimedia.org/wiki/File:Microphone_stand_at_Audio_Mix_House,_Studio_B_(13430491904).jpg",
+      "verdict": "supported"
     }
   ],
   "checker": "Claude Opus 5.6",
@@ -254,7 +518,8 @@
   "events": [
     "events/wondtech-sudanese-arabic-voices/0001-draft.json",
     "events/wondtech-sudanese-arabic-voices/0002-review.json",
-    "events/wondtech-sudanese-arabic-voices/0003-rewrite.json"
+    "events/wondtech-sudanese-arabic-voices/0003-rewrite.json",
+    "events/wondtech-sudanese-arabic-voices/0004-review.json"
   ],
   "findings": {},
   "originalDate": "2027-01-01",

@@ -22,9 +22,9 @@ The person reporting must get written confirmation within 72 hours and a final d
 
 ## Who can sue
 
-[Section 3273.67](https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1946) creates a route for public prosecutors and changes the existing one for the person shown. All amounts are maximums.
+[Section 3273.67](https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1946) creates a route for government lawyers and changes the existing one for the person shown. All amounts are maximums.
 
-- Public prosecutors, such as the Attorney General, can seek $250,000 per day for failures such as no reporting tool, no human review or late blocking. For failures in confirmations and decisions, the limit is $75,000 for a first violation, then $250,000 per day for later ones or after five days of non-compliance. This second set excludes reports by the person shown or on their behalf. No penalty is due for periods for which the company proves, to a high standard, that the cause was beyond its reasonable control and not its own doing.
+- Government lawyers, such as the Attorney General, can seek $250,000 per day for failures such as no reporting tool, no human review or late blocking. For failures in confirmations and decisions, the limit is $75,000 for a first violation, then $250,000 per day for later ones or after five days of non-compliance. This second set excludes reports by the person shown or on their behalf. No penalty is due for periods for which the company proves, to a high standard, that the cause was beyond its reasonable control and not its own doing.
 - The person shown can sue for actual damages plus up to $250,000 per violation. They can now sue, themselves or through a parent or guardian, even if they did not report. But the clause on their damages no longer covers the duty to provide a reporting tool, though it covers restoring a broken one. The cap falls to $125,000 if the item was permanently blocked before the lawsuit. It is $75,000 for blocking and notification failures if the platform meets conditions including regular removal of material flagged by the National Center for Missing and Exploited Children.
 
 ## What changes

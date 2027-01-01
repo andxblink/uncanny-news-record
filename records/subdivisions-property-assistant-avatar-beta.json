@@ -376,7 +376,8 @@
     "events/subdivisions-property-assistant-avatar-beta/0002-review.json",
     "events/subdivisions-property-assistant-avatar-beta/0003-rewrite.json",
     "events/subdivisions-property-assistant-avatar-beta/0004-review.json",
-    "events/subdivisions-property-assistant-avatar-beta/0005-publication.json"
+    "events/subdivisions-property-assistant-avatar-beta/0005-publication.json",
+    "events/subdivisions-property-assistant-avatar-beta/0006-live-check.json"
   ],
   "findings": {
     "dd127931abce2daf5301": {
@@ -390,6 +391,10 @@
       "verdict": "partly"
     }
   },
+  "firstRelease": "main-152",
+  "firstVerifiedUTC": "2027-01-01T23:35:00.884555Z",
+  "latestRelease": "main-152",
+  "latestVerifiedUTC": "2027-01-01T23:35:00.884555Z",
   "originalDate": "2026-12-30",
   "publishedDate": "2027-01-02",
   "sources": [
